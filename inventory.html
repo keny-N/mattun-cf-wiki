@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>拠点チェスト・倉庫在庫一覧 | Craftoria MOD完全攻略Wiki</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="index.html">← 全523MOD一覧へ</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="index.html">トップ</a> / <strong>拠点在庫一覧</strong></nav>
+    <section class="hero">
+      <h1>📦 拠点チェスト・倉庫 在庫一覧</h1>
+      <p>サーバーの拠点倉庫（チェスト・樽・ドロワー・AE2倉庫）に現在どれくらいアイテムがあるかを一覧・検索できるページです。</p>
+      <div class="stats-row">
+        <span class="stat-pill">最終更新：<strong>2026-12-17 12:06（デモ表示）</strong></span>
+        <span class="stat-pill">スキャン対象収納数：<strong>12</strong></span>
+        <span class="stat-pill">アイテム種類：<strong>12 種</strong></span>
+        <span class="stat-pill">総アイテム数：<strong>7,270 個</strong></span>
+      </div>
+    </section>
+
+    
+        <div class="notice-banner">
+          <strong>現在はデモ表示です：</strong>レンタルサーバーの <code>inventory.json</code>（CC: Tweakedの <code>scan.lua</code> で出力）を取り込んで更新すると、ここに実際の拠点チェスト・倉庫の在庫がリアルタイム反映されます。
+        </div>
+
+    <div class="controls">
+      <input id="mod-search" class="search-input" type="search" placeholder="在庫アイテムを検索（例：鉄、ダイヤ、安山岩、トマト、create）…">
+      <span class="stat-pill">該当：<strong id="mod-visible-count">12</strong> 種</span>
+    </div>
+
+    <section id="mod-grid" class="mod-grid">
+      
+        <article class="mod-card has-page" data-cat="minecraft" data-search="丸石 minecraft:cobblestone minecraft">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:0.75rem;">
+            <div style="display:flex;align-items:center;gap:0.7rem;min-width:0;">
+              <img class="mc-icon" src="assets/icons/minecraft/cobblestone.png" alt="" loading="lazy">
+              <div style="min-width:0;">
+                <div class="mod-card-title" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" title="minecraft:cobblestone">丸石</div>
+                <div style="font-size:0.74rem;color:var(--text-muted);">minecraft:cobblestone</div>
+              </div>
+            </div>
+            <div style="font-size:1.25rem;font-weight:800;color:var(--green);white-space:nowrap;">4,820</div>
+          </div>
+          <div class="mod-card-foot">
+            <span>所属：minecraft</span>
+            <code>minecraft</code>
+          </div>
+        </article>
+        <article class="mod-card has-page" data-cat="minecraft" data-search="鉄インゴット minecraft:iron_ingot minecraft">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:0.75rem;">
+            <div style="display:flex;align-items:center;gap:0.7rem;min-width:0;">
+              <img class="mc-icon" src="assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy">
+              <div style="min-width:0;">
+                <div class="mod-card-title" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" title="minecraft:iron_ingot">鉄インゴット</div>
+                <div style="font-size:0.74rem;color:var(--text-muted);">minecraft:iron_ingot</div>
+              </div>
+            </div>
+            <div style="font-size:1.25rem;font-weight:800;color:var(--green);white-space:nowrap;">642</div>
+          </div>
+          <div class="mod-card-foot">
+            <span>所属：minecraft</span>
+            <code>minecraft</code>
+          </div>
+        </article>
+        <article class="mod-card has-page" data-cat="minecraft" data-search="銅インゴット minecraft:copper_ingot minecraft">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:0.75rem;">
+            <div style="display:flex;align-items:center;gap:0.7rem;min-width:0;">
+              <img class="mc-icon" src="assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy">
+              <div style="min-width:0;">
+                <div class="mod-card-title" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" title="minecraft:copper_ingot">銅インゴット</div>
+                <div style="font-size:0.74rem;color:var(--text-muted);">minecraft:copper_ingot</div>
+              </div>
+            </div>
+            <div style="font-size:1.25rem;font-weight:800;color:var(--green);white-space:nowrap;">518</div>
+          </div>
+          <div class="mod-card-foot">
+            <span>所属：minecraft</span>
+            <code>minecraft</code>
+          </div>
+        </article>
+        <article class="mod-card has-page" data-cat="minecraft" data-search="石炭 minecraft:coal minecraft">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:0.75rem;">
+            <div style="display:flex;align-items:center;gap:0.7rem;min-width:0;">
+              <img class="mc-icon" src="assets/icons/minecraft/coal.png" alt="" loading="lazy">
+              <div style="min-width:0;">
+                <div class="mod-card-title" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" title="minecraft:coal">石炭</div>
+                <div style="font-size:0.74rem;color:var(--text-muted);">minecraft:coal</div>
+              </div>
+            </div>
+            <div style="font-size:1.25rem;font-weight:800;color:var(--green);white-space:nowrap;">410</div>
+          </div>
+          <div class="mod-card-foot">
+            <span>所属：minecraft</span>
+            <code>minecraft</code>
+          </div>
+        </article>
+        <article class="mod-card has-page" data-cat="create" data-search="andesite alloy create:andesite_alloy create">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:0.75rem;">
+            <div style="display:flex;align-items:center;gap:0.7rem;min-width:0;">
+              <img class="mc-icon" src="assets/icons/create/andesite_alloy.png" alt="" loading="lazy">
+              <div style="min-width:0;">
+                <div class="mod-card-title" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" title="create:andesite_alloy">Andesite Alloy</div>
+                <div style="font-size:0.74rem;color:var(--text-muted);">create:andesite_alloy</div>
+              </div>
+            </div>
+            <div style="font-size:1.25rem;font-weight:800;color:var(--green);white-space:nowrap;">256</div>
+          </div>
+          <div class="mod-card-foot">
+            <span>所属：create</span>
+            <a href="mods/create.html">create →</a>
+          </div>
+        </article>
+        <article class="mod-card has-page" data-cat="minecraft" data-search="金インゴット minecraft:gold_ingot minecraft">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:0.75rem;">
+            <div style="display:flex;align-items:center;gap:0.7rem;min-width:0;">
+              <img class="mc-icon" src="assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy">
+              <div style="min-width:0;">
+                <div class="mod-card-title" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" title="minecraft:gold_ingot">金インゴット</div>
+                <div style="font-size:0.74rem;color:var(--text-muted);">minecraft:gold_ingot</div>
+              </div>
+            </div>
+            <div style="font-size:1.25rem;font-weight:800;color:var(--green);white-space:nowrap;">184</div>
+          </div>
+          <div class="mod-card-foot">
+            <span>所属：minecraft</span>
+            <code>minecraft</code>
+          </div>
+        </article>
+        <article class="mod-card has-page" data-cat="create" data-search="brass ingot create:brass_ingot create">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:0.75rem;">
+            <div style="display:flex;align-items:center;gap:0.7rem;min-width:0;">
+              <img class="mc-icon" src="assets/icons/create/brass_ingot.png" alt="" loading="lazy">
+              <div style="min-width:0;">
+                <div class="mod-card-title" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" title="create:brass_ingot">Brass Ingot</div>
+                <div style="font-size:0.74rem;color:var(--text-muted);">create:brass_ingot</div>
+              </div>
+            </div>
+            <div style="font-size:1.25rem;font-weight:800;color:var(--green);white-space:nowrap;">128</div>
+          </div>
+          <div class="mod-card-foot">
+            <span>所属：create</span>
+            <a href="mods/create.html">create →</a>
+          </div>
+        </article>
+        <article class="mod-card has-page" data-cat="ae2" data-search="certus quartz crystal ae2:certus_quartz_crystal ae2">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:0.75rem;">
+            <div style="display:flex;align-items:center;gap:0.7rem;min-width:0;">
+              <img class="mc-icon" src="assets/icons/ae2/certus_quartz_crystal.png" alt="" loading="lazy">
+              <div style="min-width:0;">
+                <div class="mod-card-title" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" title="ae2:certus_quartz_crystal">Certus Quartz Crystal</div>
+                <div style="font-size:0.74rem;color:var(--text-muted);">ae2:certus_quartz_crystal</div>
+              </div>
+            </div>
+            <div style="font-size:1.25rem;font-weight:800;color:var(--green);white-space:nowrap;">96</div>
+          </div>
+          <div class="mod-card-foot">
+            <span>所属：ae2</span>
+            <a href="mods/ae2.html">ae2 →</a>
+          </div>
+        </article>
+        <article class="mod-card has-page" data-cat="farmersdelight" data-search="tomato farmersdelight:tomato farmersdelight">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:0.75rem;">
+            <div style="display:flex;align-items:center;gap:0.7rem;min-width:0;">
+              <img class="mc-icon" src="assets/icons/farmersdelight/tomato.png" alt="" loading="lazy">
+              <div style="min-width:0;">
+                <div class="mod-card-title" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" title="farmersdelight:tomato">Tomato</div>
+                <div style="font-size:0.74rem;color:var(--text-muted);">farmersdelight:tomato</div>
+              </div>
+            </div>
+            <div style="font-size:1.25rem;font-weight:800;color:var(--green);white-space:nowrap;">72</div>
+          </div>
+          <div class="mod-card-foot">
+            <span>所属：farmersdelight</span>
+            <a href="mods/farmersdelight.html">farmersdelight →</a>
+          </div>
+        </article>
+        <article class="mod-card has-page" data-cat="minecraft" data-search="ダイヤモンド minecraft:diamond minecraft">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:0.75rem;">
+            <div style="display:flex;align-items:center;gap:0.7rem;min-width:0;">
+              <img class="mc-icon" src="assets/icons/minecraft/diamond.png" alt="" loading="lazy">
+              <div style="min-width:0;">
+                <div class="mod-card-title" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" title="minecraft:diamond">ダイヤモンド</div>
+                <div style="font-size:0.74rem;color:var(--text-muted);">minecraft:diamond</div>
+              </div>
+            </div>
+            <div style="font-size:1.25rem;font-weight:800;color:var(--green);white-space:nowrap;">64</div>
+          </div>
+          <div class="mod-card-foot">
+            <span>所属：minecraft</span>
+            <code>minecraft</code>
+          </div>
+        </article>
+        <article class="mod-card has-page" data-cat="ars_nouveau" data-search="source gem ars_nouveau:source_gem ars_nouveau">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:0.75rem;">
+            <div style="display:flex;align-items:center;gap:0.7rem;min-width:0;">
+              <img class="mc-icon" src="assets/icons/ars_nouveau/source_gem.png" alt="" loading="lazy">
+              <div style="min-width:0;">
+                <div class="mod-card-title" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" title="ars_nouveau:source_gem">Source Gem</div>
+                <div style="font-size:0.74rem;color:var(--text-muted);">ars_nouveau:source_gem</div>
+              </div>
+            </div>
+            <div style="font-size:1.25rem;font-weight:800;color:var(--green);white-space:nowrap;">48</div>
+          </div>
+          <div class="mod-card-foot">
+            <span>所属：ars_nouveau</span>
+            <a href="mods/ars_nouveau.html">ars_nouveau →</a>
+          </div>
+        </article>
+        <article class="mod-card has-page" data-cat="apotheosis" data-search="gem dust apotheosis:gem_dust apotheosis">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:0.75rem;">
+            <div style="display:flex;align-items:center;gap:0.7rem;min-width:0;">
+              <img class="mc-icon" src="assets/icons/apotheosis/gem_dust.png" alt="" loading="lazy">
+              <div style="min-width:0;">
+                <div class="mod-card-title" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" title="apotheosis:gem_dust">Gem Dust</div>
+                <div style="font-size:0.74rem;color:var(--text-muted);">apotheosis:gem_dust</div>
+              </div>
+            </div>
+            <div style="font-size:1.25rem;font-weight:800;color:var(--green);white-space:nowrap;">32</div>
+          </div>
+          <div class="mod-card-foot">
+            <span>所属：apotheosis</span>
+            <a href="mods/apotheosis.html">apotheosis →</a>
+          </div>
+        </article>
+    </section>
+
+    <footer>
+      CC: Tweaked（inventory_tools/scan.lua）＋ 自動集計スクリプトにより生成
+    </footer>
+  </main>
+  <script src="assets/app.js"></script>
+</body>
+</html>
