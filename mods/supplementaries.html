@@ -49,7 +49,7 @@
         </div>
         <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (12)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (12)</button><button class="chip type-chip" data-type="石切台">石切台 (12)</button><button class="chip type-chip" data-type="Create: ミキサー">Create: ミキサー (1)</button><button class="chip type-chip" data-type="Create: 呪い（ファン＋魂の炎）">Create: 呪い（ファン＋魂の炎） (1)</button><button class="chip type-chip" data-type="Create: 洗浄（ファン＋水）">Create: 洗浄（ファン＋水） (1)</button><button class="chip type-chip" data-type="かまど精錬">かまど精錬 (1)</button></div>
         <div id="recipe-grid" class="recipe-grid">
-    <article class="recipe-card" data-type="作業台（定形）" data-search="火打石 minecraft:flint 作業台（定形） 火打石ブロック">
+    <article id="recipe-flint" class="recipe-card" data-type="作業台（定形）" data-search="火打石 minecraft:flint 作業台（定形） 火打石ブロック">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:flint">火打石 ×9</span>
         <span class="badge">作業台（定形）</span>
@@ -63,7 +63,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="砂糖 minecraft:sugar 作業台（定形） 角砂糖">
+    <article id="recipe-sugar" class="recipe-card" data-type="作業台（定形）" data-search="砂糖 minecraft:sugar 作業台（定形） 角砂糖">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:sugar">砂糖 ×9</span>
         <span class="badge">作業台（定形）</span>
@@ -77,7 +77,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="羽根 minecraft:feather 作業台（定形） 羽根ブロック">
+    <article id="recipe-feather" class="recipe-card" data-type="作業台（定形）" data-search="羽根 minecraft:feather 作業台（定形） 羽根ブロック">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:feather">羽根 ×9</span>
         <span class="badge">作業台（定形）</span>
@@ -91,7 +91,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="white stool quark:white_stool 作業台（定形） 羽根ブロック 羽根ブロック 羽根ブロック 任意の木のハーフブロック 任意の木のハーフブロック 任意の木のハーフブロック">
+    <article id="recipe-white_stool" class="recipe-card" data-type="作業台（定形）" data-search="white stool quark:white_stool 作業台（定形） 羽根ブロック 羽根ブロック 羽根ブロック 任意の木のハーフブロック 任意の木のハーフブロック 任意の木のハーフブロック">
       <div class="recipe-head">
         <span class="recipe-result-name" title="quark:white_stool">White Stool</span>
         <span class="badge">作業台（定形）</span>
@@ -105,7 +105,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="white bed minecraft:white_bed 作業台（定形） 羽根ブロック 羽根ブロック 羽根ブロック 任意の板材 任意の板材 任意の板材">
+    <article id="recipe-white_bed" class="recipe-card" data-type="作業台（定形）" data-search="white bed minecraft:white_bed 作業台（定形） 羽根ブロック 羽根ブロック 羽根ブロック 任意の板材 任意の板材 任意の板材">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:white_bed">White Bed</span>
         <span class="badge">作業台（定形）</span>
@@ -119,7 +119,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="瓶 supplementaries:jar 作業台（定形） ガラス 任意の木のハーフブロック ガラス ガラス ガラス ガラス ガラス ガラス">
+    <article id="recipe-jar" class="recipe-card" data-type="作業台（定形）" data-search="瓶 supplementaries:jar 作業台（定形） ガラス 任意の木のハーフブロック ガラス ガラス ガラス ガラス ガラス ガラス">
       <div class="recipe-head">
         <span class="recipe-result-name" title="supplementaries:jar">瓶</span>
         <span class="badge">作業台（定形）</span>
@@ -133,7 +133,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="鍵 supplementaries:key 作業台（定形） 金インゴット 金塊 金塊">
+    <article id="recipe-key" class="recipe-card" data-type="作業台（定形）" data-search="鍵 supplementaries:key 作業台（定形） 金インゴット 金塊 金塊">
       <div class="recipe-head">
         <span class="recipe-result-name" title="supplementaries:key">鍵</span>
         <span class="badge">作業台（定形）</span>
@@ -147,7 +147,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="爆弾 supplementaries:bomb 作業台（定形） 鉄インゴット 糸 鉄インゴット tnt 鉄インゴット 鉄インゴット">
+    <article id="recipe-bomb" class="recipe-card" data-type="作業台（定形）" data-search="爆弾 supplementaries:bomb 作業台（定形） 鉄インゴット 糸 鉄インゴット tnt 鉄インゴット 鉄インゴット">
       <div class="recipe-head">
         <span class="recipe-result-name" title="supplementaries:bomb">爆弾 ×4</span>
         <span class="badge">作業台（定形）</span>
@@ -161,7 +161,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="ケージ supplementaries:cage 作業台（定形） 鉄インゴット 鉄インゴット 鉄インゴット 鉄格子 鉄格子 任意の木のハーフブロック 任意の木のハーフブロック 任意の木のハーフブロック">
+    <article id="recipe-cage" class="recipe-card" data-type="作業台（定形）" data-search="ケージ supplementaries:cage 作業台（定形） 鉄インゴット 鉄インゴット 鉄インゴット 鉄格子 鉄格子 任意の木のハーフブロック 任意の木のハーフブロック 任意の木のハーフブロック">
       <div class="recipe-head">
         <span class="recipe-result-name" title="supplementaries:cage">ケージ</span>
         <span class="badge">作業台（定形）</span>
@@ -175,7 +175,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="土壁 supplementaries:daub 作業台（定形） #straw 粘土玉 粘土玉 #straw">
+    <article id="recipe-daub" class="recipe-card" data-type="作業台（定形）" data-search="土壁 supplementaries:daub 作業台（定形） #straw 粘土玉 粘土玉 #straw">
       <div class="recipe-head">
         <span class="recipe-result-name" title="supplementaries:daub">土壁 ×2</span>
         <span class="badge">作業台（定形）</span>
@@ -189,7 +189,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="亜麻 supplementaries:flax 作業台（定形） 亜麻の俵">
+    <article id="recipe-flax" class="recipe-card" data-type="作業台（定形）" data-search="亜麻 supplementaries:flax 作業台（定形） 亜麻の俵">
       <div class="recipe-head">
         <span class="recipe-result-name" title="supplementaries:flax">亜麻 ×9</span>
         <span class="badge">作業台（定形）</span>
@@ -203,7 +203,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="ロープ supplementaries:rope 作業台（定形） #crops/flax #crops/flax #crops/flax">
+    <article id="recipe-rope" class="recipe-card" data-type="作業台（定形）" data-search="ロープ supplementaries:rope 作業台（定形） #crops/flax #crops/flax #crops/flax">
       <div class="recipe-head">
         <span class="recipe-result-name" title="supplementaries:rope">ロープ ×3</span>
         <span class="badge">作業台（定形）</span>
@@ -217,7 +217,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="map minecraft:map 作業台（不定形） filled map 石鹸">
+    <article id="recipe-map" class="recipe-card" data-type="作業台（不定形）" data-search="map minecraft:map 作業台（不定形） filled map 石鹸">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:map">Map</span>
         <span class="badge">作業台（不定形）</span>
@@ -229,7 +229,7 @@
           <span class="item-pill out" title="minecraft:map"><img class="mc-icon-sm" src="../assets/icons/minecraft/map.png" alt="" loading="lazy"><span>Map</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="arrow minecraft:arrow 作業台（不定形） tipped arrow 石鹸">
+    <article id="recipe-arrow" class="recipe-card" data-type="作業台（不定形）" data-search="arrow minecraft:arrow 作業台（不定形） tipped arrow 石鹸">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:arrow">Arrow</span>
         <span class="badge">作業台（不定形）</span>
@@ -241,7 +241,7 @@
           <span class="item-pill out" title="minecraft:arrow"><img class="mc-icon-sm" src="../assets/icons/minecraft/arrow.png" alt="" loading="lazy"><span>Arrow</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="ガラス minecraft:glass 作業台（不定形） dirty glass 石鹸">
+    <article id="recipe-glass" class="recipe-card" data-type="作業台（不定形）" data-search="ガラス minecraft:glass 作業台（不定形） dirty glass 石鹸">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:glass">ガラス</span>
         <span class="badge">作業台（不定形）</span>
@@ -253,7 +253,7 @@
           <span class="item-pill out" title="minecraft:glass"><img class="mc-icon-sm" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span>ガラス</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="ピストン minecraft:piston 作業台（不定形） 粘着ピストン 石鹸">
+    <article id="recipe-piston" class="recipe-card" data-type="作業台（不定形）" data-search="ピストン minecraft:piston 作業台（不定形） 粘着ピストン 石鹸">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:piston">ピストン</span>
         <span class="badge">作業台（不定形）</span>
@@ -265,7 +265,7 @@
           <span class="item-pill out" title="minecraft:piston"><img class="mc-icon-sm" src="../assets/icons/minecraft/piston.png" alt="" loading="lazy"><span>ピストン</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="糸 minecraft:string 作業台（不定形） 亜麻">
+    <article id="recipe-string" class="recipe-card" data-type="作業台（不定形）" data-search="糸 minecraft:string 作業台（不定形） 亜麻">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:string">糸</span>
         <span class="badge">作業台（不定形）</span>
@@ -277,7 +277,7 @@
           <span class="item-pill out" title="minecraft:string"><img class="mc-icon-sm" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span>糸</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="clear shard quark:clear_shard 作業台（不定形） dirty shard 石鹸">
+    <article id="recipe-clear_shard" class="recipe-card" data-type="作業台（不定形）" data-search="clear shard quark:clear_shard 作業台（不定形） dirty shard 石鹸">
       <div class="recipe-head">
         <span class="recipe-result-name" title="quark:clear_shard">Clear Shard</span>
         <span class="badge">作業台（不定形）</span>
@@ -289,7 +289,7 @@
           <span class="item-pill out" title="quark:clear_shard"><span>Clear Shard</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="灰 supplementaries:ash 作業台（不定形） soot ×2">
+    <article id="recipe-ash" class="recipe-card" data-type="作業台（不定形）" data-search="灰 supplementaries:ash 作業台（不定形） soot ×2">
       <div class="recipe-head">
         <span class="recipe-result-name" title="supplementaries:ash">灰</span>
         <span class="badge">作業台（不定形）</span>
@@ -301,7 +301,7 @@
           <span class="item-pill out" title="supplementaries:ash"><img class="mc-icon-sm" src="../assets/icons/supplementaries/ash.png" alt="" loading="lazy"><span>灰</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="石鹸 supplementaries:soap 作業台（不定形） 水入りバケツ #ash ×4 生の豚肉">
+    <article id="recipe-soap" class="recipe-card" data-type="作業台（不定形）" data-search="石鹸 supplementaries:soap 作業台（不定形） 水入りバケツ #ash ×4 生の豚肉">
       <div class="recipe-head">
         <span class="recipe-result-name" title="supplementaries:soap">石鹸 ×6</span>
         <span class="badge">作業台（不定形）</span>
@@ -313,7 +313,7 @@
           <span class="item-pill out" title="supplementaries:soap"><img class="mc-icon-sm" src="../assets/icons/supplementaries/soap.png" alt="" loading="lazy"><span>石鹸 ×6</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="キャンディ supplementaries:candy 作業台（不定形） 砂糖 紙 honey bottle">
+    <article id="recipe-candy" class="recipe-card" data-type="作業台（不定形）" data-search="キャンディ supplementaries:candy 作業台（不定形） 砂糖 紙 honey bottle">
       <div class="recipe-head">
         <span class="recipe-result-name" title="supplementaries:candy">キャンディ ×8</span>
         <span class="badge">作業台（不定形）</span>
@@ -325,7 +325,7 @@
           <span class="item-pill out" title="supplementaries:candy"><img class="mc-icon-sm" src="../assets/icons/supplementaries/candy.png" alt="" loading="lazy"><span>キャンディ ×8</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="地球儀 supplementaries:globe 作業台（不定形） 骨董地球儀 石鹸">
+    <article id="recipe-globe" class="recipe-card" data-type="作業台（不定形）" data-search="地球儀 supplementaries:globe 作業台（不定形） 骨董地球儀 石鹸">
       <div class="recipe-head">
         <span class="recipe-result-name" title="supplementaries:globe">地球儀</span>
         <span class="badge">作業台（不定形）</span>
@@ -337,7 +337,7 @@
           <span class="item-pill out" title="supplementaries:globe"><img class="mc-icon-sm" src="../assets/icons/supplementaries/globe.png" alt="" loading="lazy"><span>地球儀</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="飼料 supplementaries:fodder 作業台（不定形） 干草の俵 亜麻の俵">
+    <article id="recipe-fodder" class="recipe-card" data-type="作業台（不定形）" data-search="飼料 supplementaries:fodder 作業台（不定形） 干草の俵 亜麻の俵">
       <div class="recipe-head">
         <span class="recipe-result-name" title="supplementaries:fodder">飼料 ×2</span>
         <span class="badge">作業台（不定形）</span>
@@ -349,7 +349,7 @@
           <span class="item-pill out" title="supplementaries:fodder"><img class="mc-icon-sm" src="../assets/icons/supplementaries/fodder.png" alt="" loading="lazy"><span>飼料 ×2</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="パンケーキ supplementaries:pancake 作業台（不定形） 砂糖 #drinks/milk 小麦 卵">
+    <article id="recipe-pancake" class="recipe-card" data-type="作業台（不定形）" data-search="パンケーキ supplementaries:pancake 作業台（不定形） 砂糖 #drinks/milk 小麦 卵">
       <div class="recipe-head">
         <span class="recipe-result-name" title="supplementaries:pancake">パンケーキ ×3</span>
         <span class="badge">作業台（不定形）</span>
@@ -361,7 +361,7 @@
           <span class="item-pill out" title="supplementaries:pancake"><img class="mc-icon-sm" src="../assets/icons/supplementaries/pancake.png" alt="" loading="lazy"><span>パンケーキ ×3</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="Create: ミキサー" data-search="輝油 supplementaries:lumisene create: ミキサー glow berries ×2">
+    <article id="recipe-lumisene" class="recipe-card" data-type="Create: ミキサー" data-search="輝油 supplementaries:lumisene create: ミキサー glow berries ×2">
       <div class="recipe-head">
         <span class="recipe-result-name" title="supplementaries:lumisene">輝油 ×250</span>
         <span class="badge">Create: ミキサー</span>
@@ -373,7 +373,7 @@
           <span class="item-pill out" title="supplementaries:lumisene"><span>輝油 ×250</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="Create: 呪い（ファン＋魂の炎）" data-search="魂の燭台 supplementaries:sconce_soul create: 呪い（ファン＋魂の炎） 燭台">
+    <article id="recipe-sconce_soul" class="recipe-card" data-type="Create: 呪い（ファン＋魂の炎）" data-search="魂の燭台 supplementaries:sconce_soul create: 呪い（ファン＋魂の炎） 燭台">
       <div class="recipe-head">
         <span class="recipe-result-name" title="supplementaries:sconce_soul">魂の燭台</span>
         <span class="badge">Create: 呪い（ファン＋魂の炎）</span>
@@ -385,7 +385,7 @@
           <span class="item-pill out" title="supplementaries:sconce_soul"><img class="mc-icon-sm" src="../assets/icons/supplementaries/sconce_soul.png" alt="" loading="lazy"><span>魂の燭台</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="Create: 洗浄（ファン＋水）" data-search="竹スパイク supplementaries:bamboo_spikes create: 洗浄（ファン＋水） 効能付きの竹スパイク">
+    <article id="recipe-bamboo_spikes" class="recipe-card" data-type="Create: 洗浄（ファン＋水）" data-search="竹スパイク supplementaries:bamboo_spikes create: 洗浄（ファン＋水） 効能付きの竹スパイク">
       <div class="recipe-head">
         <span class="recipe-result-name" title="supplementaries:bamboo_spikes">竹スパイク</span>
         <span class="badge">Create: 洗浄（ファン＋水）</span>
@@ -397,7 +397,7 @@
           <span class="item-pill out" title="supplementaries:bamboo_spikes"><img class="mc-icon-sm" src="../assets/icons/supplementaries/bamboo_spikes.png" alt="" loading="lazy"><span>竹スパイク</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="かまど精錬" data-search="灰レンガ supplementaries:ash_brick かまど精錬 #ash">
+    <article id="recipe-ash_brick" class="recipe-card" data-type="かまど精錬" data-search="灰レンガ supplementaries:ash_brick かまど精錬 #ash">
       <div class="recipe-head">
         <span class="recipe-result-name" title="supplementaries:ash_brick">灰レンガ</span>
         <span class="badge">かまど精錬</span>
@@ -409,7 +409,7 @@
           <span class="item-pill out" title="supplementaries:ash_brick"><img class="mc-icon-sm" src="../assets/icons/supplementaries/ash_brick.png" alt="" loading="lazy"><span>灰レンガ</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="石切台" data-search="石タイル supplementaries:stone_tile 石切台 stone bricks">
+    <article id="recipe-stone_tile" class="recipe-card" data-type="石切台" data-search="石タイル supplementaries:stone_tile 石切台 stone bricks">
       <div class="recipe-head">
         <span class="recipe-result-name" title="supplementaries:stone_tile">石タイル</span>
         <span class="badge">石切台</span>
@@ -421,7 +421,7 @@
           <span class="item-pill out" title="supplementaries:stone_tile"><img class="mc-icon-sm" src="../assets/icons/supplementaries/stone_tile.png" alt="" loading="lazy"><span>石タイル</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="石切台" data-search="チェッカーのハーフブロック supplementaries:checker_slab 石切台 チェッカーブロック">
+    <article id="recipe-checker_slab" class="recipe-card" data-type="石切台" data-search="チェッカーのハーフブロック supplementaries:checker_slab 石切台 チェッカーブロック">
       <div class="recipe-head">
         <span class="recipe-result-name" title="supplementaries:checker_slab">チェッカーのハーフブロック ×2</span>
         <span class="badge">石切台</span>
@@ -433,7 +433,7 @@
           <span class="item-pill out" title="supplementaries:checker_slab"><img class="mc-icon-sm" src="../assets/icons/supplementaries/checker_slab.png" alt="" loading="lazy"><span>チェッカーのハーフブロック ×2</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="石切台" data-search="灰レンガのハーフブロック supplementaries:ash_bricks_slab 石切台 灰レンガ">
+    <article id="recipe-ash_bricks_slab" class="recipe-card" data-type="石切台" data-search="灰レンガのハーフブロック supplementaries:ash_bricks_slab 石切台 灰レンガ">
       <div class="recipe-head">
         <span class="recipe-result-name" title="supplementaries:ash_bricks_slab">灰レンガのハーフブロック ×2</span>
         <span class="badge">石切台</span>
@@ -445,7 +445,7 @@
           <span class="item-pill out" title="supplementaries:ash_bricks_slab"><img class="mc-icon-sm" src="../assets/icons/supplementaries/ash_bricks_slab.png" alt="" loading="lazy"><span>灰レンガのハーフブロック ×2</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="石切台" data-search="灰レンガの塀 supplementaries:ash_bricks_wall 石切台 灰レンガ">
+    <article id="recipe-ash_bricks_wall" class="recipe-card" data-type="石切台" data-search="灰レンガの塀 supplementaries:ash_bricks_wall 石切台 灰レンガ">
       <div class="recipe-head">
         <span class="recipe-result-name" title="supplementaries:ash_bricks_wall">灰レンガの塀</span>
         <span class="badge">石切台</span>
@@ -457,7 +457,7 @@
           <span class="item-pill out" title="supplementaries:ash_bricks_wall"><img class="mc-icon-sm" src="../assets/icons/supplementaries/ash_bricks_wall.png" alt="" loading="lazy"><span>灰レンガの塀</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="石切台" data-search="ブラックストーンタイル supplementaries:blackstone_tile 石切台 polished blackstone bricks">
+    <article id="recipe-blackstone_tile" class="recipe-card" data-type="石切台" data-search="ブラックストーンタイル supplementaries:blackstone_tile 石切台 polished blackstone bricks">
       <div class="recipe-head">
         <span class="recipe-result-name" title="supplementaries:blackstone_tile">ブラックストーンタイル</span>
         <span class="badge">石切台</span>
@@ -469,7 +469,7 @@
           <span class="item-pill out" title="supplementaries:blackstone_tile"><img class="mc-icon-sm" src="../assets/icons/supplementaries/blackstone_tile.png" alt="" loading="lazy"><span>ブラックストーンタイル</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="石切台" data-search="石タイルのハーフブロック supplementaries:stone_tile_slab 石切台 石タイル">
+    <article id="recipe-stone_tile_slab" class="recipe-card" data-type="石切台" data-search="石タイルのハーフブロック supplementaries:stone_tile_slab 石切台 石タイル">
       <div class="recipe-head">
         <span class="recipe-result-name" title="supplementaries:stone_tile_slab">石タイルのハーフブロック ×2</span>
         <span class="badge">石切台</span>
@@ -481,7 +481,7 @@
           <span class="item-pill out" title="supplementaries:stone_tile_slab"><img class="mc-icon-sm" src="../assets/icons/supplementaries/stone_tile_slab.png" alt="" loading="lazy"><span>石タイルのハーフブロック ×2</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="石切台" data-search="石タイルの塀 supplementaries:stone_tile_wall 石切台 石タイル">
+    <article id="recipe-stone_tile_wall" class="recipe-card" data-type="石切台" data-search="石タイルの塀 supplementaries:stone_tile_wall 石切台 石タイル">
       <div class="recipe-head">
         <span class="recipe-result-name" title="supplementaries:stone_tile_wall">石タイルの塀</span>
         <span class="badge">石切台</span>
@@ -493,7 +493,7 @@
           <span class="item-pill out" title="supplementaries:stone_tile_wall"><img class="mc-icon-sm" src="../assets/icons/supplementaries/stone_tile_wall.png" alt="" loading="lazy"><span>石タイルの塀</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="石切台" data-search="灰レンガの階段 supplementaries:ash_bricks_stairs 石切台 灰レンガ">
+    <article id="recipe-ash_bricks_stairs" class="recipe-card" data-type="石切台" data-search="灰レンガの階段 supplementaries:ash_bricks_stairs 石切台 灰レンガ">
       <div class="recipe-head">
         <span class="recipe-result-name" title="supplementaries:ash_bricks_stairs">灰レンガの階段</span>
         <span class="badge">石切台</span>
@@ -505,7 +505,7 @@
           <span class="item-pill out" title="supplementaries:ash_bricks_stairs"><img class="mc-icon-sm" src="../assets/icons/supplementaries/ash_bricks_stairs.png" alt="" loading="lazy"><span>灰レンガの階段</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="石切台" data-search="ラピスラズリレンガのハーフブロック supplementaries:lapis_bricks_slab 石切台 ラピスラズリレンガ">
+    <article id="recipe-lapis_bricks_slab" class="recipe-card" data-type="石切台" data-search="ラピスラズリレンガのハーフブロック supplementaries:lapis_bricks_slab 石切台 ラピスラズリレンガ">
       <div class="recipe-head">
         <span class="recipe-result-name" title="supplementaries:lapis_bricks_slab">ラピスラズリレンガのハーフブロック ×2</span>
         <span class="badge">石切台</span>
@@ -517,7 +517,7 @@
           <span class="item-pill out" title="supplementaries:lapis_bricks_slab"><img class="mc-icon-sm" src="../assets/icons/supplementaries/lapis_bricks_slab.png" alt="" loading="lazy"><span>ラピスラズリレンガのハーフブロック ×2</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="石切台" data-search="ラピスラズリレンガの塀 supplementaries:lapis_bricks_wall 石切台 ラピスラズリレンガ">
+    <article id="recipe-lapis_bricks_wall" class="recipe-card" data-type="石切台" data-search="ラピスラズリレンガの塀 supplementaries:lapis_bricks_wall 石切台 ラピスラズリレンガ">
       <div class="recipe-head">
         <span class="recipe-result-name" title="supplementaries:lapis_bricks_wall">ラピスラズリレンガの塀</span>
         <span class="badge">石切台</span>
@@ -529,7 +529,7 @@
           <span class="item-pill out" title="supplementaries:lapis_bricks_wall"><img class="mc-icon-sm" src="../assets/icons/supplementaries/lapis_bricks_wall.png" alt="" loading="lazy"><span>ラピスラズリレンガの塀</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="石切台" data-search="石タイルの階段 supplementaries:stone_tile_stairs 石切台 石タイル">
+    <article id="recipe-stone_tile_stairs" class="recipe-card" data-type="石切台" data-search="石タイルの階段 supplementaries:stone_tile_stairs 石切台 石タイル">
       <div class="recipe-head">
         <span class="recipe-result-name" title="supplementaries:stone_tile_stairs">石タイルの階段</span>
         <span class="badge">石切台</span>
@@ -541,7 +541,7 @@
           <span class="item-pill out" title="supplementaries:stone_tile_stairs"><img class="mc-icon-sm" src="../assets/icons/supplementaries/stone_tile_stairs.png" alt="" loading="lazy"><span>石タイルの階段</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="石切台" data-search="ラピスラズリレンガの階段 supplementaries:lapis_bricks_stairs 石切台 ラピスラズリレンガ">
+    <article id="recipe-lapis_bricks_stairs" class="recipe-card" data-type="石切台" data-search="ラピスラズリレンガの階段 supplementaries:lapis_bricks_stairs 石切台 ラピスラズリレンガ">
       <div class="recipe-head">
         <span class="recipe-result-name" title="supplementaries:lapis_bricks_stairs">ラピスラズリレンガの階段</span>
         <span class="badge">石切台</span>

@@ -49,7 +49,7 @@
         </div>
         <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (12)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (12)</button><button class="chip type-chip" data-type="溶鉱炉">溶鉱炉 (3)</button><button class="chip type-chip" data-type="かまど精錬">かまど精錬 (3)</button><button class="chip type-chip" data-type="焚き火調理">焚き火調理 (1)</button></div>
         <div id="recipe-grid" class="recipe-grid">
-    <article class="recipe-card" data-type="作業台（定形）" data-search="ボウル minecraft:bowl 作業台（定形） 任意の原木 任意の原木 任意の原木">
+    <article id="recipe-bowl" class="recipe-card" data-type="作業台（定形）" data-search="ボウル minecraft:bowl 作業台（定形） 任意の原木 任意の原木 任意の原木">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:bowl">ボウル ×12</span>
         <span class="badge">作業台（定形）</span>
@@ -63,7 +63,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="bread minecraft:bread 作業台（定形） 小麦 小麦 小麦">
+    <article id="recipe-bread" class="recipe-card" data-type="作業台（定形）" data-search="bread minecraft:bread 作業台（定形） 小麦 小麦 小麦">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:bread">Bread</span>
         <span class="badge">作業台（定形）</span>
@@ -77,7 +77,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="チェスト minecraft:chest 作業台（定形） 任意の原木 任意の原木 任意の原木 任意の原木 任意の原木 任意の原木 任意の原木 任意の原木">
+    <article id="recipe-chest" class="recipe-card" data-type="作業台（定形）" data-search="チェスト minecraft:chest 作業台（定形） 任意の原木 任意の原木 任意の原木 任意の原木 任意の原木 任意の原木 任意の原木 任意の原木">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:chest">チェスト ×4</span>
         <span class="badge">作業台（定形）</span>
@@ -91,7 +91,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="紙 minecraft:paper 作業台（定形） sugar cane sugar cane sugar cane">
+    <article id="recipe-paper" class="recipe-card" data-type="作業台（定形）" data-search="紙 minecraft:paper 作業台（定形） sugar cane sugar cane sugar cane">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:paper">紙 ×3</span>
         <span class="badge">作業台（定形）</span>
@@ -105,7 +105,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="棒 minecraft:stick 作業台（定形） 任意の原木 任意の原木">
+    <article id="recipe-stick" class="recipe-card" data-type="作業台（定形）" data-search="棒 minecraft:stick 作業台（定形） 任意の原木 任意の原木">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:stick">棒 ×16</span>
         <span class="badge">作業台（定形）</span>
@@ -119,7 +119,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="ホッパー minecraft:hopper 作業台（定形） 鉄インゴット 任意の原木 鉄インゴット 鉄インゴット 任意の原木 鉄インゴット 鉄インゴット">
+    <article id="recipe-hopper" class="recipe-card" data-type="作業台（定形）" data-search="ホッパー minecraft:hopper 作業台（定形） 鉄インゴット 任意の原木 鉄インゴット 鉄インゴット 任意の原木 鉄インゴット 鉄インゴット">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:hopper">ホッパー</span>
         <span class="badge">作業台（定形）</span>
@@ -133,7 +133,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="ladder minecraft:ladder 作業台（定形） 任意の原木 任意の原木 任意の原木 任意の原木 任意の原木 任意の原木 任意の原木">
+    <article id="recipe-ladder" class="recipe-card" data-type="作業台（定形）" data-search="ladder minecraft:ladder 作業台（定形） 任意の原木 任意の原木 任意の原木 任意の原木 任意の原木 任意の原木 任意の原木">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:ladder">Ladder ×24</span>
         <span class="badge">作業台（定形）</span>
@@ -147,7 +147,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="drit utilitarian:drit 作業台（定形） dirt dirt dirt dirt 骨 dirt dirt dirt dirt">
+    <article id="recipe-drit" class="recipe-card" data-type="作業台（定形）" data-search="drit utilitarian:drit 作業台（定形） dirt dirt dirt dirt 骨 dirt dirt dirt dirt">
       <div class="recipe-head">
         <span class="recipe-result-name" title="utilitarian:drit">Drit</span>
         <span class="badge">作業台（定形）</span>
@@ -161,7 +161,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="oak door minecraft:oak_door 作業台（定形） オークの原木 オークの原木 オークの原木 オークの原木 オークの原木 オークの原木">
+    <article id="recipe-oak_door" class="recipe-card" data-type="作業台（定形）" data-search="oak door minecraft:oak_door 作業台（定形） オークの原木 オークの原木 オークの原木 オークの原木 オークの原木 オークの原木">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:oak_door">Oak Door ×12</span>
         <span class="badge">作業台（定形）</span>
@@ -175,7 +175,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="リピーター minecraft:repeater 作業台（定形） レッドストーン レッドストーン 棒 レッドストーン 棒 石 石 石">
+    <article id="recipe-repeater" class="recipe-card" data-type="作業台（定形）" data-search="リピーター minecraft:repeater 作業台（定形） レッドストーン レッドストーン 棒 レッドストーン 棒 石 石 石">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:repeater">リピーター</span>
         <span class="badge">作業台（定形）</span>
@@ -189,7 +189,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="ブロック電磁石 utilitarian:magnet 作業台（定形） 銅インゴット #storage blocks/iron 銅インゴット">
+    <article id="recipe-magnet" class="recipe-card" data-type="作業台（定形）" data-search="ブロック電磁石 utilitarian:magnet 作業台（定形） 銅インゴット #storage blocks/iron 銅インゴット">
       <div class="recipe-head">
         <span class="recipe-result-name" title="utilitarian:magnet">ブロック電磁石</span>
         <span class="badge">作業台（定形）</span>
@@ -203,7 +203,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="こて utilitarian:trowel 作業台（定形） 棒 鉄インゴット 鉄インゴット">
+    <article id="recipe-trowel" class="recipe-card" data-type="作業台（定形）" data-search="こて utilitarian:trowel 作業台（定形） 棒 鉄インゴット 鉄インゴット">
       <div class="recipe-head">
         <span class="recipe-result-name" title="utilitarian:trowel">こて</span>
         <span class="badge">作業台（定形）</span>
@@ -217,7 +217,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="ice minecraft:ice 作業台（不定形） packed ice">
+    <article id="recipe-ice" class="recipe-card" data-type="作業台（不定形）" data-search="ice minecraft:ice 作業台（不定形） packed ice">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:ice">Ice ×9</span>
         <span class="badge">作業台（不定形）</span>
@@ -229,7 +229,7 @@
           <span class="item-pill out" title="minecraft:ice"><img class="mc-icon-sm" src="../assets/icons/minecraft/ice.png" alt="" loading="lazy"><span>Ice ×9</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="石炭 minecraft:coal 作業台（不定形） 小さな石炭 ×8">
+    <article id="recipe-coal" class="recipe-card" data-type="作業台（不定形）" data-search="石炭 minecraft:coal 作業台（不定形） 小さな石炭 ×8">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:coal">石炭</span>
         <span class="badge">作業台（不定形）</span>
@@ -241,7 +241,7 @@
           <span class="item-pill out" title="minecraft:coal"><img class="mc-icon-sm" src="../assets/icons/minecraft/coal.png" alt="" loading="lazy"><span>石炭</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="ネザークォーツ minecraft:quartz 作業台（不定形） quartz block">
+    <article id="recipe-quartz" class="recipe-card" data-type="作業台（不定形）" data-search="ネザークォーツ minecraft:quartz 作業台（不定形） quartz block">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:quartz">ネザークォーツ ×4</span>
         <span class="badge">作業台（不定形）</span>
@@ -253,7 +253,7 @@
           <span class="item-pill out" title="minecraft:quartz"><img class="mc-icon-sm" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span>ネザークォーツ ×4</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="snad utilitarian:snad 作業台（不定形） 砂 ×2">
+    <article id="recipe-snad" class="recipe-card" data-type="作業台（不定形）" data-search="snad utilitarian:snad 作業台（不定形） 砂 ×2">
       <div class="recipe-head">
         <span class="recipe-result-name" title="utilitarian:snad">Snad</span>
         <span class="badge">作業台（不定形）</span>
@@ -265,7 +265,7 @@
           <span class="item-pill out" title="utilitarian:snad"><img class="mc-icon-sm" src="../assets/icons/utilitarian/snad.png" alt="" loading="lazy"><span>Snad</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="red bed minecraft:red_bed 作業台（不定形） #dyes/red #beds">
+    <article id="recipe-red_bed" class="recipe-card" data-type="作業台（不定形）" data-search="red bed minecraft:red_bed 作業台（不定形） #dyes/red #beds">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:red_bed">Red Bed</span>
         <span class="badge">作業台（不定形）</span>
@@ -277,7 +277,7 @@
           <span class="item-pill out" title="minecraft:red_bed"><img class="mc-icon-sm" src="../assets/icons/minecraft/red_bed.png" alt="" loading="lazy"><span>Red Bed</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="blue bed minecraft:blue_bed 作業台（不定形） #dyes/blue #beds">
+    <article id="recipe-blue_bed" class="recipe-card" data-type="作業台（不定形）" data-search="blue bed minecraft:blue_bed 作業台（不定形） #dyes/blue #beds">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:blue_bed">Blue Bed</span>
         <span class="badge">作業台（不定形）</span>
@@ -289,7 +289,7 @@
           <span class="item-pill out" title="minecraft:blue_bed"><img class="mc-icon-sm" src="../assets/icons/minecraft/blue_bed.png" alt="" loading="lazy"><span>Blue Bed</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="木炭 minecraft:charcoal 作業台（不定形） 小さな木炭 ×8">
+    <article id="recipe-charcoal" class="recipe-card" data-type="作業台（不定形）" data-search="木炭 minecraft:charcoal 作業台（不定形） 小さな木炭 ×8">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:charcoal">木炭</span>
         <span class="badge">作業台（不定形）</span>
@@ -301,7 +301,7 @@
           <span class="item-pill out" title="minecraft:charcoal"><img class="mc-icon-sm" src="../assets/icons/minecraft/charcoal.png" alt="" loading="lazy"><span>木炭</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="cyan bed minecraft:cyan_bed 作業台（不定形） #dyes/cyan #beds">
+    <article id="recipe-cyan_bed" class="recipe-card" data-type="作業台（不定形）" data-search="cyan bed minecraft:cyan_bed 作業台（不定形） #dyes/cyan #beds">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:cyan_bed">Cyan Bed</span>
         <span class="badge">作業台（不定形）</span>
@@ -313,7 +313,7 @@
           <span class="item-pill out" title="minecraft:cyan_bed"><img class="mc-icon-sm" src="../assets/icons/minecraft/cyan_bed.png" alt="" loading="lazy"><span>Cyan Bed</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="gray bed minecraft:gray_bed 作業台（不定形） #dyes/gray #beds">
+    <article id="recipe-gray_bed" class="recipe-card" data-type="作業台（不定形）" data-search="gray bed minecraft:gray_bed 作業台（不定形） #dyes/gray #beds">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:gray_bed">Gray Bed</span>
         <span class="badge">作業台（不定形）</span>
@@ -325,7 +325,7 @@
           <span class="item-pill out" title="minecraft:gray_bed"><img class="mc-icon-sm" src="../assets/icons/minecraft/gray_bed.png" alt="" loading="lazy"><span>Gray Bed</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="lime bed minecraft:lime_bed 作業台（不定形） #dyes/lime #beds">
+    <article id="recipe-lime_bed" class="recipe-card" data-type="作業台（不定形）" data-search="lime bed minecraft:lime_bed 作業台（不定形） #dyes/lime #beds">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:lime_bed">Lime Bed</span>
         <span class="badge">作業台（不定形）</span>
@@ -337,7 +337,7 @@
           <span class="item-pill out" title="minecraft:lime_bed"><img class="mc-icon-sm" src="../assets/icons/minecraft/lime_bed.png" alt="" loading="lazy"><span>Lime Bed</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="pink bed minecraft:pink_bed 作業台（不定形） #dyes/pink #beds">
+    <article id="recipe-pink_bed" class="recipe-card" data-type="作業台（不定形）" data-search="pink bed minecraft:pink_bed 作業台（不定形） #dyes/pink #beds">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:pink_bed">Pink Bed</span>
         <span class="badge">作業台（不定形）</span>
@@ -349,7 +349,7 @@
           <span class="item-pill out" title="minecraft:pink_bed"><img class="mc-icon-sm" src="../assets/icons/minecraft/pink_bed.png" alt="" loading="lazy"><span>Pink Bed</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="red wool minecraft:red_wool 作業台（不定形） #dyes/red 任意の羊毛">
+    <article id="recipe-red_wool" class="recipe-card" data-type="作業台（不定形）" data-search="red wool minecraft:red_wool 作業台（不定形） #dyes/red 任意の羊毛">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:red_wool">Red Wool</span>
         <span class="badge">作業台（不定形）</span>
@@ -361,7 +361,7 @@
           <span class="item-pill out" title="minecraft:red_wool"><img class="mc-icon-sm" src="../assets/icons/minecraft/red_wool.png" alt="" loading="lazy"><span>Red Wool</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="溶鉱炉" data-search="金ブロック minecraft:gold_block 溶鉱炉 #storage blocks/raw gold">
+    <article id="recipe-gold_block" class="recipe-card" data-type="溶鉱炉" data-search="金ブロック minecraft:gold_block 溶鉱炉 #storage blocks/raw gold">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:gold_block">金ブロック</span>
         <span class="badge">溶鉱炉</span>
@@ -373,7 +373,7 @@
           <span class="item-pill out" title="minecraft:gold_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/gold_block.png" alt="" loading="lazy"><span>金ブロック</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="溶鉱炉" data-search="鉄ブロック minecraft:iron_block 溶鉱炉 #storage blocks/raw iron">
+    <article id="recipe-iron_block" class="recipe-card" data-type="溶鉱炉" data-search="鉄ブロック minecraft:iron_block 溶鉱炉 #storage blocks/raw iron">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:iron_block">鉄ブロック</span>
         <span class="badge">溶鉱炉</span>
@@ -385,7 +385,7 @@
           <span class="item-pill out" title="minecraft:iron_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_block.png" alt="" loading="lazy"><span>鉄ブロック</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="溶鉱炉" data-search="copper block minecraft:copper_block 溶鉱炉 #storage blocks/raw copper">
+    <article id="recipe-copper_block" class="recipe-card" data-type="溶鉱炉" data-search="copper block minecraft:copper_block 溶鉱炉 #storage blocks/raw copper">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:copper_block">Copper Block</span>
         <span class="badge">溶鉱炉</span>
@@ -397,7 +397,7 @@
           <span class="item-pill out" title="minecraft:copper_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_block.png" alt="" loading="lazy"><span>Copper Block</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="焚き火調理" data-search="木炭 minecraft:charcoal 焚き火調理 #logs that burn">
+    <article id="recipe-charcoal-2" class="recipe-card" data-type="焚き火調理" data-search="木炭 minecraft:charcoal 焚き火調理 #logs that burn">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:charcoal">木炭</span>
         <span class="badge">焚き火調理</span>
@@ -409,7 +409,7 @@
           <span class="item-pill out" title="minecraft:charcoal"><img class="mc-icon-sm" src="../assets/icons/minecraft/charcoal.png" alt="" loading="lazy"><span>木炭</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="かまど精錬" data-search="金ブロック minecraft:gold_block かまど精錬 #storage blocks/raw gold">
+    <article id="recipe-gold_block-2" class="recipe-card" data-type="かまど精錬" data-search="金ブロック minecraft:gold_block かまど精錬 #storage blocks/raw gold">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:gold_block">金ブロック</span>
         <span class="badge">かまど精錬</span>
@@ -421,7 +421,7 @@
           <span class="item-pill out" title="minecraft:gold_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/gold_block.png" alt="" loading="lazy"><span>金ブロック</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="かまど精錬" data-search="鉄ブロック minecraft:iron_block かまど精錬 #storage blocks/raw iron">
+    <article id="recipe-iron_block-2" class="recipe-card" data-type="かまど精錬" data-search="鉄ブロック minecraft:iron_block かまど精錬 #storage blocks/raw iron">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:iron_block">鉄ブロック</span>
         <span class="badge">かまど精錬</span>
@@ -433,7 +433,7 @@
           <span class="item-pill out" title="minecraft:iron_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_block.png" alt="" loading="lazy"><span>鉄ブロック</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="かまど精錬" data-search="copper block minecraft:copper_block かまど精錬 #storage blocks/raw copper">
+    <article id="recipe-copper_block-2" class="recipe-card" data-type="かまど精錬" data-search="copper block minecraft:copper_block かまど精錬 #storage blocks/raw copper">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:copper_block">Copper Block</span>
         <span class="badge">かまど精錬</span>

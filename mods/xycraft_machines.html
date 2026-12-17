@@ -49,7 +49,7 @@
         </div>
         <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (12)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (10)</button><button class="chip type-chip" data-type="enriching">enriching (4)</button><button class="chip type-chip" data-type="ark melter">ark melter (4)</button><button class="chip type-chip" data-type="crushing">crushing (2)</button><button class="chip type-chip" data-type="鍛冶台（強化）">鍛冶台（強化） (1)</button><button class="chip type-chip" data-type="溶鉱炉">溶鉱炉 (1)</button><button class="chip type-chip" data-type="かまど精錬">かまど精錬 (1)</button><button class="chip type-chip" data-type="cry chamber">cry chamber (1)</button><button class="chip type-chip" data-type="squasher">squasher (1)</button></div>
         <div id="recipe-grid" class="recipe-grid">
-    <article class="recipe-card" data-type="作業台（定形）" data-search="リード minecraft:lead 作業台（定形） 糸 糸 糸 #slimeballs 糸">
+    <article id="recipe-lead" class="recipe-card" data-type="作業台（定形）" data-search="リード minecraft:lead 作業台（定形） 糸 糸 糸 #slimeballs 糸">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:lead">リード ×2</span>
         <span class="badge">作業台（定形）</span>
@@ -63,7 +63,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="箔 xycraft_machines:foil 作業台（定形） #ingots/aluminum #nuggets/aluminum #ingots/aluminum #ingots/aluminum #glass blocks/cheap #ingots/aluminum #ingots/aluminum #nuggets/aluminum #ingots/aluminum">
+    <article id="recipe-foil" class="recipe-card" data-type="作業台（定形）" data-search="箔 xycraft_machines:foil 作業台（定形） #ingots/aluminum #nuggets/aluminum #ingots/aluminum #ingots/aluminum #glass blocks/cheap #ingots/aluminum #ingots/aluminum #nuggets/aluminum #ingots/aluminum">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_machines:foil">箔 ×4</span>
         <span class="badge">作業台（定形）</span>
@@ -77,7 +77,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="銅インゴット minecraft:copper_ingot 作業台（定形） #nuggets/copper #nuggets/copper #nuggets/copper #nuggets/copper 銅塊 #nuggets/copper #nuggets/copper #nuggets/copper #nuggets/copper">
+    <article id="recipe-copper_ingot" class="recipe-card" data-type="作業台（定形）" data-search="銅インゴット minecraft:copper_ingot 作業台（定形） #nuggets/copper #nuggets/copper #nuggets/copper #nuggets/copper 銅塊 #nuggets/copper #nuggets/copper #nuggets/copper #nuggets/copper">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:copper_ingot">銅インゴット</span>
         <span class="badge">作業台（定形）</span>
@@ -91,7 +91,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="バルブ xycraft_machines:valve 作業台（定形） #kivi 流体ポート #kivi #gems/xychorium マシンベース #gems/xychorium #kivi 流体ポート #kivi">
+    <article id="recipe-valve" class="recipe-card" data-type="作業台（定形）" data-search="バルブ xycraft_machines:valve 作業台（定形） #kivi 流体ポート #kivi #gems/xychorium マシンベース #gems/xychorium #kivi 流体ポート #kivi">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_machines:valve">バルブ</span>
         <span class="badge">作業台（定形）</span>
@@ -105,7 +105,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="粘着ピストン minecraft:sticky_piston 作業台（定形） #slimeballs ピストン">
+    <article id="recipe-sticky_piston" class="recipe-card" data-type="作業台（定形）" data-search="粘着ピストン minecraft:sticky_piston 作業台（定形） #slimeballs ピストン">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:sticky_piston">粘着ピストン</span>
         <span class="badge">作業台（定形）</span>
@@ -119,7 +119,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="バッファ xycraft_machines:buffer 作業台（定形） 任意の板材 アイテムポート 任意の板材 アイテムポート 木のチェスト アイテムポート 任意の板材 アイテムポート 任意の板材">
+    <article id="recipe-buffer" class="recipe-card" data-type="作業台（定形）" data-search="バッファ xycraft_machines:buffer 作業台（定形） 任意の板材 アイテムポート 任意の板材 アイテムポート 木のチェスト アイテムポート 任意の板材 アイテムポート 任意の板材">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_machines:buffer">バッファ</span>
         <span class="badge">作業台（定形）</span>
@@ -133,7 +133,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="充電器 xycraft_machines:charger 作業台（定形） #gems/xychorium #kivi #gems/xychorium エネルギーポート エネルギーポート #gems/xychorium #kivi #gems/xychorium">
+    <article id="recipe-charger" class="recipe-card" data-type="作業台（定形）" data-search="充電器 xycraft_machines:charger 作業台（定形） #gems/xychorium #kivi #gems/xychorium エネルギーポート エネルギーポート #gems/xychorium #kivi #gems/xychorium">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_machines:charger">充電器</span>
         <span class="badge">作業台（定形）</span>
@@ -147,7 +147,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="アイテムio xycraft_machines:item_io 作業台（定形） #kivi アイテムポート #kivi #gems/xychorium マシンベース #gems/xychorium #kivi アイテムポート #kivi">
+    <article id="recipe-item_io" class="recipe-card" data-type="作業台（定形）" data-search="アイテムio xycraft_machines:item_io 作業台（定形） #kivi アイテムポート #kivi #gems/xychorium マシンベース #gems/xychorium #kivi アイテムポート #kivi">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_machines:item_io">アイテムIO</span>
         <span class="badge">作業台（定形）</span>
@@ -161,7 +161,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="加速プランター xycraft_machines:planter 作業台（定形） #dirt #kivi 水入りバケツ #kivi マシンベース">
+    <article id="recipe-planter" class="recipe-card" data-type="作業台（定形）" data-search="加速プランター xycraft_machines:planter 作業台（定形） #dirt #kivi 水入りバケツ #kivi マシンベース">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_machines:planter">加速プランター</span>
         <span class="badge">作業台（定形）</span>
@@ -175,7 +175,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="アイソレーター xycraft_machines:isolator 作業台（定形） 鉄板 鉄板 鉄板 エネルギーポート 鉄板 #kivi #gems/xychorium #kivi">
+    <article id="recipe-isolator" class="recipe-card" data-type="作業台（定形）" data-search="アイソレーター xycraft_machines:isolator 作業台（定形） 鉄板 鉄板 鉄板 エネルギーポート 鉄板 #kivi #gems/xychorium #kivi">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_machines:isolator">アイソレーター</span>
         <span class="badge">作業台（定形）</span>
@@ -189,7 +189,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="コレクター xycraft_machines:collector 作業台（定形） エンダーパール レッドストーン #kivi アイテムポート #kivi">
+    <article id="recipe-collector" class="recipe-card" data-type="作業台（定形）" data-search="コレクター xycraft_machines:collector 作業台（定形） エンダーパール レッドストーン #kivi アイテムポート #kivi">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_machines:collector">コレクター</span>
         <span class="badge">作業台（定形）</span>
@@ -203,7 +203,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="抽出機 xycraft_machines:extractor 作業台（定形） #kivi #ports #kivi #ingots/aluminum ピストン #ingots/aluminum #ingots/aluminum pointed dripstone #ingots/aluminum">
+    <article id="recipe-extractor" class="recipe-card" data-type="作業台（定形）" data-search="抽出機 xycraft_machines:extractor 作業台（定形） #kivi #ports #kivi #ingots/aluminum ピストン #ingots/aluminum #ingots/aluminum pointed dripstone #ingots/aluminum">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_machines:extractor">抽出機</span>
         <span class="badge">作業台（定形）</span>
@@ -217,7 +217,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="棒付き風船 xycraft_machines:stake 作業台（不定形） リード 任意の羊毛 任意の原木">
+    <article id="recipe-stake" class="recipe-card" data-type="作業台（不定形）" data-search="棒付き風船 xycraft_machines:stake 作業台（不定形） リード 任意の羊毛 任意の原木">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_machines:stake">棒付き風船</span>
         <span class="badge">作業台（不定形）</span>
@@ -229,7 +229,7 @@
           <span class="item-pill out" title="xycraft_machines:stake"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/stake.png" alt="" loading="lazy"><span>棒付き風船</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="アイテムポート xycraft_machines:port_item 作業台（不定形） #nuggets/brass like ×2 木のチェスト">
+    <article id="recipe-port_item" class="recipe-card" data-type="作業台（不定形）" data-search="アイテムポート xycraft_machines:port_item 作業台（不定形） #nuggets/brass like ×2 木のチェスト">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_machines:port_item">アイテムポート ×4</span>
         <span class="badge">作業台（不定形）</span>
@@ -241,7 +241,7 @@
           <span class="item-pill out" title="xycraft_machines:port_item"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/port_item.png" alt="" loading="lazy"><span>アイテムポート ×4</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="流体ポート xycraft_machines:port_fluid 作業台（不定形） #nuggets/aluminum ×2 バケツ">
+    <article id="recipe-port_fluid" class="recipe-card" data-type="作業台（不定形）" data-search="流体ポート xycraft_machines:port_fluid 作業台（不定形） #nuggets/aluminum ×2 バケツ">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_machines:port_fluid">流体ポート ×4</span>
         <span class="badge">作業台（不定形）</span>
@@ -253,7 +253,7 @@
           <span class="item-pill out" title="xycraft_machines:port_fluid"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/port_fluid.png" alt="" loading="lazy"><span>流体ポート ×4</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="レジンボール xycraft_machines:resin_ball 作業台（不定形） 樹脂ブロック">
+    <article id="recipe-resin_ball" class="recipe-card" data-type="作業台（不定形）" data-search="レジンボール xycraft_machines:resin_ball 作業台（不定形） 樹脂ブロック">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_machines:resin_ball">レジンボール ×9</span>
         <span class="badge">作業台（不定形）</span>
@@ -265,7 +265,7 @@
           <span class="item-pill out" title="xycraft_machines:resin_ball"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/resin_ball.png" alt="" loading="lazy"><span>レジンボール ×9</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="エネルギーポート xycraft_machines:port_energy 作業台（不定形） #nuggets/copper ×2 #gems/xychorium">
+    <article id="recipe-port_energy" class="recipe-card" data-type="作業台（不定形）" data-search="エネルギーポート xycraft_machines:port_energy 作業台（不定形） #nuggets/copper ×2 #gems/xychorium">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_machines:port_energy">エネルギーポート ×4</span>
         <span class="badge">作業台（不定形）</span>
@@ -277,7 +277,7 @@
           <span class="item-pill out" title="xycraft_machines:port_energy"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/port_energy.png" alt="" loading="lazy"><span>エネルギーポート ×4</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="樹脂ブロック xycraft_machines:resin_block 作業台（不定形） レジンボール ×9">
+    <article id="recipe-resin_block" class="recipe-card" data-type="作業台（不定形）" data-search="樹脂ブロック xycraft_machines:resin_block 作業台（不定形） レジンボール ×9">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_machines:resin_block">樹脂ブロック</span>
         <span class="badge">作業台（不定形）</span>
@@ -289,7 +289,7 @@
           <span class="item-pill out" title="xycraft_machines:resin_block"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/resin_block.png" alt="" loading="lazy"><span>樹脂ブロック</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="銅塊 xycraft_machines:copper_nugget 作業台（不定形） 銅インゴット">
+    <article id="recipe-copper_nugget" class="recipe-card" data-type="作業台（不定形）" data-search="銅塊 xycraft_machines:copper_nugget 作業台（不定形） 銅インゴット">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_machines:copper_nugget">銅塊 ×9</span>
         <span class="badge">作業台（不定形）</span>
@@ -301,7 +301,7 @@
           <span class="item-pill out" title="xycraft_machines:copper_nugget"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/copper_nugget.png" alt="" loading="lazy"><span>銅塊 ×9</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="化学ポート xycraft_machines:port_chemical 作業台（不定形） #nuggets/steel ×2 #circuits/basic">
+    <article id="recipe-port_chemical" class="recipe-card" data-type="作業台（不定形）" data-search="化学ポート xycraft_machines:port_chemical 作業台（不定形） #nuggets/steel ×2 #circuits/basic">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_machines:port_chemical">化学ポート ×4</span>
         <span class="badge">作業台（不定形）</span>
@@ -313,7 +313,7 @@
           <span class="item-pill out" title="xycraft_machines:port_chemical"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/port_chemical.png" alt="" loading="lazy"><span>化学ポート ×4</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="機械式化学凝縮器 xycraft_machines:mekanical_condenser 作業台（不定形） 機械式流体蒸発器">
+    <article id="recipe-mekanical_condenser" class="recipe-card" data-type="作業台（不定形）" data-search="機械式化学凝縮器 xycraft_machines:mekanical_condenser 作業台（不定形） 機械式流体蒸発器">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_machines:mekanical_condenser">機械式化学凝縮器</span>
         <span class="badge">作業台（不定形）</span>
@@ -325,7 +325,7 @@
           <span class="item-pill out" title="xycraft_machines:mekanical_condenser"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/mekanical_condenser.png" alt="" loading="lazy"><span>機械式化学凝縮器</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="機械式流体蒸発器 xycraft_machines:mekanical_evaporator 作業台（不定形） 機械式化学凝縮器">
+    <article id="recipe-mekanical_evaporator" class="recipe-card" data-type="作業台（不定形）" data-search="機械式流体蒸発器 xycraft_machines:mekanical_evaporator 作業台（不定形） 機械式化学凝縮器">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_machines:mekanical_evaporator">機械式流体蒸発器</span>
         <span class="badge">作業台（不定形）</span>
@@ -337,7 +337,7 @@
           <span class="item-pill out" title="xycraft_machines:mekanical_evaporator"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/mekanical_evaporator.png" alt="" loading="lazy"><span>機械式流体蒸発器</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="完成型ガントレット xycraft_machines:gauntlet_perfected 鍛冶台（強化） 改良型ガントレット ネザライトインゴット netherite upgrade smithing template">
+    <article id="recipe-gauntlet_perfected" class="recipe-card" data-type="鍛冶台（強化）" data-search="完成型ガントレット xycraft_machines:gauntlet_perfected 鍛冶台（強化） 改良型ガントレット ネザライトインゴット netherite upgrade smithing template">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_machines:gauntlet_perfected">完成型ガントレット</span>
         <span class="badge">鍛冶台（強化）</span>
@@ -349,7 +349,7 @@
           <span class="item-pill out" title="xycraft_machines:gauntlet_perfected"><span>完成型ガントレット</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="crushing" data-search="アルミニウムの粉塵 xycraft_machines:aluminum_dust crushing #ingots/aluminum">
+    <article id="recipe-aluminum_dust" class="recipe-card" data-type="crushing" data-search="アルミニウムの粉塵 xycraft_machines:aluminum_dust crushing #ingots/aluminum">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_machines:aluminum_dust">アルミニウムの粉塵</span>
         <span class="badge">crushing</span>
@@ -361,7 +361,7 @@
           <span class="item-pill out" title="xycraft_machines:aluminum_dust"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/aluminum_dust.png" alt="" loading="lazy"><span>アルミニウムの粉塵</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="crushing" data-search="汚れたアルミニウムの粉塵 xycraft_machines:aluminum_dirty_dust crushing #clumps/aluminum">
+    <article id="recipe-aluminum_dirty_dust" class="recipe-card" data-type="crushing" data-search="汚れたアルミニウムの粉塵 xycraft_machines:aluminum_dirty_dust crushing #clumps/aluminum">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_machines:aluminum_dirty_dust">汚れたアルミニウムの粉塵</span>
         <span class="badge">crushing</span>
@@ -373,7 +373,7 @@
           <span class="item-pill out" title="xycraft_machines:aluminum_dirty_dust"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/aluminum_dirty_dust.png" alt="" loading="lazy"><span>汚れたアルミニウムの粉塵</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="enriching" data-search="アルミニウムの粉塵 xycraft_machines:aluminum_dust enriching #dirty dusts/aluminum">
+    <article id="recipe-aluminum_dust-2" class="recipe-card" data-type="enriching" data-search="アルミニウムの粉塵 xycraft_machines:aluminum_dust enriching #dirty dusts/aluminum">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_machines:aluminum_dust">アルミニウムの粉塵</span>
         <span class="badge">enriching</span>
@@ -385,7 +385,7 @@
           <span class="item-pill out" title="xycraft_machines:aluminum_dust"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/aluminum_dust.png" alt="" loading="lazy"><span>アルミニウムの粉塵</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="enriching" data-search="アルミニウムの粉塵 xycraft_machines:aluminum_dust enriching #ores/aluminum">
+    <article id="recipe-aluminum_dust-3" class="recipe-card" data-type="enriching" data-search="アルミニウムの粉塵 xycraft_machines:aluminum_dust enriching #ores/aluminum">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_machines:aluminum_dust">アルミニウムの粉塵 ×2</span>
         <span class="badge">enriching</span>
@@ -397,7 +397,7 @@
           <span class="item-pill out" title="xycraft_machines:aluminum_dust"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/aluminum_dust.png" alt="" loading="lazy"><span>アルミニウムの粉塵 ×2</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="enriching" data-search="アルミニウムの粉塵 xycraft_machines:aluminum_dust enriching #storage blocks/raw aluminum">
+    <article id="recipe-aluminum_dust-4" class="recipe-card" data-type="enriching" data-search="アルミニウムの粉塵 xycraft_machines:aluminum_dust enriching #storage blocks/raw aluminum">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_machines:aluminum_dust">アルミニウムの粉塵 ×12</span>
         <span class="badge">enriching</span>
@@ -409,7 +409,7 @@
           <span class="item-pill out" title="xycraft_machines:aluminum_dust"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/aluminum_dust.png" alt="" loading="lazy"><span>アルミニウムの粉塵 ×12</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="enriching" data-search="アルミニウムの粉塵 xycraft_machines:aluminum_dust enriching #raw materials/aluminum">
+    <article id="recipe-aluminum_dust-5" class="recipe-card" data-type="enriching" data-search="アルミニウムの粉塵 xycraft_machines:aluminum_dust enriching #raw materials/aluminum">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_machines:aluminum_dust">アルミニウムの粉塵 ×4</span>
         <span class="badge">enriching</span>
@@ -421,7 +421,7 @@
           <span class="item-pill out" title="xycraft_machines:aluminum_dust"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/aluminum_dust.png" alt="" loading="lazy"><span>アルミニウムの粉塵 ×4</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="溶鉱炉" data-search="アルミニウムインゴット xycraft_world:aluminum_ingot 溶鉱炉 #dusts/aluminum">
+    <article id="recipe-aluminum_ingot" class="recipe-card" data-type="溶鉱炉" data-search="アルミニウムインゴット xycraft_world:aluminum_ingot 溶鉱炉 #dusts/aluminum">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_world:aluminum_ingot">アルミニウムインゴット</span>
         <span class="badge">溶鉱炉</span>
@@ -433,7 +433,7 @@
           <span class="item-pill out" title="xycraft_world:aluminum_ingot"><img class="mc-icon-sm" src="../assets/icons/xycraft_world/aluminum_ingot.png" alt="" loading="lazy"><span>アルミニウムインゴット</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="かまど精錬" data-search="アルミニウムインゴット xycraft_world:aluminum_ingot かまど精錬 #dusts/aluminum">
+    <article id="recipe-aluminum_ingot-2" class="recipe-card" data-type="かまど精錬" data-search="アルミニウムインゴット xycraft_world:aluminum_ingot かまど精錬 #dusts/aluminum">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_world:aluminum_ingot">アルミニウムインゴット</span>
         <span class="badge">かまど精錬</span>
@@ -445,7 +445,7 @@
           <span class="item-pill out" title="xycraft_world:aluminum_ingot"><img class="mc-icon-sm" src="../assets/icons/xycraft_world/aluminum_ingot.png" alt="" loading="lazy"><span>アルミニウムインゴット</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="ark melter" data-search="lava minecraft:lava ark melter 丸石">
+    <article id="recipe-lava" class="recipe-card" data-type="ark melter" data-search="lava minecraft:lava ark melter 丸石">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:lava">Lava ×100</span>
         <span class="badge">ark melter</span>
@@ -457,7 +457,7 @@
           <span class="item-pill out" title="minecraft:lava"><img class="mc-icon-sm" src="../assets/icons/minecraft/lava.png" alt="" loading="lazy"><span>Lava ×100</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="ark melter" data-search="丸石 minecraft:cobblestone ark melter magma block">
+    <article id="recipe-cobblestone" class="recipe-card" data-type="ark melter" data-search="丸石 minecraft:cobblestone ark melter magma block">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:cobblestone">丸石</span>
         <span class="badge">ark melter</span>
@@ -469,7 +469,7 @@
           <span class="item-pill out" title="minecraft:cobblestone"><img class="mc-icon-sm" src="../assets/icons/minecraft/cobblestone.png" alt="" loading="lazy"><span>丸石</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="ark melter" data-search="magma block minecraft:magma_block ark melter 丸石">
+    <article id="recipe-magma_block" class="recipe-card" data-type="ark melter" data-search="magma block minecraft:magma_block ark melter 丸石">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:magma_block">Magma Block</span>
         <span class="badge">ark melter</span>
@@ -481,7 +481,7 @@
           <span class="item-pill out" title="minecraft:magma_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/magma_block.png" alt="" loading="lazy"><span>Magma Block</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="ark melter" data-search="steam xycraft_machines:steam ark melter #water">
+    <article id="recipe-steam" class="recipe-card" data-type="ark melter" data-search="steam xycraft_machines:steam ark melter #water">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_machines:steam">Steam ×100</span>
         <span class="badge">ark melter</span>
@@ -493,7 +493,7 @@
           <span class="item-pill out" title="xycraft_machines:steam"><span>Steam ×100</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="cry chamber" data-search="magma block minecraft:magma_block cry chamber #lava">
+    <article id="recipe-magma_block-2" class="recipe-card" data-type="cry chamber" data-search="magma block minecraft:magma_block cry chamber #lava">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:magma_block">Magma Block</span>
         <span class="badge">cry chamber</span>
@@ -505,7 +505,7 @@
           <span class="item-pill out" title="minecraft:magma_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/magma_block.png" alt="" loading="lazy"><span>Magma Block</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="squasher" data-search="アルミ板 xycraft_machines:aluminum_sheet squasher #ingots/aluminum">
+    <article id="recipe-aluminum_sheet" class="recipe-card" data-type="squasher" data-search="アルミ板 xycraft_machines:aluminum_sheet squasher #ingots/aluminum">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_machines:aluminum_sheet">アルミ板</span>
         <span class="badge">squasher</span>

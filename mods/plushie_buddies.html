@@ -49,7 +49,7 @@
         </div>
         <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="workbench">workbench (20)</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (5)</button></div>
         <div id="recipe-grid" class="recipe-grid">
-    <article class="recipe-card" data-type="作業台（定形）" data-search="生地 plushie_buddies:fabric 作業台（定形） 糸 糸 糸 糸 糸 糸 糸 糸 糸">
+    <article id="recipe-fabric" class="recipe-card" data-type="作業台（定形）" data-search="生地 plushie_buddies:fabric 作業台（定形） 糸 糸 糸 糸 糸 糸 糸 糸 糸">
       <div class="recipe-head">
         <span class="recipe-result-name" title="plushie_buddies:fabric">生地</span>
         <span class="badge">作業台（定形）</span>
@@ -63,7 +63,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="スレッド plushie_buddies:thread 作業台（定形） 糸 糸 糸">
+    <article id="recipe-thread" class="recipe-card" data-type="作業台（定形）" data-search="スレッド plushie_buddies:thread 作業台（定形） 糸 糸 糸">
       <div class="recipe-head">
         <span class="recipe-result-name" title="plushie_buddies:thread">スレッド</span>
         <span class="badge">作業台（定形）</span>
@@ -77,7 +77,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="詰め物 plushie_buddies:stuffing 作業台（定形） 糸 糸 糸 糸 白色の羊毛 糸 糸 糸 糸">
+    <article id="recipe-stuffing" class="recipe-card" data-type="作業台（定形）" data-search="詰め物 plushie_buddies:stuffing 作業台（定形） 糸 糸 糸 糸 白色の羊毛 糸 糸 糸 糸">
       <div class="recipe-head">
         <span class="recipe-result-name" title="plushie_buddies:stuffing">詰め物</span>
         <span class="badge">作業台（定形）</span>
@@ -91,7 +91,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="ミシン plushie_buddies:workbench 作業台（定形） 縫い針 鉄ブロック white carpet white carpet white carpet オークの板材 オークの板材 オークの板材">
+    <article id="recipe-workbench" class="recipe-card" data-type="作業台（定形）" data-search="ミシン plushie_buddies:workbench 作業台（定形） 縫い針 鉄ブロック white carpet white carpet white carpet オークの板材 オークの板材 オークの板材">
       <div class="recipe-head">
         <span class="recipe-result-name" title="plushie_buddies:workbench">ミシン</span>
         <span class="badge">作業台（定形）</span>
@@ -105,7 +105,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="縫い針 plushie_buddies:sewing_needle 作業台（定形） 鉄塊 鉄塊 鉄塊">
+    <article id="recipe-sewing_needle" class="recipe-card" data-type="作業台（定形）" data-search="縫い針 plushie_buddies:sewing_needle 作業台（定形） 鉄塊 鉄塊 鉄塊">
       <div class="recipe-head">
         <span class="recipe-result-name" title="plushie_buddies:sewing_needle">縫い針</span>
         <span class="badge">作業台（定形）</span>
@@ -119,7 +119,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="workbench" data-search="コウモリのぬいぐるみ plushie_buddies:plushie_bat workbench スレッド 詰め物 縫い針 生地">
+    <article id="recipe-plushie_bat" class="recipe-card" data-type="workbench" data-search="コウモリのぬいぐるみ plushie_buddies:plushie_bat workbench スレッド 詰め物 縫い針 生地">
       <div class="recipe-head">
         <span class="recipe-result-name" title="plushie_buddies:plushie_bat">コウモリのぬいぐるみ</span>
         <span class="badge">workbench</span>
@@ -131,7 +131,7 @@
           <span class="item-pill out" title="plushie_buddies:plushie_bat"><img class="mc-icon-sm" src="../assets/icons/plushie_buddies/plushie_bat.png" alt="" loading="lazy"><span>コウモリのぬいぐるみ</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="workbench" data-search="ハチのぬいぐるみ plushie_buddies:plushie_bee workbench スレッド 詰め物 縫い針 生地">
+    <article id="recipe-plushie_bee" class="recipe-card" data-type="workbench" data-search="ハチのぬいぐるみ plushie_buddies:plushie_bee workbench スレッド 詰め物 縫い針 生地">
       <div class="recipe-head">
         <span class="recipe-result-name" title="plushie_buddies:plushie_bee">ハチのぬいぐるみ</span>
         <span class="badge">workbench</span>
@@ -143,7 +143,7 @@
           <span class="item-pill out" title="plushie_buddies:plushie_bee"><img class="mc-icon-sm" src="../assets/icons/plushie_buddies/plushie_bee.png" alt="" loading="lazy"><span>ハチのぬいぐるみ</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="workbench" data-search="猫のぬいぐるみ plushie_buddies:plushie_cat workbench スレッド 詰め物 縫い針 生地">
+    <article id="recipe-plushie_cat" class="recipe-card" data-type="workbench" data-search="猫のぬいぐるみ plushie_buddies:plushie_cat workbench スレッド 詰め物 縫い針 生地">
       <div class="recipe-head">
         <span class="recipe-result-name" title="plushie_buddies:plushie_cat">猫のぬいぐるみ</span>
         <span class="badge">workbench</span>
@@ -155,7 +155,7 @@
           <span class="item-pill out" title="plushie_buddies:plushie_cat"><img class="mc-icon-sm" src="../assets/icons/plushie_buddies/plushie_cat.png" alt="" loading="lazy"><span>猫のぬいぐるみ</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="workbench" data-search="牛のぬいぐるみ plushie_buddies:plushie_cow workbench スレッド 詰め物 縫い針 生地">
+    <article id="recipe-plushie_cow" class="recipe-card" data-type="workbench" data-search="牛のぬいぐるみ plushie_buddies:plushie_cow workbench スレッド 詰め物 縫い針 生地">
       <div class="recipe-head">
         <span class="recipe-result-name" title="plushie_buddies:plushie_cow">牛のぬいぐるみ</span>
         <span class="badge">workbench</span>
@@ -167,7 +167,7 @@
           <span class="item-pill out" title="plushie_buddies:plushie_cow"><img class="mc-icon-sm" src="../assets/icons/plushie_buddies/plushie_cow.png" alt="" loading="lazy"><span>牛のぬいぐるみ</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="workbench" data-search="キツネのぬいぐるみ plushie_buddies:plushie_fox workbench スレッド 詰め物 縫い針 生地">
+    <article id="recipe-plushie_fox" class="recipe-card" data-type="workbench" data-search="キツネのぬいぐるみ plushie_buddies:plushie_fox workbench スレッド 詰め物 縫い針 生地">
       <div class="recipe-head">
         <span class="recipe-result-name" title="plushie_buddies:plushie_fox">キツネのぬいぐるみ</span>
         <span class="badge">workbench</span>
@@ -179,7 +179,7 @@
           <span class="item-pill out" title="plushie_buddies:plushie_fox"><img class="mc-icon-sm" src="../assets/icons/plushie_buddies/plushie_fox.png" alt="" loading="lazy"><span>キツネのぬいぐるみ</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="workbench" data-search="ブタのぬいぐるみ plushie_buddies:plushie_pig workbench スレッド 詰め物 縫い針 生地">
+    <article id="recipe-plushie_pig" class="recipe-card" data-type="workbench" data-search="ブタのぬいぐるみ plushie_buddies:plushie_pig workbench スレッド 詰め物 縫い針 生地">
       <div class="recipe-head">
         <span class="recipe-result-name" title="plushie_buddies:plushie_pig">ブタのぬいぐるみ</span>
         <span class="badge">workbench</span>
@@ -191,7 +191,7 @@
           <span class="item-pill out" title="plushie_buddies:plushie_pig"><img class="mc-icon-sm" src="../assets/icons/plushie_buddies/plushie_pig.png" alt="" loading="lazy"><span>ブタのぬいぐるみ</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="workbench" data-search="ヴェックスのぬいぐるみ plushie_buddies:plushie_vex workbench スレッド 詰め物 縫い針 生地">
+    <article id="recipe-plushie_vex" class="recipe-card" data-type="workbench" data-search="ヴェックスのぬいぐるみ plushie_buddies:plushie_vex workbench スレッド 詰め物 縫い針 生地">
       <div class="recipe-head">
         <span class="recipe-result-name" title="plushie_buddies:plushie_vex">ヴェックスのぬいぐるみ</span>
         <span class="badge">workbench</span>
@@ -203,7 +203,7 @@
           <span class="item-pill out" title="plushie_buddies:plushie_vex"><img class="mc-icon-sm" src="../assets/icons/plushie_buddies/plushie_vex.png" alt="" loading="lazy"><span>ヴェックスのぬいぐるみ</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="workbench" data-search="カエルのぬいぐるみ plushie_buddies:plushie_frog workbench スレッド 詰め物 縫い針 生地">
+    <article id="recipe-plushie_frog" class="recipe-card" data-type="workbench" data-search="カエルのぬいぐるみ plushie_buddies:plushie_frog workbench スレッド 詰め物 縫い針 生地">
       <div class="recipe-head">
         <span class="recipe-result-name" title="plushie_buddies:plushie_frog">カエルのぬいぐるみ</span>
         <span class="badge">workbench</span>
@@ -215,7 +215,7 @@
           <span class="item-pill out" title="plushie_buddies:plushie_frog"><img class="mc-icon-sm" src="../assets/icons/plushie_buddies/plushie_frog.png" alt="" loading="lazy"><span>カエルのぬいぐるみ</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="workbench" data-search="ヤギのぬいぐるみ plushie_buddies:plushie_goat workbench スレッド 詰め物 縫い針 生地">
+    <article id="recipe-plushie_goat" class="recipe-card" data-type="workbench" data-search="ヤギのぬいぐるみ plushie_buddies:plushie_goat workbench スレッド 詰め物 縫い針 生地">
       <div class="recipe-head">
         <span class="recipe-result-name" title="plushie_buddies:plushie_goat">ヤギのぬいぐるみ</span>
         <span class="badge">workbench</span>
@@ -227,7 +227,7 @@
           <span class="item-pill out" title="plushie_buddies:plushie_goat"><img class="mc-icon-sm" src="../assets/icons/plushie_buddies/plushie_goat.png" alt="" loading="lazy"><span>ヤギのぬいぐるみ</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="workbench" data-search="ハスクのぬいぐるみ plushie_buddies:plushie_husk workbench スレッド 詰め物 縫い針 生地">
+    <article id="recipe-plushie_husk" class="recipe-card" data-type="workbench" data-search="ハスクのぬいぐるみ plushie_buddies:plushie_husk workbench スレッド 詰め物 縫い針 生地">
       <div class="recipe-head">
         <span class="recipe-result-name" title="plushie_buddies:plushie_husk">ハスクのぬいぐるみ</span>
         <span class="badge">workbench</span>
@@ -239,7 +239,7 @@
           <span class="item-pill out" title="plushie_buddies:plushie_husk"><img class="mc-icon-sm" src="../assets/icons/plushie_buddies/plushie_husk.png" alt="" loading="lazy"><span>ハスクのぬいぐるみ</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="workbench" data-search="ラバのぬいぐるみ plushie_buddies:plushie_mule workbench スレッド 詰め物 縫い針 生地">
+    <article id="recipe-plushie_mule" class="recipe-card" data-type="workbench" data-search="ラバのぬいぐるみ plushie_buddies:plushie_mule workbench スレッド 詰め物 縫い針 生地">
       <div class="recipe-head">
         <span class="recipe-result-name" title="plushie_buddies:plushie_mule">ラバのぬいぐるみ</span>
         <span class="badge">workbench</span>
@@ -251,7 +251,7 @@
           <span class="item-pill out" title="plushie_buddies:plushie_mule"><img class="mc-icon-sm" src="../assets/icons/plushie_buddies/plushie_mule.png" alt="" loading="lazy"><span>ラバのぬいぐるみ</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="workbench" data-search="オオカミのぬいぐるみ plushie_buddies:plushie_wolf workbench スレッド 詰め物 縫い針 生地">
+    <article id="recipe-plushie_wolf" class="recipe-card" data-type="workbench" data-search="オオカミのぬいぐるみ plushie_buddies:plushie_wolf workbench スレッド 詰め物 縫い針 生地">
       <div class="recipe-head">
         <span class="recipe-result-name" title="plushie_buddies:plushie_wolf">オオカミのぬいぐるみ</span>
         <span class="badge">workbench</span>
@@ -263,7 +263,7 @@
           <span class="item-pill out" title="plushie_buddies:plushie_wolf"><img class="mc-icon-sm" src="../assets/icons/plushie_buddies/plushie_wolf.png" alt="" loading="lazy"><span>オオカミのぬいぐるみ</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="workbench" data-search="ヨーダのぬいぐるみ plushie_buddies:plushie_yoga workbench スレッド 詰め物 縫い針 生地">
+    <article id="recipe-plushie_yoga" class="recipe-card" data-type="workbench" data-search="ヨーダのぬいぐるみ plushie_buddies:plushie_yoga workbench スレッド 詰め物 縫い針 生地">
       <div class="recipe-head">
         <span class="recipe-result-name" title="plushie_buddies:plushie_yoga">ヨーダのぬいぐるみ</span>
         <span class="badge">workbench</span>
@@ -275,7 +275,7 @@
           <span class="item-pill out" title="plushie_buddies:plushie_yoga"><img class="mc-icon-sm" src="../assets/icons/plushie_buddies/plushie_yoga.png" alt="" loading="lazy"><span>ヨーダのぬいぐるみ</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="workbench" data-search="アレイのぬいぐるみ plushie_buddies:plushie_allay workbench スレッド 詰め物 縫い針 生地">
+    <article id="recipe-plushie_allay" class="recipe-card" data-type="workbench" data-search="アレイのぬいぐるみ plushie_buddies:plushie_allay workbench スレッド 詰め物 縫い針 生地">
       <div class="recipe-head">
         <span class="recipe-result-name" title="plushie_buddies:plushie_allay">アレイのぬいぐるみ</span>
         <span class="badge">workbench</span>
@@ -287,7 +287,7 @@
           <span class="item-pill out" title="plushie_buddies:plushie_allay"><img class="mc-icon-sm" src="../assets/icons/plushie_buddies/plushie_allay.png" alt="" loading="lazy"><span>アレイのぬいぐるみ</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="workbench" data-search="ブレイズのぬいぐるみ plushie_buddies:plushie_blaze workbench スレッド 詰め物 縫い針 生地">
+    <article id="recipe-plushie_blaze" class="recipe-card" data-type="workbench" data-search="ブレイズのぬいぐるみ plushie_buddies:plushie_blaze workbench スレッド 詰め物 縫い針 生地">
       <div class="recipe-head">
         <span class="recipe-result-name" title="plushie_buddies:plushie_blaze">ブレイズのぬいぐるみ</span>
         <span class="badge">workbench</span>
@@ -299,7 +299,7 @@
           <span class="item-pill out" title="plushie_buddies:plushie_blaze"><img class="mc-icon-sm" src="../assets/icons/plushie_buddies/plushie_blaze.png" alt="" loading="lazy"><span>ブレイズのぬいぐるみ</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="workbench" data-search="ラクダのぬいぐるみ plushie_buddies:plushie_camel workbench スレッド 詰め物 縫い針 生地">
+    <article id="recipe-plushie_camel" class="recipe-card" data-type="workbench" data-search="ラクダのぬいぐるみ plushie_buddies:plushie_camel workbench スレッド 詰め物 縫い針 生地">
       <div class="recipe-head">
         <span class="recipe-result-name" title="plushie_buddies:plushie_camel">ラクダのぬいぐるみ</span>
         <span class="badge">workbench</span>
@@ -311,7 +311,7 @@
           <span class="item-pill out" title="plushie_buddies:plushie_camel"><img class="mc-icon-sm" src="../assets/icons/plushie_buddies/plushie_camel.png" alt="" loading="lazy"><span>ラクダのぬいぐるみ</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="workbench" data-search="ガストのぬいぐるみ plushie_buddies:plushie_ghast workbench スレッド 詰め物 縫い針 生地">
+    <article id="recipe-plushie_ghast" class="recipe-card" data-type="workbench" data-search="ガストのぬいぐるみ plushie_buddies:plushie_ghast workbench スレッド 詰め物 縫い針 生地">
       <div class="recipe-head">
         <span class="recipe-result-name" title="plushie_buddies:plushie_ghast">ガストのぬいぐるみ</span>
         <span class="badge">workbench</span>
@@ -323,7 +323,7 @@
           <span class="item-pill out" title="plushie_buddies:plushie_ghast"><img class="mc-icon-sm" src="../assets/icons/plushie_buddies/plushie_ghast.png" alt="" loading="lazy"><span>ガストのぬいぐるみ</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="workbench" data-search="馬のぬいぐるみ plushie_buddies:plushie_horse workbench スレッド 詰め物 縫い針 生地">
+    <article id="recipe-plushie_horse" class="recipe-card" data-type="workbench" data-search="馬のぬいぐるみ plushie_buddies:plushie_horse workbench スレッド 詰め物 縫い針 生地">
       <div class="recipe-head">
         <span class="recipe-result-name" title="plushie_buddies:plushie_horse">馬のぬいぐるみ</span>
         <span class="badge">workbench</span>
@@ -335,7 +335,7 @@
           <span class="item-pill out" title="plushie_buddies:plushie_horse"><img class="mc-icon-sm" src="../assets/icons/plushie_buddies/plushie_horse.png" alt="" loading="lazy"><span>馬のぬいぐるみ</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="workbench" data-search="ラマのぬいぐるみ plushie_buddies:plushie_llama workbench スレッド 詰め物 縫い針 生地">
+    <article id="recipe-plushie_llama" class="recipe-card" data-type="workbench" data-search="ラマのぬいぐるみ plushie_buddies:plushie_llama workbench スレッド 詰め物 縫い針 生地">
       <div class="recipe-head">
         <span class="recipe-result-name" title="plushie_buddies:plushie_llama">ラマのぬいぐるみ</span>
         <span class="badge">workbench</span>
@@ -347,7 +347,7 @@
           <span class="item-pill out" title="plushie_buddies:plushie_llama"><img class="mc-icon-sm" src="../assets/icons/plushie_buddies/plushie_llama.png" alt="" loading="lazy"><span>ラマのぬいぐるみ</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="workbench" data-search="パンダのぬいぐるみ plushie_buddies:plushie_panda workbench スレッド 詰め物 縫い針 生地">
+    <article id="recipe-plushie_panda" class="recipe-card" data-type="workbench" data-search="パンダのぬいぐるみ plushie_buddies:plushie_panda workbench スレッド 詰め物 縫い針 生地">
       <div class="recipe-head">
         <span class="recipe-result-name" title="plushie_buddies:plushie_panda">パンダのぬいぐるみ</span>
         <span class="badge">workbench</span>

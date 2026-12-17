@@ -49,7 +49,7 @@
         </div>
         <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (12)</button><button class="chip type-chip" data-type="石切台">石切台 (12)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (10)</button><button class="chip type-chip" data-type="かまど精錬">かまど精錬 (2)</button></div>
         <div id="recipe-grid" class="recipe-grid">
-    <article class="recipe-card" data-type="作業台（定形）" data-search="cake minecraft:cake 作業台（定形） ミルク入りバケツ ミルク入りバケツ ミルク入りバケツ 砂糖 #eggs 砂糖 小麦 小麦 小麦">
+    <article id="recipe-cake" class="recipe-card" data-type="作業台（定形）" data-search="cake minecraft:cake 作業台（定形） ミルク入りバケツ ミルク入りバケツ ミルク入りバケツ 砂糖 #eggs 砂糖 小麦 小麦 小麦">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:cake">Cake</span>
         <span class="badge">作業台（定形）</span>
@@ -63,7 +63,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="リード minecraft:lead 作業台（定形） 糸 糸 糸 糸 糸">
+    <article id="recipe-lead" class="recipe-card" data-type="作業台（定形）" data-search="リード minecraft:lead 作業台（定形） 糸 糸 糸 糸 糸">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:lead">リード ×2</span>
         <span class="badge">作業台（定形）</span>
@@ -77,7 +77,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="bundle minecraft:bundle 作業台（定形） 糸 革">
+    <article id="recipe-bundle" class="recipe-card" data-type="作業台（定形）" data-search="bundle minecraft:bundle 作業台（定形） 糸 革">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:bundle">Bundle</span>
         <span class="badge">作業台（定形）</span>
@@ -91,7 +91,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="鞍 minecraft:saddle 作業台（定形） 革 革 鉄インゴット 革">
+    <article id="recipe-saddle" class="recipe-card" data-type="作業台（定形）" data-search="鞍 minecraft:saddle 作業台（定形） 革 革 鉄インゴット 革">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:saddle">鞍</span>
         <span class="badge">作業台（定形）</span>
@@ -105,7 +105,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="硫黄 minecraft:sulfur 作業台（定形） 硫黄のスパイク 硫黄のスパイク 硫黄のスパイク 硫黄のスパイク">
+    <article id="recipe-sulfur" class="recipe-card" data-type="作業台（定形）" data-search="硫黄 minecraft:sulfur 作業台（定形） 硫黄のスパイク 硫黄のスパイク 硫黄のスパイク 硫黄のスパイク">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:sulfur">硫黄 ×4</span>
         <span class="badge">作業台（定形）</span>
@@ -119,7 +119,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="lodestone minecraft:lodestone 作業台（定形） chiseled stone bricks chiseled stone bricks chiseled stone bricks chiseled stone bricks 鉄インゴット chiseled stone bricks chiseled stone bricks chiseled stone bricks chiseled stone bricks">
+    <article id="recipe-lodestone" class="recipe-card" data-type="作業台（定形）" data-search="lodestone minecraft:lodestone 作業台（定形） chiseled stone bricks chiseled stone bricks chiseled stone bricks chiseled stone bricks 鉄インゴット chiseled stone bricks chiseled stone bricks chiseled stone bricks chiseled stone bricks">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:lodestone">Lodestone</span>
         <span class="badge">作業台（定形）</span>
@@ -133,7 +133,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="乾燥したガスト minecraft:dried_ghast 作業台（定形） ガストの涙 ガストの涙 ガストの涙 ガストの涙 soul sand ガストの涙 ガストの涙 ガストの涙 ガストの涙">
+    <article id="recipe-dried_ghast" class="recipe-card" data-type="作業台（定形）" data-search="乾燥したガスト minecraft:dried_ghast 作業台（定形） ガストの涙 ガストの涙 ガストの涙 ガストの涙 soul sand ガストの涙 ガストの涙 ガストの涙 ガストの涙">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:dried_ghast">乾燥したガスト</span>
         <span class="badge">作業台（定形）</span>
@@ -147,7 +147,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="赤色のハーネス minecraft:red_harness 作業台（定形） 革 革 革 ガラス red wool ガラス">
+    <article id="recipe-red_harness" class="recipe-card" data-type="作業台（定形）" data-search="赤色のハーネス minecraft:red_harness 作業台（定形） 革 革 革 ガラス red wool ガラス">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:red_harness">赤色のハーネス</span>
         <span class="badge">作業台（定形）</span>
@@ -161,7 +161,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="樹脂ブロック minecraft:resin_block 作業台（定形） 樹脂の塊 樹脂の塊 樹脂の塊 樹脂の塊 樹脂の塊 樹脂の塊 樹脂の塊 樹脂の塊 樹脂の塊">
+    <article id="recipe-resin_block" class="recipe-card" data-type="作業台（定形）" data-search="樹脂ブロック minecraft:resin_block 作業台（定形） 樹脂の塊 樹脂の塊 樹脂の塊 樹脂の塊 樹脂の塊 樹脂の塊 樹脂の塊 樹脂の塊 樹脂の塊">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:resin_block">樹脂ブロック</span>
         <span class="badge">作業台（定形）</span>
@@ -175,7 +175,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="青色のハーネス minecraft:blue_harness 作業台（定形） 革 革 革 ガラス blue wool ガラス">
+    <article id="recipe-blue_harness" class="recipe-card" data-type="作業台（定形）" data-search="青色のハーネス minecraft:blue_harness 作業台（定形） 革 革 革 ガラス blue wool ガラス">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:blue_harness">青色のハーネス</span>
         <span class="badge">作業台（定形）</span>
@@ -189,7 +189,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="青緑色のハーネス minecraft:cyan_harness 作業台（定形） 革 革 革 ガラス cyan wool ガラス">
+    <article id="recipe-cyan_harness" class="recipe-card" data-type="作業台（定形）" data-search="青緑色のハーネス minecraft:cyan_harness 作業台（定形） 革 革 革 ガラス cyan wool ガラス">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:cyan_harness">青緑色のハーネス</span>
         <span class="badge">作業台（定形）</span>
@@ -203,7 +203,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（定形）" data-search="灰色のハーネス minecraft:gray_harness 作業台（定形） 革 革 革 ガラス gray wool ガラス">
+    <article id="recipe-gray_harness" class="recipe-card" data-type="作業台（定形）" data-search="灰色のハーネス minecraft:gray_harness 作業台（定形） 革 革 革 ガラス gray wool ガラス">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:gray_harness">灰色のハーネス</span>
         <span class="badge">作業台（定形）</span>
@@ -217,7 +217,7 @@
           </div>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="gray dye minecraft:gray_dye 作業台（不定形） 閉じたヒトミソウ">
+    <article id="recipe-gray_dye" class="recipe-card" data-type="作業台（不定形）" data-search="gray dye minecraft:gray_dye 作業台（不定形） 閉じたヒトミソウ">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:gray_dye">Gray Dye</span>
         <span class="badge">作業台（不定形）</span>
@@ -229,7 +229,7 @@
           <span class="item-pill out" title="minecraft:gray_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/gray_dye.png" alt="" loading="lazy"><span>Gray Dye</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="pink dye minecraft:pink_dye 作業台（不定形） サボテンの花">
+    <article id="recipe-pink_dye" class="recipe-card" data-type="作業台（不定形）" data-search="pink dye minecraft:pink_dye 作業台（不定形） サボテンの花">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:pink_dye">Pink Dye</span>
         <span class="badge">作業台（不定形）</span>
@@ -241,7 +241,7 @@
           <span class="item-pill out" title="minecraft:pink_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/pink_dye.png" alt="" loading="lazy"><span>Pink Dye</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="orange dye minecraft:orange_dye 作業台（不定形） 開いたヒトミソウ">
+    <article id="recipe-orange_dye" class="recipe-card" data-type="作業台（不定形）" data-search="orange dye minecraft:orange_dye 作業台（不定形） 開いたヒトミソウ">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:orange_dye">Orange Dye</span>
         <span class="badge">作業台（不定形）</span>
@@ -253,7 +253,7 @@
           <span class="item-pill out" title="minecraft:orange_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/orange_dye.png" alt="" loading="lazy"><span>Orange Dye</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="yellow dye minecraft:yellow_dye 作業台（不定形） 野花">
+    <article id="recipe-yellow_dye" class="recipe-card" data-type="作業台（不定形）" data-search="yellow dye minecraft:yellow_dye 作業台（不定形） 野花">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:yellow_dye">Yellow Dye</span>
         <span class="badge">作業台（不定形）</span>
@@ -265,7 +265,7 @@
           <span class="item-pill out" title="minecraft:yellow_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/yellow_dye.png" alt="" loading="lazy"><span>Yellow Dye</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="pumpkin pie minecraft:pumpkin_pie 作業台（不定形） カボチャ 砂糖 #eggs">
+    <article id="recipe-pumpkin_pie" class="recipe-card" data-type="作業台（不定形）" data-search="pumpkin pie minecraft:pumpkin_pie 作業台（不定形） カボチャ 砂糖 #eggs">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:pumpkin_pie">Pumpkin Pie</span>
         <span class="badge">作業台（不定形）</span>
@@ -277,7 +277,7 @@
           <span class="item-pill out" title="minecraft:pumpkin_pie"><img class="mc-icon-sm" src="../assets/icons/minecraft/pumpkin_pie.png" alt="" loading="lazy"><span>Pumpkin Pie</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="樹脂の塊 minecraft:resin_clump 作業台（不定形） 樹脂ブロック">
+    <article id="recipe-resin_clump" class="recipe-card" data-type="作業台（不定形）" data-search="樹脂の塊 minecraft:resin_clump 作業台（不定形） 樹脂ブロック">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:resin_clump">樹脂の塊 ×9</span>
         <span class="badge">作業台（不定形）</span>
@@ -289,7 +289,7 @@
           <span class="item-pill out" title="minecraft:resin_clump"><img class="mc-icon-sm" src="../assets/icons/minecraft/resin_clump.png" alt="" loading="lazy"><span>樹脂の塊 ×9</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="強力硫黄 minecraft:potent_sulfur 作業台（不定形） 硫黄 ×9">
+    <article id="recipe-potent_sulfur" class="recipe-card" data-type="作業台（不定形）" data-search="強力硫黄 minecraft:potent_sulfur 作業台（不定形） 硫黄 ×9">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:potent_sulfur">強力硫黄</span>
         <span class="badge">作業台（不定形）</span>
@@ -301,7 +301,7 @@
           <span class="item-pill out" title="minecraft:potent_sulfur"><img class="mc-icon-sm" src="../assets/icons/minecraft/potent_sulfur.png" alt="" loading="lazy"><span>強力硫黄</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="ペールオークのボタン minecraft:pale_oak_button 作業台（不定形） ペールオークの板材">
+    <article id="recipe-pale_oak_button" class="recipe-card" data-type="作業台（不定形）" data-search="ペールオークのボタン minecraft:pale_oak_button 作業台（不定形） ペールオークの板材">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:pale_oak_button">ペールオークのボタン</span>
         <span class="badge">作業台（不定形）</span>
@@ -313,7 +313,7 @@
           <span class="item-pill out" title="minecraft:pale_oak_button"><img class="mc-icon-sm" src="../assets/icons/minecraft/pale_oak_button.png" alt="" loading="lazy"><span>ペールオークのボタン</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="ペールオークの板材 minecraft:pale_oak_planks 作業台（不定形） #pale oak logs">
+    <article id="recipe-pale_oak_planks" class="recipe-card" data-type="作業台（不定形）" data-search="ペールオークの板材 minecraft:pale_oak_planks 作業台（不定形） #pale oak logs">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:pale_oak_planks">ペールオークの板材 ×4</span>
         <span class="badge">作業台（不定形）</span>
@@ -325,7 +325,7 @@
           <span class="item-pill out" title="minecraft:pale_oak_planks"><img class="mc-icon-sm" src="../assets/icons/minecraft/pale_oak_planks.png" alt="" loading="lazy"><span>ペールオークの板材 ×4</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="作業台（不定形）" data-search="チェスト付きのペールオークのボート minecraft:pale_oak_chest_boat 作業台（不定形） チェスト ペールオークのボート">
+    <article id="recipe-pale_oak_chest_boat" class="recipe-card" data-type="作業台（不定形）" data-search="チェスト付きのペールオークのボート minecraft:pale_oak_chest_boat 作業台（不定形） チェスト ペールオークのボート">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:pale_oak_chest_boat">チェスト付きのペールオークのボート</span>
         <span class="badge">作業台（不定形）</span>
@@ -337,7 +337,7 @@
           <span class="item-pill out" title="minecraft:pale_oak_chest_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/pale_oak_chest_boat.png" alt="" loading="lazy"><span>チェスト付きのペールオークのボート</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="かまど精錬" data-search="落ち葉 minecraft:leaf_litter かまど精錬 #leaves">
+    <article id="recipe-leaf_litter" class="recipe-card" data-type="かまど精錬" data-search="落ち葉 minecraft:leaf_litter かまど精錬 #leaves">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:leaf_litter">落ち葉</span>
         <span class="badge">かまど精錬</span>
@@ -349,7 +349,7 @@
           <span class="item-pill out" title="minecraft:leaf_litter"><img class="mc-icon-sm" src="../assets/icons/minecraft/leaf_litter.png" alt="" loading="lazy"><span>落ち葉</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="かまど精錬" data-search="樹脂レンガ minecraft:resin_brick かまど精錬 樹脂の塊">
+    <article id="recipe-resin_brick" class="recipe-card" data-type="かまど精錬" data-search="樹脂レンガ minecraft:resin_brick かまど精錬 樹脂の塊">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:resin_brick">樹脂レンガ</span>
         <span class="badge">かまど精錬</span>
@@ -361,7 +361,7 @@
           <span class="item-pill out" title="minecraft:resin_brick"><img class="mc-icon-sm" src="../assets/icons/minecraft/resin_brick.png" alt="" loading="lazy"><span>樹脂レンガ</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="石切台" data-search="硫黄レンガ minecraft:sulfur_bricks 石切台 研磨硫黄">
+    <article id="recipe-sulfur_bricks" class="recipe-card" data-type="石切台" data-search="硫黄レンガ minecraft:sulfur_bricks 石切台 研磨硫黄">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:sulfur_bricks">硫黄レンガ</span>
         <span class="badge">石切台</span>
@@ -373,7 +373,7 @@
           <span class="item-pill out" title="minecraft:sulfur_bricks"><img class="mc-icon-sm" src="../assets/icons/minecraft/sulfur_bricks.png" alt="" loading="lazy"><span>硫黄レンガ</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="石切台" data-search="彫刻された硫黄 minecraft:chiseled_sulfur 石切台 硫黄">
+    <article id="recipe-chiseled_sulfur" class="recipe-card" data-type="石切台" data-search="彫刻された硫黄 minecraft:chiseled_sulfur 石切台 硫黄">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:chiseled_sulfur">彫刻された硫黄</span>
         <span class="badge">石切台</span>
@@ -385,7 +385,7 @@
           <span class="item-pill out" title="minecraft:chiseled_sulfur"><img class="mc-icon-sm" src="../assets/icons/minecraft/chiseled_sulfur.png" alt="" loading="lazy"><span>彫刻された硫黄</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="石切台" data-search="辰砂のレンガ minecraft:cinnabar_bricks 石切台 研磨された辰砂">
+    <article id="recipe-cinnabar_bricks" class="recipe-card" data-type="石切台" data-search="辰砂のレンガ minecraft:cinnabar_bricks 石切台 研磨された辰砂">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:cinnabar_bricks">辰砂のレンガ</span>
         <span class="badge">石切台</span>
@@ -397,7 +397,7 @@
           <span class="item-pill out" title="minecraft:cinnabar_bricks"><img class="mc-icon-sm" src="../assets/icons/minecraft/cinnabar_bricks.png" alt="" loading="lazy"><span>辰砂のレンガ</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="石切台" data-search="研磨硫黄 minecraft:polished_sulfur 石切台 硫黄">
+    <article id="recipe-polished_sulfur" class="recipe-card" data-type="石切台" data-search="研磨硫黄 minecraft:polished_sulfur 石切台 硫黄">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:polished_sulfur">研磨硫黄</span>
         <span class="badge">石切台</span>
@@ -409,7 +409,7 @@
           <span class="item-pill out" title="minecraft:polished_sulfur"><img class="mc-icon-sm" src="../assets/icons/minecraft/polished_sulfur.png" alt="" loading="lazy"><span>研磨硫黄</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="石切台" data-search="彫刻された辰砂 minecraft:chiseled_cinnabar 石切台 辰砂">
+    <article id="recipe-chiseled_cinnabar" class="recipe-card" data-type="石切台" data-search="彫刻された辰砂 minecraft:chiseled_cinnabar 石切台 辰砂">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:chiseled_cinnabar">彫刻された辰砂</span>
         <span class="badge">石切台</span>
@@ -421,7 +421,7 @@
           <span class="item-pill out" title="minecraft:chiseled_cinnabar"><img class="mc-icon-sm" src="../assets/icons/minecraft/chiseled_cinnabar.png" alt="" loading="lazy"><span>彫刻された辰砂</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="石切台" data-search="研磨された辰砂 minecraft:polished_cinnabar 石切台 辰砂">
+    <article id="recipe-polished_cinnabar" class="recipe-card" data-type="石切台" data-search="研磨された辰砂 minecraft:polished_cinnabar 石切台 辰砂">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:polished_cinnabar">研磨された辰砂</span>
         <span class="badge">石切台</span>
@@ -433,7 +433,7 @@
           <span class="item-pill out" title="minecraft:polished_cinnabar"><img class="mc-icon-sm" src="../assets/icons/minecraft/polished_cinnabar.png" alt="" loading="lazy"><span>研磨された辰砂</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="石切台" data-search="模様入りの樹脂レンガ minecraft:chiseled_resin_bricks 石切台 樹脂レンガ">
+    <article id="recipe-chiseled_resin_bricks" class="recipe-card" data-type="石切台" data-search="模様入りの樹脂レンガ minecraft:chiseled_resin_bricks 石切台 樹脂レンガ">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:chiseled_resin_bricks">模様入りの樹脂レンガ</span>
         <span class="badge">石切台</span>
@@ -445,7 +445,7 @@
           <span class="item-pill out" title="minecraft:chiseled_resin_bricks"><img class="mc-icon-sm" src="../assets/icons/minecraft/chiseled_resin_bricks.png" alt="" loading="lazy"><span>模様入りの樹脂レンガ</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="石切台" data-search="硫黄の板 minecraft:sulfur_slab 石切台 硫黄">
+    <article id="recipe-sulfur_slab" class="recipe-card" data-type="石切台" data-search="硫黄の板 minecraft:sulfur_slab 石切台 硫黄">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:sulfur_slab">硫黄の板 ×2</span>
         <span class="badge">石切台</span>
@@ -457,7 +457,7 @@
           <span class="item-pill out" title="minecraft:sulfur_slab"><img class="mc-icon-sm" src="../assets/icons/minecraft/sulfur_slab.png" alt="" loading="lazy"><span>硫黄の板 ×2</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="石切台" data-search="硫黄の壁 minecraft:sulfur_wall 石切台 硫黄">
+    <article id="recipe-sulfur_wall" class="recipe-card" data-type="石切台" data-search="硫黄の壁 minecraft:sulfur_wall 石切台 硫黄">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:sulfur_wall">硫黄の壁</span>
         <span class="badge">石切台</span>
@@ -469,7 +469,7 @@
           <span class="item-pill out" title="minecraft:sulfur_wall"><img class="mc-icon-sm" src="../assets/icons/minecraft/sulfur_wall.png" alt="" loading="lazy"><span>硫黄の壁</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="石切台" data-search="辰砂の板 minecraft:cinnabar_slab 石切台 辰砂">
+    <article id="recipe-cinnabar_slab" class="recipe-card" data-type="石切台" data-search="辰砂の板 minecraft:cinnabar_slab 石切台 辰砂">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:cinnabar_slab">辰砂の板 ×2</span>
         <span class="badge">石切台</span>
@@ -481,7 +481,7 @@
           <span class="item-pill out" title="minecraft:cinnabar_slab"><img class="mc-icon-sm" src="../assets/icons/minecraft/cinnabar_slab.png" alt="" loading="lazy"><span>辰砂の板 ×2</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="石切台" data-search="辰砂の壁 minecraft:cinnabar_wall 石切台 辰砂">
+    <article id="recipe-cinnabar_wall" class="recipe-card" data-type="石切台" data-search="辰砂の壁 minecraft:cinnabar_wall 石切台 辰砂">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:cinnabar_wall">辰砂の壁</span>
         <span class="badge">石切台</span>
@@ -493,7 +493,7 @@
           <span class="item-pill out" title="minecraft:cinnabar_wall"><img class="mc-icon-sm" src="../assets/icons/minecraft/cinnabar_wall.png" alt="" loading="lazy"><span>辰砂の壁</span></span>
         </div>
     </article>
-    <article class="recipe-card" data-type="石切台" data-search="硫黄の階段 minecraft:sulfur_stairs 石切台 硫黄">
+    <article id="recipe-sulfur_stairs" class="recipe-card" data-type="石切台" data-search="硫黄の階段 minecraft:sulfur_stairs 石切台 硫黄">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:sulfur_stairs">硫黄の階段</span>
         <span class="badge">石切台</span>

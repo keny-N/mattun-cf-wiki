@@ -23,7 +23,11 @@
   <main class="container">
     <section class="hero">
       <h1>Craftoria 全523MOD 完全攻略Wiki</h1>
-      <p>お使いの Craftoria（Minecraft 1.21.1 / NeoForge）に導入されている全523MODをカテゴリ別に整理し、MOD本体の実レシピ・日本語訳・FTB Questsの進め方・システム図解をまとめたローカルWikiサイトです。</p>
+      <p>お使いの Craftoria（Minecraft 1.21.1 / NeoForge）に導入されている全523MODをカテゴリ別に整理し、MOD本体の実レシピ・日本語訳・FTB Questsの進め方・図解をまとめた攻略Wikiサイトです。</p>
+      <div class="global-search-wrap">
+        <input id="global-search" class="global-search-input" type="search" autocomplete="off" placeholder="🔍 MOD名・アイテム名で一括検索（例：Create、バックパック、ソケット、調理鍋、歯車）…">
+        <div id="global-search-results" class="global-search-results" hidden></div>
+      </div>
       <div class="stats-row">
         <span class="stat-pill">導入MOD総数：<strong>523</strong></span>
         <span class="stat-pill">カテゴリ数：<strong>15</strong></span>
@@ -6185,6 +6189,7 @@
       Craftoria（MC 1.21.1 / NeoForge）ローカルMOD解析により生成
     </footer>
   </main>
-  <script src="assets/app.js"></script>
+  <script src="assets/search-index.js" defer></script>
+  <script src="assets/app.js" defer></script>
 </body>
 </html>
