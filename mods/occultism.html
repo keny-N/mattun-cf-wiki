@@ -273,7 +273,7 @@
         </div>
       
     </article>
-    <article id="recipe-divination_rod" class="recipe-card" data-type="作業台（定形）" data-search="探鉱杖 occultism:divination_rod 作業台（定形）  金インゴット ガラスブロック 妖霊同調ジェム ガラスブロック 金インゴット">
+    <article id="recipe-divination_rod" class="recipe-card" data-type="作業台（定形）" data-search="探鉱杖 occultism:divination_rod 作業台（定形） attuned to %s. / %sと同調しています。 / 素材と同調していません。 金インゴット ガラスブロック 妖霊同調ジェム ガラスブロック 金インゴット">
       <div class="recipe-head">
         <span class="recipe-result-name" title="occultism:divination_rod">探鉱杖</span>
         <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
@@ -286,7 +286,7 @@
             <span class="slot-label">探鉱杖</span>
           </div>
         </div>
-      
+      <p class="recipe-item-desc">Attuned to %s. / %sと同調しています。 / 素材と同調していません。</p>
     </article>
     <article id="recipe-spirit_lantern" class="recipe-card" data-type="作業台（定形）" data-search="妖霊のランタン occultism:spirit_lantern 作業台（定形）  鉄塊 鉄塊 鉄塊 鉄塊 妖霊の松明 鉄塊 鉄塊 鉄塊 鉄塊">
       <div class="recipe-head">
@@ -1154,22 +1154,276 @@
         <h2 id="sec-extra-items" class="section-title">探索限定・その他の収録アイテム <span class="badge badge-purple">60 件</span></h2>
         <p class="recipe-note">クラフトレシピを持たない探索限定アイテム・ドロップ品・アクセサリ等（MOD言語ファイルより抽出）</p>
         <div class="mod-grid">
-            <article id="item-datura" class="mod-card extra-item-card" data-item-id="occultism:datura">
-              <div class="icon-title-row">
-                <img class="mc-icon" src="../assets/icons/occultism/datura.png" alt="" loading="lazy">
-                <div style="min-width:0;">
-                  <div class="mod-card-title" title="occultism:datura">デーモンズドリームフルーツ</div>
-                  <div class="inv-card-id">occultism:datura</div>
-                </div>
-              </div>
-              <p class="mod-card-desc">Occultism で追加されるアイテム（探索・ドロップ・固有ギミック等で入手）</p>
-            </article>
             <article id="item-satchel" class="mod-card extra-item-card" data-item-id="occultism:satchel">
               <div class="icon-title-row">
                 <img class="mc-icon" src="../assets/icons/occultism/satchel.png" alt="" loading="lazy">
                 <div style="min-width:0;">
                   <div class="mod-card-title" title="occultism:satchel">驚くほど大容量なサッチェル</div>
                   <div class="inv-card-id">occultism:satchel</div>
+                </div>
+              </div>
+              <p class="mod-card-desc">%s is bound to this satchel. / このサッチェルには%sが束縛されています。</p>
+            </article>
+            <article id="item-ender_satchel" class="mod-card extra-item-card" data-item-id="occultism:ender_satchel">
+              <div class="icon-title-row">
+                <img class="mc-icon" src="../assets/icons/occultism/ender_satchel.png" alt="" loading="lazy">
+                <div style="min-width:0;">
+                  <div class="mod-card-title" title="occultism:ender_satchel">エンダーサッチェル</div>
+                  <div class="inv-card-id">occultism:ender_satchel</div>
+                </div>
+              </div>
+              <p class="mod-card-desc">%s is bound to this satchel. / このサッチェルには%sが束縛されています。</p>
+            </article>
+            <article id="item-familiar_ring" class="mod-card extra-item-card" data-item-id="occultism:familiar_ring">
+              <div class="icon-title-row">
+                <img class="mc-icon" src="../assets/icons/occultism/familiar_ring.png" alt="" loading="lazy">
+                <div style="min-width:0;">
+                  <div class="mod-card-title" title="occultism:familiar_ring">使い魔のリング</div>
+                  <div class="inv-card-id">occultism:familiar_ring</div>
+                </div>
+              </div>
+              <p class="mod-card-desc">Occupied by the familiar %s
+%s / 宿っている使い魔：%s
+%s / 使い魔は格納されていません。 / ［種類：%s］</p>
+            </article>
+            <article id="item-storage_remote" class="mod-card extra-item-card" data-item-id="occultism:storage_remote">
+              <div class="icon-title-row">
+                <img class="mc-icon" src="../assets/icons/occultism/storage_remote.png" alt="" loading="lazy">
+                <div style="min-width:0;">
+                  <div class="mod-card-title" title="occultism:storage_remote">ストレージアクセサー</div>
+                  <div class="inv-card-id">occultism:storage_remote</div>
+                </div>
+              </div>
+              <p class="mod-card-desc">Access a storage network remotely. / 遠隔地からストレージネットワークにアクセスできます。 / %sのストレージ駆動装置に紐付けられています。 / このアクセサーには%sが束縛されています。 / ストレージ駆動装置に紐付けられていません。</p>
+            </article>
+            <article id="item-infused_pickaxe" class="mod-card extra-item-card" data-item-id="occultism:infused_pickaxe">
+              <div class="icon-title-row">
+                <img class="mc-icon" src="../assets/icons/occultism/infused_pickaxe.png" alt="" loading="lazy">
+                <div style="min-width:0;">
+                  <div class="mod-card-title" title="occultism:infused_pickaxe">注入されたツルハシ</div>
+                  <div class="inv-card-id">occultism:infused_pickaxe</div>
+                </div>
+              </div>
+              <p class="mod-card-desc">%s is bound to this pickaxe. / このツルハシには%sが束縛されています。</p>
+            </article>
+            <article id="item-knowledge_tablet" class="mod-card extra-item-card" data-item-id="occultism:knowledge_tablet">
+              <div class="icon-title-row">
+                <img class="mc-icon" src="../assets/icons/occultism/knowledge_tablet.png" alt="" loading="lazy">
+                <div style="min-width:0;">
+                  <div class="mod-card-title" title="occultism:knowledge_tablet">知恵の石板</div>
+                  <div class="inv-card-id">occultism:knowledge_tablet</div>
+                </div>
+              </div>
+              <p class="mod-card-desc">%s is bound to this tablet.
+ Stored XP: %s / この石板には%sが束縛されています。
+経験値：%s</p>
+            </article>
+            <article id="item-true_sight_staff" class="mod-card extra-item-card" data-item-id="occultism:true_sight_staff">
+              <div class="icon-title-row">
+                
+                <div style="min-width:0;">
+                  <div class="mod-card-title" title="occultism:true_sight_staff">真視の杖</div>
+                  <div class="inv-card-id">occultism:true_sight_staff</div>
+                </div>
+              </div>
+              <p class="mod-card-desc">Attuned to %s. / %sと同調しています。 / 素材と同調していません。</p>
+            </article>
+            <article id="item-vitality_compass" class="mod-card extra-item-card" data-item-id="occultism:vitality_compass">
+              <div class="icon-title-row">
+                <img class="mc-icon" src="../assets/icons/occultism/vitality_compass.png" alt="" loading="lazy">
+                <div style="min-width:0;">
+                  <div class="mod-card-title" title="occultism:vitality_compass">バイタリティーコンパス</div>
+                  <div class="inv-card-id">occultism:vitality_compass</div>
+                </div>
+              </div>
+              <p class="mod-card-desc">Looking for %s / %sを指しています</p>
+            </article>
+            <article id="item-miner_afrit_deeps" class="mod-card extra-item-card" data-item-id="occultism:miner_afrit_deeps">
+              <div class="icon-title-row">
+                <img class="mc-icon" src="../assets/icons/occultism/miner_afrit_deeps.png" alt="" loading="lazy">
+                <div style="min-width:0;">
+                  <div class="mod-card-title" title="occultism:miner_afrit_deeps">アフリートの深層鉱石採掘者</div>
+                  <div class="inv-card-id">occultism:miner_afrit_deeps</div>
+                </div>
+              </div>
+              <p class="mod-card-desc">%s will mine random ores and deepslate ores in the mining dimension. / %sが、採掘ディメンションでランダムな鉱石、および深層鉱石を採掘します。</p>
+            </article>
+            <article id="item-miner_djinni_ores" class="mod-card extra-item-card" data-item-id="occultism:miner_djinni_ores">
+              <div class="icon-title-row">
+                <img class="mc-icon" src="../assets/icons/occultism/miner_djinni_ores.png" alt="" loading="lazy">
+                <div style="min-width:0;">
+                  <div class="mod-card-title" title="occultism:miner_djinni_ores">ジンの鉱石採掘者</div>
+                  <div class="inv-card-id">occultism:miner_djinni_ores</div>
+                </div>
+              </div>
+              <p class="mod-card-desc">%s will mine random ores in the mining dimension. / %sが、採掘ディメンションでランダムな鉱石を採掘します。</p>
+            </article>
+            <article id="item-ritual_satchel_t1" class="mod-card extra-item-card" data-item-id="occultism:ritual_satchel_t1">
+              <div class="icon-title-row">
+                <img class="mc-icon" src="../assets/icons/occultism/ritual_satchel_t1.png" alt="" loading="lazy">
+                <div style="min-width:0;">
+                  <div class="mod-card-title" title="occultism:ritual_satchel_t1">見習いの儀式のサッチェル</div>
+                  <div class="inv-card-id">occultism:ritual_satchel_t1</div>
+                </div>
+              </div>
+              <p class="mod-card-desc">%s is bound to this satchel. / このサッチェルには%sが束縛されています。</p>
+            </article>
+            <article id="item-ritual_satchel_t2" class="mod-card extra-item-card" data-item-id="occultism:ritual_satchel_t2">
+              <div class="icon-title-row">
+                <img class="mc-icon" src="../assets/icons/occultism/ritual_satchel_t2.png" alt="" loading="lazy">
+                <div style="min-width:0;">
+                  <div class="mod-card-title" title="occultism:ritual_satchel_t2">職人の儀式のサッチェル</div>
+                  <div class="inv-card-id">occultism:ritual_satchel_t2</div>
+                </div>
+              </div>
+              <p class="mod-card-desc">%s is bound to this satchel. / このサッチェルには%sが束縛されています。</p>
+            </article>
+            <article id="item-dimensional_matrix" class="mod-card extra-item-card" data-item-id="occultism:dimensional_matrix">
+              <div class="icon-title-row">
+                <img class="mc-icon" src="../assets/icons/occultism/dimensional_matrix.png" alt="" loading="lazy">
+                <div style="min-width:0;">
+                  <div class="mod-card-title" title="occultism:dimensional_matrix">異次元クリスタルマトリックス</div>
+                  <div class="inv-card-id">occultism:dimensional_matrix</div>
+                </div>
+              </div>
+              <p class="mod-card-desc">%s is bound to this dimensional matrix. / この異次元マトリックスには%sが束縛されています。</p>
+            </article>
+            <article id="item-miner_marid_master" class="mod-card extra-item-card" data-item-id="occultism:miner_marid_master">
+              <div class="icon-title-row">
+                <img class="mc-icon" src="../assets/icons/occultism/miner_marid_master.png" alt="" loading="lazy">
+                <div style="min-width:0;">
+                  <div class="mod-card-title" title="occultism:miner_marid_master">マリッドのマスター採掘者</div>
+                  <div class="inv-card-id">occultism:miner_marid_master</div>
+                </div>
+              </div>
+              <p class="mod-card-desc">%s will mine random ores, deepslate ores and rare ores in the mining dimension. / %sが、採掘ディメンションでランダムな鉱石、深層鉱石、および希少な鉱石を採掘します。</p>
+            </article>
+            <article id="item-book_of_binding_afrit" class="mod-card extra-item-card" data-item-id="occultism:book_of_binding_afrit">
+              <div class="icon-title-row">
+                <img class="mc-icon" src="../assets/icons/occultism/book_of_binding_afrit.png" alt="" loading="lazy">
+                <div style="min-width:0;">
+                  <div class="mod-card-title" title="occultism:book_of_binding_afrit">束縛の書：アフリート</div>
+                  <div class="inv-card-id">occultism:book_of_binding_afrit</div>
+                </div>
+              </div>
+              <p class="mod-card-desc">This book has not been bound to an afrit yet. / この書はまだアフリートに束縛されていません。</p>
+            </article>
+            <article id="item-book_of_binding_empty" class="mod-card extra-item-card" data-item-id="occultism:book_of_binding_empty">
+              <div class="icon-title-row">
+                <img class="mc-icon" src="../assets/icons/occultism/book_of_binding_empty.png" alt="" loading="lazy">
+                <div style="min-width:0;">
+                  <div class="mod-card-title" title="occultism:book_of_binding_empty">束縛の書：空白</div>
+                  <div class="inv-card-id">occultism:book_of_binding_empty</div>
+                </div>
+              </div>
+              <p class="mod-card-desc">This book has not been defined to any spirit yet. / この書はまだ妖霊が指定されていません。</p>
+            </article>
+            <article id="item-book_of_binding_marid" class="mod-card extra-item-card" data-item-id="occultism:book_of_binding_marid">
+              <div class="icon-title-row">
+                <img class="mc-icon" src="../assets/icons/occultism/book_of_binding_marid.png" alt="" loading="lazy">
+                <div style="min-width:0;">
+                  <div class="mod-card-title" title="occultism:book_of_binding_marid">束縛の書：マリッド</div>
+                  <div class="inv-card-id">occultism:book_of_binding_marid</div>
+                </div>
+              </div>
+              <p class="mod-card-desc">This book has not been bound to a marid yet. / この書はまだマリッドに束縛されていません。</p>
+            </article>
+            <article id="item-book_of_binding_djinni" class="mod-card extra-item-card" data-item-id="occultism:book_of_binding_djinni">
+              <div class="icon-title-row">
+                <img class="mc-icon" src="../assets/icons/occultism/book_of_binding_djinni.png" alt="" loading="lazy">
+                <div style="min-width:0;">
+                  <div class="mod-card-title" title="occultism:book_of_binding_djinni">束縛の書：ジン</div>
+                  <div class="inv-card-id">occultism:book_of_binding_djinni</div>
+                </div>
+              </div>
+              <p class="mod-card-desc">This book has not been bound to a djinni yet. / この書はまだジンに束縛されていません。</p>
+            </article>
+            <article id="item-book_of_binding_foliot" class="mod-card extra-item-card" data-item-id="occultism:book_of_binding_foliot">
+              <div class="icon-title-row">
+                <img class="mc-icon" src="../assets/icons/occultism/book_of_binding_foliot.png" alt="" loading="lazy">
+                <div style="min-width:0;">
+                  <div class="mod-card-title" title="occultism:book_of_binding_foliot">束縛の書：フォリオット</div>
+                  <div class="inv-card-id">occultism:book_of_binding_foliot</div>
+                </div>
+              </div>
+              <p class="mod-card-desc">This book has not been bound to a foliot yet. / この書はまだフォリオットに束縛されていません。</p>
+            </article>
+            <article id="item-miner_ancient_eldritch" class="mod-card extra-item-card" data-item-id="occultism:miner_ancient_eldritch">
+              <div class="icon-title-row">
+                <img class="mc-icon" src="../assets/icons/occultism/miner_ancient_eldritch.png" alt="" loading="lazy">
+                <div style="min-width:0;">
+                  <div class="mod-card-title" title="occultism:miner_ancient_eldritch">エルドリッチの古代採掘者</div>
+                  <div class="inv-card-id">occultism:miner_ancient_eldritch</div>
+                </div>
+              </div>
+              <p class="mod-card-desc">Something will mine random raw ores blocks, gems blocks and rare ores in the mining dimension. / 「何か」が、採掘ディメンションでランダムな原石ブロック、宝石ブロック、および希少な鉱石を採掘します。</p>
+            </article>
+            <article id="item-miner_debug_unspecialized" class="mod-card extra-item-card" data-item-id="occultism:miner_debug_unspecialized">
+              <div class="icon-title-row">
+                <img class="mc-icon" src="../assets/icons/occultism/miner_debug_unspecialized.png" alt="" loading="lazy">
+                <div style="min-width:0;">
+                  <div class="mod-card-title" title="occultism:miner_debug_unspecialized">デバッグ採掘者</div>
+                  <div class="inv-card-id">occultism:miner_debug_unspecialized</div>
+                </div>
+              </div>
+              <p class="mod-card-desc">Debug Miner will mine random blocks in the mining dimension. / デバッグ採掘者は、採掘ディメンションでランダムなブロックを採掘します。</p>
+            </article>
+            <article id="item-miner_foliot_unspecialized" class="mod-card extra-item-card" data-item-id="occultism:miner_foliot_unspecialized">
+              <div class="icon-title-row">
+                <img class="mc-icon" src="../assets/icons/occultism/miner_foliot_unspecialized.png" alt="" loading="lazy">
+                <div style="min-width:0;">
+                  <div class="mod-card-title" title="occultism:miner_foliot_unspecialized">フォリオットの採掘者</div>
+                  <div class="inv-card-id">occultism:miner_foliot_unspecialized</div>
+                </div>
+              </div>
+              <p class="mod-card-desc">%s will mine random blocks in the mining dimension. / %sが、採掘ディメンションでランダムなブロックを採掘します。</p>
+            </article>
+            <article id="item-book_of_binding_bound_afrit" class="mod-card extra-item-card" data-item-id="occultism:book_of_binding_bound_afrit">
+              <div class="icon-title-row">
+                <img class="mc-icon" src="../assets/icons/occultism/book_of_binding_bound_afrit.png" alt="" loading="lazy">
+                <div style="min-width:0;">
+                  <div class="mod-card-title" title="occultism:book_of_binding_bound_afrit">束縛の書：アフリート（束縛済み）</div>
+                  <div class="inv-card-id">occultism:book_of_binding_bound_afrit</div>
+                </div>
+              </div>
+              <p class="mod-card-desc">Can be used to summon the afrit %s / アフリート %sを召喚できます。</p>
+            </article>
+            <article id="item-book_of_binding_bound_marid" class="mod-card extra-item-card" data-item-id="occultism:book_of_binding_bound_marid">
+              <div class="icon-title-row">
+                <img class="mc-icon" src="../assets/icons/occultism/book_of_binding_bound_marid.png" alt="" loading="lazy">
+                <div style="min-width:0;">
+                  <div class="mod-card-title" title="occultism:book_of_binding_bound_marid">束縛の書：マリッド（束縛済み）</div>
+                  <div class="inv-card-id">occultism:book_of_binding_bound_marid</div>
+                </div>
+              </div>
+              <p class="mod-card-desc">Can be used to summon the marid %s / マリッド %sを召喚できます。</p>
+            </article>
+            <article id="item-book_of_binding_bound_djinni" class="mod-card extra-item-card" data-item-id="occultism:book_of_binding_bound_djinni">
+              <div class="icon-title-row">
+                <img class="mc-icon" src="../assets/icons/occultism/book_of_binding_bound_djinni.png" alt="" loading="lazy">
+                <div style="min-width:0;">
+                  <div class="mod-card-title" title="occultism:book_of_binding_bound_djinni">束縛の書：ジン（束縛済み）</div>
+                  <div class="inv-card-id">occultism:book_of_binding_bound_djinni</div>
+                </div>
+              </div>
+              <p class="mod-card-desc">Can be used to summon the djinni %s / ジン %sを召喚できます。</p>
+            </article>
+            <article id="item-book_of_binding_bound_foliot" class="mod-card extra-item-card" data-item-id="occultism:book_of_binding_bound_foliot">
+              <div class="icon-title-row">
+                <img class="mc-icon" src="../assets/icons/occultism/book_of_binding_bound_foliot.png" alt="" loading="lazy">
+                <div style="min-width:0;">
+                  <div class="mod-card-title" title="occultism:book_of_binding_bound_foliot">束縛の書：フォリオット（束縛済み）</div>
+                  <div class="inv-card-id">occultism:book_of_binding_bound_foliot</div>
+                </div>
+              </div>
+              <p class="mod-card-desc">Can be used to summon the foliot %s / フォリオット %sを召喚できます。</p>
+            </article>
+            <article id="item-datura" class="mod-card extra-item-card" data-item-id="occultism:datura">
+              <div class="icon-title-row">
+                <img class="mc-icon" src="../assets/icons/occultism/datura.png" alt="" loading="lazy">
+                <div style="min-width:0;">
+                  <div class="mod-card-title" title="occultism:datura">デーモンズドリームフルーツ</div>
+                  <div class="inv-card-id">occultism:datura</div>
                 </div>
               </div>
               <p class="mod-card-desc">Occultism で追加されるアイテム（探索・ドロップ・固有ギミック等で入手）</p>
@@ -1500,256 +1754,6 @@
                 <div style="min-width:0;">
                   <div class="mod-card-title" title="occultism:demonic_meat">悪魔の肉</div>
                   <div class="inv-card-id">occultism:demonic_meat</div>
-                </div>
-              </div>
-              <p class="mod-card-desc">Occultism で追加されるアイテム（探索・ドロップ・固有ギミック等で入手）</p>
-            </article>
-            <article id="item-emerald_dust" class="mod-card extra-item-card" data-item-id="occultism:emerald_dust">
-              <div class="icon-title-row">
-                <img class="mc-icon" src="../assets/icons/occultism/emerald_dust.png" alt="" loading="lazy">
-                <div style="min-width:0;">
-                  <div class="mod-card-title" title="occultism:emerald_dust">エメラルドの粉</div>
-                  <div class="inv-card-id">occultism:emerald_dust</div>
-                </div>
-              </div>
-              <p class="mod-card-desc">Occultism で追加されるアイテム（探索・ドロップ・固有ギミック等で入手）</p>
-            </article>
-            <article id="item-iesnium_dust" class="mod-card extra-item-card" data-item-id="occultism:iesnium_dust">
-              <div class="icon-title-row">
-                <img class="mc-icon" src="../assets/icons/occultism/iesnium_dust.png" alt="" loading="lazy">
-                <div style="min-width:0;">
-                  <div class="mod-card-title" title="occultism:iesnium_dust">イエスニウムの粉</div>
-                  <div class="inv-card-id">occultism:iesnium_dust</div>
-                </div>
-              </div>
-              <p class="mod-card-desc">Occultism で追加されるアイテム（探索・ドロップ・固有ギミック等で入手）</p>
-            </article>
-            <article id="item-nature_paste" class="mod-card extra-item-card" data-item-id="occultism:nature_paste">
-              <div class="icon-title-row">
-                <img class="mc-icon" src="../assets/icons/occultism/nature_paste.png" alt="" loading="lazy">
-                <div style="min-width:0;">
-                  <div class="mod-card-title" title="occultism:nature_paste">自然のペースト</div>
-                  <div class="inv-card-id">occultism:nature_paste</div>
-                </div>
-              </div>
-              <p class="mod-card-desc">Occultism で追加されるアイテム（探索・ドロップ・固有ギミック等で入手）</p>
-            </article>
-            <article id="item-purified_ink" class="mod-card extra-item-card" data-item-id="occultism:purified_ink">
-              <div class="icon-title-row">
-                <img class="mc-icon" src="../assets/icons/occultism/purified_ink.png" alt="" loading="lazy">
-                <div style="min-width:0;">
-                  <div class="mod-card-title" title="occultism:purified_ink">浄化されたインク</div>
-                  <div class="inv-card-id">occultism:purified_ink</div>
-                </div>
-              </div>
-              <p class="mod-card-desc">Occultism で追加されるアイテム（探索・ドロップ・固有ギミック等で入手）</p>
-            </article>
-            <article id="item-afrit_essence" class="mod-card extra-item-card" data-item-id="occultism:afrit_essence">
-              <div class="icon-title-row">
-                <img class="mc-icon" src="../assets/icons/occultism/afrit_essence.png" alt="" loading="lazy">
-                <div style="min-width:0;">
-                  <div class="mod-card-title" title="occultism:afrit_essence">アフリートの成分</div>
-                  <div class="inv-card-id">occultism:afrit_essence</div>
-                </div>
-              </div>
-              <p class="mod-card-desc">Occultism で追加されるアイテム（探索・ドロップ・固有ギミック等で入手）</p>
-            </article>
-            <article id="item-amethyst_dust" class="mod-card extra-item-card" data-item-id="occultism:amethyst_dust">
-              <div class="icon-title-row">
-                <img class="mc-icon" src="../assets/icons/occultism/amethyst_dust.png" alt="" loading="lazy">
-                <div style="min-width:0;">
-                  <div class="mod-card-title" title="occultism:amethyst_dust">アメジストの粉</div>
-                  <div class="inv-card-id">occultism:amethyst_dust</div>
-                </div>
-              </div>
-              <p class="mod-card-desc">Occultism で追加されるアイテム（探索・ドロップ・固有ギミック等で入手）</p>
-            </article>
-            <article id="item-beaver_nugget" class="mod-card extra-item-card" data-item-id="occultism:beaver_nugget">
-              <div class="icon-title-row">
-                <img class="mc-icon" src="../assets/icons/occultism/beaver_nugget.png" alt="" loading="lazy">
-                <div style="min-width:0;">
-                  <div class="mod-card-title" title="occultism:beaver_nugget">ビーバーのナゲット</div>
-                  <div class="inv-card-id">occultism:beaver_nugget</div>
-                </div>
-              </div>
-              <p class="mod-card-desc">Occultism で追加されるアイテム（探索・ドロップ・固有ギミック等で入手）</p>
-            </article>
-            <article id="item-chalk_magenta" class="mod-card extra-item-card" data-item-id="occultism:chalk_magenta">
-              <div class="icon-title-row">
-                <img class="mc-icon" src="../assets/icons/occultism/chalk_magenta.png" alt="" loading="lazy">
-                <div style="min-width:0;">
-                  <div class="mod-card-title" title="occultism:chalk_magenta">赤紫色のチョーク</div>
-                  <div class="inv-card-id">occultism:chalk_magenta</div>
-                </div>
-              </div>
-              <p class="mod-card-desc">Occultism で追加されるアイテム（探索・ドロップ・固有ギミック等で入手）</p>
-            </article>
-            <article id="item-chalk_rainbow" class="mod-card extra-item-card" data-item-id="occultism:chalk_rainbow">
-              <div class="icon-title-row">
-                <img class="mc-icon" src="../assets/icons/occultism/chalk_rainbow.png" alt="" loading="lazy">
-                <div style="min-width:0;">
-                  <div class="mod-card-title" title="occultism:chalk_rainbow">虹色のチョーク</div>
-                  <div class="inv-card-id">occultism:chalk_rainbow</div>
-                </div>
-              </div>
-              <p class="mod-card-desc">Occultism で追加されるアイテム（探索・ドロップ・固有ギミック等で入手）</p>
-            </article>
-            <article id="item-ender_satchel" class="mod-card extra-item-card" data-item-id="occultism:ender_satchel">
-              <div class="icon-title-row">
-                <img class="mc-icon" src="../assets/icons/occultism/ender_satchel.png" alt="" loading="lazy">
-                <div style="min-width:0;">
-                  <div class="mod-card-title" title="occultism:ender_satchel">エンダーサッチェル</div>
-                  <div class="inv-card-id">occultism:ender_satchel</div>
-                </div>
-              </div>
-              <p class="mod-card-desc">Occultism で追加されるアイテム（探索・ドロップ・固有ギミック等で入手）</p>
-            </article>
-            <article id="item-familiar_ring" class="mod-card extra-item-card" data-item-id="occultism:familiar_ring">
-              <div class="icon-title-row">
-                <img class="mc-icon" src="../assets/icons/occultism/familiar_ring.png" alt="" loading="lazy">
-                <div style="min-width:0;">
-                  <div class="mod-card-title" title="occultism:familiar_ring">使い魔のリング</div>
-                  <div class="inv-card-id">occultism:familiar_ring</div>
-                </div>
-              </div>
-              <p class="mod-card-desc">Occultism で追加されるアイテム（探索・ドロップ・固有ギミック等で入手）</p>
-            </article>
-            <article id="item-marid_essence" class="mod-card extra-item-card" data-item-id="occultism:marid_essence">
-              <div class="icon-title-row">
-                <img class="mc-icon" src="../assets/icons/occultism/marid_essence.png" alt="" loading="lazy">
-                <div style="min-width:0;">
-                  <div class="mod-card-title" title="occultism:marid_essence">マリッドの成分</div>
-                  <div class="inv-card-id">occultism:marid_essence</div>
-                </div>
-              </div>
-              <p class="mod-card-desc">Occultism で追加されるアイテム（探索・ドロップ・固有ギミック等で入手）</p>
-            </article>
-            <article id="item-obsidian_dust" class="mod-card extra-item-card" data-item-id="occultism:obsidian_dust">
-              <div class="icon-title-row">
-                <img class="mc-icon" src="../assets/icons/occultism/obsidian_dust.png" alt="" loading="lazy">
-                <div style="min-width:0;">
-                  <div class="mod-card-title" title="occultism:obsidian_dust">黒曜石の粉</div>
-                  <div class="inv-card-id">occultism:obsidian_dust</div>
-                </div>
-              </div>
-              <p class="mod-card-desc">Occultism で追加されるアイテム（探索・ドロップ・固有ギミック等で入手）</p>
-            </article>
-            <article id="item-pentacle_misc" class="mod-card extra-item-card" data-item-id="occultism:pentacle_misc">
-              <div class="icon-title-row">
-                <img class="mc-icon" src="../assets/icons/occultism/pentacle_misc.png" alt="" loading="lazy">
-                <div style="min-width:0;">
-                  <div class="mod-card-title" title="occultism:pentacle_misc">その他用ペンタクル</div>
-                  <div class="inv-card-id">occultism:pentacle_misc</div>
-                </div>
-              </div>
-              <p class="mod-card-desc">Occultism で追加されるアイテム（探索・ドロップ・固有ギミック等で入手）</p>
-            </article>
-            <article id="item-silver_nugget" class="mod-card extra-item-card" data-item-id="occultism:silver_nugget">
-              <div class="icon-title-row">
-                <img class="mc-icon" src="../assets/icons/occultism/silver_nugget.png" alt="" loading="lazy">
-                <div style="min-width:0;">
-                  <div class="mod-card-title" title="occultism:silver_nugget">銀塊</div>
-                  <div class="inv-card-id">occultism:silver_nugget</div>
-                </div>
-              </div>
-              <p class="mod-card-desc">Occultism で追加されるアイテム（探索・ドロップ・固有ギミック等で入手）</p>
-            </article>
-            <article id="item-dragonyst_dust" class="mod-card extra-item-card" data-item-id="occultism:dragonyst_dust">
-              <div class="icon-title-row">
-                <img class="mc-icon" src="../assets/icons/occultism/dragonyst_dust.png" alt="" loading="lazy">
-                <div style="min-width:0;">
-                  <div class="mod-card-title" title="occultism:dragonyst_dust">ドラゴジストの粉</div>
-                  <div class="inv-card-id">occultism:dragonyst_dust</div>
-                </div>
-              </div>
-              <p class="mod-card-desc">Occultism で追加されるアイテム（探索・ドロップ・固有ギミック等で入手）</p>
-            </article>
-            <article id="item-iesnium_nugget" class="mod-card extra-item-card" data-item-id="occultism:iesnium_nugget">
-              <div class="icon-title-row">
-                <img class="mc-icon" src="../assets/icons/occultism/iesnium_nugget.png" alt="" loading="lazy">
-                <div style="min-width:0;">
-                  <div class="mod-card-title" title="occultism:iesnium_nugget">イエスニウム塊</div>
-                  <div class="inv-card-id">occultism:iesnium_nugget</div>
-                </div>
-              </div>
-              <p class="mod-card-desc">Occultism で追加されるアイテム（探索・ドロップ・固有ギミック等で入手）</p>
-            </article>
-            <article id="item-infused_lenses" class="mod-card extra-item-card" data-item-id="occultism:infused_lenses">
-              <div class="icon-title-row">
-                <img class="mc-icon" src="../assets/icons/occultism/infused_lenses.png" alt="" loading="lazy">
-                <div style="min-width:0;">
-                  <div class="mod-card-title" title="occultism:infused_lenses">注入されたレンズ</div>
-                  <div class="inv-card-id">occultism:infused_lenses</div>
-                </div>
-              </div>
-              <p class="mod-card-desc">Occultism で追加されるアイテム（探索・ドロップ・固有ギミック等で入手）</p>
-            </article>
-            <article id="item-netherite_dust" class="mod-card extra-item-card" data-item-id="occultism:netherite_dust">
-              <div class="icon-title-row">
-                <img class="mc-icon" src="../assets/icons/occultism/netherite_dust.png" alt="" loading="lazy">
-                <div style="min-width:0;">
-                  <div class="mod-card-title" title="occultism:netherite_dust">ネザライトの粉</div>
-                  <div class="inv-card-id">occultism:netherite_dust</div>
-                </div>
-              </div>
-              <p class="mod-card-desc">Occultism で追加されるアイテム（探索・ドロップ・固有ギミック等で入手）</p>
-            </article>
-            <article id="item-pentacle_craft" class="mod-card extra-item-card" data-item-id="occultism:pentacle_craft">
-              <div class="icon-title-row">
-                <img class="mc-icon" src="../assets/icons/occultism/pentacle_craft.png" alt="" loading="lazy">
-                <div style="min-width:0;">
-                  <div class="mod-card-title" title="occultism:pentacle_craft">クラフト用ペンタクル</div>
-                  <div class="inv-card-id">occultism:pentacle_craft</div>
-                </div>
-              </div>
-              <p class="mod-card-desc">Occultism で追加されるアイテム（探索・ドロップ・固有ギミック等で入手）</p>
-            </article>
-            <article id="item-resurrect_icon" class="mod-card extra-item-card" data-item-id="occultism:resurrect_icon">
-              <div class="icon-title-row">
-                <img class="mc-icon" src="../assets/icons/occultism/resurrect_icon.png" alt="" loading="lazy">
-                <div style="min-width:0;">
-                  <div class="mod-card-title" title="occultism:resurrect_icon">復活用アイコン</div>
-                  <div class="inv-card-id">occultism:resurrect_icon</div>
-                </div>
-              </div>
-              <p class="mod-card-desc">Occultism で追加されるアイテム（探索・ドロップ・固有ギミック等で入手）</p>
-            </article>
-            <article id="item-soul_gem_empty" class="mod-card extra-item-card" data-item-id="occultism:soul_gem_empty">
-              <div class="icon-title-row">
-                <img class="mc-icon" src="../assets/icons/occultism/soul_gem_empty.png" alt="" loading="lazy">
-                <div style="min-width:0;">
-                  <div class="mod-card-title" title="occultism:soul_gem_empty">空の魂の宝石</div>
-                  <div class="inv-card-id">occultism:soul_gem_empty</div>
-                </div>
-              </div>
-              <p class="mod-card-desc">Occultism で追加されるアイテム（探索・ドロップ・固有ギミック等で入手）</p>
-            </article>
-            <article id="item-soul_shattered" class="mod-card extra-item-card" data-item-id="occultism:soul_shattered">
-              <div class="icon-title-row">
-                <img class="mc-icon" src="../assets/icons/occultism/soul_shattered.png" alt="" loading="lazy">
-                <div style="min-width:0;">
-                  <div class="mod-card-title" title="occultism:soul_shattered">砕けた魂の欠片</div>
-                  <div class="inv-card-id">occultism:soul_shattered</div>
-                </div>
-              </div>
-              <p class="mod-card-desc">Occultism で追加されるアイテム（探索・ドロップ・固有ギミック等で入手）</p>
-            </article>
-            <article id="item-storage_remote" class="mod-card extra-item-card" data-item-id="occultism:storage_remote">
-              <div class="icon-title-row">
-                <img class="mc-icon" src="../assets/icons/occultism/storage_remote.png" alt="" loading="lazy">
-                <div style="min-width:0;">
-                  <div class="mod-card-title" title="occultism:storage_remote">ストレージアクセサー</div>
-                  <div class="inv-card-id">occultism:storage_remote</div>
-                </div>
-              </div>
-              <p class="mod-card-desc">Occultism で追加されるアイテム（探索・ドロップ・固有ギミック等で入手）</p>
-            </article>
-            <article id="item-witherite_dust" class="mod-card extra-item-card" data-item-id="occultism:witherite_dust">
-              <div class="icon-title-row">
-                <img class="mc-icon" src="../assets/icons/occultism/witherite_dust.png" alt="" loading="lazy">
-                <div style="min-width:0;">
-                  <div class="mod-card-title" title="occultism:witherite_dust">ウィザライトの粉</div>
-                  <div class="inv-card-id">occultism:witherite_dust</div>
                 </div>
               </div>
               <p class="mod-card-desc">Occultism で追加されるアイテム（探索・ドロップ・固有ギミック等で入手）</p>
