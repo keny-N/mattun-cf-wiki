@@ -336,7 +336,7 @@
   // URLハッシュ遷移時のハイライト＆スクロール（#recipe-... と #role-... 両対応、フィルタ非表示も自動解除）
   const highlightTarget = () => {
     const hash = window.location.hash;
-    if (!hash || (!hash.startsWith('#recipe-') && !hash.startsWith('#role-'))) return;
+    if (!hash || (!hash.startsWith('#recipe-') && !hash.startsWith('#role-') && !hash.startsWith('#item-'))) return;
     const el = document.getElementById(hash.slice(1));
     if (!el) return;
     if (hash.startsWith('#recipe-') && el.style.display === 'none' && resetRecipeFilterFn) {
