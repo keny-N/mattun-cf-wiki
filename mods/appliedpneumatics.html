@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Applied Pneumatics | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / AE2（デジタル倉庫）関連 / <strong>Applied Pneumatics</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">AE2（デジタル倉庫）関連</span>
+      <h1>Applied Pneumatics</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">PneumaticCraftの圧力や機械をAE2ネットワークと連携させるアドオン</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>appliedpneumatics</code></div>
+        <div class="meta-item"><span>バージョン</span><code>1.0.9</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>108 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>ae2, pneumaticcraft</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>appliedpneumatics-1.21.1-neoforge-1.0.9.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 30 / 108 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 108 件のうち、代表的な 30 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">30</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (12)</button><button class="chip type-chip" data-type="assembly laser">assembly laser (12)</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (5)</button><button class="chip type-chip" data-type="assembly drill">assembly drill (1)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="真空カード appliedpneumatics:vacuum_card 作業台（定形） 完成したpcb 真空ポンプ 完成したpcb 真空ポンプ 上級カード 真空ポンプ 完成したpcb 真空ポンプ 完成したpcb">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="appliedpneumatics:vacuum_card">真空カード</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="完成したPCB (pneumaticcraft:printed_circuit_board)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/printed_circuit_board.png" alt="" loading="lazy"><span class="slot-label">完成したPCB</span></div><div class="slot" title="真空ポンプ (pneumaticcraft:vacuum_pump)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/vacuum_pump.png" alt="" loading="lazy"><span class="slot-label">真空ポンプ</span></div><div class="slot" title="完成したPCB (pneumaticcraft:printed_circuit_board)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/printed_circuit_board.png" alt="" loading="lazy"><span class="slot-label">完成したPCB</span></div><div class="slot" title="真空ポンプ (pneumaticcraft:vacuum_pump)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/vacuum_pump.png" alt="" loading="lazy"><span class="slot-label">真空ポンプ</span></div><div class="slot" title="上級カード (ae2:advanced_card)"><img class="mc-icon" src="../assets/icons/ae2/advanced_card.png" alt="" loading="lazy"><span class="slot-label">上級カード</span></div><div class="slot" title="真空ポンプ (pneumaticcraft:vacuum_pump)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/vacuum_pump.png" alt="" loading="lazy"><span class="slot-label">真空ポンプ</span></div><div class="slot" title="完成したPCB (pneumaticcraft:printed_circuit_board)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/printed_circuit_board.png" alt="" loading="lazy"><span class="slot-label">完成したPCB</span></div><div class="slot" title="真空ポンプ (pneumaticcraft:vacuum_pump)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/vacuum_pump.png" alt="" loading="lazy"><span class="slot-label">真空ポンプ</span></div><div class="slot" title="完成したPCB (pneumaticcraft:printed_circuit_board)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/printed_circuit_board.png" alt="" loading="lazy"><span class="slot-label">完成したPCB</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="真空カード (appliedpneumatics:vacuum_card)">
+            <img class="mc-icon" src="../assets/icons/appliedpneumatics/vacuum_card.png" alt="" loading="lazy"><span class="slot-label">真空カード</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="me温度インターフェース appliedpneumatics:me_temperature_interface 作業台（定形） 圧縮鉄ブロック ボルテックスチューブ 圧縮鉄ブロック 消滅コア 高性能エアコンプレッサー 形成コア 圧縮鉄ブロック ボルテックスチューブ 圧縮鉄ブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="appliedpneumatics:me_temperature_interface">ME温度インターフェース</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="圧縮鉄ブロック (pneumaticcraft:compressed_iron_block)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/compressed_iron_block.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄ブロック</span></div><div class="slot" title="ボルテックスチューブ (pneumaticcraft:vortex_tube)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/vortex_tube.png" alt="" loading="lazy"><span class="slot-label">ボルテックスチューブ</span></div><div class="slot" title="圧縮鉄ブロック (pneumaticcraft:compressed_iron_block)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/compressed_iron_block.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄ブロック</span></div><div class="slot" title="消滅コア (ae2:annihilation_core)"><img class="mc-icon" src="../assets/icons/ae2/annihilation_core.png" alt="" loading="lazy"><span class="slot-label">消滅コア</span></div><div class="slot" title="高性能エアコンプレッサー (pneumaticcraft:advanced_air_compressor)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/advanced_air_compressor.png" alt="" loading="lazy"><span class="slot-label">高性能エアコンプレッサー</span></div><div class="slot" title="形成コア (ae2:formation_core)"><img class="mc-icon" src="../assets/icons/ae2/formation_core.png" alt="" loading="lazy"><span class="slot-label">形成コア</span></div><div class="slot" title="圧縮鉄ブロック (pneumaticcraft:compressed_iron_block)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/compressed_iron_block.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄ブロック</span></div><div class="slot" title="ボルテックスチューブ (pneumaticcraft:vortex_tube)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/vortex_tube.png" alt="" loading="lazy"><span class="slot-label">ボルテックスチューブ</span></div><div class="slot" title="圧縮鉄ブロック (pneumaticcraft:compressed_iron_block)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/compressed_iron_block.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄ブロック</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ME温度インターフェース (appliedpneumatics:me_temperature_interface)">
+            <img class="mc-icon" src="../assets/icons/appliedpneumatics/me_temperature_interface.png" alt="" loading="lazy"><span class="slot-label">ME温度インターフェース</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="アマドロン無線端末 appliedpneumatics:amadron_wireless_terminal 作業台（定形） 無線受信機 アマドローンタブレット 濃縮エネルギーセル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="appliedpneumatics:amadron_wireless_terminal">アマドロン無線端末</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="無線受信機 (ae2:wireless_receiver)"><img class="mc-icon" src="../assets/icons/ae2/wireless_receiver.png" alt="" loading="lazy"><span class="slot-label">無線受信機</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="アマドローンタブレット (pneumaticcraft:amadron_tablet)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/amadron_tablet.png" alt="" loading="lazy"><span class="slot-label">アマドローンタブレット</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="濃縮エネルギーセル (ae2:dense_energy_cell)"><img class="mc-icon" src="../assets/icons/ae2/dense_energy_cell.png" alt="" loading="lazy"><span class="slot-label">濃縮エネルギーセル</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="アマドロン無線端末 (appliedpneumatics:amadron_wireless_terminal)">
+            <img class="mc-icon" src="../assets/icons/appliedpneumatics/amadron_wireless_terminal.png" alt="" loading="lazy"><span class="slot-label">アマドロン無線端末</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="meアマドロン処理ステーション appliedpneumatics:me_amadron_process_station 作業台（定形） ガラスブロック 充填ステーション ガラスブロック meインターフェース meパターンプロバイダー meインターフェース ガラスブロック 完成したpcb ガラスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="appliedpneumatics:me_amadron_process_station">MEアマドロン処理ステーション</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="充填ステーション (pneumaticcraft:charging_station)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/charging_station.png" alt="" loading="lazy"><span class="slot-label">充填ステーション</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="MEインターフェース (ae2:interface)"><img class="mc-icon" src="../assets/icons/ae2/interface.png" alt="" loading="lazy"><span class="slot-label">MEインターフェース</span></div><div class="slot" title="MEパターンプロバイダー (ae2:pattern_provider)"><img class="mc-icon" src="../assets/icons/ae2/pattern_provider.png" alt="" loading="lazy"><span class="slot-label">MEパターンプロバイダー</span></div><div class="slot" title="MEインターフェース (ae2:interface)"><img class="mc-icon" src="../assets/icons/ae2/interface.png" alt="" loading="lazy"><span class="slot-label">MEインターフェース</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="完成したPCB (pneumaticcraft:printed_circuit_board)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/printed_circuit_board.png" alt="" loading="lazy"><span class="slot-label">完成したPCB</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="MEアマドロン処理ステーション (appliedpneumatics:me_amadron_process_station)">
+            <img class="mc-icon" src="../assets/icons/appliedpneumatics/me_amadron_process_station.png" alt="" loading="lazy"><span class="slot-label">MEアマドロン処理ステーション</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="me圧力インターフェース appliedpneumatics:me_pressure_interface_block 作業台（定形） 圧縮鉄インゴット ガラスブロック 圧縮鉄インゴット 消滅コア 空気圧縮機 形成コア 圧縮鉄インゴット ガラスブロック 圧縮鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="appliedpneumatics:me_pressure_interface_block">ME圧力インターフェース</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="圧縮鉄インゴット (pneumaticcraft:ingot_iron_compressed)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="圧縮鉄インゴット (pneumaticcraft:ingot_iron_compressed)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット</span></div><div class="slot" title="消滅コア (ae2:annihilation_core)"><img class="mc-icon" src="../assets/icons/ae2/annihilation_core.png" alt="" loading="lazy"><span class="slot-label">消滅コア</span></div><div class="slot" title="空気圧縮機 (pneumaticcraft:air_compressor)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/air_compressor.png" alt="" loading="lazy"><span class="slot-label">空気圧縮機</span></div><div class="slot" title="形成コア (ae2:formation_core)"><img class="mc-icon" src="../assets/icons/ae2/formation_core.png" alt="" loading="lazy"><span class="slot-label">形成コア</span></div><div class="slot" title="圧縮鉄インゴット (pneumaticcraft:ingot_iron_compressed)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="圧縮鉄インゴット (pneumaticcraft:ingot_iron_compressed)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ME圧力インターフェース (appliedpneumatics:me_pressure_interface_block)">
+            <img class="mc-icon" src="../assets/icons/appliedpneumatics/me_pressure_interface_block.png" alt="" loading="lazy"><span class="slot-label">ME圧力インターフェース</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="1k me空気ストレージセル appliedpneumatics:air_cell_1k 作業台（不定形） 空気ストレージセル筐体 1k meストレージコンポーネント">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="appliedpneumatics:air_cell_1k">1k ME空気ストレージセル</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="appliedpneumatics:air_cell_shell"><img class="mc-icon-sm" src="../assets/icons/appliedpneumatics/air_cell_shell.png" alt="" loading="lazy"><span>空気ストレージセル筐体</span></span><span class="item-pill" title="ae2:cell_component_1k"><img class="mc-icon-sm" src="../assets/icons/ae2/cell_component_1k.png" alt="" loading="lazy"><span>1k MEストレージコンポーネント</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="appliedpneumatics:air_cell_1k"><img class="mc-icon-sm" src="../assets/icons/appliedpneumatics/air_cell_1k.png" alt="" loading="lazy"><span>1k ME空気ストレージセル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="1m me空気ストレージセル appliedpneumatics:air_cell_1m 作業台（不定形） mega空気ストレージセル筐体 1m megaストレージコンポーネント">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="appliedpneumatics:air_cell_1m">1M ME空気ストレージセル</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="appliedpneumatics:mega_air_cell_shell"><img class="mc-icon-sm" src="../assets/icons/appliedpneumatics/mega_air_cell_shell.png" alt="" loading="lazy"><span>MEGA空気ストレージセル筐体</span></span><span class="item-pill" title="megacells:cell_component_1m"><img class="mc-icon-sm" src="../assets/icons/megacells/cell_component_1m.png" alt="" loading="lazy"><span>1M MEGAストレージコンポーネント</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="appliedpneumatics:air_cell_1m"><img class="mc-icon-sm" src="../assets/icons/appliedpneumatics/air_cell_1m.png" alt="" loading="lazy"><span>1M ME空気ストレージセル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="4k me空気ストレージセル appliedpneumatics:air_cell_4k 作業台（不定形） 空気ストレージセル筐体 4k meストレージコンポーネント">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="appliedpneumatics:air_cell_4k">4k ME空気ストレージセル</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="appliedpneumatics:air_cell_shell"><img class="mc-icon-sm" src="../assets/icons/appliedpneumatics/air_cell_shell.png" alt="" loading="lazy"><span>空気ストレージセル筐体</span></span><span class="item-pill" title="ae2:cell_component_4k"><img class="mc-icon-sm" src="../assets/icons/ae2/cell_component_4k.png" alt="" loading="lazy"><span>4k MEストレージコンポーネント</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="appliedpneumatics:air_cell_4k"><img class="mc-icon-sm" src="../assets/icons/appliedpneumatics/air_cell_4k.png" alt="" loading="lazy"><span>4k ME空気ストレージセル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="4m me空気ストレージセル appliedpneumatics:air_cell_4m 作業台（不定形） mega空気ストレージセル筐体 4m megaストレージコンポーネント">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="appliedpneumatics:air_cell_4m">4M ME空気ストレージセル</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="appliedpneumatics:mega_air_cell_shell"><img class="mc-icon-sm" src="../assets/icons/appliedpneumatics/mega_air_cell_shell.png" alt="" loading="lazy"><span>MEGA空気ストレージセル筐体</span></span><span class="item-pill" title="megacells:cell_component_4m"><img class="mc-icon-sm" src="../assets/icons/megacells/cell_component_4m.png" alt="" loading="lazy"><span>4M MEGAストレージコンポーネント</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="appliedpneumatics:air_cell_4m"><img class="mc-icon-sm" src="../assets/icons/appliedpneumatics/air_cell_4m.png" alt="" loading="lazy"><span>4M ME空気ストレージセル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="容量カード appliedpneumatics:volume_card 作業台（不定形） 上級カード ボリュームアップグレード">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="appliedpneumatics:volume_card">容量カード</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ae2:advanced_card"><img class="mc-icon-sm" src="../assets/icons/ae2/advanced_card.png" alt="" loading="lazy"><span>上級カード</span></span><span class="item-pill" title="pneumaticcraft:volume_upgrade"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/volume_upgrade.png" alt="" loading="lazy"><span>ボリュームアップグレード</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="appliedpneumatics:volume_card"><img class="mc-icon-sm" src="../assets/icons/appliedpneumatics/volume_card.png" alt="" loading="lazy"><span>容量カード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="16k me空気ストレージセル appliedpneumatics:air_cell_16k 作業台（不定形） 空気ストレージセル筐体 16k meストレージコンポーネント">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="appliedpneumatics:air_cell_16k">16k ME空気ストレージセル</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="appliedpneumatics:air_cell_shell"><img class="mc-icon-sm" src="../assets/icons/appliedpneumatics/air_cell_shell.png" alt="" loading="lazy"><span>空気ストレージセル筐体</span></span><span class="item-pill" title="ae2:cell_component_16k"><img class="mc-icon-sm" src="../assets/icons/ae2/cell_component_16k.png" alt="" loading="lazy"><span>16k MEストレージコンポーネント</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="appliedpneumatics:air_cell_16k"><img class="mc-icon-sm" src="../assets/icons/appliedpneumatics/air_cell_16k.png" alt="" loading="lazy"><span>16k ME空気ストレージセル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="16m me空気ストレージセル appliedpneumatics:air_cell_16m 作業台（不定形） mega空気ストレージセル筐体 16m megaストレージコンポーネント">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="appliedpneumatics:air_cell_16m">16M ME空気ストレージセル</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="appliedpneumatics:mega_air_cell_shell"><img class="mc-icon-sm" src="../assets/icons/appliedpneumatics/mega_air_cell_shell.png" alt="" loading="lazy"><span>MEGA空気ストレージセル筐体</span></span><span class="item-pill" title="megacells:cell_component_16m"><img class="mc-icon-sm" src="../assets/icons/megacells/cell_component_16m.png" alt="" loading="lazy"><span>16M MEGAストレージコンポーネント</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="appliedpneumatics:air_cell_16m"><img class="mc-icon-sm" src="../assets/icons/appliedpneumatics/air_cell_16m.png" alt="" loading="lazy"><span>16M ME空気ストレージセル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="64k me空気ストレージセル appliedpneumatics:air_cell_64k 作業台（不定形） 空気ストレージセル筐体 64k meストレージコンポーネント">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="appliedpneumatics:air_cell_64k">64k ME空気ストレージセル</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="appliedpneumatics:air_cell_shell"><img class="mc-icon-sm" src="../assets/icons/appliedpneumatics/air_cell_shell.png" alt="" loading="lazy"><span>空気ストレージセル筐体</span></span><span class="item-pill" title="ae2:cell_component_64k"><img class="mc-icon-sm" src="../assets/icons/ae2/cell_component_64k.png" alt="" loading="lazy"><span>64k MEストレージコンポーネント</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="appliedpneumatics:air_cell_64k"><img class="mc-icon-sm" src="../assets/icons/appliedpneumatics/air_cell_64k.png" alt="" loading="lazy"><span>64k ME空気ストレージセル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="64m me空気ストレージセル appliedpneumatics:air_cell_64m 作業台（不定形） mega空気ストレージセル筐体 64m megaストレージコンポーネント">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="appliedpneumatics:air_cell_64m">64M ME空気ストレージセル</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="appliedpneumatics:mega_air_cell_shell"><img class="mc-icon-sm" src="../assets/icons/appliedpneumatics/mega_air_cell_shell.png" alt="" loading="lazy"><span>MEGA空気ストレージセル筐体</span></span><span class="item-pill" title="megacells:cell_component_64m"><img class="mc-icon-sm" src="../assets/icons/megacells/cell_component_64m.png" alt="" loading="lazy"><span>64M MEGAストレージコンポーネント</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="appliedpneumatics:air_cell_64m"><img class="mc-icon-sm" src="../assets/icons/appliedpneumatics/air_cell_64m.png" alt="" loading="lazy"><span>64M ME空気ストレージセル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="256k me空気ストレージセル appliedpneumatics:air_cell_256k 作業台（不定形） 空気ストレージセル筐体 256k meストレージコンポーネント">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="appliedpneumatics:air_cell_256k">256k ME空気ストレージセル</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="appliedpneumatics:air_cell_shell"><img class="mc-icon-sm" src="../assets/icons/appliedpneumatics/air_cell_shell.png" alt="" loading="lazy"><span>空気ストレージセル筐体</span></span><span class="item-pill" title="ae2:cell_component_256k"><img class="mc-icon-sm" src="../assets/icons/ae2/cell_component_256k.png" alt="" loading="lazy"><span>256k MEストレージコンポーネント</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="appliedpneumatics:air_cell_256k"><img class="mc-icon-sm" src="../assets/icons/appliedpneumatics/air_cell_256k.png" alt="" loading="lazy"><span>256k ME空気ストレージセル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="256m me空気ストレージセル appliedpneumatics:air_cell_256m 作業台（不定形） mega空気ストレージセル筐体 256m megaストレージコンポーネント">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="appliedpneumatics:air_cell_256m">256M ME空気ストレージセル</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="appliedpneumatics:mega_air_cell_shell"><img class="mc-icon-sm" src="../assets/icons/appliedpneumatics/mega_air_cell_shell.png" alt="" loading="lazy"><span>MEGA空気ストレージセル筐体</span></span><span class="item-pill" title="megacells:cell_component_256m"><img class="mc-icon-sm" src="../assets/icons/megacells/cell_component_256m.png" alt="" loading="lazy"><span>256M MEGAストレージコンポーネント</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="appliedpneumatics:air_cell_256m"><img class="mc-icon-sm" src="../assets/icons/appliedpneumatics/air_cell_256m.png" alt="" loading="lazy"><span>256M ME空気ストレージセル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="充填カード appliedpneumatics:charging_card 作業台（不定形） 上級カード 充填アップグレード">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="appliedpneumatics:charging_card">充填カード</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ae2:advanced_card"><img class="mc-icon-sm" src="../assets/icons/ae2/advanced_card.png" alt="" loading="lazy"><span>上級カード</span></span><span class="item-pill" title="pneumaticcraft:charging_upgrade"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/charging_upgrade.png" alt="" loading="lazy"><span>充填アップグレード</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="appliedpneumatics:charging_card"><img class="mc-icon-sm" src="../assets/icons/appliedpneumatics/charging_card.png" alt="" loading="lazy"><span>充填カード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="assembly drill" data-search="濃縮エネルギーセル ae2:dense_energy_cell assembly drill エネルギーセル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:dense_energy_cell">濃縮エネルギーセル</span>
+        <span class="badge">assembly drill</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ae2:energy_cell"><img class="mc-icon-sm" src="../assets/icons/ae2/energy_cell.png" alt="" loading="lazy"><span>エネルギーセル</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ae2:dense_energy_cell"><img class="mc-icon-sm" src="../assets/icons/ae2/dense_energy_cell.png" alt="" loading="lazy"><span>濃縮エネルギーセル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="assembly laser" data-search="極小tnt ae2:tiny_tnt assembly laser tnt">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:tiny_tnt">極小TNT ×8</span>
+        <span class="badge">assembly laser</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:tnt"><img class="mc-icon-sm" src="../assets/icons/minecraft/tnt.png" alt="" loading="lazy"><span>TNT</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ae2:tiny_tnt"><img class="mc-icon-sm" src="../assets/icons/ae2/tiny_tnt.png" alt="" loading="lazy"><span>極小TNT ×8</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="assembly laser" data-search="シンギュラリティ ae2:singularity assembly laser マターボール">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:singularity">シンギュラリティ</span>
+        <span class="badge">assembly laser</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ae2:matter_ball"><img class="mc-icon-sm" src="../assets/icons/ae2/matter_ball.png" alt="" loading="lazy"><span>マターボール</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ae2:singularity"><img class="mc-icon-sm" src="../assets/icons/ae2/singularity.png" alt="" loading="lazy"><span>シンギュラリティ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="assembly laser" data-search="神秘的なキューブ ae2:mysterious_cube assembly laser それほど神秘的ではないキューブ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:mysterious_cube">神秘的なキューブ</span>
+        <span class="badge">assembly laser</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ae2:not_so_mysterious_cube"><img class="mc-icon-sm" src="../assets/icons/ae2/not_so_mysterious_cube.png" alt="" loading="lazy"><span>それほど神秘的ではないキューブ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ae2:mysterious_cube"><img class="mc-icon-sm" src="../assets/icons/ae2/mysterious_cube.png" alt="" loading="lazy"><span>神秘的なキューブ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="assembly laser" data-search="シリコン基板 ae2:printed_silicon assembly laser シリコン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:printed_silicon">シリコン基板</span>
+        <span class="badge">assembly laser</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ae2:silicon"><img class="mc-icon-sm" src="../assets/icons/ae2/silicon.png" alt="" loading="lazy"><span>シリコン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ae2:printed_silicon"><img class="mc-icon-sm" src="../assets/icons/ae2/printed_silicon.png" alt="" loading="lazy"><span>シリコン基板</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="assembly laser" data-search="フルーシュのmeスマートケーブル ae2:fluix_smart_cable assembly laser フルーシュのmeガラスケーブル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:fluix_smart_cable">フルーシュのMEスマートケーブル ×16</span>
+        <span class="badge">assembly laser</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ae2:fluix_glass_cable"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_glass_cable.png" alt="" loading="lazy"><span>フルーシュのMEガラスケーブル</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ae2:fluix_smart_cable"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_smart_cable.png" alt="" loading="lazy"><span>フルーシュのMEスマートケーブル ×16</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="assembly laser" data-search="傷ついた芽生えたケルタスクォーツ ae2:flawed_budding_quartz assembly laser 欠けた芽生えたケルタスクォーツ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:flawed_budding_quartz">傷ついた芽生えたケルタスクォーツ</span>
+        <span class="badge">assembly laser</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ae2:chipped_budding_quartz"><img class="mc-icon-sm" src="../assets/icons/ae2/chipped_budding_quartz.png" alt="" loading="lazy"><span>欠けた芽生えたケルタスクォーツ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ae2:flawed_budding_quartz"><img class="mc-icon-sm" src="../assets/icons/ae2/flawed_budding_quartz.png" alt="" loading="lazy"><span>傷ついた芽生えたケルタスクォーツ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="assembly laser" data-search="欠けた芽生えたケルタスクォーツ ae2:chipped_budding_quartz assembly laser 壊れかけの芽生えたケルタスクォーツ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:chipped_budding_quartz">欠けた芽生えたケルタスクォーツ</span>
+        <span class="badge">assembly laser</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ae2:damaged_budding_quartz"><img class="mc-icon-sm" src="../assets/icons/ae2/damaged_budding_quartz.png" alt="" loading="lazy"><span>壊れかけの芽生えたケルタスクォーツ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ae2:chipped_budding_quartz"><img class="mc-icon-sm" src="../assets/icons/ae2/chipped_budding_quartz.png" alt="" loading="lazy"><span>欠けた芽生えたケルタスクォーツ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="assembly laser" data-search="完璧な芽生えたケルタスクォーツ ae2:flawless_budding_quartz assembly laser 傷ついた芽生えたケルタスクォーツ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:flawless_budding_quartz">完璧な芽生えたケルタスクォーツ</span>
+        <span class="badge">assembly laser</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ae2:flawed_budding_quartz"><img class="mc-icon-sm" src="../assets/icons/ae2/flawed_budding_quartz.png" alt="" loading="lazy"><span>傷ついた芽生えたケルタスクォーツ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ae2:flawless_budding_quartz"><img class="mc-icon-sm" src="../assets/icons/ae2/flawless_budding_quartz.png" alt="" loading="lazy"><span>完璧な芽生えたケルタスクォーツ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="assembly laser" data-search="フルーシュのme高密度スマートケーブル ae2:fluix_smart_dense_cable assembly laser フルーシュのmeスマートケーブル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:fluix_smart_dense_cable">フルーシュのME高密度スマートケーブル ×8</span>
+        <span class="badge">assembly laser</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ae2:fluix_smart_cable"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_smart_cable.png" alt="" loading="lazy"><span>フルーシュのMEスマートケーブル</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ae2:fluix_smart_dense_cable"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_smart_dense_cable.png" alt="" loading="lazy"><span>フルーシュのME高密度スマートケーブル ×8</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="assembly laser" data-search="論理回路 ae2:printed_logic_processor assembly laser 金インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:printed_logic_processor">論理回路</span>
+        <span class="badge">assembly laser</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:gold_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span>金インゴット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ae2:printed_logic_processor"><img class="mc-icon-sm" src="../assets/icons/ae2/printed_logic_processor.png" alt="" loading="lazy"><span>論理回路</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="assembly laser" data-search="やや芽生え始めたエントロ化フルーシュブロック extendedae:entro_budding_half assembly laser 芽生えにくいエントロ化フルーシュブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="extendedae:entro_budding_half">やや芽生え始めたエントロ化フルーシュブロック</span>
+        <span class="badge">assembly laser</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="extendedae:entro_budding_hardly"><img class="mc-icon-sm" src="../assets/icons/extendedae/entro_budding_hardly.png" alt="" loading="lazy"><span>芽生えにくいエントロ化フルーシュブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="extendedae:entro_budding_half"><img class="mc-icon-sm" src="../assets/icons/extendedae/entro_budding_half.png" alt="" loading="lazy"><span>やや芽生え始めたエントロ化フルーシュブロック</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="assembly laser" data-search="完全に芽生えたエントロ化フルーシュブロック extendedae:entro_budding_fully assembly laser 芽生えつつあるエントロ化フルーシュブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="extendedae:entro_budding_fully">完全に芽生えたエントロ化フルーシュブロック</span>
+        <span class="badge">assembly laser</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="extendedae:entro_budding_mostly"><img class="mc-icon-sm" src="../assets/icons/extendedae/entro_budding_mostly.png" alt="" loading="lazy"><span>芽生えつつあるエントロ化フルーシュブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="extendedae:entro_budding_fully"><img class="mc-icon-sm" src="../assets/icons/extendedae/entro_budding_fully.png" alt="" loading="lazy"><span>完全に芽生えたエントロ化フルーシュブロック</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="advanced_ae.html">Advanced AE</a><a class="chip" href="ae2importexportcard.html">AE2 Import Export Card</a><a class="chip" href="ae2tb.html">AE2 Tangible Bookmarks</a><a class="chip" href="wcwt.html">AE2 WCWT</a><a class="chip" href="ae2ct.html">AE2:Crafting Tree</a><a class="chip" href="ae2netanalyser.html">AE2NetworkAnalyzer</a><a class="chip" href="ae2wtlib.html">AE2WTLib</a><a class="chip" href="appliedsticks.html">Applied Construction Sticks</a><a class="chip" href="ae2.html">Applied Energistics 2</a><a class="chip" href="appmek.html">Applied Mekanistics</a><a class="chip" href="apprep.html">Applied Replicatics</a><a class="chip" href="appflux.html">AppliedFlux</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

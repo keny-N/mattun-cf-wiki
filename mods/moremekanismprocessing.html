@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>More Mekanism Processing | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 技術・工業（機械・電力） / <strong>More Mekanism Processing</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">技術・工業（機械・電力）</span>
+      <h1>More Mekanism Processing</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">他MODの鉱石にもMekanismの多段階鉱石倍化処理を対応させる</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>moremekanismprocessing</code></div>
+        <div class="meta-item"><span>バージョン</span><code>6.8</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>700 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>mekanism</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>MoreMekanismProcessing-1.21.1-6.8.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 40 / 700 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 700 件のうち、代表的な 40 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">40</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (20)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (20)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="desh ingot moremekanismprocessing:desh_ingot 作業台（定形） #nuggets/desh #nuggets/desh #nuggets/desh #nuggets/desh desh nugget #nuggets/desh #nuggets/desh #nuggets/desh #nuggets/desh">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:desh_ingot">Desh Ingot</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#nuggets/desh (#c:nuggets/desh)"><span class="slot-label">#nuggets/desh</span></div><div class="slot" title="#nuggets/desh (#c:nuggets/desh)"><span class="slot-label">#nuggets/desh</span></div><div class="slot" title="#nuggets/desh (#c:nuggets/desh)"><span class="slot-label">#nuggets/desh</span></div><div class="slot" title="#nuggets/desh (#c:nuggets/desh)"><span class="slot-label">#nuggets/desh</span></div><div class="slot" title="Desh Nugget (moremekanismprocessing:desh_nugget)"><img class="mc-icon" src="../assets/icons/moremekanismprocessing/desh_nugget.png" alt="" loading="lazy"><span class="slot-label">Desh Nugget</span></div><div class="slot" title="#nuggets/desh (#c:nuggets/desh)"><span class="slot-label">#nuggets/desh</span></div><div class="slot" title="#nuggets/desh (#c:nuggets/desh)"><span class="slot-label">#nuggets/desh</span></div><div class="slot" title="#nuggets/desh (#c:nuggets/desh)"><span class="slot-label">#nuggets/desh</span></div><div class="slot" title="#nuggets/desh (#c:nuggets/desh)"><span class="slot-label">#nuggets/desh</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Desh Ingot (moremekanismprocessing:desh_ingot)">
+            <img class="mc-icon" src="../assets/icons/moremekanismprocessing/desh_ingot.png" alt="" loading="lazy"><span class="slot-label">Desh Ingot</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="zinc ingot moremekanismprocessing:zinc_ingot 作業台（定形） 亜鉛塊 亜鉛塊 亜鉛塊 亜鉛塊 zinc nugget 亜鉛塊 亜鉛塊 亜鉛塊 亜鉛塊">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:zinc_ingot">Zinc Ingot</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="亜鉛塊 (#c:nuggets/zinc)"><img class="mc-icon" src="../assets/icons/create/zinc_nugget.png" alt="" loading="lazy"><span class="slot-label">亜鉛塊</span></div><div class="slot" title="亜鉛塊 (#c:nuggets/zinc)"><img class="mc-icon" src="../assets/icons/create/zinc_nugget.png" alt="" loading="lazy"><span class="slot-label">亜鉛塊</span></div><div class="slot" title="亜鉛塊 (#c:nuggets/zinc)"><img class="mc-icon" src="../assets/icons/create/zinc_nugget.png" alt="" loading="lazy"><span class="slot-label">亜鉛塊</span></div><div class="slot" title="亜鉛塊 (#c:nuggets/zinc)"><img class="mc-icon" src="../assets/icons/create/zinc_nugget.png" alt="" loading="lazy"><span class="slot-label">亜鉛塊</span></div><div class="slot" title="Zinc Nugget (moremekanismprocessing:zinc_nugget)"><img class="mc-icon" src="../assets/icons/moremekanismprocessing/zinc_nugget.png" alt="" loading="lazy"><span class="slot-label">Zinc Nugget</span></div><div class="slot" title="亜鉛塊 (#c:nuggets/zinc)"><img class="mc-icon" src="../assets/icons/create/zinc_nugget.png" alt="" loading="lazy"><span class="slot-label">亜鉛塊</span></div><div class="slot" title="亜鉛塊 (#c:nuggets/zinc)"><img class="mc-icon" src="../assets/icons/create/zinc_nugget.png" alt="" loading="lazy"><span class="slot-label">亜鉛塊</span></div><div class="slot" title="亜鉛塊 (#c:nuggets/zinc)"><img class="mc-icon" src="../assets/icons/create/zinc_nugget.png" alt="" loading="lazy"><span class="slot-label">亜鉛塊</span></div><div class="slot" title="亜鉛塊 (#c:nuggets/zinc)"><img class="mc-icon" src="../assets/icons/create/zinc_nugget.png" alt="" loading="lazy"><span class="slot-label">亜鉛塊</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Zinc Ingot (moremekanismprocessing:zinc_ingot)">
+            <img class="mc-icon" src="../assets/icons/moremekanismprocessing/zinc_ingot.png" alt="" loading="lazy"><span class="slot-label">Zinc Ingot</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="boron ingot moremekanismprocessing:boron_ingot 作業台（定形） #nuggets/boron #nuggets/boron #nuggets/boron #nuggets/boron boron nugget #nuggets/boron #nuggets/boron #nuggets/boron #nuggets/boron">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:boron_ingot">Boron Ingot</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#nuggets/boron (#c:nuggets/boron)"><span class="slot-label">#nuggets/boron</span></div><div class="slot" title="#nuggets/boron (#c:nuggets/boron)"><span class="slot-label">#nuggets/boron</span></div><div class="slot" title="#nuggets/boron (#c:nuggets/boron)"><span class="slot-label">#nuggets/boron</span></div><div class="slot" title="#nuggets/boron (#c:nuggets/boron)"><span class="slot-label">#nuggets/boron</span></div><div class="slot" title="Boron Nugget (moremekanismprocessing:boron_nugget)"><img class="mc-icon" src="../assets/icons/moremekanismprocessing/boron_nugget.png" alt="" loading="lazy"><span class="slot-label">Boron Nugget</span></div><div class="slot" title="#nuggets/boron (#c:nuggets/boron)"><span class="slot-label">#nuggets/boron</span></div><div class="slot" title="#nuggets/boron (#c:nuggets/boron)"><span class="slot-label">#nuggets/boron</span></div><div class="slot" title="#nuggets/boron (#c:nuggets/boron)"><span class="slot-label">#nuggets/boron</span></div><div class="slot" title="#nuggets/boron (#c:nuggets/boron)"><span class="slot-label">#nuggets/boron</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Boron Ingot (moremekanismprocessing:boron_ingot)">
+            <img class="mc-icon" src="../assets/icons/moremekanismprocessing/boron_ingot.png" alt="" loading="lazy"><span class="slot-label">Boron Ingot</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="cobalt ingot moremekanismprocessing:cobalt_ingot 作業台（定形） #nuggets/cobalt #nuggets/cobalt #nuggets/cobalt #nuggets/cobalt cobalt nugget #nuggets/cobalt #nuggets/cobalt #nuggets/cobalt #nuggets/cobalt">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:cobalt_ingot">Cobalt Ingot</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#nuggets/cobalt (#c:nuggets/cobalt)"><span class="slot-label">#nuggets/cobalt</span></div><div class="slot" title="#nuggets/cobalt (#c:nuggets/cobalt)"><span class="slot-label">#nuggets/cobalt</span></div><div class="slot" title="#nuggets/cobalt (#c:nuggets/cobalt)"><span class="slot-label">#nuggets/cobalt</span></div><div class="slot" title="#nuggets/cobalt (#c:nuggets/cobalt)"><span class="slot-label">#nuggets/cobalt</span></div><div class="slot" title="Cobalt Nugget (moremekanismprocessing:cobalt_nugget)"><img class="mc-icon" src="../assets/icons/moremekanismprocessing/cobalt_nugget.png" alt="" loading="lazy"><span class="slot-label">Cobalt Nugget</span></div><div class="slot" title="#nuggets/cobalt (#c:nuggets/cobalt)"><span class="slot-label">#nuggets/cobalt</span></div><div class="slot" title="#nuggets/cobalt (#c:nuggets/cobalt)"><span class="slot-label">#nuggets/cobalt</span></div><div class="slot" title="#nuggets/cobalt (#c:nuggets/cobalt)"><span class="slot-label">#nuggets/cobalt</span></div><div class="slot" title="#nuggets/cobalt (#c:nuggets/cobalt)"><span class="slot-label">#nuggets/cobalt</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Cobalt Ingot (moremekanismprocessing:cobalt_ingot)">
+            <img class="mc-icon" src="../assets/icons/moremekanismprocessing/cobalt_ingot.png" alt="" loading="lazy"><span class="slot-label">Cobalt Ingot</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="nickel ingot moremekanismprocessing:nickel_ingot 作業台（定形） #nuggets/nickel #nuggets/nickel #nuggets/nickel #nuggets/nickel nickel nugget #nuggets/nickel #nuggets/nickel #nuggets/nickel #nuggets/nickel">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:nickel_ingot">Nickel Ingot</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#nuggets/nickel (#c:nuggets/nickel)"><span class="slot-label">#nuggets/nickel</span></div><div class="slot" title="#nuggets/nickel (#c:nuggets/nickel)"><span class="slot-label">#nuggets/nickel</span></div><div class="slot" title="#nuggets/nickel (#c:nuggets/nickel)"><span class="slot-label">#nuggets/nickel</span></div><div class="slot" title="#nuggets/nickel (#c:nuggets/nickel)"><span class="slot-label">#nuggets/nickel</span></div><div class="slot" title="Nickel Nugget (moremekanismprocessing:nickel_nugget)"><img class="mc-icon" src="../assets/icons/moremekanismprocessing/nickel_nugget.png" alt="" loading="lazy"><span class="slot-label">Nickel Nugget</span></div><div class="slot" title="#nuggets/nickel (#c:nuggets/nickel)"><span class="slot-label">#nuggets/nickel</span></div><div class="slot" title="#nuggets/nickel (#c:nuggets/nickel)"><span class="slot-label">#nuggets/nickel</span></div><div class="slot" title="#nuggets/nickel (#c:nuggets/nickel)"><span class="slot-label">#nuggets/nickel</span></div><div class="slot" title="#nuggets/nickel (#c:nuggets/nickel)"><span class="slot-label">#nuggets/nickel</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Nickel Ingot (moremekanismprocessing:nickel_ingot)">
+            <img class="mc-icon" src="../assets/icons/moremekanismprocessing/nickel_ingot.png" alt="" loading="lazy"><span class="slot-label">Nickel Ingot</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ostrum ingot moremekanismprocessing:ostrum_ingot 作業台（定形） #nuggets/ostrum #nuggets/ostrum #nuggets/ostrum #nuggets/ostrum ostrum nugget #nuggets/ostrum #nuggets/ostrum #nuggets/ostrum #nuggets/ostrum">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:ostrum_ingot">Ostrum Ingot</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#nuggets/ostrum (#c:nuggets/ostrum)"><span class="slot-label">#nuggets/ostrum</span></div><div class="slot" title="#nuggets/ostrum (#c:nuggets/ostrum)"><span class="slot-label">#nuggets/ostrum</span></div><div class="slot" title="#nuggets/ostrum (#c:nuggets/ostrum)"><span class="slot-label">#nuggets/ostrum</span></div><div class="slot" title="#nuggets/ostrum (#c:nuggets/ostrum)"><span class="slot-label">#nuggets/ostrum</span></div><div class="slot" title="Ostrum Nugget (moremekanismprocessing:ostrum_nugget)"><img class="mc-icon" src="../assets/icons/moremekanismprocessing/ostrum_nugget.png" alt="" loading="lazy"><span class="slot-label">Ostrum Nugget</span></div><div class="slot" title="#nuggets/ostrum (#c:nuggets/ostrum)"><span class="slot-label">#nuggets/ostrum</span></div><div class="slot" title="#nuggets/ostrum (#c:nuggets/ostrum)"><span class="slot-label">#nuggets/ostrum</span></div><div class="slot" title="#nuggets/ostrum (#c:nuggets/ostrum)"><span class="slot-label">#nuggets/ostrum</span></div><div class="slot" title="#nuggets/ostrum (#c:nuggets/ostrum)"><span class="slot-label">#nuggets/ostrum</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Ostrum Ingot (moremekanismprocessing:ostrum_ingot)">
+            <img class="mc-icon" src="../assets/icons/moremekanismprocessing/ostrum_ingot.png" alt="" loading="lazy"><span class="slot-label">Ostrum Ingot</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="silver ingot moremekanismprocessing:silver_ingot 作業台（定形） #nuggets/silver #nuggets/silver #nuggets/silver #nuggets/silver silver nugget #nuggets/silver #nuggets/silver #nuggets/silver #nuggets/silver">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:silver_ingot">Silver Ingot</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#nuggets/silver (#c:nuggets/silver)"><span class="slot-label">#nuggets/silver</span></div><div class="slot" title="#nuggets/silver (#c:nuggets/silver)"><span class="slot-label">#nuggets/silver</span></div><div class="slot" title="#nuggets/silver (#c:nuggets/silver)"><span class="slot-label">#nuggets/silver</span></div><div class="slot" title="#nuggets/silver (#c:nuggets/silver)"><span class="slot-label">#nuggets/silver</span></div><div class="slot" title="Silver Nugget (moremekanismprocessing:silver_nugget)"><img class="mc-icon" src="../assets/icons/moremekanismprocessing/silver_nugget.png" alt="" loading="lazy"><span class="slot-label">Silver Nugget</span></div><div class="slot" title="#nuggets/silver (#c:nuggets/silver)"><span class="slot-label">#nuggets/silver</span></div><div class="slot" title="#nuggets/silver (#c:nuggets/silver)"><span class="slot-label">#nuggets/silver</span></div><div class="slot" title="#nuggets/silver (#c:nuggets/silver)"><span class="slot-label">#nuggets/silver</span></div><div class="slot" title="#nuggets/silver (#c:nuggets/silver)"><span class="slot-label">#nuggets/silver</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Silver Ingot (moremekanismprocessing:silver_ingot)">
+            <img class="mc-icon" src="../assets/icons/moremekanismprocessing/silver_ingot.png" alt="" loading="lazy"><span class="slot-label">Silver Ingot</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="bismuth ingot moremekanismprocessing:bismuth_ingot 作業台（定形） #nuggets/bismuth #nuggets/bismuth #nuggets/bismuth #nuggets/bismuth bismuth nugget #nuggets/bismuth #nuggets/bismuth #nuggets/bismuth #nuggets/bismuth">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:bismuth_ingot">Bismuth Ingot</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#nuggets/bismuth (#c:nuggets/bismuth)"><span class="slot-label">#nuggets/bismuth</span></div><div class="slot" title="#nuggets/bismuth (#c:nuggets/bismuth)"><span class="slot-label">#nuggets/bismuth</span></div><div class="slot" title="#nuggets/bismuth (#c:nuggets/bismuth)"><span class="slot-label">#nuggets/bismuth</span></div><div class="slot" title="#nuggets/bismuth (#c:nuggets/bismuth)"><span class="slot-label">#nuggets/bismuth</span></div><div class="slot" title="Bismuth Nugget (moremekanismprocessing:bismuth_nugget)"><img class="mc-icon" src="../assets/icons/moremekanismprocessing/bismuth_nugget.png" alt="" loading="lazy"><span class="slot-label">Bismuth Nugget</span></div><div class="slot" title="#nuggets/bismuth (#c:nuggets/bismuth)"><span class="slot-label">#nuggets/bismuth</span></div><div class="slot" title="#nuggets/bismuth (#c:nuggets/bismuth)"><span class="slot-label">#nuggets/bismuth</span></div><div class="slot" title="#nuggets/bismuth (#c:nuggets/bismuth)"><span class="slot-label">#nuggets/bismuth</span></div><div class="slot" title="#nuggets/bismuth (#c:nuggets/bismuth)"><span class="slot-label">#nuggets/bismuth</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Bismuth Ingot (moremekanismprocessing:bismuth_ingot)">
+            <img class="mc-icon" src="../assets/icons/moremekanismprocessing/bismuth_ingot.png" alt="" loading="lazy"><span class="slot-label">Bismuth Ingot</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="iridium ingot moremekanismprocessing:iridium_ingot 作業台（定形） #nuggets/iridium #nuggets/iridium #nuggets/iridium #nuggets/iridium iridium nugget #nuggets/iridium #nuggets/iridium #nuggets/iridium #nuggets/iridium">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:iridium_ingot">Iridium Ingot</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#nuggets/iridium (#c:nuggets/iridium)"><span class="slot-label">#nuggets/iridium</span></div><div class="slot" title="#nuggets/iridium (#c:nuggets/iridium)"><span class="slot-label">#nuggets/iridium</span></div><div class="slot" title="#nuggets/iridium (#c:nuggets/iridium)"><span class="slot-label">#nuggets/iridium</span></div><div class="slot" title="#nuggets/iridium (#c:nuggets/iridium)"><span class="slot-label">#nuggets/iridium</span></div><div class="slot" title="Iridium Nugget (moremekanismprocessing:iridium_nugget)"><img class="mc-icon" src="../assets/icons/moremekanismprocessing/iridium_nugget.png" alt="" loading="lazy"><span class="slot-label">Iridium Nugget</span></div><div class="slot" title="#nuggets/iridium (#c:nuggets/iridium)"><span class="slot-label">#nuggets/iridium</span></div><div class="slot" title="#nuggets/iridium (#c:nuggets/iridium)"><span class="slot-label">#nuggets/iridium</span></div><div class="slot" title="#nuggets/iridium (#c:nuggets/iridium)"><span class="slot-label">#nuggets/iridium</span></div><div class="slot" title="#nuggets/iridium (#c:nuggets/iridium)"><span class="slot-label">#nuggets/iridium</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Iridium Ingot (moremekanismprocessing:iridium_ingot)">
+            <img class="mc-icon" src="../assets/icons/moremekanismprocessing/iridium_ingot.png" alt="" loading="lazy"><span class="slot-label">Iridium Ingot</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="lithium ingot moremekanismprocessing:lithium_ingot 作業台（定形） #nuggets/lithium #nuggets/lithium #nuggets/lithium #nuggets/lithium lithium nugget #nuggets/lithium #nuggets/lithium #nuggets/lithium #nuggets/lithium">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:lithium_ingot">Lithium Ingot</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#nuggets/lithium (#c:nuggets/lithium)"><span class="slot-label">#nuggets/lithium</span></div><div class="slot" title="#nuggets/lithium (#c:nuggets/lithium)"><span class="slot-label">#nuggets/lithium</span></div><div class="slot" title="#nuggets/lithium (#c:nuggets/lithium)"><span class="slot-label">#nuggets/lithium</span></div><div class="slot" title="#nuggets/lithium (#c:nuggets/lithium)"><span class="slot-label">#nuggets/lithium</span></div><div class="slot" title="Lithium Nugget (moremekanismprocessing:lithium_nugget)"><img class="mc-icon" src="../assets/icons/moremekanismprocessing/lithium_nugget.png" alt="" loading="lazy"><span class="slot-label">Lithium Nugget</span></div><div class="slot" title="#nuggets/lithium (#c:nuggets/lithium)"><span class="slot-label">#nuggets/lithium</span></div><div class="slot" title="#nuggets/lithium (#c:nuggets/lithium)"><span class="slot-label">#nuggets/lithium</span></div><div class="slot" title="#nuggets/lithium (#c:nuggets/lithium)"><span class="slot-label">#nuggets/lithium</span></div><div class="slot" title="#nuggets/lithium (#c:nuggets/lithium)"><span class="slot-label">#nuggets/lithium</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Lithium Ingot (moremekanismprocessing:lithium_ingot)">
+            <img class="mc-icon" src="../assets/icons/moremekanismprocessing/lithium_ingot.png" alt="" loading="lazy"><span class="slot-label">Lithium Ingot</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="thorium ingot moremekanismprocessing:thorium_ingot 作業台（定形） #nuggets/thorium #nuggets/thorium #nuggets/thorium #nuggets/thorium thorium nugget #nuggets/thorium #nuggets/thorium #nuggets/thorium #nuggets/thorium">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:thorium_ingot">Thorium Ingot</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#nuggets/thorium (#c:nuggets/thorium)"><span class="slot-label">#nuggets/thorium</span></div><div class="slot" title="#nuggets/thorium (#c:nuggets/thorium)"><span class="slot-label">#nuggets/thorium</span></div><div class="slot" title="#nuggets/thorium (#c:nuggets/thorium)"><span class="slot-label">#nuggets/thorium</span></div><div class="slot" title="#nuggets/thorium (#c:nuggets/thorium)"><span class="slot-label">#nuggets/thorium</span></div><div class="slot" title="Thorium Nugget (moremekanismprocessing:thorium_nugget)"><img class="mc-icon" src="../assets/icons/moremekanismprocessing/thorium_nugget.png" alt="" loading="lazy"><span class="slot-label">Thorium Nugget</span></div><div class="slot" title="#nuggets/thorium (#c:nuggets/thorium)"><span class="slot-label">#nuggets/thorium</span></div><div class="slot" title="#nuggets/thorium (#c:nuggets/thorium)"><span class="slot-label">#nuggets/thorium</span></div><div class="slot" title="#nuggets/thorium (#c:nuggets/thorium)"><span class="slot-label">#nuggets/thorium</span></div><div class="slot" title="#nuggets/thorium (#c:nuggets/thorium)"><span class="slot-label">#nuggets/thorium</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Thorium Ingot (moremekanismprocessing:thorium_ingot)">
+            <img class="mc-icon" src="../assets/icons/moremekanismprocessing/thorium_ingot.png" alt="" loading="lazy"><span class="slot-label">Thorium Ingot</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="aluminum ingot moremekanismprocessing:aluminum_ingot 作業台（定形） #nuggets/aluminum #nuggets/aluminum #nuggets/aluminum #nuggets/aluminum aluminum nugget #nuggets/aluminum #nuggets/aluminum #nuggets/aluminum #nuggets/aluminum">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:aluminum_ingot">Aluminum Ingot</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#nuggets/aluminum (#c:nuggets/aluminum)"><span class="slot-label">#nuggets/aluminum</span></div><div class="slot" title="#nuggets/aluminum (#c:nuggets/aluminum)"><span class="slot-label">#nuggets/aluminum</span></div><div class="slot" title="#nuggets/aluminum (#c:nuggets/aluminum)"><span class="slot-label">#nuggets/aluminum</span></div><div class="slot" title="#nuggets/aluminum (#c:nuggets/aluminum)"><span class="slot-label">#nuggets/aluminum</span></div><div class="slot" title="Aluminum Nugget (moremekanismprocessing:aluminum_nugget)"><img class="mc-icon" src="../assets/icons/moremekanismprocessing/aluminum_nugget.png" alt="" loading="lazy"><span class="slot-label">Aluminum Nugget</span></div><div class="slot" title="#nuggets/aluminum (#c:nuggets/aluminum)"><span class="slot-label">#nuggets/aluminum</span></div><div class="slot" title="#nuggets/aluminum (#c:nuggets/aluminum)"><span class="slot-label">#nuggets/aluminum</span></div><div class="slot" title="#nuggets/aluminum (#c:nuggets/aluminum)"><span class="slot-label">#nuggets/aluminum</span></div><div class="slot" title="#nuggets/aluminum (#c:nuggets/aluminum)"><span class="slot-label">#nuggets/aluminum</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Aluminum Ingot (moremekanismprocessing:aluminum_ingot)">
+            <img class="mc-icon" src="../assets/icons/moremekanismprocessing/aluminum_ingot.png" alt="" loading="lazy"><span class="slot-label">Aluminum Ingot</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="antimony ingot moremekanismprocessing:antimony_ingot 作業台（定形） #nuggets/antimony #nuggets/antimony #nuggets/antimony #nuggets/antimony antimony nugget #nuggets/antimony #nuggets/antimony #nuggets/antimony #nuggets/antimony">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:antimony_ingot">Antimony Ingot</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#nuggets/antimony (#c:nuggets/antimony)"><span class="slot-label">#nuggets/antimony</span></div><div class="slot" title="#nuggets/antimony (#c:nuggets/antimony)"><span class="slot-label">#nuggets/antimony</span></div><div class="slot" title="#nuggets/antimony (#c:nuggets/antimony)"><span class="slot-label">#nuggets/antimony</span></div><div class="slot" title="#nuggets/antimony (#c:nuggets/antimony)"><span class="slot-label">#nuggets/antimony</span></div><div class="slot" title="Antimony Nugget (moremekanismprocessing:antimony_nugget)"><img class="mc-icon" src="../assets/icons/moremekanismprocessing/antimony_nugget.png" alt="" loading="lazy"><span class="slot-label">Antimony Nugget</span></div><div class="slot" title="#nuggets/antimony (#c:nuggets/antimony)"><span class="slot-label">#nuggets/antimony</span></div><div class="slot" title="#nuggets/antimony (#c:nuggets/antimony)"><span class="slot-label">#nuggets/antimony</span></div><div class="slot" title="#nuggets/antimony (#c:nuggets/antimony)"><span class="slot-label">#nuggets/antimony</span></div><div class="slot" title="#nuggets/antimony (#c:nuggets/antimony)"><span class="slot-label">#nuggets/antimony</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Antimony Ingot (moremekanismprocessing:antimony_ingot)">
+            <img class="mc-icon" src="../assets/icons/moremekanismprocessing/antimony_ingot.png" alt="" loading="lazy"><span class="slot-label">Antimony Ingot</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="calorite ingot moremekanismprocessing:calorite_ingot 作業台（定形） #nuggets/calorite #nuggets/calorite #nuggets/calorite #nuggets/calorite calorite nugget #nuggets/calorite #nuggets/calorite #nuggets/calorite #nuggets/calorite">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:calorite_ingot">Calorite Ingot</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#nuggets/calorite (#c:nuggets/calorite)"><span class="slot-label">#nuggets/calorite</span></div><div class="slot" title="#nuggets/calorite (#c:nuggets/calorite)"><span class="slot-label">#nuggets/calorite</span></div><div class="slot" title="#nuggets/calorite (#c:nuggets/calorite)"><span class="slot-label">#nuggets/calorite</span></div><div class="slot" title="#nuggets/calorite (#c:nuggets/calorite)"><span class="slot-label">#nuggets/calorite</span></div><div class="slot" title="Calorite Nugget (moremekanismprocessing:calorite_nugget)"><img class="mc-icon" src="../assets/icons/moremekanismprocessing/calorite_nugget.png" alt="" loading="lazy"><span class="slot-label">Calorite Nugget</span></div><div class="slot" title="#nuggets/calorite (#c:nuggets/calorite)"><span class="slot-label">#nuggets/calorite</span></div><div class="slot" title="#nuggets/calorite (#c:nuggets/calorite)"><span class="slot-label">#nuggets/calorite</span></div><div class="slot" title="#nuggets/calorite (#c:nuggets/calorite)"><span class="slot-label">#nuggets/calorite</span></div><div class="slot" title="#nuggets/calorite (#c:nuggets/calorite)"><span class="slot-label">#nuggets/calorite</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Calorite Ingot (moremekanismprocessing:calorite_ingot)">
+            <img class="mc-icon" src="../assets/icons/moremekanismprocessing/calorite_ingot.png" alt="" loading="lazy"><span class="slot-label">Calorite Ingot</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="platinum ingot moremekanismprocessing:platinum_ingot 作業台（定形） #nuggets/platinum #nuggets/platinum #nuggets/platinum #nuggets/platinum platinum nugget #nuggets/platinum #nuggets/platinum #nuggets/platinum #nuggets/platinum">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:platinum_ingot">Platinum Ingot</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#nuggets/platinum (#c:nuggets/platinum)"><span class="slot-label">#nuggets/platinum</span></div><div class="slot" title="#nuggets/platinum (#c:nuggets/platinum)"><span class="slot-label">#nuggets/platinum</span></div><div class="slot" title="#nuggets/platinum (#c:nuggets/platinum)"><span class="slot-label">#nuggets/platinum</span></div><div class="slot" title="#nuggets/platinum (#c:nuggets/platinum)"><span class="slot-label">#nuggets/platinum</span></div><div class="slot" title="Platinum Nugget (moremekanismprocessing:platinum_nugget)"><img class="mc-icon" src="../assets/icons/moremekanismprocessing/platinum_nugget.png" alt="" loading="lazy"><span class="slot-label">Platinum Nugget</span></div><div class="slot" title="#nuggets/platinum (#c:nuggets/platinum)"><span class="slot-label">#nuggets/platinum</span></div><div class="slot" title="#nuggets/platinum (#c:nuggets/platinum)"><span class="slot-label">#nuggets/platinum</span></div><div class="slot" title="#nuggets/platinum (#c:nuggets/platinum)"><span class="slot-label">#nuggets/platinum</span></div><div class="slot" title="#nuggets/platinum (#c:nuggets/platinum)"><span class="slot-label">#nuggets/platinum</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Platinum Ingot (moremekanismprocessing:platinum_ingot)">
+            <img class="mc-icon" src="../assets/icons/moremekanismprocessing/platinum_ingot.png" alt="" loading="lazy"><span class="slot-label">Platinum Ingot</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="titanium ingot moremekanismprocessing:titanium_ingot 作業台（定形） #nuggets/titanium #nuggets/titanium #nuggets/titanium #nuggets/titanium titanium nugget #nuggets/titanium #nuggets/titanium #nuggets/titanium #nuggets/titanium">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:titanium_ingot">Titanium Ingot</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#nuggets/titanium (#c:nuggets/titanium)"><span class="slot-label">#nuggets/titanium</span></div><div class="slot" title="#nuggets/titanium (#c:nuggets/titanium)"><span class="slot-label">#nuggets/titanium</span></div><div class="slot" title="#nuggets/titanium (#c:nuggets/titanium)"><span class="slot-label">#nuggets/titanium</span></div><div class="slot" title="#nuggets/titanium (#c:nuggets/titanium)"><span class="slot-label">#nuggets/titanium</span></div><div class="slot" title="Titanium Nugget (moremekanismprocessing:titanium_nugget)"><img class="mc-icon" src="../assets/icons/moremekanismprocessing/titanium_nugget.png" alt="" loading="lazy"><span class="slot-label">Titanium Nugget</span></div><div class="slot" title="#nuggets/titanium (#c:nuggets/titanium)"><span class="slot-label">#nuggets/titanium</span></div><div class="slot" title="#nuggets/titanium (#c:nuggets/titanium)"><span class="slot-label">#nuggets/titanium</span></div><div class="slot" title="#nuggets/titanium (#c:nuggets/titanium)"><span class="slot-label">#nuggets/titanium</span></div><div class="slot" title="#nuggets/titanium (#c:nuggets/titanium)"><span class="slot-label">#nuggets/titanium</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Titanium Ingot (moremekanismprocessing:titanium_ingot)">
+            <img class="mc-icon" src="../assets/icons/moremekanismprocessing/titanium_ingot.png" alt="" loading="lazy"><span class="slot-label">Titanium Ingot</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="tungsten ingot moremekanismprocessing:tungsten_ingot 作業台（定形） #nuggets/tungsten #nuggets/tungsten #nuggets/tungsten #nuggets/tungsten tungsten nugget #nuggets/tungsten #nuggets/tungsten #nuggets/tungsten #nuggets/tungsten">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:tungsten_ingot">Tungsten Ingot</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#nuggets/tungsten (#c:nuggets/tungsten)"><span class="slot-label">#nuggets/tungsten</span></div><div class="slot" title="#nuggets/tungsten (#c:nuggets/tungsten)"><span class="slot-label">#nuggets/tungsten</span></div><div class="slot" title="#nuggets/tungsten (#c:nuggets/tungsten)"><span class="slot-label">#nuggets/tungsten</span></div><div class="slot" title="#nuggets/tungsten (#c:nuggets/tungsten)"><span class="slot-label">#nuggets/tungsten</span></div><div class="slot" title="Tungsten Nugget (moremekanismprocessing:tungsten_nugget)"><img class="mc-icon" src="../assets/icons/moremekanismprocessing/tungsten_nugget.png" alt="" loading="lazy"><span class="slot-label">Tungsten Nugget</span></div><div class="slot" title="#nuggets/tungsten (#c:nuggets/tungsten)"><span class="slot-label">#nuggets/tungsten</span></div><div class="slot" title="#nuggets/tungsten (#c:nuggets/tungsten)"><span class="slot-label">#nuggets/tungsten</span></div><div class="slot" title="#nuggets/tungsten (#c:nuggets/tungsten)"><span class="slot-label">#nuggets/tungsten</span></div><div class="slot" title="#nuggets/tungsten (#c:nuggets/tungsten)"><span class="slot-label">#nuggets/tungsten</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Tungsten Ingot (moremekanismprocessing:tungsten_ingot)">
+            <img class="mc-icon" src="../assets/icons/moremekanismprocessing/tungsten_ingot.png" alt="" loading="lazy"><span class="slot-label">Tungsten Ingot</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="draconium ingot moremekanismprocessing:draconium_ingot 作業台（定形） #nuggets/draconium #nuggets/draconium #nuggets/draconium #nuggets/draconium draconium nugget #nuggets/draconium #nuggets/draconium #nuggets/draconium #nuggets/draconium">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:draconium_ingot">Draconium Ingot</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#nuggets/draconium (#c:nuggets/draconium)"><span class="slot-label">#nuggets/draconium</span></div><div class="slot" title="#nuggets/draconium (#c:nuggets/draconium)"><span class="slot-label">#nuggets/draconium</span></div><div class="slot" title="#nuggets/draconium (#c:nuggets/draconium)"><span class="slot-label">#nuggets/draconium</span></div><div class="slot" title="#nuggets/draconium (#c:nuggets/draconium)"><span class="slot-label">#nuggets/draconium</span></div><div class="slot" title="Draconium Nugget (moremekanismprocessing:draconium_nugget)"><img class="mc-icon" src="../assets/icons/moremekanismprocessing/draconium_nugget.png" alt="" loading="lazy"><span class="slot-label">Draconium Nugget</span></div><div class="slot" title="#nuggets/draconium (#c:nuggets/draconium)"><span class="slot-label">#nuggets/draconium</span></div><div class="slot" title="#nuggets/draconium (#c:nuggets/draconium)"><span class="slot-label">#nuggets/draconium</span></div><div class="slot" title="#nuggets/draconium (#c:nuggets/draconium)"><span class="slot-label">#nuggets/draconium</span></div><div class="slot" title="#nuggets/draconium (#c:nuggets/draconium)"><span class="slot-label">#nuggets/draconium</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Draconium Ingot (moremekanismprocessing:draconium_ingot)">
+            <img class="mc-icon" src="../assets/icons/moremekanismprocessing/draconium_ingot.png" alt="" loading="lazy"><span class="slot-label">Draconium Ingot</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="magnesium ingot moremekanismprocessing:magnesium_ingot 作業台（定形） #nuggets/magnesium #nuggets/magnesium #nuggets/magnesium #nuggets/magnesium magnesium nugget #nuggets/magnesium #nuggets/magnesium #nuggets/magnesium #nuggets/magnesium">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:magnesium_ingot">Magnesium Ingot</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#nuggets/magnesium (#c:nuggets/magnesium)"><span class="slot-label">#nuggets/magnesium</span></div><div class="slot" title="#nuggets/magnesium (#c:nuggets/magnesium)"><span class="slot-label">#nuggets/magnesium</span></div><div class="slot" title="#nuggets/magnesium (#c:nuggets/magnesium)"><span class="slot-label">#nuggets/magnesium</span></div><div class="slot" title="#nuggets/magnesium (#c:nuggets/magnesium)"><span class="slot-label">#nuggets/magnesium</span></div><div class="slot" title="Magnesium Nugget (moremekanismprocessing:magnesium_nugget)"><img class="mc-icon" src="../assets/icons/moremekanismprocessing/magnesium_nugget.png" alt="" loading="lazy"><span class="slot-label">Magnesium Nugget</span></div><div class="slot" title="#nuggets/magnesium (#c:nuggets/magnesium)"><span class="slot-label">#nuggets/magnesium</span></div><div class="slot" title="#nuggets/magnesium (#c:nuggets/magnesium)"><span class="slot-label">#nuggets/magnesium</span></div><div class="slot" title="#nuggets/magnesium (#c:nuggets/magnesium)"><span class="slot-label">#nuggets/magnesium</span></div><div class="slot" title="#nuggets/magnesium (#c:nuggets/magnesium)"><span class="slot-label">#nuggets/magnesium</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Magnesium Ingot (moremekanismprocessing:magnesium_ingot)">
+            <img class="mc-icon" src="../assets/icons/moremekanismprocessing/magnesium_ingot.png" alt="" loading="lazy"><span class="slot-label">Magnesium Ingot</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="palladium ingot moremekanismprocessing:palladium_ingot 作業台（定形） #nuggets/palladium #nuggets/palladium #nuggets/palladium #nuggets/palladium palladium nugget #nuggets/palladium #nuggets/palladium #nuggets/palladium #nuggets/palladium">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:palladium_ingot">Palladium Ingot</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#nuggets/palladium (#c:nuggets/palladium)"><span class="slot-label">#nuggets/palladium</span></div><div class="slot" title="#nuggets/palladium (#c:nuggets/palladium)"><span class="slot-label">#nuggets/palladium</span></div><div class="slot" title="#nuggets/palladium (#c:nuggets/palladium)"><span class="slot-label">#nuggets/palladium</span></div><div class="slot" title="#nuggets/palladium (#c:nuggets/palladium)"><span class="slot-label">#nuggets/palladium</span></div><div class="slot" title="Palladium Nugget (moremekanismprocessing:palladium_nugget)"><img class="mc-icon" src="../assets/icons/moremekanismprocessing/palladium_nugget.png" alt="" loading="lazy"><span class="slot-label">Palladium Nugget</span></div><div class="slot" title="#nuggets/palladium (#c:nuggets/palladium)"><span class="slot-label">#nuggets/palladium</span></div><div class="slot" title="#nuggets/palladium (#c:nuggets/palladium)"><span class="slot-label">#nuggets/palladium</span></div><div class="slot" title="#nuggets/palladium (#c:nuggets/palladium)"><span class="slot-label">#nuggets/palladium</span></div><div class="slot" title="#nuggets/palladium (#c:nuggets/palladium)"><span class="slot-label">#nuggets/palladium</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Palladium Ingot (moremekanismprocessing:palladium_ingot)">
+            <img class="mc-icon" src="../assets/icons/moremekanismprocessing/palladium_ingot.png" alt="" loading="lazy"><span class="slot-label">Palladium Ingot</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="desh nugget moremekanismprocessing:desh_nugget 作業台（不定形） desh ingot">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:desh_nugget">Desh Nugget ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="moremekanismprocessing:desh_ingot"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/desh_ingot.png" alt="" loading="lazy"><span>Desh Ingot</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="moremekanismprocessing:desh_nugget"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/desh_nugget.png" alt="" loading="lazy"><span>Desh Nugget ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="zinc nugget moremekanismprocessing:zinc_nugget 作業台（不定形） zinc ingot">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:zinc_nugget">Zinc Nugget ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="moremekanismprocessing:zinc_ingot"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/zinc_ingot.png" alt="" loading="lazy"><span>Zinc Ingot</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="moremekanismprocessing:zinc_nugget"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/zinc_nugget.png" alt="" loading="lazy"><span>Zinc Nugget ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="boron nugget moremekanismprocessing:boron_nugget 作業台（不定形） boron ingot">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:boron_nugget">Boron Nugget ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="moremekanismprocessing:boron_ingot"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/boron_ingot.png" alt="" loading="lazy"><span>Boron Ingot</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="moremekanismprocessing:boron_nugget"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/boron_nugget.png" alt="" loading="lazy"><span>Boron Nugget ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="cobalt nugget moremekanismprocessing:cobalt_nugget 作業台（不定形） cobalt ingot">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:cobalt_nugget">Cobalt Nugget ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="moremekanismprocessing:cobalt_ingot"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/cobalt_ingot.png" alt="" loading="lazy"><span>Cobalt Ingot</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="moremekanismprocessing:cobalt_nugget"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/cobalt_nugget.png" alt="" loading="lazy"><span>Cobalt Nugget ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="nickel nugget moremekanismprocessing:nickel_nugget 作業台（不定形） nickel ingot">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:nickel_nugget">Nickel Nugget ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="moremekanismprocessing:nickel_ingot"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/nickel_ingot.png" alt="" loading="lazy"><span>Nickel Ingot</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="moremekanismprocessing:nickel_nugget"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/nickel_nugget.png" alt="" loading="lazy"><span>Nickel Nugget ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ostrum nugget moremekanismprocessing:ostrum_nugget 作業台（不定形） ostrum ingot">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:ostrum_nugget">Ostrum Nugget ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="moremekanismprocessing:ostrum_ingot"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/ostrum_ingot.png" alt="" loading="lazy"><span>Ostrum Ingot</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="moremekanismprocessing:ostrum_nugget"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/ostrum_nugget.png" alt="" loading="lazy"><span>Ostrum Nugget ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="silver nugget moremekanismprocessing:silver_nugget 作業台（不定形） silver ingot">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:silver_nugget">Silver Nugget ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="moremekanismprocessing:silver_ingot"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/silver_ingot.png" alt="" loading="lazy"><span>Silver Ingot</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="moremekanismprocessing:silver_nugget"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/silver_nugget.png" alt="" loading="lazy"><span>Silver Nugget ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="bismuth nugget moremekanismprocessing:bismuth_nugget 作業台（不定形） bismuth ingot">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:bismuth_nugget">Bismuth Nugget ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="moremekanismprocessing:bismuth_ingot"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/bismuth_ingot.png" alt="" loading="lazy"><span>Bismuth Ingot</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="moremekanismprocessing:bismuth_nugget"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/bismuth_nugget.png" alt="" loading="lazy"><span>Bismuth Nugget ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="iridium nugget moremekanismprocessing:iridium_nugget 作業台（不定形） iridium ingot">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:iridium_nugget">Iridium Nugget ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="moremekanismprocessing:iridium_ingot"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/iridium_ingot.png" alt="" loading="lazy"><span>Iridium Ingot</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="moremekanismprocessing:iridium_nugget"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/iridium_nugget.png" alt="" loading="lazy"><span>Iridium Nugget ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="lithium nugget moremekanismprocessing:lithium_nugget 作業台（不定形） lithium ingot">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:lithium_nugget">Lithium Nugget ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="moremekanismprocessing:lithium_ingot"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/lithium_ingot.png" alt="" loading="lazy"><span>Lithium Ingot</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="moremekanismprocessing:lithium_nugget"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/lithium_nugget.png" alt="" loading="lazy"><span>Lithium Nugget ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="thorium nugget moremekanismprocessing:thorium_nugget 作業台（不定形） thorium ingot">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:thorium_nugget">Thorium Nugget ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="moremekanismprocessing:thorium_ingot"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/thorium_ingot.png" alt="" loading="lazy"><span>Thorium Ingot</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="moremekanismprocessing:thorium_nugget"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/thorium_nugget.png" alt="" loading="lazy"><span>Thorium Nugget ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="aluminum nugget moremekanismprocessing:aluminum_nugget 作業台（不定形） aluminum ingot">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:aluminum_nugget">Aluminum Nugget ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="moremekanismprocessing:aluminum_ingot"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/aluminum_ingot.png" alt="" loading="lazy"><span>Aluminum Ingot</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="moremekanismprocessing:aluminum_nugget"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/aluminum_nugget.png" alt="" loading="lazy"><span>Aluminum Nugget ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="antimony nugget moremekanismprocessing:antimony_nugget 作業台（不定形） antimony ingot">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:antimony_nugget">Antimony Nugget ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="moremekanismprocessing:antimony_ingot"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/antimony_ingot.png" alt="" loading="lazy"><span>Antimony Ingot</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="moremekanismprocessing:antimony_nugget"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/antimony_nugget.png" alt="" loading="lazy"><span>Antimony Nugget ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="calorite nugget moremekanismprocessing:calorite_nugget 作業台（不定形） calorite ingot">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:calorite_nugget">Calorite Nugget ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="moremekanismprocessing:calorite_ingot"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/calorite_ingot.png" alt="" loading="lazy"><span>Calorite Ingot</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="moremekanismprocessing:calorite_nugget"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/calorite_nugget.png" alt="" loading="lazy"><span>Calorite Nugget ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="platinum nugget moremekanismprocessing:platinum_nugget 作業台（不定形） platinum ingot">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:platinum_nugget">Platinum Nugget ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="moremekanismprocessing:platinum_ingot"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/platinum_ingot.png" alt="" loading="lazy"><span>Platinum Ingot</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="moremekanismprocessing:platinum_nugget"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/platinum_nugget.png" alt="" loading="lazy"><span>Platinum Nugget ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="titanium nugget moremekanismprocessing:titanium_nugget 作業台（不定形） titanium ingot">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:titanium_nugget">Titanium Nugget ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="moremekanismprocessing:titanium_ingot"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/titanium_ingot.png" alt="" loading="lazy"><span>Titanium Ingot</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="moremekanismprocessing:titanium_nugget"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/titanium_nugget.png" alt="" loading="lazy"><span>Titanium Nugget ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="tungsten nugget moremekanismprocessing:tungsten_nugget 作業台（不定形） tungsten ingot">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:tungsten_nugget">Tungsten Nugget ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="moremekanismprocessing:tungsten_ingot"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/tungsten_ingot.png" alt="" loading="lazy"><span>Tungsten Ingot</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="moremekanismprocessing:tungsten_nugget"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/tungsten_nugget.png" alt="" loading="lazy"><span>Tungsten Nugget ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="draconium nugget moremekanismprocessing:draconium_nugget 作業台（不定形） draconium ingot">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:draconium_nugget">Draconium Nugget ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="moremekanismprocessing:draconium_ingot"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/draconium_ingot.png" alt="" loading="lazy"><span>Draconium Ingot</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="moremekanismprocessing:draconium_nugget"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/draconium_nugget.png" alt="" loading="lazy"><span>Draconium Nugget ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="magnesium nugget moremekanismprocessing:magnesium_nugget 作業台（不定形） magnesium ingot">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:magnesium_nugget">Magnesium Nugget ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="moremekanismprocessing:magnesium_ingot"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/magnesium_ingot.png" alt="" loading="lazy"><span>Magnesium Ingot</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="moremekanismprocessing:magnesium_nugget"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/magnesium_nugget.png" alt="" loading="lazy"><span>Magnesium Nugget ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="palladium nugget moremekanismprocessing:palladium_nugget 作業台（不定形） palladium ingot">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="moremekanismprocessing:palladium_nugget">Palladium Nugget ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="moremekanismprocessing:palladium_ingot"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/palladium_ingot.png" alt="" loading="lazy"><span>Palladium Ingot</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="moremekanismprocessing:palladium_nugget"><img class="mc-icon-sm" src="../assets/icons/moremekanismprocessing/palladium_nugget.png" alt="" loading="lazy"><span>Palladium Nugget ×9</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="actuallyadditions.html">Actually Additions</a><a class="chip" href="advancedperipherals.html">Advanced Peripherals</a><a class="chip" href="computercraft.html">CC: Tweaked</a><a class="chip" href="cfm_wap.html">CFM Refurbished: Watt about Power?</a><a class="chip" href="cognition.html">Cognition</a><a class="chip" href="compactmachines.html">Compact Machines</a><a class="chip" href="create.html">Create</a><a class="chip" href="createaddition.html">Create Crafts &amp; Additions</a><a class="chip" href="createdeco.html">Create Deco</a><a class="chip" href="createcasing.html">Create Encased</a><a class="chip" href="createultimine.html">Create Ultimine</a><a class="chip" href="bellsandwhistles.html">Create: Bells &amp; Whistles</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

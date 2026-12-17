@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FramedBlocks | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 建築・装飾・ツール / <strong>FramedBlocks</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">建築・装飾・ツール</span>
+      <h1>FramedBlocks</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">階段・斜面・柱など多彩な形状の枠ブロックに任意のブロックの見た目を貼れる</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>framedblocks</code></div>
+        <div class="meta-item"><span>バージョン</span><code>10.6.2</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>715 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>athena, atlasviewer, buildinggadgets, create, diagonalblocks, emi, jei, rei, amendments, ae2</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>FramedBlocks-10.6.2.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 39 / 715 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 715 件のうち、代表的な 39 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">39</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (13)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (13)</button><button class="chip type-chip" data-type="rotate shape">rotate shape (13)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="額縁付きの斧 framedblocks:framed_axe 作業台（定形） 鉄インゴット 鉄インゴット 鉄インゴット フレーム付きキューブ フレーム付きキューブ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_axe">額縁付きの斧</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="額縁付きの斧 (framedblocks:framed_axe)">
+            <img class="mc-icon" src="../assets/icons/framedblocks/framed_axe.png" alt="" loading="lazy"><span class="slot-label">額縁付きの斧</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="額縁付きの鍵 framedblocks:framed_key 作業台（定形） 棒 棒 フレーム付きキューブ 鉄塊 鉄塊">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_key">額縁付きの鍵</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="額縁付きの鍵 (framedblocks:framed_key)">
+            <img class="mc-icon" src="../assets/icons/framedblocks/framed_key.png" alt="" loading="lazy"><span class="slot-label">額縁付きの鍵</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="フレーム付きバー framedblocks:framed_bars 作業台（定形） フレーム付きキューブ フレーム付きキューブ フレーム付きキューブ フレーム付きキューブ フレーム付きキューブ フレーム付きキューブ フレーム付きキューブ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_bars">フレーム付きバー ×16</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot empty"></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot empty"></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="フレーム付きバー ×16 (framedblocks:framed_bars)">
+            <img class="mc-icon" src="../assets/icons/framedblocks/framed_bars.png" alt="" loading="lazy"><span class="slot-label">フレーム付きバー ×16</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="フレーム付きキューブ framedblocks:framed_cube 作業台（定形） 任意の板材 棒 任意の板材 棒 棒 任意の板材 棒 任意の板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_cube">フレーム付きキューブ ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="棒 (minecraft:stick)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="棒 (minecraft:stick)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot" title="棒 (minecraft:stick)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="棒 (minecraft:stick)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="フレーム付きキューブ ×4 (framedblocks:framed_cube)">
+            <img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="枠付きドア framedblocks:framed_door 作業台（定形） フレーム付きキューブ フレーム付きキューブ フレーム付きキューブ フレーム付きキューブ フレーム付きキューブ フレーム付きキューブ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_door">枠付きドア ×3</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot empty"></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot empty"></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="枠付きドア ×3 (framedblocks:framed_door)">
+            <img class="mc-icon" src="../assets/icons/framedblocks/framed_door.png" alt="" loading="lazy"><span class="slot-label">枠付きドア ×3</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="枠付きゲート framedblocks:framed_gate 作業台（定形） 枠付きドア 枠付きドア 枠付きドア 枠付きドア">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_gate">枠付きゲート ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="枠付きドア (framedblocks:framed_door)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_door.png" alt="" loading="lazy"><span class="slot-label">枠付きドア</span></div><div class="slot" title="枠付きドア (framedblocks:framed_door)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_door.png" alt="" loading="lazy"><span class="slot-label">枠付きドア</span></div><div class="slot empty"></div><div class="slot" title="枠付きドア (framedblocks:framed_door)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_door.png" alt="" loading="lazy"><span class="slot-label">枠付きドア</span></div><div class="slot" title="枠付きドア (framedblocks:framed_door)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_door.png" alt="" loading="lazy"><span class="slot-label">枠付きドア</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="枠付きゲート ×4 (framedblocks:framed_gate)">
+            <img class="mc-icon" src="../assets/icons/framedblocks/framed_gate.png" alt="" loading="lazy"><span class="slot-label">枠付きゲート ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="額縁付き看板 framedblocks:framed_sign 作業台（定形） フレーム付きキューブ フレーム付きキューブ フレーム付きキューブ フレーム付きキューブ フレーム付きキューブ フレーム付きキューブ 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_sign">額縁付き看板 ×3</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot empty"></div><div class="slot" title="棒 (minecraft:stick)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="額縁付き看板 ×3 (framedblocks:framed_sign)">
+            <img class="mc-icon" src="../assets/icons/framedblocks/framed_sign.png" alt="" loading="lazy"><span class="slot-label">額縁付き看板 ×3</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="フレーム付き戦車 framedblocks:framed_tank 作業台（定形） フレーム付きキューブ #glass blocks/cheap フレーム付きキューブ #glass blocks/cheap バケツ #glass blocks/cheap フレーム付きキューブ #glass blocks/cheap フレーム付きキューブ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_tank">フレーム付き戦車</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot" title="#glass blocks/cheap (#c:glass_blocks/cheap)"><span class="slot-label">#glass blocks/cheap</span></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot" title="#glass blocks/cheap (#c:glass_blocks/cheap)"><span class="slot-label">#glass blocks/cheap</span></div><div class="slot" title="バケツ (minecraft:bucket)"><img class="mc-icon" src="../assets/icons/minecraft/bucket.png" alt="" loading="lazy"><span class="slot-label">バケツ</span></div><div class="slot" title="#glass blocks/cheap (#c:glass_blocks/cheap)"><span class="slot-label">#glass blocks/cheap</span></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot" title="#glass blocks/cheap (#c:glass_blocks/cheap)"><span class="slot-label">#glass blocks/cheap</span></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="フレーム付き戦車 (framedblocks:framed_tank)">
+            <img class="mc-icon" src="../assets/icons/framedblocks/framed_tank.png" alt="" loading="lazy"><span class="slot-label">フレーム付き戦車</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="フレーム付きチューブ framedblocks:framed_tube 作業台（定形） フレーム付きキューブ フレーム付きキューブ フレーム付きキューブ フレーム付きキューブ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_tube">フレーム付きチューブ ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot empty"></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot empty"></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot empty"></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="フレーム付きチューブ ×4 (framedblocks:framed_tube)">
+            <img class="mc-icon" src="../assets/icons/framedblocks/framed_tube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きチューブ ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="枠材のこぎり framedblocks:framing_saw 作業台（定形） 鉄インゴット フレーム付きキューブ フレーム付きキューブ フレーム付きキューブ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framing_saw">枠材のこぎり</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="枠材のこぎり (framedblocks:framing_saw)">
+            <img class="mc-icon" src="../assets/icons/framedblocks/framing_saw.png" alt="" loading="lazy"><span class="slot-label">枠材のこぎり</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="枠付きチェスト framedblocks:framed_chest 作業台（定形） フレーム付きキューブ フレーム付きキューブ フレーム付きキューブ フレーム付きキューブ フレーム付きキューブ フレーム付きキューブ フレーム付きキューブ フレーム付きキューブ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_chest">枠付きチェスト</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot empty"></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="枠付きチェスト (framedblocks:framed_chest)">
+            <img class="mc-icon" src="../assets/icons/framedblocks/framed_chest.png" alt="" loading="lazy"><span class="slot-label">枠付きチェスト</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="枠付きレバー framedblocks:framed_lever 作業台（定形） 棒 フレーム付きキューブ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_lever">枠付きレバー</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="棒 (minecraft:stick)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="フレーム付きキューブ (framedblocks:framed_cube)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span class="slot-label">フレーム付きキューブ</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="枠付きレバー (framedblocks:framed_lever)">
+            <img class="mc-icon" src="../assets/icons/framedblocks/framed_lever.png" alt="" loading="lazy"><span class="slot-label">枠付きレバー</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="フレーム付きプリズム framedblocks:framed_prism 作業台（定形） 枠付き斜面 枠付き斜面 額縁付きハンマー">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_prism">フレーム付きプリズム ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="枠付き斜面 (framedblocks:framed_slope)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_slope.png" alt="" loading="lazy"><span class="slot-label">枠付き斜面</span></div><div class="slot" title="枠付き斜面 (framedblocks:framed_slope)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_slope.png" alt="" loading="lazy"><span class="slot-label">枠付き斜面</span></div><div class="slot" title="額縁付きハンマー (framedblocks:framed_hammer)"><img class="mc-icon" src="../assets/icons/framedblocks/framed_hammer.png" alt="" loading="lazy"><span class="slot-label">額縁付きハンマー</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="フレーム付きプリズム ×2 (framedblocks:framed_prism)">
+            <img class="mc-icon" src="../assets/icons/framedblocks/framed_prism.png" alt="" loading="lazy"><span class="slot-label">フレーム付きプリズム ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="枠付きの柱 framedblocks:framed_post 作業台（不定形） 枠付きフェンス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_post">枠付きの柱</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="framedblocks:framed_fence"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_fence.png" alt="" loading="lazy"><span>枠付きフェンス</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="framedblocks:framed_post"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_post.png" alt="" loading="lazy"><span>枠付きの柱</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="フレーム付きボタン framedblocks:framed_button 作業台（不定形） フレーム付きキューブ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_button">フレーム付きボタン</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="framedblocks:framed_cube"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span>フレーム付きキューブ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="framedblocks:framed_button"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_button.png" alt="" loading="lazy"><span>フレーム付きボタン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="フレーム付きミニキューブ framedblocks:framed_mini_cube 作業台（不定形） フレーム付きキューブ 額縁付きハンマー">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_mini_cube">フレーム付きミニキューブ</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="framedblocks:framed_cube"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span>フレーム付きキューブ</span></span><span class="item-pill" title="framedblocks:framed_hammer"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_hammer.png" alt="" loading="lazy"><span>額縁付きハンマー</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="framedblocks:framed_mini_cube"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_mini_cube.png" alt="" loading="lazy"><span>フレーム付きミニキューブ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="枠付きハーフスロープ framedblocks:framed_half_slope 作業台（不定形） 枠付き斜面 額縁付きハンマー">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_half_slope">枠付きハーフスロープ ×2</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="framedblocks:framed_slope"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_slope.png" alt="" loading="lazy"><span>枠付き斜面</span></span><span class="item-pill" title="framedblocks:framed_hammer"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_hammer.png" alt="" loading="lazy"><span>額縁付きハンマー</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="framedblocks:framed_half_slope"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_half_slope.png" alt="" loading="lazy"><span>枠付きハーフスロープ ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="枠付きレールスロープ framedblocks:framed_rail_slope 作業台（不定形） 枠付き斜面 rail">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_rail_slope">枠付きレールスロープ</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="framedblocks:framed_slope"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_slope.png" alt="" loading="lazy"><span>枠付き斜面</span></span><span class="item-pill" title="minecraft:rail"><img class="mc-icon-sm" src="../assets/icons/minecraft/rail.png" alt="" loading="lazy"><span>Rail</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="framedblocks:framed_rail_slope"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_rail_slope.png" alt="" loading="lazy"><span>枠付きレールスロープ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="枠付きコーナーストリップ framedblocks:framed_corner_strip 作業台（不定形） 枠付き床板 額縁付きハンマー">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_corner_strip">枠付きコーナーストリップ ×16</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="framedblocks:framed_floor_board"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_floor_board.png" alt="" loading="lazy"><span>枠付き床板</span></span><span class="item-pill" title="framedblocks:framed_hammer"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_hammer.png" alt="" loading="lazy"><span>額縁付きハンマー</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="framedblocks:framed_corner_strip"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_corner_strip.png" alt="" loading="lazy"><span>枠付きコーナーストリップ ×16</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="枠付きコーナーストリップ framedblocks:framed_corner_strip 作業台（不定形） 枠付き壁板 額縁付きハンマー">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_corner_strip">枠付きコーナーストリップ ×16</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="framedblocks:framed_wall_board"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_wall_board.png" alt="" loading="lazy"><span>枠付き壁板</span></span><span class="item-pill" title="framedblocks:framed_hammer"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_hammer.png" alt="" loading="lazy"><span>額縁付きハンマー</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="framedblocks:framed_corner_strip"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_corner_strip.png" alt="" loading="lazy"><span>枠付きコーナーストリップ ×16</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="枠付き石ボタン framedblocks:framed_stone_button 作業台（不定形） フレーム付きキューブ 石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_stone_button">枠付き石ボタン</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="framedblocks:framed_cube"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_cube.png" alt="" loading="lazy"><span>フレーム付きキューブ</span></span><span class="item-pill" title="#c:stones"><img class="mc-icon-sm" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span>石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="framedblocks:framed_stone_button"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_stone_button.png" alt="" loading="lazy"><span>枠付き石ボタン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="枠付き鉄のトラップドア framedblocks:framed_iron_trapdoor 作業台（不定形） 枠付きトラップドア 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_iron_trapdoor">枠付き鉄のトラップドア</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="framedblocks:framed_trapdoor"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_trapdoor.png" alt="" loading="lazy"><span>枠付きトラップドア</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="framedblocks:framed_iron_trapdoor"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_iron_trapdoor.png" alt="" loading="lazy"><span>枠付き鉄のトラップドア</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="フレーム付き発光アイテムフレーム framedblocks:framed_glowing_item_frame 作業台（不定形） フレーム付きアイテムフレーム 輝くイカスミ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_glowing_item_frame">フレーム付き発光アイテムフレーム</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="framedblocks:framed_item_frame"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_item_frame.png" alt="" loading="lazy"><span>フレーム付きアイテムフレーム</span></span><span class="item-pill" title="minecraft:glow_ink_sac"><img class="mc-icon-sm" src="../assets/icons/minecraft/glow_ink_sac.png" alt="" loading="lazy"><span>輝くイカスミ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="framedblocks:framed_glowing_item_frame"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_glowing_item_frame.png" alt="" loading="lazy"><span>フレーム付き発光アイテムフレーム</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="枠付き動力レールスロープ framedblocks:framed_powered_rail_slope 作業台（不定形） 枠付き斜面 powered rail">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_powered_rail_slope">枠付き動力レールスロープ</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="framedblocks:framed_slope"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_slope.png" alt="" loading="lazy"><span>枠付き斜面</span></span><span class="item-pill" title="minecraft:powered_rail"><img class="mc-icon-sm" src="../assets/icons/minecraft/powered_rail.png" alt="" loading="lazy"><span>Powered Rail</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="framedblocks:framed_powered_rail_slope"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_powered_rail_slope.png" alt="" loading="lazy"><span>枠付き動力レールスロープ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="枠付き検出器レールスロープ framedblocks:framed_detector_rail_slope 作業台（不定形） 枠付き斜面 detector rail">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_detector_rail_slope">枠付き検出器レールスロープ</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="framedblocks:framed_slope"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_slope.png" alt="" loading="lazy"><span>枠付き斜面</span></span><span class="item-pill" title="minecraft:detector_rail"><img class="mc-icon-sm" src="../assets/icons/minecraft/detector_rail.png" alt="" loading="lazy"><span>Detector Rail</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="framedblocks:framed_detector_rail_slope"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_detector_rail_slope.png" alt="" loading="lazy"><span>枠付き検出器レールスロープ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="枠付きアクティベーターレールスロープ framedblocks:framed_activator_rail_slope 作業台（不定形） 枠付き斜面 activator rail">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_activator_rail_slope">枠付きアクティベーターレールスロープ</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="framedblocks:framed_slope"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_slope.png" alt="" loading="lazy"><span>枠付き斜面</span></span><span class="item-pill" title="minecraft:activator_rail"><img class="mc-icon-sm" src="../assets/icons/minecraft/activator_rail.png" alt="" loading="lazy"><span>Activator Rail</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="framedblocks:framed_activator_rail_slope"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_activator_rail_slope.png" alt="" loading="lazy"><span>枠付きアクティベーターレールスロープ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="rotate shape" data-search="枠付き床板 framedblocks:framed_floor_board rotate shape #tools/wrench">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_floor_board">枠付き床板</span>
+        <span class="badge">rotate shape</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:tools/wrench"><span>#tools/wrench</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="framedblocks:framed_floor_board"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_floor_board.png" alt="" loading="lazy"><span>枠付き床板</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="rotate shape" data-search="枠付きスラブ framedblocks:framed_slab rotate shape #tools/wrench">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_slab">枠付きスラブ</span>
+        <span class="badge">rotate shape</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:tools/wrench"><span>#tools/wrench</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="framedblocks:framed_slab"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_slab.png" alt="" loading="lazy"><span>枠付きスラブ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="rotate shape" data-search="フレーム付きパネル framedblocks:framed_panel rotate shape #tools/wrench">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_panel">フレーム付きパネル</span>
+        <span class="badge">rotate shape</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:tools/wrench"><span>#tools/wrench</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="framedblocks:framed_panel"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_panel.png" alt="" loading="lazy"><span>フレーム付きパネル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="rotate shape" data-search="枠付き階段 framedblocks:framed_stairs rotate shape #tools/wrench">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_stairs">枠付き階段</span>
+        <span class="badge">rotate shape</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:tools/wrench"><span>#tools/wrench</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="framedblocks:framed_stairs"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_stairs.png" alt="" loading="lazy"><span>枠付き階段</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="rotate shape" data-search="枠付き斜面スラブ framedblocks:framed_slope_slab rotate shape #tools/wrench">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_slope_slab">枠付き斜面スラブ</span>
+        <span class="badge">rotate shape</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:tools/wrench"><span>#tools/wrench</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="framedblocks:framed_slope_slab"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_slope_slab.png" alt="" loading="lazy"><span>枠付き斜面スラブ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="rotate shape" data-search="枠付き壁板 framedblocks:framed_wall_board rotate shape #tools/wrench">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_wall_board">枠付き壁板</span>
+        <span class="badge">rotate shape</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:tools/wrench"><span>#tools/wrench</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="framedblocks:framed_wall_board"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_wall_board.png" alt="" loading="lazy"><span>枠付き壁板</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="rotate shape" data-search="枠付きスロープパネル framedblocks:framed_slope_panel rotate shape #tools/wrench">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_slope_panel">枠付きスロープパネル</span>
+        <span class="badge">rotate shape</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:tools/wrench"><span>#tools/wrench</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="framedblocks:framed_slope_panel"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_slope_panel.png" alt="" loading="lazy"><span>枠付きスロープパネル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="rotate shape" data-search="枠付き分割スラブ framedblocks:framed_divided_slab rotate shape #tools/wrench">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_divided_slab">枠付き分割スラブ</span>
+        <span class="badge">rotate shape</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:tools/wrench"><span>#tools/wrench</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="framedblocks:framed_divided_slab"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_divided_slab.png" alt="" loading="lazy"><span>枠付き分割スラブ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="rotate shape" data-search="枠付き中央スラブ framedblocks:framed_centered_slab rotate shape #tools/wrench">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_centered_slab">枠付き中央スラブ</span>
+        <span class="badge">rotate shape</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:tools/wrench"><span>#tools/wrench</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="framedblocks:framed_centered_slab"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_centered_slab.png" alt="" loading="lazy"><span>枠付き中央スラブ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="rotate shape" data-search="枠付き二連階段 framedblocks:framed_double_stairs rotate shape #tools/wrench">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_double_stairs">枠付き二連階段</span>
+        <span class="badge">rotate shape</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:tools/wrench"><span>#tools/wrench</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="framedblocks:framed_double_stairs"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_double_stairs.png" alt="" loading="lazy"><span>枠付き二連階段</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="rotate shape" data-search="枠付き中央パネル framedblocks:framed_centered_panel rotate shape #tools/wrench">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_centered_panel">枠付き中央パネル</span>
+        <span class="badge">rotate shape</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:tools/wrench"><span>#tools/wrench</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="framedblocks:framed_centered_panel"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_centered_panel.png" alt="" loading="lazy"><span>枠付き中央パネル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="rotate shape" data-search="枠付き垂直階段 framedblocks:framed_vertical_stairs rotate shape #tools/wrench">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_vertical_stairs">枠付き垂直階段</span>
+        <span class="badge">rotate shape</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:tools/wrench"><span>#tools/wrench</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="framedblocks:framed_vertical_stairs"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_vertical_stairs.png" alt="" loading="lazy"><span>枠付き垂直階段</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="rotate shape" data-search="枠付きダブルスロープスラブ framedblocks:framed_double_slope_slab rotate shape #tools/wrench">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="framedblocks:framed_double_slope_slab">枠付きダブルスロープスラブ</span>
+        <span class="badge">rotate shape</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:tools/wrench"><span>#tools/wrench</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="framedblocks:framed_double_slope_slab"><img class="mc-icon-sm" src="../assets/icons/framedblocks/framed_double_slope_slab.png" alt="" loading="lazy"><span>枠付きダブルスロープスラブ</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="arts_and_crafts.html">Arts &amp; Crafts</a><a class="chip" href="aurelj_paintings.html">Aurelj&#x27;s Paintings</a><a class="chip" href="blahaj.html">Blåhaj</a><a class="chip" href="buildinggadgets2.html">Building Gadgets 2</a><a class="chip" href="chipped.html">Chipped</a><a class="chip" href="chisel.html">Chisel Reborn</a><a class="chip" href="comforts.html">Comforts</a><a class="chip" href="constructionstick.html">Construction Sticks</a><a class="chip" href="crystalix.html">Crystalix</a><a class="chip" href="exposure.html">Exposure</a><a class="chip" href="exposure_polaroid.html">Exposure Polaroid</a><a class="chip" href="factory_blocks.html">Factory Blocks</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

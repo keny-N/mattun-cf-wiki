@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Crafts &amp; Additions | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 技術・工業（機械・電力） / <strong>Create Crafts &amp; Additions</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">技術・工業（機械・電力）</span>
+      <h1>Create Crafts &amp; Additions</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">Createの回転動力と他MODのFE電力を相互変換するモーター・発電機・電線を追加</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>createaddition</code></div>
+        <div class="meta-item"><span>バージョン</span><code>1.7.0</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>179 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>create, jei, computercraft, simulated</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>createaddition-1.7.0.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 40 / 179 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 179 件のうち、代表的な 40 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">40</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (12)</button><button class="chip type-chip" data-type="Create: ミキサー">Create: ミキサー (12)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (11)</button><button class="chip type-chip" data-type="Create: 圧縮（プレス＋鉢）">Create: 圧縮（プレス＋鉢） (3)</button><button class="chip type-chip" data-type="Create: プレス機">Create: プレス機 (2)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="風車の帆 create:white_sail 作業台（定形） #fabric hemp 棒 棒 安山岩合金">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="create:white_sail">風車の帆 ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#fabric hemp (#c:fabric_hemp)"><span class="slot-label">#fabric hemp</span></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="風車の帆 ×2 (create:white_sail)">
+            <img class="mc-icon" src="../assets/icons/create/white_sail.png" alt="" loading="lazy"><span class="slot-label">風車の帆 ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="空のスプール createaddition:spool 作業台（定形） 鉄板 #rods/iron 鉄板">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createaddition:spool">空のスプール ×24</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄板 (#c:plates/iron)"><img class="mc-icon" src="../assets/icons/create/iron_sheet.png" alt="" loading="lazy"><span class="slot-label">鉄板</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="#rods/iron (#c:rods/iron)"><span class="slot-label">#rods/iron</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="鉄板 (#c:plates/iron)"><img class="mc-icon" src="../assets/icons/create/iron_sheet.png" alt="" loading="lazy"><span class="slot-label">鉄板</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="空のスプール ×24 (createaddition:spool)">
+            <img class="mc-icon" src="../assets/icons/createaddition/spool.png" alt="" loading="lazy"><span class="slot-label">空のスプール ×24</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="コンデンサ createaddition:capacitor 作業台（定形） #plates/zinc 銅板 レッドストーントーチ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createaddition:capacitor">コンデンサ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#plates/zinc (#c:plates/zinc)"><span class="slot-label">#plates/zinc</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="銅板 (#c:plates/copper)"><img class="mc-icon" src="../assets/icons/create/copper_sheet.png" alt="" loading="lazy"><span class="slot-label">銅板</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="コンデンサ (createaddition:capacitor)">
+            <img class="mc-icon" src="../assets/icons/createaddition/capacitor.png" alt="" loading="lazy"><span class="slot-label">コンデンサ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="コンデンサ createaddition:capacitor 作業台（定形） 銅板 #plates/zinc レッドストーントーチ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createaddition:capacitor">コンデンサ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="銅板 (#c:plates/copper)"><img class="mc-icon" src="../assets/icons/create/copper_sheet.png" alt="" loading="lazy"><span class="slot-label">銅板</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="#plates/zinc (#c:plates/zinc)"><span class="slot-label">#plates/zinc</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="コンデンサ (createaddition:capacitor)">
+            <img class="mc-icon" src="../assets/icons/createaddition/capacitor.png" alt="" loading="lazy"><span class="slot-label">コンデンサ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="金のスプール巻き createaddition:gold_spool 作業台（定形） #wires/gold #wires/gold 空のスプール #wires/gold #wires/gold">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createaddition:gold_spool">金のスプール巻き</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="#wires/gold (#c:wires/gold)"><span class="slot-label">#wires/gold</span></div><div class="slot empty"></div><div class="slot" title="#wires/gold (#c:wires/gold)"><span class="slot-label">#wires/gold</span></div><div class="slot" title="空のスプール (createaddition:spool)"><img class="mc-icon" src="../assets/icons/createaddition/spool.png" alt="" loading="lazy"><span class="slot-label">空のスプール</span></div><div class="slot" title="#wires/gold (#c:wires/gold)"><span class="slot-label">#wires/gold</span></div><div class="slot empty"></div><div class="slot" title="#wires/gold (#c:wires/gold)"><span class="slot-label">#wires/gold</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="金のスプール巻き (createaddition:gold_spool)">
+            <img class="mc-icon" src="../assets/icons/createaddition/gold_spool.png" alt="" loading="lazy"><span class="slot-label">金のスプール巻き</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="有刺鉄線 createaddition:barbed_wire 作業台（定形） #wires/iron #wires/iron #wires/iron #wires/iron">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createaddition:barbed_wire">有刺鉄線 ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="#wires/iron (#c:wires/iron)"><span class="slot-label">#wires/iron</span></div><div class="slot empty"></div><div class="slot" title="#wires/iron (#c:wires/iron)"><span class="slot-label">#wires/iron</span></div><div class="slot empty"></div><div class="slot" title="#wires/iron (#c:wires/iron)"><span class="slot-label">#wires/iron</span></div><div class="slot empty"></div><div class="slot" title="#wires/iron (#c:wires/iron)"><span class="slot-label">#wires/iron</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="有刺鉄線 ×2 (createaddition:barbed_wire)">
+            <img class="mc-icon" src="../assets/icons/createaddition/barbed_wire.png" alt="" loading="lazy"><span class="slot-label">有刺鉄線 ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="銅のスプール巻き createaddition:copper_spool 作業台（定形） #wires/copper #wires/copper 空のスプール #wires/copper #wires/copper">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createaddition:copper_spool">銅のスプール巻き</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="#wires/copper (#c:wires/copper)"><span class="slot-label">#wires/copper</span></div><div class="slot empty"></div><div class="slot" title="#wires/copper (#c:wires/copper)"><span class="slot-label">#wires/copper</span></div><div class="slot" title="空のスプール (createaddition:spool)"><img class="mc-icon" src="../assets/icons/createaddition/spool.png" alt="" loading="lazy"><span class="slot-label">空のスプール</span></div><div class="slot" title="#wires/copper (#c:wires/copper)"><span class="slot-label">#wires/copper</span></div><div class="slot empty"></div><div class="slot" title="#wires/copper (#c:wires/copper)"><span class="slot-label">#wires/copper</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="銅のスプール巻き (createaddition:copper_spool)">
+            <img class="mc-icon" src="../assets/icons/createaddition/copper_spool.png" alt="" loading="lazy"><span class="slot-label">銅のスプール巻き</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="圧延機 createaddition:rolling_mill 作業台（定形） 鉄板 シャフト 鉄板 安山岩合金 シャフト 安山岩合金 安山岩合金 安山岩ケーシング 安山岩合金">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createaddition:rolling_mill">圧延機</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄板 (#c:plates/iron)"><img class="mc-icon" src="../assets/icons/create/iron_sheet.png" alt="" loading="lazy"><span class="slot-label">鉄板</span></div><div class="slot" title="シャフト (create:shaft)"><img class="mc-icon" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span class="slot-label">シャフト</span></div><div class="slot" title="鉄板 (#c:plates/iron)"><img class="mc-icon" src="../assets/icons/create/iron_sheet.png" alt="" loading="lazy"><span class="slot-label">鉄板</span></div><div class="slot" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot" title="シャフト (create:shaft)"><img class="mc-icon" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span class="slot-label">シャフト</span></div><div class="slot" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot" title="安山岩ケーシング (create:andesite_casing)"><img class="mc-icon" src="../assets/icons/create/andesite_casing.png" alt="" loading="lazy"><span class="slot-label">安山岩ケーシング</span></div><div class="slot" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="圧延機 (createaddition:rolling_mill)">
+            <img class="mc-icon" src="../assets/icons/createaddition/rolling_mill.png" alt="" loading="lazy"><span class="slot-label">圧延機</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="エレクトラムブロック createaddition:electrum_block 作業台（定形） エレクトラムのインゴット エレクトラムのインゴット エレクトラムのインゴット エレクトラムのインゴット エレクトラムのインゴット エレクトラムのインゴット エレクトラムのインゴット エレクトラムのインゴット エレクトラムのインゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createaddition:electrum_block">エレクトラムブロック</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="エレクトラムのインゴット (createaddition:electrum_ingot)"><img class="mc-icon" src="../assets/icons/createaddition/electrum_ingot.png" alt="" loading="lazy"><span class="slot-label">エレクトラムのインゴット</span></div><div class="slot" title="エレクトラムのインゴット (createaddition:electrum_ingot)"><img class="mc-icon" src="../assets/icons/createaddition/electrum_ingot.png" alt="" loading="lazy"><span class="slot-label">エレクトラムのインゴット</span></div><div class="slot" title="エレクトラムのインゴット (createaddition:electrum_ingot)"><img class="mc-icon" src="../assets/icons/createaddition/electrum_ingot.png" alt="" loading="lazy"><span class="slot-label">エレクトラムのインゴット</span></div><div class="slot" title="エレクトラムのインゴット (createaddition:electrum_ingot)"><img class="mc-icon" src="../assets/icons/createaddition/electrum_ingot.png" alt="" loading="lazy"><span class="slot-label">エレクトラムのインゴット</span></div><div class="slot" title="エレクトラムのインゴット (createaddition:electrum_ingot)"><img class="mc-icon" src="../assets/icons/createaddition/electrum_ingot.png" alt="" loading="lazy"><span class="slot-label">エレクトラムのインゴット</span></div><div class="slot" title="エレクトラムのインゴット (createaddition:electrum_ingot)"><img class="mc-icon" src="../assets/icons/createaddition/electrum_ingot.png" alt="" loading="lazy"><span class="slot-label">エレクトラムのインゴット</span></div><div class="slot" title="エレクトラムのインゴット (createaddition:electrum_ingot)"><img class="mc-icon" src="../assets/icons/createaddition/electrum_ingot.png" alt="" loading="lazy"><span class="slot-label">エレクトラムのインゴット</span></div><div class="slot" title="エレクトラムのインゴット (createaddition:electrum_ingot)"><img class="mc-icon" src="../assets/icons/createaddition/electrum_ingot.png" alt="" loading="lazy"><span class="slot-label">エレクトラムのインゴット</span></div><div class="slot" title="エレクトラムのインゴット (createaddition:electrum_ingot)"><img class="mc-icon" src="../assets/icons/createaddition/electrum_ingot.png" alt="" loading="lazy"><span class="slot-label">エレクトラムのインゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="エレクトラムブロック (createaddition:electrum_block)">
+            <img class="mc-icon" src="../assets/icons/createaddition/electrum_block.png" alt="" loading="lazy"><span class="slot-label">エレクトラムブロック</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="エレクトラムのインゴット createaddition:electrum_ingot 作業台（定形） エレクトラムのナゲット エレクトラムのナゲット エレクトラムのナゲット エレクトラムのナゲット エレクトラムのナゲット エレクトラムのナゲット エレクトラムのナゲット エレクトラムのナゲット エレクトラムのナゲット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createaddition:electrum_ingot">エレクトラムのインゴット</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="エレクトラムのナゲット (createaddition:electrum_nugget)"><img class="mc-icon" src="../assets/icons/createaddition/electrum_nugget.png" alt="" loading="lazy"><span class="slot-label">エレクトラムのナゲット</span></div><div class="slot" title="エレクトラムのナゲット (createaddition:electrum_nugget)"><img class="mc-icon" src="../assets/icons/createaddition/electrum_nugget.png" alt="" loading="lazy"><span class="slot-label">エレクトラムのナゲット</span></div><div class="slot" title="エレクトラムのナゲット (createaddition:electrum_nugget)"><img class="mc-icon" src="../assets/icons/createaddition/electrum_nugget.png" alt="" loading="lazy"><span class="slot-label">エレクトラムのナゲット</span></div><div class="slot" title="エレクトラムのナゲット (createaddition:electrum_nugget)"><img class="mc-icon" src="../assets/icons/createaddition/electrum_nugget.png" alt="" loading="lazy"><span class="slot-label">エレクトラムのナゲット</span></div><div class="slot" title="エレクトラムのナゲット (createaddition:electrum_nugget)"><img class="mc-icon" src="../assets/icons/createaddition/electrum_nugget.png" alt="" loading="lazy"><span class="slot-label">エレクトラムのナゲット</span></div><div class="slot" title="エレクトラムのナゲット (createaddition:electrum_nugget)"><img class="mc-icon" src="../assets/icons/createaddition/electrum_nugget.png" alt="" loading="lazy"><span class="slot-label">エレクトラムのナゲット</span></div><div class="slot" title="エレクトラムのナゲット (createaddition:electrum_nugget)"><img class="mc-icon" src="../assets/icons/createaddition/electrum_nugget.png" alt="" loading="lazy"><span class="slot-label">エレクトラムのナゲット</span></div><div class="slot" title="エレクトラムのナゲット (createaddition:electrum_nugget)"><img class="mc-icon" src="../assets/icons/createaddition/electrum_nugget.png" alt="" loading="lazy"><span class="slot-label">エレクトラムのナゲット</span></div><div class="slot" title="エレクトラムのナゲット (createaddition:electrum_nugget)"><img class="mc-icon" src="../assets/icons/createaddition/electrum_nugget.png" alt="" loading="lazy"><span class="slot-label">エレクトラムのナゲット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="エレクトラムのインゴット (createaddition:electrum_ingot)">
+            <img class="mc-icon" src="../assets/icons/createaddition/electrum_ingot.png" alt="" loading="lazy"><span class="slot-label">エレクトラムのインゴット</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="エレクトラムのスプール巻き createaddition:electrum_spool 作業台（定形） #wires/electrum #wires/electrum 空のスプール #wires/electrum #wires/electrum">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createaddition:electrum_spool">エレクトラムのスプール巻き</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="#wires/electrum (#c:wires/electrum)"><span class="slot-label">#wires/electrum</span></div><div class="slot empty"></div><div class="slot" title="#wires/electrum (#c:wires/electrum)"><span class="slot-label">#wires/electrum</span></div><div class="slot" title="空のスプール (createaddition:spool)"><img class="mc-icon" src="../assets/icons/createaddition/spool.png" alt="" loading="lazy"><span class="slot-label">空のスプール</span></div><div class="slot" title="#wires/electrum (#c:wires/electrum)"><span class="slot-label">#wires/electrum</span></div><div class="slot empty"></div><div class="slot" title="#wires/electrum (#c:wires/electrum)"><span class="slot-label">#wires/electrum</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="エレクトラムのスプール巻き (createaddition:electrum_spool)">
+            <img class="mc-icon" src="../assets/icons/createaddition/electrum_spool.png" alt="" loading="lazy"><span class="slot-label">エレクトラムのスプール巻き</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="レッドストーンリレー createaddition:redstone_relay 作業台（定形） レッドストーン 小型コネクタ 電子管 小型コネクタ 石 石 石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createaddition:redstone_relay">レッドストーンリレー</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot empty"></div><div class="slot" title="小型コネクタ (createaddition:connector)"><img class="mc-icon" src="../assets/icons/createaddition/connector.png" alt="" loading="lazy"><span class="slot-label">小型コネクタ</span></div><div class="slot" title="電子管 (create:electron_tube)"><img class="mc-icon" src="../assets/icons/create/electron_tube.png" alt="" loading="lazy"><span class="slot-label">電子管</span></div><div class="slot" title="小型コネクタ (createaddition:connector)"><img class="mc-icon" src="../assets/icons/createaddition/connector.png" alt="" loading="lazy"><span class="slot-label">小型コネクタ</span></div><div class="slot" title="石 (#c:stones)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (#c:stones)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (#c:stones)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="レッドストーンリレー (createaddition:redstone_relay)">
+            <img class="mc-icon" src="../assets/icons/createaddition/redstone_relay.png" alt="" loading="lazy"><span class="slot-label">レッドストーンリレー</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="小型コネクタ createaddition:connector 作業台（不定形） #rods/copper 安山岩合金 スライムボール">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createaddition:connector">小型コネクタ ×3</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:rods/copper"><span>#rods/copper</span></span><span class="item-pill" title="create:andesite_alloy"><img class="mc-icon-sm" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span>安山岩合金</span></span><span class="item-pill" title="#c:slime_balls"><img class="mc-icon-sm" src="../assets/icons/minecraft/slime_ball.png" alt="" loading="lazy"><span>スライムボール</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createaddition:connector"><img class="mc-icon-sm" src="../assets/icons/createaddition/connector.png" alt="" loading="lazy"><span>小型コネクタ ×3</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="サーボモーター createaddition:servo_motor 作業台（不定形） メカニカルベアリング 電動モーター 電子管">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createaddition:servo_motor">サーボモーター</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="create:mechanical_bearing"><img class="mc-icon-sm" src="../assets/icons/create/mechanical_bearing.png" alt="" loading="lazy"><span>メカニカルベアリング</span></span><span class="item-pill" title="createaddition:electric_motor"><img class="mc-icon-sm" src="../assets/icons/createaddition/electric_motor.png" alt="" loading="lazy"><span>電動モーター</span></span><span class="item-pill" title="create:electron_tube"><img class="mc-icon-sm" src="../assets/icons/create/electron_tube.png" alt="" loading="lazy"><span>電子管</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createaddition:servo_motor"><img class="mc-icon-sm" src="../assets/icons/createaddition/servo_motor.png" alt="" loading="lazy"><span>サーボモーター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="祭用ライト付き銅のスプール巻き createaddition:festive_spool 作業台（不定形） 銅のスプール巻き レッドストーン バイオマス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createaddition:festive_spool">祭用ライト付き銅のスプール巻き</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="createaddition:copper_spool"><img class="mc-icon-sm" src="../assets/icons/createaddition/copper_spool.png" alt="" loading="lazy"><span>銅のスプール巻き</span></span><span class="item-pill" title="#c:dusts/redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン</span></span><span class="item-pill" title="createaddition:biomass"><img class="mc-icon-sm" src="../assets/icons/createaddition/biomass.png" alt="" loading="lazy"><span>バイオマス</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createaddition:festive_spool"><img class="mc-icon-sm" src="../assets/icons/createaddition/festive_spool.png" alt="" loading="lazy"><span>祭用ライト付き銅のスプール巻き</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="バイオマスペレット createaddition:biomass_pellet 作業台（不定形） バイオマスペレット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createaddition:biomass_pellet">バイオマスペレット ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="createaddition:biomass_pellet_block"><img class="mc-icon-sm" src="../assets/icons/createaddition/biomass_pellet_block.png" alt="" loading="lazy"><span>バイオマスペレット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createaddition:biomass_pellet"><img class="mc-icon-sm" src="../assets/icons/createaddition/biomass_pellet.png" alt="" loading="lazy"><span>バイオマスペレット ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="エレクトラムのインゴット createaddition:electrum_ingot 作業台（不定形） エレクトラムブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createaddition:electrum_ingot">エレクトラムのインゴット ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="createaddition:electrum_block"><img class="mc-icon-sm" src="../assets/icons/createaddition/electrum_block.png" alt="" loading="lazy"><span>エレクトラムブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createaddition:electrum_ingot"><img class="mc-icon-sm" src="../assets/icons/createaddition/electrum_ingot.png" alt="" loading="lazy"><span>エレクトラムのインゴット ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="デジタルアダプター createaddition:digital_adapter 作業台（不定形） #wired modem 真鍮板 レッドストーントーチ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createaddition:digital_adapter">デジタルアダプター</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#computercraft:wired_modem"><span>#wired modem</span></span><span class="item-pill" title="#c:plates/brass"><img class="mc-icon-sm" src="../assets/icons/create/brass_sheet.png" alt="" loading="lazy"><span>真鍮板</span></span><span class="item-pill" title="minecraft:redstone_torch"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span>レッドストーントーチ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createaddition:digital_adapter"><img class="mc-icon-sm" src="../assets/icons/createaddition/digital_adapter.png" alt="" loading="lazy"><span>デジタルアダプター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="エレクトラムのナゲット createaddition:electrum_nugget 作業台（不定形） エレクトラムのインゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createaddition:electrum_nugget">エレクトラムのナゲット ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="createaddition:electrum_ingot"><img class="mc-icon-sm" src="../assets/icons/createaddition/electrum_ingot.png" alt="" loading="lazy"><span>エレクトラムのインゴット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createaddition:electrum_nugget"><img class="mc-icon-sm" src="../assets/icons/createaddition/electrum_nugget.png" alt="" loading="lazy"><span>エレクトラムのナゲット ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="大型コネクタ createaddition:large_connector 作業台（不定形） #large connector usable rods 安山岩合金 ×2 スライムボール">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createaddition:large_connector">大型コネクタ ×2</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#createaddition:large_connector_usable_rods"><span>#large connector usable rods</span></span><span class="item-pill" title="create:andesite_alloy"><img class="mc-icon-sm" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span>安山岩合金 ×2</span></span><span class="item-pill" title="#c:slime_balls"><img class="mc-icon-sm" src="../assets/icons/minecraft/slime_ball.png" alt="" loading="lazy"><span>スライムボール</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createaddition:large_connector"><img class="mc-icon-sm" src="../assets/icons/createaddition/large_connector.png" alt="" loading="lazy"><span>大型コネクタ ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ライト付き小型コネクタ createaddition:small_light_connector 作業台（不定形） #wires/iron ガラスブロック 小型コネクタ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createaddition:small_light_connector">ライト付き小型コネクタ</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:wires/iron"><span>#wires/iron</span></span><span class="item-pill" title="#c:glass_blocks"><img class="mc-icon-sm" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span>ガラスブロック</span></span><span class="item-pill" title="createaddition:connector"><img class="mc-icon-sm" src="../assets/icons/createaddition/connector.png" alt="" loading="lazy"><span>小型コネクタ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createaddition:small_light_connector"><img class="mc-icon-sm" src="../assets/icons/createaddition/small_light_connector.png" alt="" loading="lazy"><span>ライト付き小型コネクタ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ダイヤモンド紙やすり createaddition:diamond_grit_sandpaper 作業台（不定形） 紙 #dusts/diamond">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createaddition:diamond_grit_sandpaper">ダイヤモンド紙やすり</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:paper"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙</span></span><span class="item-pill" title="#c:dusts/diamond"><span>#dusts/diamond</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createaddition:diamond_grit_sandpaper"><img class="mc-icon-sm" src="../assets/icons/createaddition/diamond_grit_sandpaper.png" alt="" loading="lazy"><span>ダイヤモンド紙やすり</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ポータブルエネルギーインターフェース createaddition:portable_energy_interface 作業台（不定形） 真鍮ケーシング シュート 銅のスプール巻き">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createaddition:portable_energy_interface">ポータブルエネルギーインターフェース</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="create:brass_casing"><img class="mc-icon-sm" src="../assets/icons/create/brass_casing.png" alt="" loading="lazy"><span>真鍮ケーシング</span></span><span class="item-pill" title="create:chute"><img class="mc-icon-sm" src="../assets/icons/create/chute.png" alt="" loading="lazy"><span>シュート</span></span><span class="item-pill" title="createaddition:copper_spool"><img class="mc-icon-sm" src="../assets/icons/createaddition/copper_spool.png" alt="" loading="lazy"><span>銅のスプール巻き</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createaddition:portable_energy_interface"><img class="mc-icon-sm" src="../assets/icons/createaddition/portable_energy_interface.png" alt="" loading="lazy"><span>ポータブルエネルギーインターフェース</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: ミキサー" data-search="netherrack minecraft:netherrack create: ミキサー 丸石 ネザーラックの粉 #lava">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:netherrack">Netherrack</span>
+        <span class="badge">Create: ミキサー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:cobblestones"><img class="mc-icon-sm" src="../assets/icons/minecraft/cobblestone.png" alt="" loading="lazy"><span>丸石</span></span><span class="item-pill" title="create:cinder_flour"><img class="mc-icon-sm" src="../assets/icons/create/cinder_flour.png" alt="" loading="lazy"><span>ネザーラックの粉</span></span><span class="item-pill" title="#minecraft:lava"><span>#lava</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:netherrack"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherrack.png" alt="" loading="lazy"><span>Netherrack</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: ミキサー" data-search="バイオマス createaddition:biomass create: ミキサー #crops ×2 #plantoil">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createaddition:biomass">バイオマス</span>
+        <span class="badge">Create: ミキサー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:crops"><span>#crops ×2</span></span><span class="item-pill" title="#c:plantoil"><span>#plantoil</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createaddition:biomass"><img class="mc-icon-sm" src="../assets/icons/createaddition/biomass.png" alt="" loading="lazy"><span>バイオマス</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: ミキサー" data-search="バイオマス createaddition:biomass create: ミキサー 任意の花 ×2 #plantoil">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createaddition:biomass">バイオマス</span>
+        <span class="badge">Create: ミキサー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#minecraft:flowers"><img class="mc-icon-sm" src="../assets/icons/minecraft/poppy.png" alt="" loading="lazy"><span>任意の花 ×2</span></span><span class="item-pill" title="#c:plantoil"><span>#plantoil</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createaddition:biomass"><img class="mc-icon-sm" src="../assets/icons/createaddition/biomass.png" alt="" loading="lazy"><span>バイオマス</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: ミキサー" data-search="バイオマス createaddition:biomass create: ミキサー ハニカム #plantoil">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createaddition:biomass">バイオマス</span>
+        <span class="badge">Create: ミキサー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム</span></span><span class="item-pill" title="#c:plantoil"><span>#plantoil</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createaddition:biomass"><img class="mc-icon-sm" src="../assets/icons/createaddition/biomass.png" alt="" loading="lazy"><span>バイオマス</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: ミキサー" data-search="バイオマス createaddition:biomass create: ミキサー #leaves ×3 #plantoil">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createaddition:biomass">バイオマス</span>
+        <span class="badge">Create: ミキサー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#minecraft:leaves"><span>#leaves ×3</span></span><span class="item-pill" title="#c:plantoil"><span>#plantoil</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createaddition:biomass"><img class="mc-icon-sm" src="../assets/icons/createaddition/biomass.png" alt="" loading="lazy"><span>バイオマス</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: ミキサー" data-search="バイオマス createaddition:biomass create: ミキサー #plant foods ×2 #plantoil">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createaddition:biomass">バイオマス</span>
+        <span class="badge">Create: ミキサー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#createaddition:plant_foods"><span>#plant foods ×2</span></span><span class="item-pill" title="#c:plantoil"><span>#plantoil</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createaddition:biomass"><img class="mc-icon-sm" src="../assets/icons/createaddition/biomass.png" alt="" loading="lazy"><span>バイオマス</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: ミキサー" data-search="バイオマス createaddition:biomass create: ミキサー #plants ×3 #plantoil">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createaddition:biomass">バイオマス</span>
+        <span class="badge">Create: ミキサー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#createaddition:plants"><span>#plants ×3</span></span><span class="item-pill" title="#c:plantoil"><span>#plantoil</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createaddition:biomass"><img class="mc-icon-sm" src="../assets/icons/createaddition/biomass.png" alt="" loading="lazy"><span>バイオマス</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: ミキサー" data-search="バイオマス createaddition:biomass create: ミキサー #saplings ×3 #plantoil">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createaddition:biomass">バイオマス</span>
+        <span class="badge">Create: ミキサー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#minecraft:saplings"><span>#saplings ×3</span></span><span class="item-pill" title="#c:plantoil"><span>#plantoil</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createaddition:biomass"><img class="mc-icon-sm" src="../assets/icons/createaddition/biomass.png" alt="" loading="lazy"><span>バイオマス</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: ミキサー" data-search="バイオマス createaddition:biomass create: ミキサー 棒 ×8 #plantoil">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createaddition:biomass">バイオマス</span>
+        <span class="badge">Create: ミキサー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:stick"><img class="mc-icon-sm" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span>棒 ×8</span></span><span class="item-pill" title="#c:plantoil"><span>#plantoil</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createaddition:biomass"><img class="mc-icon-sm" src="../assets/icons/createaddition/biomass.png" alt="" loading="lazy"><span>バイオマス</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: ミキサー" data-search="バイオエタノール createaddition:bioethanol create: ミキサー 砂糖 ネザーラックの粉 バイオマス ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createaddition:bioethanol">バイオエタノール ×125</span>
+        <span class="badge">Create: ミキサー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:sugar"><img class="mc-icon-sm" src="../assets/icons/minecraft/sugar.png" alt="" loading="lazy"><span>砂糖</span></span><span class="item-pill" title="create:cinder_flour"><img class="mc-icon-sm" src="../assets/icons/create/cinder_flour.png" alt="" loading="lazy"><span>ネザーラックの粉</span></span><span class="item-pill" title="createaddition:biomass"><img class="mc-icon-sm" src="../assets/icons/createaddition/biomass.png" alt="" loading="lazy"><span>バイオマス ×2</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createaddition:bioethanol"><img class="mc-icon-sm" src="../assets/icons/createaddition/bioethanol.png" alt="" loading="lazy"><span>バイオエタノール ×125</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: ミキサー" data-search="hepatizon ingot tconstruct:hepatizon_ingot create: ミキサー #obsidians #ingots/cobalt 銅インゴット ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="tconstruct:hepatizon_ingot">Hepatizon Ingot ×2</span>
+        <span class="badge">Create: ミキサー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:obsidians"><span>#obsidians</span></span><span class="item-pill" title="#c:ingots/cobalt"><span>#ingots/cobalt</span></span><span class="item-pill" title="#c:ingots/copper"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span>銅インゴット ×2</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="tconstruct:hepatizon_ingot"><span>Hepatizon Ingot ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: ミキサー" data-search="manyullyn ingot tconstruct:manyullyn_ingot create: ミキサー #ingots/cobalt ×3 #ingots/netherite scrap">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="tconstruct:manyullyn_ingot">Manyullyn Ingot ×4</span>
+        <span class="badge">Create: ミキサー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:ingots/cobalt"><span>#ingots/cobalt ×3</span></span><span class="item-pill" title="#c:ingots/netherite_scrap"><span>#ingots/netherite scrap</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="tconstruct:manyullyn_ingot"><span>Manyullyn Ingot ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: プレス機" data-search="亜鉛板 createaddition:zinc_sheet create: プレス機 亜鉛インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createaddition:zinc_sheet">亜鉛板</span>
+        <span class="badge">Create: プレス機</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:ingots/zinc"><img class="mc-icon-sm" src="../assets/icons/create/zinc_ingot.png" alt="" loading="lazy"><span>亜鉛インゴット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createaddition:zinc_sheet"><img class="mc-icon-sm" src="../assets/icons/createaddition/zinc_sheet.png" alt="" loading="lazy"><span>亜鉛板</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: プレス機" data-search="エレクトラム板 createaddition:electrum_sheet create: プレス機 #ingots/electrum">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createaddition:electrum_sheet">エレクトラム板</span>
+        <span class="badge">Create: プレス機</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:ingots/electrum"><span>#ingots/electrum</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createaddition:electrum_sheet"><img class="mc-icon-sm" src="../assets/icons/createaddition/electrum_sheet.png" alt="" loading="lazy"><span>エレクトラム板</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 圧縮（プレス＋鉢）" data-search="種油 createaddition:seed_oil create: 圧縮（プレス＋鉢） #seeds">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createaddition:seed_oil">種油 ×100</span>
+        <span class="badge">Create: 圧縮（プレス＋鉢）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:seeds"><span>#seeds</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createaddition:seed_oil"><img class="mc-icon-sm" src="../assets/icons/createaddition/seed_oil.png" alt="" loading="lazy"><span>種油 ×100</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 圧縮（プレス＋鉢）" data-search="ケーキベース createaddition:cake_base create: 圧縮（プレス＋鉢） 卵 砂糖 ×2 生地">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createaddition:cake_base">ケーキベース</span>
+        <span class="badge">Create: 圧縮（プレス＋鉢）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:eggs"><img class="mc-icon-sm" src="../assets/icons/minecraft/egg.png" alt="" loading="lazy"><span>卵</span></span><span class="item-pill" title="minecraft:sugar"><img class="mc-icon-sm" src="../assets/icons/minecraft/sugar.png" alt="" loading="lazy"><span>砂糖 ×2</span></span><span class="item-pill" title="create:dough"><img class="mc-icon-sm" src="../assets/icons/create/dough.png" alt="" loading="lazy"><span>生地</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createaddition:cake_base"><img class="mc-icon-sm" src="../assets/icons/createaddition/cake_base.png" alt="" loading="lazy"><span>ケーキベース</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 圧縮（プレス＋鉢）" data-search="バイオマスペレット createaddition:biomass_pellet create: 圧縮（プレス＋鉢） バイオマス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createaddition:biomass_pellet">バイオマスペレット</span>
+        <span class="badge">Create: 圧縮（プレス＋鉢）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="createaddition:biomass"><img class="mc-icon-sm" src="../assets/icons/createaddition/biomass.png" alt="" loading="lazy"><span>バイオマス</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createaddition:biomass_pellet"><img class="mc-icon-sm" src="../assets/icons/createaddition/biomass_pellet.png" alt="" loading="lazy"><span>バイオマスペレット</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="actuallyadditions.html">Actually Additions</a><a class="chip" href="advancedperipherals.html">Advanced Peripherals</a><a class="chip" href="computercraft.html">CC: Tweaked</a><a class="chip" href="cfm_wap.html">CFM Refurbished: Watt about Power?</a><a class="chip" href="cognition.html">Cognition</a><a class="chip" href="compactmachines.html">Compact Machines</a><a class="chip" href="create.html">Create</a><a class="chip" href="createdeco.html">Create Deco</a><a class="chip" href="createcasing.html">Create Encased</a><a class="chip" href="createultimine.html">Create Ultimine</a><a class="chip" href="bellsandwhistles.html">Create: Bells &amp; Whistles</a><a class="chip" href="create_connected.html">Create: Connected</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

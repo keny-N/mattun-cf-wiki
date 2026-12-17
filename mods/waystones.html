@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Waystones | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 移動・テレポート / <strong>Waystones</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">移動・テレポート</span>
+      <h1>Waystones</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">各地に生成されるウェイストーン（石碑）やクラフトしたワープ石で、拠点や遠方へ瞬時にワープできる移動MOD</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>waystones</code></div>
+        <div class="meta-item"><span>バージョン</span><code>21.1.44</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>108 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>balm</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>waystones-neoforge-1.21.1-21.1.44.jar</code></div>
+      </div>
+    </section>
+
+    
+        <h2 class="section-title">システム構成・進行フロー図</h2>
+        <div class="diagram-box">
+          <div class="mermaid">
+flowchart LR
+    Find["1. 村や各地のウェイストーンを右クリックして登録"] --> Warp["2. 別のウェイストーンまたはワープストーンから瞬間移動"]
+          </div>
+        </div>
+    
+        <h2 class="section-title">段階別の進め方ガイド</h2>
+        <div class="steps-grid">
+            <div class="step-card">
+              <span class="step-num">STAGE 1</span>
+              <h3>STEP 1：見つけたらすぐ右クリック</h3>
+              <ul><li>探索中に村や街道で見つけたウェイストーンを右クリックするだけでワープ先リストに登録される。</li></ul>
+            </div>
+            <div class="step-card">
+              <span class="step-num">STAGE 2</span>
+              <h3>STEP 2：ワープストーンでどこからでも帰還</h3>
+              <ul><li>「ワープストーン」を持ち歩けば、洞窟や遠方からでもクールダウン付きで何度でも拠点へ帰還できる。</li></ul>
+            </div></div>
+        <div class="notice-banner"><strong>Craftoriaでの攻略ヒント：</strong><ul><li>ウェイストーン自体はツルハシで回収して拠点へ持ち帰ることもできます。</li></ul></div>
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 46 / 108 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 108 件のうち、代表的な 46 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">46</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (40)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (6)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="碑文 waystones:epitaph 作業台（定形） 金塊 金塊 金塊 アメジストの欠片 深層岩 アメジストの欠片 金塊 金塊 金塊">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:epitaph">碑文</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="アメジストの欠片 (minecraft:amethyst_shard)"><img class="mc-icon" src="../assets/icons/minecraft/amethyst_shard.png" alt="" loading="lazy"><span class="slot-label">アメジストの欠片</span></div><div class="slot" title="深層岩 (minecraft:deepslate)"><img class="mc-icon" src="../assets/icons/minecraft/deepslate.png" alt="" loading="lazy"><span class="slot-label">深層岩</span></div><div class="slot" title="アメジストの欠片 (minecraft:amethyst_shard)"><img class="mc-icon" src="../assets/icons/minecraft/amethyst_shard.png" alt="" loading="lazy"><span class="slot-label">アメジストの欠片</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="碑文 (waystones:epitaph)">
+            <img class="mc-icon" src="../assets/icons/waystones/epitaph.png" alt="" loading="lazy"><span class="slot-label">碑文</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="転移ポイント waystones:waystone 作業台（定形） stone bricks stone bricks ワープストーン stone bricks 黒曜石 黒曜石 黒曜石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:waystone">転移ポイント</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot empty"></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="ワープストーン (waystones:warp_stone)"><img class="mc-icon" src="../assets/icons/waystones/warp_stone.png" alt="" loading="lazy"><span class="slot-label">ワープストーン</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="転移ポイント (waystones:waystone)">
+            <img class="mc-icon" src="../assets/icons/waystones/waystone.png" alt="" loading="lazy"><span class="slot-label">転移ポイント</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ワーププレート waystones:warp_plate 作業台（定形） stone bricks ワープダスト stone bricks ワープダスト 休眠の欠片 ワープダスト stone bricks ワープダスト stone bricks">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:warp_plate">ワーププレート</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="ワープダスト (waystones:warp_dust)"><img class="mc-icon" src="../assets/icons/waystones/warp_dust.png" alt="" loading="lazy"><span class="slot-label">ワープダスト</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="ワープダスト (waystones:warp_dust)"><img class="mc-icon" src="../assets/icons/waystones/warp_dust.png" alt="" loading="lazy"><span class="slot-label">ワープダスト</span></div><div class="slot" title="休眠の欠片 (waystones:dormant_shard)"><img class="mc-icon" src="../assets/icons/waystones/dormant_shard.png" alt="" loading="lazy"><span class="slot-label">休眠の欠片</span></div><div class="slot" title="ワープダスト (waystones:warp_dust)"><img class="mc-icon" src="../assets/icons/waystones/warp_dust.png" alt="" loading="lazy"><span class="slot-label">ワープダスト</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="ワープダスト (waystones:warp_dust)"><img class="mc-icon" src="../assets/icons/waystones/warp_dust.png" alt="" loading="lazy"><span class="slot-label">ワープダスト</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ワーププレート (waystones:warp_plate)">
+            <img class="mc-icon" src="../assets/icons/waystones/warp_plate.png" alt="" loading="lazy"><span class="slot-label">ワーププレート</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ワープストーン waystones:warp_stone 作業台（定形） アメジストの欠片 エンダーパール アメジストの欠片 エンダーパール エメラルド エンダーパール アメジストの欠片 エンダーパール アメジストの欠片">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:warp_stone">ワープストーン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="アメジストの欠片 (minecraft:amethyst_shard)"><img class="mc-icon" src="../assets/icons/minecraft/amethyst_shard.png" alt="" loading="lazy"><span class="slot-label">アメジストの欠片</span></div><div class="slot" title="エンダーパール (minecraft:ender_pearl)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="アメジストの欠片 (minecraft:amethyst_shard)"><img class="mc-icon" src="../assets/icons/minecraft/amethyst_shard.png" alt="" loading="lazy"><span class="slot-label">アメジストの欠片</span></div><div class="slot" title="エンダーパール (minecraft:ender_pearl)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="エメラルド (#c:gems/emerald)"><img class="mc-icon" src="../assets/icons/minecraft/emerald.png" alt="" loading="lazy"><span class="slot-label">エメラルド</span></div><div class="slot" title="エンダーパール (minecraft:ender_pearl)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="アメジストの欠片 (minecraft:amethyst_shard)"><img class="mc-icon" src="../assets/icons/minecraft/amethyst_shard.png" alt="" loading="lazy"><span class="slot-label">アメジストの欠片</span></div><div class="slot" title="エンダーパール (minecraft:ender_pearl)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="アメジストの欠片 (minecraft:amethyst_shard)"><img class="mc-icon" src="../assets/icons/minecraft/amethyst_shard.png" alt="" loading="lazy"><span class="slot-label">アメジストの欠片</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ワープストーン (waystones:warp_stone)">
+            <img class="mc-icon" src="../assets/icons/waystones/warp_stone.png" alt="" loading="lazy"><span class="slot-label">ワープストーン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="転移の巻物 waystones:warp_scroll 作業台（定形） 金塊 イカスミ 金塊 金塊 エンダーパール 金塊 紙 紙 紙">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:warp_scroll">転移の巻物 ×3</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="イカスミ (minecraft:ink_sac)"><img class="mc-icon" src="../assets/icons/minecraft/ink_sac.png" alt="" loading="lazy"><span class="slot-label">イカスミ</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="エンダーパール (minecraft:ender_pearl)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="転移の巻物 ×3 (waystones:warp_scroll)">
+            <img class="mc-icon" src="../assets/icons/waystones/warp_scroll.png" alt="" loading="lazy"><span class="slot-label">転移の巻物 ×3</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="白紙の巻物 waystones:blank_scroll 作業台（定形） 金塊 羽根 金塊 紙 紙 紙">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:blank_scroll">白紙の巻物 ×3</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="羽根 (minecraft:feather)"><img class="mc-icon" src="../assets/icons/minecraft/feather.png" alt="" loading="lazy"><span class="slot-label">羽根</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="白紙の巻物 ×3 (waystones:blank_scroll)">
+            <img class="mc-icon" src="../assets/icons/waystones/blank_scroll.png" alt="" loading="lazy"><span class="slot-label">白紙の巻物 ×3</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ポータルの巻物 waystones:portal_scroll 作業台（定形） アメジストの欠片 イカスミ アメジストの欠片 アメジストの欠片 エンダーパール アメジストの欠片 紙 紙 紙">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:portal_scroll">ポータルの巻物 ×3</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="アメジストの欠片 (minecraft:amethyst_shard)"><img class="mc-icon" src="../assets/icons/minecraft/amethyst_shard.png" alt="" loading="lazy"><span class="slot-label">アメジストの欠片</span></div><div class="slot" title="イカスミ (minecraft:ink_sac)"><img class="mc-icon" src="../assets/icons/minecraft/ink_sac.png" alt="" loading="lazy"><span class="slot-label">イカスミ</span></div><div class="slot" title="アメジストの欠片 (minecraft:amethyst_shard)"><img class="mc-icon" src="../assets/icons/minecraft/amethyst_shard.png" alt="" loading="lazy"><span class="slot-label">アメジストの欠片</span></div><div class="slot" title="アメジストの欠片 (minecraft:amethyst_shard)"><img class="mc-icon" src="../assets/icons/minecraft/amethyst_shard.png" alt="" loading="lazy"><span class="slot-label">アメジストの欠片</span></div><div class="slot" title="エンダーパール (minecraft:ender_pearl)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="アメジストの欠片 (minecraft:amethyst_shard)"><img class="mc-icon" src="../assets/icons/minecraft/amethyst_shard.png" alt="" loading="lazy"><span class="slot-label">アメジストの欠片</span></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ポータルの巻物 ×3 (waystones:portal_scroll)">
+            <img class="mc-icon" src="../assets/icons/waystones/portal_scroll.png" alt="" loading="lazy"><span class="slot-label">ポータルの巻物 ×3</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="レッドポートストーン waystones:red_portstone 作業台（定形） #dyes/red stone bricks #dyes/red stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:red_portstone">レッドポートストーン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#dyes/red (#c:dyes/red)"><span class="slot-label">#dyes/red</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="#dyes/red (#c:dyes/red)"><span class="slot-label">#dyes/red</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="ワープストーン (waystones:warp_stone)"><img class="mc-icon" src="../assets/icons/waystones/warp_stone.png" alt="" loading="lazy"><span class="slot-label">ワープストーン</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="レッドポートストーン (waystones:red_portstone)">
+            <img class="mc-icon" src="../assets/icons/waystones/red_portstone.png" alt="" loading="lazy"><span class="slot-label">レッドポートストーン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="帰還の巻物 waystones:return_scroll 作業台（定形） 金塊 イカスミ 金塊 紙 紙 紙">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:return_scroll">帰還の巻物 ×3</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="イカスミ (minecraft:ink_sac)"><img class="mc-icon" src="../assets/icons/minecraft/ink_sac.png" alt="" loading="lazy"><span class="slot-label">イカスミ</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="帰還の巻物 ×3 (waystones:return_scroll)">
+            <img class="mc-icon" src="../assets/icons/waystones/return_scroll.png" alt="" loading="lazy"><span class="slot-label">帰還の巻物 ×3</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ブルーポートストーン waystones:blue_portstone 作業台（定形） #dyes/blue stone bricks #dyes/blue stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:blue_portstone">ブルーポートストーン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#dyes/blue (#c:dyes/blue)"><span class="slot-label">#dyes/blue</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="#dyes/blue (#c:dyes/blue)"><span class="slot-label">#dyes/blue</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="ワープストーン (waystones:warp_stone)"><img class="mc-icon" src="../assets/icons/waystones/warp_stone.png" alt="" loading="lazy"><span class="slot-label">ワープストーン</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ブルーポートストーン (waystones:blue_portstone)">
+            <img class="mc-icon" src="../assets/icons/waystones/blue_portstone.png" alt="" loading="lazy"><span class="slot-label">ブルーポートストーン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="シアンポートストーン waystones:cyan_portstone 作業台（定形） #dyes/cyan stone bricks #dyes/cyan stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:cyan_portstone">シアンポートストーン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#dyes/cyan (#c:dyes/cyan)"><span class="slot-label">#dyes/cyan</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="#dyes/cyan (#c:dyes/cyan)"><span class="slot-label">#dyes/cyan</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="ワープストーン (waystones:warp_stone)"><img class="mc-icon" src="../assets/icons/waystones/warp_stone.png" alt="" loading="lazy"><span class="slot-label">ワープストーン</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="シアンポートストーン (waystones:cyan_portstone)">
+            <img class="mc-icon" src="../assets/icons/waystones/cyan_portstone.png" alt="" loading="lazy"><span class="slot-label">シアンポートストーン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="灰色のポートストーン waystones:gray_portstone 作業台（定形） #dyes/gray stone bricks #dyes/gray stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:gray_portstone">灰色のポートストーン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#dyes/gray (#c:dyes/gray)"><span class="slot-label">#dyes/gray</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="#dyes/gray (#c:dyes/gray)"><span class="slot-label">#dyes/gray</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="ワープストーン (waystones:warp_stone)"><img class="mc-icon" src="../assets/icons/waystones/warp_stone.png" alt="" loading="lazy"><span class="slot-label">ワープストーン</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="灰色のポートストーン (waystones:gray_portstone)">
+            <img class="mc-icon" src="../assets/icons/waystones/gray_portstone.png" alt="" loading="lazy"><span class="slot-label">灰色のポートストーン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ライムポートストーン waystones:lime_portstone 作業台（定形） #dyes/lime stone bricks #dyes/lime stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:lime_portstone">ライムポートストーン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#dyes/lime (#c:dyes/lime)"><span class="slot-label">#dyes/lime</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="#dyes/lime (#c:dyes/lime)"><span class="slot-label">#dyes/lime</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="ワープストーン (waystones:warp_stone)"><img class="mc-icon" src="../assets/icons/waystones/warp_stone.png" alt="" loading="lazy"><span class="slot-label">ワープストーン</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ライムポートストーン (waystones:lime_portstone)">
+            <img class="mc-icon" src="../assets/icons/waystones/lime_portstone.png" alt="" loading="lazy"><span class="slot-label">ライムポートストーン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="苔むした転移ポイント waystones:mossy_waystone 作業台（定形） mossy stone bricks mossy stone bricks ワープストーン mossy stone bricks 黒曜石 黒曜石 黒曜石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:mossy_waystone">苔むした転移ポイント</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="Mossy Stone Bricks (minecraft:mossy_stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/mossy_stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Mossy Stone Bricks</span></div><div class="slot empty"></div><div class="slot" title="Mossy Stone Bricks (minecraft:mossy_stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/mossy_stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Mossy Stone Bricks</span></div><div class="slot" title="ワープストーン (waystones:warp_stone)"><img class="mc-icon" src="../assets/icons/waystones/warp_stone.png" alt="" loading="lazy"><span class="slot-label">ワープストーン</span></div><div class="slot" title="Mossy Stone Bricks (minecraft:mossy_stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/mossy_stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Mossy Stone Bricks</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="苔むした転移ポイント (waystones:mossy_waystone)">
+            <img class="mc-icon" src="../assets/icons/waystones/mossy_waystone.png" alt="" loading="lazy"><span class="slot-label">苔むした転移ポイント</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ピンクポートストーン waystones:pink_portstone 作業台（定形） #dyes/pink stone bricks #dyes/pink stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:pink_portstone">ピンクポートストーン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#dyes/pink (#c:dyes/pink)"><span class="slot-label">#dyes/pink</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="#dyes/pink (#c:dyes/pink)"><span class="slot-label">#dyes/pink</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="ワープストーン (waystones:warp_stone)"><img class="mc-icon" src="../assets/icons/waystones/warp_stone.png" alt="" loading="lazy"><span class="slot-label">ワープストーン</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ピンクポートストーン (waystones:pink_portstone)">
+            <img class="mc-icon" src="../assets/icons/waystones/pink_portstone.png" alt="" loading="lazy"><span class="slot-label">ピンクポートストーン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="赤色の共有転移ポイント waystones:red_sharestone 作業台（定形） stone bricks stone bricks stone bricks #dyes/red ワープストーン #dyes/red 黒曜石 黒曜石 黒曜石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:red_sharestone">赤色の共有転移ポイント</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="#dyes/red (#c:dyes/red)"><span class="slot-label">#dyes/red</span></div><div class="slot" title="ワープストーン (waystones:warp_stone)"><img class="mc-icon" src="../assets/icons/waystones/warp_stone.png" alt="" loading="lazy"><span class="slot-label">ワープストーン</span></div><div class="slot" title="#dyes/red (#c:dyes/red)"><span class="slot-label">#dyes/red</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="赤色の共有転移ポイント (waystones:red_sharestone)">
+            <img class="mc-icon" src="../assets/icons/waystones/red_sharestone.png" alt="" loading="lazy"><span class="slot-label">赤色の共有転移ポイント</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="砂岩の転移ポイント waystones:sandy_waystone 作業台（定形） chiseled sandstone chiseled sandstone ワープストーン chiseled sandstone 黒曜石 黒曜石 黒曜石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:sandy_waystone">砂岩の転移ポイント</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="Chiseled Sandstone (minecraft:chiseled_sandstone)"><img class="mc-icon" src="../assets/icons/minecraft/chiseled_sandstone.png" alt="" loading="lazy"><span class="slot-label">Chiseled Sandstone</span></div><div class="slot empty"></div><div class="slot" title="Chiseled Sandstone (minecraft:chiseled_sandstone)"><img class="mc-icon" src="../assets/icons/minecraft/chiseled_sandstone.png" alt="" loading="lazy"><span class="slot-label">Chiseled Sandstone</span></div><div class="slot" title="ワープストーン (waystones:warp_stone)"><img class="mc-icon" src="../assets/icons/waystones/warp_stone.png" alt="" loading="lazy"><span class="slot-label">ワープストーン</span></div><div class="slot" title="Chiseled Sandstone (minecraft:chiseled_sandstone)"><img class="mc-icon" src="../assets/icons/minecraft/chiseled_sandstone.png" alt="" loading="lazy"><span class="slot-label">Chiseled Sandstone</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="砂岩の転移ポイント (waystones:sandy_waystone)">
+            <img class="mc-icon" src="../assets/icons/waystones/sandy_waystone.png" alt="" loading="lazy"><span class="slot-label">砂岩の転移ポイント</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="黒のポートストーン waystones:black_portstone 作業台（定形） #dyes/black stone bricks #dyes/black stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:black_portstone">黒のポートストーン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#dyes/black (#c:dyes/black)"><span class="slot-label">#dyes/black</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="#dyes/black (#c:dyes/black)"><span class="slot-label">#dyes/black</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="ワープストーン (waystones:warp_stone)"><img class="mc-icon" src="../assets/icons/waystones/warp_stone.png" alt="" loading="lazy"><span class="slot-label">ワープストーン</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="黒のポートストーン (waystones:black_portstone)">
+            <img class="mc-icon" src="../assets/icons/waystones/black_portstone.png" alt="" loading="lazy"><span class="slot-label">黒のポートストーン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="青色の共有転移ポイント waystones:blue_sharestone 作業台（定形） stone bricks stone bricks stone bricks #dyes/blue ワープストーン #dyes/blue 黒曜石 黒曜石 黒曜石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:blue_sharestone">青色の共有転移ポイント</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="#dyes/blue (#c:dyes/blue)"><span class="slot-label">#dyes/blue</span></div><div class="slot" title="ワープストーン (waystones:warp_stone)"><img class="mc-icon" src="../assets/icons/waystones/warp_stone.png" alt="" loading="lazy"><span class="slot-label">ワープストーン</span></div><div class="slot" title="#dyes/blue (#c:dyes/blue)"><span class="slot-label">#dyes/blue</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="青色の共有転移ポイント (waystones:blue_sharestone)">
+            <img class="mc-icon" src="../assets/icons/waystones/blue_sharestone.png" alt="" loading="lazy"><span class="slot-label">青色の共有転移ポイント</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="茶色のポートストーン waystones:brown_portstone 作業台（定形） #dyes/brown stone bricks #dyes/brown stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:brown_portstone">茶色のポートストーン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#dyes/brown (#c:dyes/brown)"><span class="slot-label">#dyes/brown</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="#dyes/brown (#c:dyes/brown)"><span class="slot-label">#dyes/brown</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="ワープストーン (waystones:warp_stone)"><img class="mc-icon" src="../assets/icons/waystones/warp_stone.png" alt="" loading="lazy"><span class="slot-label">ワープストーン</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="茶色のポートストーン (waystones:brown_portstone)">
+            <img class="mc-icon" src="../assets/icons/waystones/brown_portstone.png" alt="" loading="lazy"><span class="slot-label">茶色のポートストーン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="青緑色の共有転移ポイント waystones:cyan_sharestone 作業台（定形） stone bricks stone bricks stone bricks #dyes/cyan ワープストーン #dyes/cyan 黒曜石 黒曜石 黒曜石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:cyan_sharestone">青緑色の共有転移ポイント</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="#dyes/cyan (#c:dyes/cyan)"><span class="slot-label">#dyes/cyan</span></div><div class="slot" title="ワープストーン (waystones:warp_stone)"><img class="mc-icon" src="../assets/icons/waystones/warp_stone.png" alt="" loading="lazy"><span class="slot-label">ワープストーン</span></div><div class="slot" title="#dyes/cyan (#c:dyes/cyan)"><span class="slot-label">#dyes/cyan</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="青緑色の共有転移ポイント (waystones:cyan_sharestone)">
+            <img class="mc-icon" src="../assets/icons/waystones/cyan_sharestone.png" alt="" loading="lazy"><span class="slot-label">青緑色の共有転移ポイント</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="灰色の共有転移ポイント waystones:gray_sharestone 作業台（定形） stone bricks stone bricks stone bricks #dyes/gray ワープストーン #dyes/gray 黒曜石 黒曜石 黒曜石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:gray_sharestone">灰色の共有転移ポイント</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="#dyes/gray (#c:dyes/gray)"><span class="slot-label">#dyes/gray</span></div><div class="slot" title="ワープストーン (waystones:warp_stone)"><img class="mc-icon" src="../assets/icons/waystones/warp_stone.png" alt="" loading="lazy"><span class="slot-label">ワープストーン</span></div><div class="slot" title="#dyes/gray (#c:dyes/gray)"><span class="slot-label">#dyes/gray</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="灰色の共有転移ポイント (waystones:gray_sharestone)">
+            <img class="mc-icon" src="../assets/icons/waystones/gray_sharestone.png" alt="" loading="lazy"><span class="slot-label">灰色の共有転移ポイント</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="緑のポートストーン waystones:green_portstone 作業台（定形） #dyes/green stone bricks #dyes/green stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:green_portstone">緑のポートストーン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#dyes/green (#c:dyes/green)"><span class="slot-label">#dyes/green</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="#dyes/green (#c:dyes/green)"><span class="slot-label">#dyes/green</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="ワープストーン (waystones:warp_stone)"><img class="mc-icon" src="../assets/icons/waystones/warp_stone.png" alt="" loading="lazy"><span class="slot-label">ワープストーン</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="緑のポートストーン (waystones:green_portstone)">
+            <img class="mc-icon" src="../assets/icons/waystones/green_portstone.png" alt="" loading="lazy"><span class="slot-label">緑のポートストーン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="黄緑色の共有転移ポイント waystones:lime_sharestone 作業台（定形） stone bricks stone bricks stone bricks #dyes/lime ワープストーン #dyes/lime 黒曜石 黒曜石 黒曜石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:lime_sharestone">黄緑色の共有転移ポイント</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="#dyes/lime (#c:dyes/lime)"><span class="slot-label">#dyes/lime</span></div><div class="slot" title="ワープストーン (waystones:warp_stone)"><img class="mc-icon" src="../assets/icons/waystones/warp_stone.png" alt="" loading="lazy"><span class="slot-label">ワープストーン</span></div><div class="slot" title="#dyes/lime (#c:dyes/lime)"><span class="slot-label">#dyes/lime</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="黄緑色の共有転移ポイント (waystones:lime_sharestone)">
+            <img class="mc-icon" src="../assets/icons/waystones/lime_sharestone.png" alt="" loading="lazy"><span class="slot-label">黄緑色の共有転移ポイント</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="桃色の共有転移ポイント waystones:pink_sharestone 作業台（定形） stone bricks stone bricks stone bricks #dyes/pink ワープストーン #dyes/pink 黒曜石 黒曜石 黒曜石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:pink_sharestone">桃色の共有転移ポイント</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="#dyes/pink (#c:dyes/pink)"><span class="slot-label">#dyes/pink</span></div><div class="slot" title="ワープストーン (waystones:warp_stone)"><img class="mc-icon" src="../assets/icons/waystones/warp_stone.png" alt="" loading="lazy"><span class="slot-label">ワープストーン</span></div><div class="slot" title="#dyes/pink (#c:dyes/pink)"><span class="slot-label">#dyes/pink</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="桃色の共有転移ポイント (waystones:pink_sharestone)">
+            <img class="mc-icon" src="../assets/icons/waystones/pink_sharestone.png" alt="" loading="lazy"><span class="slot-label">桃色の共有転移ポイント</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="紫の道標 waystones:purpur_waystone 作業台（定形） purpur block purpur block ワープストーン purpur block 黒曜石 黒曜石 黒曜石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:purpur_waystone">紫の道標</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="Purpur Block (minecraft:purpur_block)"><img class="mc-icon" src="../assets/icons/minecraft/purpur_block.png" alt="" loading="lazy"><span class="slot-label">Purpur Block</span></div><div class="slot empty"></div><div class="slot" title="Purpur Block (minecraft:purpur_block)"><img class="mc-icon" src="../assets/icons/minecraft/purpur_block.png" alt="" loading="lazy"><span class="slot-label">Purpur Block</span></div><div class="slot" title="ワープストーン (waystones:warp_stone)"><img class="mc-icon" src="../assets/icons/waystones/warp_stone.png" alt="" loading="lazy"><span class="slot-label">ワープストーン</span></div><div class="slot" title="Purpur Block (minecraft:purpur_block)"><img class="mc-icon" src="../assets/icons/minecraft/purpur_block.png" alt="" loading="lazy"><span class="slot-label">Purpur Block</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="紫の道標 (waystones:purpur_waystone)">
+            <img class="mc-icon" src="../assets/icons/waystones/purpur_waystone.png" alt="" loading="lazy"><span class="slot-label">紫の道標</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ポートストーン waystones:white_portstone 作業台（定形） #dyes/white stone bricks #dyes/white stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:white_portstone">ポートストーン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#dyes/white (#c:dyes/white)"><span class="slot-label">#dyes/white</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="#dyes/white (#c:dyes/white)"><span class="slot-label">#dyes/white</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="ワープストーン (waystones:warp_stone)"><img class="mc-icon" src="../assets/icons/waystones/warp_stone.png" alt="" loading="lazy"><span class="slot-label">ワープストーン</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ポートストーン (waystones:white_portstone)">
+            <img class="mc-icon" src="../assets/icons/waystones/white_portstone.png" alt="" loading="lazy"><span class="slot-label">ポートストーン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="黒色の共有転移ポイント waystones:black_sharestone 作業台（定形） stone bricks stone bricks stone bricks #dyes/black ワープストーン #dyes/black 黒曜石 黒曜石 黒曜石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:black_sharestone">黒色の共有転移ポイント</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="#dyes/black (#c:dyes/black)"><span class="slot-label">#dyes/black</span></div><div class="slot" title="ワープストーン (waystones:warp_stone)"><img class="mc-icon" src="../assets/icons/waystones/warp_stone.png" alt="" loading="lazy"><span class="slot-label">ワープストーン</span></div><div class="slot" title="#dyes/black (#c:dyes/black)"><span class="slot-label">#dyes/black</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="黒色の共有転移ポイント (waystones:black_sharestone)">
+            <img class="mc-icon" src="../assets/icons/waystones/black_sharestone.png" alt="" loading="lazy"><span class="slot-label">黒色の共有転移ポイント</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="茶色の共有転移ポイント waystones:brown_sharestone 作業台（定形） stone bricks stone bricks stone bricks #dyes/brown ワープストーン #dyes/brown 黒曜石 黒曜石 黒曜石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:brown_sharestone">茶色の共有転移ポイント</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="#dyes/brown (#c:dyes/brown)"><span class="slot-label">#dyes/brown</span></div><div class="slot" title="ワープストーン (waystones:warp_stone)"><img class="mc-icon" src="../assets/icons/waystones/warp_stone.png" alt="" loading="lazy"><span class="slot-label">ワープストーン</span></div><div class="slot" title="#dyes/brown (#c:dyes/brown)"><span class="slot-label">#dyes/brown</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="茶色の共有転移ポイント (waystones:brown_sharestone)">
+            <img class="mc-icon" src="../assets/icons/waystones/brown_sharestone.png" alt="" loading="lazy"><span class="slot-label">茶色の共有転移ポイント</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="緑色の共有転移ポイント waystones:green_sharestone 作業台（定形） stone bricks stone bricks stone bricks #dyes/green ワープストーン #dyes/green 黒曜石 黒曜石 黒曜石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:green_sharestone">緑色の共有転移ポイント</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="#dyes/green (#c:dyes/green)"><span class="slot-label">#dyes/green</span></div><div class="slot" title="ワープストーン (waystones:warp_stone)"><img class="mc-icon" src="../assets/icons/waystones/warp_stone.png" alt="" loading="lazy"><span class="slot-label">ワープストーン</span></div><div class="slot" title="#dyes/green (#c:dyes/green)"><span class="slot-label">#dyes/green</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="緑色の共有転移ポイント (waystones:green_sharestone)">
+            <img class="mc-icon" src="../assets/icons/waystones/green_sharestone.png" alt="" loading="lazy"><span class="slot-label">緑色の共有転移ポイント</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="オレンジポートストーン waystones:orange_portstone 作業台（定形） #dyes/orange stone bricks #dyes/orange stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:orange_portstone">オレンジポートストーン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#dyes/orange (#c:dyes/orange)"><span class="slot-label">#dyes/orange</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="#dyes/orange (#c:dyes/orange)"><span class="slot-label">#dyes/orange</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="ワープストーン (waystones:warp_stone)"><img class="mc-icon" src="../assets/icons/waystones/warp_stone.png" alt="" loading="lazy"><span class="slot-label">ワープストーン</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="オレンジポートストーン (waystones:orange_portstone)">
+            <img class="mc-icon" src="../assets/icons/waystones/orange_portstone.png" alt="" loading="lazy"><span class="slot-label">オレンジポートストーン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="紫のポートストーン waystones:purple_portstone 作業台（定形） #dyes/purple stone bricks #dyes/purple stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:purple_portstone">紫のポートストーン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#dyes/purple (#c:dyes/purple)"><span class="slot-label">#dyes/purple</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="#dyes/purple (#c:dyes/purple)"><span class="slot-label">#dyes/purple</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="ワープストーン (waystones:warp_stone)"><img class="mc-icon" src="../assets/icons/waystones/warp_stone.png" alt="" loading="lazy"><span class="slot-label">ワープストーン</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="紫のポートストーン (waystones:purple_portstone)">
+            <img class="mc-icon" src="../assets/icons/waystones/purple_portstone.png" alt="" loading="lazy"><span class="slot-label">紫のポートストーン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="イエローポートストーン waystones:yellow_portstone 作業台（定形） #dyes/yellow stone bricks #dyes/yellow stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:yellow_portstone">イエローポートストーン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#dyes/yellow (#c:dyes/yellow)"><span class="slot-label">#dyes/yellow</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="#dyes/yellow (#c:dyes/yellow)"><span class="slot-label">#dyes/yellow</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="ワープストーン (waystones:warp_stone)"><img class="mc-icon" src="../assets/icons/waystones/warp_stone.png" alt="" loading="lazy"><span class="slot-label">ワープストーン</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="イエローポートストーン (waystones:yellow_portstone)">
+            <img class="mc-icon" src="../assets/icons/waystones/yellow_portstone.png" alt="" loading="lazy"><span class="slot-label">イエローポートストーン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="マゼンタポートストーン waystones:magenta_portstone 作業台（定形） #dyes/magenta stone bricks #dyes/magenta stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:magenta_portstone">マゼンタポートストーン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#dyes/magenta (#c:dyes/magenta)"><span class="slot-label">#dyes/magenta</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="#dyes/magenta (#c:dyes/magenta)"><span class="slot-label">#dyes/magenta</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="ワープストーン (waystones:warp_stone)"><img class="mc-icon" src="../assets/icons/waystones/warp_stone.png" alt="" loading="lazy"><span class="slot-label">ワープストーン</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div><div class="slot" title="Polished Andesite (minecraft:polished_andesite)"><img class="mc-icon" src="../assets/icons/minecraft/polished_andesite.png" alt="" loading="lazy"><span class="slot-label">Polished Andesite</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="マゼンタポートストーン (waystones:magenta_portstone)">
+            <img class="mc-icon" src="../assets/icons/waystones/magenta_portstone.png" alt="" loading="lazy"><span class="slot-label">マゼンタポートストーン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="橙色の共有転移ポイント waystones:orange_sharestone 作業台（定形） stone bricks stone bricks stone bricks #dyes/orange ワープストーン #dyes/orange 黒曜石 黒曜石 黒曜石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:orange_sharestone">橙色の共有転移ポイント</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="#dyes/orange (#c:dyes/orange)"><span class="slot-label">#dyes/orange</span></div><div class="slot" title="ワープストーン (waystones:warp_stone)"><img class="mc-icon" src="../assets/icons/waystones/warp_stone.png" alt="" loading="lazy"><span class="slot-label">ワープストーン</span></div><div class="slot" title="#dyes/orange (#c:dyes/orange)"><span class="slot-label">#dyes/orange</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="橙色の共有転移ポイント (waystones:orange_sharestone)">
+            <img class="mc-icon" src="../assets/icons/waystones/orange_sharestone.png" alt="" loading="lazy"><span class="slot-label">橙色の共有転移ポイント</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="紫色の共有転移ポイント waystones:purple_sharestone 作業台（定形） stone bricks stone bricks stone bricks #dyes/purple ワープストーン #dyes/purple 黒曜石 黒曜石 黒曜石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:purple_sharestone">紫色の共有転移ポイント</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="#dyes/purple (#c:dyes/purple)"><span class="slot-label">#dyes/purple</span></div><div class="slot" title="ワープストーン (waystones:warp_stone)"><img class="mc-icon" src="../assets/icons/waystones/warp_stone.png" alt="" loading="lazy"><span class="slot-label">ワープストーン</span></div><div class="slot" title="#dyes/purple (#c:dyes/purple)"><span class="slot-label">#dyes/purple</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="紫色の共有転移ポイント (waystones:purple_sharestone)">
+            <img class="mc-icon" src="../assets/icons/waystones/purple_sharestone.png" alt="" loading="lazy"><span class="slot-label">紫色の共有転移ポイント</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="黄色の共有転移ポイント waystones:yellow_sharestone 作業台（定形） stone bricks stone bricks stone bricks #dyes/yellow ワープストーン #dyes/yellow 黒曜石 黒曜石 黒曜石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:yellow_sharestone">黄色の共有転移ポイント</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="#dyes/yellow (#c:dyes/yellow)"><span class="slot-label">#dyes/yellow</span></div><div class="slot" title="ワープストーン (waystones:warp_stone)"><img class="mc-icon" src="../assets/icons/waystones/warp_stone.png" alt="" loading="lazy"><span class="slot-label">ワープストーン</span></div><div class="slot" title="#dyes/yellow (#c:dyes/yellow)"><span class="slot-label">#dyes/yellow</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="黄色の共有転移ポイント (waystones:yellow_sharestone)">
+            <img class="mc-icon" src="../assets/icons/waystones/yellow_sharestone.png" alt="" loading="lazy"><span class="slot-label">黄色の共有転移ポイント</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="深岩の道標 waystones:deepslate_waystone 作業台（定形） 深層岩 深層岩 ワープストーン 深層岩 黒曜石 黒曜石 黒曜石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:deepslate_waystone">深岩の道標</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="深層岩 (minecraft:deepslate)"><img class="mc-icon" src="../assets/icons/minecraft/deepslate.png" alt="" loading="lazy"><span class="slot-label">深層岩</span></div><div class="slot empty"></div><div class="slot" title="深層岩 (minecraft:deepslate)"><img class="mc-icon" src="../assets/icons/minecraft/deepslate.png" alt="" loading="lazy"><span class="slot-label">深層岩</span></div><div class="slot" title="ワープストーン (waystones:warp_stone)"><img class="mc-icon" src="../assets/icons/waystones/warp_stone.png" alt="" loading="lazy"><span class="slot-label">ワープストーン</span></div><div class="slot" title="深層岩 (minecraft:deepslate)"><img class="mc-icon" src="../assets/icons/minecraft/deepslate.png" alt="" loading="lazy"><span class="slot-label">深層岩</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="深岩の道標 (waystones:deepslate_waystone)">
+            <img class="mc-icon" src="../assets/icons/waystones/deepslate_waystone.png" alt="" loading="lazy"><span class="slot-label">深岩の道標</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="エンダーウェイストーン waystones:end_stone_waystone 作業台（定形） end stone bricks end stone bricks ワープストーン end stone bricks 黒曜石 黒曜石 黒曜石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:end_stone_waystone">エンダーウェイストーン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="End Stone Bricks (minecraft:end_stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/end_stone_bricks.png" alt="" loading="lazy"><span class="slot-label">End Stone Bricks</span></div><div class="slot empty"></div><div class="slot" title="End Stone Bricks (minecraft:end_stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/end_stone_bricks.png" alt="" loading="lazy"><span class="slot-label">End Stone Bricks</span></div><div class="slot" title="ワープストーン (waystones:warp_stone)"><img class="mc-icon" src="../assets/icons/waystones/warp_stone.png" alt="" loading="lazy"><span class="slot-label">ワープストーン</span></div><div class="slot" title="End Stone Bricks (minecraft:end_stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/end_stone_bricks.png" alt="" loading="lazy"><span class="slot-label">End Stone Bricks</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="エンダーウェイストーン (waystones:end_stone_waystone)">
+            <img class="mc-icon" src="../assets/icons/waystones/end_stone_waystone.png" alt="" loading="lazy"><span class="slot-label">エンダーウェイストーン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="赤紫色の共有転移ポイント waystones:magenta_sharestone 作業台（定形） stone bricks stone bricks stone bricks #dyes/magenta ワープストーン #dyes/magenta 黒曜石 黒曜石 黒曜石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:magenta_sharestone">赤紫色の共有転移ポイント</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="#dyes/magenta (#c:dyes/magenta)"><span class="slot-label">#dyes/magenta</span></div><div class="slot" title="ワープストーン (waystones:warp_stone)"><img class="mc-icon" src="../assets/icons/waystones/warp_stone.png" alt="" loading="lazy"><span class="slot-label">ワープストーン</span></div><div class="slot" title="#dyes/magenta (#c:dyes/magenta)"><span class="slot-label">#dyes/magenta</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="赤紫色の共有転移ポイント (waystones:magenta_sharestone)">
+            <img class="mc-icon" src="../assets/icons/waystones/magenta_sharestone.png" alt="" loading="lazy"><span class="slot-label">赤紫色の共有転移ポイント</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ワープダスト waystones:warp_dust 作業台（不定形） エンダーパール アメジストの欠片">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:warp_dust">ワープダスト ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:ender_pearl"><img class="mc-icon-sm" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span>エンダーパール</span></span><span class="item-pill" title="minecraft:amethyst_shard"><img class="mc-icon-sm" src="../assets/icons/minecraft/amethyst_shard.png" alt="" loading="lazy"><span>アメジストの欠片</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="waystones:warp_dust"><img class="mc-icon-sm" src="../assets/icons/waystones/warp_dust.png" alt="" loading="lazy"><span>ワープダスト ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="休眠の欠片 waystones:dormant_shard 作業台（不定形） ワープダスト ×2 火打石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:dormant_shard">休眠の欠片</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="waystones:warp_dust"><img class="mc-icon-sm" src="../assets/icons/waystones/warp_dust.png" alt="" loading="lazy"><span>ワープダスト ×2</span></span><span class="item-pill" title="minecraft:flint"><img class="mc-icon-sm" src="../assets/icons/minecraft/flint.png" alt="" loading="lazy"><span>火打石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="waystones:dormant_shard"><img class="mc-icon-sm" src="../assets/icons/waystones/dormant_shard.png" alt="" loading="lazy"><span>休眠の欠片</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="苔むした転移ポイント waystones:mossy_waystone 作業台（不定形） 転移ポイント moss block ×3">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:mossy_waystone">苔むした転移ポイント</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="waystones:waystone"><img class="mc-icon-sm" src="../assets/icons/waystones/waystone.png" alt="" loading="lazy"><span>転移ポイント</span></span><span class="item-pill" title="minecraft:moss_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/moss_block.png" alt="" loading="lazy"><span>Moss Block ×3</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="waystones:mossy_waystone"><img class="mc-icon-sm" src="../assets/icons/waystones/mossy_waystone.png" alt="" loading="lazy"><span>苔むした転移ポイント</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="苔むした転移ポイント waystones:mossy_waystone 作業台（不定形） 転移ポイント vine ×3">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:mossy_waystone">苔むした転移ポイント</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="waystones:waystone"><img class="mc-icon-sm" src="../assets/icons/waystones/waystone.png" alt="" loading="lazy"><span>転移ポイント</span></span><span class="item-pill" title="minecraft:vine"><img class="mc-icon-sm" src="../assets/icons/minecraft/vine.png" alt="" loading="lazy"><span>Vine ×3</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="waystones:mossy_waystone"><img class="mc-icon-sm" src="../assets/icons/waystones/mossy_waystone.png" alt="" loading="lazy"><span>苔むした転移ポイント</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="深岩の欠片 waystones:deepslate_shard 作業台（不定形） 深層岩 火打石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:deepslate_shard">深岩の欠片</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:deepslate"><img class="mc-icon-sm" src="../assets/icons/minecraft/deepslate.png" alt="" loading="lazy"><span>深層岩</span></span><span class="item-pill" title="minecraft:flint"><img class="mc-icon-sm" src="../assets/icons/minecraft/flint.png" alt="" loading="lazy"><span>火打石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="waystones:deepslate_shard"><img class="mc-icon-sm" src="../assets/icons/waystones/deepslate_shard.png" alt="" loading="lazy"><span>深岩の欠片</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ツインバウンドの羽根 waystones:twinbound_feather 作業台（不定形） 羽根 アメジストの欠片 金塊 イカスミ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="waystones:twinbound_feather">ツインバウンドの羽根</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:feather"><img class="mc-icon-sm" src="../assets/icons/minecraft/feather.png" alt="" loading="lazy"><span>羽根</span></span><span class="item-pill" title="minecraft:amethyst_shard"><img class="mc-icon-sm" src="../assets/icons/minecraft/amethyst_shard.png" alt="" loading="lazy"><span>アメジストの欠片</span></span><span class="item-pill" title="minecraft:gold_nugget"><img class="mc-icon-sm" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span>金塊</span></span><span class="item-pill" title="minecraft:ink_sac"><img class="mc-icon-sm" src="../assets/icons/minecraft/ink_sac.png" alt="" loading="lazy"><span>イカスミ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="waystones:twinbound_feather"><img class="mc-icon-sm" src="../assets/icons/waystones/twinbound_feather.png" alt="" loading="lazy"><span>ツインバウンドの羽根</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="bridgingmod.html">Bridging Mod</a><a class="chip" href="create_hypertube.html">Create Hypertube</a><a class="chip" href="immersive_aircraft.html">Immersive Aircraft</a><a class="chip" href="jumpoverfences.html">Jump Over Fences</a><a class="chip" href="jumpboat.html">Jumpy Boats</a><a class="chip" href="naturescompass.html">Nature&#x27;s Compass</a><a class="chip" href="netherportalfix.html">NetherPortalFix</a><a class="chip" href="tempad.html">Tempad</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

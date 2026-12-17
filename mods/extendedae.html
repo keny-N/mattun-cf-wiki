@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ExtendedAE | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / AE2（デジタル倉庫）関連 / <strong>ExtendedAE</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">AE2（デジタル倉庫）関連</span>
+      <h1>ExtendedAE</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">高速分子組立室・拡張パターンプロバイダーなどAE2の大型自動化向けQoL機械を追加</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>extendedae</code></div>
+        <div class="meta-item"><span>バージョン</span><code>1.21-2.2.36-neoforge</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>170 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>ae2, guideme, glodium, ae2wtlib_api, ae2wtlib</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>ExtendedAE-1.21-2.2.36-neoforge.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 40 / 170 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 170 件のうち、代表的な 40 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">40</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (12)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (12)</button><button class="chip type-chip" data-type="circuit cutter">circuit cutter (9)</button><button class="chip type-chip" data-type="crystal fixer">crystal fixer (5)</button><button class="chip type-chip" data-type="AE2: 液体変換">AE2: 液体変換 (2)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="mddyue extendedae:mddyue 作業台（定形） 卵 卵 卵 卵 卵 卵 卵 卵">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="extendedae:mddyue">MDDyue</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="卵 (minecraft:egg)"><img class="mc-icon" src="../assets/icons/minecraft/egg.png" alt="" loading="lazy"><span class="slot-label">卵</span></div><div class="slot" title="卵 (minecraft:egg)"><img class="mc-icon" src="../assets/icons/minecraft/egg.png" alt="" loading="lazy"><span class="slot-label">卵</span></div><div class="slot" title="卵 (minecraft:egg)"><img class="mc-icon" src="../assets/icons/minecraft/egg.png" alt="" loading="lazy"><span class="slot-label">卵</span></div><div class="slot" title="卵 (minecraft:egg)"><img class="mc-icon" src="../assets/icons/minecraft/egg.png" alt="" loading="lazy"><span class="slot-label">卵</span></div><div class="slot empty"></div><div class="slot" title="卵 (minecraft:egg)"><img class="mc-icon" src="../assets/icons/minecraft/egg.png" alt="" loading="lazy"><span class="slot-label">卵</span></div><div class="slot" title="卵 (minecraft:egg)"><img class="mc-icon" src="../assets/icons/minecraft/egg.png" alt="" loading="lazy"><span class="slot-label">卵</span></div><div class="slot" title="卵 (minecraft:egg)"><img class="mc-icon" src="../assets/icons/minecraft/egg.png" alt="" loading="lazy"><span class="slot-label">卵</span></div><div class="slot" title="卵 (minecraft:egg)"><img class="mc-icon" src="../assets/icons/minecraft/egg.png" alt="" loading="lazy"><span class="slot-label">卵</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="MDDyue (extendedae:mddyue)">
+            <img class="mc-icon" src="../assets/icons/extendedae/mddyue.png" alt="" loading="lazy"><span class="slot-label">MDDyue</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="fishbig extendedae:fishbig 作業台（定形） pufferfish pufferfish pufferfish pufferfish pufferfish pufferfish pufferfish pufferfish">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="extendedae:fishbig">Fishbig</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Pufferfish (minecraft:pufferfish)"><img class="mc-icon" src="../assets/icons/minecraft/pufferfish.png" alt="" loading="lazy"><span class="slot-label">Pufferfish</span></div><div class="slot" title="Pufferfish (minecraft:pufferfish)"><img class="mc-icon" src="../assets/icons/minecraft/pufferfish.png" alt="" loading="lazy"><span class="slot-label">Pufferfish</span></div><div class="slot" title="Pufferfish (minecraft:pufferfish)"><img class="mc-icon" src="../assets/icons/minecraft/pufferfish.png" alt="" loading="lazy"><span class="slot-label">Pufferfish</span></div><div class="slot" title="Pufferfish (minecraft:pufferfish)"><img class="mc-icon" src="../assets/icons/minecraft/pufferfish.png" alt="" loading="lazy"><span class="slot-label">Pufferfish</span></div><div class="slot empty"></div><div class="slot" title="Pufferfish (minecraft:pufferfish)"><img class="mc-icon" src="../assets/icons/minecraft/pufferfish.png" alt="" loading="lazy"><span class="slot-label">Pufferfish</span></div><div class="slot" title="Pufferfish (minecraft:pufferfish)"><img class="mc-icon" src="../assets/icons/minecraft/pufferfish.png" alt="" loading="lazy"><span class="slot-label">Pufferfish</span></div><div class="slot" title="Pufferfish (minecraft:pufferfish)"><img class="mc-icon" src="../assets/icons/minecraft/pufferfish.png" alt="" loading="lazy"><span class="slot-label">Pufferfish</span></div><div class="slot" title="Pufferfish (minecraft:pufferfish)"><img class="mc-icon" src="../assets/icons/minecraft/pufferfish.png" alt="" loading="lazy"><span class="slot-label">Pufferfish</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Fishbig (extendedae:fishbig)">
+            <img class="mc-icon" src="../assets/icons/extendedae/fishbig.png" alt="" loading="lazy"><span class="slot-label">Fishbig</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="meボイドセル extendedae:void_cell 作業台（定形） クォーツガラス マターコンデンサー クォーツガラス オーバーフロー破棄カード 16k meストレージコンポーネント オーバーフロー破棄カード アメジストの欠片 アメジストの欠片 アメジストの欠片">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="extendedae:void_cell">MEボイドセル</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="クォーツガラス (ae2:quartz_glass)"><img class="mc-icon" src="../assets/icons/ae2/quartz_glass.png" alt="" loading="lazy"><span class="slot-label">クォーツガラス</span></div><div class="slot" title="マターコンデンサー (ae2:condenser)"><img class="mc-icon" src="../assets/icons/ae2/condenser.png" alt="" loading="lazy"><span class="slot-label">マターコンデンサー</span></div><div class="slot" title="クォーツガラス (ae2:quartz_glass)"><img class="mc-icon" src="../assets/icons/ae2/quartz_glass.png" alt="" loading="lazy"><span class="slot-label">クォーツガラス</span></div><div class="slot" title="オーバーフロー破棄カード (ae2:void_card)"><img class="mc-icon" src="../assets/icons/ae2/void_card.png" alt="" loading="lazy"><span class="slot-label">オーバーフロー破棄カード</span></div><div class="slot" title="16k MEストレージコンポーネント (ae2:cell_component_16k)"><img class="mc-icon" src="../assets/icons/ae2/cell_component_16k.png" alt="" loading="lazy"><span class="slot-label">16k MEストレージコンポーネント</span></div><div class="slot" title="オーバーフロー破棄カード (ae2:void_card)"><img class="mc-icon" src="../assets/icons/ae2/void_card.png" alt="" loading="lazy"><span class="slot-label">オーバーフロー破棄カード</span></div><div class="slot" title="アメジストの欠片 (minecraft:amethyst_shard)"><img class="mc-icon" src="../assets/icons/minecraft/amethyst_shard.png" alt="" loading="lazy"><span class="slot-label">アメジストの欠片</span></div><div class="slot" title="アメジストの欠片 (minecraft:amethyst_shard)"><img class="mc-icon" src="../assets/icons/minecraft/amethyst_shard.png" alt="" loading="lazy"><span class="slot-label">アメジストの欠片</span></div><div class="slot" title="アメジストの欠片 (minecraft:amethyst_shard)"><img class="mc-icon" src="../assets/icons/minecraft/amethyst_shard.png" alt="" loading="lazy"><span class="slot-label">アメジストの欠片</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="MEボイドセル (extendedae:void_cell)">
+            <img class="mc-icon" src="../assets/icons/extendedae/void_cell.png" alt="" loading="lazy"><span class="slot-label">MEボイドセル</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="エントロクリスタルブロック extendedae:entro_block 作業台（定形） #gems/entro #gems/entro #gems/entro #gems/entro">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="extendedae:entro_block">エントロクリスタルブロック</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#gems/entro (#c:gems/entro)"><span class="slot-label">#gems/entro</span></div><div class="slot" title="#gems/entro (#c:gems/entro)"><span class="slot-label">#gems/entro</span></div><div class="slot empty"></div><div class="slot" title="#gems/entro (#c:gems/entro)"><span class="slot-label">#gems/entro</span></div><div class="slot" title="#gems/entro (#c:gems/entro)"><span class="slot-label">#gems/entro</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="エントロクリスタルブロック (extendedae:entro_block)">
+            <img class="mc-icon" src="../assets/icons/extendedae/entro_block.png" alt="" loading="lazy"><span class="slot-label">エントロクリスタルブロック</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="エントロクリスタル extendedae:entro_crystal 作業台（定形） エントロの欠片 エントロの欠片 エントロの欠片 エントロの欠片 エントロの欠片 エントロの欠片 エントロの欠片 エントロの欠片">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="extendedae:entro_crystal">エントロクリスタル</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="エントロの欠片 (extendedae:entro_shard)"><img class="mc-icon" src="../assets/icons/extendedae/entro_shard.png" alt="" loading="lazy"><span class="slot-label">エントロの欠片</span></div><div class="slot" title="エントロの欠片 (extendedae:entro_shard)"><img class="mc-icon" src="../assets/icons/extendedae/entro_shard.png" alt="" loading="lazy"><span class="slot-label">エントロの欠片</span></div><div class="slot" title="エントロの欠片 (extendedae:entro_shard)"><img class="mc-icon" src="../assets/icons/extendedae/entro_shard.png" alt="" loading="lazy"><span class="slot-label">エントロの欠片</span></div><div class="slot" title="エントロの欠片 (extendedae:entro_shard)"><img class="mc-icon" src="../assets/icons/extendedae/entro_shard.png" alt="" loading="lazy"><span class="slot-label">エントロの欠片</span></div><div class="slot empty"></div><div class="slot" title="エントロの欠片 (extendedae:entro_shard)"><img class="mc-icon" src="../assets/icons/extendedae/entro_shard.png" alt="" loading="lazy"><span class="slot-label">エントロの欠片</span></div><div class="slot" title="エントロの欠片 (extendedae:entro_shard)"><img class="mc-icon" src="../assets/icons/extendedae/entro_shard.png" alt="" loading="lazy"><span class="slot-label">エントロの欠片</span></div><div class="slot" title="エントロの欠片 (extendedae:entro_shard)"><img class="mc-icon" src="../assets/icons/extendedae/entro_shard.png" alt="" loading="lazy"><span class="slot-label">エントロの欠片</span></div><div class="slot" title="エントロの欠片 (extendedae:entro_shard)"><img class="mc-icon" src="../assets/icons/extendedae/entro_shard.png" alt="" loading="lazy"><span class="slot-label">エントロの欠片</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="エントロクリスタル (extendedae:entro_crystal)">
+            <img class="mc-icon" src="../assets/icons/extendedae/entro_crystal.png" alt="" loading="lazy"><span class="slot-label">エントロクリスタル</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="拡張型機械フレーム extendedae:machine_frame 作業台（定形） #ingots/infused entro 銅インゴット #ingots/infused entro 鉄インゴット クォーツガラス 鉄インゴット #ingots/infused entro 銅インゴット #ingots/infused entro">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="extendedae:machine_frame">拡張型機械フレーム</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#ingots/infused entro (#c:ingots/infused_entro)"><span class="slot-label">#ingots/infused entro</span></div><div class="slot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="#ingots/infused entro (#c:ingots/infused_entro)"><span class="slot-label">#ingots/infused entro</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="クォーツガラス (ae2:quartz_glass)"><img class="mc-icon" src="../assets/icons/ae2/quartz_glass.png" alt="" loading="lazy"><span class="slot-label">クォーツガラス</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="#ingots/infused entro (#c:ingots/infused_entro)"><span class="slot-label">#ingots/infused entro</span></div><div class="slot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="#ingots/infused entro (#c:ingots/infused_entro)"><span class="slot-label">#ingots/infused entro</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="拡張型機械フレーム (extendedae:machine_frame)">
+            <img class="mc-icon" src="../assets/icons/extendedae/machine_frame.png" alt="" loading="lazy"><span class="slot-label">拡張型機械フレーム</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="拡張型機械フレーム extendedae:machine_frame 作業台（定形） #ingots/infused entro 鉄インゴット #ingots/infused entro 銅インゴット クォーツガラス 銅インゴット #ingots/infused entro 鉄インゴット #ingots/infused entro">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="extendedae:machine_frame">拡張型機械フレーム</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#ingots/infused entro (#c:ingots/infused_entro)"><span class="slot-label">#ingots/infused entro</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="#ingots/infused entro (#c:ingots/infused_entro)"><span class="slot-label">#ingots/infused entro</span></div><div class="slot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="クォーツガラス (ae2:quartz_glass)"><img class="mc-icon" src="../assets/icons/ae2/quartz_glass.png" alt="" loading="lazy"><span class="slot-label">クォーツガラス</span></div><div class="slot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="#ingots/infused entro (#c:ingots/infused_entro)"><span class="slot-label">#ingots/infused entro</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="#ingots/infused entro (#c:ingots/infused_entro)"><span class="slot-label">#ingots/infused entro</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="拡張型機械フレーム (extendedae:machine_frame)">
+            <img class="mc-icon" src="../assets/icons/extendedae/machine_frame.png" alt="" loading="lazy"><span class="slot-label">拡張型機械フレーム</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="シリコンブロック extendedae:silicon_block 作業台（定形） シリコン シリコン シリコン シリコン シリコン シリコン シリコン シリコン シリコン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="extendedae:silicon_block">シリコンブロック</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="シリコン (#c:silicon)"><img class="mc-icon" src="../assets/icons/ae2/silicon.png" alt="" loading="lazy"><span class="slot-label">シリコン</span></div><div class="slot" title="シリコン (#c:silicon)"><img class="mc-icon" src="../assets/icons/ae2/silicon.png" alt="" loading="lazy"><span class="slot-label">シリコン</span></div><div class="slot" title="シリコン (#c:silicon)"><img class="mc-icon" src="../assets/icons/ae2/silicon.png" alt="" loading="lazy"><span class="slot-label">シリコン</span></div><div class="slot" title="シリコン (#c:silicon)"><img class="mc-icon" src="../assets/icons/ae2/silicon.png" alt="" loading="lazy"><span class="slot-label">シリコン</span></div><div class="slot" title="シリコン (ae2:silicon)"><img class="mc-icon" src="../assets/icons/ae2/silicon.png" alt="" loading="lazy"><span class="slot-label">シリコン</span></div><div class="slot" title="シリコン (#c:silicon)"><img class="mc-icon" src="../assets/icons/ae2/silicon.png" alt="" loading="lazy"><span class="slot-label">シリコン</span></div><div class="slot" title="シリコン (#c:silicon)"><img class="mc-icon" src="../assets/icons/ae2/silicon.png" alt="" loading="lazy"><span class="slot-label">シリコン</span></div><div class="slot" title="シリコン (#c:silicon)"><img class="mc-icon" src="../assets/icons/ae2/silicon.png" alt="" loading="lazy"><span class="slot-label">シリコン</span></div><div class="slot" title="シリコン (#c:silicon)"><img class="mc-icon" src="../assets/icons/ae2/silicon.png" alt="" loading="lazy"><span class="slot-label">シリコン</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="シリコンブロック (extendedae:silicon_block)">
+            <img class="mc-icon" src="../assets/icons/extendedae/silicon_block.png" alt="" loading="lazy"><span class="slot-label">シリコンブロック</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="meエクスポートバス(mod) extendedae:mod_export_bus 作業台（定形） 演算プロセッサ レッドストーン meエクスポートバス レッドストーン 本">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="extendedae:mod_export_bus">MEエクスポートバス(MOD)</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="演算プロセッサ (ae2:calculation_processor)"><img class="mc-icon" src="../assets/icons/ae2/calculation_processor.png" alt="" loading="lazy"><span class="slot-label">演算プロセッサ</span></div><div class="slot empty"></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="MEエクスポートバス (ae2:export_bus)"><img class="mc-icon" src="../assets/icons/ae2/export_bus.png" alt="" loading="lazy"><span class="slot-label">MEエクスポートバス</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot empty"></div><div class="slot" title="本 (minecraft:book)"><img class="mc-icon" src="../assets/icons/minecraft/book.png" alt="" loading="lazy"><span class="slot-label">本</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="MEエクスポートバス(MOD) (extendedae:mod_export_bus)">
+            <img class="mc-icon" src="../assets/icons/extendedae/mod_export_bus.png" alt="" loading="lazy"><span class="slot-label">MEエクスポートバス(MOD)</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="meエクスポートバス(タグ) extendedae:tag_export_bus 作業台（定形） 論理プロセッサ レッドストーン meエクスポートバス レッドストーン 本">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="extendedae:tag_export_bus">MEエクスポートバス(タグ)</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="論理プロセッサ (ae2:logic_processor)"><img class="mc-icon" src="../assets/icons/ae2/logic_processor.png" alt="" loading="lazy"><span class="slot-label">論理プロセッサ</span></div><div class="slot empty"></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="MEエクスポートバス (ae2:export_bus)"><img class="mc-icon" src="../assets/icons/ae2/export_bus.png" alt="" loading="lazy"><span class="slot-label">MEエクスポートバス</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot empty"></div><div class="slot" title="本 (minecraft:book)"><img class="mc-icon" src="../assets/icons/minecraft/book.png" alt="" loading="lazy"><span class="slot-label">本</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="MEエクスポートバス(タグ) (extendedae:tag_export_bus)">
+            <img class="mc-icon" src="../assets/icons/extendedae/tag_export_bus.png" alt="" loading="lazy"><span class="slot-label">MEエクスポートバス(タグ)</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="設定修飾キット extendedae:config_modifier 作業台（定形） #dyes/blue 空のパターン #dyes/blue 情報処理プロセッサ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="extendedae:config_modifier">設定修飾キット</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#dyes/blue (#c:dyes/blue)"><span class="slot-label">#dyes/blue</span></div><div class="slot" title="空のパターン (ae2:blank_pattern)"><img class="mc-icon" src="../assets/icons/ae2/blank_pattern.png" alt="" loading="lazy"><span class="slot-label">空のパターン</span></div><div class="slot" title="#dyes/blue (#c:dyes/blue)"><span class="slot-label">#dyes/blue</span></div><div class="slot empty"></div><div class="slot" title="情報処理プロセッサ (ae2:engineering_processor)"><img class="mc-icon" src="../assets/icons/ae2/engineering_processor.png" alt="" loading="lazy"><span class="slot-label">情報処理プロセッサ</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="設定修飾キット (extendedae:config_modifier)">
+            <img class="mc-icon" src="../assets/icons/extendedae/config_modifier.png" alt="" loading="lazy"><span class="slot-label">設定修飾キット</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="me梱包テープ extendedae:me_packing_tape 作業台（定形） #dusts/fluix スライムボール 紙 鉄インゴット 紙 スライムボール #dusts/fluix">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="extendedae:me_packing_tape">ME梱包テープ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#dusts/fluix (#c:dusts/fluix)"><span class="slot-label">#dusts/fluix</span></div><div class="slot" title="スライムボール (minecraft:slime_ball)"><img class="mc-icon" src="../assets/icons/minecraft/slime_ball.png" alt="" loading="lazy"><span class="slot-label">スライムボール</span></div><div class="slot empty"></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot empty"></div><div class="slot" title="スライムボール (minecraft:slime_ball)"><img class="mc-icon" src="../assets/icons/minecraft/slime_ball.png" alt="" loading="lazy"><span class="slot-label">スライムボール</span></div><div class="slot" title="#dusts/fluix (#c:dusts/fluix)"><span class="slot-label">#dusts/fluix</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ME梱包テープ (extendedae:me_packing_tape)">
+            <img class="mc-icon" src="../assets/icons/extendedae/me_packing_tape.png" alt="" loading="lazy"><span class="slot-label">ME梱包テープ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="シリコン ae2:silicon 作業台（不定形） シリコンブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:silicon">シリコン ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="extendedae:silicon_block"><img class="mc-icon-sm" src="../assets/icons/extendedae/silicon_block.png" alt="" loading="lazy"><span>シリコンブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ae2:silicon"><img class="mc-icon-sm" src="../assets/icons/ae2/silicon.png" alt="" loading="lazy"><span>シリコン ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="エントロの種 extendedae:entro_seed 作業台（不定形） #sands #dusts/ender pearl ×3 レッドストーン ×2 グロウストーンダスト ×2 スカイストーンダスト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="extendedae:entro_seed">エントロの種 ×2</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:sands"><span>#sands</span></span><span class="item-pill" title="#c:dusts/ender_pearl"><span>#dusts/ender pearl ×3</span></span><span class="item-pill" title="#c:dusts/redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン ×2</span></span><span class="item-pill" title="#c:dusts/glowstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span>グロウストーンダスト ×2</span></span><span class="item-pill" title="ae2:sky_dust"><img class="mc-icon-sm" src="../assets/icons/ae2/sky_dust.png" alt="" loading="lazy"><span>スカイストーンダスト</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="extendedae:entro_seed"><img class="mc-icon-sm" src="../assets/icons/extendedae/entro_seed.png" alt="" loading="lazy"><span>エントロの種 ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="me拡張型インターフェース extendedae:ex_interface 作業台（不定形） me拡張型インターフェース">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="extendedae:ex_interface">ME拡張型インターフェース</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="extendedae:ex_interface_part"><img class="mc-icon-sm" src="../assets/icons/extendedae/ex_interface_part.png" alt="" loading="lazy"><span>ME拡張型インターフェース</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="extendedae:ex_interface"><img class="mc-icon-sm" src="../assets/icons/extendedae/ex_interface.png" alt="" loading="lazy"><span>ME拡張型インターフェース</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="クォーツ混合粉 extendedae:quartz_blend 作業台（不定形） #all quartz dust 石炭 ×2 #sands ×6">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="extendedae:quartz_blend">クォーツ混合粉 ×6</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#ae2:all_quartz_dust"><span>#all quartz dust</span></span><span class="item-pill" title="minecraft:coal"><img class="mc-icon-sm" src="../assets/icons/minecraft/coal.png" alt="" loading="lazy"><span>石炭 ×2</span></span><span class="item-pill" title="#c:sands"><span>#sands ×6</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="extendedae:quartz_blend"><img class="mc-icon-sm" src="../assets/icons/extendedae/quartz_blend.png" alt="" loading="lazy"><span>クォーツ混合粉 ×6</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="クォーツ混合粉 extendedae:quartz_blend 作業台（不定形） #dusts/quartz 石炭 ×2 #sands ×6">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="extendedae:quartz_blend">クォーツ混合粉 ×6</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/quartz"><span>#dusts/quartz</span></span><span class="item-pill" title="minecraft:coal"><img class="mc-icon-sm" src="../assets/icons/minecraft/coal.png" alt="" loading="lazy"><span>石炭 ×2</span></span><span class="item-pill" title="#c:sands"><span>#sands ×6</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="extendedae:quartz_blend"><img class="mc-icon-sm" src="../assets/icons/extendedae/quartz_blend.png" alt="" loading="lazy"><span>クォーツ混合粉 ×6</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ドライブアップグレード extendedae:drive_upgrade 作業台（不定形） me拡張型ドライブ #ingots">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="extendedae:drive_upgrade">ドライブアップグレード</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="extendedae:ex_drive"><img class="mc-icon-sm" src="../assets/icons/extendedae/ex_drive.png" alt="" loading="lazy"><span>ME拡張型ドライブ</span></span><span class="item-pill" title="#c:ingots"><span>#ingots</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="extendedae:drive_upgrade"><img class="mc-icon-sm" src="../assets/icons/extendedae/drive_upgrade.png" alt="" loading="lazy"><span>ドライブアップグレード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="エントロクリスタル extendedae:entro_crystal 作業台（不定形） #storage blocks/entro">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="extendedae:entro_crystal">エントロクリスタル ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:storage_blocks/entro"><span>#storage blocks/entro</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="extendedae:entro_crystal"><img class="mc-icon-sm" src="../assets/icons/extendedae/entro_crystal.png" alt="" loading="lazy"><span>エントロクリスタル ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="インポート/エクスポートバスアップグレード extendedae:io_bus_upgrade 作業台（不定形） me拡張型インポートバス #ingots">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="extendedae:io_bus_upgrade">インポート/エクスポートバスアップグレード</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="extendedae:ex_import_bus_part"><img class="mc-icon-sm" src="../assets/icons/extendedae/ex_import_bus_part.png" alt="" loading="lazy"><span>ME拡張型インポートバス</span></span><span class="item-pill" title="#c:ingots"><span>#ingots</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="extendedae:io_bus_upgrade"><img class="mc-icon-sm" src="../assets/icons/extendedae/io_bus_upgrade.png" alt="" loading="lazy"><span>インポート/エクスポートバスアップグレード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="インポート/エクスポートバスアップグレード extendedae:io_bus_upgrade 作業台（不定形） me拡張型エクスポートバス #ingots">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="extendedae:io_bus_upgrade">インポート/エクスポートバスアップグレード</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="extendedae:ex_export_bus_part"><img class="mc-icon-sm" src="../assets/icons/extendedae/ex_export_bus_part.png" alt="" loading="lazy"><span>ME拡張型エクスポートバス</span></span><span class="item-pill" title="#c:ingots"><span>#ingots</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="extendedae:io_bus_upgrade"><img class="mc-icon-sm" src="../assets/icons/extendedae/io_bus_upgrade.png" alt="" loading="lazy"><span>インポート/エクスポートバスアップグレード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="me拡張錬金インターフェース extendedae:ex_emc_interface 作業台（不定形） me拡張錬金インターフェース">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="extendedae:ex_emc_interface">ME拡張錬金インターフェース</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="extendedae:ex_emc_interface_part"><img class="mc-icon-sm" src="../assets/icons/extendedae/ex_emc_interface_part.png" alt="" loading="lazy"><span>ME拡張錬金インターフェース</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="extendedae:ex_emc_interface"><img class="mc-icon-sm" src="../assets/icons/extendedae/ex_emc_interface.png" alt="" loading="lazy"><span>ME拡張錬金インターフェース</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="me拡張型インターフェース extendedae:ex_interface_part 作業台（不定形） me拡張型インターフェース">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="extendedae:ex_interface_part">ME拡張型インターフェース</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="extendedae:ex_interface"><img class="mc-icon-sm" src="../assets/icons/extendedae/ex_interface.png" alt="" loading="lazy"><span>ME拡張型インターフェース</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="extendedae:ex_interface_part"><img class="mc-icon-sm" src="../assets/icons/extendedae/ex_interface_part.png" alt="" loading="lazy"><span>ME拡張型インターフェース</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="インターフェースアップグレード extendedae:interface_upgrade 作業台（不定形） #extended interface #ingots">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="extendedae:interface_upgrade">インターフェースアップグレード</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#extendedae:extended_interface"><span>#extended interface</span></span><span class="item-pill" title="#c:ingots"><span>#ingots</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="extendedae:interface_upgrade"><img class="mc-icon-sm" src="../assets/icons/extendedae/interface_upgrade.png" alt="" loading="lazy"><span>インターフェースアップグレード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="AE2: 液体変換" data-search="エントロ注入インゴット extendedae:entro_ingot ae2: 液体変換 #dusts/entro 金インゴット ラピスラズリ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="extendedae:entro_ingot">エントロ注入インゴット</span>
+        <span class="badge">AE2: 液体変換</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/entro"><span>#dusts/entro</span></span><span class="item-pill" title="#c:ingots/gold"><img class="mc-icon-sm" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span>金インゴット</span></span><span class="item-pill" title="minecraft:lapis_lazuli"><img class="mc-icon-sm" src="../assets/icons/minecraft/lapis_lazuli.png" alt="" loading="lazy"><span>ラピスラズリ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="extendedae:entro_ingot"><img class="mc-icon-sm" src="../assets/icons/extendedae/entro_ingot.png" alt="" loading="lazy"><span>エントロ注入インゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="AE2: 液体変換" data-search="エントロクリスタル extendedae:entro_crystal ae2: 液体変換 #dusts/entro フルーシュの水晶">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="extendedae:entro_crystal">エントロクリスタル</span>
+        <span class="badge">AE2: 液体変換</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/entro"><span>#dusts/entro</span></span><span class="item-pill" title="ae2:fluix_crystal"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_crystal.png" alt="" loading="lazy"><span>フルーシュの水晶</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="extendedae:entro_crystal"><img class="mc-icon-sm" src="../assets/icons/extendedae/entro_crystal.png" alt="" loading="lazy"><span>エントロクリスタル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="circuit cutter" data-search="卵 minecraft:egg circuit cutter mddyue">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:egg">卵 ×8</span>
+        <span class="badge">circuit cutter</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="extendedae:mddyue"><img class="mc-icon-sm" src="../assets/icons/extendedae/mddyue.png" alt="" loading="lazy"><span>MDDyue</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:egg"><img class="mc-icon-sm" src="../assets/icons/minecraft/egg.png" alt="" loading="lazy"><span>卵 ×8</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="circuit cutter" data-search="シリコン基板 ae2:printed_silicon circuit cutter #storage blocks/silicon">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:printed_silicon">シリコン基板 ×9</span>
+        <span class="badge">circuit cutter</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:storage_blocks/silicon"><span>#storage blocks/silicon</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ae2:printed_silicon"><img class="mc-icon-sm" src="../assets/icons/ae2/printed_silicon.png" alt="" loading="lazy"><span>シリコン基板 ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="circuit cutter" data-search="pufferfish minecraft:pufferfish circuit cutter fishbig">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:pufferfish">Pufferfish ×8</span>
+        <span class="badge">circuit cutter</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="extendedae:fishbig"><img class="mc-icon-sm" src="../assets/icons/extendedae/fishbig.png" alt="" loading="lazy"><span>Fishbig</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:pufferfish"><img class="mc-icon-sm" src="../assets/icons/minecraft/pufferfish.png" alt="" loading="lazy"><span>Pufferfish ×8</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="circuit cutter" data-search="論理回路 ae2:printed_logic_processor circuit cutter #storage blocks/gold">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:printed_logic_processor">論理回路 ×9</span>
+        <span class="badge">circuit cutter</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:storage_blocks/gold"><span>#storage blocks/gold</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ae2:printed_logic_processor"><img class="mc-icon-sm" src="../assets/icons/ae2/printed_logic_processor.png" alt="" loading="lazy"><span>論理回路 ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="circuit cutter" data-search="エネルギー回路 appflux:printed_energy_processor circuit cutter チャージ済みレッドストーンの水晶ブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="appflux:printed_energy_processor">エネルギー回路 ×9</span>
+        <span class="badge">circuit cutter</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="appflux:charged_redstone_block"><img class="mc-icon-sm" src="../assets/icons/appflux/charged_redstone_block.png" alt="" loading="lazy"><span>チャージ済みレッドストーンの水晶ブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="appflux:printed_energy_processor"><img class="mc-icon-sm" src="../assets/icons/appflux/printed_energy_processor.png" alt="" loading="lazy"><span>エネルギー回路 ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="circuit cutter" data-search="演算回路 ae2:printed_calculation_processor circuit cutter ケルタスクォーツブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:printed_calculation_processor">演算回路 ×4</span>
+        <span class="badge">circuit cutter</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ae2:quartz_block"><img class="mc-icon-sm" src="../assets/icons/ae2/quartz_block.png" alt="" loading="lazy"><span>ケルタスクォーツブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ae2:printed_calculation_processor"><img class="mc-icon-sm" src="../assets/icons/ae2/printed_calculation_processor.png" alt="" loading="lazy"><span>演算回路 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="circuit cutter" data-search="情報処理回路 ae2:printed_engineering_processor circuit cutter #storage blocks/diamond">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:printed_engineering_processor">情報処理回路 ×9</span>
+        <span class="badge">circuit cutter</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:storage_blocks/diamond"><span>#storage blocks/diamond</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ae2:printed_engineering_processor"><img class="mc-icon-sm" src="../assets/icons/ae2/printed_engineering_processor.png" alt="" loading="lazy"><span>情報処理回路 ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="circuit cutter" data-search="並列演算回路 extendedae:concurrent_processor_print circuit cutter #storage blocks/entro">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="extendedae:concurrent_processor_print">並列演算回路 ×4</span>
+        <span class="badge">circuit cutter</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:storage_blocks/entro"><span>#storage blocks/entro</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="extendedae:concurrent_processor_print"><img class="mc-icon-sm" src="../assets/icons/extendedae/concurrent_processor_print.png" alt="" loading="lazy"><span>並列演算回路 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="circuit cutter" data-search="集積回路 megacells:printed_accumulation_processor circuit cutter スカイスチールブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="megacells:printed_accumulation_processor">集積回路 ×9</span>
+        <span class="badge">circuit cutter</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="megacells:sky_steel_block"><img class="mc-icon-sm" src="../assets/icons/megacells/sky_steel_block.png" alt="" loading="lazy"><span>スカイスチールブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="megacells:printed_accumulation_processor"><img class="mc-icon-sm" src="../assets/icons/megacells/printed_accumulation_processor.png" alt="" loading="lazy"><span>集積回路 ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crystal fixer" data-search="傷ついた芽生えたケルタスクォーツ ae2:flawed_budding_quartz crystal fixer 欠けた芽生えたケルタスクォーツ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:flawed_budding_quartz">傷ついた芽生えたケルタスクォーツ</span>
+        <span class="badge">crystal fixer</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ae2:chipped_budding_quartz"><img class="mc-icon-sm" src="../assets/icons/ae2/chipped_budding_quartz.png" alt="" loading="lazy"><span>欠けた芽生えたケルタスクォーツ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ae2:flawed_budding_quartz"><img class="mc-icon-sm" src="../assets/icons/ae2/flawed_budding_quartz.png" alt="" loading="lazy"><span>傷ついた芽生えたケルタスクォーツ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crystal fixer" data-search="欠けた芽生えたケルタスクォーツ ae2:chipped_budding_quartz crystal fixer 壊れかけの芽生えたケルタスクォーツ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:chipped_budding_quartz">欠けた芽生えたケルタスクォーツ</span>
+        <span class="badge">crystal fixer</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ae2:damaged_budding_quartz"><img class="mc-icon-sm" src="../assets/icons/ae2/damaged_budding_quartz.png" alt="" loading="lazy"><span>壊れかけの芽生えたケルタスクォーツ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ae2:chipped_budding_quartz"><img class="mc-icon-sm" src="../assets/icons/ae2/chipped_budding_quartz.png" alt="" loading="lazy"><span>欠けた芽生えたケルタスクォーツ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crystal fixer" data-search="完璧な芽生えたケルタスクォーツ ae2:flawless_budding_quartz crystal fixer 傷ついた芽生えたケルタスクォーツ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:flawless_budding_quartz">完璧な芽生えたケルタスクォーツ</span>
+        <span class="badge">crystal fixer</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ae2:flawed_budding_quartz"><img class="mc-icon-sm" src="../assets/icons/ae2/flawed_budding_quartz.png" alt="" loading="lazy"><span>傷ついた芽生えたケルタスクォーツ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ae2:flawless_budding_quartz"><img class="mc-icon-sm" src="../assets/icons/ae2/flawless_budding_quartz.png" alt="" loading="lazy"><span>完璧な芽生えたケルタスクォーツ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crystal fixer" data-search="やや芽生え始めたエントロ化フルーシュブロック extendedae:entro_budding_half crystal fixer 芽生えにくいエントロ化フルーシュブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="extendedae:entro_budding_half">やや芽生え始めたエントロ化フルーシュブロック</span>
+        <span class="badge">crystal fixer</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="extendedae:entro_budding_hardly"><img class="mc-icon-sm" src="../assets/icons/extendedae/entro_budding_hardly.png" alt="" loading="lazy"><span>芽生えにくいエントロ化フルーシュブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="extendedae:entro_budding_half"><img class="mc-icon-sm" src="../assets/icons/extendedae/entro_budding_half.png" alt="" loading="lazy"><span>やや芽生え始めたエントロ化フルーシュブロック</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crystal fixer" data-search="完全に芽生えたエントロ化フルーシュブロック extendedae:entro_budding_fully crystal fixer 芽生えつつあるエントロ化フルーシュブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="extendedae:entro_budding_fully">完全に芽生えたエントロ化フルーシュブロック</span>
+        <span class="badge">crystal fixer</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="extendedae:entro_budding_mostly"><img class="mc-icon-sm" src="../assets/icons/extendedae/entro_budding_mostly.png" alt="" loading="lazy"><span>芽生えつつあるエントロ化フルーシュブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="extendedae:entro_budding_fully"><img class="mc-icon-sm" src="../assets/icons/extendedae/entro_budding_fully.png" alt="" loading="lazy"><span>完全に芽生えたエントロ化フルーシュブロック</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="advanced_ae.html">Advanced AE</a><a class="chip" href="ae2importexportcard.html">AE2 Import Export Card</a><a class="chip" href="ae2tb.html">AE2 Tangible Bookmarks</a><a class="chip" href="wcwt.html">AE2 WCWT</a><a class="chip" href="ae2ct.html">AE2:Crafting Tree</a><a class="chip" href="ae2netanalyser.html">AE2NetworkAnalyzer</a><a class="chip" href="ae2wtlib.html">AE2WTLib</a><a class="chip" href="appliedsticks.html">Applied Construction Sticks</a><a class="chip" href="ae2.html">Applied Energistics 2</a><a class="chip" href="appmek.html">Applied Mekanistics</a><a class="chip" href="appliedpneumatics.html">Applied Pneumatics</a><a class="chip" href="apprep.html">Applied Replicatics</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

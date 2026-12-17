@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oh The Biomes We&#x27;ve Gone | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / ワールド生成・構造物・ディメンション / <strong>Oh The Biomes We&#x27;ve Gone</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">ワールド生成・構造物・ディメンション</span>
+      <h1>Oh The Biomes We&#x27;ve Gone</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">オーバーワールド・ネザー・エンドに多数の美しい新バイオームと木材を追加</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>biomeswevegone</code></div>
+        <div class="meta-item"><span>バージョン</span><code>2.6.0</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>1630 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>terrablender, corgilib, ohthetreesyoullgrow, geckolib</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>Oh-The-Biomes-Weve-Gone-NeoForge-2.6.0.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 40 / 1630 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 1630 件のうち、代表的な 40 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">40</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (12)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (12)</button><button class="chip type-chip" data-type="かまど精錬">かまど精錬 (12)</button><button class="chip type-chip" data-type="焚き火調理">焚き火調理 (3)</button><button class="chip type-chip" data-type="燻製器">燻製器 (1)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="魂の松明 minecraft:soul_torch 作業台（定形） 石炭 棒 ソウルフルーツ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:soul_torch">魂の松明 ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="石炭 (minecraft:coal)"><img class="mc-icon" src="../assets/icons/minecraft/coal.png" alt="" loading="lazy"><span class="slot-label">石炭</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="棒 (minecraft:stick)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="ソウルフルーツ (biomeswevegone:soul_fruit)"><img class="mc-icon" src="../assets/icons/biomeswevegone/soul_fruit.png" alt="" loading="lazy"><span class="slot-label">ソウルフルーツ</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="魂の松明 ×4 (minecraft:soul_torch)">
+            <img class="mc-icon" src="../assets/icons/minecraft/soul_torch.png" alt="" loading="lazy"><span class="slot-label">魂の松明 ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="リース biomeswevegone:wreath 作業台（定形） #leaves #leaves #leaves #leaves">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="biomeswevegone:wreath">リース</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="#leaves (#minecraft:leaves)"><span class="slot-label">#leaves</span></div><div class="slot empty"></div><div class="slot" title="#leaves (#minecraft:leaves)"><span class="slot-label">#leaves</span></div><div class="slot empty"></div><div class="slot" title="#leaves (#minecraft:leaves)"><span class="slot-label">#leaves</span></div><div class="slot empty"></div><div class="slot" title="#leaves (#minecraft:leaves)"><span class="slot-label">#leaves</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="リース (biomeswevegone:wreath)">
+            <img class="mc-icon" src="../assets/icons/biomeswevegone/wreath.png" alt="" loading="lazy"><span class="slot-label">リース</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="golden apple minecraft:golden_apple 作業台（定形） 金インゴット 金インゴット 金インゴット 金インゴット 青リンゴ 金インゴット 金インゴット 金インゴット 金インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:golden_apple">Golden Apple</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="金インゴット (minecraft:gold_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金インゴット (minecraft:gold_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金インゴット (minecraft:gold_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金インゴット (minecraft:gold_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="青リンゴ (biomeswevegone:green_apple)"><img class="mc-icon" src="../assets/icons/biomeswevegone/green_apple.png" alt="" loading="lazy"><span class="slot-label">青リンゴ</span></div><div class="slot" title="金インゴット (minecraft:gold_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金インゴット (minecraft:gold_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金インゴット (minecraft:gold_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金インゴット (minecraft:gold_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Golden Apple (minecraft:golden_apple)">
+            <img class="mc-icon" src="../assets/icons/minecraft/golden_apple.png" alt="" loading="lazy"><span class="slot-label">Golden Apple</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="モミのボート biomeswevegone:fir_boat 作業台（定形） モミの板材 モミの板材 モミの板材 モミの板材 モミの板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="biomeswevegone:fir_boat">モミのボート</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="モミの板材 (biomeswevegone:fir_planks)"><img class="mc-icon" src="../assets/icons/biomeswevegone/fir_planks.png" alt="" loading="lazy"><span class="slot-label">モミの板材</span></div><div class="slot empty"></div><div class="slot" title="モミの板材 (biomeswevegone:fir_planks)"><img class="mc-icon" src="../assets/icons/biomeswevegone/fir_planks.png" alt="" loading="lazy"><span class="slot-label">モミの板材</span></div><div class="slot" title="モミの板材 (biomeswevegone:fir_planks)"><img class="mc-icon" src="../assets/icons/biomeswevegone/fir_planks.png" alt="" loading="lazy"><span class="slot-label">モミの板材</span></div><div class="slot" title="モミの板材 (biomeswevegone:fir_planks)"><img class="mc-icon" src="../assets/icons/biomeswevegone/fir_planks.png" alt="" loading="lazy"><span class="slot-label">モミの板材</span></div><div class="slot" title="モミの板材 (biomeswevegone:fir_planks)"><img class="mc-icon" src="../assets/icons/biomeswevegone/fir_planks.png" alt="" loading="lazy"><span class="slot-label">モミの板材</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="モミのボート (biomeswevegone:fir_boat)">
+            <img class="mc-icon" src="../assets/icons/biomeswevegone/fir_boat.png" alt="" loading="lazy"><span class="slot-label">モミのボート</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="モミのドア biomeswevegone:fir_door 作業台（定形） モミの板材 モミの板材 モミの板材 モミの板材 モミの板材 モミの板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="biomeswevegone:fir_door">モミのドア ×3</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="モミの板材 (biomeswevegone:fir_planks)"><img class="mc-icon" src="../assets/icons/biomeswevegone/fir_planks.png" alt="" loading="lazy"><span class="slot-label">モミの板材</span></div><div class="slot" title="モミの板材 (biomeswevegone:fir_planks)"><img class="mc-icon" src="../assets/icons/biomeswevegone/fir_planks.png" alt="" loading="lazy"><span class="slot-label">モミの板材</span></div><div class="slot empty"></div><div class="slot" title="モミの板材 (biomeswevegone:fir_planks)"><img class="mc-icon" src="../assets/icons/biomeswevegone/fir_planks.png" alt="" loading="lazy"><span class="slot-label">モミの板材</span></div><div class="slot" title="モミの板材 (biomeswevegone:fir_planks)"><img class="mc-icon" src="../assets/icons/biomeswevegone/fir_planks.png" alt="" loading="lazy"><span class="slot-label">モミの板材</span></div><div class="slot empty"></div><div class="slot" title="モミの板材 (biomeswevegone:fir_planks)"><img class="mc-icon" src="../assets/icons/biomeswevegone/fir_planks.png" alt="" loading="lazy"><span class="slot-label">モミの板材</span></div><div class="slot" title="モミの板材 (biomeswevegone:fir_planks)"><img class="mc-icon" src="../assets/icons/biomeswevegone/fir_planks.png" alt="" loading="lazy"><span class="slot-label">モミの板材</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="モミのドア ×3 (biomeswevegone:fir_door)">
+            <img class="mc-icon" src="../assets/icons/biomeswevegone/fir_door.png" alt="" loading="lazy"><span class="slot-label">モミのドア ×3</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="モミの看板 biomeswevegone:fir_sign 作業台（定形） モミの板材 モミの板材 モミの板材 モミの板材 モミの板材 モミの板材 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="biomeswevegone:fir_sign">モミの看板 ×3</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="モミの板材 (biomeswevegone:fir_planks)"><img class="mc-icon" src="../assets/icons/biomeswevegone/fir_planks.png" alt="" loading="lazy"><span class="slot-label">モミの板材</span></div><div class="slot" title="モミの板材 (biomeswevegone:fir_planks)"><img class="mc-icon" src="../assets/icons/biomeswevegone/fir_planks.png" alt="" loading="lazy"><span class="slot-label">モミの板材</span></div><div class="slot" title="モミの板材 (biomeswevegone:fir_planks)"><img class="mc-icon" src="../assets/icons/biomeswevegone/fir_planks.png" alt="" loading="lazy"><span class="slot-label">モミの板材</span></div><div class="slot" title="モミの板材 (biomeswevegone:fir_planks)"><img class="mc-icon" src="../assets/icons/biomeswevegone/fir_planks.png" alt="" loading="lazy"><span class="slot-label">モミの板材</span></div><div class="slot" title="モミの板材 (biomeswevegone:fir_planks)"><img class="mc-icon" src="../assets/icons/biomeswevegone/fir_planks.png" alt="" loading="lazy"><span class="slot-label">モミの板材</span></div><div class="slot" title="モミの板材 (biomeswevegone:fir_planks)"><img class="mc-icon" src="../assets/icons/biomeswevegone/fir_planks.png" alt="" loading="lazy"><span class="slot-label">モミの板材</span></div><div class="slot empty"></div><div class="slot" title="棒 (minecraft:stick)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="モミの看板 ×3 (biomeswevegone:fir_sign)">
+            <img class="mc-icon" src="../assets/icons/biomeswevegone/fir_sign.png" alt="" loading="lazy"><span class="slot-label">モミの看板 ×3</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="モミの木 biomeswevegone:fir_wood 作業台（定形） モミの原木 モミの原木 モミの原木 モミの原木">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="biomeswevegone:fir_wood">モミの木 ×3</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="モミの原木 (biomeswevegone:fir_log)"><img class="mc-icon" src="../assets/icons/biomeswevegone/fir_log.png" alt="" loading="lazy"><span class="slot-label">モミの原木</span></div><div class="slot" title="モミの原木 (biomeswevegone:fir_log)"><img class="mc-icon" src="../assets/icons/biomeswevegone/fir_log.png" alt="" loading="lazy"><span class="slot-label">モミの原木</span></div><div class="slot empty"></div><div class="slot" title="モミの原木 (biomeswevegone:fir_log)"><img class="mc-icon" src="../assets/icons/biomeswevegone/fir_log.png" alt="" loading="lazy"><span class="slot-label">モミの原木</span></div><div class="slot" title="モミの原木 (biomeswevegone:fir_log)"><img class="mc-icon" src="../assets/icons/biomeswevegone/fir_log.png" alt="" loading="lazy"><span class="slot-label">モミの原木</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="モミの木 ×3 (biomeswevegone:fir_wood)">
+            <img class="mc-icon" src="../assets/icons/biomeswevegone/fir_wood.png" alt="" loading="lazy"><span class="slot-label">モミの木 ×3</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="色あせた泥 biomeswevegone:pale_mud 作業台（定形） mud mud mud mud ソウルフルーツ mud mud mud mud">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="biomeswevegone:pale_mud">色あせた泥 ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Mud (minecraft:mud)"><img class="mc-icon" src="../assets/icons/minecraft/mud.png" alt="" loading="lazy"><span class="slot-label">Mud</span></div><div class="slot" title="Mud (minecraft:mud)"><img class="mc-icon" src="../assets/icons/minecraft/mud.png" alt="" loading="lazy"><span class="slot-label">Mud</span></div><div class="slot" title="Mud (minecraft:mud)"><img class="mc-icon" src="../assets/icons/minecraft/mud.png" alt="" loading="lazy"><span class="slot-label">Mud</span></div><div class="slot" title="Mud (minecraft:mud)"><img class="mc-icon" src="../assets/icons/minecraft/mud.png" alt="" loading="lazy"><span class="slot-label">Mud</span></div><div class="slot" title="ソウルフルーツ (biomeswevegone:soul_fruit)"><img class="mc-icon" src="../assets/icons/biomeswevegone/soul_fruit.png" alt="" loading="lazy"><span class="slot-label">ソウルフルーツ</span></div><div class="slot" title="Mud (minecraft:mud)"><img class="mc-icon" src="../assets/icons/minecraft/mud.png" alt="" loading="lazy"><span class="slot-label">Mud</span></div><div class="slot" title="Mud (minecraft:mud)"><img class="mc-icon" src="../assets/icons/minecraft/mud.png" alt="" loading="lazy"><span class="slot-label">Mud</span></div><div class="slot" title="Mud (minecraft:mud)"><img class="mc-icon" src="../assets/icons/minecraft/mud.png" alt="" loading="lazy"><span class="slot-label">Mud</span></div><div class="slot" title="Mud (minecraft:mud)"><img class="mc-icon" src="../assets/icons/minecraft/mud.png" alt="" loading="lazy"><span class="slot-label">Mud</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="色あせた泥 ×8 (biomeswevegone:pale_mud)">
+            <img class="mc-icon" src="../assets/icons/biomeswevegone/pale_mud.png" alt="" loading="lazy"><span class="slot-label">色あせた泥 ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="青い砂 biomeswevegone:blue_sand 作業台（定形） 砂 砂 砂 砂 #dyes/blue 砂 砂 砂 砂">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="biomeswevegone:blue_sand">青い砂 ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="砂 (minecraft:sand)"><img class="mc-icon" src="../assets/icons/minecraft/sand.png" alt="" loading="lazy"><span class="slot-label">砂</span></div><div class="slot" title="砂 (minecraft:sand)"><img class="mc-icon" src="../assets/icons/minecraft/sand.png" alt="" loading="lazy"><span class="slot-label">砂</span></div><div class="slot" title="砂 (minecraft:sand)"><img class="mc-icon" src="../assets/icons/minecraft/sand.png" alt="" loading="lazy"><span class="slot-label">砂</span></div><div class="slot" title="砂 (minecraft:sand)"><img class="mc-icon" src="../assets/icons/minecraft/sand.png" alt="" loading="lazy"><span class="slot-label">砂</span></div><div class="slot" title="#dyes/blue (#c:dyes/blue)"><span class="slot-label">#dyes/blue</span></div><div class="slot" title="砂 (minecraft:sand)"><img class="mc-icon" src="../assets/icons/minecraft/sand.png" alt="" loading="lazy"><span class="slot-label">砂</span></div><div class="slot" title="砂 (minecraft:sand)"><img class="mc-icon" src="../assets/icons/minecraft/sand.png" alt="" loading="lazy"><span class="slot-label">砂</span></div><div class="slot" title="砂 (minecraft:sand)"><img class="mc-icon" src="../assets/icons/minecraft/sand.png" alt="" loading="lazy"><span class="slot-label">砂</span></div><div class="slot" title="砂 (minecraft:sand)"><img class="mc-icon" src="../assets/icons/minecraft/sand.png" alt="" loading="lazy"><span class="slot-label">砂</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="青い砂 ×8 (biomeswevegone:blue_sand)">
+            <img class="mc-icon" src="../assets/icons/biomeswevegone/blue_sand.png" alt="" loading="lazy"><span class="slot-label">青い砂 ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="チカのボート biomeswevegone:cika_boat 作業台（定形） チカの板材 チカの板材 チカの板材 チカの板材 チカの板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="biomeswevegone:cika_boat">チカのボート</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="チカの板材 (biomeswevegone:cika_planks)"><img class="mc-icon" src="../assets/icons/biomeswevegone/cika_planks.png" alt="" loading="lazy"><span class="slot-label">チカの板材</span></div><div class="slot empty"></div><div class="slot" title="チカの板材 (biomeswevegone:cika_planks)"><img class="mc-icon" src="../assets/icons/biomeswevegone/cika_planks.png" alt="" loading="lazy"><span class="slot-label">チカの板材</span></div><div class="slot" title="チカの板材 (biomeswevegone:cika_planks)"><img class="mc-icon" src="../assets/icons/biomeswevegone/cika_planks.png" alt="" loading="lazy"><span class="slot-label">チカの板材</span></div><div class="slot" title="チカの板材 (biomeswevegone:cika_planks)"><img class="mc-icon" src="../assets/icons/biomeswevegone/cika_planks.png" alt="" loading="lazy"><span class="slot-label">チカの板材</span></div><div class="slot" title="チカの板材 (biomeswevegone:cika_planks)"><img class="mc-icon" src="../assets/icons/biomeswevegone/cika_planks.png" alt="" loading="lazy"><span class="slot-label">チカの板材</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="チカのボート (biomeswevegone:cika_boat)">
+            <img class="mc-icon" src="../assets/icons/biomeswevegone/cika_boat.png" alt="" loading="lazy"><span class="slot-label">チカのボート</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="チカのドア biomeswevegone:cika_door 作業台（定形） チカの板材 チカの板材 チカの板材 チカの板材 チカの板材 チカの板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="biomeswevegone:cika_door">チカのドア ×3</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="チカの板材 (biomeswevegone:cika_planks)"><img class="mc-icon" src="../assets/icons/biomeswevegone/cika_planks.png" alt="" loading="lazy"><span class="slot-label">チカの板材</span></div><div class="slot" title="チカの板材 (biomeswevegone:cika_planks)"><img class="mc-icon" src="../assets/icons/biomeswevegone/cika_planks.png" alt="" loading="lazy"><span class="slot-label">チカの板材</span></div><div class="slot empty"></div><div class="slot" title="チカの板材 (biomeswevegone:cika_planks)"><img class="mc-icon" src="../assets/icons/biomeswevegone/cika_planks.png" alt="" loading="lazy"><span class="slot-label">チカの板材</span></div><div class="slot" title="チカの板材 (biomeswevegone:cika_planks)"><img class="mc-icon" src="../assets/icons/biomeswevegone/cika_planks.png" alt="" loading="lazy"><span class="slot-label">チカの板材</span></div><div class="slot empty"></div><div class="slot" title="チカの板材 (biomeswevegone:cika_planks)"><img class="mc-icon" src="../assets/icons/biomeswevegone/cika_planks.png" alt="" loading="lazy"><span class="slot-label">チカの板材</span></div><div class="slot" title="チカの板材 (biomeswevegone:cika_planks)"><img class="mc-icon" src="../assets/icons/biomeswevegone/cika_planks.png" alt="" loading="lazy"><span class="slot-label">チカの板材</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="チカのドア ×3 (biomeswevegone:cika_door)">
+            <img class="mc-icon" src="../assets/icons/biomeswevegone/cika_door.png" alt="" loading="lazy"><span class="slot-label">チカのドア ×3</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="チカの看板 biomeswevegone:cika_sign 作業台（定形） チカの板材 チカの板材 チカの板材 チカの板材 チカの板材 チカの板材 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="biomeswevegone:cika_sign">チカの看板 ×3</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="チカの板材 (biomeswevegone:cika_planks)"><img class="mc-icon" src="../assets/icons/biomeswevegone/cika_planks.png" alt="" loading="lazy"><span class="slot-label">チカの板材</span></div><div class="slot" title="チカの板材 (biomeswevegone:cika_planks)"><img class="mc-icon" src="../assets/icons/biomeswevegone/cika_planks.png" alt="" loading="lazy"><span class="slot-label">チカの板材</span></div><div class="slot" title="チカの板材 (biomeswevegone:cika_planks)"><img class="mc-icon" src="../assets/icons/biomeswevegone/cika_planks.png" alt="" loading="lazy"><span class="slot-label">チカの板材</span></div><div class="slot" title="チカの板材 (biomeswevegone:cika_planks)"><img class="mc-icon" src="../assets/icons/biomeswevegone/cika_planks.png" alt="" loading="lazy"><span class="slot-label">チカの板材</span></div><div class="slot" title="チカの板材 (biomeswevegone:cika_planks)"><img class="mc-icon" src="../assets/icons/biomeswevegone/cika_planks.png" alt="" loading="lazy"><span class="slot-label">チカの板材</span></div><div class="slot" title="チカの板材 (biomeswevegone:cika_planks)"><img class="mc-icon" src="../assets/icons/biomeswevegone/cika_planks.png" alt="" loading="lazy"><span class="slot-label">チカの板材</span></div><div class="slot empty"></div><div class="slot" title="棒 (minecraft:stick)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="チカの看板 ×3 (biomeswevegone:cika_sign)">
+            <img class="mc-icon" src="../assets/icons/biomeswevegone/cika_sign.png" alt="" loading="lazy"><span class="slot-label">チカの看板 ×3</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="棒 minecraft:stick 作業台（不定形） マンサクの枝">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:stick">棒</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="biomeswevegone:witch_hazel_branch"><img class="mc-icon-sm" src="../assets/icons/biomeswevegone/witch_hazel_branch.png" alt="" loading="lazy"><span>マンサクの枝</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:stick"><img class="mc-icon-sm" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span>棒</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="allium minecraft:allium 作業台（不定形） アリウムの花びらブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:allium">Allium ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="biomeswevegone:allium_petal_block"><img class="mc-icon-sm" src="../assets/icons/biomeswevegone/allium_petal_block.png" alt="" loading="lazy"><span>アリウムの花びらブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:allium"><img class="mc-icon-sm" src="../assets/icons/minecraft/allium.png" alt="" loading="lazy"><span>Allium ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="red dye minecraft:red_dye 作業台（不定形） #dye/makes red">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:red_dye">Red Dye</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#biomeswevegone:dye/makes_red"><span>#dye/makes red</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:red_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/red_dye.png" alt="" loading="lazy"><span>Red Dye</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="blue dye minecraft:blue_dye 作業台（不定形） #dye/makes 2 blue">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:blue_dye">Blue Dye ×2</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#biomeswevegone:dye/makes_2_blue"><span>#dye/makes 2 blue</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:blue_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/blue_dye.png" alt="" loading="lazy"><span>Blue Dye ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="blue dye minecraft:blue_dye 作業台（不定形） #dye/makes blue">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:blue_dye">Blue Dye</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#biomeswevegone:dye/makes_blue"><span>#dye/makes blue</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:blue_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/blue_dye.png" alt="" loading="lazy"><span>Blue Dye</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="cyan dye minecraft:cyan_dye 作業台（不定形） #dye/makes 2 cyan">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:cyan_dye">Cyan Dye ×2</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#biomeswevegone:dye/makes_2_cyan"><span>#dye/makes 2 cyan</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:cyan_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/cyan_dye.png" alt="" loading="lazy"><span>Cyan Dye ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="cyan dye minecraft:cyan_dye 作業台（不定形） #dye/makes cyan">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:cyan_dye">Cyan Dye</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#biomeswevegone:dye/makes_cyan"><span>#dye/makes cyan</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:cyan_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/cyan_dye.png" alt="" loading="lazy"><span>Cyan Dye</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="lime dye minecraft:lime_dye 作業台（不定形） #dye/makes lime">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:lime_dye">Lime Dye</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#biomeswevegone:dye/makes_lime"><span>#dye/makes lime</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:lime_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/lime_dye.png" alt="" loading="lazy"><span>Lime Dye</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="pink dye minecraft:pink_dye 作業台（不定形） #dye/makes 2 pink">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:pink_dye">Pink Dye ×2</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#biomeswevegone:dye/makes_2_pink"><span>#dye/makes 2 pink</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:pink_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/pink_dye.png" alt="" loading="lazy"><span>Pink Dye ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="pink dye minecraft:pink_dye 作業台（不定形） #dye/makes pink">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:pink_dye">Pink Dye</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#biomeswevegone:dye/makes_pink"><span>#dye/makes pink</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:pink_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/pink_dye.png" alt="" loading="lazy"><span>Pink Dye</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="red wool minecraft:red_wool 作業台（不定形） バラの花びらブロック ×9">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:red_wool">Red Wool</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="biomeswevegone:rose_petal_block"><img class="mc-icon-sm" src="../assets/icons/biomeswevegone/rose_petal_block.png" alt="" loading="lazy"><span>バラの花びらブロック ×9</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:red_wool"><img class="mc-icon-sm" src="../assets/icons/minecraft/red_wool.png" alt="" loading="lazy"><span>Red Wool</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="バラ biomeswevegone:rose 作業台（不定形） バラの花びらブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="biomeswevegone:rose">バラ ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="biomeswevegone:rose_petal_block"><img class="mc-icon-sm" src="../assets/icons/biomeswevegone/rose_petal_block.png" alt="" loading="lazy"><span>バラの花びらブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="biomeswevegone:rose"><img class="mc-icon-sm" src="../assets/icons/biomeswevegone/rose.png" alt="" loading="lazy"><span>バラ ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="焚き火調理" data-search="焼きオディオンの球根 biomeswevegone:cooked_oddion_bulb 焚き火調理 オディオンの球根">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="biomeswevegone:cooked_oddion_bulb">焼きオディオンの球根</span>
+        <span class="badge">焚き火調理</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="biomeswevegone:oddion_bulb"><img class="mc-icon-sm" src="../assets/icons/biomeswevegone/oddion_bulb.png" alt="" loading="lazy"><span>オディオンの球根</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="biomeswevegone:cooked_oddion_bulb"><img class="mc-icon-sm" src="../assets/icons/biomeswevegone/cooked_oddion_bulb.png" alt="" loading="lazy"><span>焼きオディオンの球根</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="焚き火調理" data-search="焼きユッカフルーツ biomeswevegone:cooked_yucca_fruit 焚き火調理 ユッカフルーツ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="biomeswevegone:cooked_yucca_fruit">焼きユッカフルーツ</span>
+        <span class="badge">焚き火調理</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="biomeswevegone:yucca_fruit"><img class="mc-icon-sm" src="../assets/icons/biomeswevegone/yucca_fruit.png" alt="" loading="lazy"><span>ユッカフルーツ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="biomeswevegone:cooked_yucca_fruit"><img class="mc-icon-sm" src="../assets/icons/biomeswevegone/cooked_yucca_fruit.png" alt="" loading="lazy"><span>焼きユッカフルーツ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="焚き火調理" data-search="焼きホコリタケのかさ biomeswevegone:cooked_white_puffball_cap 焚き火調理 ホコリタケのかさ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="biomeswevegone:cooked_white_puffball_cap">焼きホコリタケのかさ</span>
+        <span class="badge">焚き火調理</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="biomeswevegone:white_puffball_cap"><img class="mc-icon-sm" src="../assets/icons/biomeswevegone/white_puffball_cap.png" alt="" loading="lazy"><span>ホコリタケのかさ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="biomeswevegone:cooked_white_puffball_cap"><img class="mc-icon-sm" src="../assets/icons/biomeswevegone/cooked_white_puffball_cap.png" alt="" loading="lazy"><span>焼きホコリタケのかさ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="デイサイト biomeswevegone:dacite かまど精錬 デイサイトの丸石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="biomeswevegone:dacite">デイサイト</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="biomeswevegone:dacite_cobblestone"><img class="mc-icon-sm" src="../assets/icons/biomeswevegone/dacite_cobblestone.png" alt="" loading="lazy"><span>デイサイトの丸石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="biomeswevegone:dacite"><img class="mc-icon-sm" src="../assets/icons/biomeswevegone/dacite.png" alt="" loading="lazy"><span>デイサイト</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="白いデイサイト biomeswevegone:white_dacite かまど精錬 白いデイサイトの丸石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="biomeswevegone:white_dacite">白いデイサイト</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="biomeswevegone:white_dacite_cobblestone"><img class="mc-icon-sm" src="../assets/icons/biomeswevegone/white_dacite_cobblestone.png" alt="" loading="lazy"><span>白いデイサイトの丸石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="biomeswevegone:white_dacite"><img class="mc-icon-sm" src="../assets/icons/biomeswevegone/white_dacite.png" alt="" loading="lazy"><span>白いデイサイト</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="blue stained glass minecraft:blue_stained_glass かまど精錬 青い砂">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:blue_stained_glass">Blue Stained Glass</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="biomeswevegone:blue_sand"><img class="mc-icon-sm" src="../assets/icons/biomeswevegone/blue_sand.png" alt="" loading="lazy"><span>青い砂</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:blue_stained_glass"><img class="mc-icon-sm" src="../assets/icons/minecraft/blue_stained_glass.png" alt="" loading="lazy"><span>Blue Stained Glass</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="pink stained glass minecraft:pink_stained_glass かまど精錬 桃色の砂">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:pink_stained_glass">Pink Stained Glass</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="biomeswevegone:pink_sand"><img class="mc-icon-sm" src="../assets/icons/biomeswevegone/pink_sand.png" alt="" loading="lazy"><span>桃色の砂</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:pink_stained_glass"><img class="mc-icon-sm" src="../assets/icons/minecraft/pink_stained_glass.png" alt="" loading="lazy"><span>Pink Stained Glass</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="black stained glass minecraft:black_stained_glass かまど精錬 黒い砂">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:black_stained_glass">Black Stained Glass</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="biomeswevegone:black_sand"><img class="mc-icon-sm" src="../assets/icons/biomeswevegone/black_sand.png" alt="" loading="lazy"><span>黒い砂</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:black_stained_glass"><img class="mc-icon-sm" src="../assets/icons/minecraft/black_stained_glass.png" alt="" loading="lazy"><span>Black Stained Glass</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="white stained glass minecraft:white_stained_glass かまど精錬 白い砂">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:white_stained_glass">White Stained Glass</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="biomeswevegone:white_sand"><img class="mc-icon-sm" src="../assets/icons/biomeswevegone/white_sand.png" alt="" loading="lazy"><span>白い砂</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:white_stained_glass"><img class="mc-icon-sm" src="../assets/icons/minecraft/white_stained_glass.png" alt="" loading="lazy"><span>White Stained Glass</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="purple stained glass minecraft:purple_stained_glass かまど精錬 紫色の砂">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:purple_stained_glass">Purple Stained Glass</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="biomeswevegone:purple_sand"><img class="mc-icon-sm" src="../assets/icons/biomeswevegone/purple_sand.png" alt="" loading="lazy"><span>紫色の砂</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:purple_stained_glass"><img class="mc-icon-sm" src="../assets/icons/minecraft/purple_stained_glass.png" alt="" loading="lazy"><span>Purple Stained Glass</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="磨かれた赤色岩 biomeswevegone:polished_red_rock かまど精錬 赤色岩">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="biomeswevegone:polished_red_rock">磨かれた赤色岩</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="biomeswevegone:red_rock"><img class="mc-icon-sm" src="../assets/icons/biomeswevegone/red_rock.png" alt="" loading="lazy"><span>赤色岩</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="biomeswevegone:polished_red_rock"><img class="mc-icon-sm" src="../assets/icons/biomeswevegone/polished_red_rock.png" alt="" loading="lazy"><span>磨かれた赤色岩</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="焼きオディオンの球根 biomeswevegone:cooked_oddion_bulb かまど精錬 オディオンの球根">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="biomeswevegone:cooked_oddion_bulb">焼きオディオンの球根</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="biomeswevegone:oddion_bulb"><img class="mc-icon-sm" src="../assets/icons/biomeswevegone/oddion_bulb.png" alt="" loading="lazy"><span>オディオンの球根</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="biomeswevegone:cooked_oddion_bulb"><img class="mc-icon-sm" src="../assets/icons/biomeswevegone/cooked_oddion_bulb.png" alt="" loading="lazy"><span>焼きオディオンの球根</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="焼きユッカフルーツ biomeswevegone:cooked_yucca_fruit かまど精錬 ユッカフルーツ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="biomeswevegone:cooked_yucca_fruit">焼きユッカフルーツ</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="biomeswevegone:yucca_fruit"><img class="mc-icon-sm" src="../assets/icons/biomeswevegone/yucca_fruit.png" alt="" loading="lazy"><span>ユッカフルーツ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="biomeswevegone:cooked_yucca_fruit"><img class="mc-icon-sm" src="../assets/icons/biomeswevegone/cooked_yucca_fruit.png" alt="" loading="lazy"><span>焼きユッカフルーツ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="ひび割れたデイサイトレンガ biomeswevegone:cracked_dacite_bricks かまど精錬 デイサイトレンガ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="biomeswevegone:cracked_dacite_bricks">ひび割れたデイサイトレンガ</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="biomeswevegone:dacite_bricks"><img class="mc-icon-sm" src="../assets/icons/biomeswevegone/dacite_bricks.png" alt="" loading="lazy"><span>デイサイトレンガ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="biomeswevegone:cracked_dacite_bricks"><img class="mc-icon-sm" src="../assets/icons/biomeswevegone/cracked_dacite_bricks.png" alt="" loading="lazy"><span>ひび割れたデイサイトレンガ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="滑らかな青い砂岩 biomeswevegone:smooth_blue_sandstone かまど精錬 青い砂岩">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="biomeswevegone:smooth_blue_sandstone">滑らかな青い砂岩</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="biomeswevegone:blue_sandstone"><img class="mc-icon-sm" src="../assets/icons/biomeswevegone/blue_sandstone.png" alt="" loading="lazy"><span>青い砂岩</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="biomeswevegone:smooth_blue_sandstone"><img class="mc-icon-sm" src="../assets/icons/biomeswevegone/smooth_blue_sandstone.png" alt="" loading="lazy"><span>滑らかな青い砂岩</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="燻製器" data-search="焼きオディオンの球根 biomeswevegone:cooked_oddion_bulb 燻製器 オディオンの球根">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="biomeswevegone:cooked_oddion_bulb">焼きオディオンの球根</span>
+        <span class="badge">燻製器</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="biomeswevegone:oddion_bulb"><img class="mc-icon-sm" src="../assets/icons/biomeswevegone/oddion_bulb.png" alt="" loading="lazy"><span>オディオンの球根</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="biomeswevegone:cooked_oddion_bulb"><img class="mc-icon-sm" src="../assets/icons/biomeswevegone/cooked_oddion_bulb.png" alt="" loading="lazy"><span>焼きオディオンの球根</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="woodwevegot.html">All the Wood We&#x27;ve Got</a><a class="chip" href="biolith.html">Biolith</a><a class="chip" href="crystal_chronicles.html">CrystalChronicles</a><a class="chip" href="desert_oasis.html">Desert Oasis</a><a class="chip" href="eternal_starlight.html">Eternal Starlight</a><a class="chip" href="hopo.html">HopoBetterMineshaft</a><a class="chip" href="hoporp.html">HopoBetterRuinedPortals</a><a class="chip" href="hopour.html">HopoBetterUnderwaterRuins</a><a class="chip" href="jamd.html">Just Another Mining Dimension</a><a class="chip" href="javd.html">Just Another Void Dimension</a><a class="chip" href="lithostitched.html">Lithostitched</a><a class="chip" href="lootintegration_townsandtowers.html">lootintegration_townsandtowers mod</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ElevatorMod | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 技術・工業（機械・電力） / <strong>ElevatorMod</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">技術・工業（機械・電力）</span>
+      <h1>ElevatorMod</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">上下に同じ色のブロックを置くだけでジャンプ・スニーク移動できるエレベーターを追加</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>elevatorid</code></div>
+        <div class="meta-item"><span>バージョン</span><code>1.21.1-1.11.4</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>32 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>なし（単独動作または標準APIのみ）</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>elevatorid-neoforge-1.21.1-1.11.4.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 32 / 32 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 32 件のうち、代表的な 32 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">32</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (16)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (16)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="赤色のエレベーター elevatorid:elevator_red 作業台（定形） red wool red wool red wool red wool エンダーパール red wool red wool red wool red wool">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="elevatorid:elevator_red">赤色のエレベーター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Red Wool (minecraft:red_wool)"><img class="mc-icon" src="../assets/icons/minecraft/red_wool.png" alt="" loading="lazy"><span class="slot-label">Red Wool</span></div><div class="slot" title="Red Wool (minecraft:red_wool)"><img class="mc-icon" src="../assets/icons/minecraft/red_wool.png" alt="" loading="lazy"><span class="slot-label">Red Wool</span></div><div class="slot" title="Red Wool (minecraft:red_wool)"><img class="mc-icon" src="../assets/icons/minecraft/red_wool.png" alt="" loading="lazy"><span class="slot-label">Red Wool</span></div><div class="slot" title="Red Wool (minecraft:red_wool)"><img class="mc-icon" src="../assets/icons/minecraft/red_wool.png" alt="" loading="lazy"><span class="slot-label">Red Wool</span></div><div class="slot" title="エンダーパール (minecraft:ender_pearl)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="Red Wool (minecraft:red_wool)"><img class="mc-icon" src="../assets/icons/minecraft/red_wool.png" alt="" loading="lazy"><span class="slot-label">Red Wool</span></div><div class="slot" title="Red Wool (minecraft:red_wool)"><img class="mc-icon" src="../assets/icons/minecraft/red_wool.png" alt="" loading="lazy"><span class="slot-label">Red Wool</span></div><div class="slot" title="Red Wool (minecraft:red_wool)"><img class="mc-icon" src="../assets/icons/minecraft/red_wool.png" alt="" loading="lazy"><span class="slot-label">Red Wool</span></div><div class="slot" title="Red Wool (minecraft:red_wool)"><img class="mc-icon" src="../assets/icons/minecraft/red_wool.png" alt="" loading="lazy"><span class="slot-label">Red Wool</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="赤色のエレベーター (elevatorid:elevator_red)">
+            <img class="mc-icon" src="../assets/icons/elevatorid/elevator_red.png" alt="" loading="lazy"><span class="slot-label">赤色のエレベーター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="青色のエレベーター elevatorid:elevator_blue 作業台（定形） blue wool blue wool blue wool blue wool エンダーパール blue wool blue wool blue wool blue wool">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="elevatorid:elevator_blue">青色のエレベーター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Blue Wool (minecraft:blue_wool)"><img class="mc-icon" src="../assets/icons/minecraft/blue_wool.png" alt="" loading="lazy"><span class="slot-label">Blue Wool</span></div><div class="slot" title="Blue Wool (minecraft:blue_wool)"><img class="mc-icon" src="../assets/icons/minecraft/blue_wool.png" alt="" loading="lazy"><span class="slot-label">Blue Wool</span></div><div class="slot" title="Blue Wool (minecraft:blue_wool)"><img class="mc-icon" src="../assets/icons/minecraft/blue_wool.png" alt="" loading="lazy"><span class="slot-label">Blue Wool</span></div><div class="slot" title="Blue Wool (minecraft:blue_wool)"><img class="mc-icon" src="../assets/icons/minecraft/blue_wool.png" alt="" loading="lazy"><span class="slot-label">Blue Wool</span></div><div class="slot" title="エンダーパール (minecraft:ender_pearl)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="Blue Wool (minecraft:blue_wool)"><img class="mc-icon" src="../assets/icons/minecraft/blue_wool.png" alt="" loading="lazy"><span class="slot-label">Blue Wool</span></div><div class="slot" title="Blue Wool (minecraft:blue_wool)"><img class="mc-icon" src="../assets/icons/minecraft/blue_wool.png" alt="" loading="lazy"><span class="slot-label">Blue Wool</span></div><div class="slot" title="Blue Wool (minecraft:blue_wool)"><img class="mc-icon" src="../assets/icons/minecraft/blue_wool.png" alt="" loading="lazy"><span class="slot-label">Blue Wool</span></div><div class="slot" title="Blue Wool (minecraft:blue_wool)"><img class="mc-icon" src="../assets/icons/minecraft/blue_wool.png" alt="" loading="lazy"><span class="slot-label">Blue Wool</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="青色のエレベーター (elevatorid:elevator_blue)">
+            <img class="mc-icon" src="../assets/icons/elevatorid/elevator_blue.png" alt="" loading="lazy"><span class="slot-label">青色のエレベーター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="青緑色のエレベーター elevatorid:elevator_cyan 作業台（定形） cyan wool cyan wool cyan wool cyan wool エンダーパール cyan wool cyan wool cyan wool cyan wool">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="elevatorid:elevator_cyan">青緑色のエレベーター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Cyan Wool (minecraft:cyan_wool)"><img class="mc-icon" src="../assets/icons/minecraft/cyan_wool.png" alt="" loading="lazy"><span class="slot-label">Cyan Wool</span></div><div class="slot" title="Cyan Wool (minecraft:cyan_wool)"><img class="mc-icon" src="../assets/icons/minecraft/cyan_wool.png" alt="" loading="lazy"><span class="slot-label">Cyan Wool</span></div><div class="slot" title="Cyan Wool (minecraft:cyan_wool)"><img class="mc-icon" src="../assets/icons/minecraft/cyan_wool.png" alt="" loading="lazy"><span class="slot-label">Cyan Wool</span></div><div class="slot" title="Cyan Wool (minecraft:cyan_wool)"><img class="mc-icon" src="../assets/icons/minecraft/cyan_wool.png" alt="" loading="lazy"><span class="slot-label">Cyan Wool</span></div><div class="slot" title="エンダーパール (minecraft:ender_pearl)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="Cyan Wool (minecraft:cyan_wool)"><img class="mc-icon" src="../assets/icons/minecraft/cyan_wool.png" alt="" loading="lazy"><span class="slot-label">Cyan Wool</span></div><div class="slot" title="Cyan Wool (minecraft:cyan_wool)"><img class="mc-icon" src="../assets/icons/minecraft/cyan_wool.png" alt="" loading="lazy"><span class="slot-label">Cyan Wool</span></div><div class="slot" title="Cyan Wool (minecraft:cyan_wool)"><img class="mc-icon" src="../assets/icons/minecraft/cyan_wool.png" alt="" loading="lazy"><span class="slot-label">Cyan Wool</span></div><div class="slot" title="Cyan Wool (minecraft:cyan_wool)"><img class="mc-icon" src="../assets/icons/minecraft/cyan_wool.png" alt="" loading="lazy"><span class="slot-label">Cyan Wool</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="青緑色のエレベーター (elevatorid:elevator_cyan)">
+            <img class="mc-icon" src="../assets/icons/elevatorid/elevator_cyan.png" alt="" loading="lazy"><span class="slot-label">青緑色のエレベーター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="灰色のエレベーター elevatorid:elevator_gray 作業台（定形） gray wool gray wool gray wool gray wool エンダーパール gray wool gray wool gray wool gray wool">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="elevatorid:elevator_gray">灰色のエレベーター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Gray Wool (minecraft:gray_wool)"><img class="mc-icon" src="../assets/icons/minecraft/gray_wool.png" alt="" loading="lazy"><span class="slot-label">Gray Wool</span></div><div class="slot" title="Gray Wool (minecraft:gray_wool)"><img class="mc-icon" src="../assets/icons/minecraft/gray_wool.png" alt="" loading="lazy"><span class="slot-label">Gray Wool</span></div><div class="slot" title="Gray Wool (minecraft:gray_wool)"><img class="mc-icon" src="../assets/icons/minecraft/gray_wool.png" alt="" loading="lazy"><span class="slot-label">Gray Wool</span></div><div class="slot" title="Gray Wool (minecraft:gray_wool)"><img class="mc-icon" src="../assets/icons/minecraft/gray_wool.png" alt="" loading="lazy"><span class="slot-label">Gray Wool</span></div><div class="slot" title="エンダーパール (minecraft:ender_pearl)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="Gray Wool (minecraft:gray_wool)"><img class="mc-icon" src="../assets/icons/minecraft/gray_wool.png" alt="" loading="lazy"><span class="slot-label">Gray Wool</span></div><div class="slot" title="Gray Wool (minecraft:gray_wool)"><img class="mc-icon" src="../assets/icons/minecraft/gray_wool.png" alt="" loading="lazy"><span class="slot-label">Gray Wool</span></div><div class="slot" title="Gray Wool (minecraft:gray_wool)"><img class="mc-icon" src="../assets/icons/minecraft/gray_wool.png" alt="" loading="lazy"><span class="slot-label">Gray Wool</span></div><div class="slot" title="Gray Wool (minecraft:gray_wool)"><img class="mc-icon" src="../assets/icons/minecraft/gray_wool.png" alt="" loading="lazy"><span class="slot-label">Gray Wool</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="灰色のエレベーター (elevatorid:elevator_gray)">
+            <img class="mc-icon" src="../assets/icons/elevatorid/elevator_gray.png" alt="" loading="lazy"><span class="slot-label">灰色のエレベーター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="黄緑色のエレベーター elevatorid:elevator_lime 作業台（定形） lime wool lime wool lime wool lime wool エンダーパール lime wool lime wool lime wool lime wool">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="elevatorid:elevator_lime">黄緑色のエレベーター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Lime Wool (minecraft:lime_wool)"><img class="mc-icon" src="../assets/icons/minecraft/lime_wool.png" alt="" loading="lazy"><span class="slot-label">Lime Wool</span></div><div class="slot" title="Lime Wool (minecraft:lime_wool)"><img class="mc-icon" src="../assets/icons/minecraft/lime_wool.png" alt="" loading="lazy"><span class="slot-label">Lime Wool</span></div><div class="slot" title="Lime Wool (minecraft:lime_wool)"><img class="mc-icon" src="../assets/icons/minecraft/lime_wool.png" alt="" loading="lazy"><span class="slot-label">Lime Wool</span></div><div class="slot" title="Lime Wool (minecraft:lime_wool)"><img class="mc-icon" src="../assets/icons/minecraft/lime_wool.png" alt="" loading="lazy"><span class="slot-label">Lime Wool</span></div><div class="slot" title="エンダーパール (minecraft:ender_pearl)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="Lime Wool (minecraft:lime_wool)"><img class="mc-icon" src="../assets/icons/minecraft/lime_wool.png" alt="" loading="lazy"><span class="slot-label">Lime Wool</span></div><div class="slot" title="Lime Wool (minecraft:lime_wool)"><img class="mc-icon" src="../assets/icons/minecraft/lime_wool.png" alt="" loading="lazy"><span class="slot-label">Lime Wool</span></div><div class="slot" title="Lime Wool (minecraft:lime_wool)"><img class="mc-icon" src="../assets/icons/minecraft/lime_wool.png" alt="" loading="lazy"><span class="slot-label">Lime Wool</span></div><div class="slot" title="Lime Wool (minecraft:lime_wool)"><img class="mc-icon" src="../assets/icons/minecraft/lime_wool.png" alt="" loading="lazy"><span class="slot-label">Lime Wool</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="黄緑色のエレベーター (elevatorid:elevator_lime)">
+            <img class="mc-icon" src="../assets/icons/elevatorid/elevator_lime.png" alt="" loading="lazy"><span class="slot-label">黄緑色のエレベーター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="桃色のエレベーター elevatorid:elevator_pink 作業台（定形） pink wool pink wool pink wool pink wool エンダーパール pink wool pink wool pink wool pink wool">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="elevatorid:elevator_pink">桃色のエレベーター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Pink Wool (minecraft:pink_wool)"><img class="mc-icon" src="../assets/icons/minecraft/pink_wool.png" alt="" loading="lazy"><span class="slot-label">Pink Wool</span></div><div class="slot" title="Pink Wool (minecraft:pink_wool)"><img class="mc-icon" src="../assets/icons/minecraft/pink_wool.png" alt="" loading="lazy"><span class="slot-label">Pink Wool</span></div><div class="slot" title="Pink Wool (minecraft:pink_wool)"><img class="mc-icon" src="../assets/icons/minecraft/pink_wool.png" alt="" loading="lazy"><span class="slot-label">Pink Wool</span></div><div class="slot" title="Pink Wool (minecraft:pink_wool)"><img class="mc-icon" src="../assets/icons/minecraft/pink_wool.png" alt="" loading="lazy"><span class="slot-label">Pink Wool</span></div><div class="slot" title="エンダーパール (minecraft:ender_pearl)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="Pink Wool (minecraft:pink_wool)"><img class="mc-icon" src="../assets/icons/minecraft/pink_wool.png" alt="" loading="lazy"><span class="slot-label">Pink Wool</span></div><div class="slot" title="Pink Wool (minecraft:pink_wool)"><img class="mc-icon" src="../assets/icons/minecraft/pink_wool.png" alt="" loading="lazy"><span class="slot-label">Pink Wool</span></div><div class="slot" title="Pink Wool (minecraft:pink_wool)"><img class="mc-icon" src="../assets/icons/minecraft/pink_wool.png" alt="" loading="lazy"><span class="slot-label">Pink Wool</span></div><div class="slot" title="Pink Wool (minecraft:pink_wool)"><img class="mc-icon" src="../assets/icons/minecraft/pink_wool.png" alt="" loading="lazy"><span class="slot-label">Pink Wool</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="桃色のエレベーター (elevatorid:elevator_pink)">
+            <img class="mc-icon" src="../assets/icons/elevatorid/elevator_pink.png" alt="" loading="lazy"><span class="slot-label">桃色のエレベーター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="黒色のエレベーター elevatorid:elevator_black 作業台（定形） black wool black wool black wool black wool エンダーパール black wool black wool black wool black wool">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="elevatorid:elevator_black">黒色のエレベーター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Black Wool (minecraft:black_wool)"><img class="mc-icon" src="../assets/icons/minecraft/black_wool.png" alt="" loading="lazy"><span class="slot-label">Black Wool</span></div><div class="slot" title="Black Wool (minecraft:black_wool)"><img class="mc-icon" src="../assets/icons/minecraft/black_wool.png" alt="" loading="lazy"><span class="slot-label">Black Wool</span></div><div class="slot" title="Black Wool (minecraft:black_wool)"><img class="mc-icon" src="../assets/icons/minecraft/black_wool.png" alt="" loading="lazy"><span class="slot-label">Black Wool</span></div><div class="slot" title="Black Wool (minecraft:black_wool)"><img class="mc-icon" src="../assets/icons/minecraft/black_wool.png" alt="" loading="lazy"><span class="slot-label">Black Wool</span></div><div class="slot" title="エンダーパール (minecraft:ender_pearl)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="Black Wool (minecraft:black_wool)"><img class="mc-icon" src="../assets/icons/minecraft/black_wool.png" alt="" loading="lazy"><span class="slot-label">Black Wool</span></div><div class="slot" title="Black Wool (minecraft:black_wool)"><img class="mc-icon" src="../assets/icons/minecraft/black_wool.png" alt="" loading="lazy"><span class="slot-label">Black Wool</span></div><div class="slot" title="Black Wool (minecraft:black_wool)"><img class="mc-icon" src="../assets/icons/minecraft/black_wool.png" alt="" loading="lazy"><span class="slot-label">Black Wool</span></div><div class="slot" title="Black Wool (minecraft:black_wool)"><img class="mc-icon" src="../assets/icons/minecraft/black_wool.png" alt="" loading="lazy"><span class="slot-label">Black Wool</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="黒色のエレベーター (elevatorid:elevator_black)">
+            <img class="mc-icon" src="../assets/icons/elevatorid/elevator_black.png" alt="" loading="lazy"><span class="slot-label">黒色のエレベーター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="茶色のエレベーター elevatorid:elevator_brown 作業台（定形） brown wool brown wool brown wool brown wool エンダーパール brown wool brown wool brown wool brown wool">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="elevatorid:elevator_brown">茶色のエレベーター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Brown Wool (minecraft:brown_wool)"><img class="mc-icon" src="../assets/icons/minecraft/brown_wool.png" alt="" loading="lazy"><span class="slot-label">Brown Wool</span></div><div class="slot" title="Brown Wool (minecraft:brown_wool)"><img class="mc-icon" src="../assets/icons/minecraft/brown_wool.png" alt="" loading="lazy"><span class="slot-label">Brown Wool</span></div><div class="slot" title="Brown Wool (minecraft:brown_wool)"><img class="mc-icon" src="../assets/icons/minecraft/brown_wool.png" alt="" loading="lazy"><span class="slot-label">Brown Wool</span></div><div class="slot" title="Brown Wool (minecraft:brown_wool)"><img class="mc-icon" src="../assets/icons/minecraft/brown_wool.png" alt="" loading="lazy"><span class="slot-label">Brown Wool</span></div><div class="slot" title="エンダーパール (minecraft:ender_pearl)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="Brown Wool (minecraft:brown_wool)"><img class="mc-icon" src="../assets/icons/minecraft/brown_wool.png" alt="" loading="lazy"><span class="slot-label">Brown Wool</span></div><div class="slot" title="Brown Wool (minecraft:brown_wool)"><img class="mc-icon" src="../assets/icons/minecraft/brown_wool.png" alt="" loading="lazy"><span class="slot-label">Brown Wool</span></div><div class="slot" title="Brown Wool (minecraft:brown_wool)"><img class="mc-icon" src="../assets/icons/minecraft/brown_wool.png" alt="" loading="lazy"><span class="slot-label">Brown Wool</span></div><div class="slot" title="Brown Wool (minecraft:brown_wool)"><img class="mc-icon" src="../assets/icons/minecraft/brown_wool.png" alt="" loading="lazy"><span class="slot-label">Brown Wool</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="茶色のエレベーター (elevatorid:elevator_brown)">
+            <img class="mc-icon" src="../assets/icons/elevatorid/elevator_brown.png" alt="" loading="lazy"><span class="slot-label">茶色のエレベーター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="緑色のエレベーター elevatorid:elevator_green 作業台（定形） green wool green wool green wool green wool エンダーパール green wool green wool green wool green wool">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="elevatorid:elevator_green">緑色のエレベーター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Green Wool (minecraft:green_wool)"><img class="mc-icon" src="../assets/icons/minecraft/green_wool.png" alt="" loading="lazy"><span class="slot-label">Green Wool</span></div><div class="slot" title="Green Wool (minecraft:green_wool)"><img class="mc-icon" src="../assets/icons/minecraft/green_wool.png" alt="" loading="lazy"><span class="slot-label">Green Wool</span></div><div class="slot" title="Green Wool (minecraft:green_wool)"><img class="mc-icon" src="../assets/icons/minecraft/green_wool.png" alt="" loading="lazy"><span class="slot-label">Green Wool</span></div><div class="slot" title="Green Wool (minecraft:green_wool)"><img class="mc-icon" src="../assets/icons/minecraft/green_wool.png" alt="" loading="lazy"><span class="slot-label">Green Wool</span></div><div class="slot" title="エンダーパール (minecraft:ender_pearl)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="Green Wool (minecraft:green_wool)"><img class="mc-icon" src="../assets/icons/minecraft/green_wool.png" alt="" loading="lazy"><span class="slot-label">Green Wool</span></div><div class="slot" title="Green Wool (minecraft:green_wool)"><img class="mc-icon" src="../assets/icons/minecraft/green_wool.png" alt="" loading="lazy"><span class="slot-label">Green Wool</span></div><div class="slot" title="Green Wool (minecraft:green_wool)"><img class="mc-icon" src="../assets/icons/minecraft/green_wool.png" alt="" loading="lazy"><span class="slot-label">Green Wool</span></div><div class="slot" title="Green Wool (minecraft:green_wool)"><img class="mc-icon" src="../assets/icons/minecraft/green_wool.png" alt="" loading="lazy"><span class="slot-label">Green Wool</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="緑色のエレベーター (elevatorid:elevator_green)">
+            <img class="mc-icon" src="../assets/icons/elevatorid/elevator_green.png" alt="" loading="lazy"><span class="slot-label">緑色のエレベーター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="白色のエレベーター elevatorid:elevator_white 作業台（定形） 白色の羊毛 白色の羊毛 白色の羊毛 白色の羊毛 エンダーパール 白色の羊毛 白色の羊毛 白色の羊毛 白色の羊毛">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="elevatorid:elevator_white">白色のエレベーター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="白色の羊毛 (minecraft:white_wool)"><img class="mc-icon" src="../assets/icons/minecraft/white_wool.png" alt="" loading="lazy"><span class="slot-label">白色の羊毛</span></div><div class="slot" title="白色の羊毛 (minecraft:white_wool)"><img class="mc-icon" src="../assets/icons/minecraft/white_wool.png" alt="" loading="lazy"><span class="slot-label">白色の羊毛</span></div><div class="slot" title="白色の羊毛 (minecraft:white_wool)"><img class="mc-icon" src="../assets/icons/minecraft/white_wool.png" alt="" loading="lazy"><span class="slot-label">白色の羊毛</span></div><div class="slot" title="白色の羊毛 (minecraft:white_wool)"><img class="mc-icon" src="../assets/icons/minecraft/white_wool.png" alt="" loading="lazy"><span class="slot-label">白色の羊毛</span></div><div class="slot" title="エンダーパール (minecraft:ender_pearl)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="白色の羊毛 (minecraft:white_wool)"><img class="mc-icon" src="../assets/icons/minecraft/white_wool.png" alt="" loading="lazy"><span class="slot-label">白色の羊毛</span></div><div class="slot" title="白色の羊毛 (minecraft:white_wool)"><img class="mc-icon" src="../assets/icons/minecraft/white_wool.png" alt="" loading="lazy"><span class="slot-label">白色の羊毛</span></div><div class="slot" title="白色の羊毛 (minecraft:white_wool)"><img class="mc-icon" src="../assets/icons/minecraft/white_wool.png" alt="" loading="lazy"><span class="slot-label">白色の羊毛</span></div><div class="slot" title="白色の羊毛 (minecraft:white_wool)"><img class="mc-icon" src="../assets/icons/minecraft/white_wool.png" alt="" loading="lazy"><span class="slot-label">白色の羊毛</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="白色のエレベーター (elevatorid:elevator_white)">
+            <img class="mc-icon" src="../assets/icons/elevatorid/elevator_white.png" alt="" loading="lazy"><span class="slot-label">白色のエレベーター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="橙色のエレベーター elevatorid:elevator_orange 作業台（定形） orange wool orange wool orange wool orange wool エンダーパール orange wool orange wool orange wool orange wool">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="elevatorid:elevator_orange">橙色のエレベーター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Orange Wool (minecraft:orange_wool)"><img class="mc-icon" src="../assets/icons/minecraft/orange_wool.png" alt="" loading="lazy"><span class="slot-label">Orange Wool</span></div><div class="slot" title="Orange Wool (minecraft:orange_wool)"><img class="mc-icon" src="../assets/icons/minecraft/orange_wool.png" alt="" loading="lazy"><span class="slot-label">Orange Wool</span></div><div class="slot" title="Orange Wool (minecraft:orange_wool)"><img class="mc-icon" src="../assets/icons/minecraft/orange_wool.png" alt="" loading="lazy"><span class="slot-label">Orange Wool</span></div><div class="slot" title="Orange Wool (minecraft:orange_wool)"><img class="mc-icon" src="../assets/icons/minecraft/orange_wool.png" alt="" loading="lazy"><span class="slot-label">Orange Wool</span></div><div class="slot" title="エンダーパール (minecraft:ender_pearl)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="Orange Wool (minecraft:orange_wool)"><img class="mc-icon" src="../assets/icons/minecraft/orange_wool.png" alt="" loading="lazy"><span class="slot-label">Orange Wool</span></div><div class="slot" title="Orange Wool (minecraft:orange_wool)"><img class="mc-icon" src="../assets/icons/minecraft/orange_wool.png" alt="" loading="lazy"><span class="slot-label">Orange Wool</span></div><div class="slot" title="Orange Wool (minecraft:orange_wool)"><img class="mc-icon" src="../assets/icons/minecraft/orange_wool.png" alt="" loading="lazy"><span class="slot-label">Orange Wool</span></div><div class="slot" title="Orange Wool (minecraft:orange_wool)"><img class="mc-icon" src="../assets/icons/minecraft/orange_wool.png" alt="" loading="lazy"><span class="slot-label">Orange Wool</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="橙色のエレベーター (elevatorid:elevator_orange)">
+            <img class="mc-icon" src="../assets/icons/elevatorid/elevator_orange.png" alt="" loading="lazy"><span class="slot-label">橙色のエレベーター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="紫色のエレベーター elevatorid:elevator_purple 作業台（定形） purple wool purple wool purple wool purple wool エンダーパール purple wool purple wool purple wool purple wool">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="elevatorid:elevator_purple">紫色のエレベーター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Purple Wool (minecraft:purple_wool)"><img class="mc-icon" src="../assets/icons/minecraft/purple_wool.png" alt="" loading="lazy"><span class="slot-label">Purple Wool</span></div><div class="slot" title="Purple Wool (minecraft:purple_wool)"><img class="mc-icon" src="../assets/icons/minecraft/purple_wool.png" alt="" loading="lazy"><span class="slot-label">Purple Wool</span></div><div class="slot" title="Purple Wool (minecraft:purple_wool)"><img class="mc-icon" src="../assets/icons/minecraft/purple_wool.png" alt="" loading="lazy"><span class="slot-label">Purple Wool</span></div><div class="slot" title="Purple Wool (minecraft:purple_wool)"><img class="mc-icon" src="../assets/icons/minecraft/purple_wool.png" alt="" loading="lazy"><span class="slot-label">Purple Wool</span></div><div class="slot" title="エンダーパール (minecraft:ender_pearl)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="Purple Wool (minecraft:purple_wool)"><img class="mc-icon" src="../assets/icons/minecraft/purple_wool.png" alt="" loading="lazy"><span class="slot-label">Purple Wool</span></div><div class="slot" title="Purple Wool (minecraft:purple_wool)"><img class="mc-icon" src="../assets/icons/minecraft/purple_wool.png" alt="" loading="lazy"><span class="slot-label">Purple Wool</span></div><div class="slot" title="Purple Wool (minecraft:purple_wool)"><img class="mc-icon" src="../assets/icons/minecraft/purple_wool.png" alt="" loading="lazy"><span class="slot-label">Purple Wool</span></div><div class="slot" title="Purple Wool (minecraft:purple_wool)"><img class="mc-icon" src="../assets/icons/minecraft/purple_wool.png" alt="" loading="lazy"><span class="slot-label">Purple Wool</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="紫色のエレベーター (elevatorid:elevator_purple)">
+            <img class="mc-icon" src="../assets/icons/elevatorid/elevator_purple.png" alt="" loading="lazy"><span class="slot-label">紫色のエレベーター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="黄色のエレベーター elevatorid:elevator_yellow 作業台（定形） yellow wool yellow wool yellow wool yellow wool エンダーパール yellow wool yellow wool yellow wool yellow wool">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="elevatorid:elevator_yellow">黄色のエレベーター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Yellow Wool (minecraft:yellow_wool)"><img class="mc-icon" src="../assets/icons/minecraft/yellow_wool.png" alt="" loading="lazy"><span class="slot-label">Yellow Wool</span></div><div class="slot" title="Yellow Wool (minecraft:yellow_wool)"><img class="mc-icon" src="../assets/icons/minecraft/yellow_wool.png" alt="" loading="lazy"><span class="slot-label">Yellow Wool</span></div><div class="slot" title="Yellow Wool (minecraft:yellow_wool)"><img class="mc-icon" src="../assets/icons/minecraft/yellow_wool.png" alt="" loading="lazy"><span class="slot-label">Yellow Wool</span></div><div class="slot" title="Yellow Wool (minecraft:yellow_wool)"><img class="mc-icon" src="../assets/icons/minecraft/yellow_wool.png" alt="" loading="lazy"><span class="slot-label">Yellow Wool</span></div><div class="slot" title="エンダーパール (minecraft:ender_pearl)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="Yellow Wool (minecraft:yellow_wool)"><img class="mc-icon" src="../assets/icons/minecraft/yellow_wool.png" alt="" loading="lazy"><span class="slot-label">Yellow Wool</span></div><div class="slot" title="Yellow Wool (minecraft:yellow_wool)"><img class="mc-icon" src="../assets/icons/minecraft/yellow_wool.png" alt="" loading="lazy"><span class="slot-label">Yellow Wool</span></div><div class="slot" title="Yellow Wool (minecraft:yellow_wool)"><img class="mc-icon" src="../assets/icons/minecraft/yellow_wool.png" alt="" loading="lazy"><span class="slot-label">Yellow Wool</span></div><div class="slot" title="Yellow Wool (minecraft:yellow_wool)"><img class="mc-icon" src="../assets/icons/minecraft/yellow_wool.png" alt="" loading="lazy"><span class="slot-label">Yellow Wool</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="黄色のエレベーター (elevatorid:elevator_yellow)">
+            <img class="mc-icon" src="../assets/icons/elevatorid/elevator_yellow.png" alt="" loading="lazy"><span class="slot-label">黄色のエレベーター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="赤紫色のエレベーター elevatorid:elevator_magenta 作業台（定形） magenta wool magenta wool magenta wool magenta wool エンダーパール magenta wool magenta wool magenta wool magenta wool">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="elevatorid:elevator_magenta">赤紫色のエレベーター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Magenta Wool (minecraft:magenta_wool)"><img class="mc-icon" src="../assets/icons/minecraft/magenta_wool.png" alt="" loading="lazy"><span class="slot-label">Magenta Wool</span></div><div class="slot" title="Magenta Wool (minecraft:magenta_wool)"><img class="mc-icon" src="../assets/icons/minecraft/magenta_wool.png" alt="" loading="lazy"><span class="slot-label">Magenta Wool</span></div><div class="slot" title="Magenta Wool (minecraft:magenta_wool)"><img class="mc-icon" src="../assets/icons/minecraft/magenta_wool.png" alt="" loading="lazy"><span class="slot-label">Magenta Wool</span></div><div class="slot" title="Magenta Wool (minecraft:magenta_wool)"><img class="mc-icon" src="../assets/icons/minecraft/magenta_wool.png" alt="" loading="lazy"><span class="slot-label">Magenta Wool</span></div><div class="slot" title="エンダーパール (minecraft:ender_pearl)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="Magenta Wool (minecraft:magenta_wool)"><img class="mc-icon" src="../assets/icons/minecraft/magenta_wool.png" alt="" loading="lazy"><span class="slot-label">Magenta Wool</span></div><div class="slot" title="Magenta Wool (minecraft:magenta_wool)"><img class="mc-icon" src="../assets/icons/minecraft/magenta_wool.png" alt="" loading="lazy"><span class="slot-label">Magenta Wool</span></div><div class="slot" title="Magenta Wool (minecraft:magenta_wool)"><img class="mc-icon" src="../assets/icons/minecraft/magenta_wool.png" alt="" loading="lazy"><span class="slot-label">Magenta Wool</span></div><div class="slot" title="Magenta Wool (minecraft:magenta_wool)"><img class="mc-icon" src="../assets/icons/minecraft/magenta_wool.png" alt="" loading="lazy"><span class="slot-label">Magenta Wool</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="赤紫色のエレベーター (elevatorid:elevator_magenta)">
+            <img class="mc-icon" src="../assets/icons/elevatorid/elevator_magenta.png" alt="" loading="lazy"><span class="slot-label">赤紫色のエレベーター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="空色のエレベーター elevatorid:elevator_light_blue 作業台（定形） light blue wool light blue wool light blue wool light blue wool エンダーパール light blue wool light blue wool light blue wool light blue wool">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="elevatorid:elevator_light_blue">空色のエレベーター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Light Blue Wool (minecraft:light_blue_wool)"><img class="mc-icon" src="../assets/icons/minecraft/light_blue_wool.png" alt="" loading="lazy"><span class="slot-label">Light Blue Wool</span></div><div class="slot" title="Light Blue Wool (minecraft:light_blue_wool)"><img class="mc-icon" src="../assets/icons/minecraft/light_blue_wool.png" alt="" loading="lazy"><span class="slot-label">Light Blue Wool</span></div><div class="slot" title="Light Blue Wool (minecraft:light_blue_wool)"><img class="mc-icon" src="../assets/icons/minecraft/light_blue_wool.png" alt="" loading="lazy"><span class="slot-label">Light Blue Wool</span></div><div class="slot" title="Light Blue Wool (minecraft:light_blue_wool)"><img class="mc-icon" src="../assets/icons/minecraft/light_blue_wool.png" alt="" loading="lazy"><span class="slot-label">Light Blue Wool</span></div><div class="slot" title="エンダーパール (minecraft:ender_pearl)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="Light Blue Wool (minecraft:light_blue_wool)"><img class="mc-icon" src="../assets/icons/minecraft/light_blue_wool.png" alt="" loading="lazy"><span class="slot-label">Light Blue Wool</span></div><div class="slot" title="Light Blue Wool (minecraft:light_blue_wool)"><img class="mc-icon" src="../assets/icons/minecraft/light_blue_wool.png" alt="" loading="lazy"><span class="slot-label">Light Blue Wool</span></div><div class="slot" title="Light Blue Wool (minecraft:light_blue_wool)"><img class="mc-icon" src="../assets/icons/minecraft/light_blue_wool.png" alt="" loading="lazy"><span class="slot-label">Light Blue Wool</span></div><div class="slot" title="Light Blue Wool (minecraft:light_blue_wool)"><img class="mc-icon" src="../assets/icons/minecraft/light_blue_wool.png" alt="" loading="lazy"><span class="slot-label">Light Blue Wool</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="空色のエレベーター (elevatorid:elevator_light_blue)">
+            <img class="mc-icon" src="../assets/icons/elevatorid/elevator_light_blue.png" alt="" loading="lazy"><span class="slot-label">空色のエレベーター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="薄灰色のエレベーター elevatorid:elevator_light_gray 作業台（定形） light gray wool light gray wool light gray wool light gray wool エンダーパール light gray wool light gray wool light gray wool light gray wool">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="elevatorid:elevator_light_gray">薄灰色のエレベーター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Light Gray Wool (minecraft:light_gray_wool)"><img class="mc-icon" src="../assets/icons/minecraft/light_gray_wool.png" alt="" loading="lazy"><span class="slot-label">Light Gray Wool</span></div><div class="slot" title="Light Gray Wool (minecraft:light_gray_wool)"><img class="mc-icon" src="../assets/icons/minecraft/light_gray_wool.png" alt="" loading="lazy"><span class="slot-label">Light Gray Wool</span></div><div class="slot" title="Light Gray Wool (minecraft:light_gray_wool)"><img class="mc-icon" src="../assets/icons/minecraft/light_gray_wool.png" alt="" loading="lazy"><span class="slot-label">Light Gray Wool</span></div><div class="slot" title="Light Gray Wool (minecraft:light_gray_wool)"><img class="mc-icon" src="../assets/icons/minecraft/light_gray_wool.png" alt="" loading="lazy"><span class="slot-label">Light Gray Wool</span></div><div class="slot" title="エンダーパール (minecraft:ender_pearl)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="Light Gray Wool (minecraft:light_gray_wool)"><img class="mc-icon" src="../assets/icons/minecraft/light_gray_wool.png" alt="" loading="lazy"><span class="slot-label">Light Gray Wool</span></div><div class="slot" title="Light Gray Wool (minecraft:light_gray_wool)"><img class="mc-icon" src="../assets/icons/minecraft/light_gray_wool.png" alt="" loading="lazy"><span class="slot-label">Light Gray Wool</span></div><div class="slot" title="Light Gray Wool (minecraft:light_gray_wool)"><img class="mc-icon" src="../assets/icons/minecraft/light_gray_wool.png" alt="" loading="lazy"><span class="slot-label">Light Gray Wool</span></div><div class="slot" title="Light Gray Wool (minecraft:light_gray_wool)"><img class="mc-icon" src="../assets/icons/minecraft/light_gray_wool.png" alt="" loading="lazy"><span class="slot-label">Light Gray Wool</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="薄灰色のエレベーター (elevatorid:elevator_light_gray)">
+            <img class="mc-icon" src="../assets/icons/elevatorid/elevator_light_gray.png" alt="" loading="lazy"><span class="slot-label">薄灰色のエレベーター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="赤色のエレベーター elevatorid:elevator_red 作業台（不定形） #elevators #dyes/red">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="elevatorid:elevator_red">赤色のエレベーター</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#elevatorid:elevators"><span>#elevators</span></span><span class="item-pill" title="#c:dyes/red"><span>#dyes/red</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="elevatorid:elevator_red"><img class="mc-icon-sm" src="../assets/icons/elevatorid/elevator_red.png" alt="" loading="lazy"><span>赤色のエレベーター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="青色のエレベーター elevatorid:elevator_blue 作業台（不定形） #elevators #dyes/blue">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="elevatorid:elevator_blue">青色のエレベーター</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#elevatorid:elevators"><span>#elevators</span></span><span class="item-pill" title="#c:dyes/blue"><span>#dyes/blue</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="elevatorid:elevator_blue"><img class="mc-icon-sm" src="../assets/icons/elevatorid/elevator_blue.png" alt="" loading="lazy"><span>青色のエレベーター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="青緑色のエレベーター elevatorid:elevator_cyan 作業台（不定形） #elevators #dyes/cyan">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="elevatorid:elevator_cyan">青緑色のエレベーター</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#elevatorid:elevators"><span>#elevators</span></span><span class="item-pill" title="#c:dyes/cyan"><span>#dyes/cyan</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="elevatorid:elevator_cyan"><img class="mc-icon-sm" src="../assets/icons/elevatorid/elevator_cyan.png" alt="" loading="lazy"><span>青緑色のエレベーター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="灰色のエレベーター elevatorid:elevator_gray 作業台（不定形） #elevators #dyes/gray">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="elevatorid:elevator_gray">灰色のエレベーター</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#elevatorid:elevators"><span>#elevators</span></span><span class="item-pill" title="#c:dyes/gray"><span>#dyes/gray</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="elevatorid:elevator_gray"><img class="mc-icon-sm" src="../assets/icons/elevatorid/elevator_gray.png" alt="" loading="lazy"><span>灰色のエレベーター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="黄緑色のエレベーター elevatorid:elevator_lime 作業台（不定形） #elevators #dyes/lime">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="elevatorid:elevator_lime">黄緑色のエレベーター</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#elevatorid:elevators"><span>#elevators</span></span><span class="item-pill" title="#c:dyes/lime"><span>#dyes/lime</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="elevatorid:elevator_lime"><img class="mc-icon-sm" src="../assets/icons/elevatorid/elevator_lime.png" alt="" loading="lazy"><span>黄緑色のエレベーター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="桃色のエレベーター elevatorid:elevator_pink 作業台（不定形） #elevators #dyes/pink">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="elevatorid:elevator_pink">桃色のエレベーター</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#elevatorid:elevators"><span>#elevators</span></span><span class="item-pill" title="#c:dyes/pink"><span>#dyes/pink</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="elevatorid:elevator_pink"><img class="mc-icon-sm" src="../assets/icons/elevatorid/elevator_pink.png" alt="" loading="lazy"><span>桃色のエレベーター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="黒色のエレベーター elevatorid:elevator_black 作業台（不定形） #elevators #dyes/black">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="elevatorid:elevator_black">黒色のエレベーター</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#elevatorid:elevators"><span>#elevators</span></span><span class="item-pill" title="#c:dyes/black"><span>#dyes/black</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="elevatorid:elevator_black"><img class="mc-icon-sm" src="../assets/icons/elevatorid/elevator_black.png" alt="" loading="lazy"><span>黒色のエレベーター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="茶色のエレベーター elevatorid:elevator_brown 作業台（不定形） #elevators #dyes/brown">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="elevatorid:elevator_brown">茶色のエレベーター</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#elevatorid:elevators"><span>#elevators</span></span><span class="item-pill" title="#c:dyes/brown"><span>#dyes/brown</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="elevatorid:elevator_brown"><img class="mc-icon-sm" src="../assets/icons/elevatorid/elevator_brown.png" alt="" loading="lazy"><span>茶色のエレベーター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="緑色のエレベーター elevatorid:elevator_green 作業台（不定形） #elevators #dyes/green">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="elevatorid:elevator_green">緑色のエレベーター</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#elevatorid:elevators"><span>#elevators</span></span><span class="item-pill" title="#c:dyes/green"><span>#dyes/green</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="elevatorid:elevator_green"><img class="mc-icon-sm" src="../assets/icons/elevatorid/elevator_green.png" alt="" loading="lazy"><span>緑色のエレベーター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="白色のエレベーター elevatorid:elevator_white 作業台（不定形） #elevators #dyes/white">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="elevatorid:elevator_white">白色のエレベーター</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#elevatorid:elevators"><span>#elevators</span></span><span class="item-pill" title="#c:dyes/white"><span>#dyes/white</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="elevatorid:elevator_white"><img class="mc-icon-sm" src="../assets/icons/elevatorid/elevator_white.png" alt="" loading="lazy"><span>白色のエレベーター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="橙色のエレベーター elevatorid:elevator_orange 作業台（不定形） #elevators #dyes/orange">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="elevatorid:elevator_orange">橙色のエレベーター</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#elevatorid:elevators"><span>#elevators</span></span><span class="item-pill" title="#c:dyes/orange"><span>#dyes/orange</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="elevatorid:elevator_orange"><img class="mc-icon-sm" src="../assets/icons/elevatorid/elevator_orange.png" alt="" loading="lazy"><span>橙色のエレベーター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="紫色のエレベーター elevatorid:elevator_purple 作業台（不定形） #elevators #dyes/purple">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="elevatorid:elevator_purple">紫色のエレベーター</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#elevatorid:elevators"><span>#elevators</span></span><span class="item-pill" title="#c:dyes/purple"><span>#dyes/purple</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="elevatorid:elevator_purple"><img class="mc-icon-sm" src="../assets/icons/elevatorid/elevator_purple.png" alt="" loading="lazy"><span>紫色のエレベーター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="黄色のエレベーター elevatorid:elevator_yellow 作業台（不定形） #elevators #dyes/yellow">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="elevatorid:elevator_yellow">黄色のエレベーター</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#elevatorid:elevators"><span>#elevators</span></span><span class="item-pill" title="#c:dyes/yellow"><span>#dyes/yellow</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="elevatorid:elevator_yellow"><img class="mc-icon-sm" src="../assets/icons/elevatorid/elevator_yellow.png" alt="" loading="lazy"><span>黄色のエレベーター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="赤紫色のエレベーター elevatorid:elevator_magenta 作業台（不定形） #elevators #dyes/magenta">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="elevatorid:elevator_magenta">赤紫色のエレベーター</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#elevatorid:elevators"><span>#elevators</span></span><span class="item-pill" title="#c:dyes/magenta"><span>#dyes/magenta</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="elevatorid:elevator_magenta"><img class="mc-icon-sm" src="../assets/icons/elevatorid/elevator_magenta.png" alt="" loading="lazy"><span>赤紫色のエレベーター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="空色のエレベーター elevatorid:elevator_light_blue 作業台（不定形） #elevators #dyes/light blue">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="elevatorid:elevator_light_blue">空色のエレベーター</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#elevatorid:elevators"><span>#elevators</span></span><span class="item-pill" title="#c:dyes/light_blue"><span>#dyes/light blue</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="elevatorid:elevator_light_blue"><img class="mc-icon-sm" src="../assets/icons/elevatorid/elevator_light_blue.png" alt="" loading="lazy"><span>空色のエレベーター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="薄灰色のエレベーター elevatorid:elevator_light_gray 作業台（不定形） #elevators #dyes/light gray">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="elevatorid:elevator_light_gray">薄灰色のエレベーター</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#elevatorid:elevators"><span>#elevators</span></span><span class="item-pill" title="#c:dyes/light_gray"><span>#dyes/light gray</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="elevatorid:elevator_light_gray"><img class="mc-icon-sm" src="../assets/icons/elevatorid/elevator_light_gray.png" alt="" loading="lazy"><span>薄灰色のエレベーター</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="actuallyadditions.html">Actually Additions</a><a class="chip" href="advancedperipherals.html">Advanced Peripherals</a><a class="chip" href="computercraft.html">CC: Tweaked</a><a class="chip" href="cfm_wap.html">CFM Refurbished: Watt about Power?</a><a class="chip" href="cognition.html">Cognition</a><a class="chip" href="compactmachines.html">Compact Machines</a><a class="chip" href="create.html">Create</a><a class="chip" href="createaddition.html">Create Crafts &amp; Additions</a><a class="chip" href="createdeco.html">Create Deco</a><a class="chip" href="createcasing.html">Create Encased</a><a class="chip" href="createultimine.html">Create Ultimine</a><a class="chip" href="bellsandwhistles.html">Create: Bells &amp; Whistles</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

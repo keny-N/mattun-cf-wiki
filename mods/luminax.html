@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luminax | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 建築・装飾・ツール / <strong>Luminax</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">建築・装飾・ツール</span>
+      <h1>Luminax</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">建築のアクセントに使いやすいシンプルな発光ブロック群を追加</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>luminax</code></div>
+        <div class="meta-item"><span>バージョン</span><code>1.3.1</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>448 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>なし（単独動作または標準APIのみ）</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>luminax-1.3.1_neoforge_1.21.1.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 40 / 448 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 448 件のうち、代表的な 40 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">40</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (20)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (20)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="レッドルミナックスブロック luminax:red_luminax_block 作業台（定形） 石 グロウストーンダスト 石 グロウストーンダスト #dyes/red グロウストーンダスト 石 グロウストーンダスト 石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:red_luminax_block">レッドルミナックスブロック ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="#dyes/red (#c:dyes/red)"><span class="slot-label">#dyes/red</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="レッドルミナックスブロック ×4 (luminax:red_luminax_block)">
+            <img class="mc-icon" src="../assets/icons/luminax/red_luminax_block.png" alt="" loading="lazy"><span class="slot-label">レッドルミナックスブロック ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="レッドルミナックスブロック luminax:red_luminax_block 作業台（定形） #blocks #blocks #blocks #blocks #dyes/red #blocks #blocks #blocks #blocks">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:red_luminax_block">レッドルミナックスブロック ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#dyes/red (#c:dyes/red)"><span class="slot-label">#dyes/red</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="レッドルミナックスブロック ×8 (luminax:red_luminax_block)">
+            <img class="mc-icon" src="../assets/icons/luminax/red_luminax_block.png" alt="" loading="lazy"><span class="slot-label">レッドルミナックスブロック ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ブルールミナックスブロック luminax:blue_luminax_block 作業台（定形） 石 グロウストーンダスト 石 グロウストーンダスト #dyes/blue グロウストーンダスト 石 グロウストーンダスト 石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:blue_luminax_block">ブルールミナックスブロック ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="#dyes/blue (#c:dyes/blue)"><span class="slot-label">#dyes/blue</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ブルールミナックスブロック ×4 (luminax:blue_luminax_block)">
+            <img class="mc-icon" src="../assets/icons/luminax/blue_luminax_block.png" alt="" loading="lazy"><span class="slot-label">ブルールミナックスブロック ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ブルールミナックスブロック luminax:blue_luminax_block 作業台（定形） #blocks #blocks #blocks #blocks #dyes/blue #blocks #blocks #blocks #blocks">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:blue_luminax_block">ブルールミナックスブロック ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#dyes/blue (#c:dyes/blue)"><span class="slot-label">#dyes/blue</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ブルールミナックスブロック ×8 (luminax:blue_luminax_block)">
+            <img class="mc-icon" src="../assets/icons/luminax/blue_luminax_block.png" alt="" loading="lazy"><span class="slot-label">ブルールミナックスブロック ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="シアン・ルミナックスブロック luminax:cyan_luminax_block 作業台（定形） 石 グロウストーンダスト 石 グロウストーンダスト #dyes/cyan グロウストーンダスト 石 グロウストーンダスト 石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:cyan_luminax_block">シアン・ルミナックスブロック ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="#dyes/cyan (#c:dyes/cyan)"><span class="slot-label">#dyes/cyan</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="シアン・ルミナックスブロック ×4 (luminax:cyan_luminax_block)">
+            <img class="mc-icon" src="../assets/icons/luminax/cyan_luminax_block.png" alt="" loading="lazy"><span class="slot-label">シアン・ルミナックスブロック ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="シアン・ルミナックスブロック luminax:cyan_luminax_block 作業台（定形） #blocks #blocks #blocks #blocks #dyes/cyan #blocks #blocks #blocks #blocks">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:cyan_luminax_block">シアン・ルミナックスブロック ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#dyes/cyan (#c:dyes/cyan)"><span class="slot-label">#dyes/cyan</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="シアン・ルミナックスブロック ×8 (luminax:cyan_luminax_block)">
+            <img class="mc-icon" src="../assets/icons/luminax/cyan_luminax_block.png" alt="" loading="lazy"><span class="slot-label">シアン・ルミナックスブロック ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="グレーのルミナックスブロック luminax:gray_luminax_block 作業台（定形） 石 グロウストーンダスト 石 グロウストーンダスト #dyes/gray グロウストーンダスト 石 グロウストーンダスト 石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:gray_luminax_block">グレーのルミナックスブロック ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="#dyes/gray (#c:dyes/gray)"><span class="slot-label">#dyes/gray</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="グレーのルミナックスブロック ×4 (luminax:gray_luminax_block)">
+            <img class="mc-icon" src="../assets/icons/luminax/gray_luminax_block.png" alt="" loading="lazy"><span class="slot-label">グレーのルミナックスブロック ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="グレーのルミナックスブロック luminax:gray_luminax_block 作業台（定形） #blocks #blocks #blocks #blocks #dyes/gray #blocks #blocks #blocks #blocks">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:gray_luminax_block">グレーのルミナックスブロック ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#dyes/gray (#c:dyes/gray)"><span class="slot-label">#dyes/gray</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="グレーのルミナックスブロック ×8 (luminax:gray_luminax_block)">
+            <img class="mc-icon" src="../assets/icons/luminax/gray_luminax_block.png" alt="" loading="lazy"><span class="slot-label">グレーのルミナックスブロック ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ライム・ルミナックスブロック luminax:lime_luminax_block 作業台（定形） 石 グロウストーンダスト 石 グロウストーンダスト #dyes/lime グロウストーンダスト 石 グロウストーンダスト 石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:lime_luminax_block">ライム・ルミナックスブロック ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="#dyes/lime (#c:dyes/lime)"><span class="slot-label">#dyes/lime</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ライム・ルミナックスブロック ×4 (luminax:lime_luminax_block)">
+            <img class="mc-icon" src="../assets/icons/luminax/lime_luminax_block.png" alt="" loading="lazy"><span class="slot-label">ライム・ルミナックスブロック ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ライム・ルミナックスブロック luminax:lime_luminax_block 作業台（定形） #blocks #blocks #blocks #blocks #dyes/lime #blocks #blocks #blocks #blocks">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:lime_luminax_block">ライム・ルミナックスブロック ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#dyes/lime (#c:dyes/lime)"><span class="slot-label">#dyes/lime</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ライム・ルミナックスブロック ×8 (luminax:lime_luminax_block)">
+            <img class="mc-icon" src="../assets/icons/luminax/lime_luminax_block.png" alt="" loading="lazy"><span class="slot-label">ライム・ルミナックスブロック ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ピンクのルミナックスブロック luminax:pink_luminax_block 作業台（定形） 石 グロウストーンダスト 石 グロウストーンダスト #dyes/pink グロウストーンダスト 石 グロウストーンダスト 石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:pink_luminax_block">ピンクのルミナックスブロック ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="#dyes/pink (#c:dyes/pink)"><span class="slot-label">#dyes/pink</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ピンクのルミナックスブロック ×4 (luminax:pink_luminax_block)">
+            <img class="mc-icon" src="../assets/icons/luminax/pink_luminax_block.png" alt="" loading="lazy"><span class="slot-label">ピンクのルミナックスブロック ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ピンクのルミナックスブロック luminax:pink_luminax_block 作業台（定形） #blocks #blocks #blocks #blocks #dyes/pink #blocks #blocks #blocks #blocks">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:pink_luminax_block">ピンクのルミナックスブロック ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#dyes/pink (#c:dyes/pink)"><span class="slot-label">#dyes/pink</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ピンクのルミナックスブロック ×8 (luminax:pink_luminax_block)">
+            <img class="mc-icon" src="../assets/icons/luminax/pink_luminax_block.png" alt="" loading="lazy"><span class="slot-label">ピンクのルミナックスブロック ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="黒のルミナックスブロック luminax:black_luminax_block 作業台（定形） 石 グロウストーンダスト 石 グロウストーンダスト #dyes/black グロウストーンダスト 石 グロウストーンダスト 石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:black_luminax_block">黒のルミナックスブロック ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="#dyes/black (#c:dyes/black)"><span class="slot-label">#dyes/black</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="黒のルミナックスブロック ×4 (luminax:black_luminax_block)">
+            <img class="mc-icon" src="../assets/icons/luminax/black_luminax_block.png" alt="" loading="lazy"><span class="slot-label">黒のルミナックスブロック ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="黒のルミナックスブロック luminax:black_luminax_block 作業台（定形） #blocks #blocks #blocks #blocks #dyes/black #blocks #blocks #blocks #blocks">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:black_luminax_block">黒のルミナックスブロック ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#dyes/black (#c:dyes/black)"><span class="slot-label">#dyes/black</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="黒のルミナックスブロック ×8 (luminax:black_luminax_block)">
+            <img class="mc-icon" src="../assets/icons/luminax/black_luminax_block.png" alt="" loading="lazy"><span class="slot-label">黒のルミナックスブロック ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="茶色のルミナックスブロック luminax:brown_luminax_block 作業台（定形） 石 グロウストーンダスト 石 グロウストーンダスト #dyes/brown グロウストーンダスト 石 グロウストーンダスト 石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:brown_luminax_block">茶色のルミナックスブロック ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="#dyes/brown (#c:dyes/brown)"><span class="slot-label">#dyes/brown</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="茶色のルミナックスブロック ×4 (luminax:brown_luminax_block)">
+            <img class="mc-icon" src="../assets/icons/luminax/brown_luminax_block.png" alt="" loading="lazy"><span class="slot-label">茶色のルミナックスブロック ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="茶色のルミナックスブロック luminax:brown_luminax_block 作業台（定形） #blocks #blocks #blocks #blocks #dyes/brown #blocks #blocks #blocks #blocks">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:brown_luminax_block">茶色のルミナックスブロック ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#dyes/brown (#c:dyes/brown)"><span class="slot-label">#dyes/brown</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="茶色のルミナックスブロック ×8 (luminax:brown_luminax_block)">
+            <img class="mc-icon" src="../assets/icons/luminax/brown_luminax_block.png" alt="" loading="lazy"><span class="slot-label">茶色のルミナックスブロック ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="緑色のルミナックスブロック luminax:green_luminax_block 作業台（定形） 石 グロウストーンダスト 石 グロウストーンダスト #dyes/green グロウストーンダスト 石 グロウストーンダスト 石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:green_luminax_block">緑色のルミナックスブロック ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="#dyes/green (#c:dyes/green)"><span class="slot-label">#dyes/green</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="緑色のルミナックスブロック ×4 (luminax:green_luminax_block)">
+            <img class="mc-icon" src="../assets/icons/luminax/green_luminax_block.png" alt="" loading="lazy"><span class="slot-label">緑色のルミナックスブロック ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="緑色のルミナックスブロック luminax:green_luminax_block 作業台（定形） #blocks #blocks #blocks #blocks #dyes/green #blocks #blocks #blocks #blocks">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:green_luminax_block">緑色のルミナックスブロック ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#dyes/green (#c:dyes/green)"><span class="slot-label">#dyes/green</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="緑色のルミナックスブロック ×8 (luminax:green_luminax_block)">
+            <img class="mc-icon" src="../assets/icons/luminax/green_luminax_block.png" alt="" loading="lazy"><span class="slot-label">緑色のルミナックスブロック ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="白いルミナックスブロック luminax:white_luminax_block 作業台（定形） 石 グロウストーンダスト 石 グロウストーンダスト #dyes/white グロウストーンダスト 石 グロウストーンダスト 石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:white_luminax_block">白いルミナックスブロック ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="#dyes/white (#c:dyes/white)"><span class="slot-label">#dyes/white</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="グロウストーンダスト (#c:dusts/glowstone)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="白いルミナックスブロック ×4 (luminax:white_luminax_block)">
+            <img class="mc-icon" src="../assets/icons/luminax/white_luminax_block.png" alt="" loading="lazy"><span class="slot-label">白いルミナックスブロック ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="白いルミナックスブロック luminax:white_luminax_block 作業台（定形） #blocks #blocks #blocks #blocks #dyes/white #blocks #blocks #blocks #blocks">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:white_luminax_block">白いルミナックスブロック ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#dyes/white (#c:dyes/white)"><span class="slot-label">#dyes/white</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div><div class="slot" title="#blocks (#luminax:blocks)"><span class="slot-label">#blocks</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="白いルミナックスブロック ×8 (luminax:white_luminax_block)">
+            <img class="mc-icon" src="../assets/icons/luminax/white_luminax_block.png" alt="" loading="lazy"><span class="slot-label">白いルミナックスブロック ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="赤いルミナックスボタン luminax:red_luminax_button 作業台（不定形） レッドルミナックスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:red_luminax_button">赤いルミナックスボタン</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="luminax:red_luminax_block"><img class="mc-icon-sm" src="../assets/icons/luminax/red_luminax_block.png" alt="" loading="lazy"><span>レッドルミナックスブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="luminax:red_luminax_button"><img class="mc-icon-sm" src="../assets/icons/luminax/red_luminax_button.png" alt="" loading="lazy"><span>赤いルミナックスボタン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="青いルミナックスボタン luminax:blue_luminax_button 作業台（不定形） ブルールミナックスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:blue_luminax_button">青いルミナックスボタン</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="luminax:blue_luminax_block"><img class="mc-icon-sm" src="../assets/icons/luminax/blue_luminax_block.png" alt="" loading="lazy"><span>ブルールミナックスブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="luminax:blue_luminax_button"><img class="mc-icon-sm" src="../assets/icons/luminax/blue_luminax_button.png" alt="" loading="lazy"><span>青いルミナックスボタン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="シアン・ルミナックスボタン luminax:cyan_luminax_button 作業台（不定形） シアン・ルミナックスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:cyan_luminax_button">シアン・ルミナックスボタン</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="luminax:cyan_luminax_block"><img class="mc-icon-sm" src="../assets/icons/luminax/cyan_luminax_block.png" alt="" loading="lazy"><span>シアン・ルミナックスブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="luminax:cyan_luminax_button"><img class="mc-icon-sm" src="../assets/icons/luminax/cyan_luminax_button.png" alt="" loading="lazy"><span>シアン・ルミナックスボタン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="グレーのルミナックスボタン luminax:gray_luminax_button 作業台（不定形） グレーのルミナックスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:gray_luminax_button">グレーのルミナックスボタン</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="luminax:gray_luminax_block"><img class="mc-icon-sm" src="../assets/icons/luminax/gray_luminax_block.png" alt="" loading="lazy"><span>グレーのルミナックスブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="luminax:gray_luminax_button"><img class="mc-icon-sm" src="../assets/icons/luminax/gray_luminax_button.png" alt="" loading="lazy"><span>グレーのルミナックスボタン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ライム・ルミナックスボタン luminax:lime_luminax_button 作業台（不定形） ライム・ルミナックスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:lime_luminax_button">ライム・ルミナックスボタン</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="luminax:lime_luminax_block"><img class="mc-icon-sm" src="../assets/icons/luminax/lime_luminax_block.png" alt="" loading="lazy"><span>ライム・ルミナックスブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="luminax:lime_luminax_button"><img class="mc-icon-sm" src="../assets/icons/luminax/lime_luminax_button.png" alt="" loading="lazy"><span>ライム・ルミナックスボタン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ピンクのルミナックスボタン luminax:pink_luminax_button 作業台（不定形） ピンクのルミナックスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:pink_luminax_button">ピンクのルミナックスボタン</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="luminax:pink_luminax_block"><img class="mc-icon-sm" src="../assets/icons/luminax/pink_luminax_block.png" alt="" loading="lazy"><span>ピンクのルミナックスブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="luminax:pink_luminax_button"><img class="mc-icon-sm" src="../assets/icons/luminax/pink_luminax_button.png" alt="" loading="lazy"><span>ピンクのルミナックスボタン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="黒のルミナックスボタン luminax:black_luminax_button 作業台（不定形） 黒のルミナックスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:black_luminax_button">黒のルミナックスボタン</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="luminax:black_luminax_block"><img class="mc-icon-sm" src="../assets/icons/luminax/black_luminax_block.png" alt="" loading="lazy"><span>黒のルミナックスブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="luminax:black_luminax_button"><img class="mc-icon-sm" src="../assets/icons/luminax/black_luminax_button.png" alt="" loading="lazy"><span>黒のルミナックスボタン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="茶色のルミナックスボタン luminax:brown_luminax_button 作業台（不定形） 茶色のルミナックスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:brown_luminax_button">茶色のルミナックスボタン</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="luminax:brown_luminax_block"><img class="mc-icon-sm" src="../assets/icons/luminax/brown_luminax_block.png" alt="" loading="lazy"><span>茶色のルミナックスブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="luminax:brown_luminax_button"><img class="mc-icon-sm" src="../assets/icons/luminax/brown_luminax_button.png" alt="" loading="lazy"><span>茶色のルミナックスボタン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="緑色のルミナックスボタン luminax:green_luminax_button 作業台（不定形） 緑色のルミナックスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:green_luminax_button">緑色のルミナックスボタン</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="luminax:green_luminax_block"><img class="mc-icon-sm" src="../assets/icons/luminax/green_luminax_block.png" alt="" loading="lazy"><span>緑色のルミナックスブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="luminax:green_luminax_button"><img class="mc-icon-sm" src="../assets/icons/luminax/green_luminax_button.png" alt="" loading="lazy"><span>緑色のルミナックスボタン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="白いルミナックスボタン luminax:white_luminax_button 作業台（不定形） 白いルミナックスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:white_luminax_button">白いルミナックスボタン</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="luminax:white_luminax_block"><img class="mc-icon-sm" src="../assets/icons/luminax/white_luminax_block.png" alt="" loading="lazy"><span>白いルミナックスブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="luminax:white_luminax_button"><img class="mc-icon-sm" src="../assets/icons/luminax/white_luminax_button.png" alt="" loading="lazy"><span>白いルミナックスボタン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="オレンジ色のルミナックスボタン luminax:orange_luminax_button 作業台（不定形） オレンジ色のルミナックスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:orange_luminax_button">オレンジ色のルミナックスボタン</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="luminax:orange_luminax_block"><img class="mc-icon-sm" src="../assets/icons/luminax/orange_luminax_block.png" alt="" loading="lazy"><span>オレンジ色のルミナックスブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="luminax:orange_luminax_button"><img class="mc-icon-sm" src="../assets/icons/luminax/orange_luminax_button.png" alt="" loading="lazy"><span>オレンジ色のルミナックスボタン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="紫色のルミナックスボタン luminax:purple_luminax_button 作業台（不定形） 紫色のルミナックスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:purple_luminax_button">紫色のルミナックスボタン</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="luminax:purple_luminax_block"><img class="mc-icon-sm" src="../assets/icons/luminax/purple_luminax_block.png" alt="" loading="lazy"><span>紫色のルミナックスブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="luminax:purple_luminax_button"><img class="mc-icon-sm" src="../assets/icons/luminax/purple_luminax_button.png" alt="" loading="lazy"><span>紫色のルミナックスボタン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="黄色のルミナックスボタン luminax:yellow_luminax_button 作業台（不定形） 黄色のルミナックスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:yellow_luminax_button">黄色のルミナックスボタン</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="luminax:yellow_luminax_block"><img class="mc-icon-sm" src="../assets/icons/luminax/yellow_luminax_block.png" alt="" loading="lazy"><span>黄色のルミナックスブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="luminax:yellow_luminax_button"><img class="mc-icon-sm" src="../assets/icons/luminax/yellow_luminax_button.png" alt="" loading="lazy"><span>黄色のルミナックスボタン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="薄赤色ルミナックスボタン luminax:dim_red_luminax_button 作業台（不定形） 薄赤色のルミナックスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:dim_red_luminax_button">薄赤色ルミナックスボタン</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="luminax:dim_red_luminax_block"><img class="mc-icon-sm" src="../assets/icons/luminax/dim_red_luminax_block.png" alt="" loading="lazy"><span>薄赤色のルミナックスブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="luminax:dim_red_luminax_button"><img class="mc-icon-sm" src="../assets/icons/luminax/dim_red_luminax_button.png" alt="" loading="lazy"><span>薄赤色ルミナックスボタン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="マゼンタ・ルミナックスボタン luminax:magenta_luminax_button 作業台（不定形） マゼンタ・ルミナックスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:magenta_luminax_button">マゼンタ・ルミナックスボタン</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="luminax:magenta_luminax_block"><img class="mc-icon-sm" src="../assets/icons/luminax/magenta_luminax_block.png" alt="" loading="lazy"><span>マゼンタ・ルミナックスブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="luminax:magenta_luminax_button"><img class="mc-icon-sm" src="../assets/icons/luminax/magenta_luminax_button.png" alt="" loading="lazy"><span>マゼンタ・ルミナックスボタン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="薄青色のルミナックスボタン luminax:dim_blue_luminax_button 作業台（不定形） 薄青色のルミナックスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:dim_blue_luminax_button">薄青色のルミナックスボタン</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="luminax:dim_blue_luminax_block"><img class="mc-icon-sm" src="../assets/icons/luminax/dim_blue_luminax_block.png" alt="" loading="lazy"><span>薄青色のルミナックスブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="luminax:dim_blue_luminax_button"><img class="mc-icon-sm" src="../assets/icons/luminax/dim_blue_luminax_button.png" alt="" loading="lazy"><span>薄青色のルミナックスボタン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="薄シアンのルミナックスボタン luminax:dim_cyan_luminax_button 作業台（不定形） 薄シアンのルミナックスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:dim_cyan_luminax_button">薄シアンのルミナックスボタン</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="luminax:dim_cyan_luminax_block"><img class="mc-icon-sm" src="../assets/icons/luminax/dim_cyan_luminax_block.png" alt="" loading="lazy"><span>薄シアンのルミナックスブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="luminax:dim_cyan_luminax_button"><img class="mc-icon-sm" src="../assets/icons/luminax/dim_cyan_luminax_button.png" alt="" loading="lazy"><span>薄シアンのルミナックスボタン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="薄灰色のルミナックスボタン luminax:dim_gray_luminax_button 作業台（不定形） 薄灰色のルミナックスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:dim_gray_luminax_button">薄灰色のルミナックスボタン</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="luminax:dim_gray_luminax_block"><img class="mc-icon-sm" src="../assets/icons/luminax/dim_gray_luminax_block.png" alt="" loading="lazy"><span>薄灰色のルミナックスブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="luminax:dim_gray_luminax_button"><img class="mc-icon-sm" src="../assets/icons/luminax/dim_gray_luminax_button.png" alt="" loading="lazy"><span>薄灰色のルミナックスボタン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ディムライム・ルミナックスボタン luminax:dim_lime_luminax_button 作業台（不定形） ディムライム・ルミナックスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:dim_lime_luminax_button">ディムライム・ルミナックスボタン</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="luminax:dim_lime_luminax_block"><img class="mc-icon-sm" src="../assets/icons/luminax/dim_lime_luminax_block.png" alt="" loading="lazy"><span>ディムライム・ルミナックスブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="luminax:dim_lime_luminax_button"><img class="mc-icon-sm" src="../assets/icons/luminax/dim_lime_luminax_button.png" alt="" loading="lazy"><span>ディムライム・ルミナックスボタン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="薄ピンクのルミナックスボタン luminax:dim_pink_luminax_button 作業台（不定形） 薄ピンクのルミナックスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminax:dim_pink_luminax_button">薄ピンクのルミナックスボタン</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="luminax:dim_pink_luminax_block"><img class="mc-icon-sm" src="../assets/icons/luminax/dim_pink_luminax_block.png" alt="" loading="lazy"><span>薄ピンクのルミナックスブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="luminax:dim_pink_luminax_button"><img class="mc-icon-sm" src="../assets/icons/luminax/dim_pink_luminax_button.png" alt="" loading="lazy"><span>薄ピンクのルミナックスボタン</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="arts_and_crafts.html">Arts &amp; Crafts</a><a class="chip" href="aurelj_paintings.html">Aurelj&#x27;s Paintings</a><a class="chip" href="blahaj.html">Blåhaj</a><a class="chip" href="buildinggadgets2.html">Building Gadgets 2</a><a class="chip" href="chipped.html">Chipped</a><a class="chip" href="chisel.html">Chisel Reborn</a><a class="chip" href="comforts.html">Comforts</a><a class="chip" href="constructionstick.html">Construction Sticks</a><a class="chip" href="crystalix.html">Crystalix</a><a class="chip" href="exposure.html">Exposure</a><a class="chip" href="exposure_polaroid.html">Exposure Polaroid</a><a class="chip" href="factory_blocks.html">Factory Blocks</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

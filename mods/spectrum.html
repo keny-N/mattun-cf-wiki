@@ -1,0 +1,1073 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spectrum | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 魔法 / <strong>Spectrum</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">魔法</span>
+      <h1>Spectrum</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">世界の色彩（トパーズ・アメジスト・シトリン等）を発見しながら未知のレシピと魔法を解き明かす探索型MOD</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>spectrum</code></div>
+        <div class="meta-item"><span>バージョン</span><code>1.12.7-1.21.1-neo</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>2803 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>revelationary, modonomicon, curios, malum, pastel</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>spectrum-1.12.7-1.21.1-neo.jar</code></div>
+      </div>
+    </section>
+
+    
+        <h2 class="section-title">システム構成・進行フロー図</h2>
+        <div class="diagram-box">
+          <div class="mermaid">
+flowchart LR
+    Geode["1. ジオードで3色のジェムを発見 → 進捗解放"] --> Pedestal["2. 色素台座 (Pigment Pedestal) でクラフト"]
+    Pedestal --> Adv["3. 進捗達成で隠されたブロック・レシピが次々開示"]
+          </div>
+        </div>
+    
+        <h2 class="section-title">段階別の進め方ガイド</h2>
+        <div class="steps-grid">
+            <div class="step-card">
+              <span class="step-num">STAGE 1</span>
+              <h3>STEP 1：3色の結晶ジオードを探す</h3>
+              <ul><li>地下や高所でトパーズ・アメジスト・シトリンのジオードを見つけ、ガイドブックを開放する。</li></ul>
+            </div>
+            <div class="step-card">
+              <span class="step-num">STAGE 2</span>
+              <h3>STEP 2：色素台座とマルチブロック構造</h3>
+              <ul><li>ガイドブックの進捗に沿って色素台座と祭壇構造を組み、新しい色彩魔法と建築ブロックを解放していく。</li></ul>
+            </div></div>
+        <div class="notice-banner"><strong>Craftoriaでの攻略ヒント：</strong><ul><li>Spectrumは進捗（Advancement）を達成するまで一部ブロックやレシピが隠される（Revelationary）仕組みです。迷ったらガイドブックと進捗画面を確認してください。</li></ul></div>
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 80 / 2803 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 2803 件のうち、代表的な 80 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">80</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (13)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (13)</button><button class="chip type-chip" data-type="Create: 粉砕ホイール">Create: 粉砕ホイール (13)</button><button class="chip type-chip" data-type="溶鉱炉">溶鉱炉 (13)</button><button class="chip type-chip" data-type="かまど精錬">かまど精錬 (13)</button><button class="chip type-chip" data-type="Create: 石臼">Create: 石臼 (9)</button><button class="chip type-chip" data-type="石切台">石切台 (4)</button><button class="chip type-chip" data-type="焚き火調理">焚き火調理 (1)</button><button class="chip type-chip" data-type="燻製器">燻製器 (1)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="灰 spectrum:ash 作業台（定形） 灰の破片 灰の破片 灰の破片 灰の破片">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:ash">灰</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="灰の破片 (spectrum:ash_flakes)"><img class="mc-icon" src="../assets/icons/spectrum/ash_flakes.png" alt="" loading="lazy"><span class="slot-label">灰の破片</span></div><div class="slot" title="灰の破片 (spectrum:ash_flakes)"><img class="mc-icon" src="../assets/icons/spectrum/ash_flakes.png" alt="" loading="lazy"><span class="slot-label">灰の破片</span></div><div class="slot empty"></div><div class="slot" title="灰の破片 (spectrum:ash_flakes)"><img class="mc-icon" src="../assets/icons/spectrum/ash_flakes.png" alt="" loading="lazy"><span class="slot-label">灰の破片</span></div><div class="slot" title="灰の破片 (spectrum:ash_flakes)"><img class="mc-icon" src="../assets/icons/spectrum/ash_flakes.png" alt="" loading="lazy"><span class="slot-label">灰の破片</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="灰 (spectrum:ash)">
+            <img class="mc-icon" src="../assets/icons/spectrum/ash.png" alt="" loading="lazy"><span class="slot-label">灰</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="黄鉄鉱 spectrum:pyrite 作業台（定形） 黄鉄鉱チャンク 黄鉄鉱チャンク 黄鉄鉱チャンク 黄鉄鉱チャンク">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:pyrite">黄鉄鉱</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="黄鉄鉱チャンク (spectrum:pyrite_chunk)"><img class="mc-icon" src="../assets/icons/spectrum/pyrite_chunk.png" alt="" loading="lazy"><span class="slot-label">黄鉄鉱チャンク</span></div><div class="slot" title="黄鉄鉱チャンク (spectrum:pyrite_chunk)"><img class="mc-icon" src="../assets/icons/spectrum/pyrite_chunk.png" alt="" loading="lazy"><span class="slot-label">黄鉄鉱チャンク</span></div><div class="slot empty"></div><div class="slot" title="黄鉄鉱チャンク (spectrum:pyrite_chunk)"><img class="mc-icon" src="../assets/icons/spectrum/pyrite_chunk.png" alt="" loading="lazy"><span class="slot-label">黄鉄鉱チャンク</span></div><div class="slot" title="黄鉄鉱チャンク (spectrum:pyrite_chunk)"><img class="mc-icon" src="../assets/icons/spectrum/pyrite_chunk.png" alt="" loading="lazy"><span class="slot-label">黄鉄鉱チャンク</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="黄鉄鉱 (spectrum:pyrite)">
+            <img class="mc-icon" src="../assets/icons/spectrum/pyrite.png" alt="" loading="lazy"><span class="slot-label">黄鉄鉱</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="灰の山 spectrum:ash_pile 作業台（定形） 灰 灰 灰">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:ash_pile">灰の山 ×6</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="灰 (spectrum:ash)"><img class="mc-icon" src="../assets/icons/spectrum/ash.png" alt="" loading="lazy"><span class="slot-label">灰</span></div><div class="slot" title="灰 (spectrum:ash)"><img class="mc-icon" src="../assets/icons/spectrum/ash.png" alt="" loading="lazy"><span class="slot-label">灰</span></div><div class="slot" title="灰 (spectrum:ash)"><img class="mc-icon" src="../assets/icons/spectrum/ash.png" alt="" loading="lazy"><span class="slot-label">灰</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="灰の山 ×6 (spectrum:ash_pile)">
+            <img class="mc-icon" src="../assets/icons/spectrum/ash_pile.png" alt="" loading="lazy"><span class="slot-label">灰の山 ×6</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="レッドウッド spectrum:red_wood 作業台（定形） レッドログ レッドログ レッドログ レッドログ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:red_wood">レッドウッド ×3</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッドログ (spectrum:red_log)"><img class="mc-icon" src="../assets/icons/spectrum/red_log.png" alt="" loading="lazy"><span class="slot-label">レッドログ</span></div><div class="slot" title="レッドログ (spectrum:red_log)"><img class="mc-icon" src="../assets/icons/spectrum/red_log.png" alt="" loading="lazy"><span class="slot-label">レッドログ</span></div><div class="slot empty"></div><div class="slot" title="レッドログ (spectrum:red_log)"><img class="mc-icon" src="../assets/icons/spectrum/red_log.png" alt="" loading="lazy"><span class="slot-label">レッドログ</span></div><div class="slot" title="レッドログ (spectrum:red_log)"><img class="mc-icon" src="../assets/icons/spectrum/red_log.png" alt="" loading="lazy"><span class="slot-label">レッドログ</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="レッドウッド ×3 (spectrum:red_wood)">
+            <img class="mc-icon" src="../assets/icons/spectrum/red_wood.png" alt="" loading="lazy"><span class="slot-label">レッドウッド ×3</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="青い木材 spectrum:blue_wood 作業台（定形） ブルーログ ブルーログ ブルーログ ブルーログ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:blue_wood">青い木材 ×3</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ブルーログ (spectrum:blue_log)"><img class="mc-icon" src="../assets/icons/spectrum/blue_log.png" alt="" loading="lazy"><span class="slot-label">ブルーログ</span></div><div class="slot" title="ブルーログ (spectrum:blue_log)"><img class="mc-icon" src="../assets/icons/spectrum/blue_log.png" alt="" loading="lazy"><span class="slot-label">ブルーログ</span></div><div class="slot empty"></div><div class="slot" title="ブルーログ (spectrum:blue_log)"><img class="mc-icon" src="../assets/icons/spectrum/blue_log.png" alt="" loading="lazy"><span class="slot-label">ブルーログ</span></div><div class="slot" title="ブルーログ (spectrum:blue_log)"><img class="mc-icon" src="../assets/icons/spectrum/blue_log.png" alt="" loading="lazy"><span class="slot-label">ブルーログ</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="青い木材 ×3 (spectrum:blue_wood)">
+            <img class="mc-icon" src="../assets/icons/spectrum/blue_wood.png" alt="" loading="lazy"><span class="slot-label">青い木材 ×3</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="シアンウッド spectrum:cyan_wood 作業台（定形） シアンログ シアンログ シアンログ シアンログ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:cyan_wood">シアンウッド ×3</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="シアンログ (spectrum:cyan_log)"><img class="mc-icon" src="../assets/icons/spectrum/cyan_log.png" alt="" loading="lazy"><span class="slot-label">シアンログ</span></div><div class="slot" title="シアンログ (spectrum:cyan_log)"><img class="mc-icon" src="../assets/icons/spectrum/cyan_log.png" alt="" loading="lazy"><span class="slot-label">シアンログ</span></div><div class="slot empty"></div><div class="slot" title="シアンログ (spectrum:cyan_log)"><img class="mc-icon" src="../assets/icons/spectrum/cyan_log.png" alt="" loading="lazy"><span class="slot-label">シアンログ</span></div><div class="slot" title="シアンログ (spectrum:cyan_log)"><img class="mc-icon" src="../assets/icons/spectrum/cyan_log.png" alt="" loading="lazy"><span class="slot-label">シアンログ</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="シアンウッド ×3 (spectrum:cyan_wood)">
+            <img class="mc-icon" src="../assets/icons/spectrum/cyan_wood.png" alt="" loading="lazy"><span class="slot-label">シアンウッド ×3</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="グレーの木材 spectrum:gray_wood 作業台（定形） グレーログ グレーログ グレーログ グレーログ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:gray_wood">グレーの木材 ×3</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="グレーログ (spectrum:gray_log)"><img class="mc-icon" src="../assets/icons/spectrum/gray_log.png" alt="" loading="lazy"><span class="slot-label">グレーログ</span></div><div class="slot" title="グレーログ (spectrum:gray_log)"><img class="mc-icon" src="../assets/icons/spectrum/gray_log.png" alt="" loading="lazy"><span class="slot-label">グレーログ</span></div><div class="slot empty"></div><div class="slot" title="グレーログ (spectrum:gray_log)"><img class="mc-icon" src="../assets/icons/spectrum/gray_log.png" alt="" loading="lazy"><span class="slot-label">グレーログ</span></div><div class="slot" title="グレーログ (spectrum:gray_log)"><img class="mc-icon" src="../assets/icons/spectrum/gray_log.png" alt="" loading="lazy"><span class="slot-label">グレーログ</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="グレーの木材 ×3 (spectrum:gray_wood)">
+            <img class="mc-icon" src="../assets/icons/spectrum/gray_wood.png" alt="" loading="lazy"><span class="slot-label">グレーの木材 ×3</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ライムウッド spectrum:lime_wood 作業台（定形） ライムログ ライムログ ライムログ ライムログ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:lime_wood">ライムウッド ×3</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ライムログ (spectrum:lime_log)"><img class="mc-icon" src="../assets/icons/spectrum/lime_log.png" alt="" loading="lazy"><span class="slot-label">ライムログ</span></div><div class="slot" title="ライムログ (spectrum:lime_log)"><img class="mc-icon" src="../assets/icons/spectrum/lime_log.png" alt="" loading="lazy"><span class="slot-label">ライムログ</span></div><div class="slot empty"></div><div class="slot" title="ライムログ (spectrum:lime_log)"><img class="mc-icon" src="../assets/icons/spectrum/lime_log.png" alt="" loading="lazy"><span class="slot-label">ライムログ</span></div><div class="slot" title="ライムログ (spectrum:lime_log)"><img class="mc-icon" src="../assets/icons/spectrum/lime_log.png" alt="" loading="lazy"><span class="slot-label">ライムログ</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ライムウッド ×3 (spectrum:lime_wood)">
+            <img class="mc-icon" src="../assets/icons/spectrum/lime_wood.png" alt="" loading="lazy"><span class="slot-label">ライムウッド ×3</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ピンクの木材 spectrum:pink_wood 作業台（定形） ピンクの丸太 ピンクの丸太 ピンクの丸太 ピンクの丸太">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:pink_wood">ピンクの木材 ×3</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ピンクの丸太 (spectrum:pink_log)"><img class="mc-icon" src="../assets/icons/spectrum/pink_log.png" alt="" loading="lazy"><span class="slot-label">ピンクの丸太</span></div><div class="slot" title="ピンクの丸太 (spectrum:pink_log)"><img class="mc-icon" src="../assets/icons/spectrum/pink_log.png" alt="" loading="lazy"><span class="slot-label">ピンクの丸太</span></div><div class="slot empty"></div><div class="slot" title="ピンクの丸太 (spectrum:pink_log)"><img class="mc-icon" src="../assets/icons/spectrum/pink_log.png" alt="" loading="lazy"><span class="slot-label">ピンクの丸太</span></div><div class="slot" title="ピンクの丸太 (spectrum:pink_log)"><img class="mc-icon" src="../assets/icons/spectrum/pink_log.png" alt="" loading="lazy"><span class="slot-label">ピンクの丸太</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ピンクの木材 ×3 (spectrum:pink_wood)">
+            <img class="mc-icon" src="../assets/icons/spectrum/pink_wood.png" alt="" loading="lazy"><span class="slot-label">ピンクの木材 ×3</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="黒い木材 spectrum:black_wood 作業台（定形） ブラックログ ブラックログ ブラックログ ブラックログ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:black_wood">黒い木材 ×3</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ブラックログ (spectrum:black_log)"><img class="mc-icon" src="../assets/icons/spectrum/black_log.png" alt="" loading="lazy"><span class="slot-label">ブラックログ</span></div><div class="slot" title="ブラックログ (spectrum:black_log)"><img class="mc-icon" src="../assets/icons/spectrum/black_log.png" alt="" loading="lazy"><span class="slot-label">ブラックログ</span></div><div class="slot empty"></div><div class="slot" title="ブラックログ (spectrum:black_log)"><img class="mc-icon" src="../assets/icons/spectrum/black_log.png" alt="" loading="lazy"><span class="slot-label">ブラックログ</span></div><div class="slot" title="ブラックログ (spectrum:black_log)"><img class="mc-icon" src="../assets/icons/spectrum/black_log.png" alt="" loading="lazy"><span class="slot-label">ブラックログ</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="黒い木材 ×3 (spectrum:black_wood)">
+            <img class="mc-icon" src="../assets/icons/spectrum/black_wood.png" alt="" loading="lazy"><span class="slot-label">黒い木材 ×3</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="茶色の木材 spectrum:brown_wood 作業台（定形） 茶色の丸太 茶色の丸太 茶色の丸太 茶色の丸太">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:brown_wood">茶色の木材 ×3</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="茶色の丸太 (spectrum:brown_log)"><img class="mc-icon" src="../assets/icons/spectrum/brown_log.png" alt="" loading="lazy"><span class="slot-label">茶色の丸太</span></div><div class="slot" title="茶色の丸太 (spectrum:brown_log)"><img class="mc-icon" src="../assets/icons/spectrum/brown_log.png" alt="" loading="lazy"><span class="slot-label">茶色の丸太</span></div><div class="slot empty"></div><div class="slot" title="茶色の丸太 (spectrum:brown_log)"><img class="mc-icon" src="../assets/icons/spectrum/brown_log.png" alt="" loading="lazy"><span class="slot-label">茶色の丸太</span></div><div class="slot" title="茶色の丸太 (spectrum:brown_log)"><img class="mc-icon" src="../assets/icons/spectrum/brown_log.png" alt="" loading="lazy"><span class="slot-label">茶色の丸太</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="茶色の木材 ×3 (spectrum:brown_wood)">
+            <img class="mc-icon" src="../assets/icons/spectrum/brown_wood.png" alt="" loading="lazy"><span class="slot-label">茶色の木材 ×3</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="緑の木材 spectrum:green_wood 作業台（定形） グリーンログ グリーンログ グリーンログ グリーンログ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:green_wood">緑の木材 ×3</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="グリーンログ (spectrum:green_log)"><img class="mc-icon" src="../assets/icons/spectrum/green_log.png" alt="" loading="lazy"><span class="slot-label">グリーンログ</span></div><div class="slot" title="グリーンログ (spectrum:green_log)"><img class="mc-icon" src="../assets/icons/spectrum/green_log.png" alt="" loading="lazy"><span class="slot-label">グリーンログ</span></div><div class="slot empty"></div><div class="slot" title="グリーンログ (spectrum:green_log)"><img class="mc-icon" src="../assets/icons/spectrum/green_log.png" alt="" loading="lazy"><span class="slot-label">グリーンログ</span></div><div class="slot" title="グリーンログ (spectrum:green_log)"><img class="mc-icon" src="../assets/icons/spectrum/green_log.png" alt="" loading="lazy"><span class="slot-label">グリーンログ</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="緑の木材 ×3 (spectrum:green_wood)">
+            <img class="mc-icon" src="../assets/icons/spectrum/green_wood.png" alt="" loading="lazy"><span class="slot-label">緑の木材 ×3</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="白い木材 spectrum:white_wood 作業台（定形） ホワイトログ ホワイトログ ホワイトログ ホワイトログ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:white_wood">白い木材 ×3</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ホワイトログ (spectrum:white_log)"><img class="mc-icon" src="../assets/icons/spectrum/white_log.png" alt="" loading="lazy"><span class="slot-label">ホワイトログ</span></div><div class="slot" title="ホワイトログ (spectrum:white_log)"><img class="mc-icon" src="../assets/icons/spectrum/white_log.png" alt="" loading="lazy"><span class="slot-label">ホワイトログ</span></div><div class="slot empty"></div><div class="slot" title="ホワイトログ (spectrum:white_log)"><img class="mc-icon" src="../assets/icons/spectrum/white_log.png" alt="" loading="lazy"><span class="slot-label">ホワイトログ</span></div><div class="slot" title="ホワイトログ (spectrum:white_log)"><img class="mc-icon" src="../assets/icons/spectrum/white_log.png" alt="" loading="lazy"><span class="slot-label">ホワイトログ</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="白い木材 ×3 (spectrum:white_wood)">
+            <img class="mc-icon" src="../assets/icons/spectrum/white_wood.png" alt="" loading="lazy"><span class="slot-label">白い木材 ×3</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="pink dye minecraft:pink_dye 作業台（不定形） スイートピー">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:pink_dye">Pink Dye ×2</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:sweet_pea"><img class="mc-icon-sm" src="../assets/icons/spectrum/sweet_pea.png" alt="" loading="lazy"><span>スイートピー</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:pink_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/pink_dye.png" alt="" loading="lazy"><span>Pink Dye ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="灰の破片 spectrum:ash_flakes 作業台（不定形） 灰">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:ash_flakes">灰の破片 ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:ash"><img class="mc-icon-sm" src="../assets/icons/spectrum/ash.png" alt="" loading="lazy"><span>灰</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:ash_flakes"><img class="mc-icon-sm" src="../assets/icons/spectrum/ash_flakes.png" alt="" loading="lazy"><span>灰の破片 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="赤いボタン spectrum:red_button 作業台（不定形） レッドプランク">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:red_button">赤いボタン</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:red_planks"><img class="mc-icon-sm" src="../assets/icons/spectrum/red_planks.png" alt="" loading="lazy"><span>レッドプランク</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:red_button"><img class="mc-icon-sm" src="../assets/icons/spectrum/red_button.png" alt="" loading="lazy"><span>赤いボタン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="レッドプランク spectrum:red_planks 作業台（不定形） #red logs">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:red_planks">レッドプランク ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#spectrum:red_logs"><span>#red logs</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:red_planks"><img class="mc-icon-sm" src="../assets/icons/spectrum/red_planks.png" alt="" loading="lazy"><span>レッドプランク ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="orange dye minecraft:orange_dye 作業台（不定形） アプリコット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:orange_dye">Orange Dye ×2</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:apricotti"><img class="mc-icon-sm" src="../assets/icons/spectrum/apricotti.png" alt="" loading="lazy"><span>アプリコット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:orange_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/orange_dye.png" alt="" loading="lazy"><span>Orange Dye ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="青いボタン spectrum:blue_button 作業台（不定形） ブループランク">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:blue_button">青いボタン</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:blue_planks"><img class="mc-icon-sm" src="../assets/icons/spectrum/blue_planks.png" alt="" loading="lazy"><span>ブループランク</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:blue_button"><img class="mc-icon-sm" src="../assets/icons/spectrum/blue_button.png" alt="" loading="lazy"><span>青いボタン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ブループランク spectrum:blue_planks 作業台（不定形） #blue logs">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:blue_planks">ブループランク ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#spectrum:blue_logs"><span>#blue logs</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:blue_planks"><img class="mc-icon-sm" src="../assets/icons/spectrum/blue_planks.png" alt="" loading="lazy"><span>ブループランク ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="シアンボタン spectrum:cyan_button 作業台（不定形） シアンの板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:cyan_button">シアンボタン</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:cyan_planks"><img class="mc-icon-sm" src="../assets/icons/spectrum/cyan_planks.png" alt="" loading="lazy"><span>シアンの板材</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:cyan_button"><img class="mc-icon-sm" src="../assets/icons/spectrum/cyan_button.png" alt="" loading="lazy"><span>シアンボタン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="シアンの板材 spectrum:cyan_planks 作業台（不定形） #cyan logs">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:cyan_planks">シアンの板材 ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#spectrum:cyan_logs"><span>#cyan logs</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:cyan_planks"><img class="mc-icon-sm" src="../assets/icons/spectrum/cyan_planks.png" alt="" loading="lazy"><span>シアンの板材 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="グレーのボタン spectrum:gray_button 作業台（不定形） グレーの板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:gray_button">グレーのボタン</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:gray_planks"><img class="mc-icon-sm" src="../assets/icons/spectrum/gray_planks.png" alt="" loading="lazy"><span>グレーの板材</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:gray_button"><img class="mc-icon-sm" src="../assets/icons/spectrum/gray_button.png" alt="" loading="lazy"><span>グレーのボタン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="グレーの板材 spectrum:gray_planks 作業台（不定形） #gray logs">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:gray_planks">グレーの板材 ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#spectrum:gray_logs"><span>#gray logs</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:gray_planks"><img class="mc-icon-sm" src="../assets/icons/spectrum/gray_planks.png" alt="" loading="lazy"><span>グレーの板材 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ライムボタン spectrum:lime_button 作業台（不定形） ライムの板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:lime_button">ライムボタン</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:lime_planks"><img class="mc-icon-sm" src="../assets/icons/spectrum/lime_planks.png" alt="" loading="lazy"><span>ライムの板材</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:lime_button"><img class="mc-icon-sm" src="../assets/icons/spectrum/lime_button.png" alt="" loading="lazy"><span>ライムボタン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ライムの板材 spectrum:lime_planks 作業台（不定形） #lime logs">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:lime_planks">ライムの板材 ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#spectrum:lime_logs"><span>#lime logs</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:lime_planks"><img class="mc-icon-sm" src="../assets/icons/spectrum/lime_planks.png" alt="" loading="lazy"><span>ライムの板材 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 粉砕ホイール" data-search="石炭 minecraft:coal create: 粉砕ホイール ブラックスラグ石炭鉱石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:coal">石炭 ×2</span>
+        <span class="badge">Create: 粉砕ホイール</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:blackslag_coal_ore"><img class="mc-icon-sm" src="../assets/icons/spectrum/blackslag_coal_ore.png" alt="" loading="lazy"><span>ブラックスラグ石炭鉱石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:coal"><img class="mc-icon-sm" src="../assets/icons/minecraft/coal.png" alt="" loading="lazy"><span>石炭 ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 粉砕ホイール" data-search="ダイヤモンド minecraft:diamond create: 粉砕ホイール ブラックスラグダイヤモンド鉱石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:diamond">ダイヤモンド ×2</span>
+        <span class="badge">Create: 粉砕ホイール</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:blackslag_diamond_ore"><img class="mc-icon-sm" src="../assets/icons/spectrum/blackslag_diamond_ore.png" alt="" loading="lazy"><span>ブラックスラグダイヤモンド鉱石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 粉砕ホイール" data-search="エメラルド minecraft:emerald create: 粉砕ホイール ブラックスラグエメラルド鉱石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:emerald">エメラルド ×2</span>
+        <span class="badge">Create: 粉砕ホイール</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:blackslag_emerald_ore"><img class="mc-icon-sm" src="../assets/icons/spectrum/blackslag_emerald_ore.png" alt="" loading="lazy"><span>ブラックスラグエメラルド鉱石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:emerald"><img class="mc-icon-sm" src="../assets/icons/minecraft/emerald.png" alt="" loading="lazy"><span>エメラルド ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 粉砕ホイール" data-search="レッドストーンダスト minecraft:redstone create: 粉砕ホイール ブラックスラッグ・レッドストーン鉱石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:redstone">レッドストーンダスト ×7</span>
+        <span class="badge">Create: 粉砕ホイール</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:blackslag_redstone_ore"><img class="mc-icon-sm" src="../assets/icons/spectrum/blackslag_redstone_ore.png" alt="" loading="lazy"><span>ブラックスラッグ・レッドストーン鉱石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーンダスト ×7</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 粉砕ホイール" data-search="オニキスの欠片 spectrum:onyx_shard create: 粉砕ホイール オニキスのブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:onyx_shard">オニキスの欠片</span>
+        <span class="badge">Create: 粉砕ホイール</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:onyx_block"><img class="mc-icon-sm" src="../assets/icons/spectrum/onyx_block.png" alt="" loading="lazy"><span>オニキスのブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:onyx_shard"><img class="mc-icon-sm" src="../assets/icons/spectrum/onyx_shard.png" alt="" loading="lazy"><span>オニキスの欠片</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 粉砕ホイール" data-search="オニキスの欠片 spectrum:onyx_shard create: 粉砕ホイール ブラックスラグ・オニキス鉱石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:onyx_shard">オニキスの欠片 ×4</span>
+        <span class="badge">Create: 粉砕ホイール</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:blackslag_onyx_ore"><img class="mc-icon-sm" src="../assets/icons/spectrum/blackslag_onyx_ore.png" alt="" loading="lazy"><span>ブラックスラグ・オニキス鉱石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:onyx_shard"><img class="mc-icon-sm" src="../assets/icons/spectrum/onyx_shard.png" alt="" loading="lazy"><span>オニキスの欠片 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 粉砕ホイール" data-search="オニキスの欠片 spectrum:onyx_shard create: 粉砕ホイール ディープスレート・オニキス鉱石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:onyx_shard">オニキスの欠片 ×4</span>
+        <span class="badge">Create: 粉砕ホイール</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:deepslate_onyx_ore"><img class="mc-icon-sm" src="../assets/icons/spectrum/deepslate_onyx_ore.png" alt="" loading="lazy"><span>ディープスレート・オニキス鉱石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:onyx_shard"><img class="mc-icon-sm" src="../assets/icons/spectrum/onyx_shard.png" alt="" loading="lazy"><span>オニキスの欠片 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 粉砕ホイール" data-search="オニキスの欠片 spectrum:onyx_shard create: 粉砕ホイール オニキス鉱石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:onyx_shard">オニキスの欠片 ×3</span>
+        <span class="badge">Create: 粉砕ホイール</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:onyx_ore"><img class="mc-icon-sm" src="../assets/icons/spectrum/onyx_ore.png" alt="" loading="lazy"><span>オニキス鉱石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:onyx_shard"><img class="mc-icon-sm" src="../assets/icons/spectrum/onyx_shard.png" alt="" loading="lazy"><span>オニキスの欠片 ×3</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 粉砕ホイール" data-search="原石アズライト spectrum:raw_azurite create: 粉砕ホイール アズライト鉱石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:raw_azurite">原石アズライト</span>
+        <span class="badge">Create: 粉砕ホイール</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:azurite_ore"><img class="mc-icon-sm" src="../assets/icons/spectrum/azurite_ore.png" alt="" loading="lazy"><span>アズライト鉱石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:raw_azurite"><img class="mc-icon-sm" src="../assets/icons/spectrum/raw_azurite.png" alt="" loading="lazy"><span>原石アズライト</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 粉砕ホイール" data-search="原石アズライト spectrum:raw_azurite create: 粉砕ホイール ブラックスラグ・アズライト鉱石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:raw_azurite">原石アズライト ×2</span>
+        <span class="badge">Create: 粉砕ホイール</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:blackslag_azurite_ore"><img class="mc-icon-sm" src="../assets/icons/spectrum/blackslag_azurite_ore.png" alt="" loading="lazy"><span>ブラックスラグ・アズライト鉱石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:raw_azurite"><img class="mc-icon-sm" src="../assets/icons/spectrum/raw_azurite.png" alt="" loading="lazy"><span>原石アズライト ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 粉砕ホイール" data-search="原石アズライト spectrum:raw_azurite create: 粉砕ホイール ディープスレートアズライト鉱石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:raw_azurite">原石アズライト ×2</span>
+        <span class="badge">Create: 粉砕ホイール</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:deepslate_azurite_ore"><img class="mc-icon-sm" src="../assets/icons/spectrum/deepslate_azurite_ore.png" alt="" loading="lazy"><span>ディープスレートアズライト鉱石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:raw_azurite"><img class="mc-icon-sm" src="../assets/icons/spectrum/raw_azurite.png" alt="" loading="lazy"><span>原石アズライト ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 粉砕ホイール" data-search="赤色顔料 spectrum:red_pigment create: 粉砕ホイール 赤い葉">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:red_pigment">赤色顔料</span>
+        <span class="badge">Create: 粉砕ホイール</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:red_leaves"><img class="mc-icon-sm" src="../assets/icons/spectrum/red_leaves.png" alt="" loading="lazy"><span>赤い葉</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:red_pigment"><img class="mc-icon-sm" src="../assets/icons/spectrum/red_pigment.png" alt="" loading="lazy"><span>赤色顔料</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 粉砕ホイール" data-search="赤色顔料 spectrum:red_pigment create: 粉砕ホイール #red logs">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:red_pigment">赤色顔料</span>
+        <span class="badge">Create: 粉砕ホイール</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#spectrum:red_logs"><span>#red logs</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:red_pigment"><img class="mc-icon-sm" src="../assets/icons/spectrum/red_pigment.png" alt="" loading="lazy"><span>赤色顔料</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 石臼" data-search="オニキスパウダー spectrum:onyx_powder create: 石臼 オニキスの欠片">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:onyx_powder">オニキスパウダー ×2</span>
+        <span class="badge">Create: 石臼</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:onyx_shard"><img class="mc-icon-sm" src="../assets/icons/spectrum/onyx_shard.png" alt="" loading="lazy"><span>オニキスの欠片</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:onyx_powder"><img class="mc-icon-sm" src="../assets/icons/spectrum/onyx_powder.png" alt="" loading="lazy"><span>オニキスパウダー ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 石臼" data-search="トパーズの粉 spectrum:topaz_powder create: 石臼 トパーズの欠片">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:topaz_powder">トパーズの粉 ×2</span>
+        <span class="badge">Create: 石臼</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:topaz_shard"><img class="mc-icon-sm" src="../assets/icons/spectrum/topaz_shard.png" alt="" loading="lazy"><span>トパーズの欠片</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:topaz_powder"><img class="mc-icon-sm" src="../assets/icons/spectrum/topaz_powder.png" alt="" loading="lazy"><span>トパーズの粉 ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 石臼" data-search="シトリンパウダー spectrum:citrine_powder create: 石臼 シトリンの欠片">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:citrine_powder">シトリンパウダー ×2</span>
+        <span class="badge">Create: 石臼</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:citrine_shard"><img class="mc-icon-sm" src="../assets/icons/spectrum/citrine_shard.png" alt="" loading="lazy"><span>シトリンの欠片</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:citrine_powder"><img class="mc-icon-sm" src="../assets/icons/spectrum/citrine_powder.png" alt="" loading="lazy"><span>シトリンパウダー ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 石臼" data-search="アマランサスの粒 spectrum:amaranth_grains create: 石臼 アマランサスのブッシェル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:amaranth_grains">アマランサスの粒 ×2</span>
+        <span class="badge">Create: 石臼</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:amaranth_bushel"><img class="mc-icon-sm" src="../assets/icons/spectrum/amaranth_bushel.png" alt="" loading="lazy"><span>アマランサスのブッシェル</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:amaranth_grains"><img class="mc-icon-sm" src="../assets/icons/spectrum/amaranth_grains.png" alt="" loading="lazy"><span>アマランサスの粒 ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 石臼" data-search="アメジストの粉 spectrum:amethyst_powder create: 石臼 アメジストの欠片">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:amethyst_powder">アメジストの粉 ×2</span>
+        <span class="badge">Create: 石臼</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:amethyst_shard"><img class="mc-icon-sm" src="../assets/icons/minecraft/amethyst_shard.png" alt="" loading="lazy"><span>アメジストの欠片</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:amethyst_powder"><img class="mc-icon-sm" src="../assets/icons/spectrum/amethyst_powder.png" alt="" loading="lazy"><span>アメジストの粉 ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 石臼" data-search="クイトキシックパウダー spectrum:quitoxic_powder create: 石臼 猛毒の葦">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:quitoxic_powder">クイトキシックパウダー ×2</span>
+        <span class="badge">Create: 石臼</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:quitoxic_reeds"><img class="mc-icon-sm" src="../assets/icons/spectrum/quitoxic_reeds.png" alt="" loading="lazy"><span>猛毒の葦</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:quitoxic_powder"><img class="mc-icon-sm" src="../assets/icons/spectrum/quitoxic_powder.png" alt="" loading="lazy"><span>クイトキシックパウダー ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 石臼" data-search="ムーンストーンパウダー spectrum:moonstone_powder create: 石臼 ムーンストーンの欠片">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:moonstone_powder">ムーンストーンパウダー ×2</span>
+        <span class="badge">Create: 石臼</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:moonstone_shard"><img class="mc-icon-sm" src="../assets/icons/spectrum/moonstone_shard.png" alt="" loading="lazy"><span>ムーンストーンの欠片</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:moonstone_powder"><img class="mc-icon-sm" src="../assets/icons/spectrum/moonstone_powder.png" alt="" loading="lazy"><span>ムーンストーンパウダー ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 石臼" data-search="凍傷のエッセンス spectrum:frostbite_essence create: 石臼 凍傷の結晶">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:frostbite_essence">凍傷のエッセンス ×12</span>
+        <span class="badge">Create: 石臼</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:frostbite_crystal"><img class="mc-icon-sm" src="../assets/icons/spectrum/frostbite_crystal.png" alt="" loading="lazy"><span>凍傷の結晶</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:frostbite_essence"><img class="mc-icon-sm" src="../assets/icons/spectrum/frostbite_essence.png" alt="" loading="lazy"><span>凍傷のエッセンス ×12</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 石臼" data-search="白熱のエッセンス spectrum:incandescent_essence create: 石臼 燃える結晶">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:incandescent_essence">白熱のエッセンス ×12</span>
+        <span class="badge">Create: 石臼</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:blazing_crystal"><img class="mc-icon-sm" src="../assets/icons/spectrum/blazing_crystal.png" alt="" loading="lazy"><span>燃える結晶</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:incandescent_essence"><img class="mc-icon-sm" src="../assets/icons/spectrum/incandescent_essence.png" alt="" loading="lazy"><span>白熱のエッセンス ×12</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="石炭 minecraft:coal 溶鉱炉 ブラックスラグ石炭鉱石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:coal">石炭</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:blackslag_coal_ore"><img class="mc-icon-sm" src="../assets/icons/spectrum/blackslag_coal_ore.png" alt="" loading="lazy"><span>ブラックスラグ石炭鉱石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:coal"><img class="mc-icon-sm" src="../assets/icons/minecraft/coal.png" alt="" loading="lazy"><span>石炭</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="石炭 minecraft:coal 溶鉱炉 純石炭">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:coal">石炭</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:pure_coal"><img class="mc-icon-sm" src="../assets/icons/spectrum/pure_coal.png" alt="" loading="lazy"><span>純石炭</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:coal"><img class="mc-icon-sm" src="../assets/icons/minecraft/coal.png" alt="" loading="lazy"><span>石炭</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="ネザークォーツ minecraft:quartz 溶鉱炉 純水晶">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:quartz">ネザークォーツ</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:pure_quartz"><img class="mc-icon-sm" src="../assets/icons/spectrum/pure_quartz.png" alt="" loading="lazy"><span>純水晶</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:quartz"><img class="mc-icon-sm" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span>ネザークォーツ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="フルーシュの水晶 ae2:fluix_crystal 溶鉱炉 ピュア・フルイックス結晶">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:fluix_crystal">フルーシュの水晶</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:pure_fluix"><img class="mc-icon-sm" src="../assets/icons/spectrum/pure_fluix.png" alt="" loading="lazy"><span>ピュア・フルイックス結晶</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ae2:fluix_crystal"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_crystal.png" alt="" loading="lazy"><span>フルーシュの水晶</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="亜鉛インゴット create:zinc_ingot 溶鉱炉 純亜鉛">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="create:zinc_ingot">亜鉛インゴット</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:pure_zinc"><img class="mc-icon-sm" src="../assets/icons/spectrum/pure_zinc.png" alt="" loading="lazy"><span>純亜鉛</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="create:zinc_ingot"><img class="mc-icon-sm" src="../assets/icons/create/zinc_ingot.png" alt="" loading="lazy"><span>亜鉛インゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="ダイヤモンド minecraft:diamond 溶鉱炉 ブラックスラグダイヤモンド鉱石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:diamond">ダイヤモンド</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:blackslag_diamond_ore"><img class="mc-icon-sm" src="../assets/icons/spectrum/blackslag_diamond_ore.png" alt="" loading="lazy"><span>ブラックスラグダイヤモンド鉱石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="ダイヤモンド minecraft:diamond 溶鉱炉 純ダイヤモンド">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:diamond">ダイヤモンド</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:pure_diamond"><img class="mc-icon-sm" src="../assets/icons/spectrum/pure_diamond.png" alt="" loading="lazy"><span>純ダイヤモンド</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="エメラルド minecraft:emerald 溶鉱炉 ブラックスラグエメラルド鉱石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:emerald">エメラルド</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:blackslag_emerald_ore"><img class="mc-icon-sm" src="../assets/icons/spectrum/blackslag_emerald_ore.png" alt="" loading="lazy"><span>ブラックスラグエメラルド鉱石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:emerald"><img class="mc-icon-sm" src="../assets/icons/minecraft/emerald.png" alt="" loading="lazy"><span>エメラルド</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="エメラルド minecraft:emerald 溶鉱炉 純エメラルド">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:emerald">エメラルド</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:pure_emerald"><img class="mc-icon-sm" src="../assets/icons/spectrum/pure_emerald.png" alt="" loading="lazy"><span>純エメラルド</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:emerald"><img class="mc-icon-sm" src="../assets/icons/minecraft/emerald.png" alt="" loading="lazy"><span>エメラルド</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="レッドストーンダスト minecraft:redstone 溶鉱炉 ブラックスラッグ・レッドストーン鉱石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:redstone">レッドストーンダスト</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:blackslag_redstone_ore"><img class="mc-icon-sm" src="../assets/icons/spectrum/blackslag_redstone_ore.png" alt="" loading="lazy"><span>ブラックスラッグ・レッドストーン鉱石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーンダスト</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="レッドストーンダスト minecraft:redstone 溶鉱炉 純粋なレッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:redstone">レッドストーンダスト</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:pure_redstone"><img class="mc-icon-sm" src="../assets/icons/spectrum/pure_redstone.png" alt="" loading="lazy"><span>純粋なレッドストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーンダスト</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="ブラックスラッグ spectrum:blackslag 溶鉱炉 丸石黒溶岩">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:blackslag">ブラックスラッグ</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:cobbled_blackslag"><img class="mc-icon-sm" src="../assets/icons/spectrum/cobbled_blackslag.png" alt="" loading="lazy"><span>丸石黒溶岩</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:blackslag"><img class="mc-icon-sm" src="../assets/icons/spectrum/blackslag.png" alt="" loading="lazy"><span>ブラックスラッグ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="オニキスの欠片 spectrum:onyx_shard 溶鉱炉 #onyx ores">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:onyx_shard">オニキスの欠片</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#spectrum:onyx_ores"><span>#onyx ores</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:onyx_shard"><img class="mc-icon-sm" src="../assets/icons/spectrum/onyx_shard.png" alt="" loading="lazy"><span>オニキスの欠片</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="焚き火調理" data-search="調理済みトカゲの肉 spectrum:cooked_lizard_meat 焚き火調理 トカゲの肉">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:cooked_lizard_meat">調理済みトカゲの肉</span>
+        <span class="badge">焚き火調理</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:lizard_meat"><img class="mc-icon-sm" src="../assets/icons/spectrum/lizard_meat.png" alt="" loading="lazy"><span>トカゲの肉</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:cooked_lizard_meat"><img class="mc-icon-sm" src="../assets/icons/spectrum/cooked_lizard_meat.png" alt="" loading="lazy"><span>調理済みトカゲの肉</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="石炭 minecraft:coal かまど精錬 ブラックスラグ石炭鉱石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:coal">石炭</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:blackslag_coal_ore"><img class="mc-icon-sm" src="../assets/icons/spectrum/blackslag_coal_ore.png" alt="" loading="lazy"><span>ブラックスラグ石炭鉱石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:coal"><img class="mc-icon-sm" src="../assets/icons/minecraft/coal.png" alt="" loading="lazy"><span>石炭</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="ダイヤモンド minecraft:diamond かまど精錬 ブラックスラグダイヤモンド鉱石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:diamond">ダイヤモンド</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:blackslag_diamond_ore"><img class="mc-icon-sm" src="../assets/icons/spectrum/blackslag_diamond_ore.png" alt="" loading="lazy"><span>ブラックスラグダイヤモンド鉱石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="エメラルド minecraft:emerald かまど精錬 ブラックスラグエメラルド鉱石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:emerald">エメラルド</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:blackslag_emerald_ore"><img class="mc-icon-sm" src="../assets/icons/spectrum/blackslag_emerald_ore.png" alt="" loading="lazy"><span>ブラックスラグエメラルド鉱石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:emerald"><img class="mc-icon-sm" src="../assets/icons/minecraft/emerald.png" alt="" loading="lazy"><span>エメラルド</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="レッドストーンダスト minecraft:redstone かまど精錬 ブラックスラッグ・レッドストーン鉱石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:redstone">レッドストーンダスト</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:blackslag_redstone_ore"><img class="mc-icon-sm" src="../assets/icons/spectrum/blackslag_redstone_ore.png" alt="" loading="lazy"><span>ブラックスラッグ・レッドストーン鉱石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーンダスト</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="ブラックスラッグ spectrum:blackslag かまど精錬 丸石黒溶岩">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:blackslag">ブラックスラッグ</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:cobbled_blackslag"><img class="mc-icon-sm" src="../assets/icons/spectrum/cobbled_blackslag.png" alt="" loading="lazy"><span>丸石黒溶岩</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:blackslag"><img class="mc-icon-sm" src="../assets/icons/spectrum/blackslag.png" alt="" loading="lazy"><span>ブラックスラッグ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="オニキスの欠片 spectrum:onyx_shard かまど精錬 #onyx ores">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:onyx_shard">オニキスの欠片</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#spectrum:onyx_ores"><span>#onyx ores</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:onyx_shard"><img class="mc-icon-sm" src="../assets/icons/spectrum/onyx_shard.png" alt="" loading="lazy"><span>オニキスの欠片</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="金インゴット minecraft:gold_ingot かまど精錬 ブラックスラグ金鉱石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:gold_ingot">金インゴット</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:blackslag_gold_ore"><img class="mc-icon-sm" src="../assets/icons/spectrum/blackslag_gold_ore.png" alt="" loading="lazy"><span>ブラックスラグ金鉱石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:gold_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span>金インゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="鉄インゴット minecraft:iron_ingot かまど精錬 ブラックスラグ鉄鉱石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:iron_ingot">鉄インゴット</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:blackslag_iron_ore"><img class="mc-icon-sm" src="../assets/icons/spectrum/blackslag_iron_ore.png" alt="" loading="lazy"><span>ブラックスラグ鉄鉱石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="raw copper minecraft:raw_copper かまど精錬 ブラックスラグ銅鉱石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:raw_copper">Raw Copper</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:blackslag_copper_ore"><img class="mc-icon-sm" src="../assets/icons/spectrum/blackslag_copper_ore.png" alt="" loading="lazy"><span>ブラックスラグ銅鉱石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:raw_copper"><img class="mc-icon-sm" src="../assets/icons/minecraft/raw_copper.png" alt="" loading="lazy"><span>Raw Copper</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="原石アズライト spectrum:raw_azurite かまど精錬 #azurite ores">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:raw_azurite">原石アズライト</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#spectrum:azurite_ores"><span>#azurite ores</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:raw_azurite"><img class="mc-icon-sm" src="../assets/icons/spectrum/raw_azurite.png" alt="" loading="lazy"><span>原石アズライト</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="トパーズの欠片 spectrum:topaz_shard かまど精錬 #topaz ores">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:topaz_shard">トパーズの欠片</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#spectrum:topaz_ores"><span>#topaz ores</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:topaz_shard"><img class="mc-icon-sm" src="../assets/icons/spectrum/topaz_shard.png" alt="" loading="lazy"><span>トパーズの欠片</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="金塊 minecraft:gold_nugget かまど精錬 glistering melon slice">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:gold_nugget">金塊</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:glistering_melon_slice"><img class="mc-icon-sm" src="../assets/icons/minecraft/glistering_melon_slice.png" alt="" loading="lazy"><span>Glistering Melon Slice</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:gold_nugget"><img class="mc-icon-sm" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span>金塊</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="ラピスラズリ minecraft:lapis_lazuli かまど精錬 ブラックスラグ・ラピス鉱石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:lapis_lazuli">ラピスラズリ</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:blackslag_lapis_ore"><img class="mc-icon-sm" src="../assets/icons/spectrum/blackslag_lapis_ore.png" alt="" loading="lazy"><span>ブラックスラグ・ラピス鉱石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:lapis_lazuli"><img class="mc-icon-sm" src="../assets/icons/minecraft/lapis_lazuli.png" alt="" loading="lazy"><span>ラピスラズリ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="燻製器" data-search="調理済みトカゲの肉 spectrum:cooked_lizard_meat 燻製器 トカゲの肉">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:cooked_lizard_meat">調理済みトカゲの肉</span>
+        <span class="badge">燻製器</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:lizard_meat"><img class="mc-icon-sm" src="../assets/icons/spectrum/lizard_meat.png" alt="" loading="lazy"><span>トカゲの肉</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:cooked_lizard_meat"><img class="mc-icon-sm" src="../assets/icons/spectrum/cooked_lizard_meat.png" alt="" loading="lazy"><span>調理済みトカゲの肉</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="オニキスレンガ spectrum:onyx_bricks 石切台 オニキスのブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:onyx_bricks">オニキスレンガ</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:onyx_block"><img class="mc-icon-sm" src="../assets/icons/spectrum/onyx_block.png" alt="" loading="lazy"><span>オニキスのブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:onyx_bricks"><img class="mc-icon-sm" src="../assets/icons/spectrum/onyx_bricks.png" alt="" loading="lazy"><span>オニキスレンガ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="黄鉄鉱の山 spectrum:pyrite_pile 石切台 黄鉄鉱">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:pyrite_pile">黄鉄鉱の山</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:pyrite"><img class="mc-icon-sm" src="../assets/icons/spectrum/pyrite.png" alt="" loading="lazy"><span>黄鉄鉱</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:pyrite_pile"><img class="mc-icon-sm" src="../assets/icons/spectrum/pyrite_pile.png" alt="" loading="lazy"><span>黄鉄鉱の山</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="黄鉄鉱の通気口 spectrum:pyrite_vent 石切台 黄鉄鉱">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:pyrite_vent">黄鉄鉱の通気口</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:pyrite"><img class="mc-icon-sm" src="../assets/icons/spectrum/pyrite.png" alt="" loading="lazy"><span>黄鉄鉱</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:pyrite_vent"><img class="mc-icon-sm" src="../assets/icons/spectrum/pyrite_vent.png" alt="" loading="lazy"><span>黄鉄鉱の通気口</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="黄鉄鉱の山 spectrum:pyrite_stack 石切台 黄鉄鉱">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectrum:pyrite_stack">黄鉄鉱の山</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectrum:pyrite"><img class="mc-icon-sm" src="../assets/icons/spectrum/pyrite.png" alt="" loading="lazy"><span>黄鉄鉱</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectrum:pyrite_stack"><img class="mc-icon-sm" src="../assets/icons/spectrum/pyrite_stack.png" alt="" loading="lazy"><span>黄鉄鉱の山</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="animusnv.html">Animus: NeoVitae</a><a class="chip" href="ars_additions.html">Ars Additions</a><a class="chip" href="ars_controle.html">Ars Controle</a><a class="chip" href="ars_creo.html">Ars Creo</a><a class="chip" href="ars_elemancy.html">Ars Elemancy</a><a class="chip" href="ars_elemental.html">Ars Elemental</a><a class="chip" href="ars_musique.html">Ars Musique</a><a class="chip" href="ars_nouveau.html">Ars Nouveau</a><a class="chip" href="ars_ocultas.html">Ars Ocultas</a><a class="chip" href="ars_technica.html">Ars Technica</a><a class="chip" href="ars_unification.html">Ars Unification</a><a class="chip" href="ars_zero.html">Ars Zero</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

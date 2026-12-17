@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spectral Decorations | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 魔法 / <strong>Spectral Decorations</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">魔法</span>
+      <h1>Spectral Decorations</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">Spectrumの色彩テーマに沿ったカラフルな装飾ブロック群を追加</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>spectral_decorations</code></div>
+        <div class="meta-item"><span>バージョン</span><code>1.10.0-1.21.1-neo</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>212 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>spectrum</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>SpectralDecorations-1.10.0-1.21.1-neo.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 24 / 212 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 212 件のうち、代表的な 24 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">24</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="pedestal shapeless">pedestal shapeless (13)</button><button class="chip type-chip" data-type="石切台">石切台 (10)</button><button class="chip type-chip" data-type="fusion shrine">fusion shrine (1)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="石切台" data-search="金のチューブ spectral_decorations:gold_tubing 石切台 金ブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectral_decorations:gold_tubing">金のチューブ ×3</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:gold_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/gold_block.png" alt="" loading="lazy"><span>金ブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectral_decorations:gold_tubing"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/gold_tubing.png" alt="" loading="lazy"><span>金のチューブ ×3</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="鉄パイプ spectral_decorations:iron_tubing 石切台 鉄ブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectral_decorations:iron_tubing">鉄パイプ ×3</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:iron_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_block.png" alt="" loading="lazy"><span>鉄ブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectral_decorations:iron_tubing"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/iron_tubing.png" alt="" loading="lazy"><span>鉄パイプ ×3</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="銅管 spectral_decorations:copper_tubing 石切台 copper block">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectral_decorations:copper_tubing">銅管 ×3</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:copper_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_block.png" alt="" loading="lazy"><span>Copper Block</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectral_decorations:copper_tubing"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/copper_tubing.png" alt="" loading="lazy"><span>銅管 ×3</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="ワックス加工銅管 spectral_decorations:waxed_copper_tubing 石切台 waxed copper block">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectral_decorations:waxed_copper_tubing">ワックス加工銅管 ×3</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:waxed_copper_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/waxed_copper_block.png" alt="" loading="lazy"><span>Waxed Copper Block</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectral_decorations:waxed_copper_tubing"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/waxed_copper_tubing.png" alt="" loading="lazy"><span>ワックス加工銅管 ×3</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="むき出しの銅管 spectral_decorations:exposed_copper_tubing 石切台 exposed copper">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectral_decorations:exposed_copper_tubing">むき出しの銅管 ×3</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:exposed_copper"><img class="mc-icon-sm" src="../assets/icons/minecraft/exposed_copper.png" alt="" loading="lazy"><span>Exposed Copper</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectral_decorations:exposed_copper_tubing"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/exposed_copper_tubing.png" alt="" loading="lazy"><span>むき出しの銅管 ×3</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="酸化銅管 spectral_decorations:oxidized_copper_tubing 石切台 oxidized copper">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectral_decorations:oxidized_copper_tubing">酸化銅管 ×3</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:oxidized_copper"><img class="mc-icon-sm" src="../assets/icons/minecraft/oxidized_copper.png" alt="" loading="lazy"><span>Oxidized Copper</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectral_decorations:oxidized_copper_tubing"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/oxidized_copper_tubing.png" alt="" loading="lazy"><span>酸化銅管 ×3</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="風化した銅管 spectral_decorations:weathered_copper_tubing 石切台 weathered copper">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectral_decorations:weathered_copper_tubing">風化した銅管 ×3</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:weathered_copper"><img class="mc-icon-sm" src="../assets/icons/minecraft/weathered_copper.png" alt="" loading="lazy"><span>Weathered Copper</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectral_decorations:weathered_copper_tubing"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/weathered_copper_tubing.png" alt="" loading="lazy"><span>風化した銅管 ×3</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="風化した銅管 spectral_decorations:weathered_copper_tubing 石切台 weathered copper">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectral_decorations:weathered_copper_tubing">風化した銅管 ×3</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:weathered_copper"><img class="mc-icon-sm" src="../assets/icons/minecraft/weathered_copper.png" alt="" loading="lazy"><span>Weathered Copper</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectral_decorations:weathered_copper_tubing"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/weathered_copper_tubing.png" alt="" loading="lazy"><span>風化した銅管 ×3</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="ワックス加工済み露出銅管 spectral_decorations:waxed_exposed_copper_tubing 石切台 waxed exposed copper">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectral_decorations:waxed_exposed_copper_tubing">ワックス加工済み露出銅管 ×3</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:waxed_exposed_copper"><img class="mc-icon-sm" src="../assets/icons/minecraft/waxed_exposed_copper.png" alt="" loading="lazy"><span>Waxed Exposed Copper</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectral_decorations:waxed_exposed_copper_tubing"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/waxed_exposed_copper_tubing.png" alt="" loading="lazy"><span>ワックス加工済み露出銅管 ×3</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="ワックス加工酸化銅管 spectral_decorations:waxed_oxidized_copper_tubing 石切台 waxed oxidized copper">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectral_decorations:waxed_oxidized_copper_tubing">ワックス加工酸化銅管 ×3</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:waxed_oxidized_copper"><img class="mc-icon-sm" src="../assets/icons/minecraft/waxed_oxidized_copper.png" alt="" loading="lazy"><span>Waxed Oxidized Copper</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectral_decorations:waxed_oxidized_copper_tubing"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/waxed_oxidized_copper_tubing.png" alt="" loading="lazy"><span>ワックス加工酸化銅管 ×3</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="fusion shrine" data-search="焚き付けのぬいぐるみ spectral_decorations:kindling_plushie fusion shrine 任意の羊毛 #resplendent feathers シマーストーンジェム 生のブラッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectral_decorations:kindling_plushie">焚き付けのぬいぐるみ</span>
+        <span class="badge">fusion shrine</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#minecraft:wool"><img class="mc-icon-sm" src="../assets/icons/minecraft/white_wool.png" alt="" loading="lazy"><span>任意の羊毛</span></span><span class="item-pill" title="#spectrum:resplendent_feathers"><span>#resplendent feathers</span></span><span class="item-pill" title="spectrum:shimmerstone_gem"><img class="mc-icon-sm" src="../assets/icons/spectrum/shimmerstone_gem.png" alt="" loading="lazy"><span>シマーストーンジェム</span></span><span class="item-pill" title="spectrum:raw_bloodstone"><img class="mc-icon-sm" src="../assets/icons/spectrum/raw_bloodstone.png" alt="" loading="lazy"><span>生のブラッドストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectral_decorations:kindling_plushie"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/kindling_plushie.png" alt="" loading="lazy"><span>焚き付けのぬいぐるみ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="pedestal shapeless" data-search="赤い燦然たる羽根 spectral_decorations:red_resplendent_feather pedestal shapeless 赤い燦然たるブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectral_decorations:red_resplendent_feather">赤い燦然たる羽根 ×4</span>
+        <span class="badge">pedestal shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectral_decorations:red_resplendent_block"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/red_resplendent_block.png" alt="" loading="lazy"><span>赤い燦然たるブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectral_decorations:red_resplendent_feather"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/red_resplendent_feather.png" alt="" loading="lazy"><span>赤い燦然たる羽根 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="pedestal shapeless" data-search="青い燦然たる羽根 spectral_decorations:blue_resplendent_feather pedestal shapeless 青い燦然たるブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectral_decorations:blue_resplendent_feather">青い燦然たる羽根 ×4</span>
+        <span class="badge">pedestal shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectral_decorations:blue_resplendent_block"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/blue_resplendent_block.png" alt="" loading="lazy"><span>青い燦然たるブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectral_decorations:blue_resplendent_feather"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/blue_resplendent_feather.png" alt="" loading="lazy"><span>青い燦然たる羽根 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="pedestal shapeless" data-search="シアンの輝く羽根 spectral_decorations:cyan_resplendent_feather pedestal shapeless シアンの輝石ブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectral_decorations:cyan_resplendent_feather">シアンの輝く羽根 ×4</span>
+        <span class="badge">pedestal shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectral_decorations:cyan_resplendent_block"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/cyan_resplendent_block.png" alt="" loading="lazy"><span>シアンの輝石ブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectral_decorations:cyan_resplendent_feather"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/cyan_resplendent_feather.png" alt="" loading="lazy"><span>シアンの輝く羽根 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="pedestal shapeless" data-search="灰色の輝かしい羽根 spectral_decorations:gray_resplendent_feather pedestal shapeless 灰色の燦然たるブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectral_decorations:gray_resplendent_feather">灰色の輝かしい羽根 ×4</span>
+        <span class="badge">pedestal shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectral_decorations:gray_resplendent_block"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/gray_resplendent_block.png" alt="" loading="lazy"><span>灰色の燦然たるブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectral_decorations:gray_resplendent_feather"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/gray_resplendent_feather.png" alt="" loading="lazy"><span>灰色の輝かしい羽根 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="pedestal shapeless" data-search="ライムの輝く羽根 spectral_decorations:lime_resplendent_feather pedestal shapeless ライム・レスプレンデントブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectral_decorations:lime_resplendent_feather">ライムの輝く羽根 ×4</span>
+        <span class="badge">pedestal shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectral_decorations:lime_resplendent_block"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/lime_resplendent_block.png" alt="" loading="lazy"><span>ライム・レスプレンデントブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectral_decorations:lime_resplendent_feather"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/lime_resplendent_feather.png" alt="" loading="lazy"><span>ライムの輝く羽根 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="pedestal shapeless" data-search="ピンクの煌びやかな羽根 spectral_decorations:pink_resplendent_feather pedestal shapeless ピンクの燦然ブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectral_decorations:pink_resplendent_feather">ピンクの煌びやかな羽根 ×4</span>
+        <span class="badge">pedestal shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectral_decorations:pink_resplendent_block"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/pink_resplendent_block.png" alt="" loading="lazy"><span>ピンクの燦然ブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectral_decorations:pink_resplendent_feather"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/pink_resplendent_feather.png" alt="" loading="lazy"><span>ピンクの煌びやかな羽根 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="pedestal shapeless" data-search="黒の燦然たる羽根 spectral_decorations:black_resplendent_feather pedestal shapeless 黒の燦然たるブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectral_decorations:black_resplendent_feather">黒の燦然たる羽根 ×4</span>
+        <span class="badge">pedestal shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectral_decorations:black_resplendent_block"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/black_resplendent_block.png" alt="" loading="lazy"><span>黒の燦然たるブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectral_decorations:black_resplendent_feather"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/black_resplendent_feather.png" alt="" loading="lazy"><span>黒の燦然たる羽根 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="pedestal shapeless" data-search="茶色の輝く羽根 spectral_decorations:brown_resplendent_feather pedestal shapeless 茶色の燦然たるブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectral_decorations:brown_resplendent_feather">茶色の輝く羽根 ×4</span>
+        <span class="badge">pedestal shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectral_decorations:brown_resplendent_block"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/brown_resplendent_block.png" alt="" loading="lazy"><span>茶色の燦然たるブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectral_decorations:brown_resplendent_feather"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/brown_resplendent_feather.png" alt="" loading="lazy"><span>茶色の輝く羽根 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="pedestal shapeless" data-search="緑の燦然たる羽根 spectral_decorations:green_resplendent_feather pedestal shapeless 緑の燦然たるブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectral_decorations:green_resplendent_feather">緑の燦然たる羽根 ×4</span>
+        <span class="badge">pedestal shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectral_decorations:green_resplendent_block"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/green_resplendent_block.png" alt="" loading="lazy"><span>緑の燦然たるブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectral_decorations:green_resplendent_feather"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/green_resplendent_feather.png" alt="" loading="lazy"><span>緑の燦然たる羽根 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="pedestal shapeless" data-search="白い燦然たる羽根 spectral_decorations:white_resplendent_feather pedestal shapeless 白い燦然たるブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectral_decorations:white_resplendent_feather">白い燦然たる羽根 ×4</span>
+        <span class="badge">pedestal shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectral_decorations:white_resplendent_block"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/white_resplendent_block.png" alt="" loading="lazy"><span>白い燦然たるブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectral_decorations:white_resplendent_feather"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/white_resplendent_feather.png" alt="" loading="lazy"><span>白い燦然たる羽根 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="pedestal shapeless" data-search="オレンジ色の輝く羽根 spectral_decorations:orange_resplendent_feather pedestal shapeless オレンジ色の燦然たるブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectral_decorations:orange_resplendent_feather">オレンジ色の輝く羽根 ×4</span>
+        <span class="badge">pedestal shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectral_decorations:orange_resplendent_block"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/orange_resplendent_block.png" alt="" loading="lazy"><span>オレンジ色の燦然たるブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectral_decorations:orange_resplendent_feather"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/orange_resplendent_feather.png" alt="" loading="lazy"><span>オレンジ色の輝く羽根 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="pedestal shapeless" data-search="紫の燦然たる羽根 spectral_decorations:purple_resplendent_feather pedestal shapeless 紫の燦然ブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectral_decorations:purple_resplendent_feather">紫の燦然たる羽根 ×4</span>
+        <span class="badge">pedestal shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectral_decorations:purple_resplendent_block"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/purple_resplendent_block.png" alt="" loading="lazy"><span>紫の燦然ブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectral_decorations:purple_resplendent_feather"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/purple_resplendent_feather.png" alt="" loading="lazy"><span>紫の燦然たる羽根 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="pedestal shapeless" data-search="黄色の輝く羽根 spectral_decorations:yellow_resplendent_feather pedestal shapeless 黄色の燦然たるブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spectral_decorations:yellow_resplendent_feather">黄色の輝く羽根 ×4</span>
+        <span class="badge">pedestal shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="spectral_decorations:yellow_resplendent_block"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/yellow_resplendent_block.png" alt="" loading="lazy"><span>黄色の燦然たるブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spectral_decorations:yellow_resplendent_feather"><img class="mc-icon-sm" src="../assets/icons/spectral_decorations/yellow_resplendent_feather.png" alt="" loading="lazy"><span>黄色の輝く羽根 ×4</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="animusnv.html">Animus: NeoVitae</a><a class="chip" href="ars_additions.html">Ars Additions</a><a class="chip" href="ars_controle.html">Ars Controle</a><a class="chip" href="ars_creo.html">Ars Creo</a><a class="chip" href="ars_elemancy.html">Ars Elemancy</a><a class="chip" href="ars_elemental.html">Ars Elemental</a><a class="chip" href="ars_musique.html">Ars Musique</a><a class="chip" href="ars_nouveau.html">Ars Nouveau</a><a class="chip" href="ars_ocultas.html">Ars Ocultas</a><a class="chip" href="ars_technica.html">Ars Technica</a><a class="chip" href="ars_unification.html">Ars Unification</a><a class="chip" href="ars_zero.html">Ars Zero</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

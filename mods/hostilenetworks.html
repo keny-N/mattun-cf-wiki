@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hostile Neural Networks | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 技術・工業（機械・電力） / <strong>Hostile Neural Networks</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">技術・工業（機械・電力）</span>
+      <h1>Hostile Neural Networks</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">敵モブのデータを学習させ、電力だけで安全にドロップ品（ボス素材含む）をシミュレーション生産するMOD</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>hostilenetworks</code></div>
+        <div class="meta-item"><span>バージョン</span><code>6.5.1</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>37 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>placebo</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>HostileNeuralNetworks-1.21.1-6.5.1.jar</code></div>
+      </div>
+    </section>
+
+    
+        <h2 class="section-title">システム構成・進行フロー図</h2>
+        <div class="diagram-box">
+          <div class="mermaid">
+flowchart LR
+    Learner["1. ディープラーナーにデータモデルを入れて敵を数体倒す"] --> Sim["2. シミュレーション室: 予測マトリクス + 電力 → モブ予測データ"]
+    Sim --> Fab["3. 戦利品製造機 (Loot Fabricator): 好きなドロップ品へ変換"]
+          </div>
+        </div>
+    
+        <h2 class="section-title">段階別の進め方ガイド</h2>
+        <div class="steps-grid">
+            <div class="step-card">
+              <span class="step-num">STAGE 1</span>
+              <h3>STEP 1：モブデータモデルの作成と学習</h3>
+              <ul><li>「モデルフレームワーク」で対象モブを右クリックしてデータモデルを作成し、「ディープラーナー」に入れて基本（Basic）ティアまで数体倒す。</li></ul>
+            </div>
+            <div class="step-card">
+              <span class="step-num">STAGE 2</span>
+              <h3>STEP 2：シミュレーション室で自動学習＆生産</h3>
+              <ul><li>Basic以上になったデータモデルと「予測マトリクス」を「シミュレーション室」に入れると、以降は電力だけで予測データを量産しつつモデルも自動成長する。</li></ul>
+            </div>
+            <div class="step-card">
+              <span class="step-num">STAGE 3</span>
+              <h3>STEP 3：戦利品製造機で目的アイテムに変換</h3>
+              <ul><li>得られたモブ予測データを「戦利品製造機」に入れ、エンダーパール・ブレイズロッド・ネザースター・ボス素材などを選んで自動生産する。</li></ul>
+            </div></div>
+        <div class="notice-banner"><strong>Craftoriaでの攻略ヒント：</strong><ul><li>ウィザーやエンダードラゴンなど危険なボスの素材も、一度モデルを育てれば拠点で安全に無限生産できます。</li></ul></div>
+    
+        <h2 class="section-title">FTB Quests 収録クエスト（一部抜粋）</h2>
+        <div class="quest-list"><div class="quest-card"><h4>スポナー</h4><p>Spawnerは、モブの自動スポーンの基盤です。 スポナーを入手して、その挙動を変更できるようにします。</p></div><div class="quest-card"><h4>フロンティアスポナー強化ルーン</h4><p>Frontier スポナー強化ルーンは、スポナーの基本スポーン統計値を向上させます。 これを使って、スポナーをバニラの制限を超えて拡張しましょう。</p></div><div class="quest-card"><h4>上昇スポーン装置強化ルーン</h4><p>Ascentスポーンナー強化ルーンは、より強力なティアのスポーンナー強化ルーンです。 上位のルーンは、スポナーにより強力な強化をもたらします。</p></div><div class="quest-card"><h4>山頂スポナー強化ルーン</h4><p>Summitスポーンラー強化ルーンは、スポーンラーの基本ステータスをさらに向上させます。 本格的にモブを量産しようとすると、ここからとんでもないことになる。</p></div><div class="quest-card"><h4>ピナクルスポナー強化ルーン</h4><p>Pinnacle スポナー強化ルーンは、標準的なスポナー強化ルートにおける最高ティアです。 最大パワー。最大モブ数。最大カオス。</p></div><div class="quest-card"><h4>若々しいスポナーのルーン</h4><p>Youthful Spawner Runeは、スポーンしたモブが若々しいままになるよう、スポナーを改変します。 信頼できるモブの赤ちゃんの供給源が必要な時に便利です。</p></div><div class="quest-card"><h4>スポーン範囲スポナールーン</h4><p>Spawn Range Spawner Runeは、スポーン装置の周囲にモブが出現できる範囲を変更します。 射程が長ければ、スポーン配置に余裕が生まれます。</p></div><div class="quest-card"><h4>サイレントスポナーのルーン</h4><p>サイレントスポナールーンは、スポナーを通常の音なしで動作させます。 だって、たまにはモブファームも黙ってほしい時があるから。</p></div><div class="quest-card"><h4>レッドストーン制御スポナールーン</h4><p>レッドストーン制御スポナールーンを使用すると、レッドストーンでスポナーを制御できるようになります。 スイッチやタイマー、自動ファーム制御に最適です。</p></div><div class="quest-card"><h4>AIスポーンラールーンなし</h4><p>No AIスポーンラールーンは、スポーンラーによって生成されるモブの人工知能を無効化します。 モブが思考を必要としない効率的な農場に便利。</p></div><div class="quest-card"><h4>初期体力スポーンルーン</h4><p>初期体力スポナールーンは、スポナーからスポーンするモブの初期体力を変更します。 モブファームを簡単に、あるいはより高度に作るのに便利です。</p></div><div class="quest-card"><h4>プレイヤースポーンラールーン</h4><p>Ignore Players Spawner Runeは、プレイヤー関連のスポーン条件を変更します。 スポナーが周囲のプレイヤーをあまり気にしないようにしたい時に使用してください。</p></div></div>
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 37 / 37 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 37 件のうち、代表的な 37 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">37</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (27)</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (10)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="データセンター hostilenetworks:data_center 作業台（定形） 残響の欠片 ネザースター 残響の欠片 模擬演算室 #obsidians 戦利品製造室 #obsidians #obsidians #obsidians">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="hostilenetworks:data_center">データセンター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="残響の欠片 (minecraft:echo_shard)"><img class="mc-icon" src="../assets/icons/minecraft/echo_shard.png" alt="" loading="lazy"><span class="slot-label">残響の欠片</span></div><div class="slot" title="ネザースター (minecraft:nether_star)"><img class="mc-icon" src="../assets/icons/minecraft/nether_star.png" alt="" loading="lazy"><span class="slot-label">ネザースター</span></div><div class="slot" title="残響の欠片 (minecraft:echo_shard)"><img class="mc-icon" src="../assets/icons/minecraft/echo_shard.png" alt="" loading="lazy"><span class="slot-label">残響の欠片</span></div><div class="slot" title="模擬演算室 (hostilenetworks:sim_chamber)"><img class="mc-icon" src="../assets/icons/hostilenetworks/sim_chamber.png" alt="" loading="lazy"><span class="slot-label">模擬演算室</span></div><div class="slot" title="#obsidians (#c:obsidians)"><span class="slot-label">#obsidians</span></div><div class="slot" title="戦利品製造室 (hostilenetworks:loot_fabricator)"><img class="mc-icon" src="../assets/icons/hostilenetworks/loot_fabricator.png" alt="" loading="lazy"><span class="slot-label">戦利品製造室</span></div><div class="slot" title="#obsidians (#c:obsidians)"><span class="slot-label">#obsidians</span></div><div class="slot" title="#obsidians (#c:obsidians)"><span class="slot-label">#obsidians</span></div><div class="slot" title="#obsidians (#c:obsidians)"><span class="slot-label">#obsidians</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="データセンター (hostilenetworks:data_center)">
+            <img class="mc-icon" src="../assets/icons/hostilenetworks/data_center.png" alt="" loading="lazy"><span class="slot-label">データセンター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="模擬演算室 hostilenetworks:sim_chamber 作業台（定形） #glass panes エンダーパール #obsidians エンダーパール ラピスラズリ コンパレーター ラピスラズリ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="hostilenetworks:sim_chamber">模擬演算室</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot empty"></div><div class="slot" title="エンダーパール (minecraft:ender_pearl)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="#obsidians (#c:obsidians)"><span class="slot-label">#obsidians</span></div><div class="slot" title="エンダーパール (minecraft:ender_pearl)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="ラピスラズリ (#c:gems/lapis)"><img class="mc-icon" src="../assets/icons/minecraft/lapis_lazuli.png" alt="" loading="lazy"><span class="slot-label">ラピスラズリ</span></div><div class="slot" title="コンパレーター (minecraft:comparator)"><img class="mc-icon" src="../assets/icons/minecraft/comparator.png" alt="" loading="lazy"><span class="slot-label">コンパレーター</span></div><div class="slot" title="ラピスラズリ (#c:gems/lapis)"><img class="mc-icon" src="../assets/icons/minecraft/lapis_lazuli.png" alt="" loading="lazy"><span class="slot-label">ラピスラズリ</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="模擬演算室 (hostilenetworks:sim_chamber)">
+            <img class="mc-icon" src="../assets/icons/hostilenetworks/sim_chamber.png" alt="" loading="lazy"><span class="slot-label">模擬演算室</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="深層学習機 hostilenetworks:deep_learner 作業台（定形） #obsidians リピーター #obsidians リピーター #glass panes リピーター #obsidians レッドストーン #obsidians">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="hostilenetworks:deep_learner">深層学習機</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#obsidians (#c:obsidians)"><span class="slot-label">#obsidians</span></div><div class="slot" title="リピーター (minecraft:repeater)"><img class="mc-icon" src="../assets/icons/minecraft/repeater.png" alt="" loading="lazy"><span class="slot-label">リピーター</span></div><div class="slot" title="#obsidians (#c:obsidians)"><span class="slot-label">#obsidians</span></div><div class="slot" title="リピーター (minecraft:repeater)"><img class="mc-icon" src="../assets/icons/minecraft/repeater.png" alt="" loading="lazy"><span class="slot-label">リピーター</span></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot" title="リピーター (minecraft:repeater)"><img class="mc-icon" src="../assets/icons/minecraft/repeater.png" alt="" loading="lazy"><span class="slot-label">リピーター</span></div><div class="slot" title="#obsidians (#c:obsidians)"><span class="slot-label">#obsidians</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="#obsidians (#c:obsidians)"><span class="slot-label">#obsidians</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="深層学習機 (hostilenetworks:deep_learner)">
+            <img class="mc-icon" src="../assets/icons/hostilenetworks/deep_learner.png" alt="" loading="lazy"><span class="slot-label">深層学習機</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="製造指定書 hostilenetworks:fab_directive 作業台（定形） #generalized predictions 紙 予測マトリックス 紙 紙">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="hostilenetworks:fab_directive">製造指定書</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="#generalized predictions (#hostilenetworks:generalized_predictions)"><span class="slot-label">#generalized predictions</span></div><div class="slot empty"></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" title="予測マトリックス (hostilenetworks:prediction_matrix)"><img class="mc-icon" src="../assets/icons/hostilenetworks/prediction_matrix.png" alt="" loading="lazy"><span class="slot-label">予測マトリックス</span></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot empty"></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="製造指定書 (hostilenetworks:fab_directive)">
+            <img class="mc-icon" src="../assets/icons/hostilenetworks/fab_directive.png" alt="" loading="lazy"><span class="slot-label">製造指定書</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="汎用エンド予測 hostilenetworks:end_prediction 作業台（定形） 汎用ネザー予測 汎用ネザー予測 end stone 汎用ネザー予測 汎用ネザー予測">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="hostilenetworks:end_prediction">汎用エンド予測</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="汎用ネザー予測 (hostilenetworks:nether_prediction)"><img class="mc-icon" src="../assets/icons/hostilenetworks/nether_prediction.png" alt="" loading="lazy"><span class="slot-label">汎用ネザー予測</span></div><div class="slot empty"></div><div class="slot" title="汎用ネザー予測 (hostilenetworks:nether_prediction)"><img class="mc-icon" src="../assets/icons/hostilenetworks/nether_prediction.png" alt="" loading="lazy"><span class="slot-label">汎用ネザー予測</span></div><div class="slot" title="End Stone (minecraft:end_stone)"><img class="mc-icon" src="../assets/icons/minecraft/end_stone.png" alt="" loading="lazy"><span class="slot-label">End Stone</span></div><div class="slot" title="汎用ネザー予測 (hostilenetworks:nether_prediction)"><img class="mc-icon" src="../assets/icons/hostilenetworks/nether_prediction.png" alt="" loading="lazy"><span class="slot-label">汎用ネザー予測</span></div><div class="slot empty"></div><div class="slot" title="汎用ネザー予測 (hostilenetworks:nether_prediction)"><img class="mc-icon" src="../assets/icons/hostilenetworks/nether_prediction.png" alt="" loading="lazy"><span class="slot-label">汎用ネザー予測</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="汎用エンド予測 (hostilenetworks:end_prediction)">
+            <img class="mc-icon" src="../assets/icons/hostilenetworks/end_prediction.png" alt="" loading="lazy"><span class="slot-label">汎用エンド予測</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="戦利品製造室 hostilenetworks:loot_fabricator 作業台（定形） #ingots/netherite ダイヤモンド #obsidians ダイヤモンド 金インゴット コンパレーター 金インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="hostilenetworks:loot_fabricator">戦利品製造室</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="#ingots/netherite (#c:ingots/netherite)"><span class="slot-label">#ingots/netherite</span></div><div class="slot empty"></div><div class="slot" title="ダイヤモンド (#c:gems/diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot" title="#obsidians (#c:obsidians)"><span class="slot-label">#obsidians</span></div><div class="slot" title="ダイヤモンド (#c:gems/diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="コンパレーター (minecraft:comparator)"><img class="mc-icon" src="../assets/icons/minecraft/comparator.png" alt="" loading="lazy"><span class="slot-label">コンパレーター</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="戦利品製造室 (hostilenetworks:loot_fabricator)">
+            <img class="mc-icon" src="../assets/icons/hostilenetworks/loot_fabricator.png" alt="" loading="lazy"><span class="slot-label">戦利品製造室</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="モデル枠組 hostilenetworks:blank_data_model 作業台（定形） 粘土玉 リピーター 粘土玉 レッドストーン smooth stone レッドストーン 粘土玉 金インゴット 粘土玉">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="hostilenetworks:blank_data_model">モデル枠組</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="粘土玉 (minecraft:clay_ball)"><img class="mc-icon" src="../assets/icons/minecraft/clay_ball.png" alt="" loading="lazy"><span class="slot-label">粘土玉</span></div><div class="slot" title="リピーター (minecraft:repeater)"><img class="mc-icon" src="../assets/icons/minecraft/repeater.png" alt="" loading="lazy"><span class="slot-label">リピーター</span></div><div class="slot" title="粘土玉 (minecraft:clay_ball)"><img class="mc-icon" src="../assets/icons/minecraft/clay_ball.png" alt="" loading="lazy"><span class="slot-label">粘土玉</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="Smooth Stone (minecraft:smooth_stone)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="粘土玉 (minecraft:clay_ball)"><img class="mc-icon" src="../assets/icons/minecraft/clay_ball.png" alt="" loading="lazy"><span class="slot-label">粘土玉</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="粘土玉 (minecraft:clay_ball)"><img class="mc-icon" src="../assets/icons/minecraft/clay_ball.png" alt="" loading="lazy"><span class="slot-label">粘土玉</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="モデル枠組 (hostilenetworks:blank_data_model)">
+            <img class="mc-icon" src="../assets/icons/hostilenetworks/blank_data_model.png" alt="" loading="lazy"><span class="slot-label">モデル枠組</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="汎用ネザー予測 hostilenetworks:nether_prediction 作業台（定形） 汎用オーバーワールド予測 汎用オーバーワールド予測 netherrack 汎用オーバーワールド予測 汎用オーバーワールド予測">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="hostilenetworks:nether_prediction">汎用ネザー予測</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="汎用オーバーワールド予測 (hostilenetworks:overworld_prediction)"><img class="mc-icon" src="../assets/icons/hostilenetworks/overworld_prediction.png" alt="" loading="lazy"><span class="slot-label">汎用オーバーワールド予測</span></div><div class="slot empty"></div><div class="slot" title="汎用オーバーワールド予測 (hostilenetworks:overworld_prediction)"><img class="mc-icon" src="../assets/icons/hostilenetworks/overworld_prediction.png" alt="" loading="lazy"><span class="slot-label">汎用オーバーワールド予測</span></div><div class="slot" title="Netherrack (minecraft:netherrack)"><img class="mc-icon" src="../assets/icons/minecraft/netherrack.png" alt="" loading="lazy"><span class="slot-label">Netherrack</span></div><div class="slot" title="汎用オーバーワールド予測 (hostilenetworks:overworld_prediction)"><img class="mc-icon" src="../assets/icons/hostilenetworks/overworld_prediction.png" alt="" loading="lazy"><span class="slot-label">汎用オーバーワールド予測</span></div><div class="slot empty"></div><div class="slot" title="汎用オーバーワールド予測 (hostilenetworks:overworld_prediction)"><img class="mc-icon" src="../assets/icons/hostilenetworks/overworld_prediction.png" alt="" loading="lazy"><span class="slot-label">汎用オーバーワールド予測</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="汎用ネザー予測 (hostilenetworks:nether_prediction)">
+            <img class="mc-icon" src="../assets/icons/hostilenetworks/nether_prediction.png" alt="" loading="lazy"><span class="slot-label">汎用ネザー予測</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="予測マトリックス hostilenetworks:prediction_matrix 作業台（定形） 鉄インゴット #glass panes #glass panes 粘土玉 #glass panes #glass panes 金インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="hostilenetworks:prediction_matrix">予測マトリックス ×16</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot empty"></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot" title="粘土玉 (minecraft:clay_ball)"><img class="mc-icon" src="../assets/icons/minecraft/clay_ball.png" alt="" loading="lazy"><span class="slot-label">粘土玉</span></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot empty"></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="予測マトリックス ×16 (hostilenetworks:prediction_matrix)">
+            <img class="mc-icon" src="../assets/icons/hostilenetworks/prediction_matrix.png" alt="" loading="lazy"><span class="slot-label">予測マトリックス ×16</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="データセンター用搬入出ポート hostilenetworks:data_center_io_port 作業台（定形） 鉄インゴット black stained glass 鉄インゴット black stained glass redstone block black stained glass 鉄インゴット black stained glass 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="hostilenetworks:data_center_io_port">データセンター用搬入出ポート</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="Black Stained Glass (minecraft:black_stained_glass)"><img class="mc-icon" src="../assets/icons/minecraft/black_stained_glass.png" alt="" loading="lazy"><span class="slot-label">Black Stained Glass</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="Black Stained Glass (minecraft:black_stained_glass)"><img class="mc-icon" src="../assets/icons/minecraft/black_stained_glass.png" alt="" loading="lazy"><span class="slot-label">Black Stained Glass</span></div><div class="slot" title="Redstone Block (minecraft:redstone_block)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_block.png" alt="" loading="lazy"><span class="slot-label">Redstone Block</span></div><div class="slot" title="Black Stained Glass (minecraft:black_stained_glass)"><img class="mc-icon" src="../assets/icons/minecraft/black_stained_glass.png" alt="" loading="lazy"><span class="slot-label">Black Stained Glass</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="Black Stained Glass (minecraft:black_stained_glass)"><img class="mc-icon" src="../assets/icons/minecraft/black_stained_glass.png" alt="" loading="lazy"><span class="slot-label">Black Stained Glass</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="データセンター用搬入出ポート (hostilenetworks:data_center_io_port)">
+            <img class="mc-icon" src="../assets/icons/hostilenetworks/data_center_io_port.png" alt="" loading="lazy"><span class="slot-label">データセンター用搬入出ポート</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="骨 minecraft:bone 作業台（不定形） 汎用オーバーワールド予測 骨粉">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:bone">骨 ×22</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="hostilenetworks:overworld_prediction"><img class="mc-icon-sm" src="../assets/icons/hostilenetworks/overworld_prediction.png" alt="" loading="lazy"><span>汎用オーバーワールド予測</span></span><span class="item-pill" title="minecraft:bone_meal"><img class="mc-icon-sm" src="../assets/icons/minecraft/bone_meal.png" alt="" loading="lazy"><span>骨粉</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:bone"><img class="mc-icon-sm" src="../assets/icons/minecraft/bone.png" alt="" loading="lazy"><span>骨 ×22</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="arrow minecraft:arrow 作業台（不定形） 棒 火打石 汎用オーバーワールド予測">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:arrow">Arrow ×12</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:stick"><img class="mc-icon-sm" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span>棒</span></span><span class="item-pill" title="minecraft:flint"><img class="mc-icon-sm" src="../assets/icons/minecraft/flint.png" alt="" loading="lazy"><span>火打石</span></span><span class="item-pill" title="hostilenetworks:overworld_prediction"><img class="mc-icon-sm" src="../assets/icons/hostilenetworks/overworld_prediction.png" alt="" loading="lazy"><span>汎用オーバーワールド予測</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:arrow"><img class="mc-icon-sm" src="../assets/icons/minecraft/arrow.png" alt="" loading="lazy"><span>Arrow ×12</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ニンジン minecraft:carrot 作業台（不定形） 汎用オーバーワールド予測 wheat seeds">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:carrot">ニンジン ×2</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="hostilenetworks:overworld_prediction"><img class="mc-icon-sm" src="../assets/icons/hostilenetworks/overworld_prediction.png" alt="" loading="lazy"><span>汎用オーバーワールド予測</span></span><span class="item-pill" title="minecraft:wheat_seeds"><img class="mc-icon-sm" src="../assets/icons/minecraft/wheat_seeds.png" alt="" loading="lazy"><span>Wheat Seeds</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:carrot"><img class="mc-icon-sm" src="../assets/icons/minecraft/carrot.png" alt="" loading="lazy"><span>ニンジン ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="cobweb minecraft:cobweb 作業台（不定形） 糸 スライムボール 汎用オーバーワールド予測 ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:cobweb">Cobweb ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:string"><img class="mc-icon-sm" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span>糸</span></span><span class="item-pill" title="minecraft:slime_ball"><img class="mc-icon-sm" src="../assets/icons/minecraft/slime_ball.png" alt="" loading="lazy"><span>スライムボール</span></span><span class="item-pill" title="hostilenetworks:overworld_prediction"><img class="mc-icon-sm" src="../assets/icons/hostilenetworks/overworld_prediction.png" alt="" loading="lazy"><span>汎用オーバーワールド予測 ×2</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:cobweb"><img class="mc-icon-sm" src="../assets/icons/minecraft/cobweb.png" alt="" loading="lazy"><span>Cobweb ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ジャガイモ minecraft:potato 作業台（不定形） 汎用オーバーワールド予測 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:potato">ジャガイモ ×2</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="hostilenetworks:overworld_prediction"><img class="mc-icon-sm" src="../assets/icons/hostilenetworks/overworld_prediction.png" alt="" loading="lazy"><span>汎用オーバーワールド予測</span></span><span class="item-pill" title="minecraft:stick"><img class="mc-icon-sm" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span>棒</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:potato"><img class="mc-icon-sm" src="../assets/icons/minecraft/potato.png" alt="" loading="lazy"><span>ジャガイモ ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ブレイズロッド minecraft:blaze_rod 作業台（不定形） 骨 汎用ネザー予測 ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:blaze_rod">ブレイズロッド</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:bone"><img class="mc-icon-sm" src="../assets/icons/minecraft/bone.png" alt="" loading="lazy"><span>骨</span></span><span class="item-pill" title="hostilenetworks:nether_prediction"><img class="mc-icon-sm" src="../assets/icons/hostilenetworks/nether_prediction.png" alt="" loading="lazy"><span>汎用ネザー予測 ×2</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:blaze_rod"><img class="mc-icon-sm" src="../assets/icons/minecraft/blaze_rod.png" alt="" loading="lazy"><span>ブレイズロッド</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="end stone minecraft:end_stone 作業台（不定形） sandstone ×2 エンダーパール 汎用エンド予測">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:end_stone">End Stone ×8</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:sandstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/sandstone.png" alt="" loading="lazy"><span>Sandstone ×2</span></span><span class="item-pill" title="minecraft:ender_pearl"><img class="mc-icon-sm" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span>エンダーパール</span></span><span class="item-pill" title="hostilenetworks:end_prediction"><img class="mc-icon-sm" src="../assets/icons/hostilenetworks/end_prediction.png" alt="" loading="lazy"><span>汎用エンド予測</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:end_stone"><img class="mc-icon-sm" src="../assets/icons/minecraft/end_stone.png" alt="" loading="lazy"><span>End Stone ×8</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="火薬 minecraft:gunpowder 作業台（不定形） 汎用オーバーワールド予測 石炭">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:gunpowder">火薬 ×16</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="hostilenetworks:overworld_prediction"><img class="mc-icon-sm" src="../assets/icons/hostilenetworks/overworld_prediction.png" alt="" loading="lazy"><span>汎用オーバーワールド予測</span></span><span class="item-pill" title="minecraft:coal"><img class="mc-icon-sm" src="../assets/icons/minecraft/coal.png" alt="" loading="lazy"><span>石炭</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:gunpowder"><img class="mc-icon-sm" src="../assets/icons/minecraft/gunpowder.png" alt="" loading="lazy"><span>火薬 ×16</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="soul sand minecraft:soul_sand 作業台（不定形） 汎用ネザー予測 砂">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:soul_sand">Soul Sand ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="hostilenetworks:nether_prediction"><img class="mc-icon-sm" src="../assets/icons/hostilenetworks/nether_prediction.png" alt="" loading="lazy"><span>汎用ネザー予測</span></span><span class="item-pill" title="minecraft:sand"><img class="mc-icon-sm" src="../assets/icons/minecraft/sand.png" alt="" loading="lazy"><span>砂</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:soul_sand"><img class="mc-icon-sm" src="../assets/icons/minecraft/soul_sand.png" alt="" loading="lazy"><span>Soul Sand ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ガストの涙 minecraft:ghast_tear 作業台（不定形） spider eye 砂糖 汎用ネザー予測 ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:ghast_tear">ガストの涙 ×3</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:spider_eye"><img class="mc-icon-sm" src="../assets/icons/minecraft/spider_eye.png" alt="" loading="lazy"><span>Spider Eye</span></span><span class="item-pill" title="minecraft:sugar"><img class="mc-icon-sm" src="../assets/icons/minecraft/sugar.png" alt="" loading="lazy"><span>砂糖</span></span><span class="item-pill" title="hostilenetworks:nether_prediction"><img class="mc-icon-sm" src="../assets/icons/hostilenetworks/nether_prediction.png" alt="" loading="lazy"><span>汎用ネザー予測 ×2</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:ghast_tear"><img class="mc-icon-sm" src="../assets/icons/minecraft/ghast_tear.png" alt="" loading="lazy"><span>ガストの涙 ×3</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="金インゴット minecraft:gold_ingot 作業台（不定形） グロウストーンダスト 鉄インゴット 汎用ネザー予測">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:gold_ingot">金インゴット ×6</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:glowstone_dust"><img class="mc-icon-sm" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span>グロウストーンダスト</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット</span></span><span class="item-pill" title="hostilenetworks:nether_prediction"><img class="mc-icon-sm" src="../assets/icons/hostilenetworks/nether_prediction.png" alt="" loading="lazy"><span>汎用ネザー予測</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:gold_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span>金インゴット ×6</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="鉄インゴット minecraft:iron_ingot 作業台（不定形） 汎用オーバーワールド予測 ×4 rotten flesh">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:iron_ingot">鉄インゴット ×8</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="hostilenetworks:overworld_prediction"><img class="mc-icon-sm" src="../assets/icons/hostilenetworks/overworld_prediction.png" alt="" loading="lazy"><span>汎用オーバーワールド予測 ×4</span></span><span class="item-pill" title="minecraft:rotten_flesh"><img class="mc-icon-sm" src="../assets/icons/minecraft/rotten_flesh.png" alt="" loading="lazy"><span>Rotten Flesh</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×8</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="spider eye minecraft:spider_eye 作業台（不定形） rotten flesh リンゴ 赤色のキノコ 汎用オーバーワールド予測">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:spider_eye">Spider Eye ×2</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:rotten_flesh"><img class="mc-icon-sm" src="../assets/icons/minecraft/rotten_flesh.png" alt="" loading="lazy"><span>Rotten Flesh</span></span><span class="item-pill" title="minecraft:apple"><img class="mc-icon-sm" src="../assets/icons/minecraft/apple.png" alt="" loading="lazy"><span>リンゴ</span></span><span class="item-pill" title="minecraft:red_mushroom"><img class="mc-icon-sm" src="../assets/icons/minecraft/red_mushroom.png" alt="" loading="lazy"><span>赤色のキノコ</span></span><span class="item-pill" title="hostilenetworks:overworld_prediction"><img class="mc-icon-sm" src="../assets/icons/hostilenetworks/overworld_prediction.png" alt="" loading="lazy"><span>汎用オーバーワールド予測</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:spider_eye"><img class="mc-icon-sm" src="../assets/icons/minecraft/spider_eye.png" alt="" loading="lazy"><span>Spider Eye ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="エンダーパール minecraft:ender_pearl 作業台（不定形） 汎用エンド予測 エメラルド snowball スライムボール">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:ender_pearl">エンダーパール</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="hostilenetworks:end_prediction"><img class="mc-icon-sm" src="../assets/icons/hostilenetworks/end_prediction.png" alt="" loading="lazy"><span>汎用エンド予測</span></span><span class="item-pill" title="minecraft:emerald"><img class="mc-icon-sm" src="../assets/icons/minecraft/emerald.png" alt="" loading="lazy"><span>エメラルド</span></span><span class="item-pill" title="minecraft:snowball"><img class="mc-icon-sm" src="../assets/icons/minecraft/snowball.png" alt="" loading="lazy"><span>Snowball</span></span><span class="item-pill" title="minecraft:slime_ball"><img class="mc-icon-sm" src="../assets/icons/minecraft/slime_ball.png" alt="" loading="lazy"><span>スライムボール</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:ender_pearl"><img class="mc-icon-sm" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span>エンダーパール</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="nether wart minecraft:nether_wart 作業台（不定形） 汎用ネザー予測 赤色のキノコ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:nether_wart">Nether Wart ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="hostilenetworks:nether_prediction"><img class="mc-icon-sm" src="../assets/icons/hostilenetworks/nether_prediction.png" alt="" loading="lazy"><span>汎用ネザー予測</span></span><span class="item-pill" title="minecraft:red_mushroom"><img class="mc-icon-sm" src="../assets/icons/minecraft/red_mushroom.png" alt="" loading="lazy"><span>赤色のキノコ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:nether_wart"><img class="mc-icon-sm" src="../assets/icons/minecraft/nether_wart.png" alt="" loading="lazy"><span>Nether Wart ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="short grass minecraft:short_grass 作業台（不定形） #leaves dirt 汎用オーバーワールド予測">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:short_grass">Short Grass ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#minecraft:leaves"><span>#leaves</span></span><span class="item-pill" title="minecraft:dirt"><img class="mc-icon-sm" src="../assets/icons/minecraft/dirt.png" alt="" loading="lazy"><span>Dirt</span></span><span class="item-pill" title="hostilenetworks:overworld_prediction"><img class="mc-icon-sm" src="../assets/icons/hostilenetworks/overworld_prediction.png" alt="" loading="lazy"><span>汎用オーバーワールド予測</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:short_grass"><img class="mc-icon-sm" src="../assets/icons/minecraft/short_grass.png" alt="" loading="lazy"><span>Short Grass ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="セミ twilightforest:cicada 作業台（不定形） 汎用黄昏予測 ×2 note block">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:cicada">セミ ×8</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="hostilenetworks:twilight_prediction"><img class="mc-icon-sm" src="../assets/icons/hostilenetworks/twilight_prediction.png" alt="" loading="lazy"><span>汎用黄昏予測 ×2</span></span><span class="item-pill" title="minecraft:note_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/note_block.png" alt="" loading="lazy"><span>Note Block</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:cicada"><img class="mc-icon-sm" src="../assets/icons/twilightforest/cicada.png" alt="" loading="lazy"><span>セミ ×8</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ブレイズパウダー minecraft:blaze_powder 作業台（不定形） 汎用ネザー予測 火薬">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:blaze_powder">ブレイズパウダー ×2</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="hostilenetworks:nether_prediction"><img class="mc-icon-sm" src="../assets/icons/hostilenetworks/nether_prediction.png" alt="" loading="lazy"><span>汎用ネザー予測</span></span><span class="item-pill" title="minecraft:gunpowder"><img class="mc-icon-sm" src="../assets/icons/minecraft/gunpowder.png" alt="" loading="lazy"><span>火薬</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:blaze_powder"><img class="mc-icon-sm" src="../assets/icons/minecraft/blaze_powder.png" alt="" loading="lazy"><span>ブレイズパウダー ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="chorus fruit minecraft:chorus_fruit 作業台（不定形） 汎用エンド予測 リンゴ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:chorus_fruit">Chorus Fruit</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="hostilenetworks:end_prediction"><img class="mc-icon-sm" src="../assets/icons/hostilenetworks/end_prediction.png" alt="" loading="lazy"><span>汎用エンド予測</span></span><span class="item-pill" title="minecraft:apple"><img class="mc-icon-sm" src="../assets/icons/minecraft/apple.png" alt="" loading="lazy"><span>リンゴ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:chorus_fruit"><img class="mc-icon-sm" src="../assets/icons/minecraft/chorus_fruit.png" alt="" loading="lazy"><span>Chorus Fruit</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="rotten flesh minecraft:rotten_flesh 作業台（不定形） 汎用オーバーワールド予測 生の豚肉">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:rotten_flesh">Rotten Flesh ×16</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="hostilenetworks:overworld_prediction"><img class="mc-icon-sm" src="../assets/icons/hostilenetworks/overworld_prediction.png" alt="" loading="lazy"><span>汎用オーバーワールド予測</span></span><span class="item-pill" title="minecraft:porkchop"><img class="mc-icon-sm" src="../assets/icons/minecraft/porkchop.png" alt="" loading="lazy"><span>生の豚肉</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:rotten_flesh"><img class="mc-icon-sm" src="../assets/icons/minecraft/rotten_flesh.png" alt="" loading="lazy"><span>Rotten Flesh ×16</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ホタル twilightforest:firefly 作業台（不定形） 汎用黄昏予測 ×2 松明">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:firefly">ホタル ×8</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="hostilenetworks:twilight_prediction"><img class="mc-icon-sm" src="../assets/icons/hostilenetworks/twilight_prediction.png" alt="" loading="lazy"><span>汎用黄昏予測 ×2</span></span><span class="item-pill" title="minecraft:torch"><img class="mc-icon-sm" src="../assets/icons/minecraft/torch.png" alt="" loading="lazy"><span>松明</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:firefly"><img class="mc-icon-sm" src="../assets/icons/twilightforest/firefly.png" alt="" loading="lazy"><span>ホタル ×8</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="生きている根 twilightforest:liveroot 作業台（不定形） 汎用黄昏予測 ×4 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:liveroot">生きている根 ×8</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="hostilenetworks:twilight_prediction"><img class="mc-icon-sm" src="../assets/icons/hostilenetworks/twilight_prediction.png" alt="" loading="lazy"><span>汎用黄昏予測 ×4</span></span><span class="item-pill" title="minecraft:stick"><img class="mc-icon-sm" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span>棒</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:liveroot"><img class="mc-icon-sm" src="../assets/icons/twilightforest/liveroot.png" alt="" loading="lazy"><span>生きている根 ×8</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="月光虫 twilightforest:moonworm 作業台（不定形） 汎用黄昏予測 ×2 魂の松明">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:moonworm">月光虫 ×8</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="hostilenetworks:twilight_prediction"><img class="mc-icon-sm" src="../assets/icons/hostilenetworks/twilight_prediction.png" alt="" loading="lazy"><span>汎用黄昏予測 ×2</span></span><span class="item-pill" title="minecraft:soul_torch"><img class="mc-icon-sm" src="../assets/icons/minecraft/soul_torch.png" alt="" loading="lazy"><span>魂の松明</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:moonworm"><img class="mc-icon-sm" src="../assets/icons/twilightforest/moonworm.png" alt="" loading="lazy"><span>月光虫 ×8</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="プリズマリンの欠片 minecraft:prismarine_shard 作業台（不定形） 汎用オーバーワールド予測 ネザークォーツ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:prismarine_shard">プリズマリンの欠片 ×2</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="hostilenetworks:overworld_prediction"><img class="mc-icon-sm" src="../assets/icons/hostilenetworks/overworld_prediction.png" alt="" loading="lazy"><span>汎用オーバーワールド予測</span></span><span class="item-pill" title="minecraft:quartz"><img class="mc-icon-sm" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span>ネザークォーツ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:prismarine_shard"><img class="mc-icon-sm" src="../assets/icons/minecraft/prismarine_shard.png" alt="" loading="lazy"><span>プリズマリンの欠片 ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="トーチベリー twilightforest:torchberries 作業台（不定形） 汎用黄昏予測 sweet berries">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:torchberries">トーチベリー ×8</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="hostilenetworks:twilight_prediction"><img class="mc-icon-sm" src="../assets/icons/hostilenetworks/twilight_prediction.png" alt="" loading="lazy"><span>汎用黄昏予測</span></span><span class="item-pill" title="minecraft:sweet_berries"><img class="mc-icon-sm" src="../assets/icons/minecraft/sweet_berries.png" alt="" loading="lazy"><span>Sweet Berries</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:torchberries"><img class="mc-icon-sm" src="../assets/icons/twilightforest/torchberries.png" alt="" loading="lazy"><span>トーチベリー ×8</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="カラスの羽根 twilightforest:raven_feather 作業台（不定形） 汎用黄昏予測 羽根">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:raven_feather">カラスの羽根 ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="hostilenetworks:twilight_prediction"><img class="mc-icon-sm" src="../assets/icons/hostilenetworks/twilight_prediction.png" alt="" loading="lazy"><span>汎用黄昏予測</span></span><span class="item-pill" title="minecraft:feather"><img class="mc-icon-sm" src="../assets/icons/minecraft/feather.png" alt="" loading="lazy"><span>羽根</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:raven_feather"><img class="mc-icon-sm" src="../assets/icons/twilightforest/raven_feather.png" alt="" loading="lazy"><span>カラスの羽根 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="葉鋼 twilightforest:steeleaf_ingot 作業台（不定形） 汎用黄昏予測 ×4 #leaves">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:steeleaf_ingot">葉鋼 ×8</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="hostilenetworks:twilight_prediction"><img class="mc-icon-sm" src="../assets/icons/hostilenetworks/twilight_prediction.png" alt="" loading="lazy"><span>汎用黄昏予測 ×4</span></span><span class="item-pill" title="#minecraft:leaves"><span>#leaves</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:steeleaf_ingot"><img class="mc-icon-sm" src="../assets/icons/twilightforest/steeleaf_ingot.png" alt="" loading="lazy"><span>葉鋼 ×8</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="actuallyadditions.html">Actually Additions</a><a class="chip" href="advancedperipherals.html">Advanced Peripherals</a><a class="chip" href="computercraft.html">CC: Tweaked</a><a class="chip" href="cfm_wap.html">CFM Refurbished: Watt about Power?</a><a class="chip" href="cognition.html">Cognition</a><a class="chip" href="compactmachines.html">Compact Machines</a><a class="chip" href="create.html">Create</a><a class="chip" href="createaddition.html">Create Crafts &amp; Additions</a><a class="chip" href="createdeco.html">Create Deco</a><a class="chip" href="createcasing.html">Create Encased</a><a class="chip" href="createultimine.html">Create Ultimine</a><a class="chip" href="bellsandwhistles.html">Create: Bells &amp; Whistles</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

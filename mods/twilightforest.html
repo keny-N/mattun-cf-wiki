@@ -1,0 +1,1004 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Twilight Forest | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / ワールド生成・構造物・ディメンション / <strong>The Twilight Forest</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">ワールド生成・構造物・ディメンション</span>
+      <h1>The Twilight Forest</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">段階的なボス攻略とユニークなダンジョン探索を楽しめる定番の「黄昏の森」ディメンションMOD</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>twilightforest</code></div>
+        <div class="meta-item"><span>バージョン</span><code>4.8.3345</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>1053 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>なし（単独動作または標準APIのみ）</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>twilightforest-1.21.1-4.8.3345-universal.jar</code></div>
+      </div>
+    </section>
+
+    
+        <h2 class="section-title">システム構成・進行フロー図</h2>
+        <div class="diagram-box">
+          <div class="mermaid">
+flowchart LR
+    Portal["1. 2×2の水たまりを花で囲みダイヤを投げ込んでポータル開通"] --> Naga["2. ナーガ → リッチ"]
+    Naga --> Mid["3. ミノッシュルーム → ヒドラ / ナイトファントム → ウルガスト"]
+    Mid --> Final["4. アルファイエティ → 雪の女王 → 巨人・最終城"]
+          </div>
+        </div>
+    
+        <h2 class="section-title">段階別の進め方ガイド</h2>
+        <div class="steps-grid">
+            <div class="step-card">
+              <span class="step-num">STAGE 1</span>
+              <h3>STEP 1：ポータルを開く</h3>
+              <ul><li>地面に2×2の無限水源を作り、周囲12マスを花・草・キノコ等で囲んでダイヤモンドを1個投げ込むとポータルが開く。</li></ul>
+            </div>
+            <div class="step-card">
+              <span class="step-num">STAGE 2</span>
+              <h3>STEP 2：魔法の地図を作って順番に攻略</h3>
+              <ul><li>黄昏の森は前のボスを倒さないと次のエリアに結界が張られているため、まず「魔法の地図」を作ってナーガ→リッチの順に攻略する。</li></ul>
+            </div></div>
+        <div class="notice-banner"><strong>Craftoriaでの攻略ヒント：</strong><ul><li>`Twilight Flavors &amp; Delight` により黄昏の森の食材を使った料理も楽しめます。</li></ul></div>
+    
+        <h2 class="section-title">FTB Quests 収録クエスト（一部抜粋）</h2>
+        <div class="quest-list"><div class="quest-card"><h4>イグニス</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>古代の遺物</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>リヴァイアサン</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>ハービンジャー</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>エンダーガーディアン</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>ネザライトの怪物</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>ヴォイドブロッサム</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>ナイトリッチ</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>オブシディリス</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>ネザーガントレット</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>ナガ</h4><p>Courtyardには障害物がほとんどなく、Nagaはそれらを容易に破壊できる。 Nagaを倒し、その魔法の鱗に触れると、次のエリアに進むことができます。</p></div><div class="quest-card"><h4>リッチ</h4><p>Towerは、ブロックの破壊や敵への攻撃を防ぐ呪文によって保護されています。 入る唯一の方法は、Nagaを倒すことだ。 Lichを倒し、その魔法の笏のいずれかを入手すると、次に探索できる3つのエリアが解放されます： * 沼地 * 雪の森 * 闇の森</p></div></div>
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 74 / 1053 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 1053 件のうち、代表的な 74 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">74</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (13)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (13)</button><button class="chip type-chip" data-type="石切台">石切台 (13)</button><button class="chip type-chip" data-type="drying">drying (13)</button><button class="chip type-chip" data-type="かまど精錬">かまど精錬 (12)</button><button class="chip type-chip" data-type="溶鉱炉">溶鉱炉 (5)</button><button class="chip type-chip" data-type="燻製器">燻製器 (3)</button><button class="chip type-chip" data-type="焚き火調理">焚き火調理 (2)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="リード minecraft:lead 作業台（定形） 糸 糸 糸 迷宮スライムボール 糸">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:lead">リード ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="糸 (minecraft:string)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="糸 (minecraft:string)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot empty"></div><div class="slot" title="糸 (minecraft:string)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="迷宮スライムボール (twilightforest:maze_slime_ball)"><img class="mc-icon" src="../assets/icons/twilightforest/maze_slime_ball.png" alt="" loading="lazy"><span class="slot-label">迷宮スライムボール</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="糸 (minecraft:string)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="リード ×2 (minecraft:lead)">
+            <img class="mc-icon" src="../assets/icons/minecraft/lead.png" alt="" loading="lazy"><span class="slot-label">リード ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="松明 minecraft:torch 作業台（定形） トーチベリー 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:torch">松明 ×5</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="トーチベリー (twilightforest:torchberries)"><img class="mc-icon" src="../assets/icons/twilightforest/torchberries.png" alt="" loading="lazy"><span class="slot-label">トーチベリー</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="松明 ×5 (minecraft:torch)">
+            <img class="mc-icon" src="../assets/icons/minecraft/torch.png" alt="" loading="lazy"><span class="slot-label">松明 ×5</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ロープ twilightforest:rope 作業台（定形） ひげ根 ひげ根 ひげ根">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:rope">ロープ ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ひげ根 (twilightforest:root_strand)"><img class="mc-icon" src="../assets/icons/twilightforest/root_strand.png" alt="" loading="lazy"><span class="slot-label">ひげ根</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="ひげ根 (twilightforest:root_strand)"><img class="mc-icon" src="../assets/icons/twilightforest/root_strand.png" alt="" loading="lazy"><span class="slot-label">ひげ根</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="ひげ根 (twilightforest:root_strand)"><img class="mc-icon" src="../assets/icons/twilightforest/root_strand.png" alt="" loading="lazy"><span class="slot-label">ひげ根</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ロープ ×8 (twilightforest:rope)">
+            <img class="mc-icon" src="../assets/icons/twilightforest/rope.png" alt="" loading="lazy"><span class="slot-label">ロープ ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="粘着ピストン minecraft:sticky_piston 作業台（定形） 迷宮スライムボール ピストン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:sticky_piston">粘着ピストン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="迷宮スライムボール (twilightforest:maze_slime_ball)"><img class="mc-icon" src="../assets/icons/twilightforest/maze_slime_ball.png" alt="" loading="lazy"><span class="slot-label">迷宮スライムボール</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="ピストン (minecraft:piston)"><img class="mc-icon" src="../assets/icons/minecraft/piston.png" alt="" loading="lazy"><span class="slot-label">ピストン</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="粘着ピストン (minecraft:sticky_piston)">
+            <img class="mc-icon" src="../assets/icons/minecraft/sticky_piston.png" alt="" loading="lazy"><span class="slot-label">粘着ピストン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="白紙の迷宮の地図 twilightforest:maze_map 作業台（定形） #paper #paper #paper #paper 迷宮の地図の核 #paper #paper #paper #paper">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:maze_map">白紙の迷宮の地図</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#paper (#c:paper)"><span class="slot-label">#paper</span></div><div class="slot" title="#paper (#c:paper)"><span class="slot-label">#paper</span></div><div class="slot" title="#paper (#c:paper)"><span class="slot-label">#paper</span></div><div class="slot" title="#paper (#c:paper)"><span class="slot-label">#paper</span></div><div class="slot" title="迷宮の地図の核 (twilightforest:maze_map_focus)"><img class="mc-icon" src="../assets/icons/twilightforest/maze_map_focus.png" alt="" loading="lazy"><span class="slot-label">迷宮の地図の核</span></div><div class="slot" title="#paper (#c:paper)"><span class="slot-label">#paper</span></div><div class="slot" title="#paper (#c:paper)"><span class="slot-label">#paper</span></div><div class="slot" title="#paper (#c:paper)"><span class="slot-label">#paper</span></div><div class="slot" title="#paper (#c:paper)"><span class="slot-label">#paper</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="白紙の迷宮の地図 (twilightforest:maze_map)">
+            <img class="mc-icon" src="../assets/icons/twilightforest/maze_map.png" alt="" loading="lazy"><span class="slot-label">白紙の迷宮の地図</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ダークウッドのボート twilightforest:dark_boat 作業台（定形） ダークウッドの板材 ダークウッドの板材 ダークウッドの板材 ダークウッドの板材 ダークウッドの板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:dark_boat">ダークウッドのボート</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ダークウッドの板材 (twilightforest:dark_planks)"><img class="mc-icon" src="../assets/icons/twilightforest/dark_planks.png" alt="" loading="lazy"><span class="slot-label">ダークウッドの板材</span></div><div class="slot empty"></div><div class="slot" title="ダークウッドの板材 (twilightforest:dark_planks)"><img class="mc-icon" src="../assets/icons/twilightforest/dark_planks.png" alt="" loading="lazy"><span class="slot-label">ダークウッドの板材</span></div><div class="slot" title="ダークウッドの板材 (twilightforest:dark_planks)"><img class="mc-icon" src="../assets/icons/twilightforest/dark_planks.png" alt="" loading="lazy"><span class="slot-label">ダークウッドの板材</span></div><div class="slot" title="ダークウッドの板材 (twilightforest:dark_planks)"><img class="mc-icon" src="../assets/icons/twilightforest/dark_planks.png" alt="" loading="lazy"><span class="slot-label">ダークウッドの板材</span></div><div class="slot" title="ダークウッドの板材 (twilightforest:dark_planks)"><img class="mc-icon" src="../assets/icons/twilightforest/dark_planks.png" alt="" loading="lazy"><span class="slot-label">ダークウッドの板材</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ダークウッドのボート (twilightforest:dark_boat)">
+            <img class="mc-icon" src="../assets/icons/twilightforest/dark_boat.png" alt="" loading="lazy"><span class="slot-label">ダークウッドのボート</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ダークウッドのドア twilightforest:dark_door 作業台（定形） ダークウッドの板材 ダークウッドの板材 ダークウッドの板材 ダークウッドの板材 ダークウッドの板材 ダークウッドの板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:dark_door">ダークウッドのドア ×3</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ダークウッドの板材 (twilightforest:dark_planks)"><img class="mc-icon" src="../assets/icons/twilightforest/dark_planks.png" alt="" loading="lazy"><span class="slot-label">ダークウッドの板材</span></div><div class="slot" title="ダークウッドの板材 (twilightforest:dark_planks)"><img class="mc-icon" src="../assets/icons/twilightforest/dark_planks.png" alt="" loading="lazy"><span class="slot-label">ダークウッドの板材</span></div><div class="slot empty"></div><div class="slot" title="ダークウッドの板材 (twilightforest:dark_planks)"><img class="mc-icon" src="../assets/icons/twilightforest/dark_planks.png" alt="" loading="lazy"><span class="slot-label">ダークウッドの板材</span></div><div class="slot" title="ダークウッドの板材 (twilightforest:dark_planks)"><img class="mc-icon" src="../assets/icons/twilightforest/dark_planks.png" alt="" loading="lazy"><span class="slot-label">ダークウッドの板材</span></div><div class="slot empty"></div><div class="slot" title="ダークウッドの板材 (twilightforest:dark_planks)"><img class="mc-icon" src="../assets/icons/twilightforest/dark_planks.png" alt="" loading="lazy"><span class="slot-label">ダークウッドの板材</span></div><div class="slot" title="ダークウッドの板材 (twilightforest:dark_planks)"><img class="mc-icon" src="../assets/icons/twilightforest/dark_planks.png" alt="" loading="lazy"><span class="slot-label">ダークウッドの板材</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ダークウッドのドア ×3 (twilightforest:dark_door)">
+            <img class="mc-icon" src="../assets/icons/twilightforest/dark_door.png" alt="" loading="lazy"><span class="slot-label">ダークウッドのドア ×3</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ダークウッドの看板 twilightforest:dark_sign 作業台（定形） ダークウッドの板材 ダークウッドの板材 ダークウッドの板材 ダークウッドの板材 ダークウッドの板材 ダークウッドの板材 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:dark_sign">ダークウッドの看板 ×3</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ダークウッドの板材 (twilightforest:dark_planks)"><img class="mc-icon" src="../assets/icons/twilightforest/dark_planks.png" alt="" loading="lazy"><span class="slot-label">ダークウッドの板材</span></div><div class="slot" title="ダークウッドの板材 (twilightforest:dark_planks)"><img class="mc-icon" src="../assets/icons/twilightforest/dark_planks.png" alt="" loading="lazy"><span class="slot-label">ダークウッドの板材</span></div><div class="slot" title="ダークウッドの板材 (twilightforest:dark_planks)"><img class="mc-icon" src="../assets/icons/twilightforest/dark_planks.png" alt="" loading="lazy"><span class="slot-label">ダークウッドの板材</span></div><div class="slot" title="ダークウッドの板材 (twilightforest:dark_planks)"><img class="mc-icon" src="../assets/icons/twilightforest/dark_planks.png" alt="" loading="lazy"><span class="slot-label">ダークウッドの板材</span></div><div class="slot" title="ダークウッドの板材 (twilightforest:dark_planks)"><img class="mc-icon" src="../assets/icons/twilightforest/dark_planks.png" alt="" loading="lazy"><span class="slot-label">ダークウッドの板材</span></div><div class="slot" title="ダークウッドの板材 (twilightforest:dark_planks)"><img class="mc-icon" src="../assets/icons/twilightforest/dark_planks.png" alt="" loading="lazy"><span class="slot-label">ダークウッドの板材</span></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ダークウッドの看板 ×3 (twilightforest:dark_sign)">
+            <img class="mc-icon" src="../assets/icons/twilightforest/dark_sign.png" alt="" loading="lazy"><span class="slot-label">ダークウッドの看板 ×3</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ダークウッドの木 twilightforest:dark_wood 作業台（定形） ダークウッドの原木 ダークウッドの原木 ダークウッドの原木 ダークウッドの原木">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:dark_wood">ダークウッドの木 ×3</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ダークウッドの原木 (twilightforest:dark_log)"><img class="mc-icon" src="../assets/icons/twilightforest/dark_log.png" alt="" loading="lazy"><span class="slot-label">ダークウッドの原木</span></div><div class="slot" title="ダークウッドの原木 (twilightforest:dark_log)"><img class="mc-icon" src="../assets/icons/twilightforest/dark_log.png" alt="" loading="lazy"><span class="slot-label">ダークウッドの原木</span></div><div class="slot empty"></div><div class="slot" title="ダークウッドの原木 (twilightforest:dark_log)"><img class="mc-icon" src="../assets/icons/twilightforest/dark_log.png" alt="" loading="lazy"><span class="slot-label">ダークウッドの原木</span></div><div class="slot" title="ダークウッドの原木 (twilightforest:dark_log)"><img class="mc-icon" src="../assets/icons/twilightforest/dark_log.png" alt="" loading="lazy"><span class="slot-label">ダークウッドの原木</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ダークウッドの木 ×3 (twilightforest:dark_wood)">
+            <img class="mc-icon" src="../assets/icons/twilightforest/dark_wood.png" alt="" loading="lazy"><span class="slot-label">ダークウッドの木 ×3</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="白紙の魔法の地図 twilightforest:magic_map 作業台（定形） #paper #paper #paper #paper 魔法の地図の核 #paper #paper #paper #paper">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:magic_map">白紙の魔法の地図</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#paper (#c:paper)"><span class="slot-label">#paper</span></div><div class="slot" title="#paper (#c:paper)"><span class="slot-label">#paper</span></div><div class="slot" title="#paper (#c:paper)"><span class="slot-label">#paper</span></div><div class="slot" title="#paper (#c:paper)"><span class="slot-label">#paper</span></div><div class="slot" title="魔法の地図の核 (twilightforest:magic_map_focus)"><img class="mc-icon" src="../assets/icons/twilightforest/magic_map_focus.png" alt="" loading="lazy"><span class="slot-label">魔法の地図の核</span></div><div class="slot" title="#paper (#c:paper)"><span class="slot-label">#paper</span></div><div class="slot" title="#paper (#c:paper)"><span class="slot-label">#paper</span></div><div class="slot" title="#paper (#c:paper)"><span class="slot-label">#paper</span></div><div class="slot" title="#paper (#c:paper)"><span class="slot-label">#paper</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="白紙の魔法の地図 (twilightforest:magic_map)">
+            <img class="mc-icon" src="../assets/icons/twilightforest/magic_map.png" alt="" loading="lazy"><span class="slot-label">白紙の魔法の地図</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="広口瓶 twilightforest:mason_jar 作業台（定形） ガラス トワイライトオークの原木 ガラス ガラス ガラス ガラス ガラス ガラス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:mason_jar">広口瓶 ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ガラス (minecraft:glass)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラス</span></div><div class="slot" title="トワイライトオークの原木 (twilightforest:twilight_oak_log)"><img class="mc-icon" src="../assets/icons/twilightforest/twilight_oak_log.png" alt="" loading="lazy"><span class="slot-label">トワイライトオークの原木</span></div><div class="slot" title="ガラス (minecraft:glass)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラス</span></div><div class="slot" title="ガラス (minecraft:glass)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラス</span></div><div class="slot empty"></div><div class="slot" title="ガラス (minecraft:glass)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラス</span></div><div class="slot" title="ガラス (minecraft:glass)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラス</span></div><div class="slot" title="ガラス (minecraft:glass)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラス</span></div><div class="slot" title="ガラス (minecraft:glass)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラス</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="広口瓶 ×4 (twilightforest:mason_jar)">
+            <img class="mc-icon" src="../assets/icons/twilightforest/mason_jar.png" alt="" loading="lazy"><span class="slot-label">広口瓶 ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="刻の木のボート twilightforest:time_boat 作業台（定形） 刻の木の板材 刻の木の板材 刻の木の板材 刻の木の板材 刻の木の板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:time_boat">刻の木のボート</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="刻の木の板材 (twilightforest:time_planks)"><img class="mc-icon" src="../assets/icons/twilightforest/time_planks.png" alt="" loading="lazy"><span class="slot-label">刻の木の板材</span></div><div class="slot empty"></div><div class="slot" title="刻の木の板材 (twilightforest:time_planks)"><img class="mc-icon" src="../assets/icons/twilightforest/time_planks.png" alt="" loading="lazy"><span class="slot-label">刻の木の板材</span></div><div class="slot" title="刻の木の板材 (twilightforest:time_planks)"><img class="mc-icon" src="../assets/icons/twilightforest/time_planks.png" alt="" loading="lazy"><span class="slot-label">刻の木の板材</span></div><div class="slot" title="刻の木の板材 (twilightforest:time_planks)"><img class="mc-icon" src="../assets/icons/twilightforest/time_planks.png" alt="" loading="lazy"><span class="slot-label">刻の木の板材</span></div><div class="slot" title="刻の木の板材 (twilightforest:time_planks)"><img class="mc-icon" src="../assets/icons/twilightforest/time_planks.png" alt="" loading="lazy"><span class="slot-label">刻の木の板材</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="刻の木のボート (twilightforest:time_boat)">
+            <img class="mc-icon" src="../assets/icons/twilightforest/time_boat.png" alt="" loading="lazy"><span class="slot-label">刻の木のボート</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="刻の木のドア twilightforest:time_door 作業台（定形） 刻の木の板材 刻の木の板材 刻の木の板材 刻の木の板材 刻の木の板材 刻の木の板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:time_door">刻の木のドア ×3</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="刻の木の板材 (twilightforest:time_planks)"><img class="mc-icon" src="../assets/icons/twilightforest/time_planks.png" alt="" loading="lazy"><span class="slot-label">刻の木の板材</span></div><div class="slot" title="刻の木の板材 (twilightforest:time_planks)"><img class="mc-icon" src="../assets/icons/twilightforest/time_planks.png" alt="" loading="lazy"><span class="slot-label">刻の木の板材</span></div><div class="slot empty"></div><div class="slot" title="刻の木の板材 (twilightforest:time_planks)"><img class="mc-icon" src="../assets/icons/twilightforest/time_planks.png" alt="" loading="lazy"><span class="slot-label">刻の木の板材</span></div><div class="slot" title="刻の木の板材 (twilightforest:time_planks)"><img class="mc-icon" src="../assets/icons/twilightforest/time_planks.png" alt="" loading="lazy"><span class="slot-label">刻の木の板材</span></div><div class="slot empty"></div><div class="slot" title="刻の木の板材 (twilightforest:time_planks)"><img class="mc-icon" src="../assets/icons/twilightforest/time_planks.png" alt="" loading="lazy"><span class="slot-label">刻の木の板材</span></div><div class="slot" title="刻の木の板材 (twilightforest:time_planks)"><img class="mc-icon" src="../assets/icons/twilightforest/time_planks.png" alt="" loading="lazy"><span class="slot-label">刻の木の板材</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="刻の木のドア ×3 (twilightforest:time_door)">
+            <img class="mc-icon" src="../assets/icons/twilightforest/time_door.png" alt="" loading="lazy"><span class="slot-label">刻の木のドア ×3</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="棒 minecraft:stick 作業台（不定形） ひげ根">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:stick">棒</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:root_strand"><img class="mc-icon-sm" src="../assets/icons/twilightforest/root_strand.png" alt="" loading="lazy"><span>ひげ根</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:stick"><img class="mc-icon-sm" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span>棒</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="オークの原木 minecraft:oak_log 作業台（不定形） 巨人の原木">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:oak_log">オークの原木 ×64</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:giant_log"><img class="mc-icon-sm" src="../assets/icons/twilightforest/giant_log.png" alt="" loading="lazy"><span>巨人の原木</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:oak_log"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_log.png" alt="" loading="lazy"><span>オークの原木 ×64</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="red dye minecraft:red_dye 作業台（不定形） 茨のバラ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:red_dye">Red Dye</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:thorn_rose"><img class="mc-icon-sm" src="../assets/icons/twilightforest/thorn_rose.png" alt="" loading="lazy"><span>茨のバラ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:red_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/red_dye.png" alt="" loading="lazy"><span>Red Dye</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="黒曜石 minecraft:obsidian 作業台（不定形） 巨人の黒曜石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:obsidian">黒曜石 ×64</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:giant_obsidian"><img class="mc-icon-sm" src="../assets/icons/twilightforest/giant_obsidian.png" alt="" loading="lazy"><span>巨人の黒曜石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:obsidian"><img class="mc-icon-sm" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span>黒曜石 ×64</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="oak leaves minecraft:oak_leaves 作業台（不定形） 巨人の葉">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:oak_leaves">Oak Leaves ×64</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:giant_leaves"><img class="mc-icon-sm" src="../assets/icons/twilightforest/giant_leaves.png" alt="" loading="lazy"><span>巨人の葉</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:oak_leaves"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_leaves.png" alt="" loading="lazy"><span>Oak Leaves ×64</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="丸石 minecraft:cobblestone 作業台（不定形） 巨人の丸石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:cobblestone">丸石 ×64</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:giant_cobblestone"><img class="mc-icon-sm" src="../assets/icons/twilightforest/giant_cobblestone.png" alt="" loading="lazy"><span>巨人の丸石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:cobblestone"><img class="mc-icon-sm" src="../assets/icons/minecraft/cobblestone.png" alt="" loading="lazy"><span>丸石 ×64</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="magenta dye minecraft:magenta_dye 作業台（不定形） 巨大なスイレン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:magenta_dye">Magenta Dye</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:huge_water_lily"><img class="mc-icon-sm" src="../assets/icons/twilightforest/huge_water_lily.png" alt="" loading="lazy"><span>巨大なスイレン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:magenta_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/magenta_dye.png" alt="" loading="lazy"><span>Magenta Dye</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="マグマクリーム minecraft:magma_cream 作業台（不定形） ブレイズパウダー 迷宮スライムボール">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:magma_cream">マグマクリーム</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:blaze_powder"><img class="mc-icon-sm" src="../assets/icons/minecraft/blaze_powder.png" alt="" loading="lazy"><span>ブレイズパウダー</span></span><span class="item-pill" title="twilightforest:maze_slime_ball"><img class="mc-icon-sm" src="../assets/icons/twilightforest/maze_slime_ball.png" alt="" loading="lazy"><span>迷宮スライムボール</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:magma_cream"><img class="mc-icon-sm" src="../assets/icons/minecraft/magma_cream.png" alt="" loading="lazy"><span>マグマクリーム</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="タンニン twilightforest:tannin 作業台（不定形） ひ弱なトワイライトオークの苗木 ひげ根 トワイライトオークの葉">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:tannin">タンニン</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:twilight_oak_sapling"><img class="mc-icon-sm" src="../assets/icons/twilightforest/twilight_oak_sapling.png" alt="" loading="lazy"><span>ひ弱なトワイライトオークの苗木</span></span><span class="item-pill" title="twilightforest:root_strand"><img class="mc-icon-sm" src="../assets/icons/twilightforest/root_strand.png" alt="" loading="lazy"><span>ひげ根</span></span><span class="item-pill" title="twilightforest:twilight_oak_leaves"><img class="mc-icon-sm" src="../assets/icons/twilightforest/twilight_oak_leaves.png" alt="" loading="lazy"><span>トワイライトオークの葉</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:tannin"><img class="mc-icon-sm" src="../assets/icons/twilightforest/tannin.png" alt="" loading="lazy"><span>タンニン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="銅インゴット minecraft:copper_ingot 作業台（不定形） #nuggets/copper ×9">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:copper_ingot">銅インゴット</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:nuggets/copper"><span>#nuggets/copper ×9</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:copper_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span>銅インゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="白紙の迷宮／鉱石の地図 twilightforest:ore_map 作業台（不定形） 白紙の迷宮の地図 #storage blocks/diamond #storage blocks/gold #storage blocks/iron">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:ore_map">白紙の迷宮／鉱石の地図</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:maze_map"><img class="mc-icon-sm" src="../assets/icons/twilightforest/maze_map.png" alt="" loading="lazy"><span>白紙の迷宮の地図</span></span><span class="item-pill" title="#c:storage_blocks/diamond"><span>#storage blocks/diamond</span></span><span class="item-pill" title="#c:storage_blocks/gold"><span>#storage blocks/gold</span></span><span class="item-pill" title="#c:storage_blocks/iron"><span>#storage blocks/iron</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:ore_map"><img class="mc-icon-sm" src="../assets/icons/twilightforest/ore_map.png" alt="" loading="lazy"><span>白紙の迷宮／鉱石の地図</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="カーミナイト twilightforest:carminite 作業台（不定形） カーミナイトブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:carminite">カーミナイト ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:carminite_block"><img class="mc-icon-sm" src="../assets/icons/twilightforest/carminite_block.png" alt="" loading="lazy"><span>カーミナイトブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:carminite"><img class="mc-icon-sm" src="../assets/icons/twilightforest/carminite.png" alt="" loading="lazy"><span>カーミナイト ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="カーミナイト twilightforest:carminite 作業台（不定形） ボーラーエッセンス ×4 レッドストーン ×4 ガストの涙">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:carminite">カーミナイト</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:borer_essence"><img class="mc-icon-sm" src="../assets/icons/twilightforest/borer_essence.png" alt="" loading="lazy"><span>ボーラーエッセンス ×4</span></span><span class="item-pill" title="#c:dusts/redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン ×4</span></span><span class="item-pill" title="minecraft:ghast_tear"><img class="mc-icon-sm" src="../assets/icons/minecraft/ghast_tear.png" alt="" loading="lazy"><span>ガストの涙</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:carminite"><img class="mc-icon-sm" src="../assets/icons/twilightforest/carminite.png" alt="" loading="lazy"><span>カーミナイト</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="金塊 minecraft:gold_nugget 溶鉱炉 金の鉱石ベリー">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:gold_nugget">金塊</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:gold_berry"><img class="mc-icon-sm" src="../assets/icons/twilightforest/gold_berry.png" alt="" loading="lazy"><span>金の鉱石ベリー</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:gold_nugget"><img class="mc-icon-sm" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span>金塊</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="鉄塊 minecraft:iron_nugget 溶鉱炉 鉄の鉱石ベリー">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:iron_nugget">鉄塊</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:iron_berry"><img class="mc-icon-sm" src="../assets/icons/twilightforest/iron_berry.png" alt="" loading="lazy"><span>鉄の鉱石ベリー</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:iron_nugget"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span>鉄塊</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="銅塊 twilightforest:copper_nugget 溶鉱炉 銅の鉱石ベリー">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:copper_nugget">銅塊</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:copper_berry"><img class="mc-icon-sm" src="../assets/icons/twilightforest/copper_berry.png" alt="" loading="lazy"><span>銅の鉱石ベリー</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:copper_nugget"><img class="mc-icon-sm" src="../assets/icons/twilightforest/copper_nugget.png" alt="" loading="lazy"><span>銅塊</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="樹鉄インゴット twilightforest:ironwood_ingot 溶鉱炉 樹鉄の素">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:ironwood_ingot">樹鉄インゴット</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:raw_ironwood"><img class="mc-icon-sm" src="../assets/icons/twilightforest/raw_ironwood.png" alt="" loading="lazy"><span>樹鉄の素</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:ironwood_ingot"><img class="mc-icon-sm" src="../assets/icons/twilightforest/ironwood_ingot.png" alt="" loading="lazy"><span>樹鉄インゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="ナイトメタルインゴット twilightforest:knightmetal_ingot 溶鉱炉 鎧の欠片の塊">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:knightmetal_ingot">ナイトメタルインゴット</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:armor_shard_cluster"><img class="mc-icon-sm" src="../assets/icons/twilightforest/armor_shard_cluster.png" alt="" loading="lazy"><span>鎧の欠片の塊</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:knightmetal_ingot"><img class="mc-icon-sm" src="../assets/icons/twilightforest/knightmetal_ingot.png" alt="" loading="lazy"><span>ナイトメタルインゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="焚き火調理" data-search="ミーフステーキ twilightforest:cooked_meef 焚き火調理 生のミノ肉">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:cooked_meef">ミーフステーキ</span>
+        <span class="badge">焚き火調理</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:raw_meef"><img class="mc-icon-sm" src="../assets/icons/twilightforest/raw_meef.png" alt="" loading="lazy"><span>生のミノ肉</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:cooked_meef"><img class="mc-icon-sm" src="../assets/icons/twilightforest/cooked_meef.png" alt="" loading="lazy"><span>ミーフステーキ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="焚き火調理" data-search="鹿肉ステーキ twilightforest:cooked_venison 焚き火調理 生の鹿肉">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:cooked_venison">鹿肉ステーキ</span>
+        <span class="badge">焚き火調理</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:raw_venison"><img class="mc-icon-sm" src="../assets/icons/twilightforest/raw_venison.png" alt="" loading="lazy"><span>生の鹿肉</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:cooked_venison"><img class="mc-icon-sm" src="../assets/icons/twilightforest/cooked_venison.png" alt="" loading="lazy"><span>鹿肉ステーキ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="金塊 minecraft:gold_nugget かまど精錬 金の鉱石ベリー">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:gold_nugget">金塊</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:gold_berry"><img class="mc-icon-sm" src="../assets/icons/twilightforest/gold_berry.png" alt="" loading="lazy"><span>金の鉱石ベリー</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:gold_nugget"><img class="mc-icon-sm" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span>金塊</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="鉄塊 minecraft:iron_nugget かまど精錬 鉄の鉱石ベリー">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:iron_nugget">鉄塊</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:iron_berry"><img class="mc-icon-sm" src="../assets/icons/twilightforest/iron_berry.png" alt="" loading="lazy"><span>鉄の鉱石ベリー</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:iron_nugget"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span>鉄塊</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="ミーフステーキ twilightforest:cooked_meef かまど精錬 生のミノ肉">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:cooked_meef">ミーフステーキ</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:raw_meef"><img class="mc-icon-sm" src="../assets/icons/twilightforest/raw_meef.png" alt="" loading="lazy"><span>生のミノ肉</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:cooked_meef"><img class="mc-icon-sm" src="../assets/icons/twilightforest/cooked_meef.png" alt="" loading="lazy"><span>ミーフステーキ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="銅塊 twilightforest:copper_nugget かまど精錬 銅の鉱石ベリー">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:copper_nugget">銅塊</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:copper_berry"><img class="mc-icon-sm" src="../assets/icons/twilightforest/copper_berry.png" alt="" loading="lazy"><span>銅の鉱石ベリー</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:copper_nugget"><img class="mc-icon-sm" src="../assets/icons/twilightforest/copper_nugget.png" alt="" loading="lazy"><span>銅塊</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="鹿肉ステーキ twilightforest:cooked_venison かまど精錬 生の鹿肉">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:cooked_venison">鹿肉ステーキ</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:raw_venison"><img class="mc-icon-sm" src="../assets/icons/twilightforest/raw_venison.png" alt="" loading="lazy"><span>生の鹿肉</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:cooked_venison"><img class="mc-icon-sm" src="../assets/icons/twilightforest/cooked_venison.png" alt="" loading="lazy"><span>鹿肉ステーキ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="樹鉄インゴット twilightforest:ironwood_ingot かまど精錬 樹鉄の素">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:ironwood_ingot">樹鉄インゴット</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:raw_ironwood"><img class="mc-icon-sm" src="../assets/icons/twilightforest/raw_ironwood.png" alt="" loading="lazy"><span>樹鉄の素</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:ironwood_ingot"><img class="mc-icon-sm" src="../assets/icons/twilightforest/ironwood_ingot.png" alt="" loading="lazy"><span>樹鉄インゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="ひび割れたメイズストーンレンガ twilightforest:cracked_mazestone かまど精錬 メイズストーンレンガ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:cracked_mazestone">ひび割れたメイズストーンレンガ</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:mazestone_brick"><img class="mc-icon-sm" src="../assets/icons/twilightforest/mazestone_brick.png" alt="" loading="lazy"><span>メイズストーンレンガ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:cracked_mazestone"><img class="mc-icon-sm" src="../assets/icons/twilightforest/cracked_mazestone.png" alt="" loading="lazy"><span>ひび割れたメイズストーンレンガ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="ナイトメタルインゴット twilightforest:knightmetal_ingot かまど精錬 鎧の欠片の塊">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:knightmetal_ingot">ナイトメタルインゴット</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:armor_shard_cluster"><img class="mc-icon-sm" src="../assets/icons/twilightforest/armor_shard_cluster.png" alt="" loading="lazy"><span>鎧の欠片の塊</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:knightmetal_ingot"><img class="mc-icon-sm" src="../assets/icons/twilightforest/knightmetal_ingot.png" alt="" loading="lazy"><span>ナイトメタルインゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="ひび割れたアンダーブリック twilightforest:cracked_underbrick かまど精錬 アンダーブリック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:cracked_underbrick">ひび割れたアンダーブリック</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:underbrick"><img class="mc-icon-sm" src="../assets/icons/twilightforest/underbrick.png" alt="" loading="lazy"><span>アンダーブリック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:cracked_underbrick"><img class="mc-icon-sm" src="../assets/icons/twilightforest/cracked_underbrick.png" alt="" loading="lazy"><span>ひび割れたアンダーブリック</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="ひび割れたキャッスルレンガ twilightforest:cracked_castle_brick かまど精錬 キャッスルレンガ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:cracked_castle_brick">ひび割れたキャッスルレンガ</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:castle_brick"><img class="mc-icon-sm" src="../assets/icons/twilightforest/castle_brick.png" alt="" loading="lazy"><span>キャッスルレンガ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:cracked_castle_brick"><img class="mc-icon-sm" src="../assets/icons/twilightforest/cracked_castle_brick.png" alt="" loading="lazy"><span>ひび割れたキャッスルレンガ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="ひび割れた彫刻入りのナーガストーン twilightforest:cracked_etched_nagastone かまど精錬 彫刻入りのナーガストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:cracked_etched_nagastone">ひび割れた彫刻入りのナーガストーン</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:etched_nagastone"><img class="mc-icon-sm" src="../assets/icons/twilightforest/etched_nagastone.png" alt="" loading="lazy"><span>彫刻入りのナーガストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:cracked_etched_nagastone"><img class="mc-icon-sm" src="../assets/icons/twilightforest/cracked_etched_nagastone.png" alt="" loading="lazy"><span>ひび割れた彫刻入りのナーガストーン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="ひび割れたナーガストーンの柱 twilightforest:cracked_nagastone_pillar かまど精錬 ナーガストーンの柱">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:cracked_nagastone_pillar">ひび割れたナーガストーンの柱</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:nagastone_pillar"><img class="mc-icon-sm" src="../assets/icons/twilightforest/nagastone_pillar.png" alt="" loading="lazy"><span>ナーガストーンの柱</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:cracked_nagastone_pillar"><img class="mc-icon-sm" src="../assets/icons/twilightforest/cracked_nagastone_pillar.png" alt="" loading="lazy"><span>ひび割れたナーガストーンの柱</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="燻製器" data-search="ミーフステーキ twilightforest:cooked_meef 燻製器 生のミノ肉">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:cooked_meef">ミーフステーキ</span>
+        <span class="badge">燻製器</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:raw_meef"><img class="mc-icon-sm" src="../assets/icons/twilightforest/raw_meef.png" alt="" loading="lazy"><span>生のミノ肉</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:cooked_meef"><img class="mc-icon-sm" src="../assets/icons/twilightforest/cooked_meef.png" alt="" loading="lazy"><span>ミーフステーキ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="燻製器" data-search="鹿肉ステーキ twilightforest:cooked_venison 燻製器 生の鹿肉">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:cooked_venison">鹿肉ステーキ</span>
+        <span class="badge">燻製器</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:raw_venison"><img class="mc-icon-sm" src="../assets/icons/twilightforest/raw_venison.png" alt="" loading="lazy"><span>生の鹿肉</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:cooked_venison"><img class="mc-icon-sm" src="../assets/icons/twilightforest/cooked_venison.png" alt="" loading="lazy"><span>鹿肉ステーキ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="燻製器" data-search="ひび割れたタワーウッドの板材 twilightforest:cracked_towerwood 燻製器 タワーウッドの板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:cracked_towerwood">ひび割れたタワーウッドの板材</span>
+        <span class="badge">燻製器</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:towerwood"><img class="mc-icon-sm" src="../assets/icons/twilightforest/towerwood.png" alt="" loading="lazy"><span>タワーウッドの板材</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:cracked_towerwood"><img class="mc-icon-sm" src="../assets/icons/twilightforest/cracked_towerwood.png" alt="" loading="lazy"><span>ひび割れたタワーウッドの板材</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="タワーウッドの板材 twilightforest:towerwood 石切台 ダークウッドの原木">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:towerwood">タワーウッドの板材</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:dark_log"><img class="mc-icon-sm" src="../assets/icons/twilightforest/dark_log.png" alt="" loading="lazy"><span>ダークウッドの原木</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:towerwood"><img class="mc-icon-sm" src="../assets/icons/twilightforest/towerwood.png" alt="" loading="lazy"><span>タワーウッドの板材</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="タワーウッドの板材 twilightforest:towerwood 石切台 ダークウッドの木">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:towerwood">タワーウッドの板材</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:dark_wood"><img class="mc-icon-sm" src="../assets/icons/twilightforest/dark_wood.png" alt="" loading="lazy"><span>ダークウッドの木</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:towerwood"><img class="mc-icon-sm" src="../assets/icons/twilightforest/towerwood.png" alt="" loading="lazy"><span>タワーウッドの板材</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="螺旋状の石レンガ twilightforest:spiral_bricks 石切台 石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:spiral_bricks">螺旋状の石レンガ</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:stone"><img class="mc-icon-sm" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span>石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:spiral_bricks"><img class="mc-icon-sm" src="../assets/icons/twilightforest/spiral_bricks.png" alt="" loading="lazy"><span>螺旋状の石レンガ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="ねじれ模様の石 twilightforest:twisted_stone 石切台 石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:twisted_stone">ねじれ模様の石</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:stone"><img class="mc-icon-sm" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span>石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:twisted_stone"><img class="mc-icon-sm" src="../assets/icons/twilightforest/twisted_stone.png" alt="" loading="lazy"><span>ねじれ模様の石</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="hollow oak log twilightforest:hollow_oak_log 石切台 オークの原木">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:hollow_oak_log">Hollow Oak Log</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:oak_log"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_log.png" alt="" loading="lazy"><span>オークの原木</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:hollow_oak_log"><img class="mc-icon-sm" src="../assets/icons/twilightforest/hollow_oak_log.png" alt="" loading="lazy"><span>Hollow Oak Log</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="hollow dark log twilightforest:hollow_dark_log 石切台 ダークウッドの原木">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:hollow_dark_log">Hollow Dark Log</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:dark_log"><img class="mc-icon-sm" src="../assets/icons/twilightforest/dark_log.png" alt="" loading="lazy"><span>ダークウッドの原木</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:hollow_dark_log"><img class="mc-icon-sm" src="../assets/icons/twilightforest/hollow_dark_log.png" alt="" loading="lazy"><span>Hollow Dark Log</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="hollow time log twilightforest:hollow_time_log 石切台 刻の木の原木">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:hollow_time_log">Hollow Time Log</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:time_log"><img class="mc-icon-sm" src="../assets/icons/twilightforest/time_log.png" alt="" loading="lazy"><span>刻の木の原木</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:hollow_time_log"><img class="mc-icon-sm" src="../assets/icons/twilightforest/hollow_time_log.png" alt="" loading="lazy"><span>Hollow Time Log</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="メイズストーンレンガ twilightforest:mazestone_brick 石切台 モザイク模様のメイズストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:mazestone_brick">メイズストーンレンガ</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:mazestone_mosaic"><img class="mc-icon-sm" src="../assets/icons/twilightforest/mazestone_mosaic.png" alt="" loading="lazy"><span>モザイク模様のメイズストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:mazestone_brick"><img class="mc-icon-sm" src="../assets/icons/twilightforest/mazestone_brick.png" alt="" loading="lazy"><span>メイズストーンレンガ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="メイズストーンレンガ twilightforest:mazestone_brick 石切台 装飾入りのメイズストーンレンガ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:mazestone_brick">メイズストーンレンガ</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:decorative_mazestone"><img class="mc-icon-sm" src="../assets/icons/twilightforest/decorative_mazestone.png" alt="" loading="lazy"><span>装飾入りのメイズストーンレンガ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:mazestone_brick"><img class="mc-icon-sm" src="../assets/icons/twilightforest/mazestone_brick.png" alt="" loading="lazy"><span>メイズストーンレンガ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="メイズストーンレンガ twilightforest:mazestone_brick 石切台 メイズストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:mazestone_brick">メイズストーンレンガ</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:mazestone"><img class="mc-icon-sm" src="../assets/icons/twilightforest/mazestone.png" alt="" loading="lazy"><span>メイズストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:mazestone_brick"><img class="mc-icon-sm" src="../assets/icons/twilightforest/mazestone_brick.png" alt="" loading="lazy"><span>メイズストーンレンガ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="メイズストーンレンガ twilightforest:mazestone_brick 石切台 研がれたメイズストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:mazestone_brick">メイズストーンレンガ</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:cut_mazestone"><img class="mc-icon-sm" src="../assets/icons/twilightforest/cut_mazestone.png" alt="" loading="lazy"><span>研がれたメイズストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:mazestone_brick"><img class="mc-icon-sm" src="../assets/icons/twilightforest/mazestone_brick.png" alt="" loading="lazy"><span>メイズストーンレンガ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="メイズストーンレンガ twilightforest:mazestone_brick 石切台 ボーダー模様のメイズストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:mazestone_brick">メイズストーンレンガ</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:mazestone_border"><img class="mc-icon-sm" src="../assets/icons/twilightforest/mazestone_border.png" alt="" loading="lazy"><span>ボーダー模様のメイズストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:mazestone_brick"><img class="mc-icon-sm" src="../assets/icons/twilightforest/mazestone_brick.png" alt="" loading="lazy"><span>メイズストーンレンガ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="hollow birch log twilightforest:hollow_birch_log 石切台 birch log">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:hollow_birch_log">Hollow Birch Log</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:birch_log"><img class="mc-icon-sm" src="../assets/icons/minecraft/birch_log.png" alt="" loading="lazy"><span>Birch Log</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:hollow_birch_log"><img class="mc-icon-sm" src="../assets/icons/twilightforest/hollow_birch_log.png" alt="" loading="lazy"><span>Hollow Birch Log</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="drying" data-search="clay minecraft:clay drying mud">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:clay">Clay</span>
+        <span class="badge">drying</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:mud"><img class="mc-icon-sm" src="../assets/icons/minecraft/mud.png" alt="" loading="lazy"><span>Mud</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:clay"><img class="mc-icon-sm" src="../assets/icons/minecraft/clay.png" alt="" loading="lazy"><span>Clay</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="drying" data-search="sponge minecraft:sponge drying wet sponge">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:sponge">Sponge</span>
+        <span class="badge">drying</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:wet_sponge"><img class="mc-icon-sm" src="../assets/icons/minecraft/wet_sponge.png" alt="" loading="lazy"><span>Wet Sponge</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:sponge"><img class="mc-icon-sm" src="../assets/icons/minecraft/sponge.png" alt="" loading="lazy"><span>Sponge</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="drying" data-search="dead bush minecraft:dead_bush drying #saplings">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:dead_bush">Dead Bush</span>
+        <span class="badge">drying</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#minecraft:saplings"><span>#saplings</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:dead_bush"><img class="mc-icon-sm" src="../assets/icons/minecraft/dead_bush.png" alt="" loading="lazy"><span>Dead Bush</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="drying" data-search="乾燥したコンブ minecraft:dried_kelp drying コンブ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:dried_kelp">乾燥したコンブ</span>
+        <span class="badge">drying</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:kelp"><img class="mc-icon-sm" src="../assets/icons/minecraft/kelp.png" alt="" loading="lazy"><span>コンブ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:dried_kelp"><img class="mc-icon-sm" src="../assets/icons/minecraft/dried_kelp.png" alt="" loading="lazy"><span>乾燥したコンブ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="drying" data-search="鱈のジャーキー twilightforest:cod_jerky drying 生鱈">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:cod_jerky">鱈のジャーキー</span>
+        <span class="badge">drying</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:cod"><img class="mc-icon-sm" src="../assets/icons/minecraft/cod.png" alt="" loading="lazy"><span>生鱈</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:cod_jerky"><img class="mc-icon-sm" src="../assets/icons/twilightforest/cod_jerky.png" alt="" loading="lazy"><span>鱈のジャーキー</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="drying" data-search="dead fire coral minecraft:dead_fire_coral drying fire coral">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:dead_fire_coral">Dead Fire Coral</span>
+        <span class="badge">drying</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:fire_coral"><img class="mc-icon-sm" src="../assets/icons/minecraft/fire_coral.png" alt="" loading="lazy"><span>Fire Coral</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:dead_fire_coral"><img class="mc-icon-sm" src="../assets/icons/minecraft/dead_fire_coral.png" alt="" loading="lazy"><span>Dead Fire Coral</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="drying" data-search="dead horn coral minecraft:dead_horn_coral drying horn coral">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:dead_horn_coral">Dead Horn Coral</span>
+        <span class="badge">drying</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:horn_coral"><img class="mc-icon-sm" src="../assets/icons/minecraft/horn_coral.png" alt="" loading="lazy"><span>Horn Coral</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:dead_horn_coral"><img class="mc-icon-sm" src="../assets/icons/minecraft/dead_horn_coral.png" alt="" loading="lazy"><span>Dead Horn Coral</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="drying" data-search="dead tube coral minecraft:dead_tube_coral drying tube coral">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:dead_tube_coral">Dead Tube Coral</span>
+        <span class="badge">drying</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:tube_coral"><img class="mc-icon-sm" src="../assets/icons/minecraft/tube_coral.png" alt="" loading="lazy"><span>Tube Coral</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:dead_tube_coral"><img class="mc-icon-sm" src="../assets/icons/minecraft/dead_tube_coral.png" alt="" loading="lazy"><span>Dead Tube Coral</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="drying" data-search="ビーフジャーキー twilightforest:beef_jerky drying 生の牛肉">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:beef_jerky">ビーフジャーキー</span>
+        <span class="badge">drying</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:beef"><img class="mc-icon-sm" src="../assets/icons/minecraft/beef.png" alt="" loading="lazy"><span>生の牛肉</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:beef_jerky"><img class="mc-icon-sm" src="../assets/icons/twilightforest/beef_jerky.png" alt="" loading="lazy"><span>ビーフジャーキー</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="drying" data-search="フグのジャーキー twilightforest:fugu_jerky drying pufferfish">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:fugu_jerky">フグのジャーキー</span>
+        <span class="badge">drying</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:pufferfish"><img class="mc-icon-sm" src="../assets/icons/minecraft/pufferfish.png" alt="" loading="lazy"><span>Pufferfish</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:fugu_jerky"><img class="mc-icon-sm" src="../assets/icons/twilightforest/fugu_jerky.png" alt="" loading="lazy"><span>フグのジャーキー</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="drying" data-search="ミーフジャーキー twilightforest:meef_jerky drying 生のミノ肉">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:meef_jerky">ミーフジャーキー</span>
+        <span class="badge">drying</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="twilightforest:raw_meef"><img class="mc-icon-sm" src="../assets/icons/twilightforest/raw_meef.png" alt="" loading="lazy"><span>生のミノ肉</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:meef_jerky"><img class="mc-icon-sm" src="../assets/icons/twilightforest/meef_jerky.png" alt="" loading="lazy"><span>ミーフジャーキー</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="drying" data-search="ポークジャーキー twilightforest:pork_jerky drying 生の豚肉">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="twilightforest:pork_jerky">ポークジャーキー</span>
+        <span class="badge">drying</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:porkchop"><img class="mc-icon-sm" src="../assets/icons/minecraft/porkchop.png" alt="" loading="lazy"><span>生の豚肉</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="twilightforest:pork_jerky"><img class="mc-icon-sm" src="../assets/icons/twilightforest/pork_jerky.png" alt="" loading="lazy"><span>ポークジャーキー</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="drying" data-search="dead brain coral minecraft:dead_brain_coral drying brain coral">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:dead_brain_coral">Dead Brain Coral</span>
+        <span class="badge">drying</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:brain_coral"><img class="mc-icon-sm" src="../assets/icons/minecraft/brain_coral.png" alt="" loading="lazy"><span>Brain Coral</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:dead_brain_coral"><img class="mc-icon-sm" src="../assets/icons/minecraft/dead_brain_coral.png" alt="" loading="lazy"><span>Dead Brain Coral</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="woodwevegot.html">All the Wood We&#x27;ve Got</a><a class="chip" href="biolith.html">Biolith</a><a class="chip" href="crystal_chronicles.html">CrystalChronicles</a><a class="chip" href="desert_oasis.html">Desert Oasis</a><a class="chip" href="eternal_starlight.html">Eternal Starlight</a><a class="chip" href="hopo.html">HopoBetterMineshaft</a><a class="chip" href="hoporp.html">HopoBetterRuinedPortals</a><a class="chip" href="hopour.html">HopoBetterUnderwaterRuins</a><a class="chip" href="jamd.html">Just Another Mining Dimension</a><a class="chip" href="javd.html">Just Another Void Dimension</a><a class="chip" href="lithostitched.html">Lithostitched</a><a class="chip" href="lootintegration_townsandtowers.html">lootintegration_townsandtowers mod</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Immersive Aircraft | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 移動・テレポート / <strong>Immersive Aircraft</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">移動・テレポート</span>
+      <h1>Immersive Aircraft</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">複葉機・飛行船・ジャイロダインなどレトロな航空機をクラフトして大空を探索・輸送できる乗り物MOD</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>immersive_aircraft</code></div>
+        <div class="meta-item"><span>バージョン</span><code>1.5.0+1.21.1</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>27 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>なし（単独動作または標準APIのみ）</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>immersive_aircraft-1.5.0+1.21.1-neoforge.jar</code></div>
+      </div>
+    </section>
+
+    
+        <h2 class="section-title">システム構成・進行フロー図</h2>
+        <div class="diagram-box">
+          <div class="mermaid">
+flowchart LR
+    Parts["1. 帆・エンジン・プロペラ等のパーツをクラフト"] --> Craft["2. 航空機本体を作成 (ジャイロダイン / 飛行船 / 複葉機)"]
+    Craft --> Fly["3. 燃料 (石炭等) とアップグレードを入れて飛行"]
+          </div>
+        </div>
+    
+        <h2 class="section-title">段階別の進め方ガイド</h2>
+        <div class="steps-grid">
+            <div class="step-card">
+              <span class="step-num">STAGE 1</span>
+              <h3>STEP 1：最初の機体（ジャイロダイン／飛行船）</h3>
+              <ul><li>序盤は燃料不要の「ジャイロダイン」や、チェストを積めて安定性の高い「飛行船（Airship）」がおすすめ。</li></ul>
+            </div>
+            <div class="step-card">
+              <span class="step-num">STAGE 2</span>
+              <h3>STEP 2：強化パーツで高速・長距離化</h3>
+              <ul><li>エンジン強化や追加インベントリなどのアップグレードを機体インベントリに装着すると性能が大きく上がる。</li></ul>
+            </div></div>
+        <div class="notice-banner"><strong>Craftoriaでの攻略ヒント：</strong><ul><li>機体はシフト＋右クリックでインベントリを開いて燃料やアップグレードを入れられます。</li></ul></div>
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 27 / 27 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 27 件のうち、代表的な 27 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">27</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (27)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="船体 immersive_aircraft:hull 作業台（定形） 任意の原木 任意の原木 任意の原木 鉄インゴット 鉄インゴット 鉄インゴット 任意の原木 任意の原木 任意の原木">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="immersive_aircraft:hull">船体</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="任意の原木 (#minecraft:logs)"><img class="mc-icon" src="../assets/icons/minecraft/oak_log.png" alt="" loading="lazy"><span class="slot-label">任意の原木</span></div><div class="slot" title="任意の原木 (#minecraft:logs)"><img class="mc-icon" src="../assets/icons/minecraft/oak_log.png" alt="" loading="lazy"><span class="slot-label">任意の原木</span></div><div class="slot" title="任意の原木 (#minecraft:logs)"><img class="mc-icon" src="../assets/icons/minecraft/oak_log.png" alt="" loading="lazy"><span class="slot-label">任意の原木</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="任意の原木 (#minecraft:logs)"><img class="mc-icon" src="../assets/icons/minecraft/oak_log.png" alt="" loading="lazy"><span class="slot-label">任意の原木</span></div><div class="slot" title="任意の原木 (#minecraft:logs)"><img class="mc-icon" src="../assets/icons/minecraft/oak_log.png" alt="" loading="lazy"><span class="slot-label">任意の原木</span></div><div class="slot" title="任意の原木 (#minecraft:logs)"><img class="mc-icon" src="../assets/icons/minecraft/oak_log.png" alt="" loading="lazy"><span class="slot-label">任意の原木</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="船体 (immersive_aircraft:hull)">
+            <img class="mc-icon" src="../assets/icons/immersive_aircraft/hull.png" alt="" loading="lazy"><span class="slot-label">船体</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="帆 immersive_aircraft:sail 作業台（定形） white carpet white carpet 糸 white carpet white carpet 糸 white carpet white carpet 糸">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="immersive_aircraft:sail">帆</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="White Carpet (minecraft:white_carpet)"><img class="mc-icon" src="../assets/icons/minecraft/white_carpet.png" alt="" loading="lazy"><span class="slot-label">White Carpet</span></div><div class="slot" title="White Carpet (minecraft:white_carpet)"><img class="mc-icon" src="../assets/icons/minecraft/white_carpet.png" alt="" loading="lazy"><span class="slot-label">White Carpet</span></div><div class="slot" title="糸 (minecraft:string)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="White Carpet (minecraft:white_carpet)"><img class="mc-icon" src="../assets/icons/minecraft/white_carpet.png" alt="" loading="lazy"><span class="slot-label">White Carpet</span></div><div class="slot" title="White Carpet (minecraft:white_carpet)"><img class="mc-icon" src="../assets/icons/minecraft/white_carpet.png" alt="" loading="lazy"><span class="slot-label">White Carpet</span></div><div class="slot" title="糸 (minecraft:string)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="White Carpet (minecraft:white_carpet)"><img class="mc-icon" src="../assets/icons/minecraft/white_carpet.png" alt="" loading="lazy"><span class="slot-label">White Carpet</span></div><div class="slot" title="White Carpet (minecraft:white_carpet)"><img class="mc-icon" src="../assets/icons/minecraft/white_carpet.png" alt="" loading="lazy"><span class="slot-label">White Carpet</span></div><div class="slot" title="糸 (minecraft:string)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="帆 (immersive_aircraft:sail)">
+            <img class="mc-icon" src="../assets/icons/immersive_aircraft/sail.png" alt="" loading="lazy"><span class="slot-label">帆</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ボイラー immersive_aircraft:boiler 作業台（定形） 銅インゴット 銅インゴット 銅インゴット 銅インゴット 銅インゴット 銅インゴット かまど 銅インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="immersive_aircraft:boiler">ボイラー</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="銅インゴット (minecraft:copper_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="銅インゴット (minecraft:copper_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="銅インゴット (minecraft:copper_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="銅インゴット (minecraft:copper_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot empty"></div><div class="slot" title="銅インゴット (minecraft:copper_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="銅インゴット (minecraft:copper_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="かまど (minecraft:furnace)"><img class="mc-icon" src="../assets/icons/minecraft/furnace.png" alt="" loading="lazy"><span class="slot-label">かまど</span></div><div class="slot" title="銅インゴット (minecraft:copper_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ボイラー (immersive_aircraft:boiler)">
+            <img class="mc-icon" src="../assets/icons/immersive_aircraft/boiler.png" alt="" loading="lazy"><span class="slot-label">ボイラー</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="エンジン immersive_aircraft:engine 作業台（定形） 丸石 ピストン blast furnace ピストン 丸石 ボイラー 丸石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="immersive_aircraft:engine">エンジン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="丸石 (minecraft:cobblestone)"><img class="mc-icon" src="../assets/icons/minecraft/cobblestone.png" alt="" loading="lazy"><span class="slot-label">丸石</span></div><div class="slot empty"></div><div class="slot" title="ピストン (minecraft:piston)"><img class="mc-icon" src="../assets/icons/minecraft/piston.png" alt="" loading="lazy"><span class="slot-label">ピストン</span></div><div class="slot" title="Blast Furnace (minecraft:blast_furnace)"><img class="mc-icon" src="../assets/icons/minecraft/blast_furnace.png" alt="" loading="lazy"><span class="slot-label">Blast Furnace</span></div><div class="slot" title="ピストン (minecraft:piston)"><img class="mc-icon" src="../assets/icons/minecraft/piston.png" alt="" loading="lazy"><span class="slot-label">ピストン</span></div><div class="slot" title="丸石 (minecraft:cobblestone)"><img class="mc-icon" src="../assets/icons/minecraft/cobblestone.png" alt="" loading="lazy"><span class="slot-label">丸石</span></div><div class="slot" title="ボイラー (immersive_aircraft:boiler)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/boiler.png" alt="" loading="lazy"><span class="slot-label">ボイラー</span></div><div class="slot" title="丸石 (minecraft:cobblestone)"><img class="mc-icon" src="../assets/icons/minecraft/cobblestone.png" alt="" loading="lazy"><span class="slot-label">丸石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="エンジン (immersive_aircraft:engine)">
+            <img class="mc-icon" src="../assets/icons/immersive_aircraft/engine.png" alt="" loading="lazy"><span class="slot-label">エンジン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="飛行船 immersive_aircraft:airship 作業台（定形） 帆 帆 帆 帆 帆 帆 船体 船体 エンジン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="immersive_aircraft:airship">飛行船</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="帆 (immersive_aircraft:sail)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/sail.png" alt="" loading="lazy"><span class="slot-label">帆</span></div><div class="slot" title="帆 (immersive_aircraft:sail)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/sail.png" alt="" loading="lazy"><span class="slot-label">帆</span></div><div class="slot" title="帆 (immersive_aircraft:sail)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/sail.png" alt="" loading="lazy"><span class="slot-label">帆</span></div><div class="slot" title="帆 (immersive_aircraft:sail)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/sail.png" alt="" loading="lazy"><span class="slot-label">帆</span></div><div class="slot" title="帆 (immersive_aircraft:sail)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/sail.png" alt="" loading="lazy"><span class="slot-label">帆</span></div><div class="slot" title="帆 (immersive_aircraft:sail)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/sail.png" alt="" loading="lazy"><span class="slot-label">帆</span></div><div class="slot" title="船体 (immersive_aircraft:hull)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/hull.png" alt="" loading="lazy"><span class="slot-label">船体</span></div><div class="slot" title="船体 (immersive_aircraft:hull)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/hull.png" alt="" loading="lazy"><span class="slot-label">船体</span></div><div class="slot" title="エンジン (immersive_aircraft:engine)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/engine.png" alt="" loading="lazy"><span class="slot-label">エンジン</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="飛行船 (immersive_aircraft:airship)">
+            <img class="mc-icon" src="../assets/icons/immersive_aircraft/airship.png" alt="" loading="lazy"><span class="slot-label">飛行船</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="複葉機 immersive_aircraft:biplane 作業台（定形） 船体 船体 エンジン プロペラ 船体">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="immersive_aircraft:biplane">複葉機</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="船体 (immersive_aircraft:hull)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/hull.png" alt="" loading="lazy"><span class="slot-label">船体</span></div><div class="slot empty"></div><div class="slot" title="船体 (immersive_aircraft:hull)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/hull.png" alt="" loading="lazy"><span class="slot-label">船体</span></div><div class="slot" title="エンジン (immersive_aircraft:engine)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/engine.png" alt="" loading="lazy"><span class="slot-label">エンジン</span></div><div class="slot" title="プロペラ (immersive_aircraft:propeller)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/propeller.png" alt="" loading="lazy"><span class="slot-label">プロペラ</span></div><div class="slot empty"></div><div class="slot" title="船体 (immersive_aircraft:hull)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/hull.png" alt="" loading="lazy"><span class="slot-label">船体</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="複葉機 (immersive_aircraft:biplane)">
+            <img class="mc-icon" src="../assets/icons/immersive_aircraft/biplane.png" alt="" loading="lazy"><span class="slot-label">複葉機</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="飛行艦 immersive_aircraft:warship 作業台（定形） 帆 船体 帆 エンジン 貨物飛行船 エンジン 船体 産業用歯車 船体">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="immersive_aircraft:warship">飛行艦</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="帆 (immersive_aircraft:sail)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/sail.png" alt="" loading="lazy"><span class="slot-label">帆</span></div><div class="slot" title="船体 (immersive_aircraft:hull)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/hull.png" alt="" loading="lazy"><span class="slot-label">船体</span></div><div class="slot" title="帆 (immersive_aircraft:sail)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/sail.png" alt="" loading="lazy"><span class="slot-label">帆</span></div><div class="slot" title="エンジン (immersive_aircraft:engine)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/engine.png" alt="" loading="lazy"><span class="slot-label">エンジン</span></div><div class="slot" title="貨物飛行船 (immersive_aircraft:cargo_airship)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/cargo_airship.png" alt="" loading="lazy"><span class="slot-label">貨物飛行船</span></div><div class="slot" title="エンジン (immersive_aircraft:engine)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/engine.png" alt="" loading="lazy"><span class="slot-label">エンジン</span></div><div class="slot" title="船体 (immersive_aircraft:hull)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/hull.png" alt="" loading="lazy"><span class="slot-label">船体</span></div><div class="slot" title="産業用歯車 (immersive_aircraft:industrial_gears)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/industrial_gears.png" alt="" loading="lazy"><span class="slot-label">産業用歯車</span></div><div class="slot" title="船体 (immersive_aircraft:hull)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/hull.png" alt="" loading="lazy"><span class="slot-label">船体</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="飛行艦 (immersive_aircraft:warship)">
+            <img class="mc-icon" src="../assets/icons/immersive_aircraft/warship.png" alt="" loading="lazy"><span class="slot-label">飛行艦</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="爆弾倉 immersive_aircraft:bomb_bay 作業台（定形） 鉄インゴット tnt 鉄インゴット 鉄インゴット 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="immersive_aircraft:bomb_bay">爆弾倉</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="TNT (minecraft:tnt)"><img class="mc-icon" src="../assets/icons/minecraft/tnt.png" alt="" loading="lazy"><span class="slot-label">TNT</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="爆弾倉 (immersive_aircraft:bomb_bay)">
+            <img class="mc-icon" src="../assets/icons/immersive_aircraft/bomb_bay.png" alt="" loading="lazy"><span class="slot-label">爆弾倉</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ジャイロダイン immersive_aircraft:gyrodyne 作業台（定形） 帆 船体 プロペラ 船体 帆">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="immersive_aircraft:gyrodyne">ジャイロダイン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="帆 (immersive_aircraft:sail)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/sail.png" alt="" loading="lazy"><span class="slot-label">帆</span></div><div class="slot empty"></div><div class="slot" title="船体 (immersive_aircraft:hull)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/hull.png" alt="" loading="lazy"><span class="slot-label">船体</span></div><div class="slot" title="プロペラ (immersive_aircraft:propeller)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/propeller.png" alt="" loading="lazy"><span class="slot-label">プロペラ</span></div><div class="slot" title="船体 (immersive_aircraft:hull)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/hull.png" alt="" loading="lazy"><span class="slot-label">船体</span></div><div class="slot empty"></div><div class="slot" title="帆 (immersive_aircraft:sail)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/sail.png" alt="" loading="lazy"><span class="slot-label">帆</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ジャイロダイン (immersive_aircraft:gyrodyne)">
+            <img class="mc-icon" src="../assets/icons/immersive_aircraft/gyrodyne.png" alt="" loading="lazy"><span class="slot-label">ジャイロダイン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ジャイロスコープ immersive_aircraft:gyroscope 作業台（定形） コンパレーター コンパス コンパレーター">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="immersive_aircraft:gyroscope">ジャイロスコープ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="コンパレーター (minecraft:comparator)"><img class="mc-icon" src="../assets/icons/minecraft/comparator.png" alt="" loading="lazy"><span class="slot-label">コンパレーター</span></div><div class="slot" title="コンパス (minecraft:compass)"><img class="mc-icon" src="../assets/icons/minecraft/compass.png" alt="" loading="lazy"><span class="slot-label">コンパス</span></div><div class="slot" title="コンパレーター (minecraft:comparator)"><img class="mc-icon" src="../assets/icons/minecraft/comparator.png" alt="" loading="lazy"><span class="slot-label">コンパレーター</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ジャイロスコープ (immersive_aircraft:gyroscope)">
+            <img class="mc-icon" src="../assets/icons/immersive_aircraft/gyroscope.png" alt="" loading="lazy"><span class="slot-label">ジャイロスコープ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="プロペラ immersive_aircraft:propeller 作業台（定形） 鉄インゴット 鉄インゴット 鉄インゴット 鉄インゴット 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="immersive_aircraft:propeller">プロペラ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="プロペラ (immersive_aircraft:propeller)">
+            <img class="mc-icon" src="../assets/icons/immersive_aircraft/propeller.png" alt="" loading="lazy"><span class="slot-label">プロペラ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="望遠鏡 immersive_aircraft:telescope 作業台（定形） spyglass 銅インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="immersive_aircraft:telescope">望遠鏡</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Spyglass (minecraft:spyglass)"><img class="mc-icon" src="../assets/icons/minecraft/spyglass.png" alt="" loading="lazy"><span class="slot-label">Spyglass</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="銅インゴット (minecraft:copper_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="望遠鏡 (immersive_aircraft:telescope)">
+            <img class="mc-icon" src="../assets/icons/immersive_aircraft/telescope.png" alt="" loading="lazy"><span class="slot-label">望遠鏡</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="エコエンジン immersive_aircraft:eco_engine 作業台（定形） スライムボール 金インゴット スライムボール 金インゴット エンジン 金インゴット レンガ レンガ レンガ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="immersive_aircraft:eco_engine">エコエンジン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="スライムボール (minecraft:slime_ball)"><img class="mc-icon" src="../assets/icons/minecraft/slime_ball.png" alt="" loading="lazy"><span class="slot-label">スライムボール</span></div><div class="slot" title="金インゴット (minecraft:gold_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="スライムボール (minecraft:slime_ball)"><img class="mc-icon" src="../assets/icons/minecraft/slime_ball.png" alt="" loading="lazy"><span class="slot-label">スライムボール</span></div><div class="slot" title="金インゴット (minecraft:gold_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="エンジン (immersive_aircraft:engine)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/engine.png" alt="" loading="lazy"><span class="slot-label">エンジン</span></div><div class="slot" title="金インゴット (minecraft:gold_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="エコエンジン (immersive_aircraft:eco_engine)">
+            <img class="mc-icon" src="../assets/icons/immersive_aircraft/eco_engine.png" alt="" loading="lazy"><span class="slot-label">エコエンジン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="クワッドローター immersive_aircraft:quadrocopter 作業台（定形） プロペラ bamboo プロペラ bamboo エンジン bamboo プロペラ bamboo プロペラ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="immersive_aircraft:quadrocopter">クワッドローター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="プロペラ (immersive_aircraft:propeller)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/propeller.png" alt="" loading="lazy"><span class="slot-label">プロペラ</span></div><div class="slot" title="Bamboo (minecraft:bamboo)"><img class="mc-icon" src="../assets/icons/minecraft/bamboo.png" alt="" loading="lazy"><span class="slot-label">Bamboo</span></div><div class="slot" title="プロペラ (immersive_aircraft:propeller)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/propeller.png" alt="" loading="lazy"><span class="slot-label">プロペラ</span></div><div class="slot" title="Bamboo (minecraft:bamboo)"><img class="mc-icon" src="../assets/icons/minecraft/bamboo.png" alt="" loading="lazy"><span class="slot-label">Bamboo</span></div><div class="slot" title="エンジン (immersive_aircraft:engine)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/engine.png" alt="" loading="lazy"><span class="slot-label">エンジン</span></div><div class="slot" title="Bamboo (minecraft:bamboo)"><img class="mc-icon" src="../assets/icons/minecraft/bamboo.png" alt="" loading="lazy"><span class="slot-label">Bamboo</span></div><div class="slot" title="プロペラ (immersive_aircraft:propeller)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/propeller.png" alt="" loading="lazy"><span class="slot-label">プロペラ</span></div><div class="slot" title="Bamboo (minecraft:bamboo)"><img class="mc-icon" src="../assets/icons/minecraft/bamboo.png" alt="" loading="lazy"><span class="slot-label">Bamboo</span></div><div class="slot" title="プロペラ (immersive_aircraft:propeller)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/propeller.png" alt="" loading="lazy"><span class="slot-label">プロペラ</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="クワッドローター (immersive_aircraft:quadrocopter)">
+            <img class="mc-icon" src="../assets/icons/immersive_aircraft/quadrocopter.png" alt="" loading="lazy"><span class="slot-label">クワッドローター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="鋼鉄製ボイラー immersive_aircraft:steel_boiler 作業台（定形） 鉄インゴット 鉄インゴット 鉄インゴット 鉄インゴット ボイラー 鉄インゴット 鉄インゴット blast furnace 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="immersive_aircraft:steel_boiler">鋼鉄製ボイラー</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="ボイラー (immersive_aircraft:boiler)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/boiler.png" alt="" loading="lazy"><span class="slot-label">ボイラー</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="Blast Furnace (minecraft:blast_furnace)"><img class="mc-icon" src="../assets/icons/minecraft/blast_furnace.png" alt="" loading="lazy"><span class="slot-label">Blast Furnace</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="鋼鉄製ボイラー (immersive_aircraft:steel_boiler)">
+            <img class="mc-icon" src="../assets/icons/immersive_aircraft/steel_boiler.png" alt="" loading="lazy"><span class="slot-label">鋼鉄製ボイラー</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="頑丈なパイプ immersive_aircraft:sturdy_pipes 作業台（定形） 銅インゴット 鉄インゴット 銅インゴット 鉄インゴット 銅インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="immersive_aircraft:sturdy_pipes">頑丈なパイプ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="銅インゴット (minecraft:copper_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="銅インゴット (minecraft:copper_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="銅インゴット (minecraft:copper_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="頑丈なパイプ (immersive_aircraft:sturdy_pipes)">
+            <img class="mc-icon" src="../assets/icons/immersive_aircraft/sturdy_pipes.png" alt="" loading="lazy"><span class="slot-label">頑丈なパイプ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="竹ホッパー immersive_aircraft:bamboo_hopper 作業台（定形） 複葉機 船体 複葉機 bamboo block エンジン bamboo block bamboo block bamboo block bamboo block">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="immersive_aircraft:bamboo_hopper">竹ホッパー</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="複葉機 (immersive_aircraft:biplane)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/biplane.png" alt="" loading="lazy"><span class="slot-label">複葉機</span></div><div class="slot" title="船体 (immersive_aircraft:hull)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/hull.png" alt="" loading="lazy"><span class="slot-label">船体</span></div><div class="slot" title="複葉機 (immersive_aircraft:biplane)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/biplane.png" alt="" loading="lazy"><span class="slot-label">複葉機</span></div><div class="slot" title="Bamboo Block (minecraft:bamboo_block)"><img class="mc-icon" src="../assets/icons/minecraft/bamboo_block.png" alt="" loading="lazy"><span class="slot-label">Bamboo Block</span></div><div class="slot" title="エンジン (immersive_aircraft:engine)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/engine.png" alt="" loading="lazy"><span class="slot-label">エンジン</span></div><div class="slot" title="Bamboo Block (minecraft:bamboo_block)"><img class="mc-icon" src="../assets/icons/minecraft/bamboo_block.png" alt="" loading="lazy"><span class="slot-label">Bamboo Block</span></div><div class="slot" title="Bamboo Block (minecraft:bamboo_block)"><img class="mc-icon" src="../assets/icons/minecraft/bamboo_block.png" alt="" loading="lazy"><span class="slot-label">Bamboo Block</span></div><div class="slot" title="Bamboo Block (minecraft:bamboo_block)"><img class="mc-icon" src="../assets/icons/minecraft/bamboo_block.png" alt="" loading="lazy"><span class="slot-label">Bamboo Block</span></div><div class="slot" title="Bamboo Block (minecraft:bamboo_block)"><img class="mc-icon" src="../assets/icons/minecraft/bamboo_block.png" alt="" loading="lazy"><span class="slot-label">Bamboo Block</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="竹ホッパー (immersive_aircraft:bamboo_hopper)">
+            <img class="mc-icon" src="../assets/icons/immersive_aircraft/bamboo_hopper.png" alt="" loading="lazy"><span class="slot-label">竹ホッパー</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="貨物飛行船 immersive_aircraft:cargo_airship 作業台（定形） チェスト 飛行船 チェスト チェスト 船体 チェスト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="immersive_aircraft:cargo_airship">貨物飛行船</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="チェスト (minecraft:chest)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">チェスト</span></div><div class="slot" title="飛行船 (immersive_aircraft:airship)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/airship.png" alt="" loading="lazy"><span class="slot-label">飛行船</span></div><div class="slot" title="チェスト (minecraft:chest)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">チェスト</span></div><div class="slot" title="チェスト (minecraft:chest)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">チェスト</span></div><div class="slot" title="船体 (immersive_aircraft:hull)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/hull.png" alt="" loading="lazy"><span class="slot-label">船体</span></div><div class="slot" title="チェスト (minecraft:chest)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">チェスト</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="貨物飛行船 (immersive_aircraft:cargo_airship)">
+            <img class="mc-icon" src="../assets/icons/immersive_aircraft/cargo_airship.png" alt="" loading="lazy"><span class="slot-label">貨物飛行船</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="電子ジャイロスコープ immersive_aircraft:gyroscope_hud 作業台（定形） 金塊 glass pane 金塊 金インゴット redstone lamp 金インゴット note block ジャイロスコープ lever">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="immersive_aircraft:gyroscope_hud">電子ジャイロスコープ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="金塊 (minecraft:gold_nugget)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="Glass Pane (minecraft:glass_pane)"><img class="mc-icon" src="../assets/icons/minecraft/glass_pane.png" alt="" loading="lazy"><span class="slot-label">Glass Pane</span></div><div class="slot" title="金塊 (minecraft:gold_nugget)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="金インゴット (minecraft:gold_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="Redstone Lamp (minecraft:redstone_lamp)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_lamp.png" alt="" loading="lazy"><span class="slot-label">Redstone Lamp</span></div><div class="slot" title="金インゴット (minecraft:gold_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="Note Block (minecraft:note_block)"><img class="mc-icon" src="../assets/icons/minecraft/note_block.png" alt="" loading="lazy"><span class="slot-label">Note Block</span></div><div class="slot" title="ジャイロスコープ (immersive_aircraft:gyroscope)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/gyroscope.png" alt="" loading="lazy"><span class="slot-label">ジャイロスコープ</span></div><div class="slot" title="Lever (minecraft:lever)"><img class="mc-icon" src="../assets/icons/minecraft/lever.png" alt="" loading="lazy"><span class="slot-label">Lever</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="電子ジャイロスコープ (immersive_aircraft:gyroscope_hud)">
+            <img class="mc-icon" src="../assets/icons/immersive_aircraft/gyroscope_hud.png" alt="" loading="lazy"><span class="slot-label">電子ジャイロスコープ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ネザーエンジン immersive_aircraft:nether_engine 作業台（定形） マグマクリーム ネザライトインゴット マグマクリーム ブレイズロッド エンジン ブレイズロッド nether brick nether brick nether brick">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="immersive_aircraft:nether_engine">ネザーエンジン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="マグマクリーム (minecraft:magma_cream)"><img class="mc-icon" src="../assets/icons/minecraft/magma_cream.png" alt="" loading="lazy"><span class="slot-label">マグマクリーム</span></div><div class="slot" title="ネザライトインゴット (minecraft:netherite_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span class="slot-label">ネザライトインゴット</span></div><div class="slot" title="マグマクリーム (minecraft:magma_cream)"><img class="mc-icon" src="../assets/icons/minecraft/magma_cream.png" alt="" loading="lazy"><span class="slot-label">マグマクリーム</span></div><div class="slot" title="ブレイズロッド (minecraft:blaze_rod)"><img class="mc-icon" src="../assets/icons/minecraft/blaze_rod.png" alt="" loading="lazy"><span class="slot-label">ブレイズロッド</span></div><div class="slot" title="エンジン (immersive_aircraft:engine)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/engine.png" alt="" loading="lazy"><span class="slot-label">エンジン</span></div><div class="slot" title="ブレイズロッド (minecraft:blaze_rod)"><img class="mc-icon" src="../assets/icons/minecraft/blaze_rod.png" alt="" loading="lazy"><span class="slot-label">ブレイズロッド</span></div><div class="slot" title="Nether Brick (minecraft:nether_brick)"><img class="mc-icon" src="../assets/icons/minecraft/nether_brick.png" alt="" loading="lazy"><span class="slot-label">Nether Brick</span></div><div class="slot" title="Nether Brick (minecraft:nether_brick)"><img class="mc-icon" src="../assets/icons/minecraft/nether_brick.png" alt="" loading="lazy"><span class="slot-label">Nether Brick</span></div><div class="slot" title="Nether Brick (minecraft:nether_brick)"><img class="mc-icon" src="../assets/icons/minecraft/nether_brick.png" alt="" loading="lazy"><span class="slot-label">Nether Brick</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ネザーエンジン (immersive_aircraft:nether_engine)">
+            <img class="mc-icon" src="../assets/icons/immersive_aircraft/nether_engine.png" alt="" loading="lazy"><span class="slot-label">ネザーエンジン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ロータリー・キャノン immersive_aircraft:rotary_cannon 作業台（定形） ディスペンサー 産業用歯車 銅インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="immersive_aircraft:rotary_cannon">ロータリー・キャノン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="ディスペンサー (minecraft:dispenser)"><img class="mc-icon" src="../assets/icons/minecraft/dispenser.png" alt="" loading="lazy"><span class="slot-label">ディスペンサー</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="産業用歯車 (immersive_aircraft:industrial_gears)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/industrial_gears.png" alt="" loading="lazy"><span class="slot-label">産業用歯車</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="銅インゴット (minecraft:copper_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ロータリー・キャノン (immersive_aircraft:rotary_cannon)">
+            <img class="mc-icon" src="../assets/icons/immersive_aircraft/rotary_cannon.png" alt="" loading="lazy"><span class="slot-label">ロータリー・キャノン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ヘビークロスボウ immersive_aircraft:heavy_crossbow 作業台（定形） crossbow tripwire hook 任意の原木">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="immersive_aircraft:heavy_crossbow">ヘビークロスボウ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Crossbow (minecraft:crossbow)"><img class="mc-icon" src="../assets/icons/minecraft/crossbow.png" alt="" loading="lazy"><span class="slot-label">Crossbow</span></div><div class="slot" title="Tripwire Hook (minecraft:tripwire_hook)"><img class="mc-icon" src="../assets/icons/minecraft/tripwire_hook.png" alt="" loading="lazy"><span class="slot-label">Tripwire Hook</span></div><div class="slot empty"></div><div class="slot" title="任意の原木 (#minecraft:logs)"><img class="mc-icon" src="../assets/icons/minecraft/oak_log.png" alt="" loading="lazy"><span class="slot-label">任意の原木</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ヘビークロスボウ (immersive_aircraft:heavy_crossbow)">
+            <img class="mc-icon" src="../assets/icons/immersive_aircraft/heavy_crossbow.png" alt="" loading="lazy"><span class="slot-label">ヘビークロスボウ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="高度なジャイロスコープ immersive_aircraft:gyroscope_dials 作業台（定形） 時計 時計 時計 note block ジャイロスコープ lever">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="immersive_aircraft:gyroscope_dials">高度なジャイロスコープ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="時計 (minecraft:clock)"><img class="mc-icon" src="../assets/icons/minecraft/clock.png" alt="" loading="lazy"><span class="slot-label">時計</span></div><div class="slot" title="時計 (minecraft:clock)"><img class="mc-icon" src="../assets/icons/minecraft/clock.png" alt="" loading="lazy"><span class="slot-label">時計</span></div><div class="slot" title="時計 (minecraft:clock)"><img class="mc-icon" src="../assets/icons/minecraft/clock.png" alt="" loading="lazy"><span class="slot-label">時計</span></div><div class="slot" title="Note Block (minecraft:note_block)"><img class="mc-icon" src="../assets/icons/minecraft/note_block.png" alt="" loading="lazy"><span class="slot-label">Note Block</span></div><div class="slot" title="ジャイロスコープ (immersive_aircraft:gyroscope)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/gyroscope.png" alt="" loading="lazy"><span class="slot-label">ジャイロスコープ</span></div><div class="slot" title="Lever (minecraft:lever)"><img class="mc-icon" src="../assets/icons/minecraft/lever.png" alt="" loading="lazy"><span class="slot-label">Lever</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="高度なジャイロスコープ (immersive_aircraft:gyroscope_dials)">
+            <img class="mc-icon" src="../assets/icons/immersive_aircraft/gyroscope_dials.png" alt="" loading="lazy"><span class="slot-label">高度なジャイロスコープ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="産業用歯車 immersive_aircraft:industrial_gears 作業台（定形） 鉄インゴット 鉄インゴット 銅インゴット lever 鉄インゴット 銅インゴット 銅インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="immersive_aircraft:industrial_gears">産業用歯車</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="銅インゴット (minecraft:copper_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="Lever (minecraft:lever)"><img class="mc-icon" src="../assets/icons/minecraft/lever.png" alt="" loading="lazy"><span class="slot-label">Lever</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="銅インゴット (minecraft:copper_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="銅インゴット (minecraft:copper_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="産業用歯車 (immersive_aircraft:industrial_gears)">
+            <img class="mc-icon" src="../assets/icons/immersive_aircraft/industrial_gears.png" alt="" loading="lazy"><span class="slot-label">産業用歯車</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="強化プロペラ immersive_aircraft:enhanced_propeller 作業台（定形） 銅インゴット 銅インゴット プロペラ 銅インゴット 銅インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="immersive_aircraft:enhanced_propeller">強化プロペラ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="銅インゴット (minecraft:copper_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="銅インゴット (minecraft:copper_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="プロペラ (immersive_aircraft:propeller)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/propeller.png" alt="" loading="lazy"><span class="slot-label">プロペラ</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="銅インゴット (minecraft:copper_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="銅インゴット (minecraft:copper_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="強化プロペラ (immersive_aircraft:enhanced_propeller)">
+            <img class="mc-icon" src="../assets/icons/immersive_aircraft/enhanced_propeller.png" alt="" loading="lazy"><span class="slot-label">強化プロペラ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="船体補強 immersive_aircraft:hull_reinforcement 作業台（定形） 鉄インゴット 鉄インゴット 鉄インゴット 船体 船体 船体 鉄インゴット 鉄インゴット 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="immersive_aircraft:hull_reinforcement">船体補強</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="船体 (immersive_aircraft:hull)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/hull.png" alt="" loading="lazy"><span class="slot-label">船体</span></div><div class="slot" title="船体 (immersive_aircraft:hull)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/hull.png" alt="" loading="lazy"><span class="slot-label">船体</span></div><div class="slot" title="船体 (immersive_aircraft:hull)"><img class="mc-icon" src="../assets/icons/immersive_aircraft/hull.png" alt="" loading="lazy"><span class="slot-label">船体</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="船体補強 (immersive_aircraft:hull_reinforcement)">
+            <img class="mc-icon" src="../assets/icons/immersive_aircraft/hull_reinforcement.png" alt="" loading="lazy"><span class="slot-label">船体補強</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="改良型の降着装置 immersive_aircraft:improved_landing_gear 作業台（定形） 鉄インゴット 鉄インゴット 石炭 石炭 鉄インゴット 石炭 石炭">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="immersive_aircraft:improved_landing_gear">改良型の降着装置</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="石炭 (minecraft:coal)"><img class="mc-icon" src="../assets/icons/minecraft/coal.png" alt="" loading="lazy"><span class="slot-label">石炭</span></div><div class="slot" title="石炭 (minecraft:coal)"><img class="mc-icon" src="../assets/icons/minecraft/coal.png" alt="" loading="lazy"><span class="slot-label">石炭</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="石炭 (minecraft:coal)"><img class="mc-icon" src="../assets/icons/minecraft/coal.png" alt="" loading="lazy"><span class="slot-label">石炭</span></div><div class="slot" title="石炭 (minecraft:coal)"><img class="mc-icon" src="../assets/icons/minecraft/coal.png" alt="" loading="lazy"><span class="slot-label">石炭</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="改良型の降着装置 (immersive_aircraft:improved_landing_gear)">
+            <img class="mc-icon" src="../assets/icons/immersive_aircraft/improved_landing_gear.png" alt="" loading="lazy"><span class="slot-label">改良型の降着装置</span>
+          </div>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="bridgingmod.html">Bridging Mod</a><a class="chip" href="create_hypertube.html">Create Hypertube</a><a class="chip" href="jumpoverfences.html">Jump Over Fences</a><a class="chip" href="jumpboat.html">Jumpy Boats</a><a class="chip" href="naturescompass.html">Nature&#x27;s Compass</a><a class="chip" href="netherportalfix.html">NetherPortalFix</a><a class="chip" href="tempad.html">Tempad</a><a class="chip" href="waystones.html">Waystones</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

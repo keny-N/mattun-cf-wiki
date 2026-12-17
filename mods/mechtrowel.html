@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mech Trowel | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 建築・装飾・ツール / <strong>Mech Trowel</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">建築・装飾・ツール</span>
+      <h1>Mech Trowel</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">パレット登録したブロックを割合指定でランダム配置できる建築コテ＋杖機能</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>mechtrowel</code></div>
+        <div class="meta-item"><span>バージョン</span><code>1.4.0</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>13 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>なし（単独動作または標準APIのみ）</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>mechtrowel-1.4.0-1.21.1-neoforge.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 13 / 13 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 13 件のうち、代表的な 13 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">13</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (7)</button><button class="chip type-chip" data-type="鍛冶台（強化）">鍛冶台（強化） (6)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="メカ・トロウェル mechtrowel:mech_trowel 作業台（定形） 鉄インゴット 鉄ブロック 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mechtrowel:mech_trowel">メカ・トロウェル</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" title="鉄ブロック (minecraft:iron_block)"><img class="mc-icon" src="../assets/icons/minecraft/iron_block.png" alt="" loading="lazy"><span class="slot-label">鉄ブロック</span></div><div class="slot empty"></div><div class="slot" title="棒 (minecraft:stick)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="メカ・トロウェル (mechtrowel:mech_trowel)">
+            <img class="mc-icon" src="../assets/icons/mechtrowel/mech_trowel.png" alt="" loading="lazy"><span class="slot-label">メカ・トロウェル</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="rs連携テンプレート mechtrowel:rs_template 作業台（定形） processor binding quartz enriched iron wireless transmitter quartz enriched iron quartz enriched iron">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mechtrowel:rs_template">RS連携テンプレート</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="Processor Binding (refinedstorage:processor_binding)"><span class="slot-label">Processor Binding</span></div><div class="slot empty"></div><div class="slot" title="Quartz Enriched Iron (refinedstorage:quartz_enriched_iron)"><span class="slot-label">Quartz Enriched Iron</span></div><div class="slot" title="Wireless Transmitter (refinedstorage:wireless_transmitter)"><span class="slot-label">Wireless Transmitter</span></div><div class="slot" title="Quartz Enriched Iron (refinedstorage:quartz_enriched_iron)"><span class="slot-label">Quartz Enriched Iron</span></div><div class="slot empty"></div><div class="slot" title="Quartz Enriched Iron (refinedstorage:quartz_enriched_iron)"><span class="slot-label">Quartz Enriched Iron</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="RS連携テンプレート (mechtrowel:rs_template)">
+            <img class="mc-icon" src="../assets/icons/mechtrowel/rs_template.png" alt="" loading="lazy"><span class="slot-label">RS連携テンプレート</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ae2連携テンプレート mechtrowel:ae2_template 作業台（定形） 演算プロセッサ スカイストーンダスト 無線受信機 スカイストーンダスト スカイストーンダスト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mechtrowel:ae2_template">AE2連携テンプレート</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="演算プロセッサ (ae2:calculation_processor)"><img class="mc-icon" src="../assets/icons/ae2/calculation_processor.png" alt="" loading="lazy"><span class="slot-label">演算プロセッサ</span></div><div class="slot empty"></div><div class="slot" title="スカイストーンダスト (ae2:sky_dust)"><img class="mc-icon" src="../assets/icons/ae2/sky_dust.png" alt="" loading="lazy"><span class="slot-label">スカイストーンダスト</span></div><div class="slot" title="無線受信機 (ae2:wireless_receiver)"><img class="mc-icon" src="../assets/icons/ae2/wireless_receiver.png" alt="" loading="lazy"><span class="slot-label">無線受信機</span></div><div class="slot" title="スカイストーンダスト (ae2:sky_dust)"><img class="mc-icon" src="../assets/icons/ae2/sky_dust.png" alt="" loading="lazy"><span class="slot-label">スカイストーンダスト</span></div><div class="slot empty"></div><div class="slot" title="スカイストーンダスト (ae2:sky_dust)"><img class="mc-icon" src="../assets/icons/ae2/sky_dust.png" alt="" loading="lazy"><span class="slot-label">スカイストーンダスト</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="AE2連携テンプレート (mechtrowel:ae2_template)">
+            <img class="mc-icon" src="../assets/icons/mechtrowel/ae2_template.png" alt="" loading="lazy"><span class="slot-label">AE2連携テンプレート</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ワンドテンプレート mechtrowel:wand_template 作業台（定形） ピストン エンダーパール ピストン 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mechtrowel:wand_template">ワンドテンプレート</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="ピストン (minecraft:piston)"><img class="mc-icon" src="../assets/icons/minecraft/piston.png" alt="" loading="lazy"><span class="slot-label">ピストン</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="エンダーパール (minecraft:ender_pearl)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="ピストン (minecraft:piston)"><img class="mc-icon" src="../assets/icons/minecraft/piston.png" alt="" loading="lazy"><span class="slot-label">ピストン</span></div><div class="slot" title="棒 (minecraft:stick)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ワンドテンプレート (mechtrowel:wand_template)">
+            <img class="mc-icon" src="../assets/icons/mechtrowel/wand_template.png" alt="" loading="lazy"><span class="slot-label">ワンドテンプレート</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="リーチ延長テンプレート mechtrowel:reach_upgrade_template 作業台（定形） 粘着ピストン netherite upgrade smithing template 粘着ピストン ピストン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mechtrowel:reach_upgrade_template">リーチ延長テンプレート</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="粘着ピストン (minecraft:sticky_piston)"><img class="mc-icon" src="../assets/icons/minecraft/sticky_piston.png" alt="" loading="lazy"><span class="slot-label">粘着ピストン</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="Netherite Upgrade Smithing Template (minecraft:netherite_upgrade_smithing_template)"><img class="mc-icon" src="../assets/icons/minecraft/netherite_upgrade_smithing_template.png" alt="" loading="lazy"><span class="slot-label">Netherite Upgrade Smithing Template</span></div><div class="slot" title="粘着ピストン (minecraft:sticky_piston)"><img class="mc-icon" src="../assets/icons/minecraft/sticky_piston.png" alt="" loading="lazy"><span class="slot-label">粘着ピストン</span></div><div class="slot" title="ピストン (minecraft:piston)"><img class="mc-icon" src="../assets/icons/minecraft/piston.png" alt="" loading="lazy"><span class="slot-label">ピストン</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="リーチ延長テンプレート (mechtrowel:reach_upgrade_template)">
+            <img class="mc-icon" src="../assets/icons/mechtrowel/reach_upgrade_template.png" alt="" loading="lazy"><span class="slot-label">リーチ延長テンプレート</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ワンド容量テンプレート mechtrowel:wand_capacity_template 作業台（定形） チェスト チェスト ネザライトインゴット チェスト チェスト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mechtrowel:wand_capacity_template">ワンド容量テンプレート</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="チェスト (minecraft:chest)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">チェスト</span></div><div class="slot empty"></div><div class="slot" title="チェスト (minecraft:chest)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">チェスト</span></div><div class="slot" title="ネザライトインゴット (minecraft:netherite_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span class="slot-label">ネザライトインゴット</span></div><div class="slot" title="チェスト (minecraft:chest)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">チェスト</span></div><div class="slot empty"></div><div class="slot" title="チェスト (minecraft:chest)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">チェスト</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ワンド容量テンプレート (mechtrowel:wand_capacity_template)">
+            <img class="mc-icon" src="../assets/icons/mechtrowel/wand_capacity_template.png" alt="" loading="lazy"><span class="slot-label">ワンド容量テンプレート</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="バリアント変換テンプレート mechtrowel:variant_conversion_template 作業台（定形） 作業台 stonecutter エンダーパール stonecutter 作業台">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mechtrowel:variant_conversion_template">バリアント変換テンプレート</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="作業台 (minecraft:crafting_table)"><img class="mc-icon" src="../assets/icons/minecraft/crafting_table.png" alt="" loading="lazy"><span class="slot-label">作業台</span></div><div class="slot empty"></div><div class="slot" title="Stonecutter (minecraft:stonecutter)"><img class="mc-icon" src="../assets/icons/minecraft/stonecutter.png" alt="" loading="lazy"><span class="slot-label">Stonecutter</span></div><div class="slot" title="エンダーパール (minecraft:ender_pearl)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="Stonecutter (minecraft:stonecutter)"><img class="mc-icon" src="../assets/icons/minecraft/stonecutter.png" alt="" loading="lazy"><span class="slot-label">Stonecutter</span></div><div class="slot empty"></div><div class="slot" title="作業台 (minecraft:crafting_table)"><img class="mc-icon" src="../assets/icons/minecraft/crafting_table.png" alt="" loading="lazy"><span class="slot-label">作業台</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="バリアント変換テンプレート (mechtrowel:variant_conversion_template)">
+            <img class="mc-icon" src="../assets/icons/mechtrowel/variant_conversion_template.png" alt="" loading="lazy"><span class="slot-label">バリアント変換テンプレート</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="メカ・トロウェル mechtrowel:mech_trowel 鍛冶台（強化） メカ・トロウェル エンダーパール ae2連携テンプレート">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mechtrowel:mech_trowel">メカ・トロウェル</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="mechtrowel:mech_trowel"><img class="mc-icon-sm" src="../assets/icons/mechtrowel/mech_trowel.png" alt="" loading="lazy"><span>メカ・トロウェル</span></span><span class="item-pill" title="minecraft:ender_pearl"><img class="mc-icon-sm" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span>エンダーパール</span></span><span class="item-pill" title="mechtrowel:ae2_template"><img class="mc-icon-sm" src="../assets/icons/mechtrowel/ae2_template.png" alt="" loading="lazy"><span>AE2連携テンプレート</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="mechtrowel:mech_trowel"><img class="mc-icon-sm" src="../assets/icons/mechtrowel/mech_trowel.png" alt="" loading="lazy"><span>メカ・トロウェル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="メカ・トロウェル mechtrowel:mech_trowel 鍛冶台（強化） メカ・トロウェル エンダーパール ワンド容量テンプレート">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mechtrowel:mech_trowel">メカ・トロウェル</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="mechtrowel:mech_trowel"><img class="mc-icon-sm" src="../assets/icons/mechtrowel/mech_trowel.png" alt="" loading="lazy"><span>メカ・トロウェル</span></span><span class="item-pill" title="minecraft:ender_pearl"><img class="mc-icon-sm" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span>エンダーパール</span></span><span class="item-pill" title="mechtrowel:wand_capacity_template"><img class="mc-icon-sm" src="../assets/icons/mechtrowel/wand_capacity_template.png" alt="" loading="lazy"><span>ワンド容量テンプレート</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="mechtrowel:mech_trowel"><img class="mc-icon-sm" src="../assets/icons/mechtrowel/mech_trowel.png" alt="" loading="lazy"><span>メカ・トロウェル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="メカ・トロウェル mechtrowel:mech_trowel 鍛冶台（強化） メカ・トロウェル エンダーパール リーチ延長テンプレート">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mechtrowel:mech_trowel">メカ・トロウェル</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="mechtrowel:mech_trowel"><img class="mc-icon-sm" src="../assets/icons/mechtrowel/mech_trowel.png" alt="" loading="lazy"><span>メカ・トロウェル</span></span><span class="item-pill" title="minecraft:ender_pearl"><img class="mc-icon-sm" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span>エンダーパール</span></span><span class="item-pill" title="mechtrowel:reach_upgrade_template"><img class="mc-icon-sm" src="../assets/icons/mechtrowel/reach_upgrade_template.png" alt="" loading="lazy"><span>リーチ延長テンプレート</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="mechtrowel:mech_trowel"><img class="mc-icon-sm" src="../assets/icons/mechtrowel/mech_trowel.png" alt="" loading="lazy"><span>メカ・トロウェル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="メカ・トロウェル mechtrowel:mech_trowel 鍛冶台（強化） メカ・トロウェル エンダーパール rs連携テンプレート">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mechtrowel:mech_trowel">メカ・トロウェル</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="mechtrowel:mech_trowel"><img class="mc-icon-sm" src="../assets/icons/mechtrowel/mech_trowel.png" alt="" loading="lazy"><span>メカ・トロウェル</span></span><span class="item-pill" title="minecraft:ender_pearl"><img class="mc-icon-sm" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span>エンダーパール</span></span><span class="item-pill" title="mechtrowel:rs_template"><img class="mc-icon-sm" src="../assets/icons/mechtrowel/rs_template.png" alt="" loading="lazy"><span>RS連携テンプレート</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="mechtrowel:mech_trowel"><img class="mc-icon-sm" src="../assets/icons/mechtrowel/mech_trowel.png" alt="" loading="lazy"><span>メカ・トロウェル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="メカ・トロウェル mechtrowel:mech_trowel 鍛冶台（強化） メカ・トロウェル エンダーパール バリアント変換テンプレート">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mechtrowel:mech_trowel">メカ・トロウェル</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="mechtrowel:mech_trowel"><img class="mc-icon-sm" src="../assets/icons/mechtrowel/mech_trowel.png" alt="" loading="lazy"><span>メカ・トロウェル</span></span><span class="item-pill" title="minecraft:ender_pearl"><img class="mc-icon-sm" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span>エンダーパール</span></span><span class="item-pill" title="mechtrowel:variant_conversion_template"><img class="mc-icon-sm" src="../assets/icons/mechtrowel/variant_conversion_template.png" alt="" loading="lazy"><span>バリアント変換テンプレート</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="mechtrowel:mech_trowel"><img class="mc-icon-sm" src="../assets/icons/mechtrowel/mech_trowel.png" alt="" loading="lazy"><span>メカ・トロウェル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="メカ・トロウェル mechtrowel:mech_trowel 鍛冶台（強化） メカ・トロウェル エンダーパール ワンドテンプレート">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mechtrowel:mech_trowel">メカ・トロウェル</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="mechtrowel:mech_trowel"><img class="mc-icon-sm" src="../assets/icons/mechtrowel/mech_trowel.png" alt="" loading="lazy"><span>メカ・トロウェル</span></span><span class="item-pill" title="minecraft:ender_pearl"><img class="mc-icon-sm" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span>エンダーパール</span></span><span class="item-pill" title="mechtrowel:wand_template"><img class="mc-icon-sm" src="../assets/icons/mechtrowel/wand_template.png" alt="" loading="lazy"><span>ワンドテンプレート</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="mechtrowel:mech_trowel"><img class="mc-icon-sm" src="../assets/icons/mechtrowel/mech_trowel.png" alt="" loading="lazy"><span>メカ・トロウェル</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="arts_and_crafts.html">Arts &amp; Crafts</a><a class="chip" href="aurelj_paintings.html">Aurelj&#x27;s Paintings</a><a class="chip" href="blahaj.html">Blåhaj</a><a class="chip" href="buildinggadgets2.html">Building Gadgets 2</a><a class="chip" href="chipped.html">Chipped</a><a class="chip" href="chisel.html">Chisel Reborn</a><a class="chip" href="comforts.html">Comforts</a><a class="chip" href="constructionstick.html">Construction Sticks</a><a class="chip" href="crystalix.html">Crystalix</a><a class="chip" href="exposure.html">Exposure</a><a class="chip" href="exposure_polaroid.html">Exposure Polaroid</a><a class="chip" href="factory_blocks.html">Factory Blocks</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

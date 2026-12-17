@@ -1,0 +1,1081 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Occultism | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 魔法 / <strong>Occultism</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">魔法</span>
+      <h1>Occultism</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">ガイドブックとチョークの魔法陣で精霊・悪魔を召喚し、鉱石倍化・異次元倉庫・自動採掘を行うオカルトMOD</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>occultism</code></div>
+        <div class="meta-item"><span>バージョン</span><code>1.224.4</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>1858 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>modonomicon, theurgy, curios, geckolib, smartbrainlib, almostunified, per_viam_invenire, jei, emi, apothic_enchanting</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>occultism-1.21.1-neoforge-1.224.4.jar</code></div>
+      </div>
+    </section>
+
+    
+        <h2 class="section-title">システム構成・進行フロー図</h2>
+        <div class="diagram-box">
+          <div class="mermaid">
+flowchart LR
+    Fire["1. 精霊の炎 (Spirit Fire) で素材・チョークを精製"] --> Circle["2. チョークで魔法陣を描画 + 供物を配置"]
+    Circle --> Ritual["3. 召喚儀式を実行"]
+    Ritual --> Use["4. 活用: 鉱石粉砕精霊 / 異次元倉庫 / 次元採掘機"]
+          </div>
+        </div>
+    
+        <h2 class="section-title">段階別の進め方ガイド</h2>
+        <div class="steps-grid">
+            <div class="step-card">
+              <span class="step-num">STAGE 1</span>
+              <h3>STEP 1：Dictionary of Spirits と精霊の炎</h3>
+              <ul><li>草から「悪魔の夢の種」を集めて育て、ガイドブックと「精霊の炎」を作る。</li><li>精霊の炎に安山岩やダイヤ等を投げ入れてオカルト専用素材を作成する。</li></ul>
+            </div>
+            <div class="step-card">
+              <span class="step-num">STAGE 2</span>
+              <h3>STEP 2：魔法陣と最初の召喚</h3>
+              <ul><li>白いチョークで魔法陣を描き、鉱石を倍化してくれる精霊（Foliot Crusher等）を召喚する。</li></ul>
+            </div>
+            <div class="step-card">
+              <span class="step-num">STAGE 3</span>
+              <h3>STEP 3：異次元倉庫と自動採掘</h3>
+              <ul><li>「Storage Actuator」を召喚すると大容量の異次元倉庫が使えるようになり、ワームホールや遠隔アクセス端末でどこからでも取り出せる。</li></ul>
+            </div></div>
+        <div class="notice-banner"><strong>Craftoriaでの攻略ヒント：</strong><ul><li>ガイドブックの「ペンタクル（魔法陣）」ページからプレビュー表示を使うと、チョークの描き間違いを防げます。</li></ul></div>
+    
+        <h2 class="section-title">FTB Quests 収録クエスト（一部抜粋）</h2>
+        <div class="quest-list"><div class="quest-card"><h4>スピリットファイア</h4><p>Spiritfireは、一部のオブジェクトを別のものに変換できる特殊な炎です。 You can make some by throwing a Demon&#x27;s Dream fruit on the ground, and lighting it on fire. そこにthrow Andesiteを投げ入れるとOtherstoneが、Oak Saplingsを投げ入れるとOtherworld Saplingsが手に入ります。</p></div><div class="quest-card"><h4>ナイフ</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>アヴィアールの円環</h4><p>Aviar&#x27;s Circleは、最初に作成するペンタクルです。これはフォリオットを召喚するためのものです。配置方法については、『精霊辞典』を参照してください。</p></div><div class="quest-card"><h4>儀式：異界の苗木商人を召喚する</h4><p>Otherwoodの苗木の採取は手間がかかることがあります。不安定なので、サードアイを装備している間しか視認・採取できないためです。 This trade spirit fixes that little problem, by exchanging your unstable saplings with ones that need no Third Eye to interact with.</p></div><div class="quest-card"><h4>儀式：フォリオット・トランスポーターの召喚</h4><p>トランスポーター・スピリットは、予想通り、コンテナ間でアイテムを転送できます。これには次元ストレージや、その他のスピリットも含まれます。</p></div><div class="quest-card"><h4>儀式：アザーストーン商人の召喚</h4><p>Otherstoneトレーダーを使えば、Otherstoneの入手が格段に便利に、そして効率的になります。</p></div><div class="quest-card"><h4>儀式：フォリオット・きこりの召喚</h4><p>この精霊は、あなたに代わってfarming treesの世話をしてくれます。なんと、植え直しまで試みてくれるんですよ！</p></div><div class="quest-card"><h4>儀式：フォリオット・クラッシャー召喚</h4><p>クラッシャースピリッツ… crush もの。 主な用途はOreを粉砕することであり、これによりが（あるいは精霊のティアに応じてそれ以上）に倍増します。 しかし、クラッシャーは他にもいくつかのuniqueレシピを持っており、これらはより強力な精霊と接触するために必要なChalksを入手する上で不可欠です。</p></div><div class="quest-card"><h4>儀式：フォリオット・ジャニターの召喚</h4><p>清掃員の精霊は、アイテムを拾い上げ、それらをコンテナに収納することができます。。 他の精霊の産物を集めるのに特に重宝します。</p></div><div class="quest-card"><h4>悪魔のパートナーを召喚する</h4><p>デーモン・パートナーはあなたに仕え、寄り添ってくれる存在です。2つの形態があるので、両方召喚してみてはいかがでしょうか？</p></div><div class="quest-card"><h4>ストレージアクセス</h4><p>安定型ワームホールは、ストレージアクチュエータへの設置可能なアクセスポイントとして機能します。アイテムの出し入れはパイプで行えますが、ラグ対策のため、取り出しの際はトランスポータースピリットの使用が推奨されます。 The Storage Accessor is a simple device that lets you interface with your storage from far away. It has no range </p></div><div class="quest-card"><h4>オカルト用筆記具</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div></div>
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 80 / 1858 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 1858 件のうち、代表的な 80 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">80</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (13)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (13)</button><button class="chip type-chip" data-type="かまど精錬">かまど精錬 (13)</button><button class="chip type-chip" data-type="石切台">石切台 (13)</button><button class="chip type-chip" data-type="溶鉱炉">溶鉱炉 (11)</button><button class="chip type-chip" data-type="crystallize">crystallize (11)</button><button class="chip type-chip" data-type="crushing">crushing (4)</button><button class="chip type-chip" data-type="sawmill">sawmill (2)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="チョークブラシ occultism:brush 作業台（定形） 任意の板材 任意の板材 任意の板材 任意の羊毛 任意の羊毛 糸">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:brush">チョークブラシ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の羊毛 (#minecraft:wool)"><img class="mc-icon" src="../assets/icons/minecraft/white_wool.png" alt="" loading="lazy"><span class="slot-label">任意の羊毛</span></div><div class="slot" title="任意の羊毛 (#minecraft:wool)"><img class="mc-icon" src="../assets/icons/minecraft/white_wool.png" alt="" loading="lazy"><span class="slot-label">任意の羊毛</span></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="チョークブラシ (occultism:brush)">
+            <img class="mc-icon" src="../assets/icons/occultism/brush.png" alt="" loading="lazy"><span class="slot-label">チョークブラシ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ガラスレンズ occultism:lenses 作業台（定形） #glass panes #glass panes #glass panes #glass panes 妖霊同調ジェム #glass panes #glass panes #glass panes #glass panes">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:lenses">ガラスレンズ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot" title="妖霊同調ジェム (occultism:spirit_attuned_gem)"><img class="mc-icon" src="../assets/icons/occultism/spirit_attuned_gem.png" alt="" loading="lazy"><span class="slot-label">妖霊同調ジェム</span></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ガラスレンズ (occultism:lenses)">
+            <img class="mc-icon" src="../assets/icons/occultism/lenses.png" alt="" loading="lazy"><span class="slot-label">ガラスレンズ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="レンズフレーム occultism:lens_frame 作業台（定形） 異界岩 異界岩 異界岩 #ingots/silver #dyes/white #ingots/silver 異界岩 異界岩 異界岩">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:lens_frame">レンズフレーム</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="異界岩 (occultism:otherrock)"><img class="mc-icon" src="../assets/icons/occultism/otherrock.png" alt="" loading="lazy"><span class="slot-label">異界岩</span></div><div class="slot" title="異界岩 (occultism:otherrock)"><img class="mc-icon" src="../assets/icons/occultism/otherrock.png" alt="" loading="lazy"><span class="slot-label">異界岩</span></div><div class="slot" title="異界岩 (occultism:otherrock)"><img class="mc-icon" src="../assets/icons/occultism/otherrock.png" alt="" loading="lazy"><span class="slot-label">異界岩</span></div><div class="slot" title="#ingots/silver (#c:ingots/silver)"><span class="slot-label">#ingots/silver</span></div><div class="slot" title="#dyes/white (#c:dyes/white)"><span class="slot-label">#dyes/white</span></div><div class="slot" title="#ingots/silver (#c:ingots/silver)"><span class="slot-label">#ingots/silver</span></div><div class="slot" title="異界岩 (occultism:otherrock)"><img class="mc-icon" src="../assets/icons/occultism/otherrock.png" alt="" loading="lazy"><span class="slot-label">異界岩</span></div><div class="slot" title="異界岩 (occultism:otherrock)"><img class="mc-icon" src="../assets/icons/occultism/otherrock.png" alt="" loading="lazy"><span class="slot-label">異界岩</span></div><div class="slot" title="異界岩 (occultism:otherrock)"><img class="mc-icon" src="../assets/icons/occultism/otherrock.png" alt="" loading="lazy"><span class="slot-label">異界岩</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="レンズフレーム (occultism:lens_frame)">
+            <img class="mc-icon" src="../assets/icons/occultism/lens_frame.png" alt="" loading="lazy"><span class="slot-label">レンズフレーム</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="レンズフレーム occultism:lens_frame 作業台（定形） 異界石 異界石 異界石 #ingots/silver #ingots/silver 異界石 異界石 異界石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:lens_frame">レンズフレーム</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="異界石 (occultism:otherstone)"><img class="mc-icon" src="../assets/icons/occultism/otherstone.png" alt="" loading="lazy"><span class="slot-label">異界石</span></div><div class="slot" title="異界石 (occultism:otherstone)"><img class="mc-icon" src="../assets/icons/occultism/otherstone.png" alt="" loading="lazy"><span class="slot-label">異界石</span></div><div class="slot" title="異界石 (occultism:otherstone)"><img class="mc-icon" src="../assets/icons/occultism/otherstone.png" alt="" loading="lazy"><span class="slot-label">異界石</span></div><div class="slot" title="#ingots/silver (#c:ingots/silver)"><span class="slot-label">#ingots/silver</span></div><div class="slot empty"></div><div class="slot" title="#ingots/silver (#c:ingots/silver)"><span class="slot-label">#ingots/silver</span></div><div class="slot" title="異界石 (occultism:otherstone)"><img class="mc-icon" src="../assets/icons/occultism/otherstone.png" alt="" loading="lazy"><span class="slot-label">異界石</span></div><div class="slot" title="異界石 (occultism:otherstone)"><img class="mc-icon" src="../assets/icons/occultism/otherstone.png" alt="" loading="lazy"><span class="slot-label">異界石</span></div><div class="slot" title="異界石 (occultism:otherstone)"><img class="mc-icon" src="../assets/icons/occultism/otherstone.png" alt="" loading="lazy"><span class="slot-label">異界石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="レンズフレーム (occultism:lens_frame)">
+            <img class="mc-icon" src="../assets/icons/occultism/lens_frame.png" alt="" loading="lazy"><span class="slot-label">レンズフレーム</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="大きなろうそく occultism:large_candle 作業台（定形） 糸 #tallow">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:large_candle">大きなろうそく</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="#tallow (#c:tallow)"><span class="slot-label">#tallow</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="大きなろうそく (occultism:large_candle)">
+            <img class="mc-icon" src="../assets/icons/occultism/large_candle.png" alt="" loading="lazy"><span class="slot-label">大きなろうそく</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="銀ブロック occultism:silver_block 作業台（定形） #ingots/silver #ingots/silver #ingots/silver #ingots/silver #ingots/silver #ingots/silver #ingots/silver #ingots/silver #ingots/silver">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:silver_block">銀ブロック</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#ingots/silver (#c:ingots/silver)"><span class="slot-label">#ingots/silver</span></div><div class="slot" title="#ingots/silver (#c:ingots/silver)"><span class="slot-label">#ingots/silver</span></div><div class="slot" title="#ingots/silver (#c:ingots/silver)"><span class="slot-label">#ingots/silver</span></div><div class="slot" title="#ingots/silver (#c:ingots/silver)"><span class="slot-label">#ingots/silver</span></div><div class="slot" title="#ingots/silver (#c:ingots/silver)"><span class="slot-label">#ingots/silver</span></div><div class="slot" title="#ingots/silver (#c:ingots/silver)"><span class="slot-label">#ingots/silver</span></div><div class="slot" title="#ingots/silver (#c:ingots/silver)"><span class="slot-label">#ingots/silver</span></div><div class="slot" title="#ingots/silver (#c:ingots/silver)"><span class="slot-label">#ingots/silver</span></div><div class="slot" title="#ingots/silver (#c:ingots/silver)"><span class="slot-label">#ingots/silver</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="銀ブロック (occultism:silver_block)">
+            <img class="mc-icon" src="../assets/icons/occultism/silver_block.png" alt="" loading="lazy"><span class="slot-label">銀ブロック</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="銀インゴット occultism:silver_ingot 作業台（定形） #nuggets/silver #nuggets/silver #nuggets/silver #nuggets/silver #nuggets/silver #nuggets/silver #nuggets/silver #nuggets/silver #nuggets/silver">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:silver_ingot">銀インゴット</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#nuggets/silver (#c:nuggets/silver)"><span class="slot-label">#nuggets/silver</span></div><div class="slot" title="#nuggets/silver (#c:nuggets/silver)"><span class="slot-label">#nuggets/silver</span></div><div class="slot" title="#nuggets/silver (#c:nuggets/silver)"><span class="slot-label">#nuggets/silver</span></div><div class="slot" title="#nuggets/silver (#c:nuggets/silver)"><span class="slot-label">#nuggets/silver</span></div><div class="slot" title="#nuggets/silver (#c:nuggets/silver)"><span class="slot-label">#nuggets/silver</span></div><div class="slot" title="#nuggets/silver (#c:nuggets/silver)"><span class="slot-label">#nuggets/silver</span></div><div class="slot" title="#nuggets/silver (#c:nuggets/silver)"><span class="slot-label">#nuggets/silver</span></div><div class="slot" title="#nuggets/silver (#c:nuggets/silver)"><span class="slot-label">#nuggets/silver</span></div><div class="slot" title="#nuggets/silver (#c:nuggets/silver)"><span class="slot-label">#nuggets/silver</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="銀インゴット (occultism:silver_ingot)">
+            <img class="mc-icon" src="../assets/icons/occultism/silver_ingot.png" alt="" loading="lazy"><span class="slot-label">銀インゴット</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="妖霊の松明 occultism:spirit_torch 作業台（定形） 石炭 / 木炭 #crops/datura 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:spirit_torch">妖霊の松明</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="石炭 / 木炭 (#minecraft:coals)"><img class="mc-icon" src="../assets/icons/minecraft/coal.png" alt="" loading="lazy"><span class="slot-label">石炭 / 木炭</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="#crops/datura (#c:crops/datura)"><span class="slot-label">#crops/datura</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="妖霊の松明 (occultism:spirit_torch)">
+            <img class="mc-icon" src="../assets/icons/occultism/spirit_torch.png" alt="" loading="lazy"><span class="slot-label">妖霊の松明</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="肉切り包丁 occultism:butcher_knife 作業台（定形） 鉄インゴット 棒 鉄インゴット 棒 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:butcher_knife">肉切り包丁</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="肉切り包丁 (occultism:butcher_knife)">
+            <img class="mc-icon" src="../assets/icons/occultism/butcher_knife.png" alt="" loading="lazy"><span class="slot-label">肉切り包丁</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="イエスニウムブロック occultism:iesnium_block 作業台（定形） #ingots/iesnium #ingots/iesnium #ingots/iesnium #ingots/iesnium #ingots/iesnium #ingots/iesnium #ingots/iesnium #ingots/iesnium #ingots/iesnium">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:iesnium_block">イエスニウムブロック</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#ingots/iesnium (#c:ingots/iesnium)"><span class="slot-label">#ingots/iesnium</span></div><div class="slot" title="#ingots/iesnium (#c:ingots/iesnium)"><span class="slot-label">#ingots/iesnium</span></div><div class="slot" title="#ingots/iesnium (#c:ingots/iesnium)"><span class="slot-label">#ingots/iesnium</span></div><div class="slot" title="#ingots/iesnium (#c:ingots/iesnium)"><span class="slot-label">#ingots/iesnium</span></div><div class="slot" title="#ingots/iesnium (#c:ingots/iesnium)"><span class="slot-label">#ingots/iesnium</span></div><div class="slot" title="#ingots/iesnium (#c:ingots/iesnium)"><span class="slot-label">#ingots/iesnium</span></div><div class="slot" title="#ingots/iesnium (#c:ingots/iesnium)"><span class="slot-label">#ingots/iesnium</span></div><div class="slot" title="#ingots/iesnium (#c:ingots/iesnium)"><span class="slot-label">#ingots/iesnium</span></div><div class="slot" title="#ingots/iesnium (#c:ingots/iesnium)"><span class="slot-label">#ingots/iesnium</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="イエスニウムブロック (occultism:iesnium_block)">
+            <img class="mc-icon" src="../assets/icons/occultism/iesnium_block.png" alt="" loading="lazy"><span class="slot-label">イエスニウムブロック</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="イエスニウムインゴット occultism:iesnium_ingot 作業台（定形） #nuggets/iesnium #nuggets/iesnium #nuggets/iesnium #nuggets/iesnium #nuggets/iesnium #nuggets/iesnium #nuggets/iesnium #nuggets/iesnium #nuggets/iesnium">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:iesnium_ingot">イエスニウムインゴット</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#nuggets/iesnium (#c:nuggets/iesnium)"><span class="slot-label">#nuggets/iesnium</span></div><div class="slot" title="#nuggets/iesnium (#c:nuggets/iesnium)"><span class="slot-label">#nuggets/iesnium</span></div><div class="slot" title="#nuggets/iesnium (#c:nuggets/iesnium)"><span class="slot-label">#nuggets/iesnium</span></div><div class="slot" title="#nuggets/iesnium (#c:nuggets/iesnium)"><span class="slot-label">#nuggets/iesnium</span></div><div class="slot" title="#nuggets/iesnium (#c:nuggets/iesnium)"><span class="slot-label">#nuggets/iesnium</span></div><div class="slot" title="#nuggets/iesnium (#c:nuggets/iesnium)"><span class="slot-label">#nuggets/iesnium</span></div><div class="slot" title="#nuggets/iesnium (#c:nuggets/iesnium)"><span class="slot-label">#nuggets/iesnium</span></div><div class="slot" title="#nuggets/iesnium (#c:nuggets/iesnium)"><span class="slot-label">#nuggets/iesnium</span></div><div class="slot" title="#nuggets/iesnium (#c:nuggets/iesnium)"><span class="slot-label">#nuggets/iesnium</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="イエスニウムインゴット (occultism:iesnium_ingot)">
+            <img class="mc-icon" src="../assets/icons/occultism/iesnium_ingot.png" alt="" loading="lazy"><span class="slot-label">イエスニウムインゴット</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="探鉱杖 occultism:divination_rod 作業台（定形） 金インゴット ガラスブロック 妖霊同調ジェム ガラスブロック 金インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:divination_rod">探鉱杖</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot empty"></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="妖霊同調ジェム (occultism:spirit_attuned_gem)"><img class="mc-icon" src="../assets/icons/occultism/spirit_attuned_gem.png" alt="" loading="lazy"><span class="slot-label">妖霊同調ジェム</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot empty"></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="探鉱杖 (occultism:divination_rod)">
+            <span class="slot-label">探鉱杖</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="妖霊のランタン occultism:spirit_lantern 作業台（定形） 鉄塊 鉄塊 鉄塊 鉄塊 妖霊の松明 鉄塊 鉄塊 鉄塊 鉄塊">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:spirit_lantern">妖霊のランタン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="妖霊の松明 (occultism:spirit_torch)"><img class="mc-icon" src="../assets/icons/occultism/spirit_torch.png" alt="" loading="lazy"><span class="slot-label">妖霊の松明</span></div><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="妖霊のランタン (occultism:spirit_lantern)">
+            <img class="mc-icon" src="../assets/icons/occultism/spirit_lantern.png" alt="" loading="lazy"><span class="slot-label">妖霊のランタン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ice minecraft:ice 作業台（不定形） 灰色のペースト #dusts/ice">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:ice">Ice</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="occultism:gray_paste"><img class="mc-icon-sm" src="../assets/icons/occultism/gray_paste.png" alt="" loading="lazy"><span>灰色のペースト</span></span><span class="item-pill" title="#c:dusts/ice"><span>#dusts/ice</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:ice"><img class="mc-icon-sm" src="../assets/icons/minecraft/ice.png" alt="" loading="lazy"><span>Ice</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="獣脂 occultism:tallow 作業台（不定形） 獣脂ブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:tallow">獣脂 ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="occultism:tallow_block"><img class="mc-icon-sm" src="../assets/icons/occultism/tallow_block.png" alt="" loading="lazy"><span>獣脂ブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="occultism:tallow"><img class="mc-icon-sm" src="../assets/icons/occultism/tallow.png" alt="" loading="lazy"><span>獣脂 ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="calcite minecraft:calcite 作業台（不定形） 灰色のペースト #dusts/calcite">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:calcite">Calcite</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="occultism:gray_paste"><img class="mc-icon-sm" src="../assets/icons/occultism/gray_paste.png" alt="" loading="lazy"><span>灰色のペースト</span></span><span class="item-pill" title="#c:dusts/calcite"><span>#dusts/calcite</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:calcite"><img class="mc-icon-sm" src="../assets/icons/minecraft/calcite.png" alt="" loading="lazy"><span>Calcite</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="エメラルド minecraft:emerald 作業台（不定形） 灰色のペースト #dusts/emerald">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:emerald">エメラルド</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="occultism:gray_paste"><img class="mc-icon-sm" src="../assets/icons/occultism/gray_paste.png" alt="" loading="lazy"><span>灰色のペースト</span></span><span class="item-pill" title="#c:dusts/emerald"><span>#dusts/emerald</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:emerald"><img class="mc-icon-sm" src="../assets/icons/minecraft/emerald.png" alt="" loading="lazy"><span>エメラルド</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="red dye minecraft:red_dye 作業台（不定形） 異界の花 #dyes/red">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:red_dye">Red Dye ×3</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="occultism:otherflower"><img class="mc-icon-sm" src="../assets/icons/occultism/otherflower.png" alt="" loading="lazy"><span>異界の花</span></span><span class="item-pill" title="#c:dyes/red"><span>#dyes/red</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:red_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/red_dye.png" alt="" loading="lazy"><span>Red Dye ×3</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="blue dye minecraft:blue_dye 作業台（不定形） 異界の花 #dyes/blue">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:blue_dye">Blue Dye ×3</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="occultism:otherflower"><img class="mc-icon-sm" src="../assets/icons/occultism/otherflower.png" alt="" loading="lazy"><span>異界の花</span></span><span class="item-pill" title="#c:dyes/blue"><span>#dyes/blue</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:blue_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/blue_dye.png" alt="" loading="lazy"><span>Blue Dye ×3</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="blue ice minecraft:blue_ice 作業台（不定形） 灰色のペースト #dusts/blue ice">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:blue_ice">Blue Ice</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="occultism:gray_paste"><img class="mc-icon-sm" src="../assets/icons/occultism/gray_paste.png" alt="" loading="lazy"><span>灰色のペースト</span></span><span class="item-pill" title="#c:dusts/blue_ice"><span>#dusts/blue ice</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:blue_ice"><img class="mc-icon-sm" src="../assets/icons/minecraft/blue_ice.png" alt="" loading="lazy"><span>Blue Ice</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="cyan dye minecraft:cyan_dye 作業台（不定形） 異界の花 #dyes/cyan">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:cyan_dye">Cyan Dye ×3</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="occultism:otherflower"><img class="mc-icon-sm" src="../assets/icons/occultism/otherflower.png" alt="" loading="lazy"><span>異界の花</span></span><span class="item-pill" title="#c:dyes/cyan"><span>#dyes/cyan</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:cyan_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/cyan_dye.png" alt="" loading="lazy"><span>Cyan Dye ×3</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="gray dye minecraft:gray_dye 作業台（不定形） 異界の花 #dyes/gray">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:gray_dye">Gray Dye ×3</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="occultism:otherflower"><img class="mc-icon-sm" src="../assets/icons/occultism/otherflower.png" alt="" loading="lazy"><span>異界の花</span></span><span class="item-pill" title="#c:dyes/gray"><span>#dyes/gray</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:gray_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/gray_dye.png" alt="" loading="lazy"><span>Gray Dye ×3</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="lime dye minecraft:lime_dye 作業台（不定形） 異界の花 #dyes/lime">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:lime_dye">Lime Dye ×3</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="occultism:otherflower"><img class="mc-icon-sm" src="../assets/icons/occultism/otherflower.png" alt="" loading="lazy"><span>異界の花</span></span><span class="item-pill" title="#c:dyes/lime"><span>#dyes/lime</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:lime_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/lime_dye.png" alt="" loading="lazy"><span>Lime Dye ×3</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="黒曜石 minecraft:obsidian 作業台（不定形） 灰色のペースト #dusts/obsidian">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:obsidian">黒曜石</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="occultism:gray_paste"><img class="mc-icon-sm" src="../assets/icons/occultism/gray_paste.png" alt="" loading="lazy"><span>灰色のペースト</span></span><span class="item-pill" title="#c:dusts/obsidian"><span>#dusts/obsidian</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:obsidian"><img class="mc-icon-sm" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span>黒曜石</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="pink dye minecraft:pink_dye 作業台（不定形） 異界の花 #dyes/pink">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:pink_dye">Pink Dye ×3</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="occultism:otherflower"><img class="mc-icon-sm" src="../assets/icons/occultism/otherflower.png" alt="" loading="lazy"><span>異界の花</span></span><span class="item-pill" title="#c:dyes/pink"><span>#dyes/pink</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:pink_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/pink_dye.png" alt="" loading="lazy"><span>Pink Dye ×3</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="black dye minecraft:black_dye 作業台（不定形） 異界の花 #dyes/black">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:black_dye">Black Dye ×3</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="occultism:otherflower"><img class="mc-icon-sm" src="../assets/icons/occultism/otherflower.png" alt="" loading="lazy"><span>異界の花</span></span><span class="item-pill" title="#c:dyes/black"><span>#dyes/black</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:black_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/black_dye.png" alt="" loading="lazy"><span>Black Dye ×3</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="sawmill" data-search="樹皮を剥いだ異界の原木 occultism:stripped_otherworld_log sawmill 異界の原木">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:stripped_otherworld_log">樹皮を剥いだ異界の原木</span>
+        <span class="badge">sawmill</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="occultism:otherworld_log"><img class="mc-icon-sm" src="../assets/icons/occultism/otherworld_log.png" alt="" loading="lazy"><span>異界の原木</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="occultism:stripped_otherworld_log"><img class="mc-icon-sm" src="../assets/icons/occultism/stripped_otherworld_log.png" alt="" loading="lazy"><span>樹皮を剥いだ異界の原木</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="sawmill" data-search="樹皮を剥いだ異界の木 occultism:stripped_otherworld_wood sawmill 異界の木">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:stripped_otherworld_wood">樹皮を剥いだ異界の木</span>
+        <span class="badge">sawmill</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="occultism:otherworld_wood"><img class="mc-icon-sm" src="../assets/icons/occultism/otherworld_wood.png" alt="" loading="lazy"><span>異界の木</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="occultism:stripped_otherworld_wood"><img class="mc-icon-sm" src="../assets/icons/occultism/stripped_otherworld_wood.png" alt="" loading="lazy"><span>樹皮を剥いだ異界の木</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="金インゴット minecraft:gold_ingot 溶鉱炉 #dusts/gold">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:gold_ingot">金インゴット</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/gold"><span>#dusts/gold</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:gold_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span>金インゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="鉄インゴット minecraft:iron_ingot 溶鉱炉 #dusts/iron">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:iron_ingot">鉄インゴット</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/iron"><span>#dusts/iron</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="銅インゴット minecraft:copper_ingot 溶鉱炉 #dusts/copper">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:copper_ingot">銅インゴット</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/copper"><span>#dusts/copper</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:copper_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span>銅インゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="銀インゴット occultism:silver_ingot 溶鉱炉 #ores/silver">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:silver_ingot">銀インゴット</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:ores/silver"><span>#ores/silver</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="occultism:silver_ingot"><img class="mc-icon-sm" src="../assets/icons/occultism/silver_ingot.png" alt="" loading="lazy"><span>銀インゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="銀インゴット occultism:silver_ingot 溶鉱炉 #raw materials/silver">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:silver_ingot">銀インゴット</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:raw_materials/silver"><span>#raw materials/silver</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="occultism:silver_ingot"><img class="mc-icon-sm" src="../assets/icons/occultism/silver_ingot.png" alt="" loading="lazy"><span>銀インゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="銀インゴット occultism:silver_ingot 溶鉱炉 #dusts/silver">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:silver_ingot">銀インゴット</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/silver"><span>#dusts/silver</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="occultism:silver_ingot"><img class="mc-icon-sm" src="../assets/icons/occultism/silver_ingot.png" alt="" loading="lazy"><span>銀インゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="イエスニウムインゴット occultism:iesnium_ingot 溶鉱炉 #dusts/iesnium">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:iesnium_ingot">イエスニウムインゴット</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/iesnium"><span>#dusts/iesnium</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="occultism:iesnium_ingot"><img class="mc-icon-sm" src="../assets/icons/occultism/iesnium_ingot.png" alt="" loading="lazy"><span>イエスニウムインゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="イエスニウムインゴット occultism:iesnium_ingot 溶鉱炉 #ores/iesnium">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:iesnium_ingot">イエスニウムインゴット</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:ores/iesnium"><span>#ores/iesnium</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="occultism:iesnium_ingot"><img class="mc-icon-sm" src="../assets/icons/occultism/iesnium_ingot.png" alt="" loading="lazy"><span>イエスニウムインゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="イエスニウムインゴット occultism:iesnium_ingot 溶鉱炉 #raw materials/iesnium">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:iesnium_ingot">イエスニウムインゴット</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:raw_materials/iesnium"><span>#raw materials/iesnium</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="occultism:iesnium_ingot"><img class="mc-icon-sm" src="../assets/icons/occultism/iesnium_ingot.png" alt="" loading="lazy"><span>イエスニウムインゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="ネザライトインゴット minecraft:netherite_ingot 溶鉱炉 #dusts/netherite">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:netherite_ingot">ネザライトインゴット</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/netherite"><span>#dusts/netherite</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:netherite_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span>ネザライトインゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="netherite scrap minecraft:netherite_scrap 溶鉱炉 #dusts/netherite scrap">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:netherite_scrap">Netherite Scrap</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/netherite_scrap"><span>#dusts/netherite scrap</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:netherite_scrap"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_scrap.png" alt="" loading="lazy"><span>Netherite Scrap</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="異界岩 occultism:otherrock かまど精錬 異界岩の丸石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:otherrock">異界岩</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="occultism:othercobblerock"><img class="mc-icon-sm" src="../assets/icons/occultism/othercobblerock.png" alt="" loading="lazy"><span>異界岩の丸石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="occultism:otherrock"><img class="mc-icon-sm" src="../assets/icons/occultism/otherrock.png" alt="" loading="lazy"><span>異界岩</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="金インゴット minecraft:gold_ingot かまど精錬 #dusts/gold">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:gold_ingot">金インゴット</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/gold"><span>#dusts/gold</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:gold_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span>金インゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="鉄インゴット minecraft:iron_ingot かまど精錬 #dusts/iron">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:iron_ingot">鉄インゴット</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/iron"><span>#dusts/iron</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="異界石 occultism:otherstone かまど精錬 異界石の丸石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:otherstone">異界石</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="occultism:othercobblestone"><img class="mc-icon-sm" src="../assets/icons/occultism/othercobblestone.png" alt="" loading="lazy"><span>異界石の丸石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="occultism:otherstone"><img class="mc-icon-sm" src="../assets/icons/occultism/otherstone.png" alt="" loading="lazy"><span>異界石</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="銅インゴット minecraft:copper_ingot かまど精錬 #dusts/copper">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:copper_ingot">銅インゴット</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/copper"><span>#dusts/copper</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:copper_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span>銅インゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="銀インゴット occultism:silver_ingot かまど精錬 #ores/silver">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:silver_ingot">銀インゴット</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:ores/silver"><span>#ores/silver</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="occultism:silver_ingot"><img class="mc-icon-sm" src="../assets/icons/occultism/silver_ingot.png" alt="" loading="lazy"><span>銀インゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="銀インゴット occultism:silver_ingot かまど精錬 #raw materials/silver">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:silver_ingot">銀インゴット</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:raw_materials/silver"><span>#raw materials/silver</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="occultism:silver_ingot"><img class="mc-icon-sm" src="../assets/icons/occultism/silver_ingot.png" alt="" loading="lazy"><span>銀インゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="銀インゴット occultism:silver_ingot かまど精錬 #dusts/silver">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:silver_ingot">銀インゴット</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/silver"><span>#dusts/silver</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="occultism:silver_ingot"><img class="mc-icon-sm" src="../assets/icons/occultism/silver_ingot.png" alt="" loading="lazy"><span>銀インゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="イエスニウムインゴット occultism:iesnium_ingot かまど精錬 #dusts/iesnium">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:iesnium_ingot">イエスニウムインゴット</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/iesnium"><span>#dusts/iesnium</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="occultism:iesnium_ingot"><img class="mc-icon-sm" src="../assets/icons/occultism/iesnium_ingot.png" alt="" loading="lazy"><span>イエスニウムインゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="イエスニウムインゴット occultism:iesnium_ingot かまど精錬 #ores/iesnium">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:iesnium_ingot">イエスニウムインゴット</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:ores/iesnium"><span>#ores/iesnium</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="occultism:iesnium_ingot"><img class="mc-icon-sm" src="../assets/icons/occultism/iesnium_ingot.png" alt="" loading="lazy"><span>イエスニウムインゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="イエスニウムインゴット occultism:iesnium_ingot かまど精錬 #raw materials/iesnium">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:iesnium_ingot">イエスニウムインゴット</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:raw_materials/iesnium"><span>#raw materials/iesnium</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="occultism:iesnium_ingot"><img class="mc-icon-sm" src="../assets/icons/occultism/iesnium_ingot.png" alt="" loading="lazy"><span>イエスニウムインゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="ネザライトインゴット minecraft:netherite_ingot かまど精錬 #dusts/netherite">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:netherite_ingot">ネザライトインゴット</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/netherite"><span>#dusts/netherite</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:netherite_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span>ネザライトインゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="netherite scrap minecraft:netherite_scrap かまど精錬 #dusts/netherite scrap">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:netherite_scrap">Netherite Scrap</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/netherite_scrap"><span>#dusts/netherite scrap</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:netherite_scrap"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_scrap.png" alt="" loading="lazy"><span>Netherite Scrap</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="異界岩レンガ occultism:otherrock_bricks 石切台 異界岩">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:otherrock_bricks">異界岩レンガ</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="occultism:otherrock"><img class="mc-icon-sm" src="../assets/icons/occultism/otherrock.png" alt="" loading="lazy"><span>異界岩</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="occultism:otherrock_bricks"><img class="mc-icon-sm" src="../assets/icons/occultism/otherrock_bricks.png" alt="" loading="lazy"><span>異界岩レンガ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="異界石レンガ occultism:otherstone_bricks 石切台 異界石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:otherstone_bricks">異界石レンガ</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="occultism:otherstone"><img class="mc-icon-sm" src="../assets/icons/occultism/otherstone.png" alt="" loading="lazy"><span>異界石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="occultism:otherstone_bricks"><img class="mc-icon-sm" src="../assets/icons/occultism/otherstone_bricks.png" alt="" loading="lazy"><span>異界石レンガ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="異界岩のハーフブロック occultism:otherrock_slab 石切台 異界岩">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:otherrock_slab">異界岩のハーフブロック ×2</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="occultism:otherrock"><img class="mc-icon-sm" src="../assets/icons/occultism/otherrock.png" alt="" loading="lazy"><span>異界岩</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="occultism:otherrock_slab"><img class="mc-icon-sm" src="../assets/icons/occultism/otherrock_slab.png" alt="" loading="lazy"><span>異界岩のハーフブロック ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="異界岩の塀 occultism:otherrock_wall 石切台 異界岩">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:otherrock_wall">異界岩の塀</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="occultism:otherrock"><img class="mc-icon-sm" src="../assets/icons/occultism/otherrock.png" alt="" loading="lazy"><span>異界岩</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="occultism:otherrock_wall"><img class="mc-icon-sm" src="../assets/icons/occultism/otherrock_wall.png" alt="" loading="lazy"><span>異界岩の塀</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="異界石のハーフブロック occultism:otherstone_slab 石切台 異界石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:otherstone_slab">異界石のハーフブロック ×2</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="occultism:otherstone"><img class="mc-icon-sm" src="../assets/icons/occultism/otherstone.png" alt="" loading="lazy"><span>異界石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="occultism:otherstone_slab"><img class="mc-icon-sm" src="../assets/icons/occultism/otherstone_slab.png" alt="" loading="lazy"><span>異界石のハーフブロック ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="異界石の塀 occultism:otherstone_wall 石切台 異界石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:otherstone_wall">異界石の塀</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="occultism:otherstone"><img class="mc-icon-sm" src="../assets/icons/occultism/otherstone.png" alt="" loading="lazy"><span>異界石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="occultism:otherstone_wall"><img class="mc-icon-sm" src="../assets/icons/occultism/otherstone_wall.png" alt="" loading="lazy"><span>異界石の塀</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="異界岩の階段 occultism:otherrock_stairs 石切台 異界岩">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:otherrock_stairs">異界岩の階段</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="occultism:otherrock"><img class="mc-icon-sm" src="../assets/icons/occultism/otherrock.png" alt="" loading="lazy"><span>異界岩</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="occultism:otherrock_stairs"><img class="mc-icon-sm" src="../assets/icons/occultism/otherrock_stairs.png" alt="" loading="lazy"><span>異界岩の階段</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="異界石の階段 occultism:otherstone_stairs 石切台 異界石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:otherstone_stairs">異界石の階段</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="occultism:otherstone"><img class="mc-icon-sm" src="../assets/icons/occultism/otherstone.png" alt="" loading="lazy"><span>異界石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="occultism:otherstone_stairs"><img class="mc-icon-sm" src="../assets/icons/occultism/otherstone_stairs.png" alt="" loading="lazy"><span>異界石の階段</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="異界岩の丸石のハーフブロック occultism:othercobblerock_slab 石切台 異界岩の丸石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:othercobblerock_slab">異界岩の丸石のハーフブロック ×2</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="occultism:othercobblerock"><img class="mc-icon-sm" src="../assets/icons/occultism/othercobblerock.png" alt="" loading="lazy"><span>異界岩の丸石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="occultism:othercobblerock_slab"><img class="mc-icon-sm" src="../assets/icons/occultism/othercobblerock_slab.png" alt="" loading="lazy"><span>異界岩の丸石のハーフブロック ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="異界岩の丸石の塀 occultism:othercobblerock_wall 石切台 異界岩の丸石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:othercobblerock_wall">異界岩の丸石の塀</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="occultism:othercobblerock"><img class="mc-icon-sm" src="../assets/icons/occultism/othercobblerock.png" alt="" loading="lazy"><span>異界岩の丸石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="occultism:othercobblerock_wall"><img class="mc-icon-sm" src="../assets/icons/occultism/othercobblerock_wall.png" alt="" loading="lazy"><span>異界岩の丸石の塀</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="異界石の丸石のハーフブロック occultism:othercobblestone_slab 石切台 異界石の丸石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:othercobblestone_slab">異界石の丸石のハーフブロック ×2</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="occultism:othercobblestone"><img class="mc-icon-sm" src="../assets/icons/occultism/othercobblestone.png" alt="" loading="lazy"><span>異界石の丸石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="occultism:othercobblestone_slab"><img class="mc-icon-sm" src="../assets/icons/occultism/othercobblestone_slab.png" alt="" loading="lazy"><span>異界石の丸石のハーフブロック ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="異界石の丸石の塀 occultism:othercobblestone_wall 石切台 異界石の丸石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:othercobblestone_wall">異界石の丸石の塀</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="occultism:othercobblestone"><img class="mc-icon-sm" src="../assets/icons/occultism/othercobblestone.png" alt="" loading="lazy"><span>異界石の丸石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="occultism:othercobblestone_wall"><img class="mc-icon-sm" src="../assets/icons/occultism/othercobblestone_wall.png" alt="" loading="lazy"><span>異界石の丸石の塀</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="異界岩レンガのハーフブロック occultism:otherrock_bricks_slab 石切台 異界岩">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:otherrock_bricks_slab">異界岩レンガのハーフブロック ×2</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="occultism:otherrock"><img class="mc-icon-sm" src="../assets/icons/occultism/otherrock.png" alt="" loading="lazy"><span>異界岩</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="occultism:otherrock_bricks_slab"><img class="mc-icon-sm" src="../assets/icons/occultism/otherrock_bricks_slab.png" alt="" loading="lazy"><span>異界岩レンガのハーフブロック ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crushing" data-search="骨粉 minecraft:bone_meal crushing #bones">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:bone_meal">骨粉 ×4</span>
+        <span class="badge">crushing</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:bones"><span>#bones</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:bone_meal"><img class="mc-icon-sm" src="../assets/icons/minecraft/bone_meal.png" alt="" loading="lazy"><span>骨粉 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crushing" data-search="wind charge minecraft:wind_charge crushing #rods/breeze">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:wind_charge">Wind Charge ×4</span>
+        <span class="badge">crushing</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:rods/breeze"><span>#rods/breeze</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:wind_charge"><img class="mc-icon-sm" src="../assets/icons/minecraft/wind_charge.png" alt="" loading="lazy"><span>Wind Charge ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crushing" data-search="ブレイズパウダー minecraft:blaze_powder crushing ブレイズロッド">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:blaze_powder">ブレイズパウダー ×4</span>
+        <span class="badge">crushing</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:rods/blaze"><img class="mc-icon-sm" src="../assets/icons/minecraft/blaze_rod.png" alt="" loading="lazy"><span>ブレイズロッド</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:blaze_powder"><img class="mc-icon-sm" src="../assets/icons/minecraft/blaze_powder.png" alt="" loading="lazy"><span>ブレイズパウダー ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crushing" data-search="異界岩の丸石 occultism:othercobblerock crushing 異界岩">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:othercobblerock">異界岩の丸石</span>
+        <span class="badge">crushing</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="occultism:otherrock"><img class="mc-icon-sm" src="../assets/icons/occultism/otherrock.png" alt="" loading="lazy"><span>異界岩</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="occultism:othercobblerock"><img class="mc-icon-sm" src="../assets/icons/occultism/othercobblerock.png" alt="" loading="lazy"><span>異界岩の丸石</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crystallize" data-search="ice minecraft:ice crystallize #dusts/ice">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:ice">Ice</span>
+        <span class="badge">crystallize</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/ice"><span>#dusts/ice</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:ice"><img class="mc-icon-sm" src="../assets/icons/minecraft/ice.png" alt="" loading="lazy"><span>Ice</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crystallize" data-search="石炭 minecraft:coal crystallize #dusts/coal">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:coal">石炭</span>
+        <span class="badge">crystallize</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/coal"><span>#dusts/coal</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:coal"><img class="mc-icon-sm" src="../assets/icons/minecraft/coal.png" alt="" loading="lazy"><span>石炭</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crystallize" data-search="ネザークォーツ minecraft:quartz crystallize quartz block">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:quartz">ネザークォーツ ×4</span>
+        <span class="badge">crystallize</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:quartz_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/quartz_block.png" alt="" loading="lazy"><span>Quartz Block</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:quartz"><img class="mc-icon-sm" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span>ネザークォーツ ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crystallize" data-search="calcite minecraft:calcite crystallize #dusts/calcite">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:calcite">Calcite</span>
+        <span class="badge">crystallize</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/calcite"><span>#dusts/calcite</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:calcite"><img class="mc-icon-sm" src="../assets/icons/minecraft/calcite.png" alt="" loading="lazy"><span>Calcite</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crystallize" data-search="blue ice minecraft:blue_ice crystallize #dusts/blue ice">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:blue_ice">Blue Ice</span>
+        <span class="badge">crystallize</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/blue_ice"><span>#dusts/blue ice</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:blue_ice"><img class="mc-icon-sm" src="../assets/icons/minecraft/blue_ice.png" alt="" loading="lazy"><span>Blue Ice</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crystallize" data-search="木炭 minecraft:charcoal crystallize #dusts/charcoal">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:charcoal">木炭</span>
+        <span class="badge">crystallize</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/charcoal"><span>#dusts/charcoal</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:charcoal"><img class="mc-icon-sm" src="../assets/icons/minecraft/charcoal.png" alt="" loading="lazy"><span>木炭</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crystallize" data-search="黒曜石 minecraft:obsidian crystallize #dusts/obsidian">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:obsidian">黒曜石</span>
+        <span class="badge">crystallize</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/obsidian"><span>#dusts/obsidian</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:obsidian"><img class="mc-icon-sm" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span>黒曜石</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crystallize" data-search="end stone minecraft:end_stone crystallize #dusts/end stone">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:end_stone">End Stone</span>
+        <span class="badge">crystallize</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/end_stone"><span>#dusts/end stone</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:end_stone"><img class="mc-icon-sm" src="../assets/icons/minecraft/end_stone.png" alt="" loading="lazy"><span>End Stone</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crystallize" data-search="異界岩 occultism:otherrock crystallize #dusts/otherrock">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="occultism:otherrock">異界岩</span>
+        <span class="badge">crystallize</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/otherrock"><span>#dusts/otherrock</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="occultism:otherrock"><img class="mc-icon-sm" src="../assets/icons/occultism/otherrock.png" alt="" loading="lazy"><span>異界岩</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crystallize" data-search="blackstone minecraft:blackstone crystallize #dusts/blackstone">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:blackstone">Blackstone</span>
+        <span class="badge">crystallize</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/blackstone"><span>#dusts/blackstone</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:blackstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/blackstone.png" alt="" loading="lazy"><span>Blackstone</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crystallize" data-search="残響の欠片 minecraft:echo_shard crystallize #dusts/echo">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:echo_shard">残響の欠片</span>
+        <span class="badge">crystallize</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/echo"><span>#dusts/echo</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:echo_shard"><img class="mc-icon-sm" src="../assets/icons/minecraft/echo_shard.png" alt="" loading="lazy"><span>残響の欠片</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="animusnv.html">Animus: NeoVitae</a><a class="chip" href="ars_additions.html">Ars Additions</a><a class="chip" href="ars_controle.html">Ars Controle</a><a class="chip" href="ars_creo.html">Ars Creo</a><a class="chip" href="ars_elemancy.html">Ars Elemancy</a><a class="chip" href="ars_elemental.html">Ars Elemental</a><a class="chip" href="ars_musique.html">Ars Musique</a><a class="chip" href="ars_nouveau.html">Ars Nouveau</a><a class="chip" href="ars_ocultas.html">Ars Ocultas</a><a class="chip" href="ars_technica.html">Ars Technica</a><a class="chip" href="ars_unification.html">Ars Unification</a><a class="chip" href="ars_zero.html">Ars Zero</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LaserIO | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 物流・パイプ・エネルギー転送 / <strong>LaserIO</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">物流・パイプ・エネルギー転送</span>
+      <h1>LaserIO</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">レーザーノードとカードで1か所からアイテム・液体・電力・信号を柔軟に多方向転送</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>laserio</code></div>
+        <div class="meta-item"><span>バージョン</span><code>1.9.11</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>61 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>mekanism</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>laserio-1.9.11.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 28 / 61 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 61 件のうち、代表的な 28 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">28</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (12)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (10)</button><button class="chip type-chip" data-type="cardclear">cardclear (5)</button><button class="chip type-chip" data-type="かまど精錬">かまど精錬 (1)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="アイテムカード laserio:card_item 作業台（定形） レッドストーン ラピスラズリ レッドストーン クォーツ ロジックチップ クォーツ 金塊 金塊 金塊">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="laserio:card_item">アイテムカード</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="ラピスラズリ (#c:gems/lapis)"><img class="mc-icon" src="../assets/icons/minecraft/lapis_lazuli.png" alt="" loading="lazy"><span class="slot-label">ラピスラズリ</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="クォーツ (#c:gems/quartz)"><img class="mc-icon" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span class="slot-label">クォーツ</span></div><div class="slot" title="ロジックチップ (laserio:logic_chip)"><img class="mc-icon" src="../assets/icons/laserio/logic_chip.png" alt="" loading="lazy"><span class="slot-label">ロジックチップ</span></div><div class="slot" title="クォーツ (#c:gems/quartz)"><img class="mc-icon" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span class="slot-label">クォーツ</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="アイテムカード (laserio:card_item)">
+            <img class="mc-icon" src="../assets/icons/laserio/card_item.png" alt="" loading="lazy"><span class="slot-label">アイテムカード</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="流体カード laserio:card_fluid 作業台（定形） レッドストーン バケツ レッドストーン クォーツ ロジックチップ クォーツ 金塊 金塊 金塊">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="laserio:card_fluid">流体カード</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="バケツ (minecraft:bucket)"><img class="mc-icon" src="../assets/icons/minecraft/bucket.png" alt="" loading="lazy"><span class="slot-label">バケツ</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="クォーツ (#c:gems/quartz)"><img class="mc-icon" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span class="slot-label">クォーツ</span></div><div class="slot" title="ロジックチップ (laserio:logic_chip)"><img class="mc-icon" src="../assets/icons/laserio/logic_chip.png" alt="" loading="lazy"><span class="slot-label">ロジックチップ</span></div><div class="slot" title="クォーツ (#c:gems/quartz)"><img class="mc-icon" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span class="slot-label">クォーツ</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="流体カード (laserio:card_fluid)">
+            <img class="mc-icon" src="../assets/icons/laserio/card_fluid.png" alt="" loading="lazy"><span class="slot-label">流体カード</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="レーザーノード laserio:laser_node 作業台（定形） 鉄インゴット #glass panes 鉄インゴット #glass panes レーザーコネクタ #glass panes 鉄インゴット #glass panes 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="laserio:laser_node">レーザーノード</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot" title="レーザーコネクタ (laserio:laser_connector)"><img class="mc-icon" src="../assets/icons/laserio/laser_connector.png" alt="" loading="lazy"><span class="slot-label">レーザーコネクタ</span></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="レーザーノード (laserio:laser_node)">
+            <img class="mc-icon" src="../assets/icons/laserio/laser_node.png" alt="" loading="lazy"><span class="slot-label">レーザーノード</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="カードクローナー laserio:card_cloner 作業台（定形） 鉄インゴット 鉄インゴット 紙 ロジックチップ 紙 鉄インゴット 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="laserio:card_cloner">カードクローナー</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" title="ロジックチップ (laserio:logic_chip)"><img class="mc-icon" src="../assets/icons/laserio/logic_chip.png" alt="" loading="lazy"><span class="slot-label">ロジックチップ</span></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="カードクローナー (laserio:card_cloner)">
+            <img class="mc-icon" src="../assets/icons/laserio/card_cloner.png" alt="" loading="lazy"><span class="slot-label">カードクローナー</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="エネルギーカード laserio:card_energy 作業台（定形） レッドストーン #storage blocks/redstone レッドストーン クォーツ ロジックチップ クォーツ 金塊 金塊 金塊">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="laserio:card_energy">エネルギーカード</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="#storage blocks/redstone (#c:storage_blocks/redstone)"><span class="slot-label">#storage blocks/redstone</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="クォーツ (#c:gems/quartz)"><img class="mc-icon" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span class="slot-label">クォーツ</span></div><div class="slot" title="ロジックチップ (laserio:logic_chip)"><img class="mc-icon" src="../assets/icons/laserio/logic_chip.png" alt="" loading="lazy"><span class="slot-label">ロジックチップ</span></div><div class="slot" title="クォーツ (#c:gems/quartz)"><img class="mc-icon" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span class="slot-label">クォーツ</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="エネルギーカード (laserio:card_energy)">
+            <img class="mc-icon" src="../assets/icons/laserio/card_energy.png" alt="" loading="lazy"><span class="slot-label">エネルギーカード</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="カードホルダー laserio:card_holder 作業台（定形） 鉄インゴット 鉄インゴット #chests ロジックチップ #chests 鉄インゴット 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="laserio:card_holder">カードホルダー</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="#chests (#c:chests)"><span class="slot-label">#chests</span></div><div class="slot" title="ロジックチップ (laserio:logic_chip)"><img class="mc-icon" src="../assets/icons/laserio/logic_chip.png" alt="" loading="lazy"><span class="slot-label">ロジックチップ</span></div><div class="slot" title="#chests (#c:chests)"><span class="slot-label">#chests</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="カードホルダー (laserio:card_holder)">
+            <img class="mc-icon" src="../assets/icons/laserio/card_holder.png" alt="" loading="lazy"><span class="slot-label">カードホルダー</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="基本フィルター laserio:filter_basic 作業台（定形） 鉄格子 #glass panes 鉄格子 #glass panes ロジックチップ #glass panes 鉄格子 #glass panes 鉄格子">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="laserio:filter_basic">基本フィルター ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot" title="ロジックチップ (laserio:logic_chip)"><img class="mc-icon" src="../assets/icons/laserio/logic_chip.png" alt="" loading="lazy"><span class="slot-label">ロジックチップ</span></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="基本フィルター ×4 (laserio:filter_basic)">
+            <img class="mc-icon" src="../assets/icons/laserio/filter_basic.png" alt="" loading="lazy"><span class="slot-label">基本フィルター ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="レーザーレンチ laserio:laser_wrench 作業台（定形） 鉄インゴット 鉄インゴット ロジックチップ 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="laserio:laser_wrench">レーザーレンチ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" title="ロジックチップ (laserio:logic_chip)"><img class="mc-icon" src="../assets/icons/laserio/logic_chip.png" alt="" loading="lazy"><span class="slot-label">ロジックチップ</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="レーザーレンチ (laserio:laser_wrench)">
+            <img class="mc-icon" src="../assets/icons/laserio/laser_wrench.png" alt="" loading="lazy"><span class="slot-label">レーザーレンチ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ケミカルカード laserio:card_chemical 作業台（定形） レッドストーン #circuits/basic レッドストーン クォーツ ロジックチップ クォーツ 金塊 金塊 金塊">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="laserio:card_chemical">ケミカルカード</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="#circuits/basic (#c:circuits/basic)"><span class="slot-label">#circuits/basic</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="クォーツ (#c:gems/quartz)"><img class="mc-icon" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span class="slot-label">クォーツ</span></div><div class="slot" title="ロジックチップ (laserio:logic_chip)"><img class="mc-icon" src="../assets/icons/laserio/logic_chip.png" alt="" loading="lazy"><span class="slot-label">ロジックチップ</span></div><div class="slot" title="クォーツ (#c:gems/quartz)"><img class="mc-icon" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span class="slot-label">クォーツ</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ケミカルカード (laserio:card_chemical)">
+            <img class="mc-icon" src="../assets/icons/laserio/card_chemical.png" alt="" loading="lazy"><span class="slot-label">ケミカルカード</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="レッドストーンカード laserio:card_redstone 作業台（定形） レッドストーン レッドストーン レッドストーン クォーツ ロジックチップ クォーツ 金塊 金塊 金塊">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="laserio:card_redstone">レッドストーンカード</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="クォーツ (#c:gems/quartz)"><img class="mc-icon" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span class="slot-label">クォーツ</span></div><div class="slot" title="ロジックチップ (laserio:logic_chip)"><img class="mc-icon" src="../assets/icons/laserio/logic_chip.png" alt="" loading="lazy"><span class="slot-label">ロジックチップ</span></div><div class="slot" title="クォーツ (#c:gems/quartz)"><img class="mc-icon" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span class="slot-label">クォーツ</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="レッドストーンカード (laserio:card_redstone)">
+            <img class="mc-icon" src="../assets/icons/laserio/card_redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンカード</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="生ロジックチップ laserio:logic_chip_raw 作業台（定形） レッドストーン 金塊 レッドストーン 粘土玉 quartz block 粘土玉 レッドストーン 金塊 レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="laserio:logic_chip_raw">生ロジックチップ ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="粘土玉 (minecraft:clay_ball)"><img class="mc-icon" src="../assets/icons/minecraft/clay_ball.png" alt="" loading="lazy"><span class="slot-label">粘土玉</span></div><div class="slot" title="Quartz Block (minecraft:quartz_block)"><img class="mc-icon" src="../assets/icons/minecraft/quartz_block.png" alt="" loading="lazy"><span class="slot-label">Quartz Block</span></div><div class="slot" title="粘土玉 (minecraft:clay_ball)"><img class="mc-icon" src="../assets/icons/minecraft/clay_ball.png" alt="" loading="lazy"><span class="slot-label">粘土玉</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="生ロジックチップ ×4 (laserio:logic_chip_raw)">
+            <img class="mc-icon" src="../assets/icons/laserio/logic_chip_raw.png" alt="" loading="lazy"><span class="slot-label">生ロジックチップ ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="レーザーコネクタ laserio:laser_connector 作業台（定形） ガラスブロック レッドストーン ロジックチップ レッドストーン 鉄インゴット 鉄インゴット 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="laserio:laser_connector">レーザーコネクタ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot empty"></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="ロジックチップ (laserio:logic_chip)"><img class="mc-icon" src="../assets/icons/laserio/logic_chip.png" alt="" loading="lazy"><span class="slot-label">ロジックチップ</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="レーザーコネクタ (laserio:laser_connector)">
+            <img class="mc-icon" src="../assets/icons/laserio/laser_connector.png" alt="" loading="lazy"><span class="slot-label">レーザーコネクタ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="modフィルター laserio:filter_mod 作業台（不定形） 基本フィルター 本">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="laserio:filter_mod">Modフィルター</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="laserio:filter_basic"><img class="mc-icon-sm" src="../assets/icons/laserio/filter_basic.png" alt="" loading="lazy"><span>基本フィルター</span></span><span class="item-pill" title="minecraft:book"><img class="mc-icon-sm" src="../assets/icons/minecraft/book.png" alt="" loading="lazy"><span>本</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="laserio:filter_mod"><img class="mc-icon-sm" src="../assets/icons/laserio/filter_mod.png" alt="" loading="lazy"><span>Modフィルター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="modフィルター laserio:filter_mod 作業台（不定形） modフィルター">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="laserio:filter_mod">Modフィルター</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="laserio:filter_mod"><img class="mc-icon-sm" src="../assets/icons/laserio/filter_mod.png" alt="" loading="lazy"><span>Modフィルター</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="laserio:filter_mod"><img class="mc-icon-sm" src="../assets/icons/laserio/filter_mod.png" alt="" loading="lazy"><span>Modフィルター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="データフィルター laserio:filter_nbt 作業台（不定形） 基本フィルター 白色の羊毛">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="laserio:filter_nbt">データフィルター</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="laserio:filter_basic"><img class="mc-icon-sm" src="../assets/icons/laserio/filter_basic.png" alt="" loading="lazy"><span>基本フィルター</span></span><span class="item-pill" title="minecraft:white_wool"><img class="mc-icon-sm" src="../assets/icons/minecraft/white_wool.png" alt="" loading="lazy"><span>白色の羊毛</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="laserio:filter_nbt"><img class="mc-icon-sm" src="../assets/icons/laserio/filter_nbt.png" alt="" loading="lazy"><span>データフィルター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="データフィルター laserio:filter_nbt 作業台（不定形） データフィルター">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="laserio:filter_nbt">データフィルター</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="laserio:filter_nbt"><img class="mc-icon-sm" src="../assets/icons/laserio/filter_nbt.png" alt="" loading="lazy"><span>データフィルター</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="laserio:filter_nbt"><img class="mc-icon-sm" src="../assets/icons/laserio/filter_nbt.png" alt="" loading="lazy"><span>データフィルター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="タグフィルター laserio:filter_tag 作業台（不定形） 基本フィルター 紙">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="laserio:filter_tag">タグフィルター</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="laserio:filter_basic"><img class="mc-icon-sm" src="../assets/icons/laserio/filter_basic.png" alt="" loading="lazy"><span>基本フィルター</span></span><span class="item-pill" title="minecraft:paper"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="laserio:filter_tag"><img class="mc-icon-sm" src="../assets/icons/laserio/filter_tag.png" alt="" loading="lazy"><span>タグフィルター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="タグフィルター laserio:filter_tag 作業台（不定形） タグフィルター">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="laserio:filter_tag">タグフィルター</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="laserio:filter_tag"><img class="mc-icon-sm" src="../assets/icons/laserio/filter_tag.png" alt="" loading="lazy"><span>タグフィルター</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="laserio:filter_tag"><img class="mc-icon-sm" src="../assets/icons/laserio/filter_tag.png" alt="" loading="lazy"><span>タグフィルター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="基本フィルター laserio:filter_basic 作業台（不定形） 基本フィルター">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="laserio:filter_basic">基本フィルター</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="laserio:filter_basic"><img class="mc-icon-sm" src="../assets/icons/laserio/filter_basic.png" alt="" loading="lazy"><span>基本フィルター</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="laserio:filter_basic"><img class="mc-icon-sm" src="../assets/icons/laserio/filter_basic.png" alt="" loading="lazy"><span>基本フィルター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="カウントフィルター laserio:filter_count 作業台（不定形） 基本フィルター オブザーバー">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="laserio:filter_count">カウントフィルター</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="laserio:filter_basic"><img class="mc-icon-sm" src="../assets/icons/laserio/filter_basic.png" alt="" loading="lazy"><span>基本フィルター</span></span><span class="item-pill" title="minecraft:observer"><img class="mc-icon-sm" src="../assets/icons/minecraft/observer.png" alt="" loading="lazy"><span>オブザーバー</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="laserio:filter_count"><img class="mc-icon-sm" src="../assets/icons/laserio/filter_count.png" alt="" loading="lazy"><span>カウントフィルター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="カウントフィルター laserio:filter_count 作業台（不定形） カウントフィルター">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="laserio:filter_count">カウントフィルター</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="laserio:filter_count"><img class="mc-icon-sm" src="../assets/icons/laserio/filter_count.png" alt="" loading="lazy"><span>カウントフィルター</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="laserio:filter_count"><img class="mc-icon-sm" src="../assets/icons/laserio/filter_count.png" alt="" loading="lazy"><span>カウントフィルター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ガイドブック patchouli:guide_book 作業台（不定形） ロジックチップ 本">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="patchouli:guide_book">ガイドブック</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="laserio:logic_chip"><img class="mc-icon-sm" src="../assets/icons/laserio/logic_chip.png" alt="" loading="lazy"><span>ロジックチップ</span></span><span class="item-pill" title="minecraft:book"><img class="mc-icon-sm" src="../assets/icons/minecraft/book.png" alt="" loading="lazy"><span>本</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="patchouli:guide_book"><img class="mc-icon-sm" src="../assets/icons/patchouli/guide_book.png" alt="" loading="lazy"><span>ガイドブック</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="cardclear" data-search="アイテムカード laserio:card_item cardclear アイテムカード">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="laserio:card_item">アイテムカード</span>
+        <span class="badge">cardclear</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="laserio:card_item"><img class="mc-icon-sm" src="../assets/icons/laserio/card_item.png" alt="" loading="lazy"><span>アイテムカード</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="laserio:card_item"><img class="mc-icon-sm" src="../assets/icons/laserio/card_item.png" alt="" loading="lazy"><span>アイテムカード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="cardclear" data-search="流体カード laserio:card_fluid cardclear 流体カード">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="laserio:card_fluid">流体カード</span>
+        <span class="badge">cardclear</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="laserio:card_fluid"><img class="mc-icon-sm" src="../assets/icons/laserio/card_fluid.png" alt="" loading="lazy"><span>流体カード</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="laserio:card_fluid"><img class="mc-icon-sm" src="../assets/icons/laserio/card_fluid.png" alt="" loading="lazy"><span>流体カード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="cardclear" data-search="エネルギーカード laserio:card_energy cardclear エネルギーカード">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="laserio:card_energy">エネルギーカード</span>
+        <span class="badge">cardclear</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="laserio:card_energy"><img class="mc-icon-sm" src="../assets/icons/laserio/card_energy.png" alt="" loading="lazy"><span>エネルギーカード</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="laserio:card_energy"><img class="mc-icon-sm" src="../assets/icons/laserio/card_energy.png" alt="" loading="lazy"><span>エネルギーカード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="cardclear" data-search="ケミカルカード laserio:card_chemical cardclear ケミカルカード">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="laserio:card_chemical">ケミカルカード</span>
+        <span class="badge">cardclear</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="laserio:card_chemical"><img class="mc-icon-sm" src="../assets/icons/laserio/card_chemical.png" alt="" loading="lazy"><span>ケミカルカード</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="laserio:card_chemical"><img class="mc-icon-sm" src="../assets/icons/laserio/card_chemical.png" alt="" loading="lazy"><span>ケミカルカード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="cardclear" data-search="レッドストーンカード laserio:card_redstone cardclear レッドストーンカード">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="laserio:card_redstone">レッドストーンカード</span>
+        <span class="badge">cardclear</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="laserio:card_redstone"><img class="mc-icon-sm" src="../assets/icons/laserio/card_redstone.png" alt="" loading="lazy"><span>レッドストーンカード</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="laserio:card_redstone"><img class="mc-icon-sm" src="../assets/icons/laserio/card_redstone.png" alt="" loading="lazy"><span>レッドストーンカード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="ロジックチップ laserio:logic_chip かまど精錬 生ロジックチップ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="laserio:logic_chip">ロジックチップ</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="laserio:logic_chip_raw"><img class="mc-icon-sm" src="../assets/icons/laserio/logic_chip_raw.png" alt="" loading="lazy"><span>生ロジックチップ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="laserio:logic_chip"><img class="mc-icon-sm" src="../assets/icons/laserio/logic_chip.png" alt="" loading="lazy"><span>ロジックチップ</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="enderstorage.html">EnderStorage</a><a class="chip" href="entangled.html">Entangled</a><a class="chip" href="fluxnetworks.html">Flux Networks</a><a class="chip" href="ftbfiltersystem.html">FTB Filter System</a><a class="chip" href="logisticsnetworks.html">LogisticsNetworks</a><a class="chip" href="moderndynamics.html">Modern Dynamics</a><a class="chip" href="modernindustrialrouters.html">Modern Industrial Routers</a><a class="chip" href="modularrouters.html">Modular Routers</a><a class="chip" href="pipe_connector.html">Pipe Connector</a><a class="chip" href="pipez.html">Pipez</a><a class="chip" href="sfm.html">Super Factory Manager (SFM)</a><a class="chip" href="tesseract.html">Tesseract</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

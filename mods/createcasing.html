@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Encased | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 技術・工業（機械・電力） / <strong>Create Encased</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">技術・工業（機械・電力）</span>
+      <h1>Create Encased</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">シャフトや歯車を各種ケースで覆える装飾・カスタム機械パーツを追加</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>createcasing</code></div>
+        <div class="meta-item"><span>バージョン</span><code>1.9.0-ht3</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>491 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>create, kubejs, sliceanddice</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>Create Encased-1.21.1-1.9.0-ht3.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 40 / 491 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 491 件のうち、代表的な 40 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">40</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (12)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (12)</button><button class="chip type-chip" data-type="Create: デプロイヤー">Create: デプロイヤー (8)</button><button class="chip type-chip" data-type="Create: メカニカルソー">Create: メカニカルソー (3)</button><button class="chip type-chip" data-type="Create: 手持ち適用">Create: 手持ち適用 (3)</button><button class="chip type-chip" data-type="Create: プレス機">Create: プレス機 (2)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="オークのシャフト createcasing:oak_shaft 作業台（定形） stripped oak log stripped oak log">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:oak_shaft">オークのシャフト ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Stripped Oak Log (minecraft:stripped_oak_log)"><img class="mc-icon" src="../assets/icons/minecraft/stripped_oak_log.png" alt="" loading="lazy"><span class="slot-label">Stripped Oak Log</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="Stripped Oak Log (minecraft:stripped_oak_log)"><img class="mc-icon" src="../assets/icons/minecraft/stripped_oak_log.png" alt="" loading="lazy"><span class="slot-label">Stripped Oak Log</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="オークのシャフト ×8 (createcasing:oak_shaft)">
+            <img class="mc-icon" src="../assets/icons/createcasing/oak_shaft.png" alt="" loading="lazy"><span class="slot-label">オークのシャフト ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="亜鉛製吐水口 createcasing:zinc_spout 作業台（定形） 亜鉛製ケーシング 乾燥したコンブ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:zinc_spout">亜鉛製吐水口</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="亜鉛製ケーシング (createcasing:zinc_casing)"><img class="mc-icon" src="../assets/icons/createcasing/zinc_casing.png" alt="" loading="lazy"><span class="slot-label">亜鉛製ケーシング</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="乾燥したコンブ (minecraft:dried_kelp)"><img class="mc-icon" src="../assets/icons/minecraft/dried_kelp.png" alt="" loading="lazy"><span class="slot-label">乾燥したコンブ</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="亜鉛製吐水口 (createcasing:zinc_spout)">
+            <img class="mc-icon" src="../assets/icons/createcasing/zinc_spout.png" alt="" loading="lazy"><span class="slot-label">亜鉛製吐水口</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="シラカバのシャフト createcasing:birch_shaft 作業台（定形） stripped birch log stripped birch log">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:birch_shaft">シラカバのシャフト ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Stripped Birch Log (minecraft:stripped_birch_log)"><img class="mc-icon" src="../assets/icons/minecraft/stripped_birch_log.png" alt="" loading="lazy"><span class="slot-label">Stripped Birch Log</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="Stripped Birch Log (minecraft:stripped_birch_log)"><img class="mc-icon" src="../assets/icons/minecraft/stripped_birch_log.png" alt="" loading="lazy"><span class="slot-label">Stripped Birch Log</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="シラカバのシャフト ×8 (createcasing:birch_shaft)">
+            <img class="mc-icon" src="../assets/icons/createcasing/birch_shaft.png" alt="" loading="lazy"><span class="slot-label">シラカバのシャフト ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="真鍮のミキサー createcasing:brass_mixer 作業台（定形） 歯車 真鍮ケーシング 泡立て器">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:brass_mixer">真鍮のミキサー</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="歯車 (create:cogwheel)"><img class="mc-icon" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span class="slot-label">歯車</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="真鍮ケーシング (create:brass_casing)"><img class="mc-icon" src="../assets/icons/create/brass_casing.png" alt="" loading="lazy"><span class="slot-label">真鍮ケーシング</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="泡立て器 (create:whisk)"><img class="mc-icon" src="../assets/icons/create/whisk.png" alt="" loading="lazy"><span class="slot-label">泡立て器</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="真鍮のミキサー (createcasing:brass_mixer)">
+            <img class="mc-icon" src="../assets/icons/createcasing/brass_mixer.png" alt="" loading="lazy"><span class="slot-label">真鍮のミキサー</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="真鍮のプレス createcasing:brass_press 作業台（定形） シャフト 真鍮ケーシング #storage blocks/iron">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:brass_press">真鍮のプレス</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="シャフト (create:shaft)"><img class="mc-icon" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span class="slot-label">シャフト</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="真鍮ケーシング (create:brass_casing)"><img class="mc-icon" src="../assets/icons/create/brass_casing.png" alt="" loading="lazy"><span class="slot-label">真鍮ケーシング</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="#storage blocks/iron (#c:storage_blocks/iron)"><span class="slot-label">#storage blocks/iron</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="真鍮のプレス (createcasing:brass_press)">
+            <img class="mc-icon" src="../assets/icons/createcasing/brass_press.png" alt="" loading="lazy"><span class="slot-label">真鍮のプレス</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="真鍮製吐水口 createcasing:brass_spout 作業台（定形） 真鍮ケーシング 乾燥したコンブ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:brass_spout">真鍮製吐水口</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="真鍮ケーシング (create:brass_casing)"><img class="mc-icon" src="../assets/icons/create/brass_casing.png" alt="" loading="lazy"><span class="slot-label">真鍮ケーシング</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="乾燥したコンブ (minecraft:dried_kelp)"><img class="mc-icon" src="../assets/icons/minecraft/dried_kelp.png" alt="" loading="lazy"><span class="slot-label">乾燥したコンブ</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="真鍮製吐水口 (createcasing:brass_spout)">
+            <img class="mc-icon" src="../assets/icons/createcasing/brass_spout.png" alt="" loading="lazy"><span class="slot-label">真鍮製吐水口</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ガラスのシャフト createcasing:glass_shaft 作業台（定形） ガラス ガラス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:glass_shaft">ガラスのシャフト ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ガラス (minecraft:glass)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラス</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="ガラス (minecraft:glass)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラス</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ガラスのシャフト ×8 (createcasing:glass_shaft)">
+            <img class="mc-icon" src="../assets/icons/createcasing/glass_shaft.png" alt="" loading="lazy"><span class="slot-label">ガラスのシャフト ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="アカシアのシャフト createcasing:acacia_shaft 作業台（定形） stripped acacia log stripped acacia log">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:acacia_shaft">アカシアのシャフト ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Stripped Acacia Log (minecraft:stripped_acacia_log)"><img class="mc-icon" src="../assets/icons/minecraft/stripped_acacia_log.png" alt="" loading="lazy"><span class="slot-label">Stripped Acacia Log</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="Stripped Acacia Log (minecraft:stripped_acacia_log)"><img class="mc-icon" src="../assets/icons/minecraft/stripped_acacia_log.png" alt="" loading="lazy"><span class="slot-label">Stripped Acacia Log</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="アカシアのシャフト ×8 (createcasing:acacia_shaft)">
+            <img class="mc-icon" src="../assets/icons/createcasing/acacia_shaft.png" alt="" loading="lazy"><span class="slot-label">アカシアのシャフト ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="竹のシャフト createcasing:bamboo_shaft 作業台（定形） stripped bamboo block stripped bamboo block">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:bamboo_shaft">竹のシャフト ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Stripped Bamboo Block (minecraft:stripped_bamboo_block)"><img class="mc-icon" src="../assets/icons/minecraft/stripped_bamboo_block.png" alt="" loading="lazy"><span class="slot-label">Stripped Bamboo Block</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="Stripped Bamboo Block (minecraft:stripped_bamboo_block)"><img class="mc-icon" src="../assets/icons/minecraft/stripped_bamboo_block.png" alt="" loading="lazy"><span class="slot-label">Stripped Bamboo Block</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="竹のシャフト ×8 (createcasing:bamboo_shaft)">
+            <img class="mc-icon" src="../assets/icons/createcasing/bamboo_shaft.png" alt="" loading="lazy"><span class="slot-label">竹のシャフト ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="真鍮スライサー createcasing:brass_slicer 作業台（定形） 歯車 真鍮ケーシング ターンテーブル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:brass_slicer">真鍮スライサー</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="歯車 (create:cogwheel)"><img class="mc-icon" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span class="slot-label">歯車</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="真鍮ケーシング (create:brass_casing)"><img class="mc-icon" src="../assets/icons/create/brass_casing.png" alt="" loading="lazy"><span class="slot-label">真鍮ケーシング</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="ターンテーブル (create:turntable)"><img class="mc-icon" src="../assets/icons/create/turntable.png" alt="" loading="lazy"><span class="slot-label">ターンテーブル</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="真鍮スライサー (createcasing:brass_slicer)">
+            <img class="mc-icon" src="../assets/icons/createcasing/brass_slicer.png" alt="" loading="lazy"><span class="slot-label">真鍮スライサー</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="サクラのシャフト createcasing:cherry_shaft 作業台（定形） stripped cherry log stripped cherry log">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:cherry_shaft">サクラのシャフト ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Stripped Cherry Log (minecraft:stripped_cherry_log)"><img class="mc-icon" src="../assets/icons/minecraft/stripped_cherry_log.png" alt="" loading="lazy"><span class="slot-label">Stripped Cherry Log</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="Stripped Cherry Log (minecraft:stripped_cherry_log)"><img class="mc-icon" src="../assets/icons/minecraft/stripped_cherry_log.png" alt="" loading="lazy"><span class="slot-label">Stripped Cherry Log</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="サクラのシャフト ×8 (createcasing:cherry_shaft)">
+            <img class="mc-icon" src="../assets/icons/createcasing/cherry_shaft.png" alt="" loading="lazy"><span class="slot-label">サクラのシャフト ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="銅のミキサー createcasing:copper_mixer 作業台（定形） 歯車 銅ケーシング 泡立て器">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:copper_mixer">銅のミキサー</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="歯車 (create:cogwheel)"><img class="mc-icon" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span class="slot-label">歯車</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="銅ケーシング (create:copper_casing)"><img class="mc-icon" src="../assets/icons/create/copper_casing.png" alt="" loading="lazy"><span class="slot-label">銅ケーシング</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="泡立て器 (create:whisk)"><img class="mc-icon" src="../assets/icons/create/whisk.png" alt="" loading="lazy"><span class="slot-label">泡立て器</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="銅のミキサー (createcasing:copper_mixer)">
+            <img class="mc-icon" src="../assets/icons/createcasing/copper_mixer.png" alt="" loading="lazy"><span class="slot-label">銅のミキサー</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="真鍮のデポ createcasing:brass_depot 作業台（不定形） 安山岩合金 真鍮ケーシング">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:brass_depot">真鍮のデポ</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="create:andesite_alloy"><img class="mc-icon-sm" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span>安山岩合金</span></span><span class="item-pill" title="create:brass_casing"><img class="mc-icon-sm" src="../assets/icons/create/brass_casing.png" alt="" loading="lazy"><span>真鍮ケーシング</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createcasing:brass_depot"><img class="mc-icon-sm" src="../assets/icons/createcasing/brass_depot.png" alt="" loading="lazy"><span>真鍮のデポ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="真鍮のクラッチ createcasing:brass_clutch 作業台（不定形） 真鍮ケーシング シャフト レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:brass_clutch">真鍮のクラッチ</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="create:brass_casing"><img class="mc-icon-sm" src="../assets/icons/create/brass_casing.png" alt="" loading="lazy"><span>真鍮ケーシング</span></span><span class="item-pill" title="create:shaft"><img class="mc-icon-sm" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span>シャフト</span></span><span class="item-pill" title="#c:dusts/redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createcasing:brass_clutch"><img class="mc-icon-sm" src="../assets/icons/createcasing/brass_clutch.png" alt="" loading="lazy"><span>真鍮のクラッチ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="銅のデポ createcasing:copper_depot 作業台（不定形） 安山岩合金 銅ケーシング">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:copper_depot">銅のデポ</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="create:andesite_alloy"><img class="mc-icon-sm" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span>安山岩合金</span></span><span class="item-pill" title="create:copper_casing"><img class="mc-icon-sm" src="../assets/icons/create/copper_casing.png" alt="" loading="lazy"><span>銅ケーシング</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createcasing:copper_depot"><img class="mc-icon-sm" src="../assets/icons/createcasing/copper_depot.png" alt="" loading="lazy"><span>銅のデポ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="真鍮のギアボックス createcasing:brass_gearbox 作業台（不定形） 真鍮の垂直ギアボックス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:brass_gearbox">真鍮のギアボックス</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="createcasing:vertical_brass_gearbox"><img class="mc-icon-sm" src="../assets/icons/createcasing/vertical_brass_gearbox.png" alt="" loading="lazy"><span>真鍮の垂直ギアボックス</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createcasing:brass_gearbox"><img class="mc-icon-sm" src="../assets/icons/createcasing/brass_gearbox.png" alt="" loading="lazy"><span>真鍮のギアボックス</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="銅のクラッチ createcasing:copper_clutch 作業台（不定形） 銅ケーシング シャフト レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:copper_clutch">銅のクラッチ</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="create:copper_casing"><img class="mc-icon-sm" src="../assets/icons/create/copper_casing.png" alt="" loading="lazy"><span>銅ケーシング</span></span><span class="item-pill" title="create:shaft"><img class="mc-icon-sm" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span>シャフト</span></span><span class="item-pill" title="#c:dusts/redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createcasing:copper_clutch"><img class="mc-icon-sm" src="../assets/icons/createcasing/copper_clutch.png" alt="" loading="lazy"><span>銅のクラッチ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="鉄道デポ createcasing:railway_depot 作業台（不定形） 安山岩合金 鉄道用ケーシング">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:railway_depot">鉄道デポ</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="create:andesite_alloy"><img class="mc-icon-sm" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span>安山岩合金</span></span><span class="item-pill" title="create:railway_casing"><img class="mc-icon-sm" src="../assets/icons/create/railway_casing.png" alt="" loading="lazy"><span>鉄道用ケーシング</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createcasing:railway_depot"><img class="mc-icon-sm" src="../assets/icons/createcasing/railway_depot.png" alt="" loading="lazy"><span>鉄道デポ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="亜鉛の歯車 createcasing:zinc_cogwheel 作業台（不定形） シャフト 亜鉛インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:zinc_cogwheel">亜鉛の歯車</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="create:shaft"><img class="mc-icon-sm" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span>シャフト</span></span><span class="item-pill" title="#c:ingots/zinc"><img class="mc-icon-sm" src="../assets/icons/create/zinc_ingot.png" alt="" loading="lazy"><span>亜鉛インゴット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createcasing:zinc_cogwheel"><img class="mc-icon-sm" src="../assets/icons/createcasing/zinc_cogwheel.png" alt="" loading="lazy"><span>亜鉛の歯車</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="真鍮の歯車 createcasing:brass_cogwheel 作業台（不定形） シャフト 真鍮インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:brass_cogwheel">真鍮の歯車</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="create:shaft"><img class="mc-icon-sm" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span>シャフト</span></span><span class="item-pill" title="#c:ingots/brass"><img class="mc-icon-sm" src="../assets/icons/create/brass_ingot.png" alt="" loading="lazy"><span>真鍮インゴット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createcasing:brass_cogwheel"><img class="mc-icon-sm" src="../assets/icons/createcasing/brass_cogwheel.png" alt="" loading="lazy"><span>真鍮の歯車</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="銅のギアボックス createcasing:copper_gearbox 作業台（不定形） 銅の垂直ギアボックス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:copper_gearbox">銅のギアボックス</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="createcasing:vertical_copper_gearbox"><img class="mc-icon-sm" src="../assets/icons/createcasing/vertical_copper_gearbox.png" alt="" loading="lazy"><span>銅の垂直ギアボックス</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createcasing:copper_gearbox"><img class="mc-icon-sm" src="../assets/icons/createcasing/copper_gearbox.png" alt="" loading="lazy"><span>銅のギアボックス</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="クリエイティブデポ createcasing:creative_depot 作業台（不定形） 安山岩合金 クリエイティブケーシング">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:creative_depot">クリエイティブデポ</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="create:andesite_alloy"><img class="mc-icon-sm" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span>安山岩合金</span></span><span class="item-pill" title="createcasing:creative_casing"><img class="mc-icon-sm" src="../assets/icons/createcasing/creative_casing.png" alt="" loading="lazy"><span>クリエイティブケーシング</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createcasing:creative_depot"><img class="mc-icon-sm" src="../assets/icons/createcasing/creative_depot.png" alt="" loading="lazy"><span>クリエイティブデポ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="列車用クラッチ createcasing:railway_clutch 作業台（不定形） 鉄道用ケーシング シャフト レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:railway_clutch">列車用クラッチ</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="create:railway_casing"><img class="mc-icon-sm" src="../assets/icons/create/railway_casing.png" alt="" loading="lazy"><span>鉄道用ケーシング</span></span><span class="item-pill" title="create:shaft"><img class="mc-icon-sm" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span>シャフト</span></span><span class="item-pill" title="#c:dusts/redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createcasing:railway_clutch"><img class="mc-icon-sm" src="../assets/icons/createcasing/railway_clutch.png" alt="" loading="lazy"><span>列車用クラッチ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="真鍮製ギアシフト createcasing:brass_gearshift 作業台（不定形） 真鍮ケーシング 歯車 レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:brass_gearshift">真鍮製ギアシフト</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="create:brass_casing"><img class="mc-icon-sm" src="../assets/icons/create/brass_casing.png" alt="" loading="lazy"><span>真鍮ケーシング</span></span><span class="item-pill" title="create:cogwheel"><img class="mc-icon-sm" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span>歯車</span></span><span class="item-pill" title="#c:dusts/redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createcasing:brass_gearshift"><img class="mc-icon-sm" src="../assets/icons/createcasing/brass_gearshift.png" alt="" loading="lazy"><span>真鍮製ギアシフト</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: プレス機" data-search="亜鉛板 createcasing:zinc_sheet create: プレス機 亜鉛インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:zinc_sheet">亜鉛板</span>
+        <span class="badge">Create: プレス機</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:ingots/zinc"><img class="mc-icon-sm" src="../assets/icons/create/zinc_ingot.png" alt="" loading="lazy"><span>亜鉛インゴット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createcasing:zinc_sheet"><img class="mc-icon-sm" src="../assets/icons/createcasing/zinc_sheet.png" alt="" loading="lazy"><span>亜鉛板</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: プレス機" data-search="安山岩合金シート createcasing:andesite_sheet create: プレス機 安山岩合金">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:andesite_sheet">安山岩合金シート</span>
+        <span class="badge">Create: プレス機</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="create:andesite_alloy"><img class="mc-icon-sm" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span>安山岩合金</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createcasing:andesite_sheet"><img class="mc-icon-sm" src="../assets/icons/createcasing/andesite_sheet.png" alt="" loading="lazy"><span>安山岩合金シート</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: デプロイヤー" data-search="亜鉛の歯車 createcasing:zinc_cogwheel create: デプロイヤー シャフト 亜鉛インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:zinc_cogwheel">亜鉛の歯車</span>
+        <span class="badge">Create: デプロイヤー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="create:shaft"><img class="mc-icon-sm" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span>シャフト</span></span><span class="item-pill" title="#c:ingots/zinc"><img class="mc-icon-sm" src="../assets/icons/create/zinc_ingot.png" alt="" loading="lazy"><span>亜鉛インゴット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createcasing:zinc_cogwheel"><img class="mc-icon-sm" src="../assets/icons/createcasing/zinc_cogwheel.png" alt="" loading="lazy"><span>亜鉛の歯車</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: デプロイヤー" data-search="真鍮の歯車 createcasing:brass_cogwheel create: デプロイヤー シャフト 真鍮インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:brass_cogwheel">真鍮の歯車</span>
+        <span class="badge">Create: デプロイヤー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="create:shaft"><img class="mc-icon-sm" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span>シャフト</span></span><span class="item-pill" title="#c:ingots/brass"><img class="mc-icon-sm" src="../assets/icons/create/brass_ingot.png" alt="" loading="lazy"><span>真鍮インゴット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createcasing:brass_cogwheel"><img class="mc-icon-sm" src="../assets/icons/createcasing/brass_cogwheel.png" alt="" loading="lazy"><span>真鍮の歯車</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: デプロイヤー" data-search="銅の歯車 createcasing:copper_cogwheel create: デプロイヤー シャフト 銅インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:copper_cogwheel">銅の歯車</span>
+        <span class="badge">Create: デプロイヤー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="create:shaft"><img class="mc-icon-sm" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span>シャフト</span></span><span class="item-pill" title="#c:ingots/copper"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span>銅インゴット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createcasing:copper_cogwheel"><img class="mc-icon-sm" src="../assets/icons/createcasing/copper_cogwheel.png" alt="" loading="lazy"><span>銅の歯車</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: デプロイヤー" data-search="安山岩の歯車 createcasing:andesite_cogwheel create: デプロイヤー シャフト 安山岩合金">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:andesite_cogwheel">安山岩の歯車</span>
+        <span class="badge">Create: デプロイヤー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="create:shaft"><img class="mc-icon-sm" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span>シャフト</span></span><span class="item-pill" title="create:andesite_alloy"><img class="mc-icon-sm" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span>安山岩合金</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createcasing:andesite_cogwheel"><img class="mc-icon-sm" src="../assets/icons/createcasing/andesite_cogwheel.png" alt="" loading="lazy"><span>安山岩の歯車</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: デプロイヤー" data-search="亜鉛製大型歯車 createcasing:zinc_large_cogwheel create: デプロイヤー 亜鉛の歯車 亜鉛インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:zinc_large_cogwheel">亜鉛製大型歯車</span>
+        <span class="badge">Create: デプロイヤー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="createcasing:zinc_cogwheel"><img class="mc-icon-sm" src="../assets/icons/createcasing/zinc_cogwheel.png" alt="" loading="lazy"><span>亜鉛の歯車</span></span><span class="item-pill" title="#c:ingots/zinc"><img class="mc-icon-sm" src="../assets/icons/create/zinc_ingot.png" alt="" loading="lazy"><span>亜鉛インゴット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createcasing:zinc_large_cogwheel"><img class="mc-icon-sm" src="../assets/icons/createcasing/zinc_large_cogwheel.png" alt="" loading="lazy"><span>亜鉛製大型歯車</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: デプロイヤー" data-search="真鍮製大型歯車 createcasing:brass_large_cogwheel create: デプロイヤー 真鍮の歯車 真鍮インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:brass_large_cogwheel">真鍮製大型歯車</span>
+        <span class="badge">Create: デプロイヤー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="createcasing:brass_cogwheel"><img class="mc-icon-sm" src="../assets/icons/createcasing/brass_cogwheel.png" alt="" loading="lazy"><span>真鍮の歯車</span></span><span class="item-pill" title="#c:ingots/brass"><img class="mc-icon-sm" src="../assets/icons/create/brass_ingot.png" alt="" loading="lazy"><span>真鍮インゴット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createcasing:brass_large_cogwheel"><img class="mc-icon-sm" src="../assets/icons/createcasing/brass_large_cogwheel.png" alt="" loading="lazy"><span>真鍮製大型歯車</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: デプロイヤー" data-search="銅製大型歯車 createcasing:copper_large_cogwheel create: デプロイヤー 銅の歯車 銅インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:copper_large_cogwheel">銅製大型歯車</span>
+        <span class="badge">Create: デプロイヤー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="createcasing:copper_cogwheel"><img class="mc-icon-sm" src="../assets/icons/createcasing/copper_cogwheel.png" alt="" loading="lazy"><span>銅の歯車</span></span><span class="item-pill" title="#c:ingots/copper"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span>銅インゴット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createcasing:copper_large_cogwheel"><img class="mc-icon-sm" src="../assets/icons/createcasing/copper_large_cogwheel.png" alt="" loading="lazy"><span>銅製大型歯車</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: デプロイヤー" data-search="安山岩の大型歯車 createcasing:andesite_large_cogwheel create: デプロイヤー 安山岩の歯車 安山岩合金">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:andesite_large_cogwheel">安山岩の大型歯車</span>
+        <span class="badge">Create: デプロイヤー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="createcasing:andesite_cogwheel"><img class="mc-icon-sm" src="../assets/icons/createcasing/andesite_cogwheel.png" alt="" loading="lazy"><span>安山岩の歯車</span></span><span class="item-pill" title="create:andesite_alloy"><img class="mc-icon-sm" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span>安山岩合金</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createcasing:andesite_large_cogwheel"><img class="mc-icon-sm" src="../assets/icons/createcasing/andesite_large_cogwheel.png" alt="" loading="lazy"><span>安山岩の大型歯車</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: メカニカルソー" data-search="亜鉛シャフト createcasing:zinc_shaft create: メカニカルソー 亜鉛インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:zinc_shaft">亜鉛シャフト ×6</span>
+        <span class="badge">Create: メカニカルソー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:ingots/zinc"><img class="mc-icon-sm" src="../assets/icons/create/zinc_ingot.png" alt="" loading="lazy"><span>亜鉛インゴット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createcasing:zinc_shaft"><img class="mc-icon-sm" src="../assets/icons/createcasing/zinc_shaft.png" alt="" loading="lazy"><span>亜鉛シャフト ×6</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: メカニカルソー" data-search="真鍮のシャフト createcasing:brass_shaft create: メカニカルソー 真鍮インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:brass_shaft">真鍮のシャフト ×6</span>
+        <span class="badge">Create: メカニカルソー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:ingots/brass"><img class="mc-icon-sm" src="../assets/icons/create/brass_ingot.png" alt="" loading="lazy"><span>真鍮インゴット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createcasing:brass_shaft"><img class="mc-icon-sm" src="../assets/icons/createcasing/brass_shaft.png" alt="" loading="lazy"><span>真鍮のシャフト ×6</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: メカニカルソー" data-search="銅の縦穴 createcasing:copper_shaft create: メカニカルソー 銅インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:copper_shaft">銅の縦穴 ×6</span>
+        <span class="badge">Create: メカニカルソー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:ingots/copper"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span>銅インゴット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createcasing:copper_shaft"><img class="mc-icon-sm" src="../assets/icons/createcasing/copper_shaft.png" alt="" loading="lazy"><span>銅の縦穴 ×6</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 手持ち適用" data-search="亜鉛製ケーシング createcasing:zinc_casing create: 手持ち適用 樹皮を剥いだ原木 亜鉛インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:zinc_casing">亜鉛製ケーシング</span>
+        <span class="badge">Create: 手持ち適用</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:stripped_logs"><img class="mc-icon-sm" src="../assets/icons/minecraft/stripped_oak_log.png" alt="" loading="lazy"><span>樹皮を剥いだ原木</span></span><span class="item-pill" title="#c:ingots/zinc"><img class="mc-icon-sm" src="../assets/icons/create/zinc_ingot.png" alt="" loading="lazy"><span>亜鉛インゴット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createcasing:zinc_casing"><img class="mc-icon-sm" src="../assets/icons/createcasing/zinc_casing.png" alt="" loading="lazy"><span>亜鉛製ケーシング</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 手持ち適用" data-search="亜鉛製ケーシング createcasing:zinc_casing create: 手持ち適用 樹皮を剥いだ木 亜鉛インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:zinc_casing">亜鉛製ケーシング</span>
+        <span class="badge">Create: 手持ち適用</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:stripped_woods"><img class="mc-icon-sm" src="../assets/icons/minecraft/stripped_oak_log.png" alt="" loading="lazy"><span>樹皮を剥いだ木</span></span><span class="item-pill" title="#c:ingots/zinc"><img class="mc-icon-sm" src="../assets/icons/create/zinc_ingot.png" alt="" loading="lazy"><span>亜鉛インゴット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createcasing:zinc_casing"><img class="mc-icon-sm" src="../assets/icons/createcasing/zinc_casing.png" alt="" loading="lazy"><span>亜鉛製ケーシング</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 手持ち適用" data-search="クリエイティブケーシング createcasing:creative_casing create: 手持ち適用 鋼材ブロック コーリウムインゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createcasing:creative_casing">クリエイティブケーシング</span>
+        <span class="badge">Create: 手持ち適用</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="create:industrial_iron_block"><img class="mc-icon-sm" src="../assets/icons/create/industrial_iron_block.png" alt="" loading="lazy"><span>鋼材ブロック</span></span><span class="item-pill" title="createcasing:chorium_ingot"><img class="mc-icon-sm" src="../assets/icons/createcasing/chorium_ingot.png" alt="" loading="lazy"><span>コーリウムインゴット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createcasing:creative_casing"><img class="mc-icon-sm" src="../assets/icons/createcasing/creative_casing.png" alt="" loading="lazy"><span>クリエイティブケーシング</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="actuallyadditions.html">Actually Additions</a><a class="chip" href="advancedperipherals.html">Advanced Peripherals</a><a class="chip" href="computercraft.html">CC: Tweaked</a><a class="chip" href="cfm_wap.html">CFM Refurbished: Watt about Power?</a><a class="chip" href="cognition.html">Cognition</a><a class="chip" href="compactmachines.html">Compact Machines</a><a class="chip" href="create.html">Create</a><a class="chip" href="createaddition.html">Create Crafts &amp; Additions</a><a class="chip" href="createdeco.html">Create Deco</a><a class="chip" href="createultimine.html">Create Ultimine</a><a class="chip" href="bellsandwhistles.html">Create: Bells &amp; Whistles</a><a class="chip" href="create_connected.html">Create: Connected</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

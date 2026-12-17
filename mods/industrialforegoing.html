@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Industrial Foregoing | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 技術・工業（機械・電力） / <strong>Industrial Foregoing</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">技術・工業（機械・電力）</span>
+      <h1>Industrial Foregoing</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">ラテックスとプラスチックを軸に、農業・牧畜・モブ処理・レーザー採掘まで幅広く自動化する工業MOD</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>industrialforegoing</code></div>
+        <div class="meta-item"><span>バージョン</span><code>1.21-3.6.39</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>315 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>titanium, jei</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>industrialforegoing-1.21-3.6.39.jar</code></div>
+      </div>
+    </section>
+
+    
+        <h2 class="section-title">システム構成・進行フロー図</h2>
+        <div class="diagram-box">
+          <div class="mermaid">
+flowchart LR
+    Latex["1. 液体抽出機で原木からラテックス採取"] --> Plastic["2. ラテックス加工機 + かまど → プラスチック"]
+    Plastic --> Frame["3. マシンフレーム (Pity→Simple→Advanced→Supreme)"]
+    Frame --> Auto["4. 自動化機械: 農場 / モブ解体機 / レーザー採掘機"]
+          </div>
+        </div>
+    
+        <h2 class="section-title">段階別の進め方ガイド</h2>
+        <div class="steps-grid">
+            <div class="step-card">
+              <span class="step-num">STAGE 1</span>
+              <h3>STEP 1：ラテックスからプラスチックを作る</h3>
+              <ul><li>「液体抽出機」を原木の横に置いて液状ラテックスを採取する。</li><li>「ラテックス加工機」に水とラテックスを入れて小さな乾燥ゴムを作り、精錬して「プラスチック」にする。</li></ul>
+            </div>
+            <div class="step-card">
+              <span class="step-num">STAGE 2</span>
+              <h3>STEP 2：解散室で上位マシンフレームを量産</h3>
+              <ul><li>「解散室（Dissolution Chamber）」を作り、液状ラテックスやピンクスライムを使って上位のマシンフレームを解放する。</li></ul>
+            </div>
+            <div class="step-card">
+              <span class="step-num">STAGE 3</span>
+              <h3>STEP 3：農業・モブ処理・レーザー採掘</h3>
+              <ul><li>「モブ解体機」で安全にモブ素材と液状経験値を回収し、「レーザーベース＋ドリル」で虚空から鉱石を無限採掘できる。</li></ul>
+            </div></div>
+        <div class="notice-banner"><strong>Craftoriaでの攻略ヒント：</strong><ul><li>`More Industrial Foregoing Addons` が入っているため、さらに高速な速度・効率アドオンが利用できます。</li></ul></div>
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 51 / 315 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 315 件のうち、代表的な 51 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">51</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (16)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (16)</button><button class="chip type-chip" data-type="dissolution chamber">dissolution chamber (16)</button><button class="chip type-chip" data-type="crusher">crusher (2)</button><button class="chip type-chip" data-type="かまど精錬">かまど精錬 (1)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="汚水取集機 industrialforegoing:sewer 作業台（定形） #plastics バケツ #plastics レンガ #machine frame/pity レンガ レンガ #gears/iron レンガ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:sewer">汚水取集機</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#plastics (#c:plastics)"><span class="slot-label">#plastics</span></div><div class="slot" title="バケツ (minecraft:bucket)"><img class="mc-icon" src="../assets/icons/minecraft/bucket.png" alt="" loading="lazy"><span class="slot-label">バケツ</span></div><div class="slot" title="#plastics (#c:plastics)"><span class="slot-label">#plastics</span></div><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div><div class="slot" title="#machine frame/pity (#industrialforegoing:machine_frame/pity)"><span class="slot-label">#machine frame/pity</span></div><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div><div class="slot" title="#gears/iron (#c:gears/iron)"><span class="slot-label">#gears/iron</span></div><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="汚水取集機 (industrialforegoing:sewer)">
+            <img class="mc-icon" src="../assets/icons/industrialforegoing/sewer.png" alt="" loading="lazy"><span class="slot-label">汚水取集機</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ストロー industrialforegoing:straw 作業台（定形） #plastics #plastics #plastics #plastics">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:straw">ストロー</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#plastics (#c:plastics)"><span class="slot-label">#plastics</span></div><div class="slot" title="#plastics (#c:plastics)"><span class="slot-label">#plastics</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="#plastics (#c:plastics)"><span class="slot-label">#plastics</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="#plastics (#c:plastics)"><span class="slot-label">#plastics</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ストロー (industrialforegoing:straw)">
+            <img class="mc-icon" src="../assets/icons/industrialforegoing/straw.png" alt="" loading="lazy"><span class="slot-label">ストロー</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ベルトコンベア industrialforegoing:conveyor 作業台（定形） #plastics #plastics #plastics 鉄インゴット レッドストーンダスト 鉄インゴット #plastics #plastics #plastics">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:conveyor">ベルトコンベア ×6</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#plastics (#c:plastics)"><span class="slot-label">#plastics</span></div><div class="slot" title="#plastics (#c:plastics)"><span class="slot-label">#plastics</span></div><div class="slot" title="#plastics (#c:plastics)"><span class="slot-label">#plastics</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="#plastics (#c:plastics)"><span class="slot-label">#plastics</span></div><div class="slot" title="#plastics (#c:plastics)"><span class="slot-label">#plastics</span></div><div class="slot" title="#plastics (#c:plastics)"><span class="slot-label">#plastics</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ベルトコンベア ×6 (industrialforegoing:conveyor)">
+            <img class="mc-icon" src="../assets/icons/industrialforegoing/conveyor.png" alt="" loading="lazy"><span class="slot-label">ベルトコンベア ×6</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="染料ミキサー industrialforegoing:dye_mixer 作業台（定形） #plastics 任意の染料 #plastics 任意の染料 #machine frame/pity 任意の染料 #plastics #gears/gold #plastics">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:dye_mixer">染料ミキサー</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#plastics (#c:plastics)"><span class="slot-label">#plastics</span></div><div class="slot" title="任意の染料 (#c:dyes)"><img class="mc-icon" src="../assets/icons/minecraft/red_dye.png" alt="" loading="lazy"><span class="slot-label">任意の染料</span></div><div class="slot" title="#plastics (#c:plastics)"><span class="slot-label">#plastics</span></div><div class="slot" title="任意の染料 (#c:dyes)"><img class="mc-icon" src="../assets/icons/minecraft/red_dye.png" alt="" loading="lazy"><span class="slot-label">任意の染料</span></div><div class="slot" title="#machine frame/pity (#industrialforegoing:machine_frame/pity)"><span class="slot-label">#machine frame/pity</span></div><div class="slot" title="任意の染料 (#c:dyes)"><img class="mc-icon" src="../assets/icons/minecraft/red_dye.png" alt="" loading="lazy"><span class="slot-label">任意の染料</span></div><div class="slot" title="#plastics (#c:plastics)"><span class="slot-label">#plastics</span></div><div class="slot" title="#gears/gold (#c:gears/gold)"><span class="slot-label">#gears/gold</span></div><div class="slot" title="#plastics (#c:plastics)"><span class="slot-label">#plastics</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="染料ミキサー (industrialforegoing:dye_mixer)">
+            <img class="mc-icon" src="../assets/icons/industrialforegoing/dye_mixer.png" alt="" loading="lazy"><span class="slot-label">染料ミキサー</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="金の歯車 industrialforegoing:gold_gear 作業台（定形） 金インゴット 金インゴット 金インゴット 金インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:gold_gear">金の歯車</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="金インゴット (minecraft:gold_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot empty"></div><div class="slot" title="金インゴット (minecraft:gold_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot empty"></div><div class="slot" title="金インゴット (minecraft:gold_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot empty"></div><div class="slot" title="金インゴット (minecraft:gold_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="金の歯車 (industrialforegoing:gold_gear)">
+            <img class="mc-icon" src="../assets/icons/industrialforegoing/gold_gear.png" alt="" loading="lazy"><span class="slot-label">金の歯車</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="鉄の歯車 industrialforegoing:iron_gear 作業台（定形） 鉄インゴット 鉄インゴット 鉄インゴット 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:iron_gear">鉄の歯車</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="鉄の歯車 (industrialforegoing:iron_gear)">
+            <img class="mc-icon" src="../assets/icons/industrialforegoing/iron_gear.png" alt="" loading="lazy"><span class="slot-label">鉄の歯車</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="バイオリアクター industrialforegoing:bioreactor 作業台（定形） #plastics #gears/diamond #plastics #slimeballs #machine frame/pity #slimeballs レンガ 砂糖 レンガ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:bioreactor">バイオリアクター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#plastics (#c:plastics)"><span class="slot-label">#plastics</span></div><div class="slot" title="#gears/diamond (#c:gears/diamond)"><span class="slot-label">#gears/diamond</span></div><div class="slot" title="#plastics (#c:plastics)"><span class="slot-label">#plastics</span></div><div class="slot" title="#slimeballs (#c:slimeballs)"><span class="slot-label">#slimeballs</span></div><div class="slot" title="#machine frame/pity (#industrialforegoing:machine_frame/pity)"><span class="slot-label">#machine frame/pity</span></div><div class="slot" title="#slimeballs (#c:slimeballs)"><span class="slot-label">#slimeballs</span></div><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div><div class="slot" title="砂糖 (minecraft:sugar)"><img class="mc-icon" src="../assets/icons/minecraft/sugar.png" alt="" loading="lazy"><span class="slot-label">砂糖</span></div><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="バイオリアクター (industrialforegoing:bioreactor)">
+            <img class="mc-icon" src="../assets/icons/industrialforegoing/bioreactor.png" alt="" loading="lazy"><span class="slot-label">バイオリアクター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="レーザードリル industrialforegoing:laser_drill 作業台（定形） #plastics #gears/diamond #plastics ピストン #machine frame/simple ピストン #gears/gold レッドストーンダスト #gears/gold">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:laser_drill">レーザードリル</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#plastics (#c:plastics)"><span class="slot-label">#plastics</span></div><div class="slot" title="#gears/diamond (#c:gears/diamond)"><span class="slot-label">#gears/diamond</span></div><div class="slot" title="#plastics (#c:plastics)"><span class="slot-label">#plastics</span></div><div class="slot" title="ピストン (minecraft:piston)"><img class="mc-icon" src="../assets/icons/minecraft/piston.png" alt="" loading="lazy"><span class="slot-label">ピストン</span></div><div class="slot" title="#machine frame/simple (#industrialforegoing:machine_frame/simple)"><span class="slot-label">#machine frame/simple</span></div><div class="slot" title="ピストン (minecraft:piston)"><img class="mc-icon" src="../assets/icons/minecraft/piston.png" alt="" loading="lazy"><span class="slot-label">ピストン</span></div><div class="slot" title="#gears/gold (#c:gears/gold)"><span class="slot-label">#gears/gold</span></div><div class="slot" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト</span></div><div class="slot" title="#gears/gold (#c:gears/gold)"><span class="slot-label">#gears/gold</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="レーザードリル (industrialforegoing:laser_drill)">
+            <img class="mc-icon" src="../assets/icons/industrialforegoing/laser_drill.png" alt="" loading="lazy"><span class="slot-label">レーザードリル</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="携帯バーベキュー industrialforegoing:meat_feeder 作業台（定形） プラスチック 鉄インゴット プラスチック ガラス瓶 鉄インゴット ガラス瓶 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:meat_feeder">携帯バーベキュー</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="プラスチック (industrialforegoing:plastic)"><img class="mc-icon" src="../assets/icons/industrialforegoing/plastic.png" alt="" loading="lazy"><span class="slot-label">プラスチック</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="プラスチック (industrialforegoing:plastic)"><img class="mc-icon" src="../assets/icons/industrialforegoing/plastic.png" alt="" loading="lazy"><span class="slot-label">プラスチック</span></div><div class="slot" title="ガラス瓶 (minecraft:glass_bottle)"><img class="mc-icon" src="../assets/icons/minecraft/glass_bottle.png" alt="" loading="lazy"><span class="slot-label">ガラス瓶</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="ガラス瓶 (minecraft:glass_bottle)"><img class="mc-icon" src="../assets/icons/minecraft/glass_bottle.png" alt="" loading="lazy"><span class="slot-label">ガラス瓶</span></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="携帯バーベキュー (industrialforegoing:meat_feeder)">
+            <img class="mc-icon" src="../assets/icons/industrialforegoing/meat_feeder.png" alt="" loading="lazy"><span class="slot-label">携帯バーベキュー</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="mob粉砕機 industrialforegoing:mob_crusher 作業台（定形） #plastics 鉄の剣 #plastics 本 #machine frame/advanced 本 #gears/gold レッドストーンダスト #gears/gold">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:mob_crusher">Mob粉砕機</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#plastics (#c:plastics)"><span class="slot-label">#plastics</span></div><div class="slot" title="鉄の剣 (minecraft:iron_sword)"><img class="mc-icon" src="../assets/icons/minecraft/iron_sword.png" alt="" loading="lazy"><span class="slot-label">鉄の剣</span></div><div class="slot" title="#plastics (#c:plastics)"><span class="slot-label">#plastics</span></div><div class="slot" title="本 (minecraft:book)"><img class="mc-icon" src="../assets/icons/minecraft/book.png" alt="" loading="lazy"><span class="slot-label">本</span></div><div class="slot" title="#machine frame/advanced (#industrialforegoing:machine_frame/advanced)"><span class="slot-label">#machine frame/advanced</span></div><div class="slot" title="本 (minecraft:book)"><img class="mc-icon" src="../assets/icons/minecraft/book.png" alt="" loading="lazy"><span class="slot-label">本</span></div><div class="slot" title="#gears/gold (#c:gears/gold)"><span class="slot-label">#gears/gold</span></div><div class="slot" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト</span></div><div class="slot" title="#gears/gold (#c:gears/gold)"><span class="slot-label">#gears/gold</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Mob粉砕機 (industrialforegoing:mob_crusher)">
+            <img class="mc-icon" src="../assets/icons/industrialforegoing/mob_crusher.png" alt="" loading="lazy"><span class="slot-label">Mob粉砕機</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="植物播種機 industrialforegoing:plant_sower 作業台（定形） #plastics flower pot #plastics ピストン #machine frame/pity ピストン #gears/iron レッドストーンダスト #gears/iron">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:plant_sower">植物播種機</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#plastics (#c:plastics)"><span class="slot-label">#plastics</span></div><div class="slot" title="Flower Pot (minecraft:flower_pot)"><img class="mc-icon" src="../assets/icons/minecraft/flower_pot.png" alt="" loading="lazy"><span class="slot-label">Flower Pot</span></div><div class="slot" title="#plastics (#c:plastics)"><span class="slot-label">#plastics</span></div><div class="slot" title="ピストン (minecraft:piston)"><img class="mc-icon" src="../assets/icons/minecraft/piston.png" alt="" loading="lazy"><span class="slot-label">ピストン</span></div><div class="slot" title="#machine frame/pity (#industrialforegoing:machine_frame/pity)"><span class="slot-label">#machine frame/pity</span></div><div class="slot" title="ピストン (minecraft:piston)"><img class="mc-icon" src="../assets/icons/minecraft/piston.png" alt="" loading="lazy"><span class="slot-label">ピストン</span></div><div class="slot" title="#gears/iron (#c:gears/iron)"><span class="slot-label">#gears/iron</span></div><div class="slot" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト</span></div><div class="slot" title="#gears/iron (#c:gears/iron)"><span class="slot-label">#gears/iron</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="植物播種機 (industrialforegoing:plant_sower)">
+            <img class="mc-icon" src="../assets/icons/industrialforegoing/plant_sower.png" alt="" loading="lazy"><span class="slot-label">植物播種機</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ブロック配置機 industrialforegoing:block_placer 作業台（定形） #plastics ドロッパー #plastics ドロッパー #machine frame/pity ドロッパー #plastics レッドストーンダスト #plastics">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:block_placer">ブロック配置機</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#plastics (#c:plastics)"><span class="slot-label">#plastics</span></div><div class="slot" title="ドロッパー (minecraft:dropper)"><img class="mc-icon" src="../assets/icons/minecraft/dropper.png" alt="" loading="lazy"><span class="slot-label">ドロッパー</span></div><div class="slot" title="#plastics (#c:plastics)"><span class="slot-label">#plastics</span></div><div class="slot" title="ドロッパー (minecraft:dropper)"><img class="mc-icon" src="../assets/icons/minecraft/dropper.png" alt="" loading="lazy"><span class="slot-label">ドロッパー</span></div><div class="slot" title="#machine frame/pity (#industrialforegoing:machine_frame/pity)"><span class="slot-label">#machine frame/pity</span></div><div class="slot" title="ドロッパー (minecraft:dropper)"><img class="mc-icon" src="../assets/icons/minecraft/dropper.png" alt="" loading="lazy"><span class="slot-label">ドロッパー</span></div><div class="slot" title="#plastics (#c:plastics)"><span class="slot-label">#plastics</span></div><div class="slot" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト</span></div><div class="slot" title="#plastics (#c:plastics)"><span class="slot-label">#plastics</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ブロック配置機 (industrialforegoing:block_placer)">
+            <img class="mc-icon" src="../assets/icons/industrialforegoing/block_placer.png" alt="" loading="lazy"><span class="slot-label">ブロック配置機</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ダイヤモンドの歯車 industrialforegoing:diamond_gear 作業台（定形） ダイヤモンド ダイヤモンド ダイヤモンド ダイヤモンド">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:diamond_gear">ダイヤモンドの歯車</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="ダイヤモンド (minecraft:diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot empty"></div><div class="slot" title="ダイヤモンド (minecraft:diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot empty"></div><div class="slot" title="ダイヤモンド (minecraft:diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot empty"></div><div class="slot" title="ダイヤモンド (minecraft:diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ダイヤモンドの歯車 (industrialforegoing:diamond_gear)">
+            <img class="mc-icon" src="../assets/icons/industrialforegoing/diamond_gear.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンドの歯車</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="流体配置機 industrialforegoing:fluid_placer 作業台（定形） #plastics 水入りバケツ #plastics 水入りバケツ #machine frame/pity 水入りバケツ #gears/iron レッドストーンダスト #gears/iron">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:fluid_placer">流体配置機</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#plastics (#c:plastics)"><span class="slot-label">#plastics</span></div><div class="slot" title="水入りバケツ (minecraft:water_bucket)"><img class="mc-icon" src="../assets/icons/minecraft/water_bucket.png" alt="" loading="lazy"><span class="slot-label">水入りバケツ</span></div><div class="slot" title="#plastics (#c:plastics)"><span class="slot-label">#plastics</span></div><div class="slot" title="水入りバケツ (minecraft:water_bucket)"><img class="mc-icon" src="../assets/icons/minecraft/water_bucket.png" alt="" loading="lazy"><span class="slot-label">水入りバケツ</span></div><div class="slot" title="#machine frame/pity (#industrialforegoing:machine_frame/pity)"><span class="slot-label">#machine frame/pity</span></div><div class="slot" title="水入りバケツ (minecraft:water_bucket)"><img class="mc-icon" src="../assets/icons/minecraft/water_bucket.png" alt="" loading="lazy"><span class="slot-label">水入りバケツ</span></div><div class="slot" title="#gears/iron (#c:gears/iron)"><span class="slot-label">#gears/iron</span></div><div class="slot" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト</span></div><div class="slot" title="#gears/iron (#c:gears/iron)"><span class="slot-label">#gears/iron</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="流体配置機 (industrialforegoing:fluid_placer)">
+            <img class="mc-icon" src="../assets/icons/industrialforegoing/fluid_placer.png" alt="" loading="lazy"><span class="slot-label">流体配置機</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="mob検出機 industrialforegoing:mob_detector 作業台（定形） #plastics #plastics #plastics リピーター コンパレーター リピーター オブザーバー #machine frame/simple オブザーバー">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:mob_detector">Mob検出機</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#plastics (#c:plastics)"><span class="slot-label">#plastics</span></div><div class="slot" title="#plastics (#c:plastics)"><span class="slot-label">#plastics</span></div><div class="slot" title="#plastics (#c:plastics)"><span class="slot-label">#plastics</span></div><div class="slot" title="リピーター (minecraft:repeater)"><img class="mc-icon" src="../assets/icons/minecraft/repeater.png" alt="" loading="lazy"><span class="slot-label">リピーター</span></div><div class="slot" title="コンパレーター (minecraft:comparator)"><img class="mc-icon" src="../assets/icons/minecraft/comparator.png" alt="" loading="lazy"><span class="slot-label">コンパレーター</span></div><div class="slot" title="リピーター (minecraft:repeater)"><img class="mc-icon" src="../assets/icons/minecraft/repeater.png" alt="" loading="lazy"><span class="slot-label">リピーター</span></div><div class="slot" title="オブザーバー (minecraft:observer)"><img class="mc-icon" src="../assets/icons/minecraft/observer.png" alt="" loading="lazy"><span class="slot-label">オブザーバー</span></div><div class="slot" title="#machine frame/simple (#industrialforegoing:machine_frame/simple)"><span class="slot-label">#machine frame/simple</span></div><div class="slot" title="オブザーバー (minecraft:observer)"><img class="mc-icon" src="../assets/icons/minecraft/observer.png" alt="" loading="lazy"><span class="slot-label">オブザーバー</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Mob検出機 (industrialforegoing:mob_detector)">
+            <img class="mc-icon" src="../assets/icons/industrialforegoing/mob_detector.png" alt="" loading="lazy"><span class="slot-label">Mob検出機</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="動物給餌機 industrialforegoing:animal_feeder 作業台（定形） #plastics golden apple #plastics golden carrot #machine frame/pity golden carrot #dyes/purple #gears/iron #dyes/purple">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:animal_feeder">動物給餌機</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#plastics (#c:plastics)"><span class="slot-label">#plastics</span></div><div class="slot" title="Golden Apple (minecraft:golden_apple)"><img class="mc-icon" src="../assets/icons/minecraft/golden_apple.png" alt="" loading="lazy"><span class="slot-label">Golden Apple</span></div><div class="slot" title="#plastics (#c:plastics)"><span class="slot-label">#plastics</span></div><div class="slot" title="Golden Carrot (minecraft:golden_carrot)"><img class="mc-icon" src="../assets/icons/minecraft/golden_carrot.png" alt="" loading="lazy"><span class="slot-label">Golden Carrot</span></div><div class="slot" title="#machine frame/pity (#industrialforegoing:machine_frame/pity)"><span class="slot-label">#machine frame/pity</span></div><div class="slot" title="Golden Carrot (minecraft:golden_carrot)"><img class="mc-icon" src="../assets/icons/minecraft/golden_carrot.png" alt="" loading="lazy"><span class="slot-label">Golden Carrot</span></div><div class="slot" title="#dyes/purple (#c:dyes/purple)"><span class="slot-label">#dyes/purple</span></div><div class="slot" title="#gears/iron (#c:gears/iron)"><span class="slot-label">#gears/iron</span></div><div class="slot" title="#dyes/purple (#c:dyes/purple)"><span class="slot-label">#dyes/purple</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="動物給餌機 (industrialforegoing:animal_feeder)">
+            <img class="mc-icon" src="../assets/icons/industrialforegoing/animal_feeder.png" alt="" loading="lazy"><span class="slot-label">動物給餌機</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ガイドブック patchouli:guide_book 作業台（不定形） 本 レッドストーンダスト dirt">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="patchouli:guide_book">ガイドブック</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:book"><img class="mc-icon-sm" src="../assets/icons/minecraft/book.png" alt="" loading="lazy"><span>本</span></span><span class="item-pill" title="minecraft:redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーンダスト</span></span><span class="item-pill" title="minecraft:dirt"><img class="mc-icon-sm" src="../assets/icons/minecraft/dirt.png" alt="" loading="lazy"><span>Dirt</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="patchouli:guide_book"><img class="mc-icon-sm" src="../assets/icons/patchouli/guide_book.png" alt="" loading="lazy"><span>ガイドブック</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ピンクスライム industrialforegoing:pink_slime 作業台（不定形） ピンクスライムブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:pink_slime">ピンクスライム ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="industrialforegoing:pink_slime_block"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/pink_slime_block.png" alt="" loading="lazy"><span>ピンクスライムブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="industrialforegoing:pink_slime"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/pink_slime.png" alt="" loading="lazy"><span>ピンクスライム ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="red laser lens industrialforegoing:red_laser_lens 作業台（不定形） white laser lens #dyes/red">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:red_laser_lens">Red Laser Lens</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="industrialforegoing:white_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/white_laser_lens.png" alt="" loading="lazy"><span>White Laser Lens</span></span><span class="item-pill" title="#c:dyes/red"><span>#dyes/red</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="industrialforegoing:red_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/red_laser_lens.png" alt="" loading="lazy"><span>Red Laser Lens</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="blue laser lens industrialforegoing:blue_laser_lens 作業台（不定形） white laser lens #dyes/blue">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:blue_laser_lens">Blue Laser Lens</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="industrialforegoing:white_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/white_laser_lens.png" alt="" loading="lazy"><span>White Laser Lens</span></span><span class="item-pill" title="#c:dyes/blue"><span>#dyes/blue</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="industrialforegoing:blue_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/blue_laser_lens.png" alt="" loading="lazy"><span>Blue Laser Lens</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="cyan laser lens industrialforegoing:cyan_laser_lens 作業台（不定形） white laser lens #dyes/cyan">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:cyan_laser_lens">Cyan Laser Lens</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="industrialforegoing:white_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/white_laser_lens.png" alt="" loading="lazy"><span>White Laser Lens</span></span><span class="item-pill" title="#c:dyes/cyan"><span>#dyes/cyan</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="industrialforegoing:cyan_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/cyan_laser_lens.png" alt="" loading="lazy"><span>Cyan Laser Lens</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="gray laser lens industrialforegoing:gray_laser_lens 作業台（不定形） white laser lens #dyes/gray">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:gray_laser_lens">Gray Laser Lens</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="industrialforegoing:white_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/white_laser_lens.png" alt="" loading="lazy"><span>White Laser Lens</span></span><span class="item-pill" title="#c:dyes/gray"><span>#dyes/gray</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="industrialforegoing:gray_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/gray_laser_lens.png" alt="" loading="lazy"><span>Gray Laser Lens</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="lime laser lens industrialforegoing:lime_laser_lens 作業台（不定形） white laser lens #dyes/lime">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:lime_laser_lens">Lime Laser Lens</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="industrialforegoing:white_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/white_laser_lens.png" alt="" loading="lazy"><span>White Laser Lens</span></span><span class="item-pill" title="#c:dyes/lime"><span>#dyes/lime</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="industrialforegoing:lime_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/lime_laser_lens.png" alt="" loading="lazy"><span>Lime Laser Lens</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="pink laser lens industrialforegoing:pink_laser_lens 作業台（不定形） white laser lens #dyes/pink">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:pink_laser_lens">Pink Laser Lens</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="industrialforegoing:white_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/white_laser_lens.png" alt="" loading="lazy"><span>White Laser Lens</span></span><span class="item-pill" title="#c:dyes/pink"><span>#dyes/pink</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="industrialforegoing:pink_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/pink_laser_lens.png" alt="" loading="lazy"><span>Pink Laser Lens</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="black laser lens industrialforegoing:black_laser_lens 作業台（不定形） white laser lens #dyes/black">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:black_laser_lens">Black Laser Lens</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="industrialforegoing:white_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/white_laser_lens.png" alt="" loading="lazy"><span>White Laser Lens</span></span><span class="item-pill" title="#c:dyes/black"><span>#dyes/black</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="industrialforegoing:black_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/black_laser_lens.png" alt="" loading="lazy"><span>Black Laser Lens</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="brown laser lens industrialforegoing:brown_laser_lens 作業台（不定形） white laser lens #dyes/brown">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:brown_laser_lens">Brown Laser Lens</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="industrialforegoing:white_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/white_laser_lens.png" alt="" loading="lazy"><span>White Laser Lens</span></span><span class="item-pill" title="#c:dyes/brown"><span>#dyes/brown</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="industrialforegoing:brown_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/brown_laser_lens.png" alt="" loading="lazy"><span>Brown Laser Lens</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="green laser lens industrialforegoing:green_laser_lens 作業台（不定形） white laser lens #dyes/green">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:green_laser_lens">Green Laser Lens</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="industrialforegoing:white_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/white_laser_lens.png" alt="" loading="lazy"><span>White Laser Lens</span></span><span class="item-pill" title="#c:dyes/green"><span>#dyes/green</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="industrialforegoing:green_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/green_laser_lens.png" alt="" loading="lazy"><span>Green Laser Lens</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="white laser lens industrialforegoing:white_laser_lens 作業台（不定形） white laser lens #dyes/white">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:white_laser_lens">White Laser Lens</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="industrialforegoing:white_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/white_laser_lens.png" alt="" loading="lazy"><span>White Laser Lens</span></span><span class="item-pill" title="#c:dyes/white"><span>#dyes/white</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="industrialforegoing:white_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/white_laser_lens.png" alt="" loading="lazy"><span>White Laser Lens</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="orange laser lens industrialforegoing:orange_laser_lens 作業台（不定形） white laser lens #dyes/orange">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:orange_laser_lens">Orange Laser Lens</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="industrialforegoing:white_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/white_laser_lens.png" alt="" loading="lazy"><span>White Laser Lens</span></span><span class="item-pill" title="#c:dyes/orange"><span>#dyes/orange</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="industrialforegoing:orange_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/orange_laser_lens.png" alt="" loading="lazy"><span>Orange Laser Lens</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="purple laser lens industrialforegoing:purple_laser_lens 作業台（不定形） white laser lens #dyes/purple">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:purple_laser_lens">Purple Laser Lens</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="industrialforegoing:white_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/white_laser_lens.png" alt="" loading="lazy"><span>White Laser Lens</span></span><span class="item-pill" title="#c:dyes/purple"><span>#dyes/purple</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="industrialforegoing:purple_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/purple_laser_lens.png" alt="" loading="lazy"><span>Purple Laser Lens</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="yellow laser lens industrialforegoing:yellow_laser_lens 作業台（不定形） white laser lens #dyes/yellow">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:yellow_laser_lens">Yellow Laser Lens</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="industrialforegoing:white_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/white_laser_lens.png" alt="" loading="lazy"><span>White Laser Lens</span></span><span class="item-pill" title="#c:dyes/yellow"><span>#dyes/yellow</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="industrialforegoing:yellow_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/yellow_laser_lens.png" alt="" loading="lazy"><span>Yellow Laser Lens</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="magenta laser lens industrialforegoing:magenta_laser_lens 作業台（不定形） white laser lens #dyes/magenta">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:magenta_laser_lens">Magenta Laser Lens</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="industrialforegoing:white_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/white_laser_lens.png" alt="" loading="lazy"><span>White Laser Lens</span></span><span class="item-pill" title="#c:dyes/magenta"><span>#dyes/magenta</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="industrialforegoing:magenta_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/magenta_laser_lens.png" alt="" loading="lazy"><span>Magenta Laser Lens</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crusher" data-search="砂 minecraft:sand crusher #gravels">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:sand">砂</span>
+        <span class="badge">crusher</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:gravels"><span>#gravels</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:sand"><img class="mc-icon-sm" src="../assets/icons/minecraft/sand.png" alt="" loading="lazy"><span>砂</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crusher" data-search="gravel minecraft:gravel crusher #cobblestones/normal">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:gravel">Gravel</span>
+        <span class="badge">crusher</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:cobblestones/normal"><span>#cobblestones/normal</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:gravel"><img class="mc-icon-sm" src="../assets/icons/minecraft/gravel.png" alt="" loading="lazy"><span>Gravel</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dissolution chamber" data-search="ピンクスライム industrialforegoing:pink_slime dissolution chamber glass pane">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:pink_slime">ピンクスライム</span>
+        <span class="badge">dissolution chamber</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:glass_pane"><img class="mc-icon-sm" src="../assets/icons/minecraft/glass_pane.png" alt="" loading="lazy"><span>Glass Pane</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="industrialforegoing:pink_slime"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/pink_slime.png" alt="" loading="lazy"><span>ピンクスライム</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dissolution chamber" data-search="無限のこぎり industrialforegoing:infinity_saw dissolution chamber ダイヤモンドブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:infinity_saw">無限のこぎり</span>
+        <span class="badge">dissolution chamber</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:diamond_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond_block.png" alt="" loading="lazy"><span>ダイヤモンドブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="industrialforegoing:infinity_saw"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/infinity_saw.png" alt="" loading="lazy"><span>無限のこぎり</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dissolution chamber" data-search="無限核兵器 industrialforegoing:infinity_nuke dissolution chamber tnt">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:infinity_nuke">無限核兵器</span>
+        <span class="badge">dissolution chamber</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:tnt"><img class="mc-icon-sm" src="../assets/icons/minecraft/tnt.png" alt="" loading="lazy"><span>TNT</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="industrialforegoing:infinity_nuke"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/infinity_nuke.png" alt="" loading="lazy"><span>無限核兵器</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dissolution chamber" data-search="無限ドリル industrialforegoing:infinity_drill dissolution chamber ダイヤモンドブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:infinity_drill">無限ドリル</span>
+        <span class="badge">dissolution chamber</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:diamond_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond_block.png" alt="" loading="lazy"><span>ダイヤモンドブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="industrialforegoing:infinity_drill"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/infinity_drill.png" alt="" loading="lazy"><span>無限ドリル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dissolution chamber" data-search="red laser lens industrialforegoing:red_laser_lens dissolution chamber #glass panes">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:red_laser_lens">Red Laser Lens</span>
+        <span class="badge">dissolution chamber</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:glass_panes"><span>#glass panes</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="industrialforegoing:red_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/red_laser_lens.png" alt="" loading="lazy"><span>Red Laser Lens</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dissolution chamber" data-search="blue laser lens industrialforegoing:blue_laser_lens dissolution chamber #glass panes">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:blue_laser_lens">Blue Laser Lens</span>
+        <span class="badge">dissolution chamber</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:glass_panes"><span>#glass panes</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="industrialforegoing:blue_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/blue_laser_lens.png" alt="" loading="lazy"><span>Blue Laser Lens</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dissolution chamber" data-search="cyan laser lens industrialforegoing:cyan_laser_lens dissolution chamber #glass panes">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:cyan_laser_lens">Cyan Laser Lens</span>
+        <span class="badge">dissolution chamber</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:glass_panes"><span>#glass panes</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="industrialforegoing:cyan_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/cyan_laser_lens.png" alt="" loading="lazy"><span>Cyan Laser Lens</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dissolution chamber" data-search="gray laser lens industrialforegoing:gray_laser_lens dissolution chamber #glass panes">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:gray_laser_lens">Gray Laser Lens</span>
+        <span class="badge">dissolution chamber</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:glass_panes"><span>#glass panes</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="industrialforegoing:gray_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/gray_laser_lens.png" alt="" loading="lazy"><span>Gray Laser Lens</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dissolution chamber" data-search="無限ハンマー industrialforegoing:infinity_hammer dissolution chamber ダイヤモンドブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:infinity_hammer">無限ハンマー</span>
+        <span class="badge">dissolution chamber</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:diamond_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond_block.png" alt="" loading="lazy"><span>ダイヤモンドブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="industrialforegoing:infinity_hammer"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/infinity_hammer.png" alt="" loading="lazy"><span>無限ハンマー</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dissolution chamber" data-search="lime laser lens industrialforegoing:lime_laser_lens dissolution chamber #glass panes">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:lime_laser_lens">Lime Laser Lens</span>
+        <span class="badge">dissolution chamber</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:glass_panes"><span>#glass panes</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="industrialforegoing:lime_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/lime_laser_lens.png" alt="" loading="lazy"><span>Lime Laser Lens</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dissolution chamber" data-search="カースドアース発生機 industrialforegoing:mechanical_dirt dissolution chamber dirt">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:mechanical_dirt">カースドアース発生機</span>
+        <span class="badge">dissolution chamber</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:dirt"><img class="mc-icon-sm" src="../assets/icons/minecraft/dirt.png" alt="" loading="lazy"><span>Dirt</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="industrialforegoing:mechanical_dirt"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/mechanical_dirt.png" alt="" loading="lazy"><span>カースドアース発生機</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dissolution chamber" data-search="pink laser lens industrialforegoing:pink_laser_lens dissolution chamber #glass panes">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:pink_laser_lens">Pink Laser Lens</span>
+        <span class="badge">dissolution chamber</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:glass_panes"><span>#glass panes</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="industrialforegoing:pink_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/pink_laser_lens.png" alt="" loading="lazy"><span>Pink Laser Lens</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dissolution chamber" data-search="black laser lens industrialforegoing:black_laser_lens dissolution chamber #glass panes">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:black_laser_lens">Black Laser Lens</span>
+        <span class="badge">dissolution chamber</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:glass_panes"><span>#glass panes</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="industrialforegoing:black_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/black_laser_lens.png" alt="" loading="lazy"><span>Black Laser Lens</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dissolution chamber" data-search="brown laser lens industrialforegoing:brown_laser_lens dissolution chamber #glass panes">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:brown_laser_lens">Brown Laser Lens</span>
+        <span class="badge">dissolution chamber</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:glass_panes"><span>#glass panes</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="industrialforegoing:brown_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/brown_laser_lens.png" alt="" loading="lazy"><span>Brown Laser Lens</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dissolution chamber" data-search="green laser lens industrialforegoing:green_laser_lens dissolution chamber #glass panes">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:green_laser_lens">Green Laser Lens</span>
+        <span class="badge">dissolution chamber</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:glass_panes"><span>#glass panes</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="industrialforegoing:green_laser_lens"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/green_laser_lens.png" alt="" loading="lazy"><span>Green Laser Lens</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dissolution chamber" data-search="無限トライデント industrialforegoing:infinity_trident dissolution chamber ダイヤモンドブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:infinity_trident">無限トライデント</span>
+        <span class="badge">dissolution chamber</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:diamond_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond_block.png" alt="" loading="lazy"><span>ダイヤモンドブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="industrialforegoing:infinity_trident"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/infinity_trident.png" alt="" loading="lazy"><span>無限トライデント</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="プラスチック industrialforegoing:plastic かまど精錬 乾燥ゴム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="industrialforegoing:plastic">プラスチック</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="industrialforegoing:dryrubber"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/dryrubber.png" alt="" loading="lazy"><span>乾燥ゴム</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="industrialforegoing:plastic"><img class="mc-icon-sm" src="../assets/icons/industrialforegoing/plastic.png" alt="" loading="lazy"><span>プラスチック</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="actuallyadditions.html">Actually Additions</a><a class="chip" href="advancedperipherals.html">Advanced Peripherals</a><a class="chip" href="computercraft.html">CC: Tweaked</a><a class="chip" href="cfm_wap.html">CFM Refurbished: Watt about Power?</a><a class="chip" href="cognition.html">Cognition</a><a class="chip" href="compactmachines.html">Compact Machines</a><a class="chip" href="create.html">Create</a><a class="chip" href="createaddition.html">Create Crafts &amp; Additions</a><a class="chip" href="createdeco.html">Create Deco</a><a class="chip" href="createcasing.html">Create Encased</a><a class="chip" href="createultimine.html">Create Ultimine</a><a class="chip" href="bellsandwhistles.html">Create: Bells &amp; Whistles</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

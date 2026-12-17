@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XyCraft Override | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 技術・工業（機械・電力） / <strong>XyCraft Override</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">技術・工業（機械・電力）</span>
+      <h1>XyCraft Override</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">バニラやMODブロック向けに連結テクスチャや装飾バリエーションを追加</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>xycraft_override</code></div>
+        <div class="meta-item"><span>バージョン</span><code>0.7.53</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>278 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>xycraft_core, xycraft_world</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>xycraft_override-0.7.53.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 24 / 278 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 278 件のうち、代表的な 24 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">24</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (20)</button><button class="chip type-chip" data-type="石切台">石切台 (4)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="レッドマグマブロック xycraft_override:magma_red 作業台（定形） レッド・キシコリウムジェム magma block magma block レッド・キシコリウムジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_override:magma_red">レッドマグマブロック ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッド・キシコリウムジェム (xycraft_world:xychorium_gem_red)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_red.png" alt="" loading="lazy"><span class="slot-label">レッド・キシコリウムジェム</span></div><div class="slot" title="Magma Block (minecraft:magma_block)"><img class="mc-icon" src="../assets/icons/minecraft/magma_block.png" alt="" loading="lazy"><span class="slot-label">Magma Block</span></div><div class="slot empty"></div><div class="slot" title="Magma Block (minecraft:magma_block)"><img class="mc-icon" src="../assets/icons/minecraft/magma_block.png" alt="" loading="lazy"><span class="slot-label">Magma Block</span></div><div class="slot" title="レッド・キシコリウムジェム (xycraft_world:xychorium_gem_red)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_red.png" alt="" loading="lazy"><span class="slot-label">レッド・キシコリウムジェム</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="レッドマグマブロック ×2 (xycraft_override:magma_red)">
+            <img class="mc-icon" src="../assets/icons/xycraft_override/magma_red.png" alt="" loading="lazy"><span class="slot-label">レッドマグマブロック ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="赤レンガ xycraft_override:bricks_red 作業台（定形） レッド・キシコリウムジェム レンガブロック レンガブロック レッド・キシコリウムジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_override:bricks_red">赤レンガ ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッド・キシコリウムジェム (xycraft_world:xychorium_gem_red)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_red.png" alt="" loading="lazy"><span class="slot-label">レッド・キシコリウムジェム</span></div><div class="slot" title="レンガブロック (minecraft:bricks)"><img class="mc-icon" src="../assets/icons/minecraft/bricks.png" alt="" loading="lazy"><span class="slot-label">レンガブロック</span></div><div class="slot empty"></div><div class="slot" title="レンガブロック (minecraft:bricks)"><img class="mc-icon" src="../assets/icons/minecraft/bricks.png" alt="" loading="lazy"><span class="slot-label">レンガブロック</span></div><div class="slot" title="レッド・キシコリウムジェム (xycraft_world:xychorium_gem_red)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_red.png" alt="" loading="lazy"><span class="slot-label">レッド・キシコリウムジェム</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="赤レンガ ×2 (xycraft_override:bricks_red)">
+            <img class="mc-icon" src="../assets/icons/xycraft_override/bricks_red.png" alt="" loading="lazy"><span class="slot-label">赤レンガ ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="青いマグマブロック xycraft_override:magma_blue 作業台（定形） ブルーキシコリウムジェム magma block magma block ブルーキシコリウムジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_override:magma_blue">青いマグマブロック ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ブルーキシコリウムジェム (xycraft_world:xychorium_gem_blue)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_blue.png" alt="" loading="lazy"><span class="slot-label">ブルーキシコリウムジェム</span></div><div class="slot" title="Magma Block (minecraft:magma_block)"><img class="mc-icon" src="../assets/icons/minecraft/magma_block.png" alt="" loading="lazy"><span class="slot-label">Magma Block</span></div><div class="slot empty"></div><div class="slot" title="Magma Block (minecraft:magma_block)"><img class="mc-icon" src="../assets/icons/minecraft/magma_block.png" alt="" loading="lazy"><span class="slot-label">Magma Block</span></div><div class="slot" title="ブルーキシコリウムジェム (xycraft_world:xychorium_gem_blue)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_blue.png" alt="" loading="lazy"><span class="slot-label">ブルーキシコリウムジェム</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="青いマグマブロック ×2 (xycraft_override:magma_blue)">
+            <img class="mc-icon" src="../assets/icons/xycraft_override/magma_blue.png" alt="" loading="lazy"><span class="slot-label">青いマグマブロック ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ダークマグマブロック xycraft_override:magma_dark 作業台（定形） ダークキシコリウムジェム magma block magma block ダークキシコリウムジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_override:magma_dark">ダークマグマブロック ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ダークキシコリウムジェム (xycraft_world:xychorium_gem_dark)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_dark.png" alt="" loading="lazy"><span class="slot-label">ダークキシコリウムジェム</span></div><div class="slot" title="Magma Block (minecraft:magma_block)"><img class="mc-icon" src="../assets/icons/minecraft/magma_block.png" alt="" loading="lazy"><span class="slot-label">Magma Block</span></div><div class="slot empty"></div><div class="slot" title="Magma Block (minecraft:magma_block)"><img class="mc-icon" src="../assets/icons/minecraft/magma_block.png" alt="" loading="lazy"><span class="slot-label">Magma Block</span></div><div class="slot" title="ダークキシコリウムジェム (xycraft_world:xychorium_gem_dark)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_dark.png" alt="" loading="lazy"><span class="slot-label">ダークキシコリウムジェム</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ダークマグマブロック ×2 (xycraft_override:magma_dark)">
+            <img class="mc-icon" src="../assets/icons/xycraft_override/magma_dark.png" alt="" loading="lazy"><span class="slot-label">ダークマグマブロック ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="青いレンガ xycraft_override:bricks_blue 作業台（定形） ブルーキシコリウムジェム レンガブロック レンガブロック ブルーキシコリウムジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_override:bricks_blue">青いレンガ ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ブルーキシコリウムジェム (xycraft_world:xychorium_gem_blue)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_blue.png" alt="" loading="lazy"><span class="slot-label">ブルーキシコリウムジェム</span></div><div class="slot" title="レンガブロック (minecraft:bricks)"><img class="mc-icon" src="../assets/icons/minecraft/bricks.png" alt="" loading="lazy"><span class="slot-label">レンガブロック</span></div><div class="slot empty"></div><div class="slot" title="レンガブロック (minecraft:bricks)"><img class="mc-icon" src="../assets/icons/minecraft/bricks.png" alt="" loading="lazy"><span class="slot-label">レンガブロック</span></div><div class="slot" title="ブルーキシコリウムジェム (xycraft_world:xychorium_gem_blue)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_blue.png" alt="" loading="lazy"><span class="slot-label">ブルーキシコリウムジェム</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="青いレンガ ×2 (xycraft_override:bricks_blue)">
+            <img class="mc-icon" src="../assets/icons/xycraft_override/bricks_blue.png" alt="" loading="lazy"><span class="slot-label">青いレンガ ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ダークレンガ xycraft_override:bricks_dark 作業台（定形） ダークキシコリウムジェム レンガブロック レンガブロック ダークキシコリウムジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_override:bricks_dark">ダークレンガ ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ダークキシコリウムジェム (xycraft_world:xychorium_gem_dark)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_dark.png" alt="" loading="lazy"><span class="slot-label">ダークキシコリウムジェム</span></div><div class="slot" title="レンガブロック (minecraft:bricks)"><img class="mc-icon" src="../assets/icons/minecraft/bricks.png" alt="" loading="lazy"><span class="slot-label">レンガブロック</span></div><div class="slot empty"></div><div class="slot" title="レンガブロック (minecraft:bricks)"><img class="mc-icon" src="../assets/icons/minecraft/bricks.png" alt="" loading="lazy"><span class="slot-label">レンガブロック</span></div><div class="slot" title="ダークキシコリウムジェム (xycraft_world:xychorium_gem_dark)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_dark.png" alt="" loading="lazy"><span class="slot-label">ダークキシコリウムジェム</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ダークレンガ ×2 (xycraft_override:bricks_dark)">
+            <img class="mc-icon" src="../assets/icons/xycraft_override/bricks_dark.png" alt="" loading="lazy"><span class="slot-label">ダークレンガ ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="緑色のマグマブロック xycraft_override:magma_green 作業台（定形） 緑のキシコリウムジェム magma block magma block 緑のキシコリウムジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_override:magma_green">緑色のマグマブロック ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="緑のキシコリウムジェム (xycraft_world:xychorium_gem_green)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_green.png" alt="" loading="lazy"><span class="slot-label">緑のキシコリウムジェム</span></div><div class="slot" title="Magma Block (minecraft:magma_block)"><img class="mc-icon" src="../assets/icons/minecraft/magma_block.png" alt="" loading="lazy"><span class="slot-label">Magma Block</span></div><div class="slot empty"></div><div class="slot" title="Magma Block (minecraft:magma_block)"><img class="mc-icon" src="../assets/icons/minecraft/magma_block.png" alt="" loading="lazy"><span class="slot-label">Magma Block</span></div><div class="slot" title="緑のキシコリウムジェム (xycraft_world:xychorium_gem_green)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_green.png" alt="" loading="lazy"><span class="slot-label">緑のキシコリウムジェム</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="緑色のマグマブロック ×2 (xycraft_override:magma_green)">
+            <img class="mc-icon" src="../assets/icons/xycraft_override/magma_green.png" alt="" loading="lazy"><span class="slot-label">緑色のマグマブロック ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ライトマグマブロック xycraft_override:magma_light 作業台（定形） ライト・キシコリウムジェム magma block magma block ライト・キシコリウムジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_override:magma_light">ライトマグマブロック ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ライト・キシコリウムジェム (xycraft_world:xychorium_gem_light)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_light.png" alt="" loading="lazy"><span class="slot-label">ライト・キシコリウムジェム</span></div><div class="slot" title="Magma Block (minecraft:magma_block)"><img class="mc-icon" src="../assets/icons/minecraft/magma_block.png" alt="" loading="lazy"><span class="slot-label">Magma Block</span></div><div class="slot empty"></div><div class="slot" title="Magma Block (minecraft:magma_block)"><img class="mc-icon" src="../assets/icons/minecraft/magma_block.png" alt="" loading="lazy"><span class="slot-label">Magma Block</span></div><div class="slot" title="ライト・キシコリウムジェム (xycraft_world:xychorium_gem_light)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_light.png" alt="" loading="lazy"><span class="slot-label">ライト・キシコリウムジェム</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ライトマグマブロック ×2 (xycraft_override:magma_light)">
+            <img class="mc-icon" src="../assets/icons/xycraft_override/magma_light.png" alt="" loading="lazy"><span class="slot-label">ライトマグマブロック ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="緑色のレンガ xycraft_override:bricks_green 作業台（定形） 緑のキシコリウムジェム レンガブロック レンガブロック 緑のキシコリウムジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_override:bricks_green">緑色のレンガ ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="緑のキシコリウムジェム (xycraft_world:xychorium_gem_green)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_green.png" alt="" loading="lazy"><span class="slot-label">緑のキシコリウムジェム</span></div><div class="slot" title="レンガブロック (minecraft:bricks)"><img class="mc-icon" src="../assets/icons/minecraft/bricks.png" alt="" loading="lazy"><span class="slot-label">レンガブロック</span></div><div class="slot empty"></div><div class="slot" title="レンガブロック (minecraft:bricks)"><img class="mc-icon" src="../assets/icons/minecraft/bricks.png" alt="" loading="lazy"><span class="slot-label">レンガブロック</span></div><div class="slot" title="緑のキシコリウムジェム (xycraft_world:xychorium_gem_green)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_green.png" alt="" loading="lazy"><span class="slot-label">緑のキシコリウムジェム</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="緑色のレンガ ×2 (xycraft_override:bricks_green)">
+            <img class="mc-icon" src="../assets/icons/xycraft_override/bricks_green.png" alt="" loading="lazy"><span class="slot-label">緑色のレンガ ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ライトブロック xycraft_override:bricks_light 作業台（定形） ライト・キシコリウムジェム レンガブロック レンガブロック ライト・キシコリウムジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_override:bricks_light">ライトブロック ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ライト・キシコリウムジェム (xycraft_world:xychorium_gem_light)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_light.png" alt="" loading="lazy"><span class="slot-label">ライト・キシコリウムジェム</span></div><div class="slot" title="レンガブロック (minecraft:bricks)"><img class="mc-icon" src="../assets/icons/minecraft/bricks.png" alt="" loading="lazy"><span class="slot-label">レンガブロック</span></div><div class="slot empty"></div><div class="slot" title="レンガブロック (minecraft:bricks)"><img class="mc-icon" src="../assets/icons/minecraft/bricks.png" alt="" loading="lazy"><span class="slot-label">レンガブロック</span></div><div class="slot" title="ライト・キシコリウムジェム (xycraft_world:xychorium_gem_light)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_light.png" alt="" loading="lazy"><span class="slot-label">ライト・キシコリウムジェム</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ライトブロック ×2 (xycraft_override:bricks_light)">
+            <img class="mc-icon" src="../assets/icons/xycraft_override/bricks_light.png" alt="" loading="lazy"><span class="slot-label">ライトブロック ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="赤い泥レンガ xycraft_override:mud_bricks_red 作業台（定形） レッド・キシコリウムジェム mud bricks mud bricks レッド・キシコリウムジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_override:mud_bricks_red">赤い泥レンガ ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッド・キシコリウムジェム (xycraft_world:xychorium_gem_red)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_red.png" alt="" loading="lazy"><span class="slot-label">レッド・キシコリウムジェム</span></div><div class="slot" title="Mud Bricks (minecraft:mud_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/mud_bricks.png" alt="" loading="lazy"><span class="slot-label">Mud Bricks</span></div><div class="slot empty"></div><div class="slot" title="Mud Bricks (minecraft:mud_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/mud_bricks.png" alt="" loading="lazy"><span class="slot-label">Mud Bricks</span></div><div class="slot" title="レッド・キシコリウムジェム (xycraft_world:xychorium_gem_red)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_red.png" alt="" loading="lazy"><span class="slot-label">レッド・キシコリウムジェム</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="赤い泥レンガ ×2 (xycraft_override:mud_bricks_red)">
+            <img class="mc-icon" src="../assets/icons/xycraft_override/mud_bricks_red.png" alt="" loading="lazy"><span class="slot-label">赤い泥レンガ ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="青い泥レンガ xycraft_override:mud_bricks_blue 作業台（定形） ブルーキシコリウムジェム mud bricks mud bricks ブルーキシコリウムジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_override:mud_bricks_blue">青い泥レンガ ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ブルーキシコリウムジェム (xycraft_world:xychorium_gem_blue)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_blue.png" alt="" loading="lazy"><span class="slot-label">ブルーキシコリウムジェム</span></div><div class="slot" title="Mud Bricks (minecraft:mud_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/mud_bricks.png" alt="" loading="lazy"><span class="slot-label">Mud Bricks</span></div><div class="slot empty"></div><div class="slot" title="Mud Bricks (minecraft:mud_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/mud_bricks.png" alt="" loading="lazy"><span class="slot-label">Mud Bricks</span></div><div class="slot" title="ブルーキシコリウムジェム (xycraft_world:xychorium_gem_blue)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_blue.png" alt="" loading="lazy"><span class="slot-label">ブルーキシコリウムジェム</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="青い泥レンガ ×2 (xycraft_override:mud_bricks_blue)">
+            <img class="mc-icon" src="../assets/icons/xycraft_override/mud_bricks_blue.png" alt="" loading="lazy"><span class="slot-label">青い泥レンガ ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ダーク泥レンガ xycraft_override:mud_bricks_dark 作業台（定形） ダークキシコリウムジェム mud bricks mud bricks ダークキシコリウムジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_override:mud_bricks_dark">ダーク泥レンガ ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ダークキシコリウムジェム (xycraft_world:xychorium_gem_dark)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_dark.png" alt="" loading="lazy"><span class="slot-label">ダークキシコリウムジェム</span></div><div class="slot" title="Mud Bricks (minecraft:mud_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/mud_bricks.png" alt="" loading="lazy"><span class="slot-label">Mud Bricks</span></div><div class="slot empty"></div><div class="slot" title="Mud Bricks (minecraft:mud_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/mud_bricks.png" alt="" loading="lazy"><span class="slot-label">Mud Bricks</span></div><div class="slot" title="ダークキシコリウムジェム (xycraft_world:xychorium_gem_dark)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_dark.png" alt="" loading="lazy"><span class="slot-label">ダークキシコリウムジェム</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ダーク泥レンガ ×2 (xycraft_override:mud_bricks_dark)">
+            <img class="mc-icon" src="../assets/icons/xycraft_override/mud_bricks_dark.png" alt="" loading="lazy"><span class="slot-label">ダーク泥レンガ ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="緑色の泥レンガ xycraft_override:mud_bricks_green 作業台（定形） 緑のキシコリウムジェム mud bricks mud bricks 緑のキシコリウムジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_override:mud_bricks_green">緑色の泥レンガ ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="緑のキシコリウムジェム (xycraft_world:xychorium_gem_green)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_green.png" alt="" loading="lazy"><span class="slot-label">緑のキシコリウムジェム</span></div><div class="slot" title="Mud Bricks (minecraft:mud_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/mud_bricks.png" alt="" loading="lazy"><span class="slot-label">Mud Bricks</span></div><div class="slot empty"></div><div class="slot" title="Mud Bricks (minecraft:mud_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/mud_bricks.png" alt="" loading="lazy"><span class="slot-label">Mud Bricks</span></div><div class="slot" title="緑のキシコリウムジェム (xycraft_world:xychorium_gem_green)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_green.png" alt="" loading="lazy"><span class="slot-label">緑のキシコリウムジェム</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="緑色の泥レンガ ×2 (xycraft_override:mud_bricks_green)">
+            <img class="mc-icon" src="../assets/icons/xycraft_override/mud_bricks_green.png" alt="" loading="lazy"><span class="slot-label">緑色の泥レンガ ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ライト泥レンガ xycraft_override:mud_bricks_light 作業台（定形） ライト・キシコリウムジェム mud bricks mud bricks ライト・キシコリウムジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_override:mud_bricks_light">ライト泥レンガ ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ライト・キシコリウムジェム (xycraft_world:xychorium_gem_light)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_light.png" alt="" loading="lazy"><span class="slot-label">ライト・キシコリウムジェム</span></div><div class="slot" title="Mud Bricks (minecraft:mud_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/mud_bricks.png" alt="" loading="lazy"><span class="slot-label">Mud Bricks</span></div><div class="slot empty"></div><div class="slot" title="Mud Bricks (minecraft:mud_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/mud_bricks.png" alt="" loading="lazy"><span class="slot-label">Mud Bricks</span></div><div class="slot" title="ライト・キシコリウムジェム (xycraft_world:xychorium_gem_light)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_light.png" alt="" loading="lazy"><span class="slot-label">ライト・キシコリウムジェム</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ライト泥レンガ ×2 (xycraft_override:mud_bricks_light)">
+            <img class="mc-icon" src="../assets/icons/xycraft_override/mud_bricks_light.png" alt="" loading="lazy"><span class="slot-label">ライト泥レンガ ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="赤い紫ブロック xycraft_override:purpur_block_red 作業台（定形） レッド・キシコリウムジェム purpur block purpur block レッド・キシコリウムジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_override:purpur_block_red">赤い紫ブロック ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッド・キシコリウムジェム (xycraft_world:xychorium_gem_red)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_red.png" alt="" loading="lazy"><span class="slot-label">レッド・キシコリウムジェム</span></div><div class="slot" title="Purpur Block (minecraft:purpur_block)"><img class="mc-icon" src="../assets/icons/minecraft/purpur_block.png" alt="" loading="lazy"><span class="slot-label">Purpur Block</span></div><div class="slot empty"></div><div class="slot" title="Purpur Block (minecraft:purpur_block)"><img class="mc-icon" src="../assets/icons/minecraft/purpur_block.png" alt="" loading="lazy"><span class="slot-label">Purpur Block</span></div><div class="slot" title="レッド・キシコリウムジェム (xycraft_world:xychorium_gem_red)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_red.png" alt="" loading="lazy"><span class="slot-label">レッド・キシコリウムジェム</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="赤い紫ブロック ×2 (xycraft_override:purpur_block_red)">
+            <img class="mc-icon" src="../assets/icons/xycraft_override/purpur_block_red.png" alt="" loading="lazy"><span class="slot-label">赤い紫ブロック ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="レッドストーンレンガ xycraft_override:stone_bricks_red 作業台（定形） レッド・キシコリウムジェム stone bricks stone bricks レッド・キシコリウムジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_override:stone_bricks_red">レッドストーンレンガ ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッド・キシコリウムジェム (xycraft_world:xychorium_gem_red)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_red.png" alt="" loading="lazy"><span class="slot-label">レッド・キシコリウムジェム</span></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot empty"></div><div class="slot" title="Stone Bricks (minecraft:stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span class="slot-label">Stone Bricks</span></div><div class="slot" title="レッド・キシコリウムジェム (xycraft_world:xychorium_gem_red)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_red.png" alt="" loading="lazy"><span class="slot-label">レッド・キシコリウムジェム</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="レッドストーンレンガ ×2 (xycraft_override:stone_bricks_red)">
+            <img class="mc-icon" src="../assets/icons/xycraft_override/stone_bricks_red.png" alt="" loading="lazy"><span class="slot-label">レッドストーンレンガ ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="赤い彫刻入り凝灰岩 xycraft_override:chiseled_tuff_red 作業台（定形） レッド・キシコリウムジェム chiseled tuff chiseled tuff レッド・キシコリウムジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_override:chiseled_tuff_red">赤い彫刻入り凝灰岩 ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッド・キシコリウムジェム (xycraft_world:xychorium_gem_red)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_red.png" alt="" loading="lazy"><span class="slot-label">レッド・キシコリウムジェム</span></div><div class="slot" title="Chiseled Tuff (minecraft:chiseled_tuff)"><img class="mc-icon" src="../assets/icons/minecraft/chiseled_tuff.png" alt="" loading="lazy"><span class="slot-label">Chiseled Tuff</span></div><div class="slot empty"></div><div class="slot" title="Chiseled Tuff (minecraft:chiseled_tuff)"><img class="mc-icon" src="../assets/icons/minecraft/chiseled_tuff.png" alt="" loading="lazy"><span class="slot-label">Chiseled Tuff</span></div><div class="slot" title="レッド・キシコリウムジェム (xycraft_world:xychorium_gem_red)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_red.png" alt="" loading="lazy"><span class="slot-label">レッド・キシコリウムジェム</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="赤い彫刻入り凝灰岩 ×2 (xycraft_override:chiseled_tuff_red)">
+            <img class="mc-icon" src="../assets/icons/xycraft_override/chiseled_tuff_red.png" alt="" loading="lazy"><span class="slot-label">赤い彫刻入り凝灰岩 ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="赤いネザーレンガ xycraft_override:nether_bricks_red 作業台（定形） レッド・キシコリウムジェム nether bricks nether bricks レッド・キシコリウムジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_override:nether_bricks_red">赤いネザーレンガ ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッド・キシコリウムジェム (xycraft_world:xychorium_gem_red)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_red.png" alt="" loading="lazy"><span class="slot-label">レッド・キシコリウムジェム</span></div><div class="slot" title="Nether Bricks (minecraft:nether_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/nether_bricks.png" alt="" loading="lazy"><span class="slot-label">Nether Bricks</span></div><div class="slot empty"></div><div class="slot" title="Nether Bricks (minecraft:nether_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/nether_bricks.png" alt="" loading="lazy"><span class="slot-label">Nether Bricks</span></div><div class="slot" title="レッド・キシコリウムジェム (xycraft_world:xychorium_gem_red)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_red.png" alt="" loading="lazy"><span class="slot-label">レッド・キシコリウムジェム</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="赤いネザーレンガ ×2 (xycraft_override:nether_bricks_red)">
+            <img class="mc-icon" src="../assets/icons/xycraft_override/nether_bricks_red.png" alt="" loading="lazy"><span class="slot-label">赤いネザーレンガ ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="青い紫ブロック xycraft_override:purpur_block_blue 作業台（定形） ブルーキシコリウムジェム purpur block purpur block ブルーキシコリウムジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_override:purpur_block_blue">青い紫ブロック ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ブルーキシコリウムジェム (xycraft_world:xychorium_gem_blue)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_blue.png" alt="" loading="lazy"><span class="slot-label">ブルーキシコリウムジェム</span></div><div class="slot" title="Purpur Block (minecraft:purpur_block)"><img class="mc-icon" src="../assets/icons/minecraft/purpur_block.png" alt="" loading="lazy"><span class="slot-label">Purpur Block</span></div><div class="slot empty"></div><div class="slot" title="Purpur Block (minecraft:purpur_block)"><img class="mc-icon" src="../assets/icons/minecraft/purpur_block.png" alt="" loading="lazy"><span class="slot-label">Purpur Block</span></div><div class="slot" title="ブルーキシコリウムジェム (xycraft_world:xychorium_gem_blue)"><img class="mc-icon" src="../assets/icons/xycraft_world/xychorium_gem_blue.png" alt="" loading="lazy"><span class="slot-label">ブルーキシコリウムジェム</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="青い紫ブロック ×2 (xycraft_override:purpur_block_blue)">
+            <img class="mc-icon" src="../assets/icons/xycraft_override/purpur_block_blue.png" alt="" loading="lazy"><span class="slot-label">青い紫ブロック ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="smooth stone minecraft:smooth_stone 石切台 #groupings/smooth stone">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:smooth_stone">Smooth Stone</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#xycraft:groupings/smooth_stone"><span>#groupings/smooth stone</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:smooth_stone"><img class="mc-icon-sm" src="../assets/icons/minecraft/smooth_stone.png" alt="" loading="lazy"><span>Smooth Stone</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="polished tuff minecraft:polished_tuff 石切台 #crafting groups/tuff">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:polished_tuff">Polished Tuff</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#xycraft:crafting_groups/tuff"><span>#crafting groups/tuff</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:polished_tuff"><img class="mc-icon-sm" src="../assets/icons/minecraft/polished_tuff.png" alt="" loading="lazy"><span>Polished Tuff</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="スムース・スムースストーン xycraft_override:smooth_smooth_stone 石切台 #groupings/smooth stone">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_override:smooth_smooth_stone">スムース・スムースストーン</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#xycraft:groupings/smooth_stone"><span>#groupings/smooth stone</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xycraft_override:smooth_smooth_stone"><img class="mc-icon-sm" src="../assets/icons/xycraft_override/smooth_smooth_stone.png" alt="" loading="lazy"><span>スムース・スムースストーン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="滑らかな研磨済み凝灰岩 xycraft_override:smooth_polished_tuff 石切台 #crafting groups/tuff">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_override:smooth_polished_tuff">滑らかな研磨済み凝灰岩</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#xycraft:crafting_groups/tuff"><span>#crafting groups/tuff</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xycraft_override:smooth_polished_tuff"><img class="mc-icon-sm" src="../assets/icons/xycraft_override/smooth_polished_tuff.png" alt="" loading="lazy"><span>滑らかな研磨済み凝灰岩</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="actuallyadditions.html">Actually Additions</a><a class="chip" href="advancedperipherals.html">Advanced Peripherals</a><a class="chip" href="computercraft.html">CC: Tweaked</a><a class="chip" href="cfm_wap.html">CFM Refurbished: Watt about Power?</a><a class="chip" href="cognition.html">Cognition</a><a class="chip" href="compactmachines.html">Compact Machines</a><a class="chip" href="create.html">Create</a><a class="chip" href="createaddition.html">Create Crafts &amp; Additions</a><a class="chip" href="createdeco.html">Create Deco</a><a class="chip" href="createcasing.html">Create Encased</a><a class="chip" href="createultimine.html">Create Ultimine</a><a class="chip" href="bellsandwhistles.html">Create: Bells &amp; Whistles</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

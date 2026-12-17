@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gaze | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 魔法 / <strong>Gaze</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">魔法</span>
+      <h1>Gaze</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">Malumの闇魔法儀式と進行要素をさらに拡張するアドオン</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>gaze</code></div>
+        <div class="meta-item"><span>バージョン</span><code>1.1.7.1</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>46 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>なし（単独動作または標準APIのみ）</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>gaze-1.1.7.1.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 23 / 46 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 46 件のうち、代表的な 23 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">23</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="spirit infusion">spirit infusion (13)</button><button class="chip type-chip" data-type="runeworking">runeworking (8)</button><button class="chip type-chip" data-type="soul binding">soul binding (2)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="runeworking" data-search="エイルのルーン gaze:rune_of_eir runeworking wind charge">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="gaze:rune_of_eir">エイルのルーン</span>
+        <span class="badge">runeworking</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:wind_charge"><img class="mc-icon-sm" src="../assets/icons/minecraft/wind_charge.png" alt="" loading="lazy"><span>Wind Charge</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="gaze:rune_of_eir"><img class="mc-icon-sm" src="../assets/icons/gaze/rune_of_eir.png" alt="" loading="lazy"><span>エイルのルーン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="runeworking" data-search="ユミルのルーン gaze:rune_of_ymir runeworking アズールルーンウッドの苗木">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="gaze:rune_of_ymir">ユミルのルーン</span>
+        <span class="badge">runeworking</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:azure_runewood_sapling"><img class="mc-icon-sm" src="../assets/icons/malum/azure_runewood_sapling.png" alt="" loading="lazy"><span>アズールルーンウッドの苗木</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="gaze:rune_of_ymir"><img class="mc-icon-sm" src="../assets/icons/gaze/rune_of_ymir.png" alt="" loading="lazy"><span>ユミルのルーン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="runeworking" data-search="ギミルのルーン gaze:rune_of_gymir runeworking 輝くイカスミ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="gaze:rune_of_gymir">ギミルのルーン</span>
+        <span class="badge">runeworking</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:glow_ink_sac"><img class="mc-icon-sm" src="../assets/icons/minecraft/glow_ink_sac.png" alt="" loading="lazy"><span>輝くイカスミ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="gaze:rune_of_gymir"><img class="mc-icon-sm" src="../assets/icons/gaze/rune_of_gymir.png" alt="" loading="lazy"><span>ギミルのルーン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="runeworking" data-search="ファフニールのルーン gaze:rune_of_fafnir runeworking 穢れた汚泥">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="gaze:rune_of_fafnir">ファフニールのルーン</span>
+        <span class="badge">runeworking</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:blighted_gunk"><img class="mc-icon-sm" src="../assets/icons/malum/blighted_gunk.png" alt="" loading="lazy"><span>穢れた汚泥</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="gaze:rune_of_fafnir"><img class="mc-icon-sm" src="../assets/icons/gaze/rune_of_fafnir.png" alt="" loading="lazy"><span>ファフニールのルーン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="runeworking" data-search="スヴァリンのルーン gaze:rune_of_out_of_phase runeworking アストラル・ウィーブ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="gaze:rune_of_out_of_phase">スヴァリンのルーン</span>
+        <span class="badge">runeworking</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:astral_weave"><img class="mc-icon-sm" src="../assets/icons/malum/astral_weave.png" alt="" loading="lazy"><span>アストラル・ウィーブ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="gaze:rune_of_out_of_phase"><img class="mc-icon-sm" src="../assets/icons/gaze/rune_of_out_of_phase.png" alt="" loading="lazy"><span>スヴァリンのルーン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="runeworking" data-search="ノットのルーン gaze:rune_of_touch_of_void runeworking ヴォイドソルト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="gaze:rune_of_touch_of_void">ノットのルーン</span>
+        <span class="badge">runeworking</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:void_salts"><img class="mc-icon-sm" src="../assets/icons/malum/void_salts.png" alt="" loading="lazy"><span>ヴォイドソルト</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="gaze:rune_of_touch_of_void"><img class="mc-icon-sm" src="../assets/icons/gaze/rune_of_touch_of_void.png" alt="" loading="lazy"><span>ノットのルーン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="runeworking" data-search="ミミールのルーン gaze:rune_of_beyond_the_veil runeworking 顕現した魂の木の丸太">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="gaze:rune_of_beyond_the_veil">ミミールのルーン</span>
+        <span class="badge">runeworking</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:revealed_soulwood_log"><img class="mc-icon-sm" src="../assets/icons/malum/revealed_soulwood_log.png" alt="" loading="lazy"><span>顕現した魂の木の丸太</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="gaze:rune_of_beyond_the_veil"><img class="mc-icon-sm" src="../assets/icons/gaze/rune_of_beyond_the_veil.png" alt="" loading="lazy"><span>ミミールのルーン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="runeworking" data-search="ホドルのルーン gaze:rune_of_blighted_presence runeworking 穢れた魂の森">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="gaze:rune_of_blighted_presence">ホドルのルーン</span>
+        <span class="badge">runeworking</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:blighted_soulwood"><img class="mc-icon-sm" src="../assets/icons/malum/blighted_soulwood.png" alt="" loading="lazy"><span>穢れた魂の森</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="gaze:rune_of_blighted_presence"><img class="mc-icon-sm" src="../assets/icons/gaze/rune_of_blighted_presence.png" alt="" loading="lazy"><span>ホドルのルーン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="soul binding" data-search="domain of swords gaze:domain_of_swords soul binding スピリットセイバー">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="gaze:domain_of_swords">Domain Of Swords</span>
+        <span class="badge">soul binding</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="gaze:spirit_saber"><img class="mc-icon-sm" src="../assets/icons/gaze/spirit_saber.png" alt="" loading="lazy"><span>スピリットセイバー</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="gaze:domain_of_swords"><span>Domain Of Swords</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="soul binding" data-search="pact of encroaching gaze:pact_of_encroaching soul binding ヴォイドソルト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="gaze:pact_of_encroaching">Pact Of Encroaching</span>
+        <span class="badge">soul binding</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:void_salts"><img class="mc-icon-sm" src="../assets/icons/malum/void_salts.png" alt="" loading="lazy"><span>ヴォイドソルト</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="gaze:pact_of_encroaching"><span>Pact Of Encroaching</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="spirit infusion" data-search="セイドフル gaze:seidhr spirit infusion ティルヴィング">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="gaze:seidhr">セイドフル</span>
+        <span class="badge">spirit infusion</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:tyrving"><img class="mc-icon-sm" src="../assets/icons/malum/tyrving.png" alt="" loading="lazy"><span>ティルヴィング</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="gaze:seidhr"><img class="mc-icon-sm" src="../assets/icons/gaze/seidhr.png" alt="" loading="lazy"><span>セイドフル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="spirit infusion" data-search="ソウルレイピア gaze:soul_rapier spirit infusion 魂染めの鋼鉄の剣">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="gaze:soul_rapier">ソウルレイピア</span>
+        <span class="badge">spirit infusion</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:soul_stained_steel_sword"><img class="mc-icon-sm" src="../assets/icons/malum/soul_stained_steel_sword.png" alt="" loading="lazy"><span>魂染めの鋼鉄の剣</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="gaze:soul_rapier"><img class="mc-icon-sm" src="../assets/icons/gaze/soul_rapier.png" alt="" loading="lazy"><span>ソウルレイピア</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="spirit infusion" data-search="ヴェールの縁 gaze:veil_dagger spirit infusion ソウルウッドの丸太">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="gaze:veil_dagger">ヴェールの縁</span>
+        <span class="badge">spirit infusion</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:soulwood_log"><img class="mc-icon-sm" src="../assets/icons/malum/soulwood_log.png" alt="" loading="lazy"><span>ソウルウッドの丸太</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="gaze:veil_dagger"><img class="mc-icon-sm" src="../assets/icons/gaze/veil_dagger.png" alt="" loading="lazy"><span>ヴェールの縁</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="spirit infusion" data-search="スピリットセイバー gaze:spirit_saber spirit infusion 悪性ピューターインゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="gaze:spirit_saber">スピリットセイバー</span>
+        <span class="badge">spirit infusion</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:malignant_pewter_ingot"><img class="mc-icon-sm" src="../assets/icons/malum/malignant_pewter_ingot.png" alt="" loading="lazy"><span>悪性ピューターインゴット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="gaze:spirit_saber"><img class="mc-icon-sm" src="../assets/icons/gaze/spirit_saber.png" alt="" loading="lazy"><span>スピリットセイバー</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="spirit infusion" data-search="スイフトスパイラル gaze:swift_spiral spirit infusion trident">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="gaze:swift_spiral">スイフトスパイラル</span>
+        <span class="badge">spirit infusion</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:trident"><img class="mc-icon-sm" src="../assets/icons/minecraft/trident.png" alt="" loading="lazy"><span>Trident</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="gaze:swift_spiral"><img class="mc-icon-sm" src="../assets/icons/gaze/swift_spiral.png" alt="" loading="lazy"><span>スイフトスパイラル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="spirit infusion" data-search="レプリカ法輪 gaze:adaptive_wheel spirit infusion 大きな奇妙な結晶">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="gaze:adaptive_wheel">レプリカ法輪</span>
+        <span class="badge">spirit infusion</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:large_strange_crystal"><img class="mc-icon-sm" src="../assets/icons/malum/large_strange_crystal.png" alt="" loading="lazy"><span>大きな奇妙な結晶</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="gaze:adaptive_wheel"><img class="mc-icon-sm" src="../assets/icons/gaze/adaptive_wheel.png" alt="" loading="lazy"><span>レプリカ法輪</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="spirit infusion" data-search="秘術のチャージのネックレス gaze:charge_necklace spirit infusion 装飾付きネックレス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="gaze:charge_necklace">秘術のチャージのネックレス</span>
+        <span class="badge">spirit infusion</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:ornate_necklace"><img class="mc-icon-sm" src="../assets/icons/malum/ornate_necklace.png" alt="" loading="lazy"><span>装飾付きネックレス</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="gaze:charge_necklace"><img class="mc-icon-sm" src="../assets/icons/gaze/charge_necklace.png" alt="" loading="lazy"><span>秘術のチャージのネックレス</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="spirit infusion" data-search="魔導士の倫理の指輪 gaze:compromise_ring spirit infusion 装飾指輪">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="gaze:compromise_ring">魔導士の倫理の指輪</span>
+        <span class="badge">spirit infusion</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:ornate_ring"><img class="mc-icon-sm" src="../assets/icons/malum/ornate_ring.png" alt="" loading="lazy"><span>装飾指輪</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="gaze:compromise_ring"><img class="mc-icon-sm" src="../assets/icons/gaze/compromise_ring.png" alt="" loading="lazy"><span>魔導士の倫理の指輪</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="spirit infusion" data-search="無為瞑想の指輪 gaze:meditation_ring spirit infusion 残響の秘術の指輪">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="gaze:meditation_ring">無為瞑想の指輪</span>
+        <span class="badge">spirit infusion</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:ring_of_echoing_arcana"><img class="mc-icon-sm" src="../assets/icons/malum/ring_of_echoing_arcana.png" alt="" loading="lazy"><span>残響の秘術の指輪</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="gaze:meditation_ring"><img class="mc-icon-sm" src="../assets/icons/gaze/meditation_ring.png" alt="" loading="lazy"><span>無為瞑想の指輪</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="spirit infusion" data-search="ナマケモノのブローチ gaze:sluggish_brooch spirit infusion ルーンブローチ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="gaze:sluggish_brooch">ナマケモノのブローチ</span>
+        <span class="badge">spirit infusion</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:runic_brooch"><img class="mc-icon-sm" src="../assets/icons/malum/runic_brooch.png" alt="" loading="lazy"><span>ルーンブローチ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="gaze:sluggish_brooch"><img class="mc-icon-sm" src="../assets/icons/gaze/sluggish_brooch.png" alt="" loading="lazy"><span>ナマケモノのブローチ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="spirit infusion" data-search="砕け散った世界 gaze:splintered_world spirit infusion dragon egg">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="gaze:splintered_world">砕け散った世界</span>
+        <span class="badge">spirit infusion</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:dragon_egg"><img class="mc-icon-sm" src="../assets/icons/minecraft/dragon_egg.png" alt="" loading="lazy"><span>Dragon Egg</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="gaze:splintered_world"><img class="mc-icon-sm" src="../assets/icons/gaze/splintered_world.png" alt="" loading="lazy"><span>砕け散った世界</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="spirit infusion" data-search="精霊の導管ポーチ gaze:spirit_channel_pouch spirit infusion ソウルウィーブンポーチ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="gaze:spirit_channel_pouch">精霊の導管ポーチ</span>
+        <span class="badge">spirit infusion</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:soulwoven_pouch"><img class="mc-icon-sm" src="../assets/icons/malum/soulwoven_pouch.png" alt="" loading="lazy"><span>ソウルウィーブンポーチ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="gaze:spirit_channel_pouch"><img class="mc-icon-sm" src="../assets/icons/gaze/spirit_channel_pouch.png" alt="" loading="lazy"><span>精霊の導管ポーチ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="spirit infusion" data-search="エンチャント作業台 gaze:enchantment_workbench spirit infusion ソウルウッドのアイテム台座">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="gaze:enchantment_workbench">エンチャント作業台</span>
+        <span class="badge">spirit infusion</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:soulwood_item_pedestal"><img class="mc-icon-sm" src="../assets/icons/malum/soulwood_item_pedestal.png" alt="" loading="lazy"><span>ソウルウッドのアイテム台座</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="gaze:enchantment_workbench"><img class="mc-icon-sm" src="../assets/icons/gaze/enchantment_workbench.png" alt="" loading="lazy"><span>エンチャント作業台</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="animusnv.html">Animus: NeoVitae</a><a class="chip" href="ars_additions.html">Ars Additions</a><a class="chip" href="ars_controle.html">Ars Controle</a><a class="chip" href="ars_creo.html">Ars Creo</a><a class="chip" href="ars_elemancy.html">Ars Elemancy</a><a class="chip" href="ars_elemental.html">Ars Elemental</a><a class="chip" href="ars_musique.html">Ars Musique</a><a class="chip" href="ars_nouveau.html">Ars Nouveau</a><a class="chip" href="ars_ocultas.html">Ars Ocultas</a><a class="chip" href="ars_technica.html">Ars Technica</a><a class="chip" href="ars_unification.html">Ars Unification</a><a class="chip" href="ars_zero.html">Ars Zero</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

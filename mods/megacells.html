@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MEGA Cells | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / AE2（デジタル倉庫）関連 / <strong>MEGA Cells</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">AE2（デジタル倉庫）関連</span>
+      <h1>MEGA Cells</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">キロバイトを超えたメガバイト級の超大容量セル・バルクセルをAE2に追加</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>megacells</code></div>
+        <div class="meta-item"><span>バージョン</span><code>4.11.0</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>337 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>ae2</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>megacells-4.11.0.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 29 / 337 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 337 件のうち、代表的な 29 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">29</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (12)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (12)</button><button class="chip type-chip" data-type="AE2: 液体変換">AE2: 液体変換 (3)</button><button class="chip type-chip" data-type="Ars: エンチャント装置">Ars: エンチャント装置 (1)</button><button class="chip type-chip" data-type="dissolution chamber">dissolution chamber (1)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="meセルドック megacells:cell_dock 作業台（定形） 鉄インゴット 銅インゴット 鉄インゴット meガラスケーブル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="megacells:cell_dock">MEセルドック</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" title="MEガラスケーブル (#ae2:glass_cable)"><img class="mc-icon" src="../assets/icons/ae2/fluix_glass_cable.png" alt="" loading="lazy"><span class="slot-label">MEガラスケーブル</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="MEセルドック (megacells:cell_dock)">
+            <img class="mc-icon" src="../assets/icons/megacells/cell_dock.png" alt="" loading="lazy"><span class="slot-label">MEセルドック</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="megaバルクアイテムストレージセル megacells:bulk_item_cell 作業台（定形） 彩光クォーツガラス スカイストーンダスト 彩光クォーツガラス スカイストーンダスト megaバルクストレージコンポーネント スカイストーンダスト ネザライトインゴット ネザライトインゴット ネザライトインゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="megacells:bulk_item_cell">MEGAバルクアイテムストレージセル</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="彩光クォーツガラス (ae2:quartz_vibrant_glass)"><img class="mc-icon" src="../assets/icons/ae2/quartz_vibrant_glass.png" alt="" loading="lazy"><span class="slot-label">彩光クォーツガラス</span></div><div class="slot" title="スカイストーンダスト (ae2:sky_dust)"><img class="mc-icon" src="../assets/icons/ae2/sky_dust.png" alt="" loading="lazy"><span class="slot-label">スカイストーンダスト</span></div><div class="slot" title="彩光クォーツガラス (ae2:quartz_vibrant_glass)"><img class="mc-icon" src="../assets/icons/ae2/quartz_vibrant_glass.png" alt="" loading="lazy"><span class="slot-label">彩光クォーツガラス</span></div><div class="slot" title="スカイストーンダスト (ae2:sky_dust)"><img class="mc-icon" src="../assets/icons/ae2/sky_dust.png" alt="" loading="lazy"><span class="slot-label">スカイストーンダスト</span></div><div class="slot" title="MEGAバルクストレージコンポーネント (megacells:bulk_cell_component)"><img class="mc-icon" src="../assets/icons/megacells/bulk_cell_component.png" alt="" loading="lazy"><span class="slot-label">MEGAバルクストレージコンポーネント</span></div><div class="slot" title="スカイストーンダスト (ae2:sky_dust)"><img class="mc-icon" src="../assets/icons/ae2/sky_dust.png" alt="" loading="lazy"><span class="slot-label">スカイストーンダスト</span></div><div class="slot" title="ネザライトインゴット (minecraft:netherite_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span class="slot-label">ネザライトインゴット</span></div><div class="slot" title="ネザライトインゴット (minecraft:netherite_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span class="slot-label">ネザライトインゴット</span></div><div class="slot" title="ネザライトインゴット (minecraft:netherite_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span class="slot-label">ネザライトインゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="MEGAバルクアイテムストレージセル (megacells:bulk_item_cell)">
+            <img class="mc-icon" src="../assets/icons/megacells/bulk_item_cell.png" alt="" loading="lazy"><span class="slot-label">MEGAバルクアイテムストレージセル</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="スカイスチールブロック megacells:sky_steel_block 作業台（定形） #ingots/sky steel #ingots/sky steel #ingots/sky steel #ingots/sky steel #ingots/sky steel #ingots/sky steel #ingots/sky steel #ingots/sky steel #ingots/sky steel">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="megacells:sky_steel_block">スカイスチールブロック</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#ingots/sky steel (#c:ingots/sky_steel)"><span class="slot-label">#ingots/sky steel</span></div><div class="slot" title="#ingots/sky steel (#c:ingots/sky_steel)"><span class="slot-label">#ingots/sky steel</span></div><div class="slot" title="#ingots/sky steel (#c:ingots/sky_steel)"><span class="slot-label">#ingots/sky steel</span></div><div class="slot" title="#ingots/sky steel (#c:ingots/sky_steel)"><span class="slot-label">#ingots/sky steel</span></div><div class="slot" title="#ingots/sky steel (#c:ingots/sky_steel)"><span class="slot-label">#ingots/sky steel</span></div><div class="slot" title="#ingots/sky steel (#c:ingots/sky_steel)"><span class="slot-label">#ingots/sky steel</span></div><div class="slot" title="#ingots/sky steel (#c:ingots/sky_steel)"><span class="slot-label">#ingots/sky steel</span></div><div class="slot" title="#ingots/sky steel (#c:ingots/sky_steel)"><span class="slot-label">#ingots/sky steel</span></div><div class="slot" title="#ingots/sky steel (#c:ingots/sky_steel)"><span class="slot-label">#ingots/sky steel</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="スカイスチールブロック (megacells:sky_steel_block)">
+            <img class="mc-icon" src="../assets/icons/megacells/sky_steel_block.png" alt="" loading="lazy"><span class="slot-label">スカイスチールブロック</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="超高密度エナジーセル megacells:mega_energy_cell 作業台（定形） 濃縮エネルギーセル 濃縮エネルギーセル 濃縮エネルギーセル 濃縮エネルギーセル 集積プロセッサ 濃縮エネルギーセル 濃縮エネルギーセル 濃縮エネルギーセル 濃縮エネルギーセル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="megacells:mega_energy_cell">超高密度エナジーセル</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="濃縮エネルギーセル (ae2:dense_energy_cell)"><img class="mc-icon" src="../assets/icons/ae2/dense_energy_cell.png" alt="" loading="lazy"><span class="slot-label">濃縮エネルギーセル</span></div><div class="slot" title="濃縮エネルギーセル (ae2:dense_energy_cell)"><img class="mc-icon" src="../assets/icons/ae2/dense_energy_cell.png" alt="" loading="lazy"><span class="slot-label">濃縮エネルギーセル</span></div><div class="slot" title="濃縮エネルギーセル (ae2:dense_energy_cell)"><img class="mc-icon" src="../assets/icons/ae2/dense_energy_cell.png" alt="" loading="lazy"><span class="slot-label">濃縮エネルギーセル</span></div><div class="slot" title="濃縮エネルギーセル (ae2:dense_energy_cell)"><img class="mc-icon" src="../assets/icons/ae2/dense_energy_cell.png" alt="" loading="lazy"><span class="slot-label">濃縮エネルギーセル</span></div><div class="slot" title="集積プロセッサ (megacells:accumulation_processor)"><img class="mc-icon" src="../assets/icons/megacells/accumulation_processor.png" alt="" loading="lazy"><span class="slot-label">集積プロセッサ</span></div><div class="slot" title="濃縮エネルギーセル (ae2:dense_energy_cell)"><img class="mc-icon" src="../assets/icons/ae2/dense_energy_cell.png" alt="" loading="lazy"><span class="slot-label">濃縮エネルギーセル</span></div><div class="slot" title="濃縮エネルギーセル (ae2:dense_energy_cell)"><img class="mc-icon" src="../assets/icons/ae2/dense_energy_cell.png" alt="" loading="lazy"><span class="slot-label">濃縮エネルギーセル</span></div><div class="slot" title="濃縮エネルギーセル (ae2:dense_energy_cell)"><img class="mc-icon" src="../assets/icons/ae2/dense_energy_cell.png" alt="" loading="lazy"><span class="slot-label">濃縮エネルギーセル</span></div><div class="slot" title="濃縮エネルギーセル (ae2:dense_energy_cell)"><img class="mc-icon" src="../assets/icons/ae2/dense_energy_cell.png" alt="" loading="lazy"><span class="slot-label">濃縮エネルギーセル</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="超高密度エナジーセル (megacells:mega_energy_cell)">
+            <img class="mc-icon" src="../assets/icons/megacells/mega_energy_cell.png" alt="" loading="lazy"><span class="slot-label">超高密度エナジーセル</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="スカイブロンズブロック megacells:sky_bronze_block 作業台（定形） #ingots/sky bronze #ingots/sky bronze #ingots/sky bronze #ingots/sky bronze #ingots/sky bronze #ingots/sky bronze #ingots/sky bronze #ingots/sky bronze #ingots/sky bronze">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="megacells:sky_bronze_block">スカイブロンズブロック</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#ingots/sky bronze (#c:ingots/sky_bronze)"><span class="slot-label">#ingots/sky bronze</span></div><div class="slot" title="#ingots/sky bronze (#c:ingots/sky_bronze)"><span class="slot-label">#ingots/sky bronze</span></div><div class="slot" title="#ingots/sky bronze (#c:ingots/sky_bronze)"><span class="slot-label">#ingots/sky bronze</span></div><div class="slot" title="#ingots/sky bronze (#c:ingots/sky_bronze)"><span class="slot-label">#ingots/sky bronze</span></div><div class="slot" title="#ingots/sky bronze (#c:ingots/sky_bronze)"><span class="slot-label">#ingots/sky bronze</span></div><div class="slot" title="#ingots/sky bronze (#c:ingots/sky_bronze)"><span class="slot-label">#ingots/sky bronze</span></div><div class="slot" title="#ingots/sky bronze (#c:ingots/sky_bronze)"><span class="slot-label">#ingots/sky bronze</span></div><div class="slot" title="#ingots/sky bronze (#c:ingots/sky_bronze)"><span class="slot-label">#ingots/sky bronze</span></div><div class="slot" title="#ingots/sky bronze (#c:ingots/sky_bronze)"><span class="slot-label">#ingots/sky bronze</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="スカイブロンズブロック (megacells:sky_bronze_block)">
+            <img class="mc-icon" src="../assets/icons/megacells/sky_bronze_block.png" alt="" loading="lazy"><span class="slot-label">スカイブロンズブロック</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="スカイオスミウムブロック megacells:sky_osmium_block 作業台（定形） #ingots/sky osmium #ingots/sky osmium #ingots/sky osmium #ingots/sky osmium #ingots/sky osmium #ingots/sky osmium #ingots/sky osmium #ingots/sky osmium #ingots/sky osmium">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="megacells:sky_osmium_block">スカイオスミウムブロック</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#ingots/sky osmium (#c:ingots/sky_osmium)"><span class="slot-label">#ingots/sky osmium</span></div><div class="slot" title="#ingots/sky osmium (#c:ingots/sky_osmium)"><span class="slot-label">#ingots/sky osmium</span></div><div class="slot" title="#ingots/sky osmium (#c:ingots/sky_osmium)"><span class="slot-label">#ingots/sky osmium</span></div><div class="slot" title="#ingots/sky osmium (#c:ingots/sky_osmium)"><span class="slot-label">#ingots/sky osmium</span></div><div class="slot" title="#ingots/sky osmium (#c:ingots/sky_osmium)"><span class="slot-label">#ingots/sky osmium</span></div><div class="slot" title="#ingots/sky osmium (#c:ingots/sky_osmium)"><span class="slot-label">#ingots/sky osmium</span></div><div class="slot" title="#ingots/sky osmium (#c:ingots/sky_osmium)"><span class="slot-label">#ingots/sky osmium</span></div><div class="slot" title="#ingots/sky osmium (#c:ingots/sky_osmium)"><span class="slot-label">#ingots/sky osmium</span></div><div class="slot" title="#ingots/sky osmium (#c:ingots/sky_osmium)"><span class="slot-label">#ingots/sky osmium</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="スカイオスミウムブロック (megacells:sky_osmium_block)">
+            <img class="mc-icon" src="../assets/icons/megacells/sky_osmium_block.png" alt="" loading="lazy"><span class="slot-label">スカイオスミウムブロック</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="1m megaストレージコンポーネント megacells:cell_component_1m 作業台（定形） スカイストーンダスト 集積プロセッサ スカイストーンダスト 256k meストレージコンポーネント 彩光クォーツガラス 256k meストレージコンポーネント スカイストーンダスト 256k meストレージコンポーネント スカイストーンダスト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="megacells:cell_component_1m">1M MEGAストレージコンポーネント</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="スカイストーンダスト (ae2:sky_dust)"><img class="mc-icon" src="../assets/icons/ae2/sky_dust.png" alt="" loading="lazy"><span class="slot-label">スカイストーンダスト</span></div><div class="slot" title="集積プロセッサ (megacells:accumulation_processor)"><img class="mc-icon" src="../assets/icons/megacells/accumulation_processor.png" alt="" loading="lazy"><span class="slot-label">集積プロセッサ</span></div><div class="slot" title="スカイストーンダスト (ae2:sky_dust)"><img class="mc-icon" src="../assets/icons/ae2/sky_dust.png" alt="" loading="lazy"><span class="slot-label">スカイストーンダスト</span></div><div class="slot" title="256k MEストレージコンポーネント (ae2:cell_component_256k)"><img class="mc-icon" src="../assets/icons/ae2/cell_component_256k.png" alt="" loading="lazy"><span class="slot-label">256k MEストレージコンポーネント</span></div><div class="slot" title="彩光クォーツガラス (ae2:quartz_vibrant_glass)"><img class="mc-icon" src="../assets/icons/ae2/quartz_vibrant_glass.png" alt="" loading="lazy"><span class="slot-label">彩光クォーツガラス</span></div><div class="slot" title="256k MEストレージコンポーネント (ae2:cell_component_256k)"><img class="mc-icon" src="../assets/icons/ae2/cell_component_256k.png" alt="" loading="lazy"><span class="slot-label">256k MEストレージコンポーネント</span></div><div class="slot" title="スカイストーンダスト (ae2:sky_dust)"><img class="mc-icon" src="../assets/icons/ae2/sky_dust.png" alt="" loading="lazy"><span class="slot-label">スカイストーンダスト</span></div><div class="slot" title="256k MEストレージコンポーネント (ae2:cell_component_256k)"><img class="mc-icon" src="../assets/icons/ae2/cell_component_256k.png" alt="" loading="lazy"><span class="slot-label">256k MEストレージコンポーネント</span></div><div class="slot" title="スカイストーンダスト (ae2:sky_dust)"><img class="mc-icon" src="../assets/icons/ae2/sky_dust.png" alt="" loading="lazy"><span class="slot-label">スカイストーンダスト</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="1M MEGAストレージコンポーネント (megacells:cell_component_1m)">
+            <img class="mc-icon" src="../assets/icons/megacells/cell_component_1m.png" alt="" loading="lazy"><span class="slot-label">1M MEGAストレージコンポーネント</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="4m megaストレージコンポーネント megacells:cell_component_4m 作業台（定形） #dusts/ender pearl 集積プロセッサ #dusts/ender pearl 1m megaストレージコンポーネント 彩光クォーツガラス 1m megaストレージコンポーネント #dusts/ender pearl 1m megaストレージコンポーネント #dusts/ender pearl">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="megacells:cell_component_4m">4M MEGAストレージコンポーネント</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#dusts/ender pearl (#c:dusts/ender_pearl)"><span class="slot-label">#dusts/ender pearl</span></div><div class="slot" title="集積プロセッサ (megacells:accumulation_processor)"><img class="mc-icon" src="../assets/icons/megacells/accumulation_processor.png" alt="" loading="lazy"><span class="slot-label">集積プロセッサ</span></div><div class="slot" title="#dusts/ender pearl (#c:dusts/ender_pearl)"><span class="slot-label">#dusts/ender pearl</span></div><div class="slot" title="1M MEGAストレージコンポーネント (megacells:cell_component_1m)"><img class="mc-icon" src="../assets/icons/megacells/cell_component_1m.png" alt="" loading="lazy"><span class="slot-label">1M MEGAストレージコンポーネント</span></div><div class="slot" title="彩光クォーツガラス (ae2:quartz_vibrant_glass)"><img class="mc-icon" src="../assets/icons/ae2/quartz_vibrant_glass.png" alt="" loading="lazy"><span class="slot-label">彩光クォーツガラス</span></div><div class="slot" title="1M MEGAストレージコンポーネント (megacells:cell_component_1m)"><img class="mc-icon" src="../assets/icons/megacells/cell_component_1m.png" alt="" loading="lazy"><span class="slot-label">1M MEGAストレージコンポーネント</span></div><div class="slot" title="#dusts/ender pearl (#c:dusts/ender_pearl)"><span class="slot-label">#dusts/ender pearl</span></div><div class="slot" title="1M MEGAストレージコンポーネント (megacells:cell_component_1m)"><img class="mc-icon" src="../assets/icons/megacells/cell_component_1m.png" alt="" loading="lazy"><span class="slot-label">1M MEGAストレージコンポーネント</span></div><div class="slot" title="#dusts/ender pearl (#c:dusts/ender_pearl)"><span class="slot-label">#dusts/ender pearl</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="4M MEGAストレージコンポーネント (megacells:cell_component_4m)">
+            <img class="mc-icon" src="../assets/icons/megacells/cell_component_4m.png" alt="" loading="lazy"><span class="slot-label">4M MEGAストレージコンポーネント</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="16m megaストレージコンポーネント megacells:cell_component_16m 作業台（定形） #dusts/ender pearl 集積プロセッサ #dusts/ender pearl 4m megaストレージコンポーネント 彩光クォーツガラス 4m megaストレージコンポーネント #dusts/ender pearl 4m megaストレージコンポーネント #dusts/ender pearl">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="megacells:cell_component_16m">16M MEGAストレージコンポーネント</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#dusts/ender pearl (#c:dusts/ender_pearl)"><span class="slot-label">#dusts/ender pearl</span></div><div class="slot" title="集積プロセッサ (megacells:accumulation_processor)"><img class="mc-icon" src="../assets/icons/megacells/accumulation_processor.png" alt="" loading="lazy"><span class="slot-label">集積プロセッサ</span></div><div class="slot" title="#dusts/ender pearl (#c:dusts/ender_pearl)"><span class="slot-label">#dusts/ender pearl</span></div><div class="slot" title="4M MEGAストレージコンポーネント (megacells:cell_component_4m)"><img class="mc-icon" src="../assets/icons/megacells/cell_component_4m.png" alt="" loading="lazy"><span class="slot-label">4M MEGAストレージコンポーネント</span></div><div class="slot" title="彩光クォーツガラス (ae2:quartz_vibrant_glass)"><img class="mc-icon" src="../assets/icons/ae2/quartz_vibrant_glass.png" alt="" loading="lazy"><span class="slot-label">彩光クォーツガラス</span></div><div class="slot" title="4M MEGAストレージコンポーネント (megacells:cell_component_4m)"><img class="mc-icon" src="../assets/icons/megacells/cell_component_4m.png" alt="" loading="lazy"><span class="slot-label">4M MEGAストレージコンポーネント</span></div><div class="slot" title="#dusts/ender pearl (#c:dusts/ender_pearl)"><span class="slot-label">#dusts/ender pearl</span></div><div class="slot" title="4M MEGAストレージコンポーネント (megacells:cell_component_4m)"><img class="mc-icon" src="../assets/icons/megacells/cell_component_4m.png" alt="" loading="lazy"><span class="slot-label">4M MEGAストレージコンポーネント</span></div><div class="slot" title="#dusts/ender pearl (#c:dusts/ender_pearl)"><span class="slot-label">#dusts/ender pearl</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="16M MEGAストレージコンポーネント (megacells:cell_component_16m)">
+            <img class="mc-icon" src="../assets/icons/megacells/cell_component_16m.png" alt="" loading="lazy"><span class="slot-label">16M MEGAストレージコンポーネント</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="64m megaストレージコンポーネント megacells:cell_component_64m 作業台（定形） マターボール 集積プロセッサ マターボール 16m megaストレージコンポーネント 彩光クォーツガラス 16m megaストレージコンポーネント マターボール 16m megaストレージコンポーネント マターボール">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="megacells:cell_component_64m">64M MEGAストレージコンポーネント</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="マターボール (ae2:matter_ball)"><img class="mc-icon" src="../assets/icons/ae2/matter_ball.png" alt="" loading="lazy"><span class="slot-label">マターボール</span></div><div class="slot" title="集積プロセッサ (megacells:accumulation_processor)"><img class="mc-icon" src="../assets/icons/megacells/accumulation_processor.png" alt="" loading="lazy"><span class="slot-label">集積プロセッサ</span></div><div class="slot" title="マターボール (ae2:matter_ball)"><img class="mc-icon" src="../assets/icons/ae2/matter_ball.png" alt="" loading="lazy"><span class="slot-label">マターボール</span></div><div class="slot" title="16M MEGAストレージコンポーネント (megacells:cell_component_16m)"><img class="mc-icon" src="../assets/icons/megacells/cell_component_16m.png" alt="" loading="lazy"><span class="slot-label">16M MEGAストレージコンポーネント</span></div><div class="slot" title="彩光クォーツガラス (ae2:quartz_vibrant_glass)"><img class="mc-icon" src="../assets/icons/ae2/quartz_vibrant_glass.png" alt="" loading="lazy"><span class="slot-label">彩光クォーツガラス</span></div><div class="slot" title="16M MEGAストレージコンポーネント (megacells:cell_component_16m)"><img class="mc-icon" src="../assets/icons/megacells/cell_component_16m.png" alt="" loading="lazy"><span class="slot-label">16M MEGAストレージコンポーネント</span></div><div class="slot" title="マターボール (ae2:matter_ball)"><img class="mc-icon" src="../assets/icons/ae2/matter_ball.png" alt="" loading="lazy"><span class="slot-label">マターボール</span></div><div class="slot" title="16M MEGAストレージコンポーネント (megacells:cell_component_16m)"><img class="mc-icon" src="../assets/icons/megacells/cell_component_16m.png" alt="" loading="lazy"><span class="slot-label">16M MEGAストレージコンポーネント</span></div><div class="slot" title="マターボール (ae2:matter_ball)"><img class="mc-icon" src="../assets/icons/ae2/matter_ball.png" alt="" loading="lazy"><span class="slot-label">マターボール</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="64M MEGAストレージコンポーネント (megacells:cell_component_64m)">
+            <img class="mc-icon" src="../assets/icons/megacells/cell_component_64m.png" alt="" loading="lazy"><span class="slot-label">64M MEGAストレージコンポーネント</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="megaクラフトユニット megacells:mega_crafting_unit 作業台（定形） クラフトユニット 論理プロセッサ クラフトユニット フルーシュのmeスマートケーブル 集積プロセッサ フルーシュのmeスマートケーブル クラフトユニット 論理プロセッサ クラフトユニット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="megacells:mega_crafting_unit">MEGAクラフトユニット</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="クラフトユニット (ae2:crafting_unit)"><img class="mc-icon" src="../assets/icons/ae2/crafting_unit.png" alt="" loading="lazy"><span class="slot-label">クラフトユニット</span></div><div class="slot" title="論理プロセッサ (ae2:logic_processor)"><img class="mc-icon" src="../assets/icons/ae2/logic_processor.png" alt="" loading="lazy"><span class="slot-label">論理プロセッサ</span></div><div class="slot" title="クラフトユニット (ae2:crafting_unit)"><img class="mc-icon" src="../assets/icons/ae2/crafting_unit.png" alt="" loading="lazy"><span class="slot-label">クラフトユニット</span></div><div class="slot" title="フルーシュのMEスマートケーブル (ae2:fluix_smart_cable)"><img class="mc-icon" src="../assets/icons/ae2/fluix_smart_cable.png" alt="" loading="lazy"><span class="slot-label">フルーシュのMEスマートケーブル</span></div><div class="slot" title="集積プロセッサ (megacells:accumulation_processor)"><img class="mc-icon" src="../assets/icons/megacells/accumulation_processor.png" alt="" loading="lazy"><span class="slot-label">集積プロセッサ</span></div><div class="slot" title="フルーシュのMEスマートケーブル (ae2:fluix_smart_cable)"><img class="mc-icon" src="../assets/icons/ae2/fluix_smart_cable.png" alt="" loading="lazy"><span class="slot-label">フルーシュのMEスマートケーブル</span></div><div class="slot" title="クラフトユニット (ae2:crafting_unit)"><img class="mc-icon" src="../assets/icons/ae2/crafting_unit.png" alt="" loading="lazy"><span class="slot-label">クラフトユニット</span></div><div class="slot" title="論理プロセッサ (ae2:logic_processor)"><img class="mc-icon" src="../assets/icons/ae2/logic_processor.png" alt="" loading="lazy"><span class="slot-label">論理プロセッサ</span></div><div class="slot" title="クラフトユニット (ae2:crafting_unit)"><img class="mc-icon" src="../assets/icons/ae2/crafting_unit.png" alt="" loading="lazy"><span class="slot-label">クラフトユニット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="MEGAクラフトユニット (megacells:mega_crafting_unit)">
+            <img class="mc-icon" src="../assets/icons/megacells/mega_crafting_unit.png" alt="" loading="lazy"><span class="slot-label">MEGAクラフトユニット</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="megaバルクストレージコンポーネント megacells:bulk_cell_component 作業台（定形） スカイストーンダスト 2³ 空間コンポーネント スカイストーンダスト 集積プロセッサ 彩光クォーツガラス 集積プロセッサ スカイストーンダスト 1m megaストレージコンポーネント スカイストーンダスト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="megacells:bulk_cell_component">MEGAバルクストレージコンポーネント</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="スカイストーンダスト (ae2:sky_dust)"><img class="mc-icon" src="../assets/icons/ae2/sky_dust.png" alt="" loading="lazy"><span class="slot-label">スカイストーンダスト</span></div><div class="slot" title="2³ 空間コンポーネント (ae2:spatial_cell_component_2)"><img class="mc-icon" src="../assets/icons/ae2/spatial_cell_component_2.png" alt="" loading="lazy"><span class="slot-label">2³ 空間コンポーネント</span></div><div class="slot" title="スカイストーンダスト (ae2:sky_dust)"><img class="mc-icon" src="../assets/icons/ae2/sky_dust.png" alt="" loading="lazy"><span class="slot-label">スカイストーンダスト</span></div><div class="slot" title="集積プロセッサ (megacells:accumulation_processor)"><img class="mc-icon" src="../assets/icons/megacells/accumulation_processor.png" alt="" loading="lazy"><span class="slot-label">集積プロセッサ</span></div><div class="slot" title="彩光クォーツガラス (ae2:quartz_vibrant_glass)"><img class="mc-icon" src="../assets/icons/ae2/quartz_vibrant_glass.png" alt="" loading="lazy"><span class="slot-label">彩光クォーツガラス</span></div><div class="slot" title="集積プロセッサ (megacells:accumulation_processor)"><img class="mc-icon" src="../assets/icons/megacells/accumulation_processor.png" alt="" loading="lazy"><span class="slot-label">集積プロセッサ</span></div><div class="slot" title="スカイストーンダスト (ae2:sky_dust)"><img class="mc-icon" src="../assets/icons/ae2/sky_dust.png" alt="" loading="lazy"><span class="slot-label">スカイストーンダスト</span></div><div class="slot" title="1M MEGAストレージコンポーネント (megacells:cell_component_1m)"><img class="mc-icon" src="../assets/icons/megacells/cell_component_1m.png" alt="" loading="lazy"><span class="slot-label">1M MEGAストレージコンポーネント</span></div><div class="slot" title="スカイストーンダスト (ae2:sky_dust)"><img class="mc-icon" src="../assets/icons/ae2/sky_dust.png" alt="" loading="lazy"><span class="slot-label">スカイストーンダスト</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="MEGAバルクストレージコンポーネント (megacells:bulk_cell_component)">
+            <img class="mc-icon" src="../assets/icons/megacells/bulk_cell_component.png" alt="" loading="lazy"><span class="slot-label">MEGAバルクストレージコンポーネント</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="megaインターフェース megacells:mega_interface 作業台（不定形） megaインターフェース">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="megacells:mega_interface">MEGAインターフェース</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="megacells:cable_mega_interface"><img class="mc-icon-sm" src="../assets/icons/megacells/cable_mega_interface.png" alt="" loading="lazy"><span>MEGAインターフェース</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="megacells:mega_interface"><img class="mc-icon-sm" src="../assets/icons/megacells/mega_interface.png" alt="" loading="lazy"><span>MEGAインターフェース</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="megaインターフェース megacells:mega_interface 作業台（不定形） meインターフェース 集積プロセッサ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="megacells:mega_interface">MEGAインターフェース</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ae2:interface"><img class="mc-icon-sm" src="../assets/icons/ae2/interface.png" alt="" loading="lazy"><span>MEインターフェース</span></span><span class="item-pill" title="megacells:accumulation_processor"><img class="mc-icon-sm" src="../assets/icons/megacells/accumulation_processor.png" alt="" loading="lazy"><span>集積プロセッサ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="megacells:mega_interface"><img class="mc-icon-sm" src="../assets/icons/megacells/mega_interface.png" alt="" loading="lazy"><span>MEGAインターフェース</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="スカイスチールインゴット megacells:sky_steel_ingot 作業台（不定形） スカイスチールブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="megacells:sky_steel_ingot">スカイスチールインゴット ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="megacells:sky_steel_block"><img class="mc-icon-sm" src="../assets/icons/megacells/sky_steel_block.png" alt="" loading="lazy"><span>スカイスチールブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="megacells:sky_steel_ingot"><img class="mc-icon-sm" src="../assets/icons/megacells/sky_steel_ingot.png" alt="" loading="lazy"><span>スカイスチールインゴット ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="圧縮カード megacells:compression_card 作業台（不定形） 上級カード マターボール">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="megacells:compression_card">圧縮カード</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ae2:advanced_card"><img class="mc-icon-sm" src="../assets/icons/ae2/advanced_card.png" alt="" loading="lazy"><span>上級カード</span></span><span class="item-pill" title="ae2:matter_ball"><img class="mc-icon-sm" src="../assets/icons/ae2/matter_ball.png" alt="" loading="lazy"><span>マターボール</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="megacells:compression_card"><img class="mc-icon-sm" src="../assets/icons/megacells/compression_card.png" alt="" loading="lazy"><span>圧縮カード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="スカイブロンズインゴット megacells:sky_bronze_ingot 作業台（不定形） スカイブロンズブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="megacells:sky_bronze_ingot">スカイブロンズインゴット ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="megacells:sky_bronze_block"><img class="mc-icon-sm" src="../assets/icons/megacells/sky_bronze_block.png" alt="" loading="lazy"><span>スカイブロンズブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="megacells:sky_bronze_ingot"><img class="mc-icon-sm" src="../assets/icons/megacells/sky_bronze_ingot.png" alt="" loading="lazy"><span>スカイブロンズインゴット ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="スカイオスミウムインゴット megacells:sky_osmium_ingot 作業台（不定形） スカイオスミウムブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="megacells:sky_osmium_ingot">スカイオスミウムインゴット ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="megacells:sky_osmium_block"><img class="mc-icon-sm" src="../assets/icons/megacells/sky_osmium_block.png" alt="" loading="lazy"><span>スカイオスミウムブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="megacells:sky_osmium_ingot"><img class="mc-icon-sm" src="../assets/icons/megacells/sky_osmium_ingot.png" alt="" loading="lazy"><span>スカイオスミウムインゴット ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="mega変成インターフェース megacells:mega_emc_interface 作業台（不定形） mega変成インターフェース">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="megacells:mega_emc_interface">MEGA変成インターフェース</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="megacells:cable_mega_emc_interface"><img class="mc-icon-sm" src="../assets/icons/megacells/cable_mega_emc_interface.png" alt="" loading="lazy"><span>MEGA変成インターフェース</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="megacells:mega_emc_interface"><img class="mc-icon-sm" src="../assets/icons/megacells/mega_emc_interface.png" alt="" loading="lazy"><span>MEGA変成インターフェース</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="mega変成インターフェース megacells:mega_emc_interface 作業台（不定形） emc interface 集積プロセッサ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="megacells:mega_emc_interface">MEGA変成インターフェース</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="appliede:emc_interface"><span>Emc Interface</span></span><span class="item-pill" title="megacells:accumulation_processor"><img class="mc-icon-sm" src="../assets/icons/megacells/accumulation_processor.png" alt="" loading="lazy"><span>集積プロセッサ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="megacells:mega_emc_interface"><img class="mc-icon-sm" src="../assets/icons/megacells/mega_emc_interface.png" alt="" loading="lazy"><span>MEGA変成インターフェース</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="1m megaクラフトストレージ megacells:1m_crafting_storage 作業台（不定形） megaクラフトユニット 1m megaストレージコンポーネント">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="megacells:1m_crafting_storage">1M MEGAクラフトストレージ</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="megacells:mega_crafting_unit"><img class="mc-icon-sm" src="../assets/icons/megacells/mega_crafting_unit.png" alt="" loading="lazy"><span>MEGAクラフトユニット</span></span><span class="item-pill" title="megacells:cell_component_1m"><img class="mc-icon-sm" src="../assets/icons/megacells/cell_component_1m.png" alt="" loading="lazy"><span>1M MEGAストレージコンポーネント</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="megacells:1m_crafting_storage"><img class="mc-icon-sm" src="../assets/icons/megacells/1m_crafting_storage.png" alt="" loading="lazy"><span>1M MEGAクラフトストレージ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="4m megaクラフトストレージ megacells:4m_crafting_storage 作業台（不定形） megaクラフトユニット 4m megaストレージコンポーネント">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="megacells:4m_crafting_storage">4M MEGAクラフトストレージ</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="megacells:mega_crafting_unit"><img class="mc-icon-sm" src="../assets/icons/megacells/mega_crafting_unit.png" alt="" loading="lazy"><span>MEGAクラフトユニット</span></span><span class="item-pill" title="megacells:cell_component_4m"><img class="mc-icon-sm" src="../assets/icons/megacells/cell_component_4m.png" alt="" loading="lazy"><span>4M MEGAストレージコンポーネント</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="megacells:4m_crafting_storage"><img class="mc-icon-sm" src="../assets/icons/megacells/4m_crafting_storage.png" alt="" loading="lazy"><span>4M MEGAクラフトストレージ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="上位エナジーカード megacells:greater_energy_card 作業台（不定形） 上級カード 超高密度エナジーセル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="megacells:greater_energy_card">上位エナジーカード</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ae2:advanced_card"><img class="mc-icon-sm" src="../assets/icons/ae2/advanced_card.png" alt="" loading="lazy"><span>上級カード</span></span><span class="item-pill" title="megacells:mega_energy_cell"><img class="mc-icon-sm" src="../assets/icons/megacells/mega_energy_cell.png" alt="" loading="lazy"><span>超高密度エナジーセル</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="megacells:greater_energy_card"><img class="mc-icon-sm" src="../assets/icons/megacells/greater_energy_card.png" alt="" loading="lazy"><span>上位エナジーカード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="上位エナジーカード megacells:greater_energy_card 作業台（不定形） エネルギーカード 超高密度エナジーセル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="megacells:greater_energy_card">上位エナジーカード</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ae2:energy_card"><img class="mc-icon-sm" src="../assets/icons/ae2/energy_card.png" alt="" loading="lazy"><span>エネルギーカード</span></span><span class="item-pill" title="megacells:mega_energy_cell"><img class="mc-icon-sm" src="../assets/icons/megacells/mega_energy_cell.png" alt="" loading="lazy"><span>超高密度エナジーセル</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="megacells:greater_energy_card"><img class="mc-icon-sm" src="../assets/icons/megacells/greater_energy_card.png" alt="" loading="lazy"><span>上位エナジーカード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="megaソースセル筐体 megacells:mega_source_cell_housing ars: エンチャント装置 支配のエッセンス ×3 ソースジェムブロック ×2 スカイスチールインゴット ×3 meソースセル筐体">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="megacells:mega_source_cell_housing">MEGAソースセル筐体</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス ×3</span></span><span class="item-pill" title="ars_nouveau:source_gem_block"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/source_gem_block.png" alt="" loading="lazy"><span>ソースジェムブロック ×2</span></span><span class="item-pill" title="megacells:sky_steel_ingot"><img class="mc-icon-sm" src="../assets/icons/megacells/sky_steel_ingot.png" alt="" loading="lazy"><span>スカイスチールインゴット ×3</span></span><span class="item-pill" title="arseng:source_cell_housing"><img class="mc-icon-sm" src="../assets/icons/arseng/source_cell_housing.png" alt="" loading="lazy"><span>MEソースセル筐体</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="megacells:mega_source_cell_housing"><img class="mc-icon-sm" src="../assets/icons/megacells/mega_source_cell_housing.png" alt="" loading="lazy"><span>MEGAソースセル筐体</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="AE2: 液体変換" data-search="スカイスチールインゴット megacells:sky_steel_ingot ae2: 液体変換 チャージ済みケルタスクォーツの水晶 鉄インゴット スカイストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="megacells:sky_steel_ingot">スカイスチールインゴット ×2</span>
+        <span class="badge">AE2: 液体変換</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ae2:charged_certus_quartz_crystal"><img class="mc-icon-sm" src="../assets/icons/ae2/charged_certus_quartz_crystal.png" alt="" loading="lazy"><span>チャージ済みケルタスクォーツの水晶</span></span><span class="item-pill" title="#c:ingots/iron"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット</span></span><span class="item-pill" title="ae2:sky_stone_block"><img class="mc-icon-sm" src="../assets/icons/ae2/sky_stone_block.png" alt="" loading="lazy"><span>スカイストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="megacells:sky_steel_ingot"><img class="mc-icon-sm" src="../assets/icons/megacells/sky_steel_ingot.png" alt="" loading="lazy"><span>スカイスチールインゴット ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="AE2: 液体変換" data-search="スカイブロンズインゴット megacells:sky_bronze_ingot ae2: 液体変換 チャージ済みケルタスクォーツの水晶 銅インゴット スカイストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="megacells:sky_bronze_ingot">スカイブロンズインゴット ×2</span>
+        <span class="badge">AE2: 液体変換</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ae2:charged_certus_quartz_crystal"><img class="mc-icon-sm" src="../assets/icons/ae2/charged_certus_quartz_crystal.png" alt="" loading="lazy"><span>チャージ済みケルタスクォーツの水晶</span></span><span class="item-pill" title="#c:ingots/copper"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span>銅インゴット</span></span><span class="item-pill" title="ae2:sky_stone_block"><img class="mc-icon-sm" src="../assets/icons/ae2/sky_stone_block.png" alt="" loading="lazy"><span>スカイストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="megacells:sky_bronze_ingot"><img class="mc-icon-sm" src="../assets/icons/megacells/sky_bronze_ingot.png" alt="" loading="lazy"><span>スカイブロンズインゴット ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="AE2: 液体変換" data-search="スカイオスミウムインゴット megacells:sky_osmium_ingot ae2: 液体変換 チャージ済みケルタスクォーツの水晶 #ingots/osmium スカイストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="megacells:sky_osmium_ingot">スカイオスミウムインゴット ×2</span>
+        <span class="badge">AE2: 液体変換</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ae2:charged_certus_quartz_crystal"><img class="mc-icon-sm" src="../assets/icons/ae2/charged_certus_quartz_crystal.png" alt="" loading="lazy"><span>チャージ済みケルタスクォーツの水晶</span></span><span class="item-pill" title="#c:ingots/osmium"><span>#ingots/osmium</span></span><span class="item-pill" title="ae2:sky_stone_block"><img class="mc-icon-sm" src="../assets/icons/ae2/sky_stone_block.png" alt="" loading="lazy"><span>スカイストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="megacells:sky_osmium_ingot"><img class="mc-icon-sm" src="../assets/icons/megacells/sky_osmium_ingot.png" alt="" loading="lazy"><span>スカイオスミウムインゴット ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dissolution chamber" data-search="メガソウルセルハウジング megacells:mega_soul_cell_housing dissolution chamber 残響の欠片">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="megacells:mega_soul_cell_housing">メガソウルセルハウジング</span>
+        <span class="badge">dissolution chamber</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:echo_shard"><img class="mc-icon-sm" src="../assets/icons/minecraft/echo_shard.png" alt="" loading="lazy"><span>残響の欠片</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="megacells:mega_soul_cell_housing"><img class="mc-icon-sm" src="../assets/icons/megacells/mega_soul_cell_housing.png" alt="" loading="lazy"><span>メガソウルセルハウジング</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="advanced_ae.html">Advanced AE</a><a class="chip" href="ae2importexportcard.html">AE2 Import Export Card</a><a class="chip" href="ae2tb.html">AE2 Tangible Bookmarks</a><a class="chip" href="wcwt.html">AE2 WCWT</a><a class="chip" href="ae2ct.html">AE2:Crafting Tree</a><a class="chip" href="ae2netanalyser.html">AE2NetworkAnalyzer</a><a class="chip" href="ae2wtlib.html">AE2WTLib</a><a class="chip" href="appliedsticks.html">Applied Construction Sticks</a><a class="chip" href="ae2.html">Applied Energistics 2</a><a class="chip" href="appmek.html">Applied Mekanistics</a><a class="chip" href="appliedpneumatics.html">Applied Pneumatics</a><a class="chip" href="apprep.html">Applied Replicatics</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

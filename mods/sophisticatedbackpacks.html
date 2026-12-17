@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sophisticated Backpacks | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 収納・インベントリ / <strong>Sophisticated Backpacks</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">収納・インベントリ</span>
+      <h1>Sophisticated Backpacks</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">鉄→金→ダイヤ→ネザライトへ強化でき、自動回収・自動食事・かまど等のアップグレードを積める万能バックパック</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>sophisticatedbackpacks</code></div>
+        <div class="meta-item"><span>バージョン</span><code>3.26.3</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>169 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>sophisticatedcore</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>sophisticatedbackpacks-1.21.1-3.26.3.2158.jar</code></div>
+      </div>
+    </section>
+
+    
+        <h2 class="section-title">システム構成・進行フロー図</h2>
+        <div class="diagram-box">
+          <div class="mermaid">
+flowchart LR
+    Basic["1. 基本バックパック (革4 + 糸4 + チェスト1)"] --> Tier["2. 鉄 → 金 → ダイヤ → ネザライトへ段階強化"]
+    Tier --> Upg["3. アップグレード装着: 自動回収 / 整理 / 自動食事 / 圧縮 / かまど"]
+          </div>
+        </div>
+    
+        <h2 class="section-title">段階別の進め方ガイド</h2>
+        <div class="steps-grid">
+            <div class="step-card">
+              <span class="step-num">STAGE 1</span>
+              <h3>STEP 1：基本バックパックの作成と装備</h3>
+              <ul><li>革4・糸4・木のチェスト1で作成。Curiosの背中スロットに装備すれば専用キー（デフォルトB）でいつでも開ける。</li></ul>
+            </div>
+            <div class="step-card">
+              <span class="step-num">STAGE 2</span>
+              <h3>STEP 2：大容量化と便利アップグレード</h3>
+              <ul><li>インゴット8個で囲んで鉄→金→ダイヤへ強化（中身は保持）。</li><li>「マグネット（自動回収）」「自動食事」「スタック上限アップグレード」を入れると探索が劇的に快適になる。</li></ul>
+            </div></div>
+        <div class="notice-banner"><strong>Craftoriaでの攻略ヒント：</strong><ul><li>拠点用には同シリーズの `Sophisticated Storage`（チェスト・樽）を使うとアップグレードを共通活用できます。</li></ul></div>
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 41 / 169 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 169 件のうち、代表的な 41 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">41</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (40)</button><button class="chip type-chip" data-type="smithing backpack upgrade">smithing backpack upgrade (1)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="リュックの強化素材 sophisticatedbackpacks:upgrade_base 作業台（定形） 糸 鉄インゴット 糸 鉄インゴット 革 鉄インゴット 糸 鉄インゴット 糸">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:upgrade_base">リュックの強化素材</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="革 (#c:leathers)"><img class="mc-icon" src="../assets/icons/minecraft/leather.png" alt="" loading="lazy"><span class="slot-label">革</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="リュックの強化素材 (sophisticatedbackpacks:upgrade_base)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/upgrade_base.png" alt="" loading="lazy"><span class="slot-label">リュックの強化素材</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ごみ箱機能 sophisticatedbackpacks:void_upgrade 作業台（定形） エンダーパール #obsidians リュックの強化素材 #obsidians レッドストーン #obsidians レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:void_upgrade">ごみ箱機能</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="エンダーパール (#c:ender_pearls)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot empty"></div><div class="slot" title="#obsidians (#c:obsidians)"><span class="slot-label">#obsidians</span></div><div class="slot" title="リュックの強化素材 (sophisticatedbackpacks:upgrade_base)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/upgrade_base.png" alt="" loading="lazy"><span class="slot-label">リュックの強化素材</span></div><div class="slot" title="#obsidians (#c:obsidians)"><span class="slot-label">#obsidians</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="#obsidians (#c:obsidians)"><span class="slot-label">#obsidians</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ごみ箱機能 (sophisticatedbackpacks:void_upgrade)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/void_upgrade.png" alt="" loading="lazy"><span class="slot-label">ごみ箱機能</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="金床機能 sophisticatedbackpacks:anvil_upgrade 作業台（定形） 金床 ダイヤモンド 金床 鉄インゴット リュックの強化素材 鉄インゴット 木のチェスト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:anvil_upgrade">金床機能</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="金床 (minecraft:anvil)"><img class="mc-icon" src="../assets/icons/minecraft/anvil.png" alt="" loading="lazy"><span class="slot-label">金床</span></div><div class="slot" title="ダイヤモンド (#c:gems/diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot" title="金床 (minecraft:anvil)"><img class="mc-icon" src="../assets/icons/minecraft/anvil.png" alt="" loading="lazy"><span class="slot-label">金床</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="リュックの強化素材 (sophisticatedbackpacks:upgrade_base)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/upgrade_base.png" alt="" loading="lazy"><span class="slot-label">リュックの強化素材</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="金床機能 (sophisticatedbackpacks:anvil_upgrade)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/anvil_upgrade.png" alt="" loading="lazy"><span class="slot-label">金床機能</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="仕分けフィルタ機能 sophisticatedbackpacks:filter_upgrade 作業台（定形） レッドストーン 糸 レッドストーン 糸 リュックの強化素材 糸 レッドストーン 糸 レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:filter_upgrade">仕分けフィルタ機能</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="リュックの強化素材 (sophisticatedbackpacks:upgrade_base)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/upgrade_base.png" alt="" loading="lazy"><span class="slot-label">リュックの強化素材</span></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="仕分けフィルタ機能 (sophisticatedbackpacks:filter_upgrade)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/filter_upgrade.png" alt="" loading="lazy"><span class="slot-label">仕分けフィルタ機能</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="アイテム直入れ機能 sophisticatedbackpacks:pickup_upgrade 作業台（定形） 粘着ピストン 糸 リュックの強化素材 糸 レッドストーン レッドストーン レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:pickup_upgrade">アイテム直入れ機能</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="粘着ピストン (minecraft:sticky_piston)"><img class="mc-icon" src="../assets/icons/minecraft/sticky_piston.png" alt="" loading="lazy"><span class="slot-label">粘着ピストン</span></div><div class="slot empty"></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="リュックの強化素材 (sophisticatedbackpacks:upgrade_base)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/upgrade_base.png" alt="" loading="lazy"><span class="slot-label">リュックの強化素材</span></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="アイテム直入れ機能 (sophisticatedbackpacks:pickup_upgrade)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/pickup_upgrade.png" alt="" loading="lazy"><span class="slot-label">アイテム直入れ機能</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="補充機能 sophisticatedbackpacks:refill_upgrade 作業台（定形） エンダーパール 鉄インゴット リュックの強化素材 鉄インゴット レッドストーン 木のチェスト レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:refill_upgrade">補充機能</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="エンダーパール (#c:ender_pearls)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="リュックの強化素材 (sophisticatedbackpacks:upgrade_base)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/upgrade_base.png" alt="" loading="lazy"><span class="slot-label">リュックの強化素材</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="補充機能 (sophisticatedbackpacks:refill_upgrade)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/refill_upgrade.png" alt="" loading="lazy"><span class="slot-label">補充機能</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="錬金術アップグレード sophisticatedbackpacks:alchemy_upgrade 作業台（定形） ガストの涙 ガラス瓶 fermented spider eye 鉄インゴット リュックの強化素材 鉄インゴット ブレイズロッド エンダーパール ブレイズロッド">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:alchemy_upgrade">錬金術アップグレード</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ガストの涙 (minecraft:ghast_tear)"><img class="mc-icon" src="../assets/icons/minecraft/ghast_tear.png" alt="" loading="lazy"><span class="slot-label">ガストの涙</span></div><div class="slot" title="ガラス瓶 (minecraft:glass_bottle)"><img class="mc-icon" src="../assets/icons/minecraft/glass_bottle.png" alt="" loading="lazy"><span class="slot-label">ガラス瓶</span></div><div class="slot" title="Fermented Spider Eye (minecraft:fermented_spider_eye)"><img class="mc-icon" src="../assets/icons/minecraft/fermented_spider_eye.png" alt="" loading="lazy"><span class="slot-label">Fermented Spider Eye</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="リュックの強化素材 (sophisticatedbackpacks:upgrade_base)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/upgrade_base.png" alt="" loading="lazy"><span class="slot-label">リュックの強化素材</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="ブレイズロッド (minecraft:blaze_rod)"><img class="mc-icon" src="../assets/icons/minecraft/blaze_rod.png" alt="" loading="lazy"><span class="slot-label">ブレイズロッド</span></div><div class="slot" title="エンダーパール (minecraft:ender_pearl)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="ブレイズロッド (minecraft:blaze_rod)"><img class="mc-icon" src="../assets/icons/minecraft/blaze_rod.png" alt="" loading="lazy"><span class="slot-label">ブレイズロッド</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="錬金術アップグレード (sophisticatedbackpacks:alchemy_upgrade)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/alchemy_upgrade.png" alt="" loading="lazy"><span class="slot-label">錬金術アップグレード</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="収納機能 sophisticatedbackpacks:deposit_upgrade 作業台（定形） ピストン 鉄インゴット リュックの強化素材 鉄インゴット レッドストーン 木のチェスト レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:deposit_upgrade">収納機能</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="ピストン (minecraft:piston)"><img class="mc-icon" src="../assets/icons/minecraft/piston.png" alt="" loading="lazy"><span class="slot-label">ピストン</span></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="リュックの強化素材 (sophisticatedbackpacks:upgrade_base)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/upgrade_base.png" alt="" loading="lazy"><span class="slot-label">リュックの強化素材</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="収納機能 (sophisticatedbackpacks:deposit_upgrade)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/deposit_upgrade.png" alt="" loading="lazy"><span class="slot-label">収納機能</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ごはん機能 sophisticatedbackpacks:feeding_upgrade 作業台（定形） golden carrot golden apple リュックの強化素材 glistering melon slice エンダーパール">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:feeding_upgrade">ごはん機能</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="Golden Carrot (minecraft:golden_carrot)"><img class="mc-icon" src="../assets/icons/minecraft/golden_carrot.png" alt="" loading="lazy"><span class="slot-label">Golden Carrot</span></div><div class="slot empty"></div><div class="slot" title="Golden Apple (minecraft:golden_apple)"><img class="mc-icon" src="../assets/icons/minecraft/golden_apple.png" alt="" loading="lazy"><span class="slot-label">Golden Apple</span></div><div class="slot" title="リュックの強化素材 (sophisticatedbackpacks:upgrade_base)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/upgrade_base.png" alt="" loading="lazy"><span class="slot-label">リュックの強化素材</span></div><div class="slot" title="Glistering Melon Slice (minecraft:glistering_melon_slice)"><img class="mc-icon" src="../assets/icons/minecraft/glistering_melon_slice.png" alt="" loading="lazy"><span class="slot-label">Glistering Melon Slice</span></div><div class="slot empty"></div><div class="slot" title="エンダーパール (#c:ender_pearls)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ごはん機能 (sophisticatedbackpacks:feeding_upgrade)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/feeding_upgrade.png" alt="" loading="lazy"><span class="slot-label">ごはん機能</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ジュークボックス機能 sophisticatedbackpacks:jukebox_upgrade 作業台（定形） jukebox 鉄インゴット リュックの強化素材 鉄インゴット レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:jukebox_upgrade">ジュークボックス機能</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="Jukebox (minecraft:jukebox)"><img class="mc-icon" src="../assets/icons/minecraft/jukebox.png" alt="" loading="lazy"><span class="slot-label">Jukebox</span></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="リュックの強化素材 (sophisticatedbackpacks:upgrade_base)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/upgrade_base.png" alt="" loading="lazy"><span class="slot-label">リュックの強化素材</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ジュークボックス機能 (sophisticatedbackpacks:jukebox_upgrade)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/jukebox_upgrade.png" alt="" loading="lazy"><span class="slot-label">ジュークボックス機能</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="回収機能 sophisticatedbackpacks:restock_upgrade 作業台（定形） 粘着ピストン 鉄インゴット リュックの強化素材 鉄インゴット レッドストーン 木のチェスト レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:restock_upgrade">回収機能</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="粘着ピストン (minecraft:sticky_piston)"><img class="mc-icon" src="../assets/icons/minecraft/sticky_piston.png" alt="" loading="lazy"><span class="slot-label">粘着ピストン</span></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="リュックの強化素材 (sophisticatedbackpacks:upgrade_base)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/upgrade_base.png" alt="" loading="lazy"><span class="slot-label">リュックの強化素材</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="回収機能 (sophisticatedbackpacks:restock_upgrade)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/restock_upgrade.png" alt="" loading="lazy"><span class="slot-label">回収機能</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="食料かまど機能 sophisticatedbackpacks:smoking_upgrade 作業台（定形） 任意の原木 任意の原木 かまど機能 任意の原木 任意の原木">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:smoking_upgrade">食料かまど機能</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="任意の原木 (#minecraft:logs)"><img class="mc-icon" src="../assets/icons/minecraft/oak_log.png" alt="" loading="lazy"><span class="slot-label">任意の原木</span></div><div class="slot empty"></div><div class="slot" title="任意の原木 (#minecraft:logs)"><img class="mc-icon" src="../assets/icons/minecraft/oak_log.png" alt="" loading="lazy"><span class="slot-label">任意の原木</span></div><div class="slot" title="かまど機能 (sophisticatedbackpacks:smelting_upgrade)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/smelting_upgrade.png" alt="" loading="lazy"><span class="slot-label">かまど機能</span></div><div class="slot" title="任意の原木 (#minecraft:logs)"><img class="mc-icon" src="../assets/icons/minecraft/oak_log.png" alt="" loading="lazy"><span class="slot-label">任意の原木</span></div><div class="slot empty"></div><div class="slot" title="任意の原木 (#minecraft:logs)"><img class="mc-icon" src="../assets/icons/minecraft/oak_log.png" alt="" loading="lazy"><span class="slot-label">任意の原木</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="食料かまど機能 (sophisticatedbackpacks:smoking_upgrade)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/smoking_upgrade.png" alt="" loading="lazy"><span class="slot-label">食料かまど機能</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="食料かまど機能 sophisticatedbackpacks:smoking_upgrade 作業台（定形） レッドストーン 鉄インゴット レッドストーン 鉄インゴット リュックの強化素材 鉄インゴット レッドストーン smoker レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:smoking_upgrade">食料かまど機能</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="リュックの強化素材 (sophisticatedbackpacks:upgrade_base)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/upgrade_base.png" alt="" loading="lazy"><span class="slot-label">リュックの強化素材</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="Smoker (minecraft:smoker)"><img class="mc-icon" src="../assets/icons/minecraft/smoker.png" alt="" loading="lazy"><span class="slot-label">Smoker</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="食料かまど機能 (sophisticatedbackpacks:smoking_upgrade)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/smoking_upgrade.png" alt="" loading="lazy"><span class="slot-label">食料かまど機能</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="経験値ポンプ機能 sophisticatedbackpacks:xp_pump_upgrade 作業台（定形） レッドストーン エンダーアイ レッドストーン エンチャントの瓶 ポンプ機能・改 エンチャントの瓶 レッドストーン エンダーアイ レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:xp_pump_upgrade">経験値ポンプ機能</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="エンダーアイ (minecraft:ender_eye)"><img class="mc-icon" src="../assets/icons/minecraft/ender_eye.png" alt="" loading="lazy"><span class="slot-label">エンダーアイ</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="エンチャントの瓶 (minecraft:experience_bottle)"><img class="mc-icon" src="../assets/icons/minecraft/experience_bottle.png" alt="" loading="lazy"><span class="slot-label">エンチャントの瓶</span></div><div class="slot" title="ポンプ機能・改 (sophisticatedbackpacks:advanced_pump_upgrade)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/advanced_pump_upgrade.png" alt="" loading="lazy"><span class="slot-label">ポンプ機能・改</span></div><div class="slot" title="エンチャントの瓶 (minecraft:experience_bottle)"><img class="mc-icon" src="../assets/icons/minecraft/experience_bottle.png" alt="" loading="lazy"><span class="slot-label">エンチャントの瓶</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="エンダーアイ (minecraft:ender_eye)"><img class="mc-icon" src="../assets/icons/minecraft/ender_eye.png" alt="" loading="lazy"><span class="slot-label">エンダーアイ</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="経験値ポンプ機能 (sophisticatedbackpacks:xp_pump_upgrade)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/xp_pump_upgrade.png" alt="" loading="lazy"><span class="slot-label">経験値ポンプ機能</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="鉱石かまど機能 sophisticatedbackpacks:blasting_upgrade 作業台（定形） 鉄インゴット 鉄インゴット 鉄インゴット 鉄インゴット かまど機能 鉄インゴット smooth stone smooth stone smooth stone">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:blasting_upgrade">鉱石かまど機能</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="かまど機能 (sophisticatedbackpacks:smelting_upgrade)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/smelting_upgrade.png" alt="" loading="lazy"><span class="slot-label">かまど機能</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="Smooth Stone (minecraft:smooth_stone)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone</span></div><div class="slot" title="Smooth Stone (minecraft:smooth_stone)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone</span></div><div class="slot" title="Smooth Stone (minecraft:smooth_stone)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="鉱石かまど機能 (sophisticatedbackpacks:blasting_upgrade)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/blasting_upgrade.png" alt="" loading="lazy"><span class="slot-label">鉱石かまど機能</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="鉱石かまど機能 sophisticatedbackpacks:blasting_upgrade 作業台（定形） レッドストーン 鉄インゴット レッドストーン 鉄インゴット リュックの強化素材 鉄インゴット レッドストーン blast furnace レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:blasting_upgrade">鉱石かまど機能</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="リュックの強化素材 (sophisticatedbackpacks:upgrade_base)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/upgrade_base.png" alt="" loading="lazy"><span class="slot-label">リュックの強化素材</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="Blast Furnace (minecraft:blast_furnace)"><img class="mc-icon" src="../assets/icons/minecraft/blast_furnace.png" alt="" loading="lazy"><span class="slot-label">Blast Furnace</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="鉱石かまど機能 (sophisticatedbackpacks:blasting_upgrade)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/blasting_upgrade.png" alt="" loading="lazy"><span class="slot-label">鉱石かまど機能</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="作業台機能 sophisticatedbackpacks:crafting_upgrade 作業台（定形） 作業台 鉄インゴット リュックの強化素材 鉄インゴット #chests">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:crafting_upgrade">作業台機能</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="作業台 (minecraft:crafting_table)"><img class="mc-icon" src="../assets/icons/minecraft/crafting_table.png" alt="" loading="lazy"><span class="slot-label">作業台</span></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="リュックの強化素材 (sophisticatedbackpacks:upgrade_base)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/upgrade_base.png" alt="" loading="lazy"><span class="slot-label">リュックの強化素材</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" title="#chests (#c:chests)"><span class="slot-label">#chests</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="作業台機能 (sophisticatedbackpacks:crafting_upgrade)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/crafting_upgrade.png" alt="" loading="lazy"><span class="slot-label">作業台機能</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="かまど機能 sophisticatedbackpacks:smelting_upgrade 作業台（定形） レッドストーン 鉄インゴット レッドストーン 鉄インゴット リュックの強化素材 鉄インゴット レッドストーン かまど レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:smelting_upgrade">かまど機能</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="リュックの強化素材 (sophisticatedbackpacks:upgrade_base)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/upgrade_base.png" alt="" loading="lazy"><span class="slot-label">リュックの強化素材</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="かまど (minecraft:furnace)"><img class="mc-icon" src="../assets/icons/minecraft/furnace.png" alt="" loading="lazy"><span class="slot-label">かまど</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="かまど機能 (sophisticatedbackpacks:smelting_upgrade)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/smelting_upgrade.png" alt="" loading="lazy"><span class="slot-label">かまど機能</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="鍛冶台機能 sophisticatedbackpacks:smithing_upgrade 作業台（定形） 鍛冶台 鉄インゴット リュックの強化素材 鉄インゴット 木のチェスト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:smithing_upgrade">鍛冶台機能</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="鍛冶台 (minecraft:smithing_table)"><img class="mc-icon" src="../assets/icons/minecraft/smithing_table.png" alt="" loading="lazy"><span class="slot-label">鍛冶台</span></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="リュックの強化素材 (sophisticatedbackpacks:upgrade_base)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/upgrade_base.png" alt="" loading="lazy"><span class="slot-label">リュックの強化素材</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="鍛冶台機能 (sophisticatedbackpacks:smithing_upgrade)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/smithing_upgrade.png" alt="" loading="lazy"><span class="slot-label">鍛冶台機能</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="入れ子機能 sophisticatedbackpacks:inception_upgrade 作業台（定形） エンダーアイ #nether stars エンダーアイ ダイヤモンド リュックの強化素材 ダイヤモンド エンダーアイ ダイヤモンド エンダーアイ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:inception_upgrade">入れ子機能</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="エンダーアイ (minecraft:ender_eye)"><img class="mc-icon" src="../assets/icons/minecraft/ender_eye.png" alt="" loading="lazy"><span class="slot-label">エンダーアイ</span></div><div class="slot" title="#nether stars (#c:nether_stars)"><span class="slot-label">#nether stars</span></div><div class="slot" title="エンダーアイ (minecraft:ender_eye)"><img class="mc-icon" src="../assets/icons/minecraft/ender_eye.png" alt="" loading="lazy"><span class="slot-label">エンダーアイ</span></div><div class="slot" title="ダイヤモンド (#c:gems/diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot" title="リュックの強化素材 (sophisticatedbackpacks:upgrade_base)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/upgrade_base.png" alt="" loading="lazy"><span class="slot-label">リュックの強化素材</span></div><div class="slot" title="ダイヤモンド (#c:gems/diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot" title="エンダーアイ (minecraft:ender_eye)"><img class="mc-icon" src="../assets/icons/minecraft/ender_eye.png" alt="" loading="lazy"><span class="slot-label">エンダーアイ</span></div><div class="slot" title="ダイヤモンド (#c:gems/diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot" title="エンダーアイ (minecraft:ender_eye)"><img class="mc-icon" src="../assets/icons/minecraft/ender_eye.png" alt="" loading="lazy"><span class="slot-label">エンダーアイ</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="入れ子機能 (sophisticatedbackpacks:inception_upgrade)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/inception_upgrade.png" alt="" loading="lazy"><span class="slot-label">入れ子機能</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="アイテム圧縮機能 sophisticatedbackpacks:compacting_upgrade 作業台（定形） 鉄インゴット ピストン 鉄インゴット ピストン リュックの強化素材 ピストン レッドストーン ピストン レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:compacting_upgrade">アイテム圧縮機能</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="ピストン (minecraft:piston)"><img class="mc-icon" src="../assets/icons/minecraft/piston.png" alt="" loading="lazy"><span class="slot-label">ピストン</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="ピストン (minecraft:piston)"><img class="mc-icon" src="../assets/icons/minecraft/piston.png" alt="" loading="lazy"><span class="slot-label">ピストン</span></div><div class="slot" title="リュックの強化素材 (sophisticatedbackpacks:upgrade_base)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/upgrade_base.png" alt="" loading="lazy"><span class="slot-label">リュックの強化素材</span></div><div class="slot" title="ピストン (minecraft:piston)"><img class="mc-icon" src="../assets/icons/minecraft/piston.png" alt="" loading="lazy"><span class="slot-label">ピストン</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="ピストン (minecraft:piston)"><img class="mc-icon" src="../assets/icons/minecraft/piston.png" alt="" loading="lazy"><span class="slot-label">ピストン</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="アイテム圧縮機能 (sophisticatedbackpacks:compacting_upgrade)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/compacting_upgrade.png" alt="" loading="lazy"><span class="slot-label">アイテム圧縮機能</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="防護機能 sophisticatedbackpacks:everlasting_upgrade 作業台（定形） end crystal #nether stars end crystal #nether stars リュックの強化素材 #nether stars end crystal #nether stars end crystal">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:everlasting_upgrade">防護機能</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="End Crystal (minecraft:end_crystal)"><img class="mc-icon" src="../assets/icons/minecraft/end_crystal.png" alt="" loading="lazy"><span class="slot-label">End Crystal</span></div><div class="slot" title="#nether stars (#c:nether_stars)"><span class="slot-label">#nether stars</span></div><div class="slot" title="End Crystal (minecraft:end_crystal)"><img class="mc-icon" src="../assets/icons/minecraft/end_crystal.png" alt="" loading="lazy"><span class="slot-label">End Crystal</span></div><div class="slot" title="#nether stars (#c:nether_stars)"><span class="slot-label">#nether stars</span></div><div class="slot" title="リュックの強化素材 (sophisticatedbackpacks:upgrade_base)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/upgrade_base.png" alt="" loading="lazy"><span class="slot-label">リュックの強化素材</span></div><div class="slot" title="#nether stars (#c:nether_stars)"><span class="slot-label">#nether stars</span></div><div class="slot" title="End Crystal (minecraft:end_crystal)"><img class="mc-icon" src="../assets/icons/minecraft/end_crystal.png" alt="" loading="lazy"><span class="slot-label">End Crystal</span></div><div class="slot" title="#nether stars (#c:nether_stars)"><span class="slot-label">#nether stars</span></div><div class="slot" title="End Crystal (minecraft:end_crystal)"><img class="mc-icon" src="../assets/icons/minecraft/end_crystal.png" alt="" loading="lazy"><span class="slot-label">End Crystal</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="防護機能 (sophisticatedbackpacks:everlasting_upgrade)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/everlasting_upgrade.png" alt="" loading="lazy"><span class="slot-label">防護機能</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="モブキャッチャー・アップグレード sophisticatedbackpacks:mob_catcher_upgrade 作業台（定形） エンダーパール 鉄インゴット リュックの強化素材 鉄インゴット リード リード">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:mob_catcher_upgrade">モブキャッチャー・アップグレード</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="エンダーパール (#c:ender_pearls)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="リュックの強化素材 (sophisticatedbackpacks:upgrade_base)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/upgrade_base.png" alt="" loading="lazy"><span class="slot-label">リュックの強化素材</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="リード (minecraft:lead)"><img class="mc-icon" src="../assets/icons/minecraft/lead.png" alt="" loading="lazy"><span class="slot-label">リード</span></div><div class="slot empty"></div><div class="slot" title="リード (minecraft:lead)"><img class="mc-icon" src="../assets/icons/minecraft/lead.png" alt="" loading="lazy"><span class="slot-label">リード</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="モブキャッチャー・アップグレード (sophisticatedbackpacks:mob_catcher_upgrade)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/mob_catcher_upgrade.png" alt="" loading="lazy"><span class="slot-label">モブキャッチャー・アップグレード</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="石切台機能 sophisticatedbackpacks:stonecutter_upgrade 作業台（定形） stonecutter 鉄インゴット リュックの強化素材 鉄インゴット レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:stonecutter_upgrade">石切台機能</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="Stonecutter (minecraft:stonecutter)"><img class="mc-icon" src="../assets/icons/minecraft/stonecutter.png" alt="" loading="lazy"><span class="slot-label">Stonecutter</span></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="リュックの強化素材 (sophisticatedbackpacks:upgrade_base)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/upgrade_base.png" alt="" loading="lazy"><span class="slot-label">リュックの強化素材</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="石切台機能 (sophisticatedbackpacks:stonecutter_upgrade)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/stonecutter_upgrade.png" alt="" loading="lazy"><span class="slot-label">石切台機能</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="食料かまど機能・改 sophisticatedbackpacks:auto_smoking_upgrade 作業台（定形） 任意の原木 任意の原木 かまど機能・改 任意の原木 任意の原木">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:auto_smoking_upgrade">食料かまど機能・改</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="任意の原木 (#minecraft:logs)"><img class="mc-icon" src="../assets/icons/minecraft/oak_log.png" alt="" loading="lazy"><span class="slot-label">任意の原木</span></div><div class="slot empty"></div><div class="slot" title="任意の原木 (#minecraft:logs)"><img class="mc-icon" src="../assets/icons/minecraft/oak_log.png" alt="" loading="lazy"><span class="slot-label">任意の原木</span></div><div class="slot" title="かまど機能・改 (sophisticatedbackpacks:auto_smelting_upgrade)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/auto_smelting_upgrade.png" alt="" loading="lazy"><span class="slot-label">かまど機能・改</span></div><div class="slot" title="任意の原木 (#minecraft:logs)"><img class="mc-icon" src="../assets/icons/minecraft/oak_log.png" alt="" loading="lazy"><span class="slot-label">任意の原木</span></div><div class="slot empty"></div><div class="slot" title="任意の原木 (#minecraft:logs)"><img class="mc-icon" src="../assets/icons/minecraft/oak_log.png" alt="" loading="lazy"><span class="slot-label">任意の原木</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="食料かまど機能・改 (sophisticatedbackpacks:auto_smoking_upgrade)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/auto_smoking_upgrade.png" alt="" loading="lazy"><span class="slot-label">食料かまど機能・改</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="スタック数増加x2 sophisticatedbackpacks:stack_upgrade_tier_1 作業台（定形） #storage blocks/iron #storage blocks/iron #storage blocks/iron #storage blocks/iron リュックの強化素材 #storage blocks/iron #storage blocks/iron #storage blocks/iron #storage blocks/iron">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:stack_upgrade_tier_1">スタック数増加x2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#storage blocks/iron (#c:storage_blocks/iron)"><span class="slot-label">#storage blocks/iron</span></div><div class="slot" title="#storage blocks/iron (#c:storage_blocks/iron)"><span class="slot-label">#storage blocks/iron</span></div><div class="slot" title="#storage blocks/iron (#c:storage_blocks/iron)"><span class="slot-label">#storage blocks/iron</span></div><div class="slot" title="#storage blocks/iron (#c:storage_blocks/iron)"><span class="slot-label">#storage blocks/iron</span></div><div class="slot" title="リュックの強化素材 (sophisticatedbackpacks:upgrade_base)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/upgrade_base.png" alt="" loading="lazy"><span class="slot-label">リュックの強化素材</span></div><div class="slot" title="#storage blocks/iron (#c:storage_blocks/iron)"><span class="slot-label">#storage blocks/iron</span></div><div class="slot" title="#storage blocks/iron (#c:storage_blocks/iron)"><span class="slot-label">#storage blocks/iron</span></div><div class="slot" title="#storage blocks/iron (#c:storage_blocks/iron)"><span class="slot-label">#storage blocks/iron</span></div><div class="slot" title="#storage blocks/iron (#c:storage_blocks/iron)"><span class="slot-label">#storage blocks/iron</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="スタック数増加x2 (sophisticatedbackpacks:stack_upgrade_tier_1)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/stack_upgrade_tier_1.png" alt="" loading="lazy"><span class="slot-label">スタック数増加x2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="スタック数増加x2 sophisticatedbackpacks:stack_upgrade_tier_1 作業台（定形） #storage blocks/iron #storage blocks/iron スタック数増加x1.5 #storage blocks/iron #storage blocks/iron">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:stack_upgrade_tier_1">スタック数増加x2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="#storage blocks/iron (#c:storage_blocks/iron)"><span class="slot-label">#storage blocks/iron</span></div><div class="slot empty"></div><div class="slot" title="#storage blocks/iron (#c:storage_blocks/iron)"><span class="slot-label">#storage blocks/iron</span></div><div class="slot" title="スタック数増加x1.5 (sophisticatedbackpacks:stack_upgrade_starter_tier)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/stack_upgrade_starter_tier.png" alt="" loading="lazy"><span class="slot-label">スタック数増加x1.5</span></div><div class="slot" title="#storage blocks/iron (#c:storage_blocks/iron)"><span class="slot-label">#storage blocks/iron</span></div><div class="slot empty"></div><div class="slot" title="#storage blocks/iron (#c:storage_blocks/iron)"><span class="slot-label">#storage blocks/iron</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="スタック数増加x2 (sophisticatedbackpacks:stack_upgrade_tier_1)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/stack_upgrade_tier_1.png" alt="" loading="lazy"><span class="slot-label">スタック数増加x2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="スタック数増加x4 sophisticatedbackpacks:stack_upgrade_tier_2 作業台（定形） #storage blocks/gold #storage blocks/gold #storage blocks/gold #storage blocks/gold スタック数増加x2 #storage blocks/gold #storage blocks/gold #storage blocks/gold #storage blocks/gold">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:stack_upgrade_tier_2">スタック数増加x4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#storage blocks/gold (#c:storage_blocks/gold)"><span class="slot-label">#storage blocks/gold</span></div><div class="slot" title="#storage blocks/gold (#c:storage_blocks/gold)"><span class="slot-label">#storage blocks/gold</span></div><div class="slot" title="#storage blocks/gold (#c:storage_blocks/gold)"><span class="slot-label">#storage blocks/gold</span></div><div class="slot" title="#storage blocks/gold (#c:storage_blocks/gold)"><span class="slot-label">#storage blocks/gold</span></div><div class="slot" title="スタック数増加x2 (sophisticatedbackpacks:stack_upgrade_tier_1)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/stack_upgrade_tier_1.png" alt="" loading="lazy"><span class="slot-label">スタック数増加x2</span></div><div class="slot" title="#storage blocks/gold (#c:storage_blocks/gold)"><span class="slot-label">#storage blocks/gold</span></div><div class="slot" title="#storage blocks/gold (#c:storage_blocks/gold)"><span class="slot-label">#storage blocks/gold</span></div><div class="slot" title="#storage blocks/gold (#c:storage_blocks/gold)"><span class="slot-label">#storage blocks/gold</span></div><div class="slot" title="#storage blocks/gold (#c:storage_blocks/gold)"><span class="slot-label">#storage blocks/gold</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="スタック数増加x4 (sophisticatedbackpacks:stack_upgrade_tier_2)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/stack_upgrade_tier_2.png" alt="" loading="lazy"><span class="slot-label">スタック数増加x4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="スタック数増加x8 sophisticatedbackpacks:stack_upgrade_tier_3 作業台（定形） #storage blocks/diamond #storage blocks/diamond #storage blocks/diamond #storage blocks/diamond スタック数増加x4 #storage blocks/diamond #storage blocks/diamond #storage blocks/diamond #storage blocks/diamond">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:stack_upgrade_tier_3">スタック数増加x8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#storage blocks/diamond (#c:storage_blocks/diamond)"><span class="slot-label">#storage blocks/diamond</span></div><div class="slot" title="#storage blocks/diamond (#c:storage_blocks/diamond)"><span class="slot-label">#storage blocks/diamond</span></div><div class="slot" title="#storage blocks/diamond (#c:storage_blocks/diamond)"><span class="slot-label">#storage blocks/diamond</span></div><div class="slot" title="#storage blocks/diamond (#c:storage_blocks/diamond)"><span class="slot-label">#storage blocks/diamond</span></div><div class="slot" title="スタック数増加x4 (sophisticatedbackpacks:stack_upgrade_tier_2)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/stack_upgrade_tier_2.png" alt="" loading="lazy"><span class="slot-label">スタック数増加x4</span></div><div class="slot" title="#storage blocks/diamond (#c:storage_blocks/diamond)"><span class="slot-label">#storage blocks/diamond</span></div><div class="slot" title="#storage blocks/diamond (#c:storage_blocks/diamond)"><span class="slot-label">#storage blocks/diamond</span></div><div class="slot" title="#storage blocks/diamond (#c:storage_blocks/diamond)"><span class="slot-label">#storage blocks/diamond</span></div><div class="slot" title="#storage blocks/diamond (#c:storage_blocks/diamond)"><span class="slot-label">#storage blocks/diamond</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="スタック数増加x8 (sophisticatedbackpacks:stack_upgrade_tier_3)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/stack_upgrade_tier_3.png" alt="" loading="lazy"><span class="slot-label">スタック数増加x8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="スタック数増加x16 sophisticatedbackpacks:stack_upgrade_tier_4 作業台（定形） #storage blocks/netherite #storage blocks/netherite #storage blocks/netherite #storage blocks/netherite スタック数増加x8 #storage blocks/netherite #storage blocks/netherite #storage blocks/netherite #storage blocks/netherite">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:stack_upgrade_tier_4">スタック数増加x16</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#storage blocks/netherite (#c:storage_blocks/netherite)"><span class="slot-label">#storage blocks/netherite</span></div><div class="slot" title="#storage blocks/netherite (#c:storage_blocks/netherite)"><span class="slot-label">#storage blocks/netherite</span></div><div class="slot" title="#storage blocks/netherite (#c:storage_blocks/netherite)"><span class="slot-label">#storage blocks/netherite</span></div><div class="slot" title="#storage blocks/netherite (#c:storage_blocks/netherite)"><span class="slot-label">#storage blocks/netherite</span></div><div class="slot" title="スタック数増加x8 (sophisticatedbackpacks:stack_upgrade_tier_3)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/stack_upgrade_tier_3.png" alt="" loading="lazy"><span class="slot-label">スタック数増加x8</span></div><div class="slot" title="#storage blocks/netherite (#c:storage_blocks/netherite)"><span class="slot-label">#storage blocks/netherite</span></div><div class="slot" title="#storage blocks/netherite (#c:storage_blocks/netherite)"><span class="slot-label">#storage blocks/netherite</span></div><div class="slot" title="#storage blocks/netherite (#c:storage_blocks/netherite)"><span class="slot-label">#storage blocks/netherite</span></div><div class="slot" title="#storage blocks/netherite (#c:storage_blocks/netherite)"><span class="slot-label">#storage blocks/netherite</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="スタック数増加x16 (sophisticatedbackpacks:stack_upgrade_tier_4)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/stack_upgrade_tier_4.png" alt="" loading="lazy"><span class="slot-label">スタック数増加x16</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ツール交換機能 sophisticatedbackpacks:tool_swapper_upgrade 作業台（定形） レッドストーン wooden sword レッドストーン wooden pickaxe リュックの強化素材 wooden axe 鉄インゴット 木のシャベル 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:tool_swapper_upgrade">ツール交換機能</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="Wooden Sword (minecraft:wooden_sword)"><img class="mc-icon" src="../assets/icons/minecraft/wooden_sword.png" alt="" loading="lazy"><span class="slot-label">Wooden Sword</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="Wooden Pickaxe (minecraft:wooden_pickaxe)"><img class="mc-icon" src="../assets/icons/minecraft/wooden_pickaxe.png" alt="" loading="lazy"><span class="slot-label">Wooden Pickaxe</span></div><div class="slot" title="リュックの強化素材 (sophisticatedbackpacks:upgrade_base)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/upgrade_base.png" alt="" loading="lazy"><span class="slot-label">リュックの強化素材</span></div><div class="slot" title="Wooden Axe (minecraft:wooden_axe)"><img class="mc-icon" src="../assets/icons/minecraft/wooden_axe.png" alt="" loading="lazy"><span class="slot-label">Wooden Axe</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="木のシャベル (minecraft:wooden_shovel)"><img class="mc-icon" src="../assets/icons/minecraft/wooden_shovel.png" alt="" loading="lazy"><span class="slot-label">木のシャベル</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ツール交換機能 (sophisticatedbackpacks:tool_swapper_upgrade)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/tool_swapper_upgrade.png" alt="" loading="lazy"><span class="slot-label">ツール交換機能</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="鉱石かまど機能・改 sophisticatedbackpacks:auto_blasting_upgrade 作業台（定形） 鉄インゴット 鉄インゴット 鉄インゴット 鉄インゴット かまど機能・改 鉄インゴット smooth stone smooth stone smooth stone">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:auto_blasting_upgrade">鉱石かまど機能・改</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="かまど機能・改 (sophisticatedbackpacks:auto_smelting_upgrade)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/auto_smelting_upgrade.png" alt="" loading="lazy"><span class="slot-label">かまど機能・改</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="Smooth Stone (minecraft:smooth_stone)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone</span></div><div class="slot" title="Smooth Stone (minecraft:smooth_stone)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone</span></div><div class="slot" title="Smooth Stone (minecraft:smooth_stone)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="鉱石かまど機能・改 (sophisticatedbackpacks:auto_blasting_upgrade)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/auto_blasting_upgrade.png" alt="" loading="lazy"><span class="slot-label">鉱石かまど機能・改</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="スタック数減少/8 sophisticatedbackpacks:stack_downgrade_tier_1 作業台（定形） 棒 火打石 棒 棒 リュックの強化素材 棒 火打石 棒 火打石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:stack_downgrade_tier_1">スタック数減少/8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" title="火打石 (minecraft:flint)"><img class="mc-icon" src="../assets/icons/minecraft/flint.png" alt="" loading="lazy"><span class="slot-label">火打石</span></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" title="リュックの強化素材 (sophisticatedbackpacks:upgrade_base)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/upgrade_base.png" alt="" loading="lazy"><span class="slot-label">リュックの強化素材</span></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" title="火打石 (minecraft:flint)"><img class="mc-icon" src="../assets/icons/minecraft/flint.png" alt="" loading="lazy"><span class="slot-label">火打石</span></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" title="火打石 (minecraft:flint)"><img class="mc-icon" src="../assets/icons/minecraft/flint.png" alt="" loading="lazy"><span class="slot-label">火打石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="スタック数減少/8 (sophisticatedbackpacks:stack_downgrade_tier_1)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/stack_downgrade_tier_1.png" alt="" loading="lazy"><span class="slot-label">スタック数減少/8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="スタック数減少/16 sophisticatedbackpacks:stack_downgrade_tier_2 作業台（定形） 火打石 棒 火打石 棒 リュックの強化素材 棒 火打石 棒 火打石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:stack_downgrade_tier_2">スタック数減少/16</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="火打石 (minecraft:flint)"><img class="mc-icon" src="../assets/icons/minecraft/flint.png" alt="" loading="lazy"><span class="slot-label">火打石</span></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" title="火打石 (minecraft:flint)"><img class="mc-icon" src="../assets/icons/minecraft/flint.png" alt="" loading="lazy"><span class="slot-label">火打石</span></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" title="リュックの強化素材 (sophisticatedbackpacks:upgrade_base)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/upgrade_base.png" alt="" loading="lazy"><span class="slot-label">リュックの強化素材</span></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" title="火打石 (minecraft:flint)"><img class="mc-icon" src="../assets/icons/minecraft/flint.png" alt="" loading="lazy"><span class="slot-label">火打石</span></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" title="火打石 (minecraft:flint)"><img class="mc-icon" src="../assets/icons/minecraft/flint.png" alt="" loading="lazy"><span class="slot-label">火打石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="スタック数減少/16 (sophisticatedbackpacks:stack_downgrade_tier_2)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/stack_downgrade_tier_2.png" alt="" loading="lazy"><span class="slot-label">スタック数減少/16</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="スタック数減少/32 sophisticatedbackpacks:stack_downgrade_tier_3 作業台（定形） 棒 火打石 棒 火打石 リュックの強化素材 火打石 火打石 棒 火打石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:stack_downgrade_tier_3">スタック数減少/32</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" title="火打石 (minecraft:flint)"><img class="mc-icon" src="../assets/icons/minecraft/flint.png" alt="" loading="lazy"><span class="slot-label">火打石</span></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" title="火打石 (minecraft:flint)"><img class="mc-icon" src="../assets/icons/minecraft/flint.png" alt="" loading="lazy"><span class="slot-label">火打石</span></div><div class="slot" title="リュックの強化素材 (sophisticatedbackpacks:upgrade_base)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/upgrade_base.png" alt="" loading="lazy"><span class="slot-label">リュックの強化素材</span></div><div class="slot" title="火打石 (minecraft:flint)"><img class="mc-icon" src="../assets/icons/minecraft/flint.png" alt="" loading="lazy"><span class="slot-label">火打石</span></div><div class="slot" title="火打石 (minecraft:flint)"><img class="mc-icon" src="../assets/icons/minecraft/flint.png" alt="" loading="lazy"><span class="slot-label">火打石</span></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" title="火打石 (minecraft:flint)"><img class="mc-icon" src="../assets/icons/minecraft/flint.png" alt="" loading="lazy"><span class="slot-label">火打石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="スタック数減少/32 (sophisticatedbackpacks:stack_downgrade_tier_3)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/stack_downgrade_tier_3.png" alt="" loading="lazy"><span class="slot-label">スタック数減少/32</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="sawmill/sawmill upgrade sophisticatedbackpacks:sawmill/sawmill_upgrade 作業台（定形） sawmill 鉄インゴット リュックの強化素材 鉄インゴット レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:sawmill/sawmill_upgrade">Sawmill/Sawmill Upgrade</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="Sawmill (sawmill:sawmill)"><span class="slot-label">Sawmill</span></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="リュックの強化素材 (sophisticatedbackpacks:upgrade_base)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/upgrade_base.png" alt="" loading="lazy"><span class="slot-label">リュックの強化素材</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Sawmill/Sawmill Upgrade (sophisticatedbackpacks:sawmill/sawmill_upgrade)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/sawmill/sawmill_upgrade.png" alt="" loading="lazy"><span class="slot-label">Sawmill/Sawmill Upgrade</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="スタック数増加 オメガ sophisticatedbackpacks:stack_upgrade_omega_tier 作業台（定形） スタック数増加x16 スタック数増加x16 スタック数増加x16 スタック数増加x16 スタック数増加x16 スタック数増加x16 スタック数増加x16 スタック数増加x16 スタック数増加x16">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:stack_upgrade_omega_tier">スタック数増加 オメガ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="スタック数増加x16 (sophisticatedbackpacks:stack_upgrade_tier_4)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/stack_upgrade_tier_4.png" alt="" loading="lazy"><span class="slot-label">スタック数増加x16</span></div><div class="slot" title="スタック数増加x16 (sophisticatedbackpacks:stack_upgrade_tier_4)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/stack_upgrade_tier_4.png" alt="" loading="lazy"><span class="slot-label">スタック数増加x16</span></div><div class="slot" title="スタック数増加x16 (sophisticatedbackpacks:stack_upgrade_tier_4)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/stack_upgrade_tier_4.png" alt="" loading="lazy"><span class="slot-label">スタック数増加x16</span></div><div class="slot" title="スタック数増加x16 (sophisticatedbackpacks:stack_upgrade_tier_4)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/stack_upgrade_tier_4.png" alt="" loading="lazy"><span class="slot-label">スタック数増加x16</span></div><div class="slot" title="スタック数増加x16 (sophisticatedbackpacks:stack_upgrade_tier_4)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/stack_upgrade_tier_4.png" alt="" loading="lazy"><span class="slot-label">スタック数増加x16</span></div><div class="slot" title="スタック数増加x16 (sophisticatedbackpacks:stack_upgrade_tier_4)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/stack_upgrade_tier_4.png" alt="" loading="lazy"><span class="slot-label">スタック数増加x16</span></div><div class="slot" title="スタック数増加x16 (sophisticatedbackpacks:stack_upgrade_tier_4)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/stack_upgrade_tier_4.png" alt="" loading="lazy"><span class="slot-label">スタック数増加x16</span></div><div class="slot" title="スタック数増加x16 (sophisticatedbackpacks:stack_upgrade_tier_4)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/stack_upgrade_tier_4.png" alt="" loading="lazy"><span class="slot-label">スタック数増加x16</span></div><div class="slot" title="スタック数増加x16 (sophisticatedbackpacks:stack_upgrade_tier_4)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/stack_upgrade_tier_4.png" alt="" loading="lazy"><span class="slot-label">スタック数増加x16</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="スタック数増加 オメガ (sophisticatedbackpacks:stack_upgrade_omega_tier)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/stack_upgrade_omega_tier.png" alt="" loading="lazy"><span class="slot-label">スタック数増加 オメガ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="chipped/loom table upgrade sophisticatedbackpacks:chipped/loom_table_upgrade 作業台（定形） 織機テーブル 鉄インゴット リュックの強化素材 鉄インゴット レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:chipped/loom_table_upgrade">Chipped/Loom Table Upgrade</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="織機テーブル (chipped:loom_table)"><img class="mc-icon" src="../assets/icons/chipped/loom_table.png" alt="" loading="lazy"><span class="slot-label">織機テーブル</span></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="リュックの強化素材 (sophisticatedbackpacks:upgrade_base)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/upgrade_base.png" alt="" loading="lazy"><span class="slot-label">リュックの強化素材</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Chipped/Loom Table Upgrade (sophisticatedbackpacks:chipped/loom_table_upgrade)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/chipped/loom_table_upgrade.png" alt="" loading="lazy"><span class="slot-label">Chipped/Loom Table Upgrade</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="スタック数増加x1.5 sophisticatedbackpacks:stack_upgrade_starter_tier 作業台（定形） #storage blocks/copper #storage blocks/copper #storage blocks/copper #storage blocks/copper リュックの強化素材 #storage blocks/copper #storage blocks/copper #storage blocks/copper #storage blocks/copper">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:stack_upgrade_starter_tier">スタック数増加x1.5</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#storage blocks/copper (#c:storage_blocks/copper)"><span class="slot-label">#storage blocks/copper</span></div><div class="slot" title="#storage blocks/copper (#c:storage_blocks/copper)"><span class="slot-label">#storage blocks/copper</span></div><div class="slot" title="#storage blocks/copper (#c:storage_blocks/copper)"><span class="slot-label">#storage blocks/copper</span></div><div class="slot" title="#storage blocks/copper (#c:storage_blocks/copper)"><span class="slot-label">#storage blocks/copper</span></div><div class="slot" title="リュックの強化素材 (sophisticatedbackpacks:upgrade_base)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/upgrade_base.png" alt="" loading="lazy"><span class="slot-label">リュックの強化素材</span></div><div class="slot" title="#storage blocks/copper (#c:storage_blocks/copper)"><span class="slot-label">#storage blocks/copper</span></div><div class="slot" title="#storage blocks/copper (#c:storage_blocks/copper)"><span class="slot-label">#storage blocks/copper</span></div><div class="slot" title="#storage blocks/copper (#c:storage_blocks/copper)"><span class="slot-label">#storage blocks/copper</span></div><div class="slot" title="#storage blocks/copper (#c:storage_blocks/copper)"><span class="slot-label">#storage blocks/copper</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="スタック数増加x1.5 (sophisticatedbackpacks:stack_upgrade_starter_tier)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/stack_upgrade_starter_tier.png" alt="" loading="lazy"><span class="slot-label">スタック数増加x1.5</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="chipped/glassblower upgrade sophisticatedbackpacks:chipped/glassblower_upgrade 作業台（定形） ガラス職人 鉄インゴット リュックの強化素材 鉄インゴット レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:chipped/glassblower_upgrade">Chipped/Glassblower Upgrade</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="ガラス職人 (chipped:glassblower)"><img class="mc-icon" src="../assets/icons/chipped/glassblower.png" alt="" loading="lazy"><span class="slot-label">ガラス職人</span></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="リュックの強化素材 (sophisticatedbackpacks:upgrade_base)"><img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/upgrade_base.png" alt="" loading="lazy"><span class="slot-label">リュックの強化素材</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Chipped/Glassblower Upgrade (sophisticatedbackpacks:chipped/glassblower_upgrade)">
+            <img class="mc-icon" src="../assets/icons/sophisticatedbackpacks/chipped/glassblower_upgrade.png" alt="" loading="lazy"><span class="slot-label">Chipped/Glassblower Upgrade</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="smithing backpack upgrade" data-search="ネザライトのリュック sophisticatedbackpacks:netherite_backpack smithing backpack upgrade ダイヤモンドのリュック ネザライトインゴット netherite upgrade smithing template">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sophisticatedbackpacks:netherite_backpack">ネザライトのリュック</span>
+        <span class="badge">smithing backpack upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="sophisticatedbackpacks:diamond_backpack"><img class="mc-icon-sm" src="../assets/icons/sophisticatedbackpacks/diamond_backpack.png" alt="" loading="lazy"><span>ダイヤモンドのリュック</span></span><span class="item-pill" title="minecraft:netherite_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span>ネザライトインゴット</span></span><span class="item-pill" title="minecraft:netherite_upgrade_smithing_template"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_upgrade_smithing_template.png" alt="" loading="lazy"><span>Netherite Upgrade Smithing Template</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="sophisticatedbackpacks:netherite_backpack"><img class="mc-icon-sm" src="../assets/icons/sophisticatedbackpacks/netherite_backpack.png" alt="" loading="lazy"><span>ネザライトのリュック</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="akashictome.html">Akashic Tome</a><a class="chip" href="bankstorage.html">Bank Storage</a><a class="chip" href="craftingtweaks.html">Crafting Tweaks</a><a class="chip" href="craftingstation.html">CraftingStation</a><a class="chip" href="findme.html">FindMe</a><a class="chip" href="functionalstorage.html">Functional Storage</a><a class="chip" href="inventoryessentials.html">Inventory Essentials</a><a class="chip" href="inventoryprofilesnext.html">Inventory Profiles Next</a><a class="chip" href="morefunctionalstorage.html">More Functional Storage</a><a class="chip" href="moremousetweaks.html">MoreMouseTweaks</a><a class="chip" href="mousetweaks.html">Mouse Tweaks</a><a class="chip" href="sophisticatedstorage.html">Sophisticated Storage</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

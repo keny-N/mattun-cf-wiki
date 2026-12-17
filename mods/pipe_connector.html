@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pipe Connector | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 物流・パイプ・エネルギー転送 / <strong>Pipe Connector</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">物流・パイプ・エネルギー転送</span>
+      <h1>Pipe Connector</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">地面を掘らずにパイプを地中へ自動敷設・接続してくれる便利ツール</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>pipe_connector</code></div>
+        <div class="meta-item"><span>バージョン</span><code>0.5.28</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>1 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>なし（単独動作または標準APIのみ）</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>pipe_connector-neoforge-0.5.28.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 1 / 1 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 1 件のうち、代表的な 1 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">1</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (1)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="パイプコネクタ pipe_connector:pipe_connector 作業台（定形） 糸 鉄インゴット 糸 銅インゴット 糸">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pipe_connector:pipe_connector">パイプコネクタ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="糸 (minecraft:string)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" title="糸 (minecraft:string)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot empty"></div><div class="slot" title="銅インゴット (minecraft:copper_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="糸 (minecraft:string)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="パイプコネクタ (pipe_connector:pipe_connector)">
+            <img class="mc-icon" src="../assets/icons/pipe_connector/pipe_connector.png" alt="" loading="lazy"><span class="slot-label">パイプコネクタ</span>
+          </div>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="enderstorage.html">EnderStorage</a><a class="chip" href="entangled.html">Entangled</a><a class="chip" href="fluxnetworks.html">Flux Networks</a><a class="chip" href="ftbfiltersystem.html">FTB Filter System</a><a class="chip" href="laserio.html">LaserIO</a><a class="chip" href="logisticsnetworks.html">LogisticsNetworks</a><a class="chip" href="moderndynamics.html">Modern Dynamics</a><a class="chip" href="modernindustrialrouters.html">Modern Industrial Routers</a><a class="chip" href="modularrouters.html">Modular Routers</a><a class="chip" href="pipez.html">Pipez</a><a class="chip" href="sfm.html">Super Factory Manager (SFM)</a><a class="chip" href="tesseract.html">Tesseract</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>[Let&#x27;s Do] Vinery | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 料理・農業・釣り / <strong>[Let&#x27;s Do] Vinery</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">料理・農業・釣り</span>
+      <h1>[Let&#x27;s Do] Vinery</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">ブドウ栽培・圧搾・熟成樽で多彩な効果のワインを造れるワイナリーMOD</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>vinery</code></div>
+        <div class="meta-item"><span>バージョン</span><code>1.5.3</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>197 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>architectury, copperative, nethervinery</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>letsdo-vinery-neoforge-1.5.3.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 40 / 197 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 197 件のうち、代表的な 40 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">40</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (12)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (12)</button><button class="chip type-chip" data-type="wine fermentation">wine fermentation (11)</button><button class="chip type-chip" data-type="apple fermenting">apple fermenting (2)</button><button class="chip type-chip" data-type="apple mashing">apple mashing (2)</button><button class="chip type-chip" data-type="鍛冶台（強化）">鍛冶台（強化） (1)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="サクランボ vinery:cherry 作業台（定形） サクランボ入りの袋">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="vinery:cherry">サクランボ ×9</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="サクランボ入りの袋 (vinery:cherry_bag)"><img class="mc-icon" src="../assets/icons/vinery/cherry_bag.png" alt="" loading="lazy"><span class="slot-label">サクランボ入りの袋</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="サクランボ ×9 (vinery:cherry)">
+            <img class="mc-icon" src="../assets/icons/vinery/cherry.png" alt="" loading="lazy"><span class="slot-label">サクランボ ×9</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="飾り窓 vinery:window 作業台（定形） black stained glass pane yellow stained glass pane black stained glass pane red stained glass pane red stained glass pane red stained glass pane black stained glass pane yellow stained glass pane black stained glass pane">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="vinery:window">飾り窓 ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Black Stained Glass Pane (minecraft:black_stained_glass_pane)"><img class="mc-icon" src="../assets/icons/minecraft/black_stained_glass_pane.png" alt="" loading="lazy"><span class="slot-label">Black Stained Glass Pane</span></div><div class="slot" title="Yellow Stained Glass Pane (minecraft:yellow_stained_glass_pane)"><img class="mc-icon" src="../assets/icons/minecraft/yellow_stained_glass_pane.png" alt="" loading="lazy"><span class="slot-label">Yellow Stained Glass Pane</span></div><div class="slot" title="Black Stained Glass Pane (minecraft:black_stained_glass_pane)"><img class="mc-icon" src="../assets/icons/minecraft/black_stained_glass_pane.png" alt="" loading="lazy"><span class="slot-label">Black Stained Glass Pane</span></div><div class="slot" title="Red Stained Glass Pane (minecraft:red_stained_glass_pane)"><img class="mc-icon" src="../assets/icons/minecraft/red_stained_glass_pane.png" alt="" loading="lazy"><span class="slot-label">Red Stained Glass Pane</span></div><div class="slot" title="Red Stained Glass Pane (minecraft:red_stained_glass_pane)"><img class="mc-icon" src="../assets/icons/minecraft/red_stained_glass_pane.png" alt="" loading="lazy"><span class="slot-label">Red Stained Glass Pane</span></div><div class="slot" title="Red Stained Glass Pane (minecraft:red_stained_glass_pane)"><img class="mc-icon" src="../assets/icons/minecraft/red_stained_glass_pane.png" alt="" loading="lazy"><span class="slot-label">Red Stained Glass Pane</span></div><div class="slot" title="Black Stained Glass Pane (minecraft:black_stained_glass_pane)"><img class="mc-icon" src="../assets/icons/minecraft/black_stained_glass_pane.png" alt="" loading="lazy"><span class="slot-label">Black Stained Glass Pane</span></div><div class="slot" title="Yellow Stained Glass Pane (minecraft:yellow_stained_glass_pane)"><img class="mc-icon" src="../assets/icons/minecraft/yellow_stained_glass_pane.png" alt="" loading="lazy"><span class="slot-label">Yellow Stained Glass Pane</span></div><div class="slot" title="Black Stained Glass Pane (minecraft:black_stained_glass_pane)"><img class="mc-icon" src="../assets/icons/minecraft/black_stained_glass_pane.png" alt="" loading="lazy"><span class="slot-label">Black Stained Glass Pane</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="飾り窓 ×4 (vinery:window)">
+            <img class="mc-icon" src="../assets/icons/vinery/window.png" alt="" loading="lazy"><span class="slot-label">飾り窓 ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="飾り窓 vinery:window 作業台（定形） glass pane glass pane glass pane black dye yellow dye red dye glass pane glass pane glass pane">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="vinery:window">飾り窓 ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Glass Pane (minecraft:glass_pane)"><img class="mc-icon" src="../assets/icons/minecraft/glass_pane.png" alt="" loading="lazy"><span class="slot-label">Glass Pane</span></div><div class="slot" title="Glass Pane (minecraft:glass_pane)"><img class="mc-icon" src="../assets/icons/minecraft/glass_pane.png" alt="" loading="lazy"><span class="slot-label">Glass Pane</span></div><div class="slot" title="Glass Pane (minecraft:glass_pane)"><img class="mc-icon" src="../assets/icons/minecraft/glass_pane.png" alt="" loading="lazy"><span class="slot-label">Glass Pane</span></div><div class="slot" title="Black Dye (minecraft:black_dye)"><img class="mc-icon" src="../assets/icons/minecraft/black_dye.png" alt="" loading="lazy"><span class="slot-label">Black Dye</span></div><div class="slot" title="Yellow Dye (minecraft:yellow_dye)"><img class="mc-icon" src="../assets/icons/minecraft/yellow_dye.png" alt="" loading="lazy"><span class="slot-label">Yellow Dye</span></div><div class="slot" title="Red Dye (minecraft:red_dye)"><img class="mc-icon" src="../assets/icons/minecraft/red_dye.png" alt="" loading="lazy"><span class="slot-label">Red Dye</span></div><div class="slot" title="Glass Pane (minecraft:glass_pane)"><img class="mc-icon" src="../assets/icons/minecraft/glass_pane.png" alt="" loading="lazy"><span class="slot-label">Glass Pane</span></div><div class="slot" title="Glass Pane (minecraft:glass_pane)"><img class="mc-icon" src="../assets/icons/minecraft/glass_pane.png" alt="" loading="lazy"><span class="slot-label">Glass Pane</span></div><div class="slot" title="Glass Pane (minecraft:glass_pane)"><img class="mc-icon" src="../assets/icons/minecraft/glass_pane.png" alt="" loading="lazy"><span class="slot-label">Glass Pane</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="飾り窓 ×8 (vinery:window)">
+            <img class="mc-icon" src="../assets/icons/vinery/window.png" alt="" loading="lazy"><span class="slot-label">飾り窓 ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="リンゴ minecraft:apple 作業台（定形） リンゴ入りの袋">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:apple">リンゴ ×9</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="リンゴ入りの袋 (vinery:apple_bag)"><img class="mc-icon" src="../assets/icons/vinery/apple_bag.png" alt="" loading="lazy"><span class="slot-label">リンゴ入りの袋</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="リンゴ ×9 (minecraft:apple)">
+            <img class="mc-icon" src="../assets/icons/minecraft/apple.png" alt="" loading="lazy"><span class="slot-label">リンゴ ×9</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ワイン箱 vinery:wine_box 作業台（定形） 任意の木のハーフブロック glass pane 任意の木のハーフブロック 任意の木のハーフブロック 任意の木のハーフブロック 任意の木のハーフブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="vinery:wine_box">ワイン箱</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="任意の木のハーフブロック (#minecraft:wooden_slabs)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の木のハーフブロック</span></div><div class="slot" title="Glass Pane (minecraft:glass_pane)"><img class="mc-icon" src="../assets/icons/minecraft/glass_pane.png" alt="" loading="lazy"><span class="slot-label">Glass Pane</span></div><div class="slot" title="任意の木のハーフブロック (#minecraft:wooden_slabs)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の木のハーフブロック</span></div><div class="slot" title="任意の木のハーフブロック (#minecraft:wooden_slabs)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の木のハーフブロック</span></div><div class="slot" title="任意の木のハーフブロック (#minecraft:wooden_slabs)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の木のハーフブロック</span></div><div class="slot" title="任意の木のハーフブロック (#minecraft:wooden_slabs)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の木のハーフブロック</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ワイン箱 (vinery:wine_box)">
+            <img class="mc-icon" src="../assets/icons/vinery/wine_box.png" alt="" loading="lazy"><span class="slot-label">ワイン箱</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="リンゴ入りの袋 vinery:apple_bag 作業台（定形） リンゴ リンゴ リンゴ リンゴ リンゴ リンゴ リンゴ リンゴ リンゴ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="vinery:apple_bag">リンゴ入りの袋</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="リンゴ (minecraft:apple)"><img class="mc-icon" src="../assets/icons/minecraft/apple.png" alt="" loading="lazy"><span class="slot-label">リンゴ</span></div><div class="slot" title="リンゴ (minecraft:apple)"><img class="mc-icon" src="../assets/icons/minecraft/apple.png" alt="" loading="lazy"><span class="slot-label">リンゴ</span></div><div class="slot" title="リンゴ (minecraft:apple)"><img class="mc-icon" src="../assets/icons/minecraft/apple.png" alt="" loading="lazy"><span class="slot-label">リンゴ</span></div><div class="slot" title="リンゴ (minecraft:apple)"><img class="mc-icon" src="../assets/icons/minecraft/apple.png" alt="" loading="lazy"><span class="slot-label">リンゴ</span></div><div class="slot" title="リンゴ (minecraft:apple)"><img class="mc-icon" src="../assets/icons/minecraft/apple.png" alt="" loading="lazy"><span class="slot-label">リンゴ</span></div><div class="slot" title="リンゴ (minecraft:apple)"><img class="mc-icon" src="../assets/icons/minecraft/apple.png" alt="" loading="lazy"><span class="slot-label">リンゴ</span></div><div class="slot" title="リンゴ (minecraft:apple)"><img class="mc-icon" src="../assets/icons/minecraft/apple.png" alt="" loading="lazy"><span class="slot-label">リンゴ</span></div><div class="slot" title="リンゴ (minecraft:apple)"><img class="mc-icon" src="../assets/icons/minecraft/apple.png" alt="" loading="lazy"><span class="slot-label">リンゴ</span></div><div class="slot" title="リンゴ (minecraft:apple)"><img class="mc-icon" src="../assets/icons/minecraft/apple.png" alt="" loading="lazy"><span class="slot-label">リンゴ</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="リンゴ入りの袋 (vinery:apple_bag)">
+            <img class="mc-icon" src="../assets/icons/vinery/apple_bag.png" alt="" loading="lazy"><span class="slot-label">リンゴ入りの袋</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="赤ブドウ vinery:red_grape 作業台（定形） 赤ブドウ入りの袋">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="vinery:red_grape">赤ブドウ ×9</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="赤ブドウ入りの袋 (vinery:red_grape_bag)"><img class="mc-icon" src="../assets/icons/vinery/red_grape_bag.png" alt="" loading="lazy"><span class="slot-label">赤ブドウ入りの袋</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="赤ブドウ ×9 (vinery:red_grape)">
+            <img class="mc-icon" src="../assets/icons/vinery/red_grape.png" alt="" loading="lazy"><span class="slot-label">赤ブドウ ×9</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="麦わら帽子 vinery:straw_hat 作業台（定形） 小麦 red wool 小麦 小麦 小麦">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="vinery:straw_hat">麦わら帽子</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="小麦 (minecraft:wheat)"><img class="mc-icon" src="../assets/icons/minecraft/wheat.png" alt="" loading="lazy"><span class="slot-label">小麦</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="Red Wool (minecraft:red_wool)"><img class="mc-icon" src="../assets/icons/minecraft/red_wool.png" alt="" loading="lazy"><span class="slot-label">Red Wool</span></div><div class="slot empty"></div><div class="slot" title="小麦 (minecraft:wheat)"><img class="mc-icon" src="../assets/icons/minecraft/wheat.png" alt="" loading="lazy"><span class="slot-label">小麦</span></div><div class="slot" title="小麦 (minecraft:wheat)"><img class="mc-icon" src="../assets/icons/minecraft/wheat.png" alt="" loading="lazy"><span class="slot-label">小麦</span></div><div class="slot" title="小麦 (minecraft:wheat)"><img class="mc-icon" src="../assets/icons/minecraft/wheat.png" alt="" loading="lazy"><span class="slot-label">小麦</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="麦わら帽子 (vinery:straw_hat)">
+            <img class="mc-icon" src="../assets/icons/vinery/straw_hat.png" alt="" loading="lazy"><span class="slot-label">麦わら帽子</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="リンゴの木 vinery:apple_wood 作業台（定形） リンゴの原木 リンゴの原木 リンゴの原木 リンゴの原木">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="vinery:apple_wood">リンゴの木 ×3</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="リンゴの原木 (vinery:apple_log)"><img class="mc-icon" src="../assets/icons/vinery/apple_log.png" alt="" loading="lazy"><span class="slot-label">リンゴの原木</span></div><div class="slot" title="リンゴの原木 (vinery:apple_log)"><img class="mc-icon" src="../assets/icons/vinery/apple_log.png" alt="" loading="lazy"><span class="slot-label">リンゴの原木</span></div><div class="slot empty"></div><div class="slot" title="リンゴの原木 (vinery:apple_log)"><img class="mc-icon" src="../assets/icons/vinery/apple_log.png" alt="" loading="lazy"><span class="slot-label">リンゴの原木</span></div><div class="slot" title="リンゴの原木 (vinery:apple_log)"><img class="mc-icon" src="../assets/icons/vinery/apple_log.png" alt="" loading="lazy"><span class="slot-label">リンゴの原木</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="リンゴの木 ×3 (vinery:apple_wood)">
+            <img class="mc-icon" src="../assets/icons/vinery/apple_wood.png" alt="" loading="lazy"><span class="slot-label">リンゴの木 ×3</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="サクランボ入りの袋 vinery:cherry_bag 作業台（定形） サクランボ サクランボ サクランボ サクランボ サクランボ サクランボ サクランボ サクランボ サクランボ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="vinery:cherry_bag">サクランボ入りの袋</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="サクランボ (vinery:cherry)"><img class="mc-icon" src="../assets/icons/vinery/cherry.png" alt="" loading="lazy"><span class="slot-label">サクランボ</span></div><div class="slot" title="サクランボ (vinery:cherry)"><img class="mc-icon" src="../assets/icons/vinery/cherry.png" alt="" loading="lazy"><span class="slot-label">サクランボ</span></div><div class="slot" title="サクランボ (vinery:cherry)"><img class="mc-icon" src="../assets/icons/vinery/cherry.png" alt="" loading="lazy"><span class="slot-label">サクランボ</span></div><div class="slot" title="サクランボ (vinery:cherry)"><img class="mc-icon" src="../assets/icons/vinery/cherry.png" alt="" loading="lazy"><span class="slot-label">サクランボ</span></div><div class="slot" title="サクランボ (vinery:cherry)"><img class="mc-icon" src="../assets/icons/vinery/cherry.png" alt="" loading="lazy"><span class="slot-label">サクランボ</span></div><div class="slot" title="サクランボ (vinery:cherry)"><img class="mc-icon" src="../assets/icons/vinery/cherry.png" alt="" loading="lazy"><span class="slot-label">サクランボ</span></div><div class="slot" title="サクランボ (vinery:cherry)"><img class="mc-icon" src="../assets/icons/vinery/cherry.png" alt="" loading="lazy"><span class="slot-label">サクランボ</span></div><div class="slot" title="サクランボ (vinery:cherry)"><img class="mc-icon" src="../assets/icons/vinery/cherry.png" alt="" loading="lazy"><span class="slot-label">サクランボ</span></div><div class="slot" title="サクランボ (vinery:cherry)"><img class="mc-icon" src="../assets/icons/vinery/cherry.png" alt="" loading="lazy"><span class="slot-label">サクランボ</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="サクランボ入りの袋 (vinery:cherry_bag)">
+            <img class="mc-icon" src="../assets/icons/vinery/cherry_bag.png" alt="" loading="lazy"><span class="slot-label">サクランボ入りの袋</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="リンゴ圧搾機 vinery:apple_press 作業台（定形） iron trapdoor 棒 barrel 棒 棒 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="vinery:apple_press">リンゴ圧搾機</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="Iron Trapdoor (minecraft:iron_trapdoor)"><img class="mc-icon" src="../assets/icons/minecraft/iron_trapdoor.png" alt="" loading="lazy"><span class="slot-label">Iron Trapdoor</span></div><div class="slot empty"></div><div class="slot" title="棒 (minecraft:stick)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" title="Barrel (minecraft:barrel)"><img class="mc-icon" src="../assets/icons/minecraft/barrel.png" alt="" loading="lazy"><span class="slot-label">Barrel</span></div><div class="slot" title="棒 (minecraft:stick)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" title="棒 (minecraft:stick)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot" title="棒 (minecraft:stick)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="リンゴ圧搾機 (vinery:apple_press)">
+            <img class="mc-icon" src="../assets/icons/vinery/apple_press.png" alt="" loading="lazy"><span class="slot-label">リンゴ圧搾機</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="オークのラティス vinery:oak_lattice 作業台（定形） 棒 棒 棒 オークの板材 棒 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="vinery:oak_lattice">オークのラティス ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="棒 (minecraft:stick)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" title="棒 (minecraft:stick)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" title="棒 (minecraft:stick)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot" title="オークの板材 (minecraft:oak_planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">オークの板材</span></div><div class="slot empty"></div><div class="slot" title="棒 (minecraft:stick)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot" title="棒 (minecraft:stick)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="オークのラティス ×4 (vinery:oak_lattice)">
+            <img class="mc-icon" src="../assets/icons/vinery/oak_lattice.png" alt="" loading="lazy"><span class="slot-label">オークのラティス ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="オークの板材 minecraft:oak_planks 作業台（不定形） リンゴの原木">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:oak_planks">オークの板材 ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="vinery:apple_log"><img class="mc-icon-sm" src="../assets/icons/vinery/apple_log.png" alt="" loading="lazy"><span>リンゴの原木</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:oak_planks"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span>オークの板材 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="オークの板材 minecraft:oak_planks 作業台（不定形） リンゴの木">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:oak_planks">オークの板材 ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="vinery:apple_wood"><img class="mc-icon-sm" src="../assets/icons/vinery/apple_wood.png" alt="" loading="lazy"><span>リンゴの木</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:oak_planks"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span>オークの板材 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="赤ブドウの種 vinery:red_grape_seeds 作業台（不定形） 赤ブドウ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="vinery:red_grape_seeds">赤ブドウの種</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="vinery:red_grape"><img class="mc-icon-sm" src="../assets/icons/vinery/red_grape.png" alt="" loading="lazy"><span>赤ブドウ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="vinery:red_grape_seeds"><img class="mc-icon-sm" src="../assets/icons/vinery/red_grape_seeds.png" alt="" loading="lazy"><span>赤ブドウの種</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="白ブドウの種 vinery:white_grape_seeds 作業台（不定形） 白ブドウ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="vinery:white_grape_seeds">白ブドウの種</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="vinery:white_grape"><img class="mc-icon-sm" src="../assets/icons/vinery/white_grape.png" alt="" loading="lazy"><span>白ブドウ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="vinery:white_grape_seeds"><img class="mc-icon-sm" src="../assets/icons/vinery/white_grape_seeds.png" alt="" loading="lazy"><span>白ブドウの種</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ダークチェリーのボタン vinery:dark_cherry_button 作業台（不定形） ダークチェリーの板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="vinery:dark_cherry_button">ダークチェリーのボタン ×2</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="vinery:dark_cherry_planks"><img class="mc-icon-sm" src="../assets/icons/vinery/dark_cherry_planks.png" alt="" loading="lazy"><span>ダークチェリーの板材</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="vinery:dark_cherry_button"><img class="mc-icon-sm" src="../assets/icons/vinery/dark_cherry_button.png" alt="" loading="lazy"><span>ダークチェリーのボタン ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ダークチェリーの板材 vinery:dark_cherry_planks 作業台（不定形） ダークチェリーの原木">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="vinery:dark_cherry_planks">ダークチェリーの板材 ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="vinery:dark_cherry_log"><img class="mc-icon-sm" src="../assets/icons/vinery/dark_cherry_log.png" alt="" loading="lazy"><span>ダークチェリーの原木</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="vinery:dark_cherry_planks"><img class="mc-icon-sm" src="../assets/icons/vinery/dark_cherry_planks.png" alt="" loading="lazy"><span>ダークチェリーの板材 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ダークチェリーの板材 vinery:dark_cherry_planks 作業台（不定形） 樹皮を剥いだダークチェリーの原木">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="vinery:dark_cherry_planks">ダークチェリーの板材 ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="vinery:stripped_dark_cherry_log"><img class="mc-icon-sm" src="../assets/icons/vinery/stripped_dark_cherry_log.png" alt="" loading="lazy"><span>樹皮を剥いだダークチェリーの原木</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="vinery:dark_cherry_planks"><img class="mc-icon-sm" src="../assets/icons/vinery/dark_cherry_planks.png" alt="" loading="lazy"><span>ダークチェリーの板材 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ダークチェリーの板材 vinery:dark_cherry_planks 作業台（不定形） 樹皮を剥いだダークチェリーの木">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="vinery:dark_cherry_planks">ダークチェリーの板材 ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="vinery:stripped_dark_cherry_wood"><img class="mc-icon-sm" src="../assets/icons/vinery/stripped_dark_cherry_wood.png" alt="" loading="lazy"><span>樹皮を剥いだダークチェリーの木</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="vinery:dark_cherry_planks"><img class="mc-icon-sm" src="../assets/icons/vinery/dark_cherry_planks.png" alt="" loading="lazy"><span>ダークチェリーの板材 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ダークチェリーの板材 vinery:dark_cherry_planks 作業台（不定形） ダークチェリーの木">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="vinery:dark_cherry_planks">ダークチェリーの板材 ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="vinery:dark_cherry_wood"><img class="mc-icon-sm" src="../assets/icons/vinery/dark_cherry_wood.png" alt="" loading="lazy"><span>ダークチェリーの木</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="vinery:dark_cherry_planks"><img class="mc-icon-sm" src="../assets/icons/vinery/dark_cherry_planks.png" alt="" loading="lazy"><span>ダークチェリーの板材 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="タイガ赤ブドウの種 vinery:taiga_grape_seeds_red 作業台（不定形） タイガ赤ブドウ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="vinery:taiga_grape_seeds_red">タイガ赤ブドウの種</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="vinery:taiga_grapes_red"><img class="mc-icon-sm" src="../assets/icons/vinery/taiga_grapes_red.png" alt="" loading="lazy"><span>タイガ赤ブドウ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="vinery:taiga_grape_seeds_red"><img class="mc-icon-sm" src="../assets/icons/vinery/taiga_grape_seeds_red.png" alt="" loading="lazy"><span>タイガ赤ブドウの種</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ダークチェリーのチェスト付きボート vinery:dark_cherry_chest_boat 作業台（不定形） チェスト ダークチェリーのボート">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="vinery:dark_cherry_chest_boat">ダークチェリーのチェスト付きボート</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:chest"><img class="mc-icon-sm" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span>チェスト</span></span><span class="item-pill" title="vinery:dark_cherry_boat"><img class="mc-icon-sm" src="../assets/icons/vinery/dark_cherry_boat.png" alt="" loading="lazy"><span>ダークチェリーのボート</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="vinery:dark_cherry_chest_boat"><img class="mc-icon-sm" src="../assets/icons/vinery/dark_cherry_chest_boat.png" alt="" loading="lazy"><span>ダークチェリーのチェスト付きボート</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ジャングル赤ブドウの種 vinery:jungle_grape_seeds_red 作業台（不定形） ジャングル赤ブドウ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="vinery:jungle_grape_seeds_red">ジャングル赤ブドウの種</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="vinery:jungle_grapes_red"><img class="mc-icon-sm" src="../assets/icons/vinery/jungle_grapes_red.png" alt="" loading="lazy"><span>ジャングル赤ブドウ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="vinery:jungle_grape_seeds_red"><img class="mc-icon-sm" src="../assets/icons/vinery/jungle_grape_seeds_red.png" alt="" loading="lazy"><span>ジャングル赤ブドウの種</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="完璧主義者の旗：vinery vinery:vinery_standard 鍛冶台（強化） 完璧主義者の旗：vinery ネザライトインゴット netherite upgrade smithing template">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="vinery:vinery_standard">完璧主義者の旗：Vinery ×2</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="vinery:vinery_standard"><img class="mc-icon-sm" src="../assets/icons/vinery/vinery_standard.png" alt="" loading="lazy"><span>完璧主義者の旗：Vinery</span></span><span class="item-pill" title="minecraft:netherite_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span>ネザライトインゴット</span></span><span class="item-pill" title="minecraft:netherite_upgrade_smithing_template"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_upgrade_smithing_template.png" alt="" loading="lazy"><span>Netherite Upgrade Smithing Template</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="vinery:vinery_standard"><img class="mc-icon-sm" src="../assets/icons/vinery/vinery_standard.png" alt="" loading="lazy"><span>完璧主義者の旗：Vinery ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="apple fermenting" data-search="リンゴ果汁 vinery:apple_juice apple fermenting すり潰したリンゴ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="vinery:apple_juice">リンゴ果汁</span>
+        <span class="badge">apple fermenting</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="vinery:apple_mash"><img class="mc-icon-sm" src="../assets/icons/vinery/apple_mash.png" alt="" loading="lazy"><span>すり潰したリンゴ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="vinery:apple_juice"><img class="mc-icon-sm" src="../assets/icons/vinery/apple_juice.png" alt="" loading="lazy"><span>リンゴ果汁</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="apple fermenting" data-search="honey bottle minecraft:honey_bottle apple fermenting ハニカム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:honey_bottle">Honey Bottle</span>
+        <span class="badge">apple fermenting</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:honey_bottle"><img class="mc-icon-sm" src="../assets/icons/minecraft/honey_bottle.png" alt="" loading="lazy"><span>Honey Bottle</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="apple mashing" data-search="すり潰したリンゴ vinery:apple_mash apple mashing リンゴ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="vinery:apple_mash">すり潰したリンゴ</span>
+        <span class="badge">apple mashing</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:apple"><img class="mc-icon-sm" src="../assets/icons/minecraft/apple.png" alt="" loading="lazy"><span>リンゴ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="vinery:apple_mash"><img class="mc-icon-sm" src="../assets/icons/vinery/apple_mash.png" alt="" loading="lazy"><span>すり潰したリンゴ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="apple mashing" data-search="ハニカム minecraft:honeycomb apple mashing honeycomb block">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:honeycomb">ハニカム ×4</span>
+        <span class="badge">apple mashing</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:honeycomb_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb_block.png" alt="" loading="lazy"><span>Honeycomb Block</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="wine fermentation" data-search="ミード vinery:mead wine fermentation honey bottle 砂糖">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="vinery:mead">ミード</span>
+        <span class="badge">wine fermentation</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:honey_bottle"><img class="mc-icon-sm" src="../assets/icons/minecraft/honey_bottle.png" alt="" loading="lazy"><span>Honey Bottle</span></span><span class="item-pill" title="minecraft:sugar"><img class="mc-icon-sm" src="../assets/icons/minecraft/sugar.png" alt="" loading="lazy"><span>砂糖</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="vinery:mead"><img class="mc-icon-sm" src="../assets/icons/vinery/mead.png" alt="" loading="lazy"><span>ミード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="wine fermentation" data-search="アイスワイン vinery:eiswein wine fermentation snowball">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="vinery:eiswein">アイスワイン</span>
+        <span class="badge">wine fermentation</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:snowball"><img class="mc-icon-sm" src="../assets/icons/minecraft/snowball.png" alt="" loading="lazy"><span>Snowball</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="vinery:eiswein"><img class="mc-icon-sm" src="../assets/icons/vinery/eiswein.png" alt="" loading="lazy"><span>アイスワイン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="wine fermentation" data-search="赤ワイン vinery:red_wine wine fermentation 砂糖">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="vinery:red_wine">赤ワイン</span>
+        <span class="badge">wine fermentation</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:sugar"><img class="mc-icon-sm" src="../assets/icons/minecraft/sugar.png" alt="" loading="lazy"><span>砂糖</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="vinery:red_wine"><img class="mc-icon-sm" src="../assets/icons/vinery/red_wine.png" alt="" loading="lazy"><span>赤ワイン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="wine fermentation" data-search="ノワールワイン vinery:noir_wine wine fermentation sweet berries">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="vinery:noir_wine">ノワールワイン</span>
+        <span class="badge">wine fermentation</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:sweet_berries"><img class="mc-icon-sm" src="../assets/icons/minecraft/sweet_berries.png" alt="" loading="lazy"><span>Sweet Berries</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="vinery:noir_wine"><img class="mc-icon-sm" src="../assets/icons/vinery/noir_wine.png" alt="" loading="lazy"><span>ノワールワイン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="wine fermentation" data-search="スタルワイン vinery:stal_wine wine fermentation cocoa beans 砂糖">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="vinery:stal_wine">スタルワイン</span>
+        <span class="badge">wine fermentation</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:cocoa_beans"><img class="mc-icon-sm" src="../assets/icons/minecraft/cocoa_beans.png" alt="" loading="lazy"><span>Cocoa Beans</span></span><span class="item-pill" title="minecraft:sugar"><img class="mc-icon-sm" src="../assets/icons/minecraft/sugar.png" alt="" loading="lazy"><span>砂糖</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="vinery:stal_wine"><img class="mc-icon-sm" src="../assets/icons/vinery/stal_wine.png" alt="" loading="lazy"><span>スタルワイン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="wine fermentation" data-search="イージスワイン vinery:aegis_wine wine fermentation 砂糖 コンブ 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="vinery:aegis_wine">イージスワイン</span>
+        <span class="badge">wine fermentation</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:sugar"><img class="mc-icon-sm" src="../assets/icons/minecraft/sugar.png" alt="" loading="lazy"><span>砂糖</span></span><span class="item-pill" title="minecraft:kelp"><img class="mc-icon-sm" src="../assets/icons/minecraft/kelp.png" alt="" loading="lazy"><span>コンブ</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="vinery:aegis_wine"><img class="mc-icon-sm" src="../assets/icons/vinery/aegis_wine.png" alt="" loading="lazy"><span>イージスワイン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="wine fermentation" data-search="アップルワイン vinery:apple_wine wine fermentation リンゴ果汁">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="vinery:apple_wine">アップルワイン</span>
+        <span class="badge">wine fermentation</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="vinery:apple_juice"><img class="mc-icon-sm" src="../assets/icons/vinery/apple_juice.png" alt="" loading="lazy"><span>リンゴ果汁</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="vinery:apple_wine"><img class="mc-icon-sm" src="../assets/icons/vinery/apple_wine.png" alt="" loading="lazy"><span>アップルワイン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="wine fermentation" data-search="クラークワイン vinery:clark_wine wine fermentation 砂糖">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="vinery:clark_wine">クラークワイン</span>
+        <span class="badge">wine fermentation</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:sugar"><img class="mc-icon-sm" src="../assets/icons/minecraft/sugar.png" alt="" loading="lazy"><span>砂糖</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="vinery:clark_wine"><img class="mc-icon-sm" src="../assets/icons/vinery/clark_wine.png" alt="" loading="lazy"><span>クラークワイン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="wine fermentation" data-search="コンブ酒 vinery:kelp_cider wine fermentation コンブ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="vinery:kelp_cider">コンブ酒</span>
+        <span class="badge">wine fermentation</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:kelp"><img class="mc-icon-sm" src="../assets/icons/minecraft/kelp.png" alt="" loading="lazy"><span>コンブ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="vinery:kelp_cider"><img class="mc-icon-sm" src="../assets/icons/vinery/kelp_cider.png" alt="" loading="lazy"><span>コンブ酒</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="wine fermentation" data-search="ストラドワイン vinery:strad_wine wine fermentation cocoa beans 砂糖">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="vinery:strad_wine">ストラドワイン</span>
+        <span class="badge">wine fermentation</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:cocoa_beans"><img class="mc-icon-sm" src="../assets/icons/minecraft/cocoa_beans.png" alt="" loading="lazy"><span>Cocoa Beans</span></span><span class="item-pill" title="minecraft:sugar"><img class="mc-icon-sm" src="../assets/icons/minecraft/sugar.png" alt="" loading="lazy"><span>砂糖</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="vinery:strad_wine"><img class="mc-icon-sm" src="../assets/icons/vinery/strad_wine.png" alt="" loading="lazy"><span>ストラドワイン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="wine fermentation" data-search="林檎酒 vinery:apple_cider wine fermentation 砂糖">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="vinery:apple_cider">林檎酒</span>
+        <span class="badge">wine fermentation</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:sugar"><img class="mc-icon-sm" src="../assets/icons/minecraft/sugar.png" alt="" loading="lazy"><span>砂糖</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="vinery:apple_cider"><img class="mc-icon-sm" src="../assets/icons/vinery/apple_cider.png" alt="" loading="lazy"><span>林檎酒</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="farmer_s_cutting_oh_the_biomes_we_ve_gone.html">Farmer&#x27;s Cutting: Oh The Biomes We&#x27;ve Gone</a><a class="chip" href="letsdocompat.html">[Let&#x27;s Do Addon] Compat</a><a class="chip" href="beachparty.html">[Let&#x27;s Do] Beachparty</a><a class="chip" href="brewery.html">[Let&#x27;s Do] Brewery</a><a class="chip" href="farm_and_charm.html">[Let&#x27;s Do] Farm &amp; Charm</a><a class="chip" href="herbalbrews.html">[Let&#x27;s Do] HerbalBrews</a><a class="chip" href="animal_feeding_trough.html">Animal Feeding Trough</a><a class="chip" href="appleskin.html">AppleSkin</a><a class="chip" href="aquaculture.html">Aquaculture 2</a><a class="chip" href="arsdelight.html">Ars Nouveau&#x27;s Flavors &amp; Delight</a><a class="chip" href="autochefsdelight.html">Autochef&#x27;s Delight</a><a class="chip" href="barbequesdelight.html">Barbeque&#x27;s Delight</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

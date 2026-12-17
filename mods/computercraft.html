@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CC: Tweaked | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 技術・工業（機械・電力） / <strong>CC: Tweaked</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">技術・工業（機械・電力）</span>
+      <h1>CC: Tweaked</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">Lua言語でプログラミング可能なコンピュータや自動作業タートルを追加</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>computercraft</code></div>
+        <div class="meta-item"><span>バージョン</span><code>1.120.2</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>145 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>なし（単独動作または標準APIのみ）</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>cc-tweaked-1.21.1-forge-1.120.2.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 34 / 145 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 145 件のうち、代表的な 34 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">34</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (12)</button><button class="chip type-chip" data-type="impostor shapeless">impostor shapeless (12)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (4)</button><button class="chip type-chip" data-type="transform shapeless">transform shapeless (4)</button><button class="chip type-chip" data-type="printout">printout (2)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ネットワークケーブル computercraft:cable 作業台（定形） 石 石 レッドストーン 石 石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="computercraft:cable">ネットワークケーブル ×6</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot empty"></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot empty"></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ネットワークケーブル ×6 (computercraft:cable)">
+            <img class="mc-icon" src="../assets/icons/computercraft/cable.png" alt="" loading="lazy"><span class="slot-label">ネットワークケーブル ×6</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="プリンター computercraft:printer 作業台（定形） 石 石 石 石 レッドストーン 石 石 任意の染料 石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="computercraft:printer">プリンター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="任意の染料 (#c:dyes)"><img class="mc-icon" src="../assets/icons/minecraft/red_dye.png" alt="" loading="lazy"><span class="slot-label">任意の染料</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="プリンター (computercraft:printer)">
+            <img class="mc-icon" src="../assets/icons/computercraft/printer.png" alt="" loading="lazy"><span class="slot-label">プリンター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="スピーカー computercraft:speaker 作業台（定形） 石 石 石 石 note block 石 石 レッドストーン 石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="computercraft:speaker">スピーカー</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="Note Block (minecraft:note_block)"><img class="mc-icon" src="../assets/icons/minecraft/note_block.png" alt="" loading="lazy"><span class="slot-label">Note Block</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="スピーカー (computercraft:speaker)">
+            <img class="mc-icon" src="../assets/icons/computercraft/speaker.png" alt="" loading="lazy"><span class="slot-label">スピーカー</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ディスクドライブ computercraft:disk_drive 作業台（定形） 石 石 石 石 レッドストーン 石 石 レッドストーン 石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="computercraft:disk_drive">ディスクドライブ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ディスクドライブ (computercraft:disk_drive)">
+            <img class="mc-icon" src="../assets/icons/computercraft/disk_drive.png" alt="" loading="lazy"><span class="slot-label">ディスクドライブ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="有線モデム computercraft:wired_modem 作業台（定形） 石 石 石 石 レッドストーン 石 石 石 石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="computercraft:wired_modem">有線モデム</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="有線モデム (computercraft:wired_modem)">
+            <img class="mc-icon" src="../assets/icons/computercraft/wired_modem.png" alt="" loading="lazy"><span class="slot-label">有線モデム</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="モニター computercraft:monitor_normal 作業台（定形） 石 石 石 石 #glass panes 石 石 石 石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="computercraft:monitor_normal">モニター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="モニター (computercraft:monitor_normal)">
+            <img class="mc-icon" src="../assets/icons/computercraft/monitor_normal.png" alt="" loading="lazy"><span class="slot-label">モニター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="レッドストーンリレー computercraft:redstone_relay 作業台（定形） 石 レッドストーン 石 レッドストーン 有線モデム レッドストーン 石 レッドストーン 石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="computercraft:redstone_relay">レッドストーンリレー</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="有線モデム (computercraft:wired_modem)"><img class="mc-icon" src="../assets/icons/computercraft/wired_modem.png" alt="" loading="lazy"><span class="slot-label">有線モデム</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="レッドストーンリレー (computercraft:redstone_relay)">
+            <img class="mc-icon" src="../assets/icons/computercraft/redstone_relay.png" alt="" loading="lazy"><span class="slot-label">レッドストーンリレー</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="コンピューター computercraft:computer_normal 作業台（定形） 石 石 石 石 レッドストーン 石 石 #glass panes 石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="computercraft:computer_normal">コンピューター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="コンピューター (computercraft:computer_normal)">
+            <img class="mc-icon" src="../assets/icons/computercraft/computer_normal.png" alt="" loading="lazy"><span class="slot-label">コンピューター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="コマンドコンピューター computercraft:computer_command 作業台（定形） 金インゴット 金インゴット 金インゴット 金インゴット command block 金インゴット 金インゴット #glass panes 金インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="computercraft:computer_command">コマンドコンピューター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="Command Block (minecraft:command_block)"><img class="mc-icon" src="../assets/icons/minecraft/command_block.png" alt="" loading="lazy"><span class="slot-label">Command Block</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="コマンドコンピューター (computercraft:computer_command)">
+            <img class="mc-icon" src="../assets/icons/computercraft/computer_command.png" alt="" loading="lazy"><span class="slot-label">コマンドコンピューター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="高度なモニター computercraft:monitor_advanced 作業台（定形） 金インゴット 金インゴット 金インゴット 金インゴット #glass panes 金インゴット 金インゴット 金インゴット 金インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="computercraft:monitor_advanced">高度なモニター ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="高度なモニター ×4 (computercraft:monitor_advanced)">
+            <img class="mc-icon" src="../assets/icons/computercraft/monitor_advanced.png" alt="" loading="lazy"><span class="slot-label">高度なモニター ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="高度なコンピューター computercraft:computer_advanced 作業台（定形） 金インゴット 金インゴット 金インゴット 金インゴット レッドストーン 金インゴット 金インゴット #glass panes 金インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="computercraft:computer_advanced">高度なコンピューター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="高度なコンピューター (computercraft:computer_advanced)">
+            <img class="mc-icon" src="../assets/icons/computercraft/computer_advanced.png" alt="" loading="lazy"><span class="slot-label">高度なコンピューター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="無線モデム computercraft:wireless_modem_normal 作業台（定形） 石 石 石 石 エンダーパール 石 石 石 石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="computercraft:wireless_modem_normal">無線モデム</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="エンダーパール (#c:ender_pearls)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="無線モデム (computercraft:wireless_modem_normal)">
+            <img class="mc-icon" src="../assets/icons/computercraft/wireless_modem_normal.png" alt="" loading="lazy"><span class="slot-label">無線モデム</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="player head minecraft:player_head 作業台（不定形） #skulls モニター">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:player_head">Player Head</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#minecraft:skulls"><span>#skulls</span></span><span class="item-pill" title="computercraft:monitor_normal"><img class="mc-icon-sm" src="../assets/icons/computercraft/monitor_normal.png" alt="" loading="lazy"><span>モニター</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:player_head"><img class="mc-icon-sm" src="../assets/icons/minecraft/player_head.png" alt="" loading="lazy"><span>Player Head</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="player head minecraft:player_head 作業台（不定形） #skulls 高度なコンピューター">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:player_head">Player Head</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#minecraft:skulls"><span>#skulls</span></span><span class="item-pill" title="computercraft:computer_advanced"><img class="mc-icon-sm" src="../assets/icons/computercraft/computer_advanced.png" alt="" loading="lazy"><span>高度なコンピューター</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:player_head"><img class="mc-icon-sm" src="../assets/icons/minecraft/player_head.png" alt="" loading="lazy"><span>Player Head</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="有線モデム computercraft:wired_modem 作業台（不定形） 有線モデム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="computercraft:wired_modem">有線モデム</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="computercraft:wired_modem_full"><img class="mc-icon-sm" src="../assets/icons/computercraft/wired_modem_full.png" alt="" loading="lazy"><span>有線モデム</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="computercraft:wired_modem"><img class="mc-icon-sm" src="../assets/icons/computercraft/wired_modem.png" alt="" loading="lazy"><span>有線モデム</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="有線モデム computercraft:wired_modem_full 作業台（不定形） 有線モデム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="computercraft:wired_modem_full">有線モデム</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="computercraft:wired_modem"><img class="mc-icon-sm" src="../assets/icons/computercraft/wired_modem.png" alt="" loading="lazy"><span>有線モデム</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="computercraft:wired_modem_full"><img class="mc-icon-sm" src="../assets/icons/computercraft/wired_modem_full.png" alt="" loading="lazy"><span>有線モデム</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="impostor shapeless" data-search="フロッピーディスク computercraft:disk impostor shapeless レッドストーン 紙 black dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="computercraft:disk">フロッピーディスク</span>
+        <span class="badge">impostor shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン</span></span><span class="item-pill" title="minecraft:paper"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙</span></span><span class="item-pill" title="minecraft:black_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/black_dye.png" alt="" loading="lazy"><span>Black Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="computercraft:disk"><img class="mc-icon-sm" src="../assets/icons/computercraft/disk.png" alt="" loading="lazy"><span>フロッピーディスク</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="impostor shapeless" data-search="フロッピーディスク computercraft:disk impostor shapeless レッドストーン 紙 pink dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="computercraft:disk">フロッピーディスク</span>
+        <span class="badge">impostor shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン</span></span><span class="item-pill" title="minecraft:paper"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙</span></span><span class="item-pill" title="minecraft:pink_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/pink_dye.png" alt="" loading="lazy"><span>Pink Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="computercraft:disk"><img class="mc-icon-sm" src="../assets/icons/computercraft/disk.png" alt="" loading="lazy"><span>フロッピーディスク</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="impostor shapeless" data-search="フロッピーディスク computercraft:disk impostor shapeless レッドストーン 紙 lime dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="computercraft:disk">フロッピーディスク</span>
+        <span class="badge">impostor shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン</span></span><span class="item-pill" title="minecraft:paper"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙</span></span><span class="item-pill" title="minecraft:lime_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/lime_dye.png" alt="" loading="lazy"><span>Lime Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="computercraft:disk"><img class="mc-icon-sm" src="../assets/icons/computercraft/disk.png" alt="" loading="lazy"><span>フロッピーディスク</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="impostor shapeless" data-search="フロッピーディスク computercraft:disk impostor shapeless レッドストーン 紙 yellow dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="computercraft:disk">フロッピーディスク</span>
+        <span class="badge">impostor shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン</span></span><span class="item-pill" title="minecraft:paper"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙</span></span><span class="item-pill" title="minecraft:yellow_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/yellow_dye.png" alt="" loading="lazy"><span>Yellow Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="computercraft:disk"><img class="mc-icon-sm" src="../assets/icons/computercraft/disk.png" alt="" loading="lazy"><span>フロッピーディスク</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="impostor shapeless" data-search="フロッピーディスク computercraft:disk impostor shapeless レッドストーン 紙 light blue dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="computercraft:disk">フロッピーディスク</span>
+        <span class="badge">impostor shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン</span></span><span class="item-pill" title="minecraft:paper"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙</span></span><span class="item-pill" title="minecraft:light_blue_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/light_blue_dye.png" alt="" loading="lazy"><span>Light Blue Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="computercraft:disk"><img class="mc-icon-sm" src="../assets/icons/computercraft/disk.png" alt="" loading="lazy"><span>フロッピーディスク</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="impostor shapeless" data-search="フロッピーディスク computercraft:disk impostor shapeless レッドストーン 紙 magenta dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="computercraft:disk">フロッピーディスク</span>
+        <span class="badge">impostor shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン</span></span><span class="item-pill" title="minecraft:paper"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙</span></span><span class="item-pill" title="minecraft:magenta_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/magenta_dye.png" alt="" loading="lazy"><span>Magenta Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="computercraft:disk"><img class="mc-icon-sm" src="../assets/icons/computercraft/disk.png" alt="" loading="lazy"><span>フロッピーディスク</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="impostor shapeless" data-search="フロッピーディスク computercraft:disk impostor shapeless レッドストーン 紙 orange dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="computercraft:disk">フロッピーディスク</span>
+        <span class="badge">impostor shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン</span></span><span class="item-pill" title="minecraft:paper"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙</span></span><span class="item-pill" title="minecraft:orange_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/orange_dye.png" alt="" loading="lazy"><span>Orange Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="computercraft:disk"><img class="mc-icon-sm" src="../assets/icons/computercraft/disk.png" alt="" loading="lazy"><span>フロッピーディスク</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="impostor shapeless" data-search="フロッピーディスク computercraft:disk impostor shapeless レッドストーン 紙 white dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="computercraft:disk">フロッピーディスク</span>
+        <span class="badge">impostor shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン</span></span><span class="item-pill" title="minecraft:paper"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙</span></span><span class="item-pill" title="minecraft:white_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/white_dye.png" alt="" loading="lazy"><span>White Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="computercraft:disk"><img class="mc-icon-sm" src="../assets/icons/computercraft/disk.png" alt="" loading="lazy"><span>フロッピーディスク</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="impostor shapeless" data-search="フロッピーディスク computercraft:disk impostor shapeless レッドストーン 紙 red dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="computercraft:disk">フロッピーディスク</span>
+        <span class="badge">impostor shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン</span></span><span class="item-pill" title="minecraft:paper"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙</span></span><span class="item-pill" title="minecraft:red_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/red_dye.png" alt="" loading="lazy"><span>Red Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="computercraft:disk"><img class="mc-icon-sm" src="../assets/icons/computercraft/disk.png" alt="" loading="lazy"><span>フロッピーディスク</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="impostor shapeless" data-search="フロッピーディスク computercraft:disk impostor shapeless レッドストーン 紙 green dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="computercraft:disk">フロッピーディスク</span>
+        <span class="badge">impostor shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン</span></span><span class="item-pill" title="minecraft:paper"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙</span></span><span class="item-pill" title="minecraft:green_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/green_dye.png" alt="" loading="lazy"><span>Green Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="computercraft:disk"><img class="mc-icon-sm" src="../assets/icons/computercraft/disk.png" alt="" loading="lazy"><span>フロッピーディスク</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="impostor shapeless" data-search="フロッピーディスク computercraft:disk impostor shapeless レッドストーン 紙 brown dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="computercraft:disk">フロッピーディスク</span>
+        <span class="badge">impostor shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン</span></span><span class="item-pill" title="minecraft:paper"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙</span></span><span class="item-pill" title="minecraft:brown_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/brown_dye.png" alt="" loading="lazy"><span>Brown Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="computercraft:disk"><img class="mc-icon-sm" src="../assets/icons/computercraft/disk.png" alt="" loading="lazy"><span>フロッピーディスク</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="impostor shapeless" data-search="フロッピーディスク computercraft:disk impostor shapeless レッドストーン 紙 blue dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="computercraft:disk">フロッピーディスク</span>
+        <span class="badge">impostor shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン</span></span><span class="item-pill" title="minecraft:paper"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙</span></span><span class="item-pill" title="minecraft:blue_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/blue_dye.png" alt="" loading="lazy"><span>Blue Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="computercraft:disk"><img class="mc-icon-sm" src="../assets/icons/computercraft/disk.png" alt="" loading="lazy"><span>フロッピーディスク</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="printout" data-search="印刷された本 computercraft:printed_book printout 革 糸">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="computercraft:printed_book">印刷された本</span>
+        <span class="badge">printout</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:leathers"><img class="mc-icon-sm" src="../assets/icons/minecraft/leather.png" alt="" loading="lazy"><span>革</span></span><span class="item-pill" title="#c:strings"><img class="mc-icon-sm" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span>糸</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="computercraft:printed_book"><img class="mc-icon-sm" src="../assets/icons/computercraft/printed_book.png" alt="" loading="lazy"><span>印刷された本</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="printout" data-search="印刷された紙束 computercraft:printed_pages printout 糸">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="computercraft:printed_pages">印刷された紙束</span>
+        <span class="badge">printout</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:strings"><img class="mc-icon-sm" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span>糸</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="computercraft:printed_pages"><img class="mc-icon-sm" src="../assets/icons/computercraft/printed_pages.png" alt="" loading="lazy"><span>印刷された紙束</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="transform shapeless" data-search="タートル computercraft:turtle_normal transform shapeless #dyes/red #dyes/orange #dyes/yellow #dyes/green #dyes/blue #dyes/purple 棒 タートル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="computercraft:turtle_normal">タートル</span>
+        <span class="badge">transform shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dyes/red"><span>#dyes/red</span></span><span class="item-pill" title="#c:dyes/orange"><span>#dyes/orange</span></span><span class="item-pill" title="#c:dyes/yellow"><span>#dyes/yellow</span></span><span class="item-pill" title="#c:dyes/green"><span>#dyes/green</span></span><span class="item-pill" title="#c:dyes/blue"><span>#dyes/blue</span></span><span class="item-pill" title="#c:dyes/purple"><span>#dyes/purple</span></span><span class="item-pill" title="minecraft:stick"><img class="mc-icon-sm" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span>棒</span></span><span class="item-pill" title="computercraft:turtle_normal"><img class="mc-icon-sm" src="../assets/icons/computercraft/turtle_normal.png" alt="" loading="lazy"><span>タートル</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="computercraft:turtle_normal"><img class="mc-icon-sm" src="../assets/icons/computercraft/turtle_normal.png" alt="" loading="lazy"><span>タートル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="transform shapeless" data-search="タートル computercraft:turtle_normal transform shapeless #dyes/light blue #dyes/pink #dyes/white 棒 タートル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="computercraft:turtle_normal">タートル</span>
+        <span class="badge">transform shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dyes/light_blue"><span>#dyes/light blue</span></span><span class="item-pill" title="#c:dyes/pink"><span>#dyes/pink</span></span><span class="item-pill" title="#c:dyes/white"><span>#dyes/white</span></span><span class="item-pill" title="minecraft:stick"><img class="mc-icon-sm" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span>棒</span></span><span class="item-pill" title="computercraft:turtle_normal"><img class="mc-icon-sm" src="../assets/icons/computercraft/turtle_normal.png" alt="" loading="lazy"><span>タートル</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="computercraft:turtle_normal"><img class="mc-icon-sm" src="../assets/icons/computercraft/turtle_normal.png" alt="" loading="lazy"><span>タートル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="transform shapeless" data-search="アドバンスドタートル computercraft:turtle_advanced transform shapeless #dyes/red #dyes/orange #dyes/yellow #dyes/green #dyes/blue #dyes/purple 棒 アドバンスドタートル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="computercraft:turtle_advanced">アドバンスドタートル</span>
+        <span class="badge">transform shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dyes/red"><span>#dyes/red</span></span><span class="item-pill" title="#c:dyes/orange"><span>#dyes/orange</span></span><span class="item-pill" title="#c:dyes/yellow"><span>#dyes/yellow</span></span><span class="item-pill" title="#c:dyes/green"><span>#dyes/green</span></span><span class="item-pill" title="#c:dyes/blue"><span>#dyes/blue</span></span><span class="item-pill" title="#c:dyes/purple"><span>#dyes/purple</span></span><span class="item-pill" title="minecraft:stick"><img class="mc-icon-sm" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span>棒</span></span><span class="item-pill" title="computercraft:turtle_advanced"><img class="mc-icon-sm" src="../assets/icons/computercraft/turtle_advanced.png" alt="" loading="lazy"><span>アドバンスドタートル</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="computercraft:turtle_advanced"><img class="mc-icon-sm" src="../assets/icons/computercraft/turtle_advanced.png" alt="" loading="lazy"><span>アドバンスドタートル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="transform shapeless" data-search="アドバンスドタートル computercraft:turtle_advanced transform shapeless #dyes/light blue #dyes/pink #dyes/white 棒 アドバンスドタートル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="computercraft:turtle_advanced">アドバンスドタートル</span>
+        <span class="badge">transform shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dyes/light_blue"><span>#dyes/light blue</span></span><span class="item-pill" title="#c:dyes/pink"><span>#dyes/pink</span></span><span class="item-pill" title="#c:dyes/white"><span>#dyes/white</span></span><span class="item-pill" title="minecraft:stick"><img class="mc-icon-sm" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span>棒</span></span><span class="item-pill" title="computercraft:turtle_advanced"><img class="mc-icon-sm" src="../assets/icons/computercraft/turtle_advanced.png" alt="" loading="lazy"><span>アドバンスドタートル</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="computercraft:turtle_advanced"><img class="mc-icon-sm" src="../assets/icons/computercraft/turtle_advanced.png" alt="" loading="lazy"><span>アドバンスドタートル</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="actuallyadditions.html">Actually Additions</a><a class="chip" href="advancedperipherals.html">Advanced Peripherals</a><a class="chip" href="cfm_wap.html">CFM Refurbished: Watt about Power?</a><a class="chip" href="cognition.html">Cognition</a><a class="chip" href="compactmachines.html">Compact Machines</a><a class="chip" href="create.html">Create</a><a class="chip" href="createaddition.html">Create Crafts &amp; Additions</a><a class="chip" href="createdeco.html">Create Deco</a><a class="chip" href="createcasing.html">Create Encased</a><a class="chip" href="createultimine.html">Create Ultimine</a><a class="chip" href="bellsandwhistles.html">Create: Bells &amp; Whistles</a><a class="chip" href="create_connected.html">Create: Connected</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

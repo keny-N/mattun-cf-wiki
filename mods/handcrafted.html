@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Handcrafted | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 建築・装飾・ツール / <strong>Handcrafted</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">建築・装飾・ツール</span>
+      <h1>Handcrafted</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">クッションやテーブル・棚など温かみのある家具を豊富に追加</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>handcrafted</code></div>
+        <div class="meta-item"><span>バージョン</span><code>4.0.3</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>634 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>resourcefullib</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>handcrafted-neoforge-1.21.1-4.0.3.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 40 / 634 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 634 件のうち、代表的な 40 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">40</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (20)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (20)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="オーブン handcrafted:oven 作業台（定形） レンガ 鉄格子 レンガ レンガ smoker レンガ レンガ レンガ レンガ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:oven">オーブン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div><div class="slot" title="Smoker (minecraft:smoker)"><img class="mc-icon" src="../assets/icons/minecraft/smoker.png" alt="" loading="lazy"><span class="slot-label">Smoker</span></div><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="オーブン (handcrafted:oven)">
+            <img class="mc-icon" src="../assets/icons/handcrafted/oven.png" alt="" loading="lazy"><span class="slot-label">オーブン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ベンチ handcrafted:bench 作業台（定形） 鉄格子 鉄インゴット 鉄格子 鉄格子 鉄インゴット 鉄格子 鉄格子 鉄格子">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:bench">ベンチ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot empty"></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ベンチ (handcrafted:bench)">
+            <img class="mc-icon" src="../assets/icons/handcrafted/bench.png" alt="" loading="lazy"><span class="slot-label">ベンチ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ハンマー handcrafted:hammer 作業台（定形） 鉄インゴット 棒 鉄インゴット 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:hammer">ハンマー</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="棒 (minecraft:stick)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="棒 (minecraft:stick)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ハンマー (handcrafted:hammer)">
+            <img class="mc-icon" src="../assets/icons/handcrafted/hammer.png" alt="" loading="lazy"><span class="slot-label">ハンマー</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="オークのデスク handcrafted:oak_desk 作業台（定形） oak slab oak slab oak slab オークの板材 #chests オークの板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:oak_desk">オークのデスク ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Oak Slab (minecraft:oak_slab)"><img class="mc-icon" src="../assets/icons/minecraft/oak_slab.png" alt="" loading="lazy"><span class="slot-label">Oak Slab</span></div><div class="slot" title="Oak Slab (minecraft:oak_slab)"><img class="mc-icon" src="../assets/icons/minecraft/oak_slab.png" alt="" loading="lazy"><span class="slot-label">Oak Slab</span></div><div class="slot" title="Oak Slab (minecraft:oak_slab)"><img class="mc-icon" src="../assets/icons/minecraft/oak_slab.png" alt="" loading="lazy"><span class="slot-label">Oak Slab</span></div><div class="slot" title="オークの板材 (minecraft:oak_planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">オークの板材</span></div><div class="slot" title="#chests (#handcrafted:chests)"><span class="slot-label">#chests</span></div><div class="slot" title="オークの板材 (minecraft:oak_planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">オークの板材</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="オークのデスク ×2 (handcrafted:oak_desk)">
+            <img class="mc-icon" src="../assets/icons/handcrafted/oak_desk.png" alt="" loading="lazy"><span class="slot-label">オークのデスク ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="木のカップ handcrafted:wood_cup 作業台（定形） 任意の木のハーフブロック 任意の木のハーフブロック 任意の木のハーフブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:wood_cup">木のカップ ×3</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="任意の木のハーフブロック (#minecraft:wooden_slabs)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の木のハーフブロック</span></div><div class="slot empty"></div><div class="slot" title="任意の木のハーフブロック (#minecraft:wooden_slabs)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の木のハーフブロック</span></div><div class="slot empty"></div><div class="slot" title="任意の木のハーフブロック (#minecraft:wooden_slabs)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の木のハーフブロック</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="木のカップ ×3 (handcrafted:wood_cup)">
+            <img class="mc-icon" src="../assets/icons/handcrafted/wood_cup.png" alt="" loading="lazy"><span class="slot-label">木のカップ ×3</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="オークのベンチ handcrafted:oak_bench 作業台（定形） オークの板材 オークの板材 オークの板材 oak slab oak slab oak slab オークの板材 オークの板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:oak_bench">オークのベンチ ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="オークの板材 (minecraft:oak_planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">オークの板材</span></div><div class="slot" title="オークの板材 (minecraft:oak_planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">オークの板材</span></div><div class="slot" title="オークの板材 (minecraft:oak_planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">オークの板材</span></div><div class="slot" title="Oak Slab (minecraft:oak_slab)"><img class="mc-icon" src="../assets/icons/minecraft/oak_slab.png" alt="" loading="lazy"><span class="slot-label">Oak Slab</span></div><div class="slot" title="Oak Slab (minecraft:oak_slab)"><img class="mc-icon" src="../assets/icons/minecraft/oak_slab.png" alt="" loading="lazy"><span class="slot-label">Oak Slab</span></div><div class="slot" title="Oak Slab (minecraft:oak_slab)"><img class="mc-icon" src="../assets/icons/minecraft/oak_slab.png" alt="" loading="lazy"><span class="slot-label">Oak Slab</span></div><div class="slot" title="オークの板材 (minecraft:oak_planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">オークの板材</span></div><div class="slot empty"></div><div class="slot" title="オークの板材 (minecraft:oak_planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">オークの板材</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="オークのベンチ ×2 (handcrafted:oak_bench)">
+            <img class="mc-icon" src="../assets/icons/handcrafted/oak_bench.png" alt="" loading="lazy"><span class="slot-label">オークのベンチ ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="オークの椅子 handcrafted:oak_chair 作業台（定形） oak slab オークの板材 オークの板材 棒 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:oak_chair">オークの椅子 ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Oak Slab (minecraft:oak_slab)"><img class="mc-icon" src="../assets/icons/minecraft/oak_slab.png" alt="" loading="lazy"><span class="slot-label">Oak Slab</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="オークの板材 (minecraft:oak_planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">オークの板材</span></div><div class="slot" title="オークの板材 (minecraft:oak_planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">オークの板材</span></div><div class="slot empty"></div><div class="slot" title="棒 (minecraft:stick)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" title="棒 (minecraft:stick)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="オークの椅子 ×2 (handcrafted:oak_chair)">
+            <img class="mc-icon" src="../assets/icons/handcrafted/oak_chair.png" alt="" loading="lazy"><span class="slot-label">オークの椅子 ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="オークのソファー handcrafted:oak_couch 作業台（定形） 任意の羊毛 #cushions 任意の羊毛 オークの板材 オークの板材 オークの板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:oak_couch">オークのソファー ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="任意の羊毛 (#minecraft:wool)"><img class="mc-icon" src="../assets/icons/minecraft/white_wool.png" alt="" loading="lazy"><span class="slot-label">任意の羊毛</span></div><div class="slot" title="#cushions (#handcrafted:cushions)"><span class="slot-label">#cushions</span></div><div class="slot" title="任意の羊毛 (#minecraft:wool)"><img class="mc-icon" src="../assets/icons/minecraft/white_wool.png" alt="" loading="lazy"><span class="slot-label">任意の羊毛</span></div><div class="slot" title="オークの板材 (minecraft:oak_planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">オークの板材</span></div><div class="slot" title="オークの板材 (minecraft:oak_planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">オークの板材</span></div><div class="slot" title="オークの板材 (minecraft:oak_planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">オークの板材</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="オークのソファー ×2 (handcrafted:oak_couch)">
+            <img class="mc-icon" src="../assets/icons/handcrafted/oak_couch.png" alt="" loading="lazy"><span class="slot-label">オークのソファー ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="オークの棚 handcrafted:oak_shelf 作業台（定形） oak slab oak slab oak slab オークの板材 #chests オークの板材 oak slab oak slab oak slab">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:oak_shelf">オークの棚 ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Oak Slab (minecraft:oak_slab)"><img class="mc-icon" src="../assets/icons/minecraft/oak_slab.png" alt="" loading="lazy"><span class="slot-label">Oak Slab</span></div><div class="slot" title="Oak Slab (minecraft:oak_slab)"><img class="mc-icon" src="../assets/icons/minecraft/oak_slab.png" alt="" loading="lazy"><span class="slot-label">Oak Slab</span></div><div class="slot" title="Oak Slab (minecraft:oak_slab)"><img class="mc-icon" src="../assets/icons/minecraft/oak_slab.png" alt="" loading="lazy"><span class="slot-label">Oak Slab</span></div><div class="slot" title="オークの板材 (minecraft:oak_planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">オークの板材</span></div><div class="slot" title="#chests (#handcrafted:chests)"><span class="slot-label">#chests</span></div><div class="slot" title="オークの板材 (minecraft:oak_planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">オークの板材</span></div><div class="slot" title="Oak Slab (minecraft:oak_slab)"><img class="mc-icon" src="../assets/icons/minecraft/oak_slab.png" alt="" loading="lazy"><span class="slot-label">Oak Slab</span></div><div class="slot" title="Oak Slab (minecraft:oak_slab)"><img class="mc-icon" src="../assets/icons/minecraft/oak_slab.png" alt="" loading="lazy"><span class="slot-label">Oak Slab</span></div><div class="slot" title="Oak Slab (minecraft:oak_slab)"><img class="mc-icon" src="../assets/icons/minecraft/oak_slab.png" alt="" loading="lazy"><span class="slot-label">Oak Slab</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="オークの棚 ×2 (handcrafted:oak_shelf)">
+            <img class="mc-icon" src="../assets/icons/handcrafted/oak_shelf.png" alt="" loading="lazy"><span class="slot-label">オークの棚 ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="オークのテーブル handcrafted:oak_table 作業台（定形） オークの板材 オークの板材 オークの板材 棒 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:oak_table">オークのテーブル ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="オークの板材 (minecraft:oak_planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">オークの板材</span></div><div class="slot" title="オークの板材 (minecraft:oak_planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">オークの板材</span></div><div class="slot" title="オークの板材 (minecraft:oak_planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">オークの板材</span></div><div class="slot" title="棒 (minecraft:stick)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot" title="棒 (minecraft:stick)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="オークのテーブル ×2 (handcrafted:oak_table)">
+            <img class="mc-icon" src="../assets/icons/handcrafted/oak_table.png" alt="" loading="lazy"><span class="slot-label">オークのテーブル ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="木のボウル handcrafted:wood_bowl 作業台（定形） 任意の木のハーフブロック 任意の木のハーフブロック 任意の板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:wood_bowl">木のボウル ×3</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="任意の木のハーフブロック (#minecraft:wooden_slabs)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の木のハーフブロック</span></div><div class="slot empty"></div><div class="slot" title="任意の木のハーフブロック (#minecraft:wooden_slabs)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の木のハーフブロック</span></div><div class="slot empty"></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="木のボウル ×3 (handcrafted:wood_bowl)">
+            <img class="mc-icon" src="../assets/icons/handcrafted/wood_bowl.png" alt="" loading="lazy"><span class="slot-label">木のボウル ×3</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="シラカバのデスク handcrafted:birch_desk 作業台（定形） birch slab birch slab birch slab birch planks #chests birch planks">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:birch_desk">シラカバのデスク ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Birch Slab (minecraft:birch_slab)"><img class="mc-icon" src="../assets/icons/minecraft/birch_slab.png" alt="" loading="lazy"><span class="slot-label">Birch Slab</span></div><div class="slot" title="Birch Slab (minecraft:birch_slab)"><img class="mc-icon" src="../assets/icons/minecraft/birch_slab.png" alt="" loading="lazy"><span class="slot-label">Birch Slab</span></div><div class="slot" title="Birch Slab (minecraft:birch_slab)"><img class="mc-icon" src="../assets/icons/minecraft/birch_slab.png" alt="" loading="lazy"><span class="slot-label">Birch Slab</span></div><div class="slot" title="Birch Planks (minecraft:birch_planks)"><img class="mc-icon" src="../assets/icons/minecraft/birch_planks.png" alt="" loading="lazy"><span class="slot-label">Birch Planks</span></div><div class="slot" title="#chests (#handcrafted:chests)"><span class="slot-label">#chests</span></div><div class="slot" title="Birch Planks (minecraft:birch_planks)"><img class="mc-icon" src="../assets/icons/minecraft/birch_planks.png" alt="" loading="lazy"><span class="slot-label">Birch Planks</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="シラカバのデスク ×2 (handcrafted:birch_desk)">
+            <img class="mc-icon" src="../assets/icons/handcrafted/birch_desk.png" alt="" loading="lazy"><span class="slot-label">シラカバのデスク ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="キツネのトロフィー handcrafted:fox_trophy 作業台（定形） 任意の板材 任意の板材 任意の板材 任意の板材 sweet berries 任意の板材 任意の板材 任意の板材 任意の板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:fox_trophy">キツネのトロフィー</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="Sweet Berries (minecraft:sweet_berries)"><img class="mc-icon" src="../assets/icons/minecraft/sweet_berries.png" alt="" loading="lazy"><span class="slot-label">Sweet Berries</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="キツネのトロフィー (handcrafted:fox_trophy)">
+            <img class="mc-icon" src="../assets/icons/handcrafted/fox_trophy.png" alt="" loading="lazy"><span class="slot-label">キツネのトロフィー</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="オークの引き出し handcrafted:oak_drawer 作業台（定形） オークの板材 #chests オークの板材 oak slab oak slab oak slab oak slab oak slab oak slab">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:oak_drawer">オークの引き出し ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="オークの板材 (minecraft:oak_planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">オークの板材</span></div><div class="slot" title="#chests (#handcrafted:chests)"><span class="slot-label">#chests</span></div><div class="slot" title="オークの板材 (minecraft:oak_planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">オークの板材</span></div><div class="slot" title="Oak Slab (minecraft:oak_slab)"><img class="mc-icon" src="../assets/icons/minecraft/oak_slab.png" alt="" loading="lazy"><span class="slot-label">Oak Slab</span></div><div class="slot" title="Oak Slab (minecraft:oak_slab)"><img class="mc-icon" src="../assets/icons/minecraft/oak_slab.png" alt="" loading="lazy"><span class="slot-label">Oak Slab</span></div><div class="slot" title="Oak Slab (minecraft:oak_slab)"><img class="mc-icon" src="../assets/icons/minecraft/oak_slab.png" alt="" loading="lazy"><span class="slot-label">Oak Slab</span></div><div class="slot" title="Oak Slab (minecraft:oak_slab)"><img class="mc-icon" src="../assets/icons/minecraft/oak_slab.png" alt="" loading="lazy"><span class="slot-label">Oak Slab</span></div><div class="slot" title="Oak Slab (minecraft:oak_slab)"><img class="mc-icon" src="../assets/icons/minecraft/oak_slab.png" alt="" loading="lazy"><span class="slot-label">Oak Slab</span></div><div class="slot" title="Oak Slab (minecraft:oak_slab)"><img class="mc-icon" src="../assets/icons/minecraft/oak_slab.png" alt="" loading="lazy"><span class="slot-label">Oak Slab</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="オークの引き出し ×2 (handcrafted:oak_drawer)">
+            <img class="mc-icon" src="../assets/icons/handcrafted/oak_drawer.png" alt="" loading="lazy"><span class="slot-label">オークの引き出し ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="木の皿 handcrafted:wood_plate 作業台（定形） 任意の木のハーフブロック 任意の木のハーフブロック 任意の木のハーフブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:wood_plate">木の皿 ×3</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="任意の木のハーフブロック (#minecraft:wooden_slabs)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の木のハーフブロック</span></div><div class="slot" title="任意の木のハーフブロック (#minecraft:wooden_slabs)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の木のハーフブロック</span></div><div class="slot" title="任意の木のハーフブロック (#minecraft:wooden_slabs)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の木のハーフブロック</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="木の皿 ×3 (handcrafted:wood_plate)">
+            <img class="mc-icon" src="../assets/icons/handcrafted/wood_plate.png" alt="" loading="lazy"><span class="slot-label">木の皿 ×3</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="アカシアのデスク handcrafted:acacia_desk 作業台（定形） acacia slab acacia slab acacia slab acacia planks #chests acacia planks">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:acacia_desk">アカシアのデスク ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Acacia Slab (minecraft:acacia_slab)"><img class="mc-icon" src="../assets/icons/minecraft/acacia_slab.png" alt="" loading="lazy"><span class="slot-label">Acacia Slab</span></div><div class="slot" title="Acacia Slab (minecraft:acacia_slab)"><img class="mc-icon" src="../assets/icons/minecraft/acacia_slab.png" alt="" loading="lazy"><span class="slot-label">Acacia Slab</span></div><div class="slot" title="Acacia Slab (minecraft:acacia_slab)"><img class="mc-icon" src="../assets/icons/minecraft/acacia_slab.png" alt="" loading="lazy"><span class="slot-label">Acacia Slab</span></div><div class="slot" title="Acacia Planks (minecraft:acacia_planks)"><img class="mc-icon" src="../assets/icons/minecraft/acacia_planks.png" alt="" loading="lazy"><span class="slot-label">Acacia Planks</span></div><div class="slot" title="#chests (#handcrafted:chests)"><span class="slot-label">#chests</span></div><div class="slot" title="Acacia Planks (minecraft:acacia_planks)"><img class="mc-icon" src="../assets/icons/minecraft/acacia_planks.png" alt="" loading="lazy"><span class="slot-label">Acacia Planks</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="アカシアのデスク ×2 (handcrafted:acacia_desk)">
+            <img class="mc-icon" src="../assets/icons/handcrafted/acacia_desk.png" alt="" loading="lazy"><span class="slot-label">アカシアのデスク ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="竹のデスク handcrafted:bamboo_desk 作業台（定形） bamboo slab bamboo slab bamboo slab bamboo planks #chests bamboo planks">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:bamboo_desk">竹のデスク ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Bamboo Slab (minecraft:bamboo_slab)"><img class="mc-icon" src="../assets/icons/minecraft/bamboo_slab.png" alt="" loading="lazy"><span class="slot-label">Bamboo Slab</span></div><div class="slot" title="Bamboo Slab (minecraft:bamboo_slab)"><img class="mc-icon" src="../assets/icons/minecraft/bamboo_slab.png" alt="" loading="lazy"><span class="slot-label">Bamboo Slab</span></div><div class="slot" title="Bamboo Slab (minecraft:bamboo_slab)"><img class="mc-icon" src="../assets/icons/minecraft/bamboo_slab.png" alt="" loading="lazy"><span class="slot-label">Bamboo Slab</span></div><div class="slot" title="Bamboo Planks (minecraft:bamboo_planks)"><img class="mc-icon" src="../assets/icons/minecraft/bamboo_planks.png" alt="" loading="lazy"><span class="slot-label">Bamboo Planks</span></div><div class="slot" title="#chests (#handcrafted:chests)"><span class="slot-label">#chests</span></div><div class="slot" title="Bamboo Planks (minecraft:bamboo_planks)"><img class="mc-icon" src="../assets/icons/minecraft/bamboo_planks.png" alt="" loading="lazy"><span class="slot-label">Bamboo Planks</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="竹のデスク ×2 (handcrafted:bamboo_desk)">
+            <img class="mc-icon" src="../assets/icons/handcrafted/bamboo_desk.png" alt="" loading="lazy"><span class="slot-label">竹のデスク ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="クマのトロフィー handcrafted:bear_trophy 作業台（定形） 任意の板材 任意の板材 任意の板材 任意の板材 生鱈 任意の板材 任意の板材 任意の板材 任意の板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:bear_trophy">クマのトロフィー</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="生鱈 (minecraft:cod)"><img class="mc-icon" src="../assets/icons/minecraft/cod.png" alt="" loading="lazy"><span class="slot-label">生鱈</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="クマのトロフィー (handcrafted:bear_trophy)">
+            <img class="mc-icon" src="../assets/icons/handcrafted/bear_trophy.png" alt="" loading="lazy"><span class="slot-label">クマのトロフィー</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="シラカバのベンチ handcrafted:birch_bench 作業台（定形） birch planks birch planks birch planks birch slab birch slab birch slab birch planks birch planks">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:birch_bench">シラカバのベンチ ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Birch Planks (minecraft:birch_planks)"><img class="mc-icon" src="../assets/icons/minecraft/birch_planks.png" alt="" loading="lazy"><span class="slot-label">Birch Planks</span></div><div class="slot" title="Birch Planks (minecraft:birch_planks)"><img class="mc-icon" src="../assets/icons/minecraft/birch_planks.png" alt="" loading="lazy"><span class="slot-label">Birch Planks</span></div><div class="slot" title="Birch Planks (minecraft:birch_planks)"><img class="mc-icon" src="../assets/icons/minecraft/birch_planks.png" alt="" loading="lazy"><span class="slot-label">Birch Planks</span></div><div class="slot" title="Birch Slab (minecraft:birch_slab)"><img class="mc-icon" src="../assets/icons/minecraft/birch_slab.png" alt="" loading="lazy"><span class="slot-label">Birch Slab</span></div><div class="slot" title="Birch Slab (minecraft:birch_slab)"><img class="mc-icon" src="../assets/icons/minecraft/birch_slab.png" alt="" loading="lazy"><span class="slot-label">Birch Slab</span></div><div class="slot" title="Birch Slab (minecraft:birch_slab)"><img class="mc-icon" src="../assets/icons/minecraft/birch_slab.png" alt="" loading="lazy"><span class="slot-label">Birch Slab</span></div><div class="slot" title="Birch Planks (minecraft:birch_planks)"><img class="mc-icon" src="../assets/icons/minecraft/birch_planks.png" alt="" loading="lazy"><span class="slot-label">Birch Planks</span></div><div class="slot empty"></div><div class="slot" title="Birch Planks (minecraft:birch_planks)"><img class="mc-icon" src="../assets/icons/minecraft/birch_planks.png" alt="" loading="lazy"><span class="slot-label">Birch Planks</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="シラカバのベンチ ×2 (handcrafted:birch_bench)">
+            <img class="mc-icon" src="../assets/icons/handcrafted/birch_bench.png" alt="" loading="lazy"><span class="slot-label">シラカバのベンチ ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="シラカバの椅子 handcrafted:birch_chair 作業台（定形） birch slab birch planks birch planks 棒 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:birch_chair">シラカバの椅子 ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Birch Slab (minecraft:birch_slab)"><img class="mc-icon" src="../assets/icons/minecraft/birch_slab.png" alt="" loading="lazy"><span class="slot-label">Birch Slab</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="Birch Planks (minecraft:birch_planks)"><img class="mc-icon" src="../assets/icons/minecraft/birch_planks.png" alt="" loading="lazy"><span class="slot-label">Birch Planks</span></div><div class="slot" title="Birch Planks (minecraft:birch_planks)"><img class="mc-icon" src="../assets/icons/minecraft/birch_planks.png" alt="" loading="lazy"><span class="slot-label">Birch Planks</span></div><div class="slot empty"></div><div class="slot" title="棒 (minecraft:stick)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" title="棒 (minecraft:stick)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="シラカバの椅子 ×2 (handcrafted:birch_chair)">
+            <img class="mc-icon" src="../assets/icons/handcrafted/birch_chair.png" alt="" loading="lazy"><span class="slot-label">シラカバの椅子 ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="青色のカップ handcrafted:blue_cup 作業台（不定形） blue dye テラコッタのカップ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:blue_cup">青色のカップ</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:blue_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/blue_dye.png" alt="" loading="lazy"><span>Blue Dye</span></span><span class="item-pill" title="handcrafted:terracotta_cup"><img class="mc-icon-sm" src="../assets/icons/handcrafted/terracotta_cup.png" alt="" loading="lazy"><span>テラコッタのカップ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="handcrafted:blue_cup"><img class="mc-icon-sm" src="../assets/icons/handcrafted/blue_cup.png" alt="" loading="lazy"><span>青色のカップ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="青色のボウル handcrafted:blue_bowl 作業台（不定形） blue dye テラコッタのボウル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:blue_bowl">青色のボウル</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:blue_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/blue_dye.png" alt="" loading="lazy"><span>Blue Dye</span></span><span class="item-pill" title="handcrafted:terracotta_bowl"><img class="mc-icon-sm" src="../assets/icons/handcrafted/terracotta_bowl.png" alt="" loading="lazy"><span>テラコッタのボウル</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="handcrafted:blue_bowl"><img class="mc-icon-sm" src="../assets/icons/handcrafted/blue_bowl.png" alt="" loading="lazy"><span>青色のボウル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="赤色のシーツ handcrafted:red_sheet 作業台（不定形） red wool ×3">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:red_sheet">赤色のシーツ ×8</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:red_wool"><img class="mc-icon-sm" src="../assets/icons/minecraft/red_wool.png" alt="" loading="lazy"><span>Red Wool ×3</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="handcrafted:red_sheet"><img class="mc-icon-sm" src="../assets/icons/handcrafted/red_sheet.png" alt="" loading="lazy"><span>赤色のシーツ ×8</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="赤色のシーツ handcrafted:red_sheet 作業台（不定形） #sheets red dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:red_sheet">赤色のシーツ</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#handcrafted:sheets"><span>#sheets</span></span><span class="item-pill" title="minecraft:red_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/red_dye.png" alt="" loading="lazy"><span>Red Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="handcrafted:red_sheet"><img class="mc-icon-sm" src="../assets/icons/handcrafted/red_sheet.png" alt="" loading="lazy"><span>赤色のシーツ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="白色のカップ handcrafted:white_cup 作業台（不定形） white dye テラコッタのカップ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:white_cup">白色のカップ</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:white_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/white_dye.png" alt="" loading="lazy"><span>White Dye</span></span><span class="item-pill" title="handcrafted:terracotta_cup"><img class="mc-icon-sm" src="../assets/icons/handcrafted/terracotta_cup.png" alt="" loading="lazy"><span>テラコッタのカップ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="handcrafted:white_cup"><img class="mc-icon-sm" src="../assets/icons/handcrafted/white_cup.png" alt="" loading="lazy"><span>白色のカップ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="青色の皿 handcrafted:blue_plate 作業台（不定形） blue dye テラコッタの皿">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:blue_plate">青色の皿</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:blue_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/blue_dye.png" alt="" loading="lazy"><span>Blue Dye</span></span><span class="item-pill" title="handcrafted:terracotta_plate"><img class="mc-icon-sm" src="../assets/icons/handcrafted/terracotta_plate.png" alt="" loading="lazy"><span>テラコッタの皿</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="handcrafted:blue_plate"><img class="mc-icon-sm" src="../assets/icons/handcrafted/blue_plate.png" alt="" loading="lazy"><span>青色の皿</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="青色のシーツ handcrafted:blue_sheet 作業台（不定形） blue wool ×3">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:blue_sheet">青色のシーツ ×8</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:blue_wool"><img class="mc-icon-sm" src="../assets/icons/minecraft/blue_wool.png" alt="" loading="lazy"><span>Blue Wool ×3</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="handcrafted:blue_sheet"><img class="mc-icon-sm" src="../assets/icons/handcrafted/blue_sheet.png" alt="" loading="lazy"><span>青色のシーツ ×8</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="青色のシーツ handcrafted:blue_sheet 作業台（不定形） #sheets blue dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:blue_sheet">青色のシーツ</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#handcrafted:sheets"><span>#sheets</span></span><span class="item-pill" title="minecraft:blue_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/blue_dye.png" alt="" loading="lazy"><span>Blue Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="handcrafted:blue_sheet"><img class="mc-icon-sm" src="../assets/icons/handcrafted/blue_sheet.png" alt="" loading="lazy"><span>青色のシーツ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="青緑色のクッション handcrafted:cyan_sheet 作業台（不定形） cyan wool ×3">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:cyan_sheet">青緑色のクッション ×8</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:cyan_wool"><img class="mc-icon-sm" src="../assets/icons/minecraft/cyan_wool.png" alt="" loading="lazy"><span>Cyan Wool ×3</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="handcrafted:cyan_sheet"><img class="mc-icon-sm" src="../assets/icons/handcrafted/cyan_sheet.png" alt="" loading="lazy"><span>青緑色のクッション ×8</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="青緑色のクッション handcrafted:cyan_sheet 作業台（不定形） #sheets cyan dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:cyan_sheet">青緑色のクッション</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#handcrafted:sheets"><span>#sheets</span></span><span class="item-pill" title="minecraft:cyan_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/cyan_dye.png" alt="" loading="lazy"><span>Cyan Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="handcrafted:cyan_sheet"><img class="mc-icon-sm" src="../assets/icons/handcrafted/cyan_sheet.png" alt="" loading="lazy"><span>青緑色のクッション</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="灰色のシーツ handcrafted:gray_sheet 作業台（不定形） gray wool ×3">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:gray_sheet">灰色のシーツ ×8</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:gray_wool"><img class="mc-icon-sm" src="../assets/icons/minecraft/gray_wool.png" alt="" loading="lazy"><span>Gray Wool ×3</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="handcrafted:gray_sheet"><img class="mc-icon-sm" src="../assets/icons/handcrafted/gray_sheet.png" alt="" loading="lazy"><span>灰色のシーツ ×8</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="灰色のシーツ handcrafted:gray_sheet 作業台（不定形） #sheets gray dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:gray_sheet">灰色のシーツ</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#handcrafted:sheets"><span>#sheets</span></span><span class="item-pill" title="minecraft:gray_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/gray_dye.png" alt="" loading="lazy"><span>Gray Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="handcrafted:gray_sheet"><img class="mc-icon-sm" src="../assets/icons/handcrafted/gray_sheet.png" alt="" loading="lazy"><span>灰色のシーツ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="黄緑色のシーツ handcrafted:lime_sheet 作業台（不定形） lime wool ×3">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:lime_sheet">黄緑色のシーツ ×8</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:lime_wool"><img class="mc-icon-sm" src="../assets/icons/minecraft/lime_wool.png" alt="" loading="lazy"><span>Lime Wool ×3</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="handcrafted:lime_sheet"><img class="mc-icon-sm" src="../assets/icons/handcrafted/lime_sheet.png" alt="" loading="lazy"><span>黄緑色のシーツ ×8</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="黄緑色のシーツ handcrafted:lime_sheet 作業台（不定形） #sheets lime dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:lime_sheet">黄緑色のシーツ</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#handcrafted:sheets"><span>#sheets</span></span><span class="item-pill" title="minecraft:lime_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/lime_dye.png" alt="" loading="lazy"><span>Lime Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="handcrafted:lime_sheet"><img class="mc-icon-sm" src="../assets/icons/handcrafted/lime_sheet.png" alt="" loading="lazy"><span>黄緑色のシーツ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="桃色のシーツ handcrafted:pink_sheet 作業台（不定形） pink wool ×3">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:pink_sheet">桃色のシーツ ×8</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:pink_wool"><img class="mc-icon-sm" src="../assets/icons/minecraft/pink_wool.png" alt="" loading="lazy"><span>Pink Wool ×3</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="handcrafted:pink_sheet"><img class="mc-icon-sm" src="../assets/icons/handcrafted/pink_sheet.png" alt="" loading="lazy"><span>桃色のシーツ ×8</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="桃色のシーツ handcrafted:pink_sheet 作業台（不定形） #sheets pink dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:pink_sheet">桃色のシーツ</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#handcrafted:sheets"><span>#sheets</span></span><span class="item-pill" title="minecraft:pink_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/pink_dye.png" alt="" loading="lazy"><span>Pink Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="handcrafted:pink_sheet"><img class="mc-icon-sm" src="../assets/icons/handcrafted/pink_sheet.png" alt="" loading="lazy"><span>桃色のシーツ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="白色のボウル handcrafted:white_bowl 作業台（不定形） white dye テラコッタのボウル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:white_bowl">白色のボウル</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:white_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/white_dye.png" alt="" loading="lazy"><span>White Dye</span></span><span class="item-pill" title="handcrafted:terracotta_bowl"><img class="mc-icon-sm" src="../assets/icons/handcrafted/terracotta_bowl.png" alt="" loading="lazy"><span>テラコッタのボウル</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="handcrafted:white_bowl"><img class="mc-icon-sm" src="../assets/icons/handcrafted/white_bowl.png" alt="" loading="lazy"><span>白色のボウル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="黄色のカップ handcrafted:yellow_cup 作業台（不定形） yellow dye テラコッタのカップ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:yellow_cup">黄色のカップ</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:yellow_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/yellow_dye.png" alt="" loading="lazy"><span>Yellow Dye</span></span><span class="item-pill" title="handcrafted:terracotta_cup"><img class="mc-icon-sm" src="../assets/icons/handcrafted/terracotta_cup.png" alt="" loading="lazy"><span>テラコッタのカップ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="handcrafted:yellow_cup"><img class="mc-icon-sm" src="../assets/icons/handcrafted/yellow_cup.png" alt="" loading="lazy"><span>黄色のカップ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="黒色のシーツ handcrafted:black_sheet 作業台（不定形） black wool ×3">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:black_sheet">黒色のシーツ ×8</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:black_wool"><img class="mc-icon-sm" src="../assets/icons/minecraft/black_wool.png" alt="" loading="lazy"><span>Black Wool ×3</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="handcrafted:black_sheet"><img class="mc-icon-sm" src="../assets/icons/handcrafted/black_sheet.png" alt="" loading="lazy"><span>黒色のシーツ ×8</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="黒色のシーツ handcrafted:black_sheet 作業台（不定形） #sheets black dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="handcrafted:black_sheet">黒色のシーツ</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#handcrafted:sheets"><span>#sheets</span></span><span class="item-pill" title="minecraft:black_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/black_dye.png" alt="" loading="lazy"><span>Black Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="handcrafted:black_sheet"><img class="mc-icon-sm" src="../assets/icons/handcrafted/black_sheet.png" alt="" loading="lazy"><span>黒色のシーツ</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="arts_and_crafts.html">Arts &amp; Crafts</a><a class="chip" href="aurelj_paintings.html">Aurelj&#x27;s Paintings</a><a class="chip" href="blahaj.html">Blåhaj</a><a class="chip" href="buildinggadgets2.html">Building Gadgets 2</a><a class="chip" href="chipped.html">Chipped</a><a class="chip" href="chisel.html">Chisel Reborn</a><a class="chip" href="comforts.html">Comforts</a><a class="chip" href="constructionstick.html">Construction Sticks</a><a class="chip" href="crystalix.html">Crystalix</a><a class="chip" href="exposure.html">Exposure</a><a class="chip" href="exposure_polaroid.html">Exposure Polaroid</a><a class="chip" href="factory_blocks.html">Factory Blocks</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

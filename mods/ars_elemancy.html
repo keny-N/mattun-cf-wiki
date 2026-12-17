@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ars Elemancy | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 魔法 / <strong>Ars Elemancy</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">魔法</span>
+      <h1>Ars Elemancy</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">Ars Elementalを拡張し、2属性・4属性複合の強力な魔法装備を追加</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>ars_elemancy</code></div>
+        <div class="meta-item"><span>バージョン</span><code>1.18.3</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>250 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>ars_nouveau, ars_elemental</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>ars_elemancy-1.21.1-1.18.3.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 32 / 250 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 250 件のうち、代表的な 32 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">32</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="armor upgrade">armor upgrade (13)</button><button class="chip type-chip" data-type="Ars: エンチャント装置">Ars: エンチャント装置 (12)</button><button class="chip type-chip" data-type="Ars: 注入室（Imbuement）">Ars: 注入室（Imbuement） (7)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="溶岩の焦点 ars_elemancy:lava_focus ars: エンチャント装置 火のフォーカス 地のフォーカス 溶岩のエッセンス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_elemancy:lava_focus">溶岩の焦点</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_elemental:fire_focus"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/fire_focus.png" alt="" loading="lazy"><span>火のフォーカス</span></span><span class="item-pill" title="ars_elemental:earth_focus"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/earth_focus.png" alt="" loading="lazy"><span>地のフォーカス</span></span><span class="item-pill" title="ars_elemancy:lava_essence"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/lava_essence.png" alt="" loading="lazy"><span>溶岩のエッセンス</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_elemancy:lava_focus"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/lava_focus.png" alt="" loading="lazy"><span>溶岩の焦点</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="泥沼の焦点 ars_elemancy:mire_focus ars: エンチャント装置 地のフォーカス 水のフォーカス 泥のエッセンス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_elemancy:mire_focus">泥沼の焦点</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_elemental:earth_focus"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/earth_focus.png" alt="" loading="lazy"><span>地のフォーカス</span></span><span class="item-pill" title="ars_elemental:water_focus"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/water_focus.png" alt="" loading="lazy"><span>水のフォーカス</span></span><span class="item-pill" title="ars_elemancy:mire_essence"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/mire_essence.png" alt="" loading="lazy"><span>泥のエッセンス</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_elemancy:mire_focus"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/mire_focus.png" alt="" loading="lazy"><span>泥沼の焦点</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="シルトの焦点 ars_elemancy:silt_focus ars: エンチャント装置 地のフォーカス 風のフォーカス シルトのエッセンス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_elemancy:silt_focus">シルトの焦点</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_elemental:earth_focus"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/earth_focus.png" alt="" loading="lazy"><span>地のフォーカス</span></span><span class="item-pill" title="ars_elemental:air_focus"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/air_focus.png" alt="" loading="lazy"><span>風のフォーカス</span></span><span class="item-pill" title="ars_elemancy:silt_essence"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/silt_essence.png" alt="" loading="lazy"><span>シルトのエッセンス</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_elemancy:silt_focus"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/silt_focus.png" alt="" loading="lazy"><span>シルトの焦点</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="溶岩の腕輪 ars_elemancy:lava_bangle ars: エンチャント装置 達人の証 溶岩のエッセンス ×2 地の腕輪 火の腕輪">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_elemancy:lava_bangle">溶岩の腕輪</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_elemental:mark_of_mastery"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/mark_of_mastery.png" alt="" loading="lazy"><span>達人の証</span></span><span class="item-pill" title="ars_elemancy:lava_essence"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/lava_essence.png" alt="" loading="lazy"><span>溶岩のエッセンス ×2</span></span><span class="item-pill" title="ars_elemental:earth_bangle"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/earth_bangle.png" alt="" loading="lazy"><span>地の腕輪</span></span><span class="item-pill" title="ars_elemental:fire_bangle"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/fire_bangle.png" alt="" loading="lazy"><span>火の腕輪</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_elemancy:lava_bangle"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/lava_bangle.png" alt="" loading="lazy"><span>溶岩の腕輪</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="溶岩の腕輪 ars_elemancy:lava_bangle ars: エンチャント装置 達人の証 溶岩のエッセンス ×2 火の腕輪 地の腕輪">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_elemancy:lava_bangle">溶岩の腕輪</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_elemental:mark_of_mastery"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/mark_of_mastery.png" alt="" loading="lazy"><span>達人の証</span></span><span class="item-pill" title="ars_elemancy:lava_essence"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/lava_essence.png" alt="" loading="lazy"><span>溶岩のエッセンス ×2</span></span><span class="item-pill" title="ars_elemental:fire_bangle"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/fire_bangle.png" alt="" loading="lazy"><span>火の腕輪</span></span><span class="item-pill" title="ars_elemental:earth_bangle"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/earth_bangle.png" alt="" loading="lazy"><span>地の腕輪</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_elemancy:lava_bangle"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/lava_bangle.png" alt="" loading="lazy"><span>溶岩の腕輪</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="泥の腕輪 ars_elemancy:mire_bangle ars: エンチャント装置 達人の証 泥のエッセンス ×2 水の腕輪 地の腕輪">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_elemancy:mire_bangle">泥の腕輪</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_elemental:mark_of_mastery"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/mark_of_mastery.png" alt="" loading="lazy"><span>達人の証</span></span><span class="item-pill" title="ars_elemancy:mire_essence"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/mire_essence.png" alt="" loading="lazy"><span>泥のエッセンス ×2</span></span><span class="item-pill" title="ars_elemental:water_bangle"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/water_bangle.png" alt="" loading="lazy"><span>水の腕輪</span></span><span class="item-pill" title="ars_elemental:earth_bangle"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/earth_bangle.png" alt="" loading="lazy"><span>地の腕輪</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_elemancy:mire_bangle"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/mire_bangle.png" alt="" loading="lazy"><span>泥の腕輪</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="泥の腕輪 ars_elemancy:mire_bangle ars: エンチャント装置 達人の証 泥のエッセンス ×2 地の腕輪 水の腕輪">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_elemancy:mire_bangle">泥の腕輪</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_elemental:mark_of_mastery"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/mark_of_mastery.png" alt="" loading="lazy"><span>達人の証</span></span><span class="item-pill" title="ars_elemancy:mire_essence"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/mire_essence.png" alt="" loading="lazy"><span>泥のエッセンス ×2</span></span><span class="item-pill" title="ars_elemental:earth_bangle"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/earth_bangle.png" alt="" loading="lazy"><span>地の腕輪</span></span><span class="item-pill" title="ars_elemental:water_bangle"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/water_bangle.png" alt="" loading="lazy"><span>水の腕輪</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_elemancy:mire_bangle"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/mire_bangle.png" alt="" loading="lazy"><span>泥の腕輪</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="シルトの腕輪 ars_elemancy:silt_bangle ars: エンチャント装置 達人の証 シルトのエッセンス ×2 地の腕輪 風の腕輪">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_elemancy:silt_bangle">シルトの腕輪</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_elemental:mark_of_mastery"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/mark_of_mastery.png" alt="" loading="lazy"><span>達人の証</span></span><span class="item-pill" title="ars_elemancy:silt_essence"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/silt_essence.png" alt="" loading="lazy"><span>シルトのエッセンス ×2</span></span><span class="item-pill" title="ars_elemental:earth_bangle"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/earth_bangle.png" alt="" loading="lazy"><span>地の腕輪</span></span><span class="item-pill" title="ars_elemental:air_bangle"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/air_bangle.png" alt="" loading="lazy"><span>風の腕輪</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_elemancy:silt_bangle"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/silt_bangle.png" alt="" loading="lazy"><span>シルトの腕輪</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="シルトの腕輪 ars_elemancy:silt_bangle ars: エンチャント装置 達人の証 シルトのエッセンス ×2 風の腕輪 地の腕輪">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_elemancy:silt_bangle">シルトの腕輪</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_elemental:mark_of_mastery"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/mark_of_mastery.png" alt="" loading="lazy"><span>達人の証</span></span><span class="item-pill" title="ars_elemancy:silt_essence"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/silt_essence.png" alt="" loading="lazy"><span>シルトのエッセンス ×2</span></span><span class="item-pill" title="ars_elemental:air_bangle"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/air_bangle.png" alt="" loading="lazy"><span>風の腕輪</span></span><span class="item-pill" title="ars_elemental:earth_bangle"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/earth_bangle.png" alt="" loading="lazy"><span>地の腕輪</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_elemancy:silt_bangle"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/silt_bangle.png" alt="" loading="lazy"><span>シルトの腕輪</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="蒸気の焦点 ars_elemancy:vapor_focus ars: エンチャント装置 火のフォーカス 水のフォーカス 蒸気のエッセンス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_elemancy:vapor_focus">蒸気の焦点</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_elemental:fire_focus"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/fire_focus.png" alt="" loading="lazy"><span>火のフォーカス</span></span><span class="item-pill" title="ars_elemental:water_focus"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/water_focus.png" alt="" loading="lazy"><span>水のフォーカス</span></span><span class="item-pill" title="ars_elemancy:vapor_essence"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/vapor_essence.png" alt="" loading="lazy"><span>蒸気のエッセンス</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_elemancy:vapor_focus"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/vapor_focus.png" alt="" loading="lazy"><span>蒸気の焦点</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="シンダーの焦点 ars_elemancy:cinder_focus ars: エンチャント装置 火のフォーカス 風のフォーカス シンダーエッセンス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_elemancy:cinder_focus">シンダーの焦点</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_elemental:fire_focus"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/fire_focus.png" alt="" loading="lazy"><span>火のフォーカス</span></span><span class="item-pill" title="ars_elemental:air_focus"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/air_focus.png" alt="" loading="lazy"><span>風のフォーカス</span></span><span class="item-pill" title="ars_elemancy:cinder_essence"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/cinder_essence.png" alt="" loading="lazy"><span>シンダーエッセンス</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_elemancy:cinder_focus"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/cinder_focus.png" alt="" loading="lazy"><span>シンダーの焦点</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="蒸気の腕輪 ars_elemancy:vapor_bangle ars: エンチャント装置 達人の証 蒸気のエッセンス ×2 水の腕輪 火の腕輪">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_elemancy:vapor_bangle">蒸気の腕輪</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_elemental:mark_of_mastery"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/mark_of_mastery.png" alt="" loading="lazy"><span>達人の証</span></span><span class="item-pill" title="ars_elemancy:vapor_essence"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/vapor_essence.png" alt="" loading="lazy"><span>蒸気のエッセンス ×2</span></span><span class="item-pill" title="ars_elemental:water_bangle"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/water_bangle.png" alt="" loading="lazy"><span>水の腕輪</span></span><span class="item-pill" title="ars_elemental:fire_bangle"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/fire_bangle.png" alt="" loading="lazy"><span>火の腕輪</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_elemancy:vapor_bangle"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/vapor_bangle.png" alt="" loading="lazy"><span>蒸気の腕輪</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: 注入室（Imbuement）" data-search="溶岩のエッセンス ars_elemancy:lava_essence ars: 注入室（imbuement） 火のエッセンス 土のエッセンス 支配のエッセンス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_elemancy:lava_essence">溶岩のエッセンス</span>
+        <span class="badge">Ars: 注入室（Imbuement）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:fire_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/fire_essence.png" alt="" loading="lazy"><span>火のエッセンス</span></span><span class="item-pill" title="ars_nouveau:earth_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/earth_essence.png" alt="" loading="lazy"><span>土のエッセンス</span></span><span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_elemancy:lava_essence"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/lava_essence.png" alt="" loading="lazy"><span>溶岩のエッセンス</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: 注入室（Imbuement）" data-search="泥のエッセンス ars_elemancy:mire_essence ars: 注入室（imbuement） 水のエッセンス 土のエッセンス 支配のエッセンス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_elemancy:mire_essence">泥のエッセンス</span>
+        <span class="badge">Ars: 注入室（Imbuement）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:water_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/water_essence.png" alt="" loading="lazy"><span>水のエッセンス</span></span><span class="item-pill" title="ars_nouveau:earth_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/earth_essence.png" alt="" loading="lazy"><span>土のエッセンス</span></span><span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_elemancy:mire_essence"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/mire_essence.png" alt="" loading="lazy"><span>泥のエッセンス</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: 注入室（Imbuement）" data-search="シルトのエッセンス ars_elemancy:silt_essence ars: 注入室（imbuement） 土のエッセンス 風のエッセンス 支配のエッセンス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_elemancy:silt_essence">シルトのエッセンス</span>
+        <span class="badge">Ars: 注入室（Imbuement）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:earth_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/earth_essence.png" alt="" loading="lazy"><span>土のエッセンス</span></span><span class="item-pill" title="ars_nouveau:air_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/air_essence.png" alt="" loading="lazy"><span>風のエッセンス</span></span><span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_elemancy:silt_essence"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/silt_essence.png" alt="" loading="lazy"><span>シルトのエッセンス</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: 注入室（Imbuement）" data-search="蒸気のエッセンス ars_elemancy:vapor_essence ars: 注入室（imbuement） 水のエッセンス 火のエッセンス 支配のエッセンス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_elemancy:vapor_essence">蒸気のエッセンス</span>
+        <span class="badge">Ars: 注入室（Imbuement）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:water_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/water_essence.png" alt="" loading="lazy"><span>水のエッセンス</span></span><span class="item-pill" title="ars_nouveau:fire_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/fire_essence.png" alt="" loading="lazy"><span>火のエッセンス</span></span><span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_elemancy:vapor_essence"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/vapor_essence.png" alt="" loading="lazy"><span>蒸気のエッセンス</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: 注入室（Imbuement）" data-search="シンダーエッセンス ars_elemancy:cinder_essence ars: 注入室（imbuement） 火のエッセンス 風のエッセンス 支配のエッセンス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_elemancy:cinder_essence">シンダーエッセンス</span>
+        <span class="badge">Ars: 注入室（Imbuement）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:fire_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/fire_essence.png" alt="" loading="lazy"><span>火のエッセンス</span></span><span class="item-pill" title="ars_nouveau:air_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/air_essence.png" alt="" loading="lazy"><span>風のエッセンス</span></span><span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_elemancy:cinder_essence"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/cinder_essence.png" alt="" loading="lazy"><span>シンダーエッセンス</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: 注入室（Imbuement）" data-search="テンペストのエッセンス ars_elemancy:tempest_essence ars: 注入室（imbuement） 水のエッセンス 風のエッセンス 支配のエッセンス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_elemancy:tempest_essence">テンペストのエッセンス</span>
+        <span class="badge">Ars: 注入室（Imbuement）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:water_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/water_essence.png" alt="" loading="lazy"><span>水のエッセンス</span></span><span class="item-pill" title="ars_nouveau:air_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/air_essence.png" alt="" loading="lazy"><span>風のエッセンス</span></span><span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_elemancy:tempest_essence"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/tempest_essence.png" alt="" loading="lazy"><span>テンペストのエッセンス</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: 注入室（Imbuement）" data-search="エレマンサーの欠片 ars_elemancy:elemancer_essence ars: 注入室（imbuement） 風のエッセンス 火のエッセンス 水のエッセンス 土のエッセンス ソースジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_elemancy:elemancer_essence">エレマンサーの欠片</span>
+        <span class="badge">Ars: 注入室（Imbuement）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:air_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/air_essence.png" alt="" loading="lazy"><span>風のエッセンス</span></span><span class="item-pill" title="ars_nouveau:fire_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/fire_essence.png" alt="" loading="lazy"><span>火のエッセンス</span></span><span class="item-pill" title="ars_nouveau:water_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/water_essence.png" alt="" loading="lazy"><span>水のエッセンス</span></span><span class="item-pill" title="ars_nouveau:earth_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/earth_essence.png" alt="" loading="lazy"><span>土のエッセンス</span></span><span class="item-pill" title="ars_nouveau:source_gem"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/source_gem.png" alt="" loading="lazy"><span>ソースジェム</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_elemancy:elemancer_essence"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/elemancer_essence.png" alt="" loading="lazy"><span>エレマンサーの欠片</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="armor upgrade" data-search="シンダーマンサーブーツ ars_elemancy:cinder_boots armor upgrade 達人の証 シンダーエッセンス ×2 空術師のブーツ 炎術師のブーツ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_elemancy:cinder_boots">シンダーマンサーブーツ</span>
+        <span class="badge">armor upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_elemental:mark_of_mastery"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/mark_of_mastery.png" alt="" loading="lazy"><span>達人の証</span></span><span class="item-pill" title="ars_elemancy:cinder_essence"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/cinder_essence.png" alt="" loading="lazy"><span>シンダーエッセンス ×2</span></span><span class="item-pill" title="ars_elemental:air_boots"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/air_boots.png" alt="" loading="lazy"><span>空術師のブーツ</span></span><span class="item-pill" title="ars_elemental:fire_boots"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/fire_boots.png" alt="" loading="lazy"><span>炎術師のブーツ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_elemancy:cinder_boots"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/cinder_boots.png" alt="" loading="lazy"><span>シンダーマンサーブーツ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="armor upgrade" data-search="溶岩魔術師の帽子 ars_elemancy:lava_hat armor upgrade 達人の証 溶岩のエッセンス ×2 地術師の帽子 炎術師の帽子">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_elemancy:lava_hat">溶岩魔術師の帽子</span>
+        <span class="badge">armor upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_elemental:mark_of_mastery"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/mark_of_mastery.png" alt="" loading="lazy"><span>達人の証</span></span><span class="item-pill" title="ars_elemancy:lava_essence"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/lava_essence.png" alt="" loading="lazy"><span>溶岩のエッセンス ×2</span></span><span class="item-pill" title="ars_elemental:earth_hat"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/earth_hat.png" alt="" loading="lazy"><span>地術師の帽子</span></span><span class="item-pill" title="ars_elemental:fire_hat"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/fire_hat.png" alt="" loading="lazy"><span>炎術師の帽子</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_elemancy:lava_hat"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/lava_hat.png" alt="" loading="lazy"><span>溶岩魔術師の帽子</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="armor upgrade" data-search="溶岩魔術師の帽子 ars_elemancy:lava_hat armor upgrade 達人の証 溶岩のエッセンス ×2 炎術師の帽子 地術師の帽子">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_elemancy:lava_hat">溶岩魔術師の帽子</span>
+        <span class="badge">armor upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_elemental:mark_of_mastery"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/mark_of_mastery.png" alt="" loading="lazy"><span>達人の証</span></span><span class="item-pill" title="ars_elemancy:lava_essence"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/lava_essence.png" alt="" loading="lazy"><span>溶岩のエッセンス ×2</span></span><span class="item-pill" title="ars_elemental:fire_hat"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/fire_hat.png" alt="" loading="lazy"><span>炎術師の帽子</span></span><span class="item-pill" title="ars_elemental:earth_hat"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/earth_hat.png" alt="" loading="lazy"><span>地術師の帽子</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_elemancy:lava_hat"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/lava_hat.png" alt="" loading="lazy"><span>溶岩魔術師の帽子</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="armor upgrade" data-search="溶岩魔術師の帽子 ars_elemancy:lava_hat armor upgrade 達人の証 溶岩のエッセンス ×2 地術師の帽子 炎術師の帽子">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_elemancy:lava_hat">溶岩魔術師の帽子</span>
+        <span class="badge">armor upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_elemental:mark_of_mastery"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/mark_of_mastery.png" alt="" loading="lazy"><span>達人の証</span></span><span class="item-pill" title="ars_elemancy:lava_essence"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/lava_essence.png" alt="" loading="lazy"><span>溶岩のエッセンス ×2</span></span><span class="item-pill" title="ars_elemental:earth_hat"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/earth_hat.png" alt="" loading="lazy"><span>地術師の帽子</span></span><span class="item-pill" title="ars_elemental:fire_hat"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/fire_hat.png" alt="" loading="lazy"><span>炎術師の帽子</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_elemancy:lava_hat"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/lava_hat.png" alt="" loading="lazy"><span>溶岩魔術師の帽子</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="armor upgrade" data-search="ミレマンサーの帽子 ars_elemancy:mire_hat armor upgrade 達人の証 泥のエッセンス ×2 水術師の帽子 地術師の帽子">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_elemancy:mire_hat">ミレマンサーの帽子</span>
+        <span class="badge">armor upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_elemental:mark_of_mastery"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/mark_of_mastery.png" alt="" loading="lazy"><span>達人の証</span></span><span class="item-pill" title="ars_elemancy:mire_essence"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/mire_essence.png" alt="" loading="lazy"><span>泥のエッセンス ×2</span></span><span class="item-pill" title="ars_elemental:aqua_hat"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/aqua_hat.png" alt="" loading="lazy"><span>水術師の帽子</span></span><span class="item-pill" title="ars_elemental:earth_hat"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/earth_hat.png" alt="" loading="lazy"><span>地術師の帽子</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_elemancy:mire_hat"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/mire_hat.png" alt="" loading="lazy"><span>ミレマンサーの帽子</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="armor upgrade" data-search="ミレマンサーの帽子 ars_elemancy:mire_hat armor upgrade 達人の証 泥のエッセンス ×2 地術師の帽子 水術師の帽子">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_elemancy:mire_hat">ミレマンサーの帽子</span>
+        <span class="badge">armor upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_elemental:mark_of_mastery"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/mark_of_mastery.png" alt="" loading="lazy"><span>達人の証</span></span><span class="item-pill" title="ars_elemancy:mire_essence"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/mire_essence.png" alt="" loading="lazy"><span>泥のエッセンス ×2</span></span><span class="item-pill" title="ars_elemental:earth_hat"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/earth_hat.png" alt="" loading="lazy"><span>地術師の帽子</span></span><span class="item-pill" title="ars_elemental:aqua_hat"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/aqua_hat.png" alt="" loading="lazy"><span>水術師の帽子</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_elemancy:mire_hat"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/mire_hat.png" alt="" loading="lazy"><span>ミレマンサーの帽子</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="armor upgrade" data-search="シルトマンサーの帽子 ars_elemancy:silt_hat armor upgrade 達人の証 シルトのエッセンス ×2 地術師の帽子 空術師の帽子">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_elemancy:silt_hat">シルトマンサーの帽子</span>
+        <span class="badge">armor upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_elemental:mark_of_mastery"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/mark_of_mastery.png" alt="" loading="lazy"><span>達人の証</span></span><span class="item-pill" title="ars_elemancy:silt_essence"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/silt_essence.png" alt="" loading="lazy"><span>シルトのエッセンス ×2</span></span><span class="item-pill" title="ars_elemental:earth_hat"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/earth_hat.png" alt="" loading="lazy"><span>地術師の帽子</span></span><span class="item-pill" title="ars_elemental:air_hat"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/air_hat.png" alt="" loading="lazy"><span>空術師の帽子</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_elemancy:silt_hat"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/silt_hat.png" alt="" loading="lazy"><span>シルトマンサーの帽子</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="armor upgrade" data-search="シルトマンサーの帽子 ars_elemancy:silt_hat armor upgrade 達人の証 シルトのエッセンス ×2 空術師の帽子 地術師の帽子">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_elemancy:silt_hat">シルトマンサーの帽子</span>
+        <span class="badge">armor upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_elemental:mark_of_mastery"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/mark_of_mastery.png" alt="" loading="lazy"><span>達人の証</span></span><span class="item-pill" title="ars_elemancy:silt_essence"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/silt_essence.png" alt="" loading="lazy"><span>シルトのエッセンス ×2</span></span><span class="item-pill" title="ars_elemental:air_hat"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/air_hat.png" alt="" loading="lazy"><span>空術師の帽子</span></span><span class="item-pill" title="ars_elemental:earth_hat"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/earth_hat.png" alt="" loading="lazy"><span>地術師の帽子</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_elemancy:silt_hat"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/silt_hat.png" alt="" loading="lazy"><span>シルトマンサーの帽子</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="armor upgrade" data-search="タイフォンのフード ars_elemancy:lava_hood armor upgrade 達人の証 溶岩のエッセンス ×2 pyromaniac&#x27;s hood nymph&#x27;s hood">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_elemancy:lava_hood">タイフォンのフード</span>
+        <span class="badge">armor upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_elemental:mark_of_mastery"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/mark_of_mastery.png" alt="" loading="lazy"><span>達人の証</span></span><span class="item-pill" title="ars_elemancy:lava_essence"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/lava_essence.png" alt="" loading="lazy"><span>溶岩のエッセンス ×2</span></span><span class="item-pill" title="ars_elemental:fire_hood"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/fire_hood.png" alt="" loading="lazy"><span>Pyromaniac&#x27;s Hood</span></span><span class="item-pill" title="ars_elemental:earth_hood"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/earth_hood.png" alt="" loading="lazy"><span>Nymph&#x27;s Hood</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_elemancy:lava_hood"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/lava_hood.png" alt="" loading="lazy"><span>タイフォンのフード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="armor upgrade" data-search="ヒュドラのフード ars_elemancy:mire_hood armor upgrade 達人の証 泥のエッセンス ×2 nereid&#x27;s hood nymph&#x27;s hood">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_elemancy:mire_hood">ヒュドラのフード</span>
+        <span class="badge">armor upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_elemental:mark_of_mastery"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/mark_of_mastery.png" alt="" loading="lazy"><span>達人の証</span></span><span class="item-pill" title="ars_elemancy:mire_essence"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/mire_essence.png" alt="" loading="lazy"><span>泥のエッセンス ×2</span></span><span class="item-pill" title="ars_elemental:aqua_hood"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/aqua_hood.png" alt="" loading="lazy"><span>Nereid&#x27;s Hood</span></span><span class="item-pill" title="ars_elemental:earth_hood"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/earth_hood.png" alt="" loading="lazy"><span>Nymph&#x27;s Hood</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_elemancy:mire_hood"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/mire_hood.png" alt="" loading="lazy"><span>ヒュドラのフード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="armor upgrade" data-search="ヒュドラのフード ars_elemancy:mire_hood armor upgrade 達人の証 泥のエッセンス ×2 nymph&#x27;s hood nereid&#x27;s hood">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_elemancy:mire_hood">ヒュドラのフード</span>
+        <span class="badge">armor upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_elemental:mark_of_mastery"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/mark_of_mastery.png" alt="" loading="lazy"><span>達人の証</span></span><span class="item-pill" title="ars_elemancy:mire_essence"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/mire_essence.png" alt="" loading="lazy"><span>泥のエッセンス ×2</span></span><span class="item-pill" title="ars_elemental:earth_hood"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/earth_hood.png" alt="" loading="lazy"><span>Nymph&#x27;s Hood</span></span><span class="item-pill" title="ars_elemental:aqua_hood"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/aqua_hood.png" alt="" loading="lazy"><span>Nereid&#x27;s Hood</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_elemancy:mire_hood"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/mire_hood.png" alt="" loading="lazy"><span>ヒュドラのフード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="armor upgrade" data-search="スフィンクスのフード ars_elemancy:silt_hood armor upgrade 達人の証 シルトのエッセンス ×2 nymph&#x27;s hood olympian&#x27;s hood">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_elemancy:silt_hood">スフィンクスのフード</span>
+        <span class="badge">armor upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_elemental:mark_of_mastery"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/mark_of_mastery.png" alt="" loading="lazy"><span>達人の証</span></span><span class="item-pill" title="ars_elemancy:silt_essence"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/silt_essence.png" alt="" loading="lazy"><span>シルトのエッセンス ×2</span></span><span class="item-pill" title="ars_elemental:earth_hood"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/earth_hood.png" alt="" loading="lazy"><span>Nymph&#x27;s Hood</span></span><span class="item-pill" title="ars_elemental:air_hood"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/air_hood.png" alt="" loading="lazy"><span>Olympian&#x27;s Hood</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_elemancy:silt_hood"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/silt_hood.png" alt="" loading="lazy"><span>スフィンクスのフード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="armor upgrade" data-search="スフィンクスのフード ars_elemancy:silt_hood armor upgrade 達人の証 シルトのエッセンス ×2 olympian&#x27;s hood nymph&#x27;s hood">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_elemancy:silt_hood">スフィンクスのフード</span>
+        <span class="badge">armor upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_elemental:mark_of_mastery"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/mark_of_mastery.png" alt="" loading="lazy"><span>達人の証</span></span><span class="item-pill" title="ars_elemancy:silt_essence"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/silt_essence.png" alt="" loading="lazy"><span>シルトのエッセンス ×2</span></span><span class="item-pill" title="ars_elemental:air_hood"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/air_hood.png" alt="" loading="lazy"><span>Olympian&#x27;s Hood</span></span><span class="item-pill" title="ars_elemental:earth_hood"><img class="mc-icon-sm" src="../assets/icons/ars_elemental/earth_hood.png" alt="" loading="lazy"><span>Nymph&#x27;s Hood</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_elemancy:silt_hood"><img class="mc-icon-sm" src="../assets/icons/ars_elemancy/silt_hood.png" alt="" loading="lazy"><span>スフィンクスのフード</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="animusnv.html">Animus: NeoVitae</a><a class="chip" href="ars_additions.html">Ars Additions</a><a class="chip" href="ars_controle.html">Ars Controle</a><a class="chip" href="ars_creo.html">Ars Creo</a><a class="chip" href="ars_elemental.html">Ars Elemental</a><a class="chip" href="ars_musique.html">Ars Musique</a><a class="chip" href="ars_nouveau.html">Ars Nouveau</a><a class="chip" href="ars_ocultas.html">Ars Ocultas</a><a class="chip" href="ars_technica.html">Ars Technica</a><a class="chip" href="ars_unification.html">Ars Unification</a><a class="chip" href="ars_zero.html">Ars Zero</a><a class="chip" href="cataclysm_spellbooks.html">Cataclysm: Spellbooks</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

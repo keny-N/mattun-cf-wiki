@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ars Musique | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 魔法 / <strong>Ars Musique</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">魔法</span>
+      <h1>Ars Musique</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">Ars Nouveauのエンチャント装置でカスタムレコードを作成・再生できるアドオン</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>ars_musique</code></div>
+        <div class="meta-item"><span>バージョン</span><code>2.3.1</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>453 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>ars_nouveau, ars_elemental, ars_elemancy, etched</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>ars_musique-1.21.1-2.3.1.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 40 / 453 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 453 件のうち、代表的な 40 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">40</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="Ars: エンチャント装置">Ars: エンチャント装置 (40)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="shulker endless:shulker ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 voidium upgrade smithing template">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="endless:shulker">Shulker</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="endless:voidium_upgrade_smithing_template"><span>Voidium Upgrade Smithing Template</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="endless:shulker"><span>Shulker</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="alpha confluence:alpha ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 star">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="confluence:alpha">Alpha</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="confluence:star"><span>Star</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="confluence:alpha"><span>Alpha</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="music hope power:music_hope ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 copyrium ingot">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="power:music_hope">Music Hope</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="power:copyrium_ingot"><span>Copyrium Ingot</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="power:music_hope"><span>Music Hope</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="ancients skyland:ancients ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 rocky charge item">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="skyland:ancients">Ancients</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="skyland:rocky_charge_item"><span>Rocky Charge Item</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="skyland:ancients"><span>Ancients</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="strange record mna:strange_record ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 arcanist ink">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mna:strange_record">Strange Record</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="mna:arcanist_ink"><span>Arcanist Ink</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="mna:strange_record"><span>Strange Record</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="by the wind skyland:by_the_wind ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 skyland">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="skyland:by_the_wind">By The Wind</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="skyland:skyland"><span>Skyland</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="skyland:by_the_wind"><span>By The Wind</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="music disc hills cnc:music_disc_hills ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 giant tusk">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cnc:music_disc_hills">Music Disc Hills</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="cnc:giant_tusk"><span>Giant Tusk</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cnc:music_disc_hills"><span>Music Disc Hills</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="md destiny divinerpg:md_destiny ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 icicle">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="divinerpg:md_destiny">Md Destiny</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="divinerpg:icicle"><span>Icicle</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="divinerpg:md_destiny"><span>Md Destiny</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="re fuzay fuze_relics:re_fuzay ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 capacity bottle chicken">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="fuze_relics:re_fuzay">Re Fuzay</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="fuze_relics:capacity_bottle_chicken"><span>Capacity Bottle Chicken</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="fuze_relics:re_fuzay"><span>Re Fuzay</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="modulo luminousworld:modulo ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 headwraps helmet">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="luminousworld:modulo">Modulo</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="luminousworld:headwraps_helmet"><span>Headwraps Helmet</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="luminousworld:modulo"><span>Modulo</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="music disc rot spawn:music_disc_rot ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 mucus">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spawn:music_disc_rot">Music Disc Rot</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="spawn:mucus"><span>Mucus</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="spawn:music_disc_rot"><span>Music Disc Rot</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="population blue_skies:population ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 azulfo horn">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="blue_skies:population">Population</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="blue_skies:azulfo_horn"><span>Azulfo Horn</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="blue_skies:population"><span>Population</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="record gaia 1 botania:record_gaia_1 ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 life essence">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="botania:record_gaia_1">Record Gaia 1</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="botania:life_essence"><span>Life Essence</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="botania:record_gaia_1"><span>Record Gaia 1</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="record gaia 2 botania:record_gaia_2 ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 gaia head">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="botania:record_gaia_2">Record Gaia 2</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="botania:gaia_head"><span>Gaia Head</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="botania:record_gaia_2"><span>Record Gaia 2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="ow 01 distorted_discs:ow_01 ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 sweet berries">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="distorted_discs:ow_01">Ow 01</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="minecraft:sweet_berries"><img class="mc-icon-sm" src="../assets/icons/minecraft/sweet_berries.png" alt="" loading="lazy"><span>Sweet Berries</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="distorted_discs:ow_01"><span>Ow 01</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="ow 02 distorted_discs:ow_02 ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 tadpole bucket">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="distorted_discs:ow_02">Ow 02</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="minecraft:tadpole_bucket"><img class="mc-icon-sm" src="../assets/icons/minecraft/tadpole_bucket.png" alt="" loading="lazy"><span>Tadpole Bucket</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="distorted_discs:ow_02"><span>Ow 02</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="ow 03 distorted_discs:ow_03 ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 slime block">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="distorted_discs:ow_03">Ow 03</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="minecraft:slime_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/slime_block.png" alt="" loading="lazy"><span>Slime Block</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="distorted_discs:ow_03"><span>Ow 03</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="ow 04 distorted_discs:ow_04 ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 minecart">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="distorted_discs:ow_04">Ow 04</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="minecraft:minecart"><img class="mc-icon-sm" src="../assets/icons/minecraft/minecart.png" alt="" loading="lazy"><span>Minecart</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="distorted_discs:ow_04"><span>Ow 04</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="ow 05 distorted_discs:ow_05 ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 shield">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="distorted_discs:ow_05">Ow 05</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="minecraft:shield"><img class="mc-icon-sm" src="../assets/icons/minecraft/shield.png" alt="" loading="lazy"><span>Shield</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="distorted_discs:ow_05"><span>Ow 05</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="ow 06 distorted_discs:ow_06 ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 crossbow">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="distorted_discs:ow_06">Ow 06</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="minecraft:crossbow"><img class="mc-icon-sm" src="../assets/icons/minecraft/crossbow.png" alt="" loading="lazy"><span>Crossbow</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="distorted_discs:ow_06"><span>Ow 06</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="ow 07 distorted_discs:ow_07 ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 spore blossom">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="distorted_discs:ow_07">Ow 07</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="minecraft:spore_blossom"><img class="mc-icon-sm" src="../assets/icons/minecraft/spore_blossom.png" alt="" loading="lazy"><span>Spore Blossom</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="distorted_discs:ow_07"><span>Ow 07</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="ow 08 distorted_discs:ow_08 ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 pitcher plant">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="distorted_discs:ow_08">Ow 08</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="minecraft:pitcher_plant"><img class="mc-icon-sm" src="../assets/icons/minecraft/pitcher_plant.png" alt="" loading="lazy"><span>Pitcher Plant</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="distorted_discs:ow_08"><span>Ow 08</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="ow 09 distorted_discs:ow_09 ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 red glazed terracotta">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="distorted_discs:ow_09">Ow 09</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="minecraft:red_glazed_terracotta"><img class="mc-icon-sm" src="../assets/icons/minecraft/red_glazed_terracotta.png" alt="" loading="lazy"><span>Red Glazed Terracotta</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="distorted_discs:ow_09"><span>Ow 09</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="ow 10 distorted_discs:ow_10 ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 armor stand">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="distorted_discs:ow_10">Ow 10</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="minecraft:armor_stand"><img class="mc-icon-sm" src="../assets/icons/minecraft/armor_stand.png" alt="" loading="lazy"><span>Armor Stand</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="distorted_discs:ow_10"><span>Ow 10</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="ow 11 distorted_discs:ow_11 ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 glow lichen">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="distorted_discs:ow_11">Ow 11</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="minecraft:glow_lichen"><img class="mc-icon-sm" src="../assets/icons/minecraft/glow_lichen.png" alt="" loading="lazy"><span>Glow Lichen</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="distorted_discs:ow_11"><span>Ow 11</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="ow 12 distorted_discs:ow_12 ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 lightning rod">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="distorted_discs:ow_12">Ow 12</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="minecraft:lightning_rod"><img class="mc-icon-sm" src="../assets/icons/minecraft/lightning_rod.png" alt="" loading="lazy"><span>Lightning Rod</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="distorted_discs:ow_12"><span>Ow 12</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="ow 13 distorted_discs:ow_13 ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 snowball">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="distorted_discs:ow_13">Ow 13</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="minecraft:snowball"><img class="mc-icon-sm" src="../assets/icons/minecraft/snowball.png" alt="" loading="lazy"><span>Snowball</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="distorted_discs:ow_13"><span>Ow 13</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="ow 14 distorted_discs:ow_14 ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 firework rocket">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="distorted_discs:ow_14">Ow 14</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="minecraft:firework_rocket"><img class="mc-icon-sm" src="../assets/icons/minecraft/firework_rocket.png" alt="" loading="lazy"><span>Firework Rocket</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="distorted_discs:ow_14"><span>Ow 14</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="ow 15 distorted_discs:ow_15 ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 本棚">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="distorted_discs:ow_15">Ow 15</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="minecraft:bookshelf"><img class="mc-icon-sm" src="../assets/icons/minecraft/bookshelf.png" alt="" loading="lazy"><span>本棚</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="distorted_discs:ow_15"><span>Ow 15</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="ow 16 distorted_discs:ow_16 ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 amethyst block">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="distorted_discs:ow_16">Ow 16</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="minecraft:amethyst_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/amethyst_block.png" alt="" loading="lazy"><span>Amethyst Block</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="distorted_discs:ow_16"><span>Ow 16</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="ow 17 distorted_discs:ow_17 ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 dragon head">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="distorted_discs:ow_17">Ow 17</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="minecraft:dragon_head"><img class="mc-icon-sm" src="../assets/icons/minecraft/dragon_head.png" alt="" loading="lazy"><span>Dragon Head</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="distorted_discs:ow_17"><span>Ow 17</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="ow 18 distorted_discs:ow_18 ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 bone block">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="distorted_discs:ow_18">Ow 18</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="minecraft:bone_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/bone_block.png" alt="" loading="lazy"><span>Bone Block</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="distorted_discs:ow_18"><span>Ow 18</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="calm 4 legacy_revived:calm_4 ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 classic essence">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="legacy_revived:calm_4">Calm 4</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="legacy_revived:classic_essence"><span>Classic Essence</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="legacy_revived:calm_4"><span>Calm 4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="music disc fire quark:music_disc_fire ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 orange blossom leaves">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="quark:music_disc_fire">Music Disc Fire</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="quark:orange_blossom_leaves"><span>Orange Blossom Leaves</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="quark:music_disc_fire"><span>Music Disc Fire</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="music disc rain quark:music_disc_rain ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 forgotten hat">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="quark:music_disc_rain">Music Disc Rain</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="quark:forgotten_hat"><span>Forgotten Hat</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="quark:music_disc_rain"><span>Music Disc Rain</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="music disc wind quark:music_disc_wind ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 clear shard">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="quark:music_disc_wind">Music Disc Wind</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="quark:clear_shard"><span>Clear Shard</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="quark:music_disc_wind"><span>Music Disc Wind</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="into the jungle seeds:into_the_jungle ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 sharp leaf">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="seeds:into_the_jungle">Into The Jungle</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="seeds:sharp_leaf"><span>Sharp Leaf</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="seeds:into_the_jungle"><span>Into The Jungle</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="music disc high aether:music_disc_high ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 swet ball">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="aether:music_disc_high">Music Disc High</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="aether:swet_ball"><span>Swet Ball</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="aether:music_disc_high"><span>Music Disc High</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="music disc outlaw aoa3:music_disc_outlaw ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 glaring infusion stone">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="aoa3:music_disc_outlaw">Music Disc Outlaw</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="aoa3:glaring_infusion_stone"><span>Glaring Infusion Stone</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="aoa3:music_disc_outlaw"><span>Music Disc Outlaw</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="end 01 distorted_discs:end_01 ars: エンチャント装置 支配のエッセンス ダイヤモンド ハニカム ×2 鉄インゴット ×4 chorus fruit">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="distorted_discs:end_01">End 01</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:honeycomb"><img class="mc-icon-sm" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span>ハニカム ×2</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×4</span></span><span class="item-pill" title="minecraft:chorus_fruit"><img class="mc-icon-sm" src="../assets/icons/minecraft/chorus_fruit.png" alt="" loading="lazy"><span>Chorus Fruit</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="distorted_discs:end_01"><span>End 01</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="animusnv.html">Animus: NeoVitae</a><a class="chip" href="ars_additions.html">Ars Additions</a><a class="chip" href="ars_controle.html">Ars Controle</a><a class="chip" href="ars_creo.html">Ars Creo</a><a class="chip" href="ars_elemancy.html">Ars Elemancy</a><a class="chip" href="ars_elemental.html">Ars Elemental</a><a class="chip" href="ars_nouveau.html">Ars Nouveau</a><a class="chip" href="ars_ocultas.html">Ars Ocultas</a><a class="chip" href="ars_technica.html">Ars Technica</a><a class="chip" href="ars_unification.html">Ars Unification</a><a class="chip" href="ars_zero.html">Ars Zero</a><a class="chip" href="cataclysm_spellbooks.html">Cataclysm: Spellbooks</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

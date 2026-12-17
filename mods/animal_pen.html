@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animal Pen | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / パフォーマンス・最適化 / <strong>Animal Pen</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">パフォーマンス・最適化</span>
+      <h1>Animal Pen</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">動物を1ブロックの囲いにまとめて飼育できるようにし、エンティティ由来のラグを削減</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>animal_pen</code></div>
+        <div class="meta-item"><span>バージョン</span><code>2.4.3</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>38 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>architectury</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>animal_pen-neoforge-1.21-2.4.3.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 18 / 38 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 38 件のうち、代表的な 18 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">18</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (18)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="鉄の鳥小屋 animal_pen:aviary 作業台（定形） 鎖 鎖 鎖 鎖 鎖 smooth stone slab smooth stone slab smooth stone slab">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animal_pen:aviary">鉄の鳥小屋</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鎖 (minecraft:chain)"><img class="mc-icon" src="../assets/icons/minecraft/chain.png" alt="" loading="lazy"><span class="slot-label">鎖</span></div><div class="slot" title="鎖 (minecraft:chain)"><img class="mc-icon" src="../assets/icons/minecraft/chain.png" alt="" loading="lazy"><span class="slot-label">鎖</span></div><div class="slot" title="鎖 (minecraft:chain)"><img class="mc-icon" src="../assets/icons/minecraft/chain.png" alt="" loading="lazy"><span class="slot-label">鎖</span></div><div class="slot" title="鎖 (minecraft:chain)"><img class="mc-icon" src="../assets/icons/minecraft/chain.png" alt="" loading="lazy"><span class="slot-label">鎖</span></div><div class="slot empty"></div><div class="slot" title="鎖 (minecraft:chain)"><img class="mc-icon" src="../assets/icons/minecraft/chain.png" alt="" loading="lazy"><span class="slot-label">鎖</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="鉄の鳥小屋 (animal_pen:aviary)">
+            <img class="mc-icon" src="../assets/icons/animal_pen/aviary.png" alt="" loading="lazy"><span class="slot-label">鉄の鳥小屋</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="動物用ケージ animal_pen:animal_cage 作業台（定形） 鉄格子 鉄格子 鉄格子 鉄格子 ガラス 鉄格子 鉄格子 鉄格子 鉄格子">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animal_pen:animal_cage">動物用ケージ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="ガラス (minecraft:glass)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラス</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="動物用ケージ (animal_pen:animal_cage)">
+            <img class="mc-icon" src="../assets/icons/animal_pen/animal_cage.png" alt="" loading="lazy"><span class="slot-label">動物用ケージ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="金の鳥小屋 animal_pen:gold_aviary 作業台（定形） 金塊 金インゴット 金塊 金インゴット 金インゴット smooth stone slab smooth stone slab smooth stone slab">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animal_pen:gold_aviary">金の鳥小屋</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="金塊 (minecraft:gold_nugget)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="金インゴット (minecraft:gold_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金塊 (minecraft:gold_nugget)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="金インゴット (minecraft:gold_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot empty"></div><div class="slot" title="金インゴット (minecraft:gold_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="金の鳥小屋 (animal_pen:gold_aviary)">
+            <img class="mc-icon" src="../assets/icons/animal_pen/gold_aviary.png" alt="" loading="lazy"><span class="slot-label">金の鳥小屋</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="鳥網 animal_pen:bird_catcher 作業台（定形） 糸 糸 棒 糸 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animal_pen:bird_catcher">鳥網</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="糸 (minecraft:string)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="糸 (minecraft:string)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot empty"></div><div class="slot" title="棒 (minecraft:stick)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" title="糸 (minecraft:string)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="棒 (minecraft:stick)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="鳥網 (animal_pen:bird_catcher)">
+            <img class="mc-icon" src="../assets/icons/animal_pen/bird_catcher.png" alt="" loading="lazy"><span class="slot-label">鳥網</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="銅の鳥小屋 animal_pen:copper_aviary 作業台（定形） 銅インゴット 銅インゴット 銅インゴット 銅インゴット 銅インゴット smooth stone slab smooth stone slab smooth stone slab">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animal_pen:copper_aviary">銅の鳥小屋</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="銅インゴット (minecraft:copper_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="銅インゴット (minecraft:copper_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="銅インゴット (minecraft:copper_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="銅インゴット (minecraft:copper_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot empty"></div><div class="slot" title="銅インゴット (minecraft:copper_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="銅の鳥小屋 (animal_pen:copper_aviary)">
+            <img class="mc-icon" src="../assets/icons/animal_pen/copper_aviary.png" alt="" loading="lazy"><span class="slot-label">銅の鳥小屋</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="動物用囲い animal_pen:animal_pen_oak 作業台（定形） oak fence oak fence smooth stone slab smooth stone slab smooth stone slab">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animal_pen:animal_pen_oak">動物用囲い</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="Oak Fence (minecraft:oak_fence)"><img class="mc-icon" src="../assets/icons/minecraft/oak_fence.png" alt="" loading="lazy"><span class="slot-label">Oak Fence</span></div><div class="slot empty"></div><div class="slot" title="Oak Fence (minecraft:oak_fence)"><img class="mc-icon" src="../assets/icons/minecraft/oak_fence.png" alt="" loading="lazy"><span class="slot-label">Oak Fence</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="動物用囲い (animal_pen:animal_pen_oak)">
+            <img class="mc-icon" src="../assets/icons/animal_pen/animal_pen_oak.png" alt="" loading="lazy"><span class="slot-label">動物用囲い</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="水槽 animal_pen:aquarium_block 作業台（定形） ガラス ガラス ガラス 水入りバケツ ガラス 石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animal_pen:aquarium_block">水槽</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ガラス (minecraft:glass)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラス</span></div><div class="slot empty"></div><div class="slot" title="ガラス (minecraft:glass)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラス</span></div><div class="slot" title="ガラス (minecraft:glass)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラス</span></div><div class="slot" title="水入りバケツ (minecraft:water_bucket)"><img class="mc-icon" src="../assets/icons/minecraft/water_bucket.png" alt="" loading="lazy"><span class="slot-label">水入りバケツ</span></div><div class="slot" title="ガラス (minecraft:glass)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラス</span></div><div class="slot empty"></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="水槽 (animal_pen:aquarium_block)">
+            <img class="mc-icon" src="../assets/icons/animal_pen/aquarium_block.png" alt="" loading="lazy"><span class="slot-label">水槽</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="動物用囲い animal_pen:animal_pen_birch 作業台（定形） birch fence birch fence smooth stone slab smooth stone slab smooth stone slab">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animal_pen:animal_pen_birch">動物用囲い</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="Birch Fence (minecraft:birch_fence)"><img class="mc-icon" src="../assets/icons/minecraft/birch_fence.png" alt="" loading="lazy"><span class="slot-label">Birch Fence</span></div><div class="slot empty"></div><div class="slot" title="Birch Fence (minecraft:birch_fence)"><img class="mc-icon" src="../assets/icons/minecraft/birch_fence.png" alt="" loading="lazy"><span class="slot-label">Birch Fence</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="動物用囲い (animal_pen:animal_pen_birch)">
+            <img class="mc-icon" src="../assets/icons/animal_pen/animal_pen_birch.png" alt="" loading="lazy"><span class="slot-label">動物用囲い</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="動物用囲い animal_pen:animal_pen_acacia 作業台（定形） acacia fence acacia fence smooth stone slab smooth stone slab smooth stone slab">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animal_pen:animal_pen_acacia">動物用囲い</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="Acacia Fence (minecraft:acacia_fence)"><img class="mc-icon" src="../assets/icons/minecraft/acacia_fence.png" alt="" loading="lazy"><span class="slot-label">Acacia Fence</span></div><div class="slot empty"></div><div class="slot" title="Acacia Fence (minecraft:acacia_fence)"><img class="mc-icon" src="../assets/icons/minecraft/acacia_fence.png" alt="" loading="lazy"><span class="slot-label">Acacia Fence</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="動物用囲い (animal_pen:animal_pen_acacia)">
+            <img class="mc-icon" src="../assets/icons/animal_pen/animal_pen_acacia.png" alt="" loading="lazy"><span class="slot-label">動物用囲い</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="動物用囲い animal_pen:animal_pen_bamboo 作業台（定形） bamboo fence bamboo fence smooth stone slab smooth stone slab smooth stone slab">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animal_pen:animal_pen_bamboo">動物用囲い</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="Bamboo Fence (minecraft:bamboo_fence)"><img class="mc-icon" src="../assets/icons/minecraft/bamboo_fence.png" alt="" loading="lazy"><span class="slot-label">Bamboo Fence</span></div><div class="slot empty"></div><div class="slot" title="Bamboo Fence (minecraft:bamboo_fence)"><img class="mc-icon" src="../assets/icons/minecraft/bamboo_fence.png" alt="" loading="lazy"><span class="slot-label">Bamboo Fence</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="動物用囲い (animal_pen:animal_pen_bamboo)">
+            <img class="mc-icon" src="../assets/icons/animal_pen/animal_pen_bamboo.png" alt="" loading="lazy"><span class="slot-label">動物用囲い</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="動物用囲い animal_pen:animal_pen_cherry 作業台（定形） cherry fence cherry fence smooth stone slab smooth stone slab smooth stone slab">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animal_pen:animal_pen_cherry">動物用囲い</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="Cherry Fence (minecraft:cherry_fence)"><img class="mc-icon" src="../assets/icons/minecraft/cherry_fence.png" alt="" loading="lazy"><span class="slot-label">Cherry Fence</span></div><div class="slot empty"></div><div class="slot" title="Cherry Fence (minecraft:cherry_fence)"><img class="mc-icon" src="../assets/icons/minecraft/cherry_fence.png" alt="" loading="lazy"><span class="slot-label">Cherry Fence</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="動物用囲い (animal_pen:animal_pen_cherry)">
+            <img class="mc-icon" src="../assets/icons/animal_pen/animal_pen_cherry.png" alt="" loading="lazy"><span class="slot-label">動物用囲い</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="動物用囲い animal_pen:animal_pen_jungle 作業台（定形） jungle fence jungle fence smooth stone slab smooth stone slab smooth stone slab">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animal_pen:animal_pen_jungle">動物用囲い</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="Jungle Fence (minecraft:jungle_fence)"><img class="mc-icon" src="../assets/icons/minecraft/jungle_fence.png" alt="" loading="lazy"><span class="slot-label">Jungle Fence</span></div><div class="slot empty"></div><div class="slot" title="Jungle Fence (minecraft:jungle_fence)"><img class="mc-icon" src="../assets/icons/minecraft/jungle_fence.png" alt="" loading="lazy"><span class="slot-label">Jungle Fence</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="動物用囲い (animal_pen:animal_pen_jungle)">
+            <img class="mc-icon" src="../assets/icons/animal_pen/animal_pen_jungle.png" alt="" loading="lazy"><span class="slot-label">動物用囲い</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="動物用囲い animal_pen:animal_pen_spruce 作業台（定形） spruce fence spruce fence smooth stone slab smooth stone slab smooth stone slab">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animal_pen:animal_pen_spruce">動物用囲い</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="Spruce Fence (minecraft:spruce_fence)"><img class="mc-icon" src="../assets/icons/minecraft/spruce_fence.png" alt="" loading="lazy"><span class="slot-label">Spruce Fence</span></div><div class="slot empty"></div><div class="slot" title="Spruce Fence (minecraft:spruce_fence)"><img class="mc-icon" src="../assets/icons/minecraft/spruce_fence.png" alt="" loading="lazy"><span class="slot-label">Spruce Fence</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="動物用囲い (animal_pen:animal_pen_spruce)">
+            <img class="mc-icon" src="../assets/icons/animal_pen/animal_pen_spruce.png" alt="" loading="lazy"><span class="slot-label">動物用囲い</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="動物用囲い animal_pen:animal_pen_warped 作業台（定形） warped fence warped fence smooth stone slab smooth stone slab smooth stone slab">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animal_pen:animal_pen_warped">動物用囲い</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="Warped Fence (minecraft:warped_fence)"><img class="mc-icon" src="../assets/icons/minecraft/warped_fence.png" alt="" loading="lazy"><span class="slot-label">Warped Fence</span></div><div class="slot empty"></div><div class="slot" title="Warped Fence (minecraft:warped_fence)"><img class="mc-icon" src="../assets/icons/minecraft/warped_fence.png" alt="" loading="lazy"><span class="slot-label">Warped Fence</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="動物用囲い (animal_pen:animal_pen_warped)">
+            <img class="mc-icon" src="../assets/icons/animal_pen/animal_pen_warped.png" alt="" loading="lazy"><span class="slot-label">動物用囲い</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="動物用囲い animal_pen:animal_pen_crimson 作業台（定形） crimson fence crimson fence smooth stone slab smooth stone slab smooth stone slab">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animal_pen:animal_pen_crimson">動物用囲い</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="Crimson Fence (minecraft:crimson_fence)"><img class="mc-icon" src="../assets/icons/minecraft/crimson_fence.png" alt="" loading="lazy"><span class="slot-label">Crimson Fence</span></div><div class="slot empty"></div><div class="slot" title="Crimson Fence (minecraft:crimson_fence)"><img class="mc-icon" src="../assets/icons/minecraft/crimson_fence.png" alt="" loading="lazy"><span class="slot-label">Crimson Fence</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="動物用囲い (animal_pen:animal_pen_crimson)">
+            <img class="mc-icon" src="../assets/icons/animal_pen/animal_pen_crimson.png" alt="" loading="lazy"><span class="slot-label">動物用囲い</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="動物用囲い animal_pen:animal_pen_dark_oak 作業台（定形） dark oak fence dark oak fence smooth stone slab smooth stone slab smooth stone slab">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animal_pen:animal_pen_dark_oak">動物用囲い</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="Dark Oak Fence (minecraft:dark_oak_fence)"><img class="mc-icon" src="../assets/icons/minecraft/dark_oak_fence.png" alt="" loading="lazy"><span class="slot-label">Dark Oak Fence</span></div><div class="slot empty"></div><div class="slot" title="Dark Oak Fence (minecraft:dark_oak_fence)"><img class="mc-icon" src="../assets/icons/minecraft/dark_oak_fence.png" alt="" loading="lazy"><span class="slot-label">Dark Oak Fence</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="動物用囲い (animal_pen:animal_pen_dark_oak)">
+            <img class="mc-icon" src="../assets/icons/animal_pen/animal_pen_dark_oak.png" alt="" loading="lazy"><span class="slot-label">動物用囲い</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="動物用囲い animal_pen:animal_pen_mangrove 作業台（定形） mangrove fence mangrove fence smooth stone slab smooth stone slab smooth stone slab">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animal_pen:animal_pen_mangrove">動物用囲い</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="Mangrove Fence (minecraft:mangrove_fence)"><img class="mc-icon" src="../assets/icons/minecraft/mangrove_fence.png" alt="" loading="lazy"><span class="slot-label">Mangrove Fence</span></div><div class="slot empty"></div><div class="slot" title="Mangrove Fence (minecraft:mangrove_fence)"><img class="mc-icon" src="../assets/icons/minecraft/mangrove_fence.png" alt="" loading="lazy"><span class="slot-label">Mangrove Fence</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div><div class="slot" title="Smooth Stone Slab (minecraft:smooth_stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/smooth_stone_slab.png" alt="" loading="lazy"><span class="slot-label">Smooth Stone Slab</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="動物用囲い (animal_pen:animal_pen_mangrove)">
+            <img class="mc-icon" src="../assets/icons/animal_pen/animal_pen_mangrove.png" alt="" loading="lazy"><span class="slot-label">動物用囲い</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="水入り瓶 animal_pen:water_animal_container 作業台（定形） glass pane 鉄インゴット glass pane glass pane glass pane glass pane glass pane glass pane">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animal_pen:water_animal_container">水入り瓶</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Glass Pane (minecraft:glass_pane)"><img class="mc-icon" src="../assets/icons/minecraft/glass_pane.png" alt="" loading="lazy"><span class="slot-label">Glass Pane</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="Glass Pane (minecraft:glass_pane)"><img class="mc-icon" src="../assets/icons/minecraft/glass_pane.png" alt="" loading="lazy"><span class="slot-label">Glass Pane</span></div><div class="slot" title="Glass Pane (minecraft:glass_pane)"><img class="mc-icon" src="../assets/icons/minecraft/glass_pane.png" alt="" loading="lazy"><span class="slot-label">Glass Pane</span></div><div class="slot empty"></div><div class="slot" title="Glass Pane (minecraft:glass_pane)"><img class="mc-icon" src="../assets/icons/minecraft/glass_pane.png" alt="" loading="lazy"><span class="slot-label">Glass Pane</span></div><div class="slot" title="Glass Pane (minecraft:glass_pane)"><img class="mc-icon" src="../assets/icons/minecraft/glass_pane.png" alt="" loading="lazy"><span class="slot-label">Glass Pane</span></div><div class="slot" title="Glass Pane (minecraft:glass_pane)"><img class="mc-icon" src="../assets/icons/minecraft/glass_pane.png" alt="" loading="lazy"><span class="slot-label">Glass Pane</span></div><div class="slot" title="Glass Pane (minecraft:glass_pane)"><img class="mc-icon" src="../assets/icons/minecraft/glass_pane.png" alt="" loading="lazy"><span class="slot-label">Glass Pane</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="水入り瓶 (animal_pen:water_animal_container)">
+            <img class="mc-icon" src="../assets/icons/animal_pen/water_animal_container.png" alt="" loading="lazy"><span class="slot-label">水入り瓶</span>
+          </div>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="accelerateddecay.html">Accelerated Decay</a><a class="chip" href="aiimprovements.html">AI-Improvements</a><a class="chip" href="alltheleaks.html">All The Leaks</a><a class="chip" href="alternate_current.html">Alternate Current</a><a class="chip" href="asynclogger.html">Async Logger</a><a class="chip" href="clumps.html">Clumps</a><a class="chip" href="c2me.html">Concurrent Chunk Management Engine</a><a class="chip" href="entityculling.html">EntityCulling</a><a class="chip" href="fastpaintings.html">Fast Paintings</a><a class="chip" href="fastsuite.html">Fast Suite</a><a class="chip" href="fastbench.html">Fast Workbench</a><a class="chip" href="fastfurnace.html">FastFurnace</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

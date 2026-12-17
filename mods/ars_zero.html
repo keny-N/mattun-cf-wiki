@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ars Zero | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 魔法 / <strong>Ars Zero</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">魔法</span>
+      <h1>Ars Zero</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">時間的コンテキストを活かした杖ベースの詠唱システムをArs Nouveauに追加</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>ars_zero</code></div>
+        <div class="meta-item"><span>バージョン</span><code>2.0.2</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>54 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>ars_nouveau, curios, terrablender, ars_elemental</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>ars_zero-1.21.1-2.0.2.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 23 / 54 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 54 件のうち、代表的な 23 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">23</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="Ars: エンチャント装置">Ars: エンチャント装置 (8)</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (4)</button><button class="chip type-chip" data-type="dye">dye (4)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (3)</button><button class="chip type-chip" data-type="staff upgrade">staff upgrade (2)</button><button class="chip type-chip" data-type="Ars: 注入室（Imbuement）">Ars: 注入室（Imbuement） (1)</button><button class="chip type-chip" data-type="book upgrade">book upgrade (1)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="骨のチェスト ars_zero:bone_chest 作業台（定形） bone block bone block bone block bone block bone block bone block bone block bone block">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_zero:bone_chest">骨のチェスト ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Bone Block (minecraft:bone_block)"><img class="mc-icon" src="../assets/icons/minecraft/bone_block.png" alt="" loading="lazy"><span class="slot-label">Bone Block</span></div><div class="slot" title="Bone Block (minecraft:bone_block)"><img class="mc-icon" src="../assets/icons/minecraft/bone_block.png" alt="" loading="lazy"><span class="slot-label">Bone Block</span></div><div class="slot" title="Bone Block (minecraft:bone_block)"><img class="mc-icon" src="../assets/icons/minecraft/bone_block.png" alt="" loading="lazy"><span class="slot-label">Bone Block</span></div><div class="slot" title="Bone Block (minecraft:bone_block)"><img class="mc-icon" src="../assets/icons/minecraft/bone_block.png" alt="" loading="lazy"><span class="slot-label">Bone Block</span></div><div class="slot empty"></div><div class="slot" title="Bone Block (minecraft:bone_block)"><img class="mc-icon" src="../assets/icons/minecraft/bone_block.png" alt="" loading="lazy"><span class="slot-label">Bone Block</span></div><div class="slot" title="Bone Block (minecraft:bone_block)"><img class="mc-icon" src="../assets/icons/minecraft/bone_block.png" alt="" loading="lazy"><span class="slot-label">Bone Block</span></div><div class="slot" title="Bone Block (minecraft:bone_block)"><img class="mc-icon" src="../assets/icons/minecraft/bone_block.png" alt="" loading="lazy"><span class="slot-label">Bone Block</span></div><div class="slot" title="Bone Block (minecraft:bone_block)"><img class="mc-icon" src="../assets/icons/minecraft/bone_block.png" alt="" loading="lazy"><span class="slot-label">Bone Block</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="骨のチェスト ×8 (ars_zero:bone_chest)">
+            <img class="mc-icon" src="../assets/icons/ars_zero/bone_chest.png" alt="" loading="lazy"><span class="slot-label">骨のチェスト ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="アーチウッドの棒 ars_zero:archwood_rod 作業台（定形） #logs/archwood #logs/archwood #logs/archwood">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_zero:archwood_rod">アーチウッドの棒</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="#logs/archwood (#c:logs/archwood)"><span class="slot-label">#logs/archwood</span></div><div class="slot empty"></div><div class="slot" title="#logs/archwood (#c:logs/archwood)"><span class="slot-label">#logs/archwood</span></div><div class="slot empty"></div><div class="slot" title="#logs/archwood (#c:logs/archwood)"><span class="slot-label">#logs/archwood</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="アーチウッドの棒 (ars_zero:archwood_rod)">
+            <img class="mc-icon" src="../assets/icons/ars_zero/archwood_rod.png" alt="" loading="lazy"><span class="slot-label">アーチウッドの棒</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="くすんだサークレット ars_zero:dull_circlet 作業台（定形） ソースジェム 鉄インゴット 鉄インゴット 鉄インゴット 鉄インゴット 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_zero:dull_circlet">くすんだサークレット</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="ソースジェム (ars_nouveau:source_gem)"><img class="mc-icon" src="../assets/icons/ars_nouveau/source_gem.png" alt="" loading="lazy"><span class="slot-label">ソースジェム</span></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="くすんだサークレット (ars_zero:dull_circlet)">
+            <img class="mc-icon" src="../assets/icons/ars_zero/dull_circlet.png" alt="" loading="lazy"><span class="slot-label">くすんだサークレット</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="呪文詠唱者の台座 ars_zero:staff_display 作業台（定形） ソースストーン 本 ソースストーン 金塊 アーチウッドの棒 金塊 金塊 ソースストーン 金塊">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_zero:staff_display">呪文詠唱者の台座 ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ソースストーン (ars_nouveau:sourcestone)"><img class="mc-icon" src="../assets/icons/ars_nouveau/sourcestone.png" alt="" loading="lazy"><span class="slot-label">ソースストーン</span></div><div class="slot" title="本 (minecraft:book)"><img class="mc-icon" src="../assets/icons/minecraft/book.png" alt="" loading="lazy"><span class="slot-label">本</span></div><div class="slot" title="ソースストーン (ars_nouveau:sourcestone)"><img class="mc-icon" src="../assets/icons/ars_nouveau/sourcestone.png" alt="" loading="lazy"><span class="slot-label">ソースストーン</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="アーチウッドの棒 (ars_zero:archwood_rod)"><img class="mc-icon" src="../assets/icons/ars_zero/archwood_rod.png" alt="" loading="lazy"><span class="slot-label">アーチウッドの棒</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="ソースストーン (ars_nouveau:sourcestone)"><img class="mc-icon" src="../assets/icons/ars_nouveau/sourcestone.png" alt="" loading="lazy"><span class="slot-label">ソースストーン</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="呪文詠唱者の台座 ×4 (ars_zero:staff_display)">
+            <img class="mc-icon" src="../assets/icons/ars_zero/staff_display.png" alt="" loading="lazy"><span class="slot-label">呪文詠唱者の台座 ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="フェイズド・オーブ ars_zero:multiphase_orb 作業台（不定形） エンダーパール ×3 エメラルド ×2 totem of undying ネザースター ウィルデンの供物 ソースジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_zero:multiphase_orb">フェイズド・オーブ</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:ender_pearls"><img class="mc-icon-sm" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span>エンダーパール ×3</span></span><span class="item-pill" title="#c:gems/emerald"><img class="mc-icon-sm" src="../assets/icons/minecraft/emerald.png" alt="" loading="lazy"><span>エメラルド ×2</span></span><span class="item-pill" title="minecraft:totem_of_undying"><img class="mc-icon-sm" src="../assets/icons/minecraft/totem_of_undying.png" alt="" loading="lazy"><span>Totem Of Undying</span></span><span class="item-pill" title="minecraft:nether_star"><img class="mc-icon-sm" src="../assets/icons/minecraft/nether_star.png" alt="" loading="lazy"><span>ネザースター</span></span><span class="item-pill" title="ars_nouveau:wilden_tribute"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/wilden_tribute.png" alt="" loading="lazy"><span>ウィルデンの供物</span></span><span class="item-pill" title="ars_nouveau:source_gem"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/source_gem.png" alt="" loading="lazy"><span>ソースジェム</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_zero:multiphase_orb"><img class="mc-icon-sm" src="../assets/icons/ars_zero/multiphase_orb.png" alt="" loading="lazy"><span>フェイズド・オーブ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="アークウッドの木材 ars_nouveau:archwood_planks 作業台（不定形） 枯れたアーチウッドの丸太">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:archwood_planks">アークウッドの木材 ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_zero:blight_archwood_log"><img class="mc-icon-sm" src="../assets/icons/ars_zero/blight_archwood_log.png" alt="" loading="lazy"><span>枯れたアーチウッドの丸太</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:archwood_planks"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/archwood_planks.png" alt="" loading="lazy"><span>アークウッドの木材 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="初心者用呪文の杖 ars_zero:novice_spell_staff 作業台（不定形） アーチウッドの棒 鉄のシャベル 鉄のツルハシ 鉄の斧 鉄の剣">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_zero:novice_spell_staff">初心者用呪文の杖</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_zero:archwood_rod"><img class="mc-icon-sm" src="../assets/icons/ars_zero/archwood_rod.png" alt="" loading="lazy"><span>アーチウッドの棒</span></span><span class="item-pill" title="minecraft:iron_shovel"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_shovel.png" alt="" loading="lazy"><span>鉄のシャベル</span></span><span class="item-pill" title="minecraft:iron_pickaxe"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_pickaxe.png" alt="" loading="lazy"><span>鉄のツルハシ</span></span><span class="item-pill" title="minecraft:iron_axe"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_axe.png" alt="" loading="lazy"><span>鉄の斧</span></span><span class="item-pill" title="minecraft:iron_sword"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_sword.png" alt="" loading="lazy"><span>鉄の剣</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_zero:novice_spell_staff"><img class="mc-icon-sm" src="../assets/icons/ars_zero/novice_spell_staff.png" alt="" loading="lazy"><span>初心者用呪文の杖</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="ヴォルテックス・ゲイル ars_zero:air_filial ars: エンチャント装置 風のエッセンス ファントムの皮膜 羽根 breeze rod ソースジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_zero:air_filial">ヴォルテックス・ゲイル</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:air_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/air_essence.png" alt="" loading="lazy"><span>風のエッセンス</span></span><span class="item-pill" title="minecraft:phantom_membrane"><img class="mc-icon-sm" src="../assets/icons/minecraft/phantom_membrane.png" alt="" loading="lazy"><span>ファントムの皮膜</span></span><span class="item-pill" title="minecraft:feather"><img class="mc-icon-sm" src="../assets/icons/minecraft/feather.png" alt="" loading="lazy"><span>羽根</span></span><span class="item-pill" title="minecraft:breeze_rod"><img class="mc-icon-sm" src="../assets/icons/minecraft/breeze_rod.png" alt="" loading="lazy"><span>Breeze Rod</span></span><span class="item-pill" title="ars_nouveau:source_gem"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/source_gem.png" alt="" loading="lazy"><span>ソースジェム</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_zero:air_filial"><span>ヴォルテックス・ゲイル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="エンバークラスト ars_zero:fire_filial ars: エンチャント装置 火のエッセンス 溶岩バケツ ブレイズロッド ネザライトインゴット ソースジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_zero:fire_filial">エンバークラスト</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:fire_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/fire_essence.png" alt="" loading="lazy"><span>火のエッセンス</span></span><span class="item-pill" title="minecraft:lava_bucket"><img class="mc-icon-sm" src="../assets/icons/minecraft/lava_bucket.png" alt="" loading="lazy"><span>溶岩バケツ</span></span><span class="item-pill" title="minecraft:blaze_rod"><img class="mc-icon-sm" src="../assets/icons/minecraft/blaze_rod.png" alt="" loading="lazy"><span>ブレイズロッド</span></span><span class="item-pill" title="minecraft:netherite_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span>ネザライトインゴット</span></span><span class="item-pill" title="ars_nouveau:source_gem"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/source_gem.png" alt="" loading="lazy"><span>ソースジェム</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_zero:fire_filial"><span>エンバークラスト</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="オークハート ars_zero:earth_filial ars: エンチャント装置 土のエッセンス オークの原木 エメラルド moss block ソースジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_zero:earth_filial">オークハート</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:earth_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/earth_essence.png" alt="" loading="lazy"><span>土のエッセンス</span></span><span class="item-pill" title="minecraft:oak_log"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_log.png" alt="" loading="lazy"><span>オークの原木</span></span><span class="item-pill" title="minecraft:emerald"><img class="mc-icon-sm" src="../assets/icons/minecraft/emerald.png" alt="" loading="lazy"><span>エメラルド</span></span><span class="item-pill" title="minecraft:moss_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/moss_block.png" alt="" loading="lazy"><span>Moss Block</span></span><span class="item-pill" title="ars_nouveau:source_gem"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/source_gem.png" alt="" loading="lazy"><span>ソースジェム</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_zero:earth_filial"><span>オークハート</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="海の十字架 ars_zero:water_filial ars: エンチャント装置 水のエッセンス heart of the sea 水入りバケツ プリズマリンの欠片 ソースジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_zero:water_filial">海の十字架</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:water_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/water_essence.png" alt="" loading="lazy"><span>水のエッセンス</span></span><span class="item-pill" title="minecraft:heart_of_the_sea"><img class="mc-icon-sm" src="../assets/icons/minecraft/heart_of_the_sea.png" alt="" loading="lazy"><span>Heart Of The Sea</span></span><span class="item-pill" title="minecraft:water_bucket"><img class="mc-icon-sm" src="../assets/icons/minecraft/water_bucket.png" alt="" loading="lazy"><span>水入りバケツ</span></span><span class="item-pill" title="minecraft:prismarine_shard"><img class="mc-icon-sm" src="../assets/icons/minecraft/prismarine_shard.png" alt="" loading="lazy"><span>プリズマリンの欠片</span></span><span class="item-pill" title="ars_nouveau:source_gem"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/source_gem.png" alt="" loading="lazy"><span>ソースジェム</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_zero:water_filial"><span>海の十字架</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="クルーシブル ars_zero:abjuration_filial ars: エンチャント装置 禁断のエッセンス ネザークォーツ shield アメジストの欠片 ソースジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_zero:abjuration_filial">クルーシブル</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:abjuration_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/abjuration_essence.png" alt="" loading="lazy"><span>禁断のエッセンス</span></span><span class="item-pill" title="minecraft:quartz"><img class="mc-icon-sm" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span>ネザークォーツ</span></span><span class="item-pill" title="minecraft:shield"><img class="mc-icon-sm" src="../assets/icons/minecraft/shield.png" alt="" loading="lazy"><span>Shield</span></span><span class="item-pill" title="minecraft:amethyst_shard"><img class="mc-icon-sm" src="../assets/icons/minecraft/amethyst_shard.png" alt="" loading="lazy"><span>アメジストの欠片</span></span><span class="item-pill" title="ars_nouveau:source_gem"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/source_gem.png" alt="" loading="lazy"><span>ソースジェム</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_zero:abjuration_filial"><span>クルーシブル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="納骨堂の紋章 ars_zero:necromancy_filial ars: エンチャント装置 魂のエッセンス wither skeleton skull 骨 残響の欠片 ソースジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_zero:necromancy_filial">納骨堂の紋章</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_elemental:anima_essence"><span>魂のエッセンス</span></span><span class="item-pill" title="minecraft:wither_skeleton_skull"><img class="mc-icon-sm" src="../assets/icons/minecraft/wither_skeleton_skull.png" alt="" loading="lazy"><span>Wither Skeleton Skull</span></span><span class="item-pill" title="minecraft:bone"><img class="mc-icon-sm" src="../assets/icons/minecraft/bone.png" alt="" loading="lazy"><span>骨</span></span><span class="item-pill" title="minecraft:echo_shard"><img class="mc-icon-sm" src="../assets/icons/minecraft/echo_shard.png" alt="" loading="lazy"><span>残響の欠片</span></span><span class="item-pill" title="ars_nouveau:source_gem"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/source_gem.png" alt="" loading="lazy"><span>ソースジェム</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_zero:necromancy_filial"><span>納骨堂の紋章</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="ソウルウェル ars_zero:conjuration_filial ars: エンチャント装置 魔術のエッセンス ダイヤモンド totem of undying 卵 ソースジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_zero:conjuration_filial">ソウルウェル</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:conjuration_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/conjuration_essence.png" alt="" loading="lazy"><span>魔術のエッセンス</span></span><span class="item-pill" title="minecraft:diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span><span class="item-pill" title="minecraft:totem_of_undying"><img class="mc-icon-sm" src="../assets/icons/minecraft/totem_of_undying.png" alt="" loading="lazy"><span>Totem Of Undying</span></span><span class="item-pill" title="minecraft:egg"><img class="mc-icon-sm" src="../assets/icons/minecraft/egg.png" alt="" loading="lazy"><span>卵</span></span><span class="item-pill" title="ars_nouveau:source_gem"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/source_gem.png" alt="" loading="lazy"><span>ソースジェム</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_zero:conjuration_filial"><span>ソウルウェル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="中手骨 ars_zero:manipulation_filial ars: エンチャント装置 支配のエッセンス レッドストーンダスト エンダーパール 糸 ソースジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_zero:manipulation_filial">中手骨</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="minecraft:redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーンダスト</span></span><span class="item-pill" title="minecraft:ender_pearl"><img class="mc-icon-sm" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span>エンダーパール</span></span><span class="item-pill" title="minecraft:string"><img class="mc-icon-sm" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span>糸</span></span><span class="item-pill" title="ars_nouveau:source_gem"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/source_gem.png" alt="" loading="lazy"><span>ソースジェム</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_zero:manipulation_filial"><span>中手骨</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: 注入室（Imbuement）" data-search="多相呪文砲塔 ars_zero:multiphase_spell_turret ars: 注入室（imbuement） フェイズド・オーブ 基本スペルタレット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_zero:multiphase_spell_turret">多相呪文砲塔</span>
+        <span class="badge">Ars: 注入室（Imbuement）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_zero:multiphase_orb"><img class="mc-icon-sm" src="../assets/icons/ars_zero/multiphase_orb.png" alt="" loading="lazy"><span>フェイズド・オーブ</span></span><span class="item-pill" title="ars_nouveau:basic_spell_turret"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/basic_spell_turret.png" alt="" loading="lazy"><span>基本スペルタレット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_zero:multiphase_spell_turret"><img class="mc-icon-sm" src="../assets/icons/ars_zero/multiphase_spell_turret.png" alt="" loading="lazy"><span>多相呪文砲塔</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="book upgrade" data-search="プシオンのサークレット ars_zero:spellcasting_circlet book upgrade くすんだサークレット エンダーパール ×3 エメラルド ×2 totem of undying ネザースター ウィルデンの供物">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_zero:spellcasting_circlet">プシオンのサークレット</span>
+        <span class="badge">book upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_zero:dull_circlet"><img class="mc-icon-sm" src="../assets/icons/ars_zero/dull_circlet.png" alt="" loading="lazy"><span>くすんだサークレット</span></span><span class="item-pill" title="#c:ender_pearls"><img class="mc-icon-sm" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span>エンダーパール ×3</span></span><span class="item-pill" title="#c:gems/emerald"><img class="mc-icon-sm" src="../assets/icons/minecraft/emerald.png" alt="" loading="lazy"><span>エメラルド ×2</span></span><span class="item-pill" title="minecraft:totem_of_undying"><img class="mc-icon-sm" src="../assets/icons/minecraft/totem_of_undying.png" alt="" loading="lazy"><span>Totem Of Undying</span></span><span class="item-pill" title="minecraft:nether_star"><img class="mc-icon-sm" src="../assets/icons/minecraft/nether_star.png" alt="" loading="lazy"><span>ネザースター</span></span><span class="item-pill" title="ars_nouveau:wilden_tribute"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/wilden_tribute.png" alt="" loading="lazy"><span>ウィルデンの供物</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_zero:spellcasting_circlet"><img class="mc-icon-sm" src="../assets/icons/ars_zero/spellcasting_circlet.png" alt="" loading="lazy"><span>プシオンのサークレット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dye" data-search="魔導士の呪文杖 ars_zero:mage_spell_staff dye 任意の染料 魔導士の呪文杖">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_zero:mage_spell_staff">魔導士の呪文杖</span>
+        <span class="badge">dye</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dyes"><img class="mc-icon-sm" src="../assets/icons/minecraft/red_dye.png" alt="" loading="lazy"><span>任意の染料</span></span><span class="item-pill" title="ars_zero:mage_spell_staff"><img class="mc-icon-sm" src="../assets/icons/ars_zero/mage_spell_staff.png" alt="" loading="lazy"><span>魔導士の呪文杖</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_zero:mage_spell_staff"><img class="mc-icon-sm" src="../assets/icons/ars_zero/mage_spell_staff.png" alt="" loading="lazy"><span>魔導士の呪文杖</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dye" data-search="初心者用呪文の杖 ars_zero:novice_spell_staff dye 任意の染料 初心者用呪文の杖">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_zero:novice_spell_staff">初心者用呪文の杖</span>
+        <span class="badge">dye</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dyes"><img class="mc-icon-sm" src="../assets/icons/minecraft/red_dye.png" alt="" loading="lazy"><span>任意の染料</span></span><span class="item-pill" title="ars_zero:novice_spell_staff"><img class="mc-icon-sm" src="../assets/icons/ars_zero/novice_spell_staff.png" alt="" loading="lazy"><span>初心者用呪文の杖</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_zero:novice_spell_staff"><img class="mc-icon-sm" src="../assets/icons/ars_zero/novice_spell_staff.png" alt="" loading="lazy"><span>初心者用呪文の杖</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dye" data-search="大魔導師の呪文杖 ars_zero:archmage_spell_staff dye 任意の染料 大魔導師の呪文杖">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_zero:archmage_spell_staff">大魔導師の呪文杖</span>
+        <span class="badge">dye</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dyes"><img class="mc-icon-sm" src="../assets/icons/minecraft/red_dye.png" alt="" loading="lazy"><span>任意の染料</span></span><span class="item-pill" title="ars_zero:archmage_spell_staff"><img class="mc-icon-sm" src="../assets/icons/ars_zero/archmage_spell_staff.png" alt="" loading="lazy"><span>大魔導師の呪文杖</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_zero:archmage_spell_staff"><img class="mc-icon-sm" src="../assets/icons/ars_zero/archmage_spell_staff.png" alt="" loading="lazy"><span>大魔導師の呪文杖</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dye" data-search="クリエイティブ・スペルスタッフ ars_zero:creative_spell_staff dye 任意の染料 クリエイティブ・スペルスタッフ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_zero:creative_spell_staff">クリエイティブ・スペルスタッフ</span>
+        <span class="badge">dye</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dyes"><img class="mc-icon-sm" src="../assets/icons/minecraft/red_dye.png" alt="" loading="lazy"><span>任意の染料</span></span><span class="item-pill" title="ars_zero:creative_spell_staff"><img class="mc-icon-sm" src="../assets/icons/ars_zero/creative_spell_staff.png" alt="" loading="lazy"><span>クリエイティブ・スペルスタッフ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_zero:creative_spell_staff"><img class="mc-icon-sm" src="../assets/icons/ars_zero/creative_spell_staff.png" alt="" loading="lazy"><span>クリエイティブ・スペルスタッフ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="staff upgrade" data-search="魔導士の呪文杖 ars_zero:mage_spell_staff staff upgrade 初心者用呪文の杖 #obsidians ダイヤモンド ×3 quartz block ×2 ブレイズロッド ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_zero:mage_spell_staff">魔導士の呪文杖</span>
+        <span class="badge">staff upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_zero:novice_spell_staff"><img class="mc-icon-sm" src="../assets/icons/ars_zero/novice_spell_staff.png" alt="" loading="lazy"><span>初心者用呪文の杖</span></span><span class="item-pill" title="#c:obsidians"><span>#obsidians</span></span><span class="item-pill" title="#c:gems/diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド ×3</span></span><span class="item-pill" title="minecraft:quartz_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/quartz_block.png" alt="" loading="lazy"><span>Quartz Block ×2</span></span><span class="item-pill" title="#c:rods/blaze"><img class="mc-icon-sm" src="../assets/icons/minecraft/blaze_rod.png" alt="" loading="lazy"><span>ブレイズロッド ×2</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_zero:mage_spell_staff"><img class="mc-icon-sm" src="../assets/icons/ars_zero/mage_spell_staff.png" alt="" loading="lazy"><span>魔導士の呪文杖</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="staff upgrade" data-search="大魔導師の呪文杖 ars_zero:archmage_spell_staff staff upgrade 魔導士の呪文杖 エンダーパール ×3 エメラルド ×2 totem of undying ネザースター ウィルデンの供物">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_zero:archmage_spell_staff">大魔導師の呪文杖</span>
+        <span class="badge">staff upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_zero:mage_spell_staff"><img class="mc-icon-sm" src="../assets/icons/ars_zero/mage_spell_staff.png" alt="" loading="lazy"><span>魔導士の呪文杖</span></span><span class="item-pill" title="#c:ender_pearls"><img class="mc-icon-sm" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span>エンダーパール ×3</span></span><span class="item-pill" title="#c:gems/emerald"><img class="mc-icon-sm" src="../assets/icons/minecraft/emerald.png" alt="" loading="lazy"><span>エメラルド ×2</span></span><span class="item-pill" title="minecraft:totem_of_undying"><img class="mc-icon-sm" src="../assets/icons/minecraft/totem_of_undying.png" alt="" loading="lazy"><span>Totem Of Undying</span></span><span class="item-pill" title="minecraft:nether_star"><img class="mc-icon-sm" src="../assets/icons/minecraft/nether_star.png" alt="" loading="lazy"><span>ネザースター</span></span><span class="item-pill" title="ars_nouveau:wilden_tribute"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/wilden_tribute.png" alt="" loading="lazy"><span>ウィルデンの供物</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_zero:archmage_spell_staff"><img class="mc-icon-sm" src="../assets/icons/ars_zero/archmage_spell_staff.png" alt="" loading="lazy"><span>大魔導師の呪文杖</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="animusnv.html">Animus: NeoVitae</a><a class="chip" href="ars_additions.html">Ars Additions</a><a class="chip" href="ars_controle.html">Ars Controle</a><a class="chip" href="ars_creo.html">Ars Creo</a><a class="chip" href="ars_elemancy.html">Ars Elemancy</a><a class="chip" href="ars_elemental.html">Ars Elemental</a><a class="chip" href="ars_musique.html">Ars Musique</a><a class="chip" href="ars_nouveau.html">Ars Nouveau</a><a class="chip" href="ars_ocultas.html">Ars Ocultas</a><a class="chip" href="ars_technica.html">Ars Technica</a><a class="chip" href="ars_unification.html">Ars Unification</a><a class="chip" href="cataclysm_spellbooks.html">Cataclysm: Spellbooks</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

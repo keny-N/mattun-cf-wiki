@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XyCraft Machines | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 技術・工業（機械・電力） / <strong>XyCraft Machines</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">技術・工業（機械・電力）</span>
+      <h1>XyCraft Machines</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">独自電力網・任意ブロックで作れるマルチブロックタンク・自動製造機などを追加</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>xycraft_machines</code></div>
+        <div class="meta-item"><span>バージョン</span><code>0.7.53</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>271 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>xycraft_core, xycraft_world</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>xycraft_machines-0.7.53.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 37 / 271 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 271 件のうち、代表的な 37 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">37</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (12)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (10)</button><button class="chip type-chip" data-type="enriching">enriching (4)</button><button class="chip type-chip" data-type="ark melter">ark melter (4)</button><button class="chip type-chip" data-type="crushing">crushing (2)</button><button class="chip type-chip" data-type="鍛冶台（強化）">鍛冶台（強化） (1)</button><button class="chip type-chip" data-type="溶鉱炉">溶鉱炉 (1)</button><button class="chip type-chip" data-type="かまど精錬">かまど精錬 (1)</button><button class="chip type-chip" data-type="cry chamber">cry chamber (1)</button><button class="chip type-chip" data-type="squasher">squasher (1)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="リード minecraft:lead 作業台（定形） 糸 糸 糸 #slimeballs 糸">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:lead">リード ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot empty"></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="#slimeballs (#c:slimeballs)"><span class="slot-label">#slimeballs</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="リード ×2 (minecraft:lead)">
+            <img class="mc-icon" src="../assets/icons/minecraft/lead.png" alt="" loading="lazy"><span class="slot-label">リード ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="箔 xycraft_machines:foil 作業台（定形） #ingots/aluminum #nuggets/aluminum #ingots/aluminum #ingots/aluminum #glass blocks/cheap #ingots/aluminum #ingots/aluminum #nuggets/aluminum #ingots/aluminum">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_machines:foil">箔 ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#ingots/aluminum (#c:ingots/aluminum)"><span class="slot-label">#ingots/aluminum</span></div><div class="slot" title="#nuggets/aluminum (#c:nuggets/aluminum)"><span class="slot-label">#nuggets/aluminum</span></div><div class="slot" title="#ingots/aluminum (#c:ingots/aluminum)"><span class="slot-label">#ingots/aluminum</span></div><div class="slot" title="#ingots/aluminum (#c:ingots/aluminum)"><span class="slot-label">#ingots/aluminum</span></div><div class="slot" title="#glass blocks/cheap (#c:glass_blocks/cheap)"><span class="slot-label">#glass blocks/cheap</span></div><div class="slot" title="#ingots/aluminum (#c:ingots/aluminum)"><span class="slot-label">#ingots/aluminum</span></div><div class="slot" title="#ingots/aluminum (#c:ingots/aluminum)"><span class="slot-label">#ingots/aluminum</span></div><div class="slot" title="#nuggets/aluminum (#c:nuggets/aluminum)"><span class="slot-label">#nuggets/aluminum</span></div><div class="slot" title="#ingots/aluminum (#c:ingots/aluminum)"><span class="slot-label">#ingots/aluminum</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="箔 ×4 (xycraft_machines:foil)">
+            <img class="mc-icon" src="../assets/icons/xycraft_machines/foil.png" alt="" loading="lazy"><span class="slot-label">箔 ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="銅インゴット minecraft:copper_ingot 作業台（定形） #nuggets/copper #nuggets/copper #nuggets/copper #nuggets/copper 銅塊 #nuggets/copper #nuggets/copper #nuggets/copper #nuggets/copper">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:copper_ingot">銅インゴット</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#nuggets/copper (#c:nuggets/copper)"><span class="slot-label">#nuggets/copper</span></div><div class="slot" title="#nuggets/copper (#c:nuggets/copper)"><span class="slot-label">#nuggets/copper</span></div><div class="slot" title="#nuggets/copper (#c:nuggets/copper)"><span class="slot-label">#nuggets/copper</span></div><div class="slot" title="#nuggets/copper (#c:nuggets/copper)"><span class="slot-label">#nuggets/copper</span></div><div class="slot" title="銅塊 (xycraft_machines:copper_nugget)"><img class="mc-icon" src="../assets/icons/xycraft_machines/copper_nugget.png" alt="" loading="lazy"><span class="slot-label">銅塊</span></div><div class="slot" title="#nuggets/copper (#c:nuggets/copper)"><span class="slot-label">#nuggets/copper</span></div><div class="slot" title="#nuggets/copper (#c:nuggets/copper)"><span class="slot-label">#nuggets/copper</span></div><div class="slot" title="#nuggets/copper (#c:nuggets/copper)"><span class="slot-label">#nuggets/copper</span></div><div class="slot" title="#nuggets/copper (#c:nuggets/copper)"><span class="slot-label">#nuggets/copper</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="銅インゴット (minecraft:copper_ingot)">
+            <img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="バルブ xycraft_machines:valve 作業台（定形） #kivi 流体ポート #kivi #gems/xychorium マシンベース #gems/xychorium #kivi 流体ポート #kivi">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_machines:valve">バルブ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#kivi (#xycraft:kivi)"><span class="slot-label">#kivi</span></div><div class="slot" title="流体ポート (xycraft_machines:port_fluid)"><img class="mc-icon" src="../assets/icons/xycraft_machines/port_fluid.png" alt="" loading="lazy"><span class="slot-label">流体ポート</span></div><div class="slot" title="#kivi (#xycraft:kivi)"><span class="slot-label">#kivi</span></div><div class="slot" title="#gems/xychorium (#c:gems/xychorium)"><span class="slot-label">#gems/xychorium</span></div><div class="slot" title="マシンベース (xycraft_machines:machine_base)"><img class="mc-icon" src="../assets/icons/xycraft_machines/machine_base.png" alt="" loading="lazy"><span class="slot-label">マシンベース</span></div><div class="slot" title="#gems/xychorium (#c:gems/xychorium)"><span class="slot-label">#gems/xychorium</span></div><div class="slot" title="#kivi (#xycraft:kivi)"><span class="slot-label">#kivi</span></div><div class="slot" title="流体ポート (xycraft_machines:port_fluid)"><img class="mc-icon" src="../assets/icons/xycraft_machines/port_fluid.png" alt="" loading="lazy"><span class="slot-label">流体ポート</span></div><div class="slot" title="#kivi (#xycraft:kivi)"><span class="slot-label">#kivi</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="バルブ (xycraft_machines:valve)">
+            <img class="mc-icon" src="../assets/icons/xycraft_machines/valve.png" alt="" loading="lazy"><span class="slot-label">バルブ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="粘着ピストン minecraft:sticky_piston 作業台（定形） #slimeballs ピストン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:sticky_piston">粘着ピストン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#slimeballs (#c:slimeballs)"><span class="slot-label">#slimeballs</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="ピストン (minecraft:piston)"><img class="mc-icon" src="../assets/icons/minecraft/piston.png" alt="" loading="lazy"><span class="slot-label">ピストン</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="粘着ピストン (minecraft:sticky_piston)">
+            <img class="mc-icon" src="../assets/icons/minecraft/sticky_piston.png" alt="" loading="lazy"><span class="slot-label">粘着ピストン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="バッファ xycraft_machines:buffer 作業台（定形） 任意の板材 アイテムポート 任意の板材 アイテムポート 木のチェスト アイテムポート 任意の板材 アイテムポート 任意の板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_machines:buffer">バッファ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="アイテムポート (xycraft_machines:port_item)"><img class="mc-icon" src="../assets/icons/xycraft_machines/port_item.png" alt="" loading="lazy"><span class="slot-label">アイテムポート</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="アイテムポート (xycraft_machines:port_item)"><img class="mc-icon" src="../assets/icons/xycraft_machines/port_item.png" alt="" loading="lazy"><span class="slot-label">アイテムポート</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="アイテムポート (xycraft_machines:port_item)"><img class="mc-icon" src="../assets/icons/xycraft_machines/port_item.png" alt="" loading="lazy"><span class="slot-label">アイテムポート</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="アイテムポート (xycraft_machines:port_item)"><img class="mc-icon" src="../assets/icons/xycraft_machines/port_item.png" alt="" loading="lazy"><span class="slot-label">アイテムポート</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="バッファ (xycraft_machines:buffer)">
+            <img class="mc-icon" src="../assets/icons/xycraft_machines/buffer.png" alt="" loading="lazy"><span class="slot-label">バッファ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="充電器 xycraft_machines:charger 作業台（定形） #gems/xychorium #kivi #gems/xychorium エネルギーポート エネルギーポート #gems/xychorium #kivi #gems/xychorium">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_machines:charger">充電器</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#gems/xychorium (#c:gems/xychorium)"><span class="slot-label">#gems/xychorium</span></div><div class="slot" title="#kivi (#xycraft:kivi)"><span class="slot-label">#kivi</span></div><div class="slot" title="#gems/xychorium (#c:gems/xychorium)"><span class="slot-label">#gems/xychorium</span></div><div class="slot" title="エネルギーポート (xycraft_machines:port_energy)"><img class="mc-icon" src="../assets/icons/xycraft_machines/port_energy.png" alt="" loading="lazy"><span class="slot-label">エネルギーポート</span></div><div class="slot empty"></div><div class="slot" title="エネルギーポート (xycraft_machines:port_energy)"><img class="mc-icon" src="../assets/icons/xycraft_machines/port_energy.png" alt="" loading="lazy"><span class="slot-label">エネルギーポート</span></div><div class="slot" title="#gems/xychorium (#c:gems/xychorium)"><span class="slot-label">#gems/xychorium</span></div><div class="slot" title="#kivi (#xycraft:kivi)"><span class="slot-label">#kivi</span></div><div class="slot" title="#gems/xychorium (#c:gems/xychorium)"><span class="slot-label">#gems/xychorium</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="充電器 (xycraft_machines:charger)">
+            <img class="mc-icon" src="../assets/icons/xycraft_machines/charger.png" alt="" loading="lazy"><span class="slot-label">充電器</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="アイテムio xycraft_machines:item_io 作業台（定形） #kivi アイテムポート #kivi #gems/xychorium マシンベース #gems/xychorium #kivi アイテムポート #kivi">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_machines:item_io">アイテムIO</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#kivi (#xycraft:kivi)"><span class="slot-label">#kivi</span></div><div class="slot" title="アイテムポート (xycraft_machines:port_item)"><img class="mc-icon" src="../assets/icons/xycraft_machines/port_item.png" alt="" loading="lazy"><span class="slot-label">アイテムポート</span></div><div class="slot" title="#kivi (#xycraft:kivi)"><span class="slot-label">#kivi</span></div><div class="slot" title="#gems/xychorium (#c:gems/xychorium)"><span class="slot-label">#gems/xychorium</span></div><div class="slot" title="マシンベース (xycraft_machines:machine_base)"><img class="mc-icon" src="../assets/icons/xycraft_machines/machine_base.png" alt="" loading="lazy"><span class="slot-label">マシンベース</span></div><div class="slot" title="#gems/xychorium (#c:gems/xychorium)"><span class="slot-label">#gems/xychorium</span></div><div class="slot" title="#kivi (#xycraft:kivi)"><span class="slot-label">#kivi</span></div><div class="slot" title="アイテムポート (xycraft_machines:port_item)"><img class="mc-icon" src="../assets/icons/xycraft_machines/port_item.png" alt="" loading="lazy"><span class="slot-label">アイテムポート</span></div><div class="slot" title="#kivi (#xycraft:kivi)"><span class="slot-label">#kivi</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="アイテムIO (xycraft_machines:item_io)">
+            <img class="mc-icon" src="../assets/icons/xycraft_machines/item_io.png" alt="" loading="lazy"><span class="slot-label">アイテムIO</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="加速プランター xycraft_machines:planter 作業台（定形） #dirt #kivi 水入りバケツ #kivi マシンベース">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_machines:planter">加速プランター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="#dirt (#minecraft:dirt)"><span class="slot-label">#dirt</span></div><div class="slot empty"></div><div class="slot" title="#kivi (#xycraft:kivi)"><span class="slot-label">#kivi</span></div><div class="slot" title="水入りバケツ (minecraft:water_bucket)"><img class="mc-icon" src="../assets/icons/minecraft/water_bucket.png" alt="" loading="lazy"><span class="slot-label">水入りバケツ</span></div><div class="slot" title="#kivi (#xycraft:kivi)"><span class="slot-label">#kivi</span></div><div class="slot empty"></div><div class="slot" title="マシンベース (xycraft_machines:machine_base)"><img class="mc-icon" src="../assets/icons/xycraft_machines/machine_base.png" alt="" loading="lazy"><span class="slot-label">マシンベース</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="加速プランター (xycraft_machines:planter)">
+            <img class="mc-icon" src="../assets/icons/xycraft_machines/planter.png" alt="" loading="lazy"><span class="slot-label">加速プランター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="アイソレーター xycraft_machines:isolator 作業台（定形） 鉄板 鉄板 鉄板 エネルギーポート 鉄板 #kivi #gems/xychorium #kivi">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_machines:isolator">アイソレーター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄板 (#c:plates/iron)"><img class="mc-icon" src="../assets/icons/create/iron_sheet.png" alt="" loading="lazy"><span class="slot-label">鉄板</span></div><div class="slot empty"></div><div class="slot" title="鉄板 (#c:plates/iron)"><img class="mc-icon" src="../assets/icons/create/iron_sheet.png" alt="" loading="lazy"><span class="slot-label">鉄板</span></div><div class="slot" title="鉄板 (#c:plates/iron)"><img class="mc-icon" src="../assets/icons/create/iron_sheet.png" alt="" loading="lazy"><span class="slot-label">鉄板</span></div><div class="slot" title="エネルギーポート (xycraft_machines:port_energy)"><img class="mc-icon" src="../assets/icons/xycraft_machines/port_energy.png" alt="" loading="lazy"><span class="slot-label">エネルギーポート</span></div><div class="slot" title="鉄板 (#c:plates/iron)"><img class="mc-icon" src="../assets/icons/create/iron_sheet.png" alt="" loading="lazy"><span class="slot-label">鉄板</span></div><div class="slot" title="#kivi (#xycraft:kivi)"><span class="slot-label">#kivi</span></div><div class="slot" title="#gems/xychorium (#c:gems/xychorium)"><span class="slot-label">#gems/xychorium</span></div><div class="slot" title="#kivi (#xycraft:kivi)"><span class="slot-label">#kivi</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="アイソレーター (xycraft_machines:isolator)">
+            <img class="mc-icon" src="../assets/icons/xycraft_machines/isolator.png" alt="" loading="lazy"><span class="slot-label">アイソレーター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="コレクター xycraft_machines:collector 作業台（定形） エンダーパール レッドストーン #kivi アイテムポート #kivi">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_machines:collector">コレクター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="エンダーパール (#c:ender_pearls)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot empty"></div><div class="slot" title="#kivi (#xycraft:kivi)"><span class="slot-label">#kivi</span></div><div class="slot" title="アイテムポート (xycraft_machines:port_item)"><img class="mc-icon" src="../assets/icons/xycraft_machines/port_item.png" alt="" loading="lazy"><span class="slot-label">アイテムポート</span></div><div class="slot" title="#kivi (#xycraft:kivi)"><span class="slot-label">#kivi</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="コレクター (xycraft_machines:collector)">
+            <img class="mc-icon" src="../assets/icons/xycraft_machines/collector.png" alt="" loading="lazy"><span class="slot-label">コレクター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="抽出機 xycraft_machines:extractor 作業台（定形） #kivi #ports #kivi #ingots/aluminum ピストン #ingots/aluminum #ingots/aluminum pointed dripstone #ingots/aluminum">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_machines:extractor">抽出機</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#kivi (#xycraft:kivi)"><span class="slot-label">#kivi</span></div><div class="slot" title="#ports (#xycraft:ports)"><span class="slot-label">#ports</span></div><div class="slot" title="#kivi (#xycraft:kivi)"><span class="slot-label">#kivi</span></div><div class="slot" title="#ingots/aluminum (#c:ingots/aluminum)"><span class="slot-label">#ingots/aluminum</span></div><div class="slot" title="ピストン (minecraft:piston)"><img class="mc-icon" src="../assets/icons/minecraft/piston.png" alt="" loading="lazy"><span class="slot-label">ピストン</span></div><div class="slot" title="#ingots/aluminum (#c:ingots/aluminum)"><span class="slot-label">#ingots/aluminum</span></div><div class="slot" title="#ingots/aluminum (#c:ingots/aluminum)"><span class="slot-label">#ingots/aluminum</span></div><div class="slot" title="Pointed Dripstone (minecraft:pointed_dripstone)"><img class="mc-icon" src="../assets/icons/minecraft/pointed_dripstone.png" alt="" loading="lazy"><span class="slot-label">Pointed Dripstone</span></div><div class="slot" title="#ingots/aluminum (#c:ingots/aluminum)"><span class="slot-label">#ingots/aluminum</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="抽出機 (xycraft_machines:extractor)">
+            <img class="mc-icon" src="../assets/icons/xycraft_machines/extractor.png" alt="" loading="lazy"><span class="slot-label">抽出機</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="棒付き風船 xycraft_machines:stake 作業台（不定形） リード 任意の羊毛 任意の原木">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_machines:stake">棒付き風船</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:lead"><img class="mc-icon-sm" src="../assets/icons/minecraft/lead.png" alt="" loading="lazy"><span>リード</span></span><span class="item-pill" title="#minecraft:wool"><img class="mc-icon-sm" src="../assets/icons/minecraft/white_wool.png" alt="" loading="lazy"><span>任意の羊毛</span></span><span class="item-pill" title="#minecraft:logs"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_log.png" alt="" loading="lazy"><span>任意の原木</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xycraft_machines:stake"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/stake.png" alt="" loading="lazy"><span>棒付き風船</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="アイテムポート xycraft_machines:port_item 作業台（不定形） #nuggets/brass like ×2 木のチェスト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_machines:port_item">アイテムポート ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:nuggets/brass_like"><span>#nuggets/brass like ×2</span></span><span class="item-pill" title="#c:chests/wooden"><img class="mc-icon-sm" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span>木のチェスト</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xycraft_machines:port_item"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/port_item.png" alt="" loading="lazy"><span>アイテムポート ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="流体ポート xycraft_machines:port_fluid 作業台（不定形） #nuggets/aluminum ×2 バケツ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_machines:port_fluid">流体ポート ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:nuggets/aluminum"><span>#nuggets/aluminum ×2</span></span><span class="item-pill" title="minecraft:bucket"><img class="mc-icon-sm" src="../assets/icons/minecraft/bucket.png" alt="" loading="lazy"><span>バケツ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xycraft_machines:port_fluid"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/port_fluid.png" alt="" loading="lazy"><span>流体ポート ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="レジンボール xycraft_machines:resin_ball 作業台（不定形） 樹脂ブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_machines:resin_ball">レジンボール ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="xycraft_machines:resin_block"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/resin_block.png" alt="" loading="lazy"><span>樹脂ブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xycraft_machines:resin_ball"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/resin_ball.png" alt="" loading="lazy"><span>レジンボール ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="エネルギーポート xycraft_machines:port_energy 作業台（不定形） #nuggets/copper ×2 #gems/xychorium">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_machines:port_energy">エネルギーポート ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:nuggets/copper"><span>#nuggets/copper ×2</span></span><span class="item-pill" title="#c:gems/xychorium"><span>#gems/xychorium</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xycraft_machines:port_energy"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/port_energy.png" alt="" loading="lazy"><span>エネルギーポート ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="樹脂ブロック xycraft_machines:resin_block 作業台（不定形） レジンボール ×9">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_machines:resin_block">樹脂ブロック</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="xycraft_machines:resin_ball"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/resin_ball.png" alt="" loading="lazy"><span>レジンボール ×9</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xycraft_machines:resin_block"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/resin_block.png" alt="" loading="lazy"><span>樹脂ブロック</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="銅塊 xycraft_machines:copper_nugget 作業台（不定形） 銅インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_machines:copper_nugget">銅塊 ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:copper_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span>銅インゴット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xycraft_machines:copper_nugget"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/copper_nugget.png" alt="" loading="lazy"><span>銅塊 ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="化学ポート xycraft_machines:port_chemical 作業台（不定形） #nuggets/steel ×2 #circuits/basic">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_machines:port_chemical">化学ポート ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:nuggets/steel"><span>#nuggets/steel ×2</span></span><span class="item-pill" title="#c:circuits/basic"><span>#circuits/basic</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xycraft_machines:port_chemical"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/port_chemical.png" alt="" loading="lazy"><span>化学ポート ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="機械式化学凝縮器 xycraft_machines:mekanical_condenser 作業台（不定形） 機械式流体蒸発器">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_machines:mekanical_condenser">機械式化学凝縮器</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="xycraft_machines:mekanical_evaporator"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/mekanical_evaporator.png" alt="" loading="lazy"><span>機械式流体蒸発器</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xycraft_machines:mekanical_condenser"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/mekanical_condenser.png" alt="" loading="lazy"><span>機械式化学凝縮器</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="機械式流体蒸発器 xycraft_machines:mekanical_evaporator 作業台（不定形） 機械式化学凝縮器">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_machines:mekanical_evaporator">機械式流体蒸発器</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="xycraft_machines:mekanical_condenser"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/mekanical_condenser.png" alt="" loading="lazy"><span>機械式化学凝縮器</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xycraft_machines:mekanical_evaporator"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/mekanical_evaporator.png" alt="" loading="lazy"><span>機械式流体蒸発器</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="完成型ガントレット xycraft_machines:gauntlet_perfected 鍛冶台（強化） 改良型ガントレット ネザライトインゴット netherite upgrade smithing template">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_machines:gauntlet_perfected">完成型ガントレット</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="xycraft_machines:gauntlet_improved"><span>改良型ガントレット</span></span><span class="item-pill" title="minecraft:netherite_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span>ネザライトインゴット</span></span><span class="item-pill" title="minecraft:netherite_upgrade_smithing_template"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_upgrade_smithing_template.png" alt="" loading="lazy"><span>Netherite Upgrade Smithing Template</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xycraft_machines:gauntlet_perfected"><span>完成型ガントレット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crushing" data-search="アルミニウムの粉塵 xycraft_machines:aluminum_dust crushing #ingots/aluminum">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_machines:aluminum_dust">アルミニウムの粉塵</span>
+        <span class="badge">crushing</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:ingots/aluminum"><span>#ingots/aluminum</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xycraft_machines:aluminum_dust"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/aluminum_dust.png" alt="" loading="lazy"><span>アルミニウムの粉塵</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crushing" data-search="汚れたアルミニウムの粉塵 xycraft_machines:aluminum_dirty_dust crushing #clumps/aluminum">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_machines:aluminum_dirty_dust">汚れたアルミニウムの粉塵</span>
+        <span class="badge">crushing</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:clumps/aluminum"><span>#clumps/aluminum</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xycraft_machines:aluminum_dirty_dust"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/aluminum_dirty_dust.png" alt="" loading="lazy"><span>汚れたアルミニウムの粉塵</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="enriching" data-search="アルミニウムの粉塵 xycraft_machines:aluminum_dust enriching #dirty dusts/aluminum">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_machines:aluminum_dust">アルミニウムの粉塵</span>
+        <span class="badge">enriching</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dirty_dusts/aluminum"><span>#dirty dusts/aluminum</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xycraft_machines:aluminum_dust"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/aluminum_dust.png" alt="" loading="lazy"><span>アルミニウムの粉塵</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="enriching" data-search="アルミニウムの粉塵 xycraft_machines:aluminum_dust enriching #ores/aluminum">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_machines:aluminum_dust">アルミニウムの粉塵 ×2</span>
+        <span class="badge">enriching</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:ores/aluminum"><span>#ores/aluminum</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xycraft_machines:aluminum_dust"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/aluminum_dust.png" alt="" loading="lazy"><span>アルミニウムの粉塵 ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="enriching" data-search="アルミニウムの粉塵 xycraft_machines:aluminum_dust enriching #storage blocks/raw aluminum">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_machines:aluminum_dust">アルミニウムの粉塵 ×12</span>
+        <span class="badge">enriching</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:storage_blocks/raw_aluminum"><span>#storage blocks/raw aluminum</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xycraft_machines:aluminum_dust"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/aluminum_dust.png" alt="" loading="lazy"><span>アルミニウムの粉塵 ×12</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="enriching" data-search="アルミニウムの粉塵 xycraft_machines:aluminum_dust enriching #raw materials/aluminum">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_machines:aluminum_dust">アルミニウムの粉塵 ×4</span>
+        <span class="badge">enriching</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:raw_materials/aluminum"><span>#raw materials/aluminum</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xycraft_machines:aluminum_dust"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/aluminum_dust.png" alt="" loading="lazy"><span>アルミニウムの粉塵 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="アルミニウムインゴット xycraft_world:aluminum_ingot 溶鉱炉 #dusts/aluminum">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_world:aluminum_ingot">アルミニウムインゴット</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/aluminum"><span>#dusts/aluminum</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xycraft_world:aluminum_ingot"><img class="mc-icon-sm" src="../assets/icons/xycraft_world/aluminum_ingot.png" alt="" loading="lazy"><span>アルミニウムインゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="アルミニウムインゴット xycraft_world:aluminum_ingot かまど精錬 #dusts/aluminum">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_world:aluminum_ingot">アルミニウムインゴット</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dusts/aluminum"><span>#dusts/aluminum</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xycraft_world:aluminum_ingot"><img class="mc-icon-sm" src="../assets/icons/xycraft_world/aluminum_ingot.png" alt="" loading="lazy"><span>アルミニウムインゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="ark melter" data-search="lava minecraft:lava ark melter 丸石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:lava">Lava ×100</span>
+        <span class="badge">ark melter</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:cobblestones"><img class="mc-icon-sm" src="../assets/icons/minecraft/cobblestone.png" alt="" loading="lazy"><span>丸石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:lava"><img class="mc-icon-sm" src="../assets/icons/minecraft/lava.png" alt="" loading="lazy"><span>Lava ×100</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="ark melter" data-search="丸石 minecraft:cobblestone ark melter magma block">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:cobblestone">丸石</span>
+        <span class="badge">ark melter</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:magma_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/magma_block.png" alt="" loading="lazy"><span>Magma Block</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:cobblestone"><img class="mc-icon-sm" src="../assets/icons/minecraft/cobblestone.png" alt="" loading="lazy"><span>丸石</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="ark melter" data-search="magma block minecraft:magma_block ark melter 丸石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:magma_block">Magma Block</span>
+        <span class="badge">ark melter</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:cobblestone"><img class="mc-icon-sm" src="../assets/icons/minecraft/cobblestone.png" alt="" loading="lazy"><span>丸石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:magma_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/magma_block.png" alt="" loading="lazy"><span>Magma Block</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="ark melter" data-search="steam xycraft_machines:steam ark melter #water">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_machines:steam">Steam ×100</span>
+        <span class="badge">ark melter</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#minecraft:water"><span>#water</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xycraft_machines:steam"><span>Steam ×100</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="cry chamber" data-search="magma block minecraft:magma_block cry chamber #lava">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:magma_block">Magma Block</span>
+        <span class="badge">cry chamber</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#minecraft:lava"><span>#lava</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:magma_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/magma_block.png" alt="" loading="lazy"><span>Magma Block</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="squasher" data-search="アルミ板 xycraft_machines:aluminum_sheet squasher #ingots/aluminum">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xycraft_machines:aluminum_sheet">アルミ板</span>
+        <span class="badge">squasher</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:ingots/aluminum"><span>#ingots/aluminum</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xycraft_machines:aluminum_sheet"><img class="mc-icon-sm" src="../assets/icons/xycraft_machines/aluminum_sheet.png" alt="" loading="lazy"><span>アルミ板</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="actuallyadditions.html">Actually Additions</a><a class="chip" href="advancedperipherals.html">Advanced Peripherals</a><a class="chip" href="computercraft.html">CC: Tweaked</a><a class="chip" href="cfm_wap.html">CFM Refurbished: Watt about Power?</a><a class="chip" href="cognition.html">Cognition</a><a class="chip" href="compactmachines.html">Compact Machines</a><a class="chip" href="create.html">Create</a><a class="chip" href="createaddition.html">Create Crafts &amp; Additions</a><a class="chip" href="createdeco.html">Create Deco</a><a class="chip" href="createcasing.html">Create Encased</a><a class="chip" href="createultimine.html">Create Ultimine</a><a class="chip" href="bellsandwhistles.html">Create: Bells &amp; Whistles</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

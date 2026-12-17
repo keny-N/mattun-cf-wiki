@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mekanism: Tools | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 技術・工業（機械・電力） / <strong>Mekanism: Tools</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">技術・工業（機械・電力）</span>
+      <h1>Mekanism: Tools</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">Mekanismの鉱石・合金素材で作れるツール・武器・防具を追加</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>mekanismtools</code></div>
+        <div class="meta-item"><span>バージョン</span><code>10.7.19</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>87 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>mekanism</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>MekanismTools-1.21.1-10.7.19.85.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 27 / 87 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 87 件のうち、代表的な 27 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">27</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (12)</button><button class="chip type-chip" data-type="溶鉱炉">溶鉱炉 (7)</button><button class="chip type-chip" data-type="かまど精錬">かまど精錬 (7)</button><button class="chip type-chip" data-type="鍛冶台（強化）">鍛冶台（強化） (1)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="鋼鉄の斧 mekanismtools:steel_axe 作業台（定形） #ingots/steel #ingots/steel #ingots/steel 鉄インゴット 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismtools:steel_axe">鋼鉄の斧</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot empty"></div><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="鋼鉄の斧 (mekanismtools:steel_axe)">
+            <img class="mc-icon" src="../assets/icons/mekanismtools/steel_axe.png" alt="" loading="lazy"><span class="slot-label">鋼鉄の斧</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="鋼鉄のクワ mekanismtools:steel_hoe 作業台（定形） #ingots/steel #ingots/steel 鉄インゴット 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismtools:steel_hoe">鋼鉄のクワ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="鋼鉄のクワ (mekanismtools:steel_hoe)">
+            <img class="mc-icon" src="../assets/icons/mekanismtools/steel_hoe.png" alt="" loading="lazy"><span class="slot-label">鋼鉄のクワ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="青銅の斧 mekanismtools:bronze_axe 作業台（定形） #ingots/bronze #ingots/bronze #ingots/bronze 棒 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismtools:bronze_axe">青銅の斧</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#ingots/bronze (#c:ingots/bronze)"><span class="slot-label">#ingots/bronze</span></div><div class="slot" title="#ingots/bronze (#c:ingots/bronze)"><span class="slot-label">#ingots/bronze</span></div><div class="slot empty"></div><div class="slot" title="#ingots/bronze (#c:ingots/bronze)"><span class="slot-label">#ingots/bronze</span></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="青銅の斧 (mekanismtools:bronze_axe)">
+            <img class="mc-icon" src="../assets/icons/mekanismtools/bronze_axe.png" alt="" loading="lazy"><span class="slot-label">青銅の斧</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="青銅のクワ mekanismtools:bronze_hoe 作業台（定形） #ingots/bronze #ingots/bronze 棒 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismtools:bronze_hoe">青銅のクワ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#ingots/bronze (#c:ingots/bronze)"><span class="slot-label">#ingots/bronze</span></div><div class="slot" title="#ingots/bronze (#c:ingots/bronze)"><span class="slot-label">#ingots/bronze</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="青銅のクワ (mekanismtools:bronze_hoe)">
+            <img class="mc-icon" src="../assets/icons/mekanismtools/bronze_hoe.png" alt="" loading="lazy"><span class="slot-label">青銅のクワ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="オスミウムの斧 mekanismtools:osmium_axe 作業台（定形） #ingots/osmium #ingots/osmium #ingots/osmium 棒 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismtools:osmium_axe">オスミウムの斧</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#ingots/osmium (#c:ingots/osmium)"><span class="slot-label">#ingots/osmium</span></div><div class="slot" title="#ingots/osmium (#c:ingots/osmium)"><span class="slot-label">#ingots/osmium</span></div><div class="slot empty"></div><div class="slot" title="#ingots/osmium (#c:ingots/osmium)"><span class="slot-label">#ingots/osmium</span></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="オスミウムの斧 (mekanismtools:osmium_axe)">
+            <img class="mc-icon" src="../assets/icons/mekanismtools/osmium_axe.png" alt="" loading="lazy"><span class="slot-label">オスミウムの斧</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="オスミウムのクワ mekanismtools:osmium_hoe 作業台（定形） #ingots/osmium #ingots/osmium 棒 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismtools:osmium_hoe">オスミウムのクワ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#ingots/osmium (#c:ingots/osmium)"><span class="slot-label">#ingots/osmium</span></div><div class="slot" title="#ingots/osmium (#c:ingots/osmium)"><span class="slot-label">#ingots/osmium</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="オスミウムのクワ (mekanismtools:osmium_hoe)">
+            <img class="mc-icon" src="../assets/icons/mekanismtools/osmium_hoe.png" alt="" loading="lazy"><span class="slot-label">オスミウムのクワ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="鋼鉄のブーツ mekanismtools:steel_boots 作業台（定形） #ingots/steel #ingots/steel #ingots/steel #ingots/steel">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismtools:steel_boots">鋼鉄のブーツ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot empty"></div><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot empty"></div><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="鋼鉄のブーツ (mekanismtools:steel_boots)">
+            <img class="mc-icon" src="../assets/icons/mekanismtools/steel_boots.png" alt="" loading="lazy"><span class="slot-label">鋼鉄のブーツ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="鋼鉄の剣 mekanismtools:steel_sword 作業台（定形） #ingots/steel #ingots/steel 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismtools:steel_sword">鋼鉄の剣</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="鋼鉄の剣 (mekanismtools:steel_sword)">
+            <img class="mc-icon" src="../assets/icons/mekanismtools/steel_sword.png" alt="" loading="lazy"><span class="slot-label">鋼鉄の剣</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="青銅のブーツ mekanismtools:bronze_boots 作業台（定形） #ingots/bronze #ingots/bronze #ingots/bronze #ingots/bronze">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismtools:bronze_boots">青銅のブーツ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#ingots/bronze (#c:ingots/bronze)"><span class="slot-label">#ingots/bronze</span></div><div class="slot empty"></div><div class="slot" title="#ingots/bronze (#c:ingots/bronze)"><span class="slot-label">#ingots/bronze</span></div><div class="slot" title="#ingots/bronze (#c:ingots/bronze)"><span class="slot-label">#ingots/bronze</span></div><div class="slot empty"></div><div class="slot" title="#ingots/bronze (#c:ingots/bronze)"><span class="slot-label">#ingots/bronze</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="青銅のブーツ (mekanismtools:bronze_boots)">
+            <img class="mc-icon" src="../assets/icons/mekanismtools/bronze_boots.png" alt="" loading="lazy"><span class="slot-label">青銅のブーツ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="青銅の剣 mekanismtools:bronze_sword 作業台（定形） #ingots/bronze #ingots/bronze 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismtools:bronze_sword">青銅の剣</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#ingots/bronze (#c:ingots/bronze)"><span class="slot-label">#ingots/bronze</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="#ingots/bronze (#c:ingots/bronze)"><span class="slot-label">#ingots/bronze</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="青銅の剣 (mekanismtools:bronze_sword)">
+            <img class="mc-icon" src="../assets/icons/mekanismtools/bronze_sword.png" alt="" loading="lazy"><span class="slot-label">青銅の剣</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="オスミウムのブーツ mekanismtools:osmium_boots 作業台（定形） #ingots/osmium #ingots/osmium #ingots/osmium #ingots/osmium">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismtools:osmium_boots">オスミウムのブーツ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#ingots/osmium (#c:ingots/osmium)"><span class="slot-label">#ingots/osmium</span></div><div class="slot empty"></div><div class="slot" title="#ingots/osmium (#c:ingots/osmium)"><span class="slot-label">#ingots/osmium</span></div><div class="slot" title="#ingots/osmium (#c:ingots/osmium)"><span class="slot-label">#ingots/osmium</span></div><div class="slot empty"></div><div class="slot" title="#ingots/osmium (#c:ingots/osmium)"><span class="slot-label">#ingots/osmium</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="オスミウムのブーツ (mekanismtools:osmium_boots)">
+            <img class="mc-icon" src="../assets/icons/mekanismtools/osmium_boots.png" alt="" loading="lazy"><span class="slot-label">オスミウムのブーツ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="オスミウムの剣 mekanismtools:osmium_sword 作業台（定形） #ingots/osmium #ingots/osmium 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismtools:osmium_sword">オスミウムの剣</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#ingots/osmium (#c:ingots/osmium)"><span class="slot-label">#ingots/osmium</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="#ingots/osmium (#c:ingots/osmium)"><span class="slot-label">#ingots/osmium</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="オスミウムの剣 (mekanismtools:osmium_sword)">
+            <img class="mc-icon" src="../assets/icons/mekanismtools/osmium_sword.png" alt="" loading="lazy"><span class="slot-label">オスミウムの剣</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="ネザライトのパクセル mekanismtools:netherite_paxel 鍛冶台（強化） ダイヤのパクセル ネザライトインゴット netherite upgrade smithing template">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismtools:netherite_paxel">ネザライトのパクセル</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="mekanismtools:diamond_paxel"><img class="mc-icon-sm" src="../assets/icons/mekanismtools/diamond_paxel.png" alt="" loading="lazy"><span>ダイヤのパクセル</span></span><span class="item-pill" title="minecraft:netherite_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span>ネザライトインゴット</span></span><span class="item-pill" title="minecraft:netherite_upgrade_smithing_template"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_upgrade_smithing_template.png" alt="" loading="lazy"><span>Netherite Upgrade Smithing Template</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="mekanismtools:netherite_paxel"><img class="mc-icon-sm" src="../assets/icons/mekanismtools/netherite_paxel.png" alt="" loading="lazy"><span>ネザライトのパクセル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="鋼鉄塊 mekanism:nugget_steel 溶鉱炉 鋼鉄のヘルメット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanism:nugget_steel">鋼鉄塊</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="mekanismtools:steel_helmet"><img class="mc-icon-sm" src="../assets/icons/mekanismtools/steel_helmet.png" alt="" loading="lazy"><span>鋼鉄のヘルメット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="mekanism:nugget_steel"><img class="mc-icon-sm" src="../assets/icons/mekanism/nugget_steel.png" alt="" loading="lazy"><span>鋼鉄塊</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="金塊 minecraft:gold_nugget 溶鉱炉 金のパクセル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:gold_nugget">金塊</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="mekanismtools:gold_paxel"><img class="mc-icon-sm" src="../assets/icons/mekanismtools/gold_paxel.png" alt="" loading="lazy"><span>金のパクセル</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:gold_nugget"><img class="mc-icon-sm" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span>金塊</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="鉄塊 minecraft:iron_nugget 溶鉱炉 鉄のパクセル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:iron_nugget">鉄塊</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="mekanismtools:iron_paxel"><img class="mc-icon-sm" src="../assets/icons/mekanismtools/iron_paxel.png" alt="" loading="lazy"><span>鉄のパクセル</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:iron_nugget"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span>鉄塊</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="青銅塊 mekanism:nugget_bronze 溶鉱炉 青銅のヘルメット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanism:nugget_bronze">青銅塊</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="mekanismtools:bronze_helmet"><img class="mc-icon-sm" src="../assets/icons/mekanismtools/bronze_helmet.png" alt="" loading="lazy"><span>青銅のヘルメット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="mekanism:nugget_bronze"><img class="mc-icon-sm" src="../assets/icons/mekanism/nugget_bronze.png" alt="" loading="lazy"><span>青銅塊</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="オスミウム塊 mekanism:nugget_osmium 溶鉱炉 オスミウムのヘルメット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanism:nugget_osmium">オスミウム塊</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="mekanismtools:osmium_helmet"><img class="mc-icon-sm" src="../assets/icons/mekanismtools/osmium_helmet.png" alt="" loading="lazy"><span>オスミウムのヘルメット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="mekanism:nugget_osmium"><img class="mc-icon-sm" src="../assets/icons/mekanism/nugget_osmium.png" alt="" loading="lazy"><span>オスミウム塊</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="精製黒曜石塊 mekanism:nugget_refined_obsidian 溶鉱炉 精製黒曜石のヘルメット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanism:nugget_refined_obsidian">精製黒曜石塊</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="mekanismtools:refined_obsidian_helmet"><img class="mc-icon-sm" src="../assets/icons/mekanismtools/refined_obsidian_helmet.png" alt="" loading="lazy"><span>精製黒曜石のヘルメット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="mekanism:nugget_refined_obsidian"><img class="mc-icon-sm" src="../assets/icons/mekanism/nugget_refined_obsidian.png" alt="" loading="lazy"><span>精製黒曜石塊</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="精製グロウストーン塊 mekanism:nugget_refined_glowstone 溶鉱炉 精製グロウストーンのヘルメット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanism:nugget_refined_glowstone">精製グロウストーン塊</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="mekanismtools:refined_glowstone_helmet"><img class="mc-icon-sm" src="../assets/icons/mekanismtools/refined_glowstone_helmet.png" alt="" loading="lazy"><span>精製グロウストーンのヘルメット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="mekanism:nugget_refined_glowstone"><img class="mc-icon-sm" src="../assets/icons/mekanism/nugget_refined_glowstone.png" alt="" loading="lazy"><span>精製グロウストーン塊</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="鋼鉄塊 mekanism:nugget_steel かまど精錬 鋼鉄のヘルメット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanism:nugget_steel">鋼鉄塊</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="mekanismtools:steel_helmet"><img class="mc-icon-sm" src="../assets/icons/mekanismtools/steel_helmet.png" alt="" loading="lazy"><span>鋼鉄のヘルメット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="mekanism:nugget_steel"><img class="mc-icon-sm" src="../assets/icons/mekanism/nugget_steel.png" alt="" loading="lazy"><span>鋼鉄塊</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="金塊 minecraft:gold_nugget かまど精錬 金のパクセル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:gold_nugget">金塊</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="mekanismtools:gold_paxel"><img class="mc-icon-sm" src="../assets/icons/mekanismtools/gold_paxel.png" alt="" loading="lazy"><span>金のパクセル</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:gold_nugget"><img class="mc-icon-sm" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span>金塊</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="鉄塊 minecraft:iron_nugget かまど精錬 鉄のパクセル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:iron_nugget">鉄塊</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="mekanismtools:iron_paxel"><img class="mc-icon-sm" src="../assets/icons/mekanismtools/iron_paxel.png" alt="" loading="lazy"><span>鉄のパクセル</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:iron_nugget"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span>鉄塊</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="青銅塊 mekanism:nugget_bronze かまど精錬 青銅のヘルメット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanism:nugget_bronze">青銅塊</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="mekanismtools:bronze_helmet"><img class="mc-icon-sm" src="../assets/icons/mekanismtools/bronze_helmet.png" alt="" loading="lazy"><span>青銅のヘルメット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="mekanism:nugget_bronze"><img class="mc-icon-sm" src="../assets/icons/mekanism/nugget_bronze.png" alt="" loading="lazy"><span>青銅塊</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="オスミウム塊 mekanism:nugget_osmium かまど精錬 オスミウムのヘルメット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanism:nugget_osmium">オスミウム塊</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="mekanismtools:osmium_helmet"><img class="mc-icon-sm" src="../assets/icons/mekanismtools/osmium_helmet.png" alt="" loading="lazy"><span>オスミウムのヘルメット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="mekanism:nugget_osmium"><img class="mc-icon-sm" src="../assets/icons/mekanism/nugget_osmium.png" alt="" loading="lazy"><span>オスミウム塊</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="精製黒曜石塊 mekanism:nugget_refined_obsidian かまど精錬 精製黒曜石のヘルメット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanism:nugget_refined_obsidian">精製黒曜石塊</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="mekanismtools:refined_obsidian_helmet"><img class="mc-icon-sm" src="../assets/icons/mekanismtools/refined_obsidian_helmet.png" alt="" loading="lazy"><span>精製黒曜石のヘルメット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="mekanism:nugget_refined_obsidian"><img class="mc-icon-sm" src="../assets/icons/mekanism/nugget_refined_obsidian.png" alt="" loading="lazy"><span>精製黒曜石塊</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="精製グロウストーン塊 mekanism:nugget_refined_glowstone かまど精錬 精製グロウストーンのヘルメット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanism:nugget_refined_glowstone">精製グロウストーン塊</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="mekanismtools:refined_glowstone_helmet"><img class="mc-icon-sm" src="../assets/icons/mekanismtools/refined_glowstone_helmet.png" alt="" loading="lazy"><span>精製グロウストーンのヘルメット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="mekanism:nugget_refined_glowstone"><img class="mc-icon-sm" src="../assets/icons/mekanism/nugget_refined_glowstone.png" alt="" loading="lazy"><span>精製グロウストーン塊</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="actuallyadditions.html">Actually Additions</a><a class="chip" href="advancedperipherals.html">Advanced Peripherals</a><a class="chip" href="computercraft.html">CC: Tweaked</a><a class="chip" href="cfm_wap.html">CFM Refurbished: Watt about Power?</a><a class="chip" href="cognition.html">Cognition</a><a class="chip" href="compactmachines.html">Compact Machines</a><a class="chip" href="create.html">Create</a><a class="chip" href="createaddition.html">Create Crafts &amp; Additions</a><a class="chip" href="createdeco.html">Create Deco</a><a class="chip" href="createcasing.html">Create Encased</a><a class="chip" href="createultimine.html">Create Ultimine</a><a class="chip" href="bellsandwhistles.html">Create: Bells &amp; Whistles</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

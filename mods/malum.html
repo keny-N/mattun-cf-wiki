@@ -1,0 +1,1073 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Malum | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 魔法 / <strong>Malum</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">魔法</span>
+      <h1>Malum</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">専用の鎌でモブから魂（Spirit）を抽出し、祭壇とルーンで闇の精霊魔法を扱うMOD</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>malum</code></div>
+        <div class="meta-item"><span>バージョン</span><code>1.8.2</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>1826 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>lodestone, curios, fusion</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>malum-1.21.1-1.8.2.jar</code></div>
+      </div>
+    </section>
+
+    
+        <h2 class="section-title">システム構成・進行フロー図</h2>
+        <div class="diagram-box">
+          <div class="mermaid">
+flowchart LR
+    Scythe["1. 魂の鎌 (Soul Stained Scythe) でモブを倒しSpirit収集"] --> Altar["2. Spirit Altar で精霊注入クラフト"]
+    Altar --> Gear["3. 魂鋼装備・トリンケット・ルーン強化"]
+          </div>
+        </div>
+    
+        <h2 class="section-title">段階別の進め方ガイド</h2>
+        <div class="steps-grid">
+            <div class="step-card">
+              <span class="step-num">STAGE 1</span>
+              <h3>STEP 1：Encyclopedia Arcana と魂の鎌</h3>
+              <ul><li>ガイドブックを作り、Soulstone鉱石を採掘して最初の「魂の鎌」を作成する。</li></ul>
+            </div>
+            <div class="step-card">
+              <span class="step-num">STAGE 2</span>
+              <h3>STEP 2：精霊の収集と祭壇クラフト</h3>
+              <ul><li>魂の鎌でモブを倒して属性ごとのSpiritを集め、「Spirit Altar」に素材とSpiritを捧げて装備や魔道具を精製する。</li></ul>
+            </div></div>
+        <div class="notice-banner"><strong>Craftoriaでの攻略ヒント：</strong><ul><li>`Gaze` と `Enigmatic Arcana` により、さらに上位の儀式やIron&#x27;s Spellsとの連携が楽しめます。</li></ul></div>
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 80 / 1826 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 1826 件のうち、代表的な 80 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">80</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (13)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (13)</button><button class="chip type-chip" data-type="Create: 粉砕ホイール">Create: 粉砕ホイール (13)</button><button class="chip type-chip" data-type="runeworking">runeworking (13)</button><button class="chip type-chip" data-type="soul binding">soul binding (13)</button><button class="chip type-chip" data-type="Create: メカニカルソー">Create: メカニカルソー (6)</button><button class="chip type-chip" data-type="Create: 洗浄（ファン＋水）">Create: 洗浄（ファン＋水） (6)</button><button class="chip type-chip" data-type="Create: 石臼">Create: 石臼 (3)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ルーンウッド malum:runewood 作業台（定形） ルーンウッドの丸太 ルーンウッドの丸太 ルーンウッドの丸太 ルーンウッドの丸太">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:runewood">ルーンウッド ×3</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ルーンウッドの丸太 (malum:runewood_log)"><img class="mc-icon" src="../assets/icons/malum/runewood_log.png" alt="" loading="lazy"><span class="slot-label">ルーンウッドの丸太</span></div><div class="slot" title="ルーンウッドの丸太 (malum:runewood_log)"><img class="mc-icon" src="../assets/icons/malum/runewood_log.png" alt="" loading="lazy"><span class="slot-label">ルーンウッドの丸太</span></div><div class="slot empty"></div><div class="slot" title="ルーンウッドの丸太 (malum:runewood_log)"><img class="mc-icon" src="../assets/icons/malum/runewood_log.png" alt="" loading="lazy"><span class="slot-label">ルーンウッドの丸太</span></div><div class="slot" title="ルーンウッドの丸太 (malum:runewood_log)"><img class="mc-icon" src="../assets/icons/malum/runewood_log.png" alt="" loading="lazy"><span class="slot-label">ルーンウッドの丸太</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ルーンウッド ×3 (malum:runewood)">
+            <img class="mc-icon" src="../assets/icons/malum/runewood.png" alt="" loading="lazy"><span class="slot-label">ルーンウッド ×3</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ソウルウッド malum:soulwood 作業台（定形） ソウルウッドの丸太 ソウルウッドの丸太 ソウルウッドの丸太 ソウルウッドの丸太">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:soulwood">ソウルウッド ×3</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ソウルウッドの丸太 (malum:soulwood_log)"><img class="mc-icon" src="../assets/icons/malum/soulwood_log.png" alt="" loading="lazy"><span class="slot-label">ソウルウッドの丸太</span></div><div class="slot" title="ソウルウッドの丸太 (malum:soulwood_log)"><img class="mc-icon" src="../assets/icons/malum/soulwood_log.png" alt="" loading="lazy"><span class="slot-label">ソウルウッドの丸太</span></div><div class="slot empty"></div><div class="slot" title="ソウルウッドの丸太 (malum:soulwood_log)"><img class="mc-icon" src="../assets/icons/malum/soulwood_log.png" alt="" loading="lazy"><span class="slot-label">ソウルウッドの丸太</span></div><div class="slot" title="ソウルウッドの丸太 (malum:soulwood_log)"><img class="mc-icon" src="../assets/icons/malum/soulwood_log.png" alt="" loading="lazy"><span class="slot-label">ソウルウッドの丸太</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ソウルウッド ×3 (malum:soulwood)">
+            <img class="mc-icon" src="../assets/icons/malum/soulwood.png" alt="" loading="lazy"><span class="slot-label">ソウルウッド ×3</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="リード minecraft:lead 作業台（定形） 糸 糸 糸 スライムボール 糸">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:lead">リード ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="糸 (minecraft:string)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="糸 (minecraft:string)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot empty"></div><div class="slot" title="糸 (minecraft:string)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="スライムボール (#c:slime_balls)"><img class="mc-icon" src="../assets/icons/minecraft/slime_ball.png" alt="" loading="lazy"><span class="slot-label">スライムボール</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="糸 (minecraft:string)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="リード ×2 (minecraft:lead)">
+            <img class="mc-icon" src="../assets/icons/minecraft/lead.png" alt="" loading="lazy"><span class="slot-label">リード ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="松明 minecraft:torch 作業台（定形） 燃える水晶 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:torch">松明 ×6</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="燃える水晶 (malum:blazing_quartz)"><img class="mc-icon" src="../assets/icons/malum/blazing_quartz.png" alt="" loading="lazy"><span class="slot-label">燃える水晶</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="棒 (minecraft:stick)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="松明 ×6 (minecraft:torch)">
+            <img class="mc-icon" src="../assets/icons/minecraft/torch.png" alt="" loading="lazy"><span class="slot-label">松明 ×6</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="精霊の瓶 malum:spirit_jar 作業台（定形） 聖なる金塊 ガラスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:spirit_jar">精霊の瓶</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="聖なる金塊 (malum:hallowed_gold_ingot)"><img class="mc-icon" src="../assets/icons/malum/hallowed_gold_ingot.png" alt="" loading="lazy"><span class="slot-label">聖なる金塊</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="精霊の瓶 (malum:spirit_jar)">
+            <img class="mc-icon" src="../assets/icons/malum/spirit_jar.png" alt="" loading="lazy"><span class="slot-label">精霊の瓶</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="装置 malum:the_device 作業台（定形） ねじれた岩 穢れた岩 ねじれた岩 穢れた岩 ねじれた岩 穢れた岩 ねじれた岩 穢れた岩 ねじれた岩">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:the_device">装置</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ねじれた岩 (malum:twisted_rock)"><img class="mc-icon" src="../assets/icons/malum/twisted_rock.png" alt="" loading="lazy"><span class="slot-label">ねじれた岩</span></div><div class="slot" title="穢れた岩 (malum:tainted_rock)"><img class="mc-icon" src="../assets/icons/malum/tainted_rock.png" alt="" loading="lazy"><span class="slot-label">穢れた岩</span></div><div class="slot" title="ねじれた岩 (malum:twisted_rock)"><img class="mc-icon" src="../assets/icons/malum/twisted_rock.png" alt="" loading="lazy"><span class="slot-label">ねじれた岩</span></div><div class="slot" title="穢れた岩 (malum:tainted_rock)"><img class="mc-icon" src="../assets/icons/malum/tainted_rock.png" alt="" loading="lazy"><span class="slot-label">穢れた岩</span></div><div class="slot" title="ねじれた岩 (malum:twisted_rock)"><img class="mc-icon" src="../assets/icons/malum/twisted_rock.png" alt="" loading="lazy"><span class="slot-label">ねじれた岩</span></div><div class="slot" title="穢れた岩 (malum:tainted_rock)"><img class="mc-icon" src="../assets/icons/malum/tainted_rock.png" alt="" loading="lazy"><span class="slot-label">穢れた岩</span></div><div class="slot" title="ねじれた岩 (malum:twisted_rock)"><img class="mc-icon" src="../assets/icons/malum/twisted_rock.png" alt="" loading="lazy"><span class="slot-label">ねじれた岩</span></div><div class="slot" title="穢れた岩 (malum:tainted_rock)"><img class="mc-icon" src="../assets/icons/malum/tainted_rock.png" alt="" loading="lazy"><span class="slot-label">穢れた岩</span></div><div class="slot" title="ねじれた岩 (malum:twisted_rock)"><img class="mc-icon" src="../assets/icons/malum/twisted_rock.png" alt="" loading="lazy"><span class="slot-label">ねじれた岩</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="装置 (malum:the_device)">
+            <img class="mc-icon" src="../assets/icons/malum/the_device.png" alt="" loading="lazy"><span class="slot-label">装置</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="エーテルトーチ malum:ether_torch 作業台（定形） エーテル 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:ether_torch">エーテルトーチ ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="エーテル (malum:ether)"><img class="mc-icon" src="../assets/icons/malum/ether.png" alt="" loading="lazy"><span class="slot-label">エーテル</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="エーテルトーチ ×2 (malum:ether_torch)">
+            <img class="mc-icon" src="../assets/icons/malum/ether_torch.png" alt="" loading="lazy"><span class="slot-label">エーテルトーチ ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="金メッキのベルト malum:gilded_belt 作業台（定形） 革 革 革 聖なる金塊 精製ソウルストーン 聖なる金塊 聖なる金塊">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:gilded_belt">金メッキのベルト</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="革 (#c:leathers)"><img class="mc-icon" src="../assets/icons/minecraft/leather.png" alt="" loading="lazy"><span class="slot-label">革</span></div><div class="slot" title="革 (#c:leathers)"><img class="mc-icon" src="../assets/icons/minecraft/leather.png" alt="" loading="lazy"><span class="slot-label">革</span></div><div class="slot" title="革 (#c:leathers)"><img class="mc-icon" src="../assets/icons/minecraft/leather.png" alt="" loading="lazy"><span class="slot-label">革</span></div><div class="slot" title="聖なる金塊 (malum:hallowed_gold_ingot)"><img class="mc-icon" src="../assets/icons/malum/hallowed_gold_ingot.png" alt="" loading="lazy"><span class="slot-label">聖なる金塊</span></div><div class="slot" title="精製ソウルストーン (malum:refined_soulstone)"><img class="mc-icon" src="../assets/icons/malum/refined_soulstone.png" alt="" loading="lazy"><span class="slot-label">精製ソウルストーン</span></div><div class="slot" title="聖なる金塊 (malum:hallowed_gold_ingot)"><img class="mc-icon" src="../assets/icons/malum/hallowed_gold_ingot.png" alt="" loading="lazy"><span class="slot-label">聖なる金塊</span></div><div class="slot empty"></div><div class="slot" title="聖なる金塊 (malum:hallowed_gold_ingot)"><img class="mc-icon" src="../assets/icons/malum/hallowed_gold_ingot.png" alt="" loading="lazy"><span class="slot-label">聖なる金塊</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="金メッキのベルト (malum:gilded_belt)">
+            <img class="mc-icon" src="../assets/icons/malum/gilded_belt.png" alt="" loading="lazy"><span class="slot-label">金メッキのベルト</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="金メッキの指輪 malum:gilded_ring 作業台（定形） 聖なる金塊 革 革 革 革">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:gilded_ring">金メッキの指輪</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="聖なる金塊 (malum:hallowed_gold_ingot)"><img class="mc-icon" src="../assets/icons/malum/hallowed_gold_ingot.png" alt="" loading="lazy"><span class="slot-label">聖なる金塊</span></div><div class="slot" title="革 (#c:leathers)"><img class="mc-icon" src="../assets/icons/minecraft/leather.png" alt="" loading="lazy"><span class="slot-label">革</span></div><div class="slot empty"></div><div class="slot" title="革 (#c:leathers)"><img class="mc-icon" src="../assets/icons/minecraft/leather.png" alt="" loading="lazy"><span class="slot-label">革</span></div><div class="slot empty"></div><div class="slot" title="革 (#c:leathers)"><img class="mc-icon" src="../assets/icons/minecraft/leather.png" alt="" loading="lazy"><span class="slot-label">革</span></div><div class="slot empty"></div><div class="slot" title="革 (#c:leathers)"><img class="mc-icon" src="../assets/icons/minecraft/leather.png" alt="" loading="lazy"><span class="slot-label">革</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="金メッキの指輪 (malum:gilded_ring)">
+            <img class="mc-icon" src="../assets/icons/malum/gilded_ring.png" alt="" loading="lazy"><span class="slot-label">金メッキの指輪</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="装飾指輪 malum:ornate_ring 作業台（定形） 魂染めの鋼鉄インゴット 革 革 革 革">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:ornate_ring">装飾指輪</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="魂染めの鋼鉄インゴット (malum:soul_stained_steel_ingot)"><img class="mc-icon" src="../assets/icons/malum/soul_stained_steel_ingot.png" alt="" loading="lazy"><span class="slot-label">魂染めの鋼鉄インゴット</span></div><div class="slot" title="革 (#c:leathers)"><img class="mc-icon" src="../assets/icons/minecraft/leather.png" alt="" loading="lazy"><span class="slot-label">革</span></div><div class="slot empty"></div><div class="slot" title="革 (#c:leathers)"><img class="mc-icon" src="../assets/icons/minecraft/leather.png" alt="" loading="lazy"><span class="slot-label">革</span></div><div class="slot empty"></div><div class="slot" title="革 (#c:leathers)"><img class="mc-icon" src="../assets/icons/minecraft/leather.png" alt="" loading="lazy"><span class="slot-label">革</span></div><div class="slot empty"></div><div class="slot" title="革 (#c:leathers)"><img class="mc-icon" src="../assets/icons/minecraft/leather.png" alt="" loading="lazy"><span class="slot-label">革</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="装飾指輪 (malum:ornate_ring)">
+            <img class="mc-icon" src="../assets/icons/malum/ornate_ring.png" alt="" loading="lazy"><span class="slot-label">装飾指輪</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="閃緑岩 minecraft:diorite 作業台（定形） 丸石 クォーツ クォーツ 丸石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:diorite">閃緑岩 ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="丸石 (minecraft:cobblestone)"><img class="mc-icon" src="../assets/icons/minecraft/cobblestone.png" alt="" loading="lazy"><span class="slot-label">丸石</span></div><div class="slot" title="クォーツ (#c:gems/quartz)"><img class="mc-icon" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span class="slot-label">クォーツ</span></div><div class="slot empty"></div><div class="slot" title="クォーツ (#c:gems/quartz)"><img class="mc-icon" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span class="slot-label">クォーツ</span></div><div class="slot" title="丸石 (minecraft:cobblestone)"><img class="mc-icon" src="../assets/icons/minecraft/cobblestone.png" alt="" loading="lazy"><span class="slot-label">丸石</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="閃緑岩 ×2 (minecraft:diorite)">
+            <img class="mc-icon" src="../assets/icons/minecraft/diorite.png" alt="" loading="lazy"><span class="slot-label">閃緑岩 ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="粗製の鎌 malum:crude_scythe 作業台（定形） 鉄インゴット 鉄インゴット 精製ソウルストーン 棒 鉄インゴット 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:crude_scythe">粗製の鎌</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="精製ソウルストーン (malum:refined_soulstone)"><img class="mc-icon" src="../assets/icons/malum/refined_soulstone.png" alt="" loading="lazy"><span class="slot-label">精製ソウルストーン</span></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="粗製の鎌 (malum:crude_scythe)">
+            <img class="mc-icon" src="../assets/icons/malum/crude_scythe.png" alt="" loading="lazy"><span class="slot-label">粗製の鎌</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ルーンブローチ malum:runic_brooch 作業台（定形） 革 革 聖なる金塊 革 聖なる黄金のブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:runic_brooch">ルーンブローチ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="革 (#c:leathers)"><img class="mc-icon" src="../assets/icons/minecraft/leather.png" alt="" loading="lazy"><span class="slot-label">革</span></div><div class="slot empty"></div><div class="slot" title="革 (#c:leathers)"><img class="mc-icon" src="../assets/icons/minecraft/leather.png" alt="" loading="lazy"><span class="slot-label">革</span></div><div class="slot" title="聖なる金塊 (malum:hallowed_gold_ingot)"><img class="mc-icon" src="../assets/icons/malum/hallowed_gold_ingot.png" alt="" loading="lazy"><span class="slot-label">聖なる金塊</span></div><div class="slot" title="革 (#c:leathers)"><img class="mc-icon" src="../assets/icons/minecraft/leather.png" alt="" loading="lazy"><span class="slot-label">革</span></div><div class="slot empty"></div><div class="slot" title="聖なる黄金のブロック (malum:block_of_hallowed_gold)"><img class="mc-icon" src="../assets/icons/malum/block_of_hallowed_gold.png" alt="" loading="lazy"><span class="slot-label">聖なる黄金のブロック</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ルーンブローチ (malum:runic_brooch)">
+            <img class="mc-icon" src="../assets/icons/malum/runic_brooch.png" alt="" loading="lazy"><span class="slot-label">ルーンブローチ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ヘックス・アッシュ malum:hex_ash 作業台（不定形） ヘックスアッシュのブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:hex_ash">ヘックス・アッシュ ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:block_of_hex_ash"><img class="mc-icon-sm" src="../assets/icons/malum/block_of_hex_ash.png" alt="" loading="lazy"><span>ヘックスアッシュのブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:hex_ash"><img class="mc-icon-sm" src="../assets/icons/malum/hex_ash.png" alt="" loading="lazy"><span>ヘックス・アッシュ ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="石炭 minecraft:coal 作業台（不定形） 石炭の破片 ×8">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:coal">石炭</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:coal_fragment"><img class="mc-icon-sm" src="../assets/icons/malum/coal_fragment.png" alt="" loading="lazy"><span>石炭の破片 ×8</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:coal"><img class="mc-icon-sm" src="../assets/icons/minecraft/coal.png" alt="" loading="lazy"><span>石炭</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="グリム・タルク malum:grim_talc 作業台（不定形） グリムタルクのブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:grim_talc">グリム・タルク ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:block_of_grim_talc"><img class="mc-icon-sm" src="../assets/icons/malum/block_of_grim_talc.png" alt="" loading="lazy"><span>グリムタルクのブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:grim_talc"><img class="mc-icon-sm" src="../assets/icons/malum/grim_talc.png" alt="" loading="lazy"><span>グリム・タルク ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ワープフラックス malum:warp_flux 作業台（不定形） ワープフラックスのブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:warp_flux">ワープフラックス ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:block_of_warp_flux"><img class="mc-icon-sm" src="../assets/icons/malum/block_of_warp_flux.png" alt="" loading="lazy"><span>ワープフラックスのブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:warp_flux"><img class="mc-icon-sm" src="../assets/icons/malum/warp_flux.png" alt="" loading="lazy"><span>ワープフラックス ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ヌル・スレート malum:null_slate 作業台（不定形） ヌルスレートのブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:null_slate">ヌル・スレート ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:block_of_null_slate"><img class="mc-icon-sm" src="../assets/icons/malum/block_of_null_slate.png" alt="" loading="lazy"><span>ヌルスレートのブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:null_slate"><img class="mc-icon-sm" src="../assets/icons/malum/null_slate.png" alt="" loading="lazy"><span>ヌル・スレート ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ヴォイドソルト malum:void_salts 作業台（不定形） 虚空の塩のブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:void_salts">ヴォイドソルト ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:block_of_void_salts"><img class="mc-icon-sm" src="../assets/icons/malum/block_of_void_salts.png" alt="" loading="lazy"><span>虚空の塩のブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:void_salts"><img class="mc-icon-sm" src="../assets/icons/malum/void_salts.png" alt="" loading="lazy"><span>ヴォイドソルト ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="花崗岩 minecraft:granite 作業台（不定形） 閃緑岩 クォーツ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:granite">花崗岩</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:diorite"><img class="mc-icon-sm" src="../assets/icons/minecraft/diorite.png" alt="" loading="lazy"><span>閃緑岩</span></span><span class="item-pill" title="#c:gems/quartz"><img class="mc-icon-sm" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span>クォーツ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:granite"><img class="mc-icon-sm" src="../assets/icons/minecraft/granite.png" alt="" loading="lazy"><span>花崗岩</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="アストラル・ウィーブ malum:astral_weave 作業台（不定形） アストラル織りのブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:astral_weave">アストラル・ウィーブ ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:block_of_astral_weave"><img class="mc-icon-sm" src="../assets/icons/malum/block_of_astral_weave.png" alt="" loading="lazy"><span>アストラル織りのブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:astral_weave"><img class="mc-icon-sm" src="../assets/icons/malum/astral_weave.png" alt="" loading="lazy"><span>アストラル・ウィーブ ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="オーラの残り火 malum:auric_embers 作業台（不定形） オーラの残り火ブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:auric_embers">オーラの残り火 ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:block_of_auric_embers"><img class="mc-icon-sm" src="../assets/icons/malum/block_of_auric_embers.png" alt="" loading="lazy"><span>オーラの残り火ブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:auric_embers"><img class="mc-icon-sm" src="../assets/icons/malum/auric_embers.png" alt="" loading="lazy"><span>オーラの残り火 ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="クトニック・ゴールド malum:cthonic_gold 作業台（不定形） クトニックゴールドのブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:cthonic_gold">クトニック・ゴールド ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:block_of_cthonic_gold"><img class="mc-icon-sm" src="../assets/icons/malum/block_of_cthonic_gold.png" alt="" loading="lazy"><span>クトニックゴールドのブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:cthonic_gold"><img class="mc-icon-sm" src="../assets/icons/malum/cthonic_gold.png" alt="" loading="lazy"><span>クトニック・ゴールド ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="クトニック・ゴールド malum:cthonic_gold 作業台（不定形） クトニック・ゴールドフラグメント ×8">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:cthonic_gold">クトニック・ゴールド</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:cthonic_gold_fragment"><img class="mc-icon-sm" src="../assets/icons/malum/cthonic_gold_fragment.png" alt="" loading="lazy"><span>クトニック・ゴールドフラグメント ×8</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:cthonic_gold"><img class="mc-icon-sm" src="../assets/icons/malum/cthonic_gold.png" alt="" loading="lazy"><span>クトニック・ゴールド</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="生きた肉 malum:living_flesh 作業台（不定形） 生身の肉ブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:living_flesh">生きた肉 ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:block_of_living_flesh"><img class="mc-icon-sm" src="../assets/icons/malum/block_of_living_flesh.png" alt="" loading="lazy"><span>生身の肉ブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:living_flesh"><img class="mc-icon-sm" src="../assets/icons/malum/living_flesh.png" alt="" loading="lazy"><span>生きた肉 ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="木炭 minecraft:charcoal 作業台（不定形） 木炭の破片 ×8">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:charcoal">木炭</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:charcoal_fragment"><img class="mc-icon-sm" src="../assets/icons/malum/charcoal_fragment.png" alt="" loading="lazy"><span>木炭の破片 ×8</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:charcoal"><img class="mc-icon-sm" src="../assets/icons/minecraft/charcoal.png" alt="" loading="lazy"><span>木炭</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 粉砕ホイール" data-search="風の核 malum:wind_nucleus create: 粉砕ホイール 砕けたゼファーの推進力">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:wind_nucleus">風の核 ×2</span>
+        <span class="badge">Create: 粉砕ホイール</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:fractured_zephyr_impetus"><img class="mc-icon-sm" src="../assets/icons/malum/fractured_zephyr_impetus.png" alt="" loading="lazy"><span>砕けたゼファーの推進力</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:wind_nucleus"><img class="mc-icon-sm" src="../assets/icons/malum/wind_nucleus.png" alt="" loading="lazy"><span>風の核 ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 粉砕ホイール" data-search="風の核 malum:wind_nucleus create: 粉砕ホイール ゼファー・インペトゥス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:wind_nucleus">風の核 ×2</span>
+        <span class="badge">Create: 粉砕ホイール</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:zephyr_impetus"><img class="mc-icon-sm" src="../assets/icons/malum/zephyr_impetus.png" alt="" loading="lazy"><span>ゼファー・インペトゥス</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:wind_nucleus"><img class="mc-icon-sm" src="../assets/icons/malum/wind_nucleus.png" alt="" loading="lazy"><span>風の核 ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 粉砕ホイール" data-search="燃える水晶 malum:blazing_quartz create: 粉砕ホイール 燃える水晶鉱石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:blazing_quartz">燃える水晶 ×2</span>
+        <span class="badge">Create: 粉砕ホイール</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:blazing_quartz_ore"><img class="mc-icon-sm" src="../assets/icons/malum/blazing_quartz_ore.png" alt="" loading="lazy"><span>燃える水晶鉱石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:blazing_quartz"><img class="mc-icon-sm" src="../assets/icons/malum/blazing_quartz.png" alt="" loading="lazy"><span>燃える水晶 ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 粉砕ホイール" data-search="天然クォーツ malum:natural_quartz create: 粉砕ホイール ディープスレートクォーツ鉱石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:natural_quartz">天然クォーツ ×2</span>
+        <span class="badge">Create: 粉砕ホイール</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:deepslate_quartz_ore"><img class="mc-icon-sm" src="../assets/icons/malum/deepslate_quartz_ore.png" alt="" loading="lazy"><span>ディープスレートクォーツ鉱石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:natural_quartz"><img class="mc-icon-sm" src="../assets/icons/malum/natural_quartz.png" alt="" loading="lazy"><span>天然クォーツ ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 粉砕ホイール" data-search="天然クォーツ malum:natural_quartz create: 粉砕ホイール 天然水晶鉱石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:natural_quartz">天然クォーツ ×2</span>
+        <span class="badge">Create: 粉砕ホイール</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:natural_quartz_ore"><img class="mc-icon-sm" src="../assets/icons/malum/natural_quartz_ore.png" alt="" loading="lazy"><span>天然水晶鉱石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:natural_quartz"><img class="mc-icon-sm" src="../assets/icons/malum/natural_quartz.png" alt="" loading="lazy"><span>天然クォーツ ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 粉砕ホイール" data-search="錬金術のカルクス malum:alchemical_calx create: 粉砕ホイール 錬金術の推進力">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:alchemical_calx">錬金術のカルクス ×2</span>
+        <span class="badge">Create: 粉砕ホイール</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:alchemical_impetus"><img class="mc-icon-sm" src="../assets/icons/malum/alchemical_impetus.png" alt="" loading="lazy"><span>錬金術の推進力</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:alchemical_calx"><img class="mc-icon-sm" src="../assets/icons/malum/alchemical_calx.png" alt="" loading="lazy"><span>錬金術のカルクス ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 粉砕ホイール" data-search="錬金術のカルクス malum:alchemical_calx create: 粉砕ホイール 砕けた錬金術の推進力">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:alchemical_calx">錬金術のカルクス ×2</span>
+        <span class="badge">Create: 粉砕ホイール</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:fractured_alchemical_impetus"><img class="mc-icon-sm" src="../assets/icons/malum/fractured_alchemical_impetus.png" alt="" loading="lazy"><span>砕けた錬金術の推進力</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:alchemical_calx"><img class="mc-icon-sm" src="../assets/icons/malum/alchemical_calx.png" alt="" loading="lazy"><span>錬金術のカルクス ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 粉砕ホイール" data-search="砕かれた金の原石 create:crushed_raw_gold create: 粉砕ホイール クトニック・ゴールド">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="create:crushed_raw_gold">砕かれた金の原石 ×8</span>
+        <span class="badge">Create: 粉砕ホイール</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:cthonic_gold"><img class="mc-icon-sm" src="../assets/icons/malum/cthonic_gold.png" alt="" loading="lazy"><span>クトニック・ゴールド</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="create:crushed_raw_gold"><img class="mc-icon-sm" src="../assets/icons/create/crushed_raw_gold.png" alt="" loading="lazy"><span>砕かれた金の原石 ×8</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 粉砕ホイール" data-search="砕かれた魂の石 malum:crushed_soulstone create: 粉砕ホイール ディープスレート・ソウルストーン鉱石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:crushed_soulstone">砕かれた魂の石</span>
+        <span class="badge">Create: 粉砕ホイール</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:deepslate_soulstone_ore"><img class="mc-icon-sm" src="../assets/icons/malum/deepslate_soulstone_ore.png" alt="" loading="lazy"><span>ディープスレート・ソウルストーン鉱石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:crushed_soulstone"><img class="mc-icon-sm" src="../assets/icons/malum/crushed_soulstone.png" alt="" loading="lazy"><span>砕かれた魂の石</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 粉砕ホイール" data-search="砕かれた魂の石 malum:crushed_soulstone create: 粉砕ホイール 生のソウルストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:crushed_soulstone">砕かれた魂の石</span>
+        <span class="badge">Create: 粉砕ホイール</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:raw_soulstone"><img class="mc-icon-sm" src="../assets/icons/malum/raw_soulstone.png" alt="" loading="lazy"><span>生のソウルストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:crushed_soulstone"><img class="mc-icon-sm" src="../assets/icons/malum/crushed_soulstone.png" alt="" loading="lazy"><span>砕かれた魂の石</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 粉砕ホイール" data-search="砕かれた魂の石 malum:crushed_soulstone create: 粉砕ホイール ソウルストーン鉱石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:crushed_soulstone">砕かれた魂の石</span>
+        <span class="badge">Create: 粉砕ホイール</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:soulstone_ore"><img class="mc-icon-sm" src="../assets/icons/malum/soulstone_ore.png" alt="" loading="lazy"><span>ソウルストーン鉱石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:crushed_soulstone"><img class="mc-icon-sm" src="../assets/icons/malum/crushed_soulstone.png" alt="" loading="lazy"><span>砕かれた魂の石</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 粉砕ホイール" data-search="砕かれた輝き malum:crushed_brilliance create: 粉砕ホイール ブリリアント・ディープスレート">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:crushed_brilliance">砕かれた輝き</span>
+        <span class="badge">Create: 粉砕ホイール</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:brilliant_deepslate"><img class="mc-icon-sm" src="../assets/icons/malum/brilliant_deepslate.png" alt="" loading="lazy"><span>ブリリアント・ディープスレート</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:crushed_brilliance"><img class="mc-icon-sm" src="../assets/icons/malum/crushed_brilliance.png" alt="" loading="lazy"><span>砕かれた輝き</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 粉砕ホイール" data-search="砕かれた輝き malum:crushed_brilliance create: 粉砕ホイール 生の輝き">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:crushed_brilliance">砕かれた輝き</span>
+        <span class="badge">Create: 粉砕ホイール</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:raw_brilliance"><img class="mc-icon-sm" src="../assets/icons/malum/raw_brilliance.png" alt="" loading="lazy"><span>生の輝き</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:crushed_brilliance"><img class="mc-icon-sm" src="../assets/icons/malum/crushed_brilliance.png" alt="" loading="lazy"><span>砕かれた輝き</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: メカニカルソー" data-search="ルーンウッドの板材 malum:runewood_planks create: メカニカルソー 剥ぎ取られたルーンウッドの丸太">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:runewood_planks">ルーンウッドの板材 ×6</span>
+        <span class="badge">Create: メカニカルソー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:stripped_runewood_log"><img class="mc-icon-sm" src="../assets/icons/malum/stripped_runewood_log.png" alt="" loading="lazy"><span>剥ぎ取られたルーンウッドの丸太</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:runewood_planks"><img class="mc-icon-sm" src="../assets/icons/malum/runewood_planks.png" alt="" loading="lazy"><span>ルーンウッドの板材 ×6</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: メカニカルソー" data-search="ソウルウッドの板材 malum:soulwood_planks create: メカニカルソー 剥ぎ取られたソウルウッドの丸太">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:soulwood_planks">ソウルウッドの板材 ×6</span>
+        <span class="badge">Create: メカニカルソー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:stripped_soulwood_log"><img class="mc-icon-sm" src="../assets/icons/malum/stripped_soulwood_log.png" alt="" loading="lazy"><span>剥ぎ取られたソウルウッドの丸太</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:soulwood_planks"><img class="mc-icon-sm" src="../assets/icons/malum/soulwood_planks.png" alt="" loading="lazy"><span>ソウルウッドの板材 ×6</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: メカニカルソー" data-search="露わになったルーンウッドの丸太 malum:revealed_runewood_log create: メカニカルソー 露出したルーンウッドの丸太">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:revealed_runewood_log">露わになったルーンウッドの丸太</span>
+        <span class="badge">Create: メカニカルソー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:exposed_runewood_log"><img class="mc-icon-sm" src="../assets/icons/malum/exposed_runewood_log.png" alt="" loading="lazy"><span>露出したルーンウッドの丸太</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:revealed_runewood_log"><img class="mc-icon-sm" src="../assets/icons/malum/revealed_runewood_log.png" alt="" loading="lazy"><span>露わになったルーンウッドの丸太</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: メカニカルソー" data-search="顕現した魂の木の丸太 malum:revealed_soulwood_log create: メカニカルソー 露出したソウルウッドの丸太">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:revealed_soulwood_log">顕現した魂の木の丸太</span>
+        <span class="badge">Create: メカニカルソー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:exposed_soulwood_log"><img class="mc-icon-sm" src="../assets/icons/malum/exposed_soulwood_log.png" alt="" loading="lazy"><span>露出したソウルウッドの丸太</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:revealed_soulwood_log"><img class="mc-icon-sm" src="../assets/icons/malum/revealed_soulwood_log.png" alt="" loading="lazy"><span>顕現した魂の木の丸太</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: メカニカルソー" data-search="剥ぎ取られたルーンウッドの丸太 malum:stripped_runewood_log create: メカニカルソー ルーンウッドの丸太">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:stripped_runewood_log">剥ぎ取られたルーンウッドの丸太</span>
+        <span class="badge">Create: メカニカルソー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:runewood_log"><img class="mc-icon-sm" src="../assets/icons/malum/runewood_log.png" alt="" loading="lazy"><span>ルーンウッドの丸太</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:stripped_runewood_log"><img class="mc-icon-sm" src="../assets/icons/malum/stripped_runewood_log.png" alt="" loading="lazy"><span>剥ぎ取られたルーンウッドの丸太</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: メカニカルソー" data-search="剥ぎ取られたソウルウッドの丸太 malum:stripped_soulwood_log create: メカニカルソー ソウルウッドの丸太">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:stripped_soulwood_log">剥ぎ取られたソウルウッドの丸太</span>
+        <span class="badge">Create: メカニカルソー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:soulwood_log"><img class="mc-icon-sm" src="../assets/icons/malum/soulwood_log.png" alt="" loading="lazy"><span>ソウルウッドの丸太</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:stripped_soulwood_log"><img class="mc-icon-sm" src="../assets/icons/malum/stripped_soulwood_log.png" alt="" loading="lazy"><span>剥ぎ取られたソウルウッドの丸太</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 石臼" data-search="gray dye minecraft:gray_dye create: 石臼 アーケイン・チャコール">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:gray_dye">Gray Dye ×2</span>
+        <span class="badge">Create: 石臼</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:arcane_charcoal"><img class="mc-icon-sm" src="../assets/icons/malum/arcane_charcoal.png" alt="" loading="lazy"><span>アーケイン・チャコール</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:gray_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/gray_dye.png" alt="" loading="lazy"><span>Gray Dye ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 石臼" data-search="骨粉 minecraft:bone_meal create: 石臼 グリム・タルク">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:bone_meal">骨粉 ×6</span>
+        <span class="badge">Create: 石臼</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:grim_talc"><img class="mc-icon-sm" src="../assets/icons/malum/grim_talc.png" alt="" loading="lazy"><span>グリム・タルク</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:bone_meal"><img class="mc-icon-sm" src="../assets/icons/minecraft/bone_meal.png" alt="" loading="lazy"><span>骨粉 ×6</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 石臼" data-search="orange dye minecraft:orange_dye create: 石臼 燃える水晶">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:orange_dye">Orange Dye</span>
+        <span class="badge">Create: 石臼</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:blazing_quartz"><img class="mc-icon-sm" src="../assets/icons/malum/blazing_quartz.png" alt="" loading="lazy"><span>燃える水晶</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:orange_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/orange_dye.png" alt="" loading="lazy"><span>Orange Dye</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 洗浄（ファン＋水）" data-search="亜鉛塊 create:zinc_nugget create: 洗浄（ファン＋水） 亜鉛ノード">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="create:zinc_nugget">亜鉛塊 ×6</span>
+        <span class="badge">Create: 洗浄（ファン＋水）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:zinc_node"><img class="mc-icon-sm" src="../assets/icons/malum/zinc_node.png" alt="" loading="lazy"><span>亜鉛ノード</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="create:zinc_nugget"><img class="mc-icon-sm" src="../assets/icons/create/zinc_nugget.png" alt="" loading="lazy"><span>亜鉛塊 ×6</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 洗浄（ファン＋水）" data-search="銅塊 create:copper_nugget create: 洗浄（ファン＋水） 銅ノード">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="create:copper_nugget">銅塊 ×6</span>
+        <span class="badge">Create: 洗浄（ファン＋水）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:copper_node"><img class="mc-icon-sm" src="../assets/icons/malum/copper_node.png" alt="" loading="lazy"><span>銅ノード</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="create:copper_nugget"><img class="mc-icon-sm" src="../assets/icons/create/copper_nugget.png" alt="" loading="lazy"><span>銅塊 ×6</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 洗浄（ファン＋水）" data-search="金塊 minecraft:gold_nugget create: 洗浄（ファン＋水） ゴールドノード">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:gold_nugget">金塊 ×6</span>
+        <span class="badge">Create: 洗浄（ファン＋水）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:gold_node"><img class="mc-icon-sm" src="../assets/icons/malum/gold_node.png" alt="" loading="lazy"><span>ゴールドノード</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:gold_nugget"><img class="mc-icon-sm" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span>金塊 ×6</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 洗浄（ファン＋水）" data-search="鉄塊 minecraft:iron_nugget create: 洗浄（ファン＋水） 鉄のノード">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:iron_nugget">鉄塊 ×6</span>
+        <span class="badge">Create: 洗浄（ファン＋水）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:iron_node"><img class="mc-icon-sm" src="../assets/icons/malum/iron_node.png" alt="" loading="lazy"><span>鉄のノード</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:iron_nugget"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span>鉄塊 ×6</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 洗浄（ファン＋水）" data-search="精製ソウルストーン malum:refined_soulstone create: 洗浄（ファン＋水） 砕かれた魂の石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:refined_soulstone">精製ソウルストーン ×2</span>
+        <span class="badge">Create: 洗浄（ファン＋水）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:crushed_soulstone"><img class="mc-icon-sm" src="../assets/icons/malum/crushed_soulstone.png" alt="" loading="lazy"><span>砕かれた魂の石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:refined_soulstone"><img class="mc-icon-sm" src="../assets/icons/malum/refined_soulstone.png" alt="" loading="lazy"><span>精製ソウルストーン ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 洗浄（ファン＋水）" data-search="精製された輝き malum:refined_brilliance create: 洗浄（ファン＋水） 砕かれた輝き">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:refined_brilliance">精製された輝き ×2</span>
+        <span class="badge">Create: 洗浄（ファン＋水）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:crushed_brilliance"><img class="mc-icon-sm" src="../assets/icons/malum/crushed_brilliance.png" alt="" loading="lazy"><span>砕かれた輝き</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:refined_brilliance"><img class="mc-icon-sm" src="../assets/icons/malum/refined_brilliance.png" alt="" loading="lazy"><span>精製された輝き ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="runeworking" data-search="異端のルーン malum:rune_of_heresy runeworking ヌル・スレート">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:rune_of_heresy">異端のルーン</span>
+        <span class="badge">runeworking</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:null_slate"><img class="mc-icon-sm" src="../assets/icons/malum/null_slate.png" alt="" loading="lazy"><span>ヌル・スレート</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:rune_of_heresy"><img class="mc-icon-sm" src="../assets/icons/malum/rune_of_heresy.png" alt="" loading="lazy"><span>異端のルーン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="runeworking" data-search="刈り取りのルーン malum:rune_of_culling runeworking 穢れた岩">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:rune_of_culling">刈り取りのルーン</span>
+        <span class="badge">runeworking</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:tainted_rock"><img class="mc-icon-sm" src="../assets/icons/malum/tainted_rock.png" alt="" loading="lazy"><span>穢れた岩</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:rune_of_culling"><img class="mc-icon-sm" src="../assets/icons/malum/rune_of_culling.png" alt="" loading="lazy"><span>刈り取りのルーン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="runeworking" data-search="生命力のルーン malum:rune_of_vitality runeworking 穢れた岩">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:rune_of_vitality">生命力のルーン</span>
+        <span class="badge">runeworking</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:tainted_rock"><img class="mc-icon-sm" src="../assets/icons/malum/tainted_rock.png" alt="" loading="lazy"><span>穢れた岩</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:rune_of_vitality"><img class="mc-icon-sm" src="../assets/icons/malum/rune_of_vitality.png" alt="" loading="lazy"><span>生命力のルーン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="runeworking" data-search="器用さのルーン malum:rune_of_dexterity runeworking 穢れた岩">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:rune_of_dexterity">器用さのルーン</span>
+        <span class="badge">runeworking</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:tainted_rock"><img class="mc-icon-sm" src="../assets/icons/malum/tainted_rock.png" alt="" loading="lazy"><span>穢れた岩</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:rune_of_dexterity"><img class="mc-icon-sm" src="../assets/icons/malum/rune_of_dexterity.png" alt="" loading="lazy"><span>器用さのルーン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="runeworking" data-search="灼熱のルーン malum:rune_of_scorching runeworking 穢れた岩">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:rune_of_scorching">灼熱のルーン</span>
+        <span class="badge">runeworking</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:tainted_rock"><img class="mc-icon-sm" src="../assets/icons/malum/tainted_rock.png" alt="" loading="lazy"><span>穢れた岩</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:rune_of_scorching"><img class="mc-icon-sm" src="../assets/icons/malum/rune_of_scorching.png" alt="" loading="lazy"><span>灼熱のルーン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="runeworking" data-search="強化のルーン malum:rune_of_bolstering runeworking ヌル・スレート">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:rune_of_bolstering">強化のルーン</span>
+        <span class="badge">runeworking</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:null_slate"><img class="mc-icon-sm" src="../assets/icons/malum/null_slate.png" alt="" loading="lazy"><span>ヌル・スレート</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:rune_of_bolstering"><img class="mc-icon-sm" src="../assets/icons/malum/rune_of_bolstering.png" alt="" loading="lazy"><span>強化のルーン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="runeworking" data-search="好潮のルーン malum:rune_of_good_tides runeworking ソウルウッドの板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:rune_of_good_tides">好潮のルーン</span>
+        <span class="badge">runeworking</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:soulwood_planks"><img class="mc-icon-sm" src="../assets/icons/malum/soulwood_planks.png" alt="" loading="lazy"><span>ソウルウッドの板材</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:rune_of_good_tides"><img class="mc-icon-sm" src="../assets/icons/malum/rune_of_good_tides.png" alt="" loading="lazy"><span>好潮のルーン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="runeworking" data-search="保護のルーン malum:rune_of_protection runeworking 穢れた岩">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:rune_of_protection">保護のルーン</span>
+        <span class="badge">runeworking</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:tainted_rock"><img class="mc-icon-sm" src="../assets/icons/malum/tainted_rock.png" alt="" loading="lazy"><span>穢れた岩</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:rune_of_protection"><img class="mc-icon-sm" src="../assets/icons/malum/rune_of_protection.png" alt="" loading="lazy"><span>保護のルーン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="runeworking" data-search="天空の絆のルーン malum:rune_of_sky_tether runeworking ソウルウッドの板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:rune_of_sky_tether">天空の絆のルーン</span>
+        <span class="badge">runeworking</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:soulwood_planks"><img class="mc-icon-sm" src="../assets/icons/malum/soulwood_planks.png" alt="" loading="lazy"><span>ソウルウッドの板材</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:rune_of_sky_tether"><img class="mc-icon-sm" src="../assets/icons/malum/rune_of_sky_tether.png" alt="" loading="lazy"><span>天空の絆のルーン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="runeworking" data-search="石の守護のルーン malum:rune_of_stone_ward runeworking ルーンウッドの板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:rune_of_stone_ward">石の守護のルーン</span>
+        <span class="badge">runeworking</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:runewood_planks"><img class="mc-icon-sm" src="../assets/icons/malum/runewood_planks.png" alt="" loading="lazy"><span>ルーンウッドの板材</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:rune_of_stone_ward"><img class="mc-icon-sm" src="../assets/icons/malum/rune_of_stone_ward.png" alt="" loading="lazy"><span>石の守護のルーン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="runeworking" data-search="オークンマイトのルーン malum:rune_of_oaken_might runeworking ソウルウッドの板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:rune_of_oaken_might">オークンマイトのルーン</span>
+        <span class="badge">runeworking</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:soulwood_planks"><img class="mc-icon-sm" src="../assets/icons/malum/soulwood_planks.png" alt="" loading="lazy"><span>ソウルウッドの板材</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:rune_of_oaken_might"><img class="mc-icon-sm" src="../assets/icons/malum/rune_of_oaken_might.png" alt="" loading="lazy"><span>オークンマイトのルーン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="runeworking" data-search="咆哮の疾風のルーン malum:rune_of_howling_gale runeworking ルーンウッドの板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:rune_of_howling_gale">咆哮の疾風のルーン</span>
+        <span class="badge">runeworking</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:runewood_planks"><img class="mc-icon-sm" src="../assets/icons/malum/runewood_planks.png" alt="" loading="lazy"><span>ルーンウッドの板材</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:rune_of_howling_gale"><img class="mc-icon-sm" src="../assets/icons/malum/rune_of_howling_gale.png" alt="" loading="lazy"><span>咆哮の疾風のルーン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="runeworking" data-search="炎の抱擁のルーン malum:rune_of_fiery_embrace runeworking ソウルウッドの板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:rune_of_fiery_embrace">炎の抱擁のルーン</span>
+        <span class="badge">runeworking</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:soulwood_planks"><img class="mc-icon-sm" src="../assets/icons/malum/soulwood_planks.png" alt="" loading="lazy"><span>ソウルウッドの板材</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:rune_of_fiery_embrace"><img class="mc-icon-sm" src="../assets/icons/malum/rune_of_fiery_embrace.png" alt="" loading="lazy"><span>炎の抱擁のルーン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="soul binding" data-search="pact of defiance malum:pact_of_defiance soul binding 生きた肉">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:pact_of_defiance">Pact Of Defiance</span>
+        <span class="badge">soul binding</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:living_flesh"><img class="mc-icon-sm" src="../assets/icons/malum/living_flesh.png" alt="" loading="lazy"><span>生きた肉</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:pact_of_defiance"><span>Pact Of Defiance</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="soul binding" data-search="pact of self care malum:pact_of_self_care soul binding プリズマリンクリスタル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:pact_of_self_care">Pact Of Self Care</span>
+        <span class="badge">soul binding</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:prismarine_crystals"><img class="mc-icon-sm" src="../assets/icons/minecraft/prismarine_crystals.png" alt="" loading="lazy"><span>プリズマリンクリスタル</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:pact_of_self_care"><span>Pact Of Self Care</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="soul binding" data-search="pact of combustion malum:pact_of_combustion soul binding 火薬">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:pact_of_combustion">Pact Of Combustion</span>
+        <span class="badge">soul binding</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:gunpowder"><img class="mc-icon-sm" src="../assets/icons/minecraft/gunpowder.png" alt="" loading="lazy"><span>火薬</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:pact_of_combustion"><span>Pact Of Combustion</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="soul binding" data-search="pact of the reaper malum:pact_of_the_reaper soul binding 精製ソウルストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:pact_of_the_reaper">Pact Of The Reaper</span>
+        <span class="badge">soul binding</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:refined_soulstone"><img class="mc-icon-sm" src="../assets/icons/malum/refined_soulstone.png" alt="" loading="lazy"><span>精製ソウルストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:pact_of_the_reaper"><span>Pact Of The Reaper</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="soul binding" data-search="pact of the shield malum:pact_of_the_shield soul binding 魂染めの鋼鉄装甲">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:pact_of_the_shield">Pact Of The Shield</span>
+        <span class="badge">soul binding</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:soul_stained_steel_plating"><img class="mc-icon-sm" src="../assets/icons/malum/soul_stained_steel_plating.png" alt="" loading="lazy"><span>魂染めの鋼鉄装甲</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:pact_of_the_shield"><span>Pact Of The Shield</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="soul binding" data-search="pact of the warlock malum:pact_of_the_warlock soul binding 精製ソウルストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:pact_of_the_warlock">Pact Of The Warlock</span>
+        <span class="badge">soul binding</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:refined_soulstone"><img class="mc-icon-sm" src="../assets/icons/malum/refined_soulstone.png" alt="" loading="lazy"><span>精製ソウルストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:pact_of_the_warlock"><span>Pact Of The Warlock</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="soul binding" data-search="pact of the fortress malum:pact_of_the_fortress soul binding 魂染めの鋼鉄装甲">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:pact_of_the_fortress">Pact Of The Fortress</span>
+        <span class="badge">soul binding</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:soul_stained_steel_plating"><img class="mc-icon-sm" src="../assets/icons/malum/soul_stained_steel_plating.png" alt="" loading="lazy"><span>魂染めの鋼鉄装甲</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:pact_of_the_fortress"><span>Pact Of The Fortress</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="soul binding" data-search="pact of the parasite malum:pact_of_the_parasite soul binding 生きた肉">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:pact_of_the_parasite">Pact Of The Parasite</span>
+        <span class="badge">soul binding</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:living_flesh"><img class="mc-icon-sm" src="../assets/icons/malum/living_flesh.png" alt="" loading="lazy"><span>生きた肉</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:pact_of_the_parasite"><span>Pact Of The Parasite</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="soul binding" data-search="pact of contentedness malum:pact_of_contentedness soul binding #saplings">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:pact_of_contentedness">Pact Of Contentedness</span>
+        <span class="badge">soul binding</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#minecraft:saplings"><span>#saplings</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:pact_of_contentedness"><span>Pact Of Contentedness</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="soul binding" data-search="pact of reciprocation malum:pact_of_reciprocation soul binding 模造肉">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:pact_of_reciprocation">Pact Of Reciprocation</span>
+        <span class="badge">soul binding</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:imitation_flesh"><img class="mc-icon-sm" src="../assets/icons/malum/imitation_flesh.png" alt="" loading="lazy"><span>模造肉</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:pact_of_reciprocation"><span>Pact Of Reciprocation</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="soul binding" data-search="pact of the berserker malum:pact_of_the_berserker soul binding 模造ハート">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:pact_of_the_berserker">Pact Of The Berserker</span>
+        <span class="badge">soul binding</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:imitation_heart"><img class="mc-icon-sm" src="../assets/icons/malum/imitation_heart.png" alt="" loading="lazy"><span>模造ハート</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:pact_of_the_berserker"><span>Pact Of The Berserker</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="soul binding" data-search="pact of the windswept malum:pact_of_the_windswept soul binding 羽根">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:pact_of_the_windswept">Pact Of The Windswept</span>
+        <span class="badge">soul binding</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:feather"><img class="mc-icon-sm" src="../assets/icons/minecraft/feather.png" alt="" loading="lazy"><span>羽根</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:pact_of_the_windswept"><span>Pact Of The Windswept</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="soul binding" data-search="pact of the lifeweaver malum:pact_of_the_lifeweaver soul binding 模造肉">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="malum:pact_of_the_lifeweaver">Pact Of The Lifeweaver</span>
+        <span class="badge">soul binding</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="malum:imitation_flesh"><img class="mc-icon-sm" src="../assets/icons/malum/imitation_flesh.png" alt="" loading="lazy"><span>模造肉</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="malum:pact_of_the_lifeweaver"><span>Pact Of The Lifeweaver</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="animusnv.html">Animus: NeoVitae</a><a class="chip" href="ars_additions.html">Ars Additions</a><a class="chip" href="ars_controle.html">Ars Controle</a><a class="chip" href="ars_creo.html">Ars Creo</a><a class="chip" href="ars_elemancy.html">Ars Elemancy</a><a class="chip" href="ars_elemental.html">Ars Elemental</a><a class="chip" href="ars_musique.html">Ars Musique</a><a class="chip" href="ars_nouveau.html">Ars Nouveau</a><a class="chip" href="ars_ocultas.html">Ars Ocultas</a><a class="chip" href="ars_technica.html">Ars Technica</a><a class="chip" href="ars_unification.html">Ars Unification</a><a class="chip" href="ars_zero.html">Ars Zero</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

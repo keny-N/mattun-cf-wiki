@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neo Vitae | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 魔法 / <strong>Neo Vitae</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">魔法</span>
+      <h1>Neo Vitae</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">生命エネルギー（LP）を血の祭壇に捧げ、スレート・ルーン・儀式・生体防具を扱う血の魔法MOD</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>neovitae</code></div>
+        <div class="meta-item"><span>バージョン</span><code>1.1.22</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>1155 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>geckolib, modonomicon</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>neovitae-1.21.1-1.1.22.jar</code></div>
+      </div>
+    </section>
+
+    
+        <h2 class="section-title">システム構成・進行フロー図</h2>
+        <div class="diagram-box">
+          <div class="mermaid">
+flowchart LR
+    Altar["1. 血の祭壇 (Tier 1→5) にLPを供給"] --> Slate["2. 石から各種スレートを精製"]
+    Slate --> Orb["3. 血のオーブでソウルネットワークへLP貯蔵"]
+    Orb --> Ritual["4. 儀式 / 錬金配列 / 生体アーマー (Living Armor)"]
+          </div>
+        </div>
+    
+        <h2 class="section-title">段階別の進め方ガイド</h2>
+        <div class="steps-grid">
+            <div class="step-card">
+              <span class="step-num">STAGE 1</span>
+              <h3>STEP 1：血の祭壇と生贄の短剣</h3>
+              <ul><li>「血の祭壇」を設置し、生贄の短剣で自分の体力（またはモブ）からLPを供給して最初の「空白のスレート」と「弱い血のオーブ」を作る。</li></ul>
+            </div>
+            <div class="step-card">
+              <span class="step-num">STAGE 2</span>
+              <h3>STEP 2：祭壇のティアアップ</h3>
+              <ul><li>ルーンブロックを周囲に並べて祭壇をTier 2→3→4→5へ拡張し、上位スレートと強力な儀式を解放する。</li></ul>
+            </div></div>
+        <div class="notice-banner"><strong>Craftoriaでの攻略ヒント：</strong><ul><li>生贄のルーンや速度のルーンを組み合わせることで、LPの供給効率と精製速度を大幅に上げられます。</li></ul></div>
+    
+        <h2 class="section-title">FTB Quests 収録クエスト（一部抜粋）</h2>
+        <div class="quest-list"><div class="quest-card"><h4>不思議な力</h4><p>Ara Vitaeを入手し、禁忌の術への旅を始めよ。</p></div><div class="quest-card"><h4>最初の生贄</h4><p>Ara Vitaeを使用して、最初のノヴィキウス・オーブ・オブ・ヴィータを作成してください。</p></div><div class="quest-card"><h4>血は力なり</h4><p>Scriptura Vitaeを入手し、Essentia Vitaeの生成を開始してください。</p></div><div class="quest-card"><h4>ブラッドネットワーク</h4><p>Novicius Orb of Vitaeを自分にバインドし、最初のAnimaネットワークを構築してください。 血の祭壇とそれに接続された構成要素の間でEssentia Vitaeを導く術を学び、その後に続くあらゆるものの礎を築きなさい。</p></div><div class="quest-card"><h4>第一の円環</h4><p>アラ・ヴィタエは、ささやかな始まりを超えて発展させることができる。 祭壇の1段下に、8 Runesで最初の円を構築してください。 四隅の位置にはSpecialized Runesを配置でき、対角線上の位置は今のところ未稼働のままです。 ルーンは慎重に選びましょう。一つひとつで、祭壇の性能が変わります。</p></div><div class="quest-card"><h4>ルーン文字</h4><p>最初のRunesセットをクラフトし、Ara Vitaeの速度、容量、効率の調整を始めましょう。</p></div><div class="quest-card"><h4>弟子</h4><p>Ara Vitaeをアップグレードし、Discipulus Orb of Vitaeを作成して、Animaを大幅に拡張しましょう。</p></div><div class="quest-card"><h4>ヘルファイア・フォージ</h4><p>Hellfire Forgeを建造し、Vitaeを動力へと変換する新たな手法を解放せよ。 Hellfire Forgeを使用して、より高度な装備や素材の作成を始めましょう。</p></div><div class="quest-card"><h4>血の彼方にあるもの</h4><p>Hellfire Forgeを使用して、初めてのSpiritus付与アイテムを作成してください。</p></div><div class="quest-card"><h4>ヴァス・マレフィクム</h4><p>Vas Maleficumをクラフトし、より高度な創作に必要なSpiritus Auraの生成を開始してください。</p></div><div class="quest-card"><h4>結晶化したエッセンス</h4><p>Crystallariumを作製し、Spiritus Auraを用いて濃縮霊気を生成せよ。</p></div><div class="quest-card"><h4>ヴェネフィクス</h4><p>Ara Vitaeを昇華させ、Veneficus Orb of Vitaeを創造し、Animaを新たな規模へと拡大せよ。 Tier 3の構造物にはブラッドストーン/ブラッドストーンレンガが使用され、魔界の縁を突破せよの儀式でタウフルーツが必要です。</p></div></div>
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 72 / 1155 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 1155 件のうち、代表的な 72 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">72</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (13)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (13)</button><button class="chip type-chip" data-type="石切台">石切台 (13)</button><button class="chip type-chip" data-type="alchemytable">alchemytable (13)</button><button class="chip type-chip" data-type="ara vitae recipe">ara vitae recipe (13)</button><button class="chip type-chip" data-type="かまど精錬">かまど精錬 (3)</button><button class="chip type-chip" data-type="溶鉱炉">溶鉱炉 (2)</button><button class="chip type-chip" data-type="flask item transform">flask item transform (2)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="アタノール neovitae:athanor 作業台（定形） #vitae stone #vitae stone #vitae stone タブラ・アニマタ タブラ・アニマタ 鉄ブロック かまど 鉄ブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:athanor">アタノール</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#vitae stone (#neovitae:vitae_stone)"><span class="slot-label">#vitae stone</span></div><div class="slot" title="#vitae stone (#neovitae:vitae_stone)"><span class="slot-label">#vitae stone</span></div><div class="slot" title="#vitae stone (#neovitae:vitae_stone)"><span class="slot-label">#vitae stone</span></div><div class="slot" title="タブラ・アニマタ (neovitae:tabula_animata)"><img class="mc-icon" src="../assets/icons/neovitae/tabula_animata.png" alt="" loading="lazy"><span class="slot-label">タブラ・アニマタ</span></div><div class="slot empty"></div><div class="slot" title="タブラ・アニマタ (neovitae:tabula_animata)"><img class="mc-icon" src="../assets/icons/neovitae/tabula_animata.png" alt="" loading="lazy"><span class="slot-label">タブラ・アニマタ</span></div><div class="slot" title="鉄ブロック (minecraft:iron_block)"><img class="mc-icon" src="../assets/icons/minecraft/iron_block.png" alt="" loading="lazy"><span class="slot-label">鉄ブロック</span></div><div class="slot" title="かまど (minecraft:furnace)"><img class="mc-icon" src="../assets/icons/minecraft/furnace.png" alt="" loading="lazy"><span class="slot-label">かまど</span></div><div class="slot" title="鉄ブロック (minecraft:iron_block)"><img class="mc-icon" src="../assets/icons/minecraft/iron_block.png" alt="" loading="lazy"><span class="slot-label">鉄ブロック</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="アタノール (neovitae:athanor)">
+            <img class="mc-icon" src="../assets/icons/neovitae/athanor.png" alt="" loading="lazy"><span class="slot-label">アタノール</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="オーブのルーン neovitae:rune_orb 作業台（定形） #vitae stone #vitae stone ブランクルーン ブランクルーン #vitae stone #vitae stone">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:rune_orb">オーブのルーン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#vitae stone (#neovitae:vitae_stone)"><span class="slot-label">#vitae stone</span></div><div class="slot empty"></div><div class="slot" title="#vitae stone (#neovitae:vitae_stone)"><span class="slot-label">#vitae stone</span></div><div class="slot" title="ブランクルーン (neovitae:rune_blank)"><img class="mc-icon" src="../assets/icons/neovitae/rune_blank.png" alt="" loading="lazy"><span class="slot-label">ブランクルーン</span></div><div class="slot empty"></div><div class="slot" title="ブランクルーン (neovitae:rune_blank)"><img class="mc-icon" src="../assets/icons/neovitae/rune_blank.png" alt="" loading="lazy"><span class="slot-label">ブランクルーン</span></div><div class="slot" title="#vitae stone (#neovitae:vitae_stone)"><span class="slot-label">#vitae stone</span></div><div class="slot empty"></div><div class="slot" title="#vitae stone (#neovitae:vitae_stone)"><span class="slot-label">#vitae stone</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="オーブのルーン (neovitae:rune_orb)">
+            <img class="mc-icon" src="../assets/icons/neovitae/rune_orb.png" alt="" loading="lazy"><span class="slot-label">オーブのルーン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="アラ・ヴィタエ neovitae:ara_vitae 作業台（定形） #vitae stone #vitae stone #vitae stone かまど #vitae stone 金インゴット 金インゴット 金インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:ara_vitae">アラ・ヴィタエ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#vitae stone (#neovitae:vitae_stone)"><span class="slot-label">#vitae stone</span></div><div class="slot empty"></div><div class="slot" title="#vitae stone (#neovitae:vitae_stone)"><span class="slot-label">#vitae stone</span></div><div class="slot" title="#vitae stone (#neovitae:vitae_stone)"><span class="slot-label">#vitae stone</span></div><div class="slot" title="かまど (minecraft:furnace)"><img class="mc-icon" src="../assets/icons/minecraft/furnace.png" alt="" loading="lazy"><span class="slot-label">かまど</span></div><div class="slot" title="#vitae stone (#neovitae:vitae_stone)"><span class="slot-label">#vitae stone</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="アラ・ヴィタエ (neovitae:ara_vitae)">
+            <img class="mc-icon" src="../assets/icons/neovitae/ara_vitae.png" alt="" loading="lazy"><span class="slot-label">アラ・ヴィタエ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="テレポザー neovitae:teleposer 作業台（定形） 金インゴット 金インゴット 金インゴット ブラッドパール テレポザー・フォーカス ブラッドパール 金インゴット 金インゴット 金インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:teleposer">テレポザー</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="ブラッドパール (neovitae:blood_pearl)"><img class="mc-icon" src="../assets/icons/neovitae/blood_pearl.png" alt="" loading="lazy"><span class="slot-label">ブラッドパール</span></div><div class="slot" title="テレポザー・フォーカス (neovitae:teleposer_focus)"><img class="mc-icon" src="../assets/icons/neovitae/teleposer_focus.png" alt="" loading="lazy"><span class="slot-label">テレポザー・フォーカス</span></div><div class="slot" title="ブラッドパール (neovitae:blood_pearl)"><img class="mc-icon" src="../assets/icons/neovitae/blood_pearl.png" alt="" loading="lazy"><span class="slot-label">ブラッドパール</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="テレポザー (neovitae:teleposer)">
+            <img class="mc-icon" src="../assets/icons/neovitae/teleposer.png" alt="" loading="lazy"><span class="slot-label">テレポザー</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="研磨済みブラッドストーン neovitae:bloodstone 作業台（定形） 石 石 石 石 エセンティア・ヴィータのバケツ 石 石 石 石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:bloodstone">研磨済みブラッドストーン ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="エセンティア・ヴィータのバケツ (neovitae:essentia_vitae_bucket)"><span class="slot-label">エセンティア・ヴィータのバケツ</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="研磨済みブラッドストーン ×8 (neovitae:bloodstone)">
+            <img class="mc-icon" src="../assets/icons/neovitae/bloodstone.png" alt="" loading="lazy"><span class="slot-label">研磨済みブラッドストーン ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="スクリプチュラ・ヴィタエ neovitae:guide_book 作業台（定形） レッドストーン レッドストーン 本 レッドストーン レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:guide_book">スクリプチュラ・ヴィタエ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot empty"></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="本 (minecraft:book)"><img class="mc-icon" src="../assets/icons/minecraft/book.png" alt="" loading="lazy"><span class="slot-label">本</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot empty"></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="スクリプチュラ・ヴィタエ (neovitae:guide_book)">
+            <img class="mc-icon" src="../assets/icons/neovitae/guide_book.png" alt="" loading="lazy"><span class="slot-label">スクリプチュラ・ヴィタエ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="強化されたオーブのルーン neovitae:rune_2_orb 作業台（定形） netherite scrap ヘルフォージドパーツ netherite scrap 任意の丸石系 オーブのルーン 任意の丸石系 netherite scrap 任意の丸石系 netherite scrap">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:rune_2_orb">強化されたオーブのルーン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Netherite Scrap (minecraft:netherite_scrap)"><img class="mc-icon" src="../assets/icons/minecraft/netherite_scrap.png" alt="" loading="lazy"><span class="slot-label">Netherite Scrap</span></div><div class="slot" title="ヘルフォージドパーツ (neovitae:hellforged_parts)"><img class="mc-icon" src="../assets/icons/neovitae/hellforged_parts.png" alt="" loading="lazy"><span class="slot-label">ヘルフォージドパーツ</span></div><div class="slot" title="Netherite Scrap (minecraft:netherite_scrap)"><img class="mc-icon" src="../assets/icons/minecraft/netherite_scrap.png" alt="" loading="lazy"><span class="slot-label">Netherite Scrap</span></div><div class="slot" title="任意の丸石系 (#minecraft:stone_crafting_materials)"><img class="mc-icon" src="../assets/icons/minecraft/cobblestone.png" alt="" loading="lazy"><span class="slot-label">任意の丸石系</span></div><div class="slot" title="オーブのルーン (neovitae:rune_orb)"><img class="mc-icon" src="../assets/icons/neovitae/rune_orb.png" alt="" loading="lazy"><span class="slot-label">オーブのルーン</span></div><div class="slot" title="任意の丸石系 (#minecraft:stone_crafting_materials)"><img class="mc-icon" src="../assets/icons/minecraft/cobblestone.png" alt="" loading="lazy"><span class="slot-label">任意の丸石系</span></div><div class="slot" title="Netherite Scrap (minecraft:netherite_scrap)"><img class="mc-icon" src="../assets/icons/minecraft/netherite_scrap.png" alt="" loading="lazy"><span class="slot-label">Netherite Scrap</span></div><div class="slot" title="任意の丸石系 (#minecraft:stone_crafting_materials)"><img class="mc-icon" src="../assets/icons/minecraft/cobblestone.png" alt="" loading="lazy"><span class="slot-label">任意の丸石系</span></div><div class="slot" title="Netherite Scrap (minecraft:netherite_scrap)"><img class="mc-icon" src="../assets/icons/minecraft/netherite_scrap.png" alt="" loading="lazy"><span class="slot-label">Netherite Scrap</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="強化されたオーブのルーン (neovitae:rune_2_orb)">
+            <img class="mc-icon" src="../assets/icons/neovitae/rune_2_orb.png" alt="" loading="lazy"><span class="slot-label">強化されたオーブのルーン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ブランクルーン neovitae:rune_blank 作業台（定形） #vitae stone タブラ・ラサ #vitae stone #vitae stone #vitae stone #vitae stone #vitae stone #vitae stone">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:rune_blank">ブランクルーン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#vitae stone (#neovitae:vitae_stone)"><span class="slot-label">#vitae stone</span></div><div class="slot" title="タブラ・ラサ (neovitae:tabula_rasa)"><img class="mc-icon" src="../assets/icons/neovitae/tabula_rasa.png" alt="" loading="lazy"><span class="slot-label">タブラ・ラサ</span></div><div class="slot" title="#vitae stone (#neovitae:vitae_stone)"><span class="slot-label">#vitae stone</span></div><div class="slot" title="#vitae stone (#neovitae:vitae_stone)"><span class="slot-label">#vitae stone</span></div><div class="slot empty"></div><div class="slot" title="#vitae stone (#neovitae:vitae_stone)"><span class="slot-label">#vitae stone</span></div><div class="slot" title="#vitae stone (#neovitae:vitae_stone)"><span class="slot-label">#vitae stone</span></div><div class="slot" title="#vitae stone (#neovitae:vitae_stone)"><span class="slot-label">#vitae stone</span></div><div class="slot" title="#vitae stone (#neovitae:vitae_stone)"><span class="slot-label">#vitae stone</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ブランクルーン (neovitae:rune_blank)">
+            <img class="mc-icon" src="../assets/icons/neovitae/rune_blank.png" alt="" loading="lazy"><span class="slot-label">ブランクルーン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="スピードルーン neovitae:rune_speed 作業台（定形） #vitae stone タブラ・ラサ #vitae stone 砂糖 ブランクルーン 砂糖 #vitae stone タブラ・ラサ #vitae stone">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:rune_speed">スピードルーン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#vitae stone (#neovitae:vitae_stone)"><span class="slot-label">#vitae stone</span></div><div class="slot" title="タブラ・ラサ (neovitae:tabula_rasa)"><img class="mc-icon" src="../assets/icons/neovitae/tabula_rasa.png" alt="" loading="lazy"><span class="slot-label">タブラ・ラサ</span></div><div class="slot" title="#vitae stone (#neovitae:vitae_stone)"><span class="slot-label">#vitae stone</span></div><div class="slot" title="砂糖 (minecraft:sugar)"><img class="mc-icon" src="../assets/icons/minecraft/sugar.png" alt="" loading="lazy"><span class="slot-label">砂糖</span></div><div class="slot" title="ブランクルーン (neovitae:rune_blank)"><img class="mc-icon" src="../assets/icons/neovitae/rune_blank.png" alt="" loading="lazy"><span class="slot-label">ブランクルーン</span></div><div class="slot" title="砂糖 (minecraft:sugar)"><img class="mc-icon" src="../assets/icons/minecraft/sugar.png" alt="" loading="lazy"><span class="slot-label">砂糖</span></div><div class="slot" title="#vitae stone (#neovitae:vitae_stone)"><span class="slot-label">#vitae stone</span></div><div class="slot" title="タブラ・ラサ (neovitae:tabula_rasa)"><img class="mc-icon" src="../assets/icons/neovitae/tabula_rasa.png" alt="" loading="lazy"><span class="slot-label">タブラ・ラサ</span></div><div class="slot" title="#vitae stone (#neovitae:vitae_stone)"><span class="slot-label">#vitae stone</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="スピードルーン (neovitae:rune_speed)">
+            <img class="mc-icon" src="../assets/icons/neovitae/rune_speed.png" alt="" loading="lazy"><span class="slot-label">スピードルーン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="スパイクトラップ neovitae:spike_trap 作業台（定形） ダンジョンストーン スパイク ダンジョンストーン ダンジョンストーン ディスペンサー ダンジョンストーン ダンジョンストーン ダンジョンストーン ダンジョンストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:spike_trap">スパイクトラップ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ダンジョンストーン (neovitae:dungeon_stone)"><img class="mc-icon" src="../assets/icons/neovitae/dungeon_stone.png" alt="" loading="lazy"><span class="slot-label">ダンジョンストーン</span></div><div class="slot" title="スパイク (neovitae:spikes)"><img class="mc-icon" src="../assets/icons/neovitae/spikes.png" alt="" loading="lazy"><span class="slot-label">スパイク</span></div><div class="slot" title="ダンジョンストーン (neovitae:dungeon_stone)"><img class="mc-icon" src="../assets/icons/neovitae/dungeon_stone.png" alt="" loading="lazy"><span class="slot-label">ダンジョンストーン</span></div><div class="slot" title="ダンジョンストーン (neovitae:dungeon_stone)"><img class="mc-icon" src="../assets/icons/neovitae/dungeon_stone.png" alt="" loading="lazy"><span class="slot-label">ダンジョンストーン</span></div><div class="slot" title="ディスペンサー (minecraft:dispenser)"><img class="mc-icon" src="../assets/icons/minecraft/dispenser.png" alt="" loading="lazy"><span class="slot-label">ディスペンサー</span></div><div class="slot" title="ダンジョンストーン (neovitae:dungeon_stone)"><img class="mc-icon" src="../assets/icons/neovitae/dungeon_stone.png" alt="" loading="lazy"><span class="slot-label">ダンジョンストーン</span></div><div class="slot" title="ダンジョンストーン (neovitae:dungeon_stone)"><img class="mc-icon" src="../assets/icons/neovitae/dungeon_stone.png" alt="" loading="lazy"><span class="slot-label">ダンジョンストーン</span></div><div class="slot" title="ダンジョンストーン (neovitae:dungeon_stone)"><img class="mc-icon" src="../assets/icons/neovitae/dungeon_stone.png" alt="" loading="lazy"><span class="slot-label">ダンジョンストーン</span></div><div class="slot" title="ダンジョンストーン (neovitae:dungeon_stone)"><img class="mc-icon" src="../assets/icons/neovitae/dungeon_stone.png" alt="" loading="lazy"><span class="slot-label">ダンジョンストーン</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="スパイクトラップ (neovitae:spike_trap)">
+            <img class="mc-icon" src="../assets/icons/neovitae/spike_trap.png" alt="" loading="lazy"><span class="slot-label">スパイクトラップ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="溶岩クリスタル neovitae:lava_crystal 作業台（定形） ガラスブロック 溶岩バケツ ガラスブロック 溶岩バケツ 溶岩バケツ #obsidians ダイヤモンド #obsidians">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:lava_crystal">溶岩クリスタル</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="溶岩バケツ (minecraft:lava_bucket)"><img class="mc-icon" src="../assets/icons/minecraft/lava_bucket.png" alt="" loading="lazy"><span class="slot-label">溶岩バケツ</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="溶岩バケツ (minecraft:lava_bucket)"><img class="mc-icon" src="../assets/icons/minecraft/lava_bucket.png" alt="" loading="lazy"><span class="slot-label">溶岩バケツ</span></div><div class="slot empty"></div><div class="slot" title="溶岩バケツ (minecraft:lava_bucket)"><img class="mc-icon" src="../assets/icons/minecraft/lava_bucket.png" alt="" loading="lazy"><span class="slot-label">溶岩バケツ</span></div><div class="slot" title="#obsidians (#c:obsidians)"><span class="slot-label">#obsidians</span></div><div class="slot" title="ダイヤモンド (#c:gems/diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot" title="#obsidians (#c:obsidians)"><span class="slot-label">#obsidians</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="溶岩クリスタル (neovitae:lava_crystal)">
+            <img class="mc-icon" src="../assets/icons/neovitae/lava_crystal.png" alt="" loading="lazy"><span class="slot-label">溶岩クリスタル</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="儀式の石 neovitae:ritual_stone 作業台（定形） #obsidians タブラ・ロブル #obsidians タブラ・ロブル タブラ・ロブル #obsidians タブラ・ロブル #obsidians">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:ritual_stone">儀式の石 ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#obsidians (#c:obsidians)"><span class="slot-label">#obsidians</span></div><div class="slot" title="タブラ・ロブル (neovitae:tabula_robur)"><img class="mc-icon" src="../assets/icons/neovitae/tabula_robur.png" alt="" loading="lazy"><span class="slot-label">タブラ・ロブル</span></div><div class="slot" title="#obsidians (#c:obsidians)"><span class="slot-label">#obsidians</span></div><div class="slot" title="タブラ・ロブル (neovitae:tabula_robur)"><img class="mc-icon" src="../assets/icons/neovitae/tabula_robur.png" alt="" loading="lazy"><span class="slot-label">タブラ・ロブル</span></div><div class="slot empty"></div><div class="slot" title="タブラ・ロブル (neovitae:tabula_robur)"><img class="mc-icon" src="../assets/icons/neovitae/tabula_robur.png" alt="" loading="lazy"><span class="slot-label">タブラ・ロブル</span></div><div class="slot" title="#obsidians (#c:obsidians)"><span class="slot-label">#obsidians</span></div><div class="slot" title="タブラ・ロブル (neovitae:tabula_robur)"><img class="mc-icon" src="../assets/icons/neovitae/tabula_robur.png" alt="" loading="lazy"><span class="slot-label">タブラ・ロブル</span></div><div class="slot" title="#obsidians (#c:obsidians)"><span class="slot-label">#obsidians</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="儀式の石 ×4 (neovitae:ritual_stone)">
+            <img class="mc-icon" src="../assets/icons/neovitae/ritual_stone.png" alt="" loading="lazy"><span class="slot-label">儀式の石 ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="強化スピードルーン neovitae:rune_2_speed 作業台（定形） netherite scrap ヘルフォージドパーツ netherite scrap 任意の丸石系 スピードルーン 任意の丸石系 netherite scrap 任意の丸石系 netherite scrap">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:rune_2_speed">強化スピードルーン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Netherite Scrap (minecraft:netherite_scrap)"><img class="mc-icon" src="../assets/icons/minecraft/netherite_scrap.png" alt="" loading="lazy"><span class="slot-label">Netherite Scrap</span></div><div class="slot" title="ヘルフォージドパーツ (neovitae:hellforged_parts)"><img class="mc-icon" src="../assets/icons/neovitae/hellforged_parts.png" alt="" loading="lazy"><span class="slot-label">ヘルフォージドパーツ</span></div><div class="slot" title="Netherite Scrap (minecraft:netherite_scrap)"><img class="mc-icon" src="../assets/icons/minecraft/netherite_scrap.png" alt="" loading="lazy"><span class="slot-label">Netherite Scrap</span></div><div class="slot" title="任意の丸石系 (#minecraft:stone_crafting_materials)"><img class="mc-icon" src="../assets/icons/minecraft/cobblestone.png" alt="" loading="lazy"><span class="slot-label">任意の丸石系</span></div><div class="slot" title="スピードルーン (neovitae:rune_speed)"><img class="mc-icon" src="../assets/icons/neovitae/rune_speed.png" alt="" loading="lazy"><span class="slot-label">スピードルーン</span></div><div class="slot" title="任意の丸石系 (#minecraft:stone_crafting_materials)"><img class="mc-icon" src="../assets/icons/minecraft/cobblestone.png" alt="" loading="lazy"><span class="slot-label">任意の丸石系</span></div><div class="slot" title="Netherite Scrap (minecraft:netherite_scrap)"><img class="mc-icon" src="../assets/icons/minecraft/netherite_scrap.png" alt="" loading="lazy"><span class="slot-label">Netherite Scrap</span></div><div class="slot" title="任意の丸石系 (#minecraft:stone_crafting_materials)"><img class="mc-icon" src="../assets/icons/minecraft/cobblestone.png" alt="" loading="lazy"><span class="slot-label">任意の丸石系</span></div><div class="slot" title="Netherite Scrap (minecraft:netherite_scrap)"><img class="mc-icon" src="../assets/icons/minecraft/netherite_scrap.png" alt="" loading="lazy"><span class="slot-label">Netherite Scrap</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="強化スピードルーン (neovitae:rune_2_speed)">
+            <img class="mc-icon" src="../assets/icons/neovitae/rune_2_speed.png" alt="" loading="lazy"><span class="slot-label">強化スピードルーン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="石炭の粉 neovitae:coal_dust 作業台（不定形） 石炭 植物油">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:coal_dust">石炭の粉 ×2</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:coal"><img class="mc-icon-sm" src="../assets/icons/minecraft/coal.png" alt="" loading="lazy"><span>石炭</span></span><span class="item-pill" title="neovitae:plant_oil"><img class="mc-icon-sm" src="../assets/icons/neovitae/plant_oil.png" alt="" loading="lazy"><span>植物油</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:coal_dust"><img class="mc-icon-sm" src="../assets/icons/neovitae/coal_dust.png" alt="" loading="lazy"><span>石炭の粉 ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="生のデモナイト neovitae:raw_demonite 作業台（不定形） 生のデモナイトブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:raw_demonite">生のデモナイト ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:raw_demonite_block"><img class="mc-icon-sm" src="../assets/icons/neovitae/raw_demonite_block.png" alt="" loading="lazy"><span>生のデモナイトブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:raw_demonite"><img class="mc-icon-sm" src="../assets/icons/neovitae/raw_demonite.png" alt="" loading="lazy"><span>生のデモナイト ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="汚染された塵 neovitae:corrupted_dust 作業台（不定形） 小さな汚染された粉塵 ×4">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:corrupted_dust">汚染された塵</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:corrupted_tiny_dust"><img class="mc-icon-sm" src="../assets/icons/neovitae/corrupted_tiny_dust.png" alt="" loading="lazy"><span>小さな汚染された粉塵 ×4</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:corrupted_dust"><img class="mc-icon-sm" src="../assets/icons/neovitae/corrupted_dust.png" alt="" loading="lazy"><span>汚染された塵</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="木のレンガ道 neovitae:wood_brick_path 作業台（不定形） 任意の板材 ×4">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:wood_brick_path">木のレンガ道 ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#minecraft:planks"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span>任意の板材 ×4</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:wood_brick_path"><img class="mc-icon-sm" src="../assets/icons/neovitae/wood_brick_path.png" alt="" loading="lazy"><span>木のレンガ道 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ヘルフォージド・インゴット neovitae:ingot_hellforged 作業台（不定形） ヘルフォージドブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:ingot_hellforged">ヘルフォージド・インゴット ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:hellforged_block"><img class="mc-icon-sm" src="../assets/icons/neovitae/hellforged_block.png" alt="" loading="lazy"><span>ヘルフォージドブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:ingot_hellforged"><img class="mc-icon-sm" src="../assets/icons/neovitae/ingot_hellforged.png" alt="" loading="lazy"><span>ヘルフォージド・インゴット ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="オーブ・ヴィタエ・リンク neovitae:orb_filling_link 作業台（不定形） ヴィータエ・リンク 鉄インゴット ×2 ガラス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:orb_filling_link">オーブ・ヴィタエ・リンク</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:vitae_link"><img class="mc-icon-sm" src="../assets/icons/neovitae/vitae_link.png" alt="" loading="lazy"><span>ヴィータエ・リンク</span></span><span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×2</span></span><span class="item-pill" title="minecraft:glass"><img class="mc-icon-sm" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span>ガラス</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:orb_filling_link"><img class="mc-icon-sm" src="../assets/icons/neovitae/orb_filling_link.png" alt="" loading="lazy"><span>オーブ・ヴィタエ・リンク</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="石レンガの道 neovitae:stone_brick_path 作業台（不定形） #vitae stone ×4">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:stone_brick_path">石レンガの道 ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#neovitae:vitae_stone"><span>#vitae stone ×4</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:stone_brick_path"><img class="mc-icon-sm" src="../assets/icons/neovitae/stone_brick_path.png" alt="" loading="lazy"><span>石レンガの道 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="入力ルーティングノード neovitae:input_routing_node 作業台（不定形） 出力ルーティングノード">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:input_routing_node">入力ルーティングノード</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:output_routing_node"><img class="mc-icon-sm" src="../assets/icons/neovitae/output_routing_node.png" alt="" loading="lazy"><span>出力ルーティングノード</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:input_routing_node"><img class="mc-icon-sm" src="../assets/icons/neovitae/input_routing_node.png" alt="" loading="lazy"><span>入力ルーティングノード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="小さな汚染された粉塵 neovitae:corrupted_tiny_dust 作業台（不定形） 汚染された塵">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:corrupted_tiny_dust">小さな汚染された粉塵 ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:corrupted_dust"><img class="mc-icon-sm" src="../assets/icons/neovitae/corrupted_dust.png" alt="" loading="lazy"><span>汚染された塵</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:corrupted_tiny_dust"><img class="mc-icon-sm" src="../assets/icons/neovitae/corrupted_tiny_dust.png" alt="" loading="lazy"><span>小さな汚染された粉塵 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="黒曜石のレンガ道 neovitae:obsidian_brick_path 作業台（不定形） 黒曜石 ×4">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:obsidian_brick_path">黒曜石のレンガ道 ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:obsidian"><img class="mc-icon-sm" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span>黒曜石 ×4</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:obsidian_brick_path"><img class="mc-icon-sm" src="../assets/icons/neovitae/obsidian_brick_path.png" alt="" loading="lazy"><span>黒曜石のレンガ道 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="出力ルーティングノード neovitae:output_routing_node 作業台（不定形） 入力ルーティングノード">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:output_routing_node">出力ルーティングノード</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:input_routing_node"><img class="mc-icon-sm" src="../assets/icons/neovitae/input_routing_node.png" alt="" loading="lazy"><span>入力ルーティングノード</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:output_routing_node"><img class="mc-icon-sm" src="../assets/icons/neovitae/output_routing_node.png" alt="" loading="lazy"><span>出力ルーティングノード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="摩耗した石レンガの道 neovitae:worn_stone_brick_path 作業台（不定形） 石レンガの道 ×4">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:worn_stone_brick_path">摩耗した石レンガの道 ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:stone_brick_path"><img class="mc-icon-sm" src="../assets/icons/neovitae/stone_brick_path.png" alt="" loading="lazy"><span>石レンガの道 ×4</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:worn_stone_brick_path"><img class="mc-icon-sm" src="../assets/icons/neovitae/worn_stone_brick_path.png" alt="" loading="lazy"><span>摩耗した石レンガの道 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="強化型テレポーサー・フォーカス neovitae:reinforced_teleposer_focus 作業台（不定形） 強化版テレポーター・フォーカス 弱い血の欠片">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:reinforced_teleposer_focus">強化型テレポーサー・フォーカス</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:enhanced_teleposer_focus"><img class="mc-icon-sm" src="../assets/icons/neovitae/enhanced_teleposer_focus.png" alt="" loading="lazy"><span>強化版テレポーター・フォーカス</span></span><span class="item-pill" title="neovitae:weak_blood_shard"><img class="mc-icon-sm" src="../assets/icons/neovitae/weak_blood_shard.png" alt="" loading="lazy"><span>弱い血の欠片</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:reinforced_teleposer_focus"><img class="mc-icon-sm" src="../assets/icons/neovitae/reinforced_teleposer_focus.png" alt="" loading="lazy"><span>強化型テレポーサー・フォーカス</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="ヘルフォージド・インゴット neovitae:ingot_hellforged 溶鉱炉 ヘルフォージド・ダスト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:ingot_hellforged">ヘルフォージド・インゴット</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:hellforged_dust"><img class="mc-icon-sm" src="../assets/icons/neovitae/hellforged_dust.png" alt="" loading="lazy"><span>ヘルフォージド・ダスト</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:ingot_hellforged"><img class="mc-icon-sm" src="../assets/icons/neovitae/ingot_hellforged.png" alt="" loading="lazy"><span>ヘルフォージド・インゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="ヘルフォージド・インゴット neovitae:ingot_hellforged 溶鉱炉 生のデモナイト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:ingot_hellforged">ヘルフォージド・インゴット</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:raw_demonite"><img class="mc-icon-sm" src="../assets/icons/neovitae/raw_demonite.png" alt="" loading="lazy"><span>生のデモナイト</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:ingot_hellforged"><img class="mc-icon-sm" src="../assets/icons/neovitae/ingot_hellforged.png" alt="" loading="lazy"><span>ヘルフォージド・インゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="ヘルフォージド・インゴット neovitae:ingot_hellforged かまど精錬 ヘルフォージド・ダスト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:ingot_hellforged">ヘルフォージド・インゴット</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:hellforged_dust"><img class="mc-icon-sm" src="../assets/icons/neovitae/hellforged_dust.png" alt="" loading="lazy"><span>ヘルフォージド・ダスト</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:ingot_hellforged"><img class="mc-icon-sm" src="../assets/icons/neovitae/ingot_hellforged.png" alt="" loading="lazy"><span>ヘルフォージド・インゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="ヘルフォージド・インゴット neovitae:ingot_hellforged かまど精錬 生のデモナイト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:ingot_hellforged">ヘルフォージド・インゴット</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:raw_demonite"><img class="mc-icon-sm" src="../assets/icons/neovitae/raw_demonite.png" alt="" loading="lazy"><span>生のデモナイト</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:ingot_hellforged"><img class="mc-icon-sm" src="../assets/icons/neovitae/ingot_hellforged.png" alt="" loading="lazy"><span>ヘルフォージド・インゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="血塗られたガラス neovitae:blood_stained_glass かまど精錬 ヴィータの砂">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:blood_stained_glass">血塗られたガラス</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:sands_of_vitae"><img class="mc-icon-sm" src="../assets/icons/neovitae/sands_of_vitae.png" alt="" loading="lazy"><span>ヴィータの砂</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:blood_stained_glass"><img class="mc-icon-sm" src="../assets/icons/neovitae/blood_stained_glass.png" alt="" loading="lazy"><span>血塗られたガラス</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="ダンジョンブリック neovitae:dungeon_brick1 石切台 ダンジョンストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:dungeon_brick1">ダンジョンブリック</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:dungeon_stone"><img class="mc-icon-sm" src="../assets/icons/neovitae/dungeon_stone.png" alt="" loading="lazy"><span>ダンジョンストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:dungeon_brick1"><img class="mc-icon-sm" src="../assets/icons/neovitae/dungeon_brick1.png" alt="" loading="lazy"><span>ダンジョンブリック</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="ダンジョンブリック 2 neovitae:dungeon_brick2 石切台 ダンジョンストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:dungeon_brick2">ダンジョンブリック 2</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:dungeon_stone"><img class="mc-icon-sm" src="../assets/icons/neovitae/dungeon_stone.png" alt="" loading="lazy"><span>ダンジョンストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:dungeon_brick2"><img class="mc-icon-sm" src="../assets/icons/neovitae/dungeon_brick2.png" alt="" loading="lazy"><span>ダンジョンブリック 2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="ダンジョンブリック 3 neovitae:dungeon_brick3 石切台 ダンジョンストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:dungeon_brick3">ダンジョンブリック 3</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:dungeon_stone"><img class="mc-icon-sm" src="../assets/icons/neovitae/dungeon_stone.png" alt="" loading="lazy"><span>ダンジョンストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:dungeon_brick3"><img class="mc-icon-sm" src="../assets/icons/neovitae/dungeon_brick3.png" alt="" loading="lazy"><span>ダンジョンブリック 3</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="ルイナ・ダンジョン・ブリック neovitae:dungeon_brick1_c 石切台 ルイナ・ダンジョン・ストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:dungeon_brick1_c">ルイナ・ダンジョン・ブリック</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:dungeon_stone_c"><img class="mc-icon-sm" src="../assets/icons/neovitae/dungeon_stone_c.png" alt="" loading="lazy"><span>ルイナ・ダンジョン・ストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:dungeon_brick1_c"><img class="mc-icon-sm" src="../assets/icons/neovitae/dungeon_brick1_c.png" alt="" loading="lazy"><span>ルイナ・ダンジョン・ブリック</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="ニヒルム・ダンジョンブリック neovitae:dungeon_brick1_d 石切台 ニヒルム・ダンジョンストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:dungeon_brick1_d">ニヒルム・ダンジョンブリック</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:dungeon_stone_d"><img class="mc-icon-sm" src="../assets/icons/neovitae/dungeon_stone_d.png" alt="" loading="lazy"><span>ニヒルム・ダンジョンストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:dungeon_brick1_d"><img class="mc-icon-sm" src="../assets/icons/neovitae/dungeon_brick1_d.png" alt="" loading="lazy"><span>ニヒルム・ダンジョンブリック</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="ヴィンディクタ・ダンジョンブリック neovitae:dungeon_brick1_v 石切台 ヴィンディクタ・ダンジョンストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:dungeon_brick1_v">ヴィンディクタ・ダンジョンブリック</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:dungeon_stone_v"><img class="mc-icon-sm" src="../assets/icons/neovitae/dungeon_stone_v.png" alt="" loading="lazy"><span>ヴィンディクタ・ダンジョンストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:dungeon_brick1_v"><img class="mc-icon-sm" src="../assets/icons/neovitae/dungeon_brick1_v.png" alt="" loading="lazy"><span>ヴィンディクタ・ダンジョンブリック</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="ルイナ・ダンジョン・ブリック 2 neovitae:dungeon_brick2_c 石切台 ルイナ・ダンジョン・ストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:dungeon_brick2_c">ルイナ・ダンジョン・ブリック 2</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:dungeon_stone_c"><img class="mc-icon-sm" src="../assets/icons/neovitae/dungeon_stone_c.png" alt="" loading="lazy"><span>ルイナ・ダンジョン・ストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:dungeon_brick2_c"><img class="mc-icon-sm" src="../assets/icons/neovitae/dungeon_brick2_c.png" alt="" loading="lazy"><span>ルイナ・ダンジョン・ブリック 2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="ニヒルム・ダンジョンブリック 2 neovitae:dungeon_brick2_d 石切台 ニヒルム・ダンジョンストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:dungeon_brick2_d">ニヒルム・ダンジョンブリック 2</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:dungeon_stone_d"><img class="mc-icon-sm" src="../assets/icons/neovitae/dungeon_stone_d.png" alt="" loading="lazy"><span>ニヒルム・ダンジョンストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:dungeon_brick2_d"><img class="mc-icon-sm" src="../assets/icons/neovitae/dungeon_brick2_d.png" alt="" loading="lazy"><span>ニヒルム・ダンジョンブリック 2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="ヴィンディクタ・ダンジョン・ブリック 2 neovitae:dungeon_brick2_v 石切台 ヴィンディクタ・ダンジョンストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:dungeon_brick2_v">ヴィンディクタ・ダンジョン・ブリック 2</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:dungeon_stone_v"><img class="mc-icon-sm" src="../assets/icons/neovitae/dungeon_stone_v.png" alt="" loading="lazy"><span>ヴィンディクタ・ダンジョンストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:dungeon_brick2_v"><img class="mc-icon-sm" src="../assets/icons/neovitae/dungeon_brick2_v.png" alt="" loading="lazy"><span>ヴィンディクタ・ダンジョン・ブリック 2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="ルイナ・ダンジョン・ブリック 3 neovitae:dungeon_brick3_c 石切台 ルイナ・ダンジョン・ストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:dungeon_brick3_c">ルイナ・ダンジョン・ブリック 3</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:dungeon_stone_c"><img class="mc-icon-sm" src="../assets/icons/neovitae/dungeon_stone_c.png" alt="" loading="lazy"><span>ルイナ・ダンジョン・ストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:dungeon_brick3_c"><img class="mc-icon-sm" src="../assets/icons/neovitae/dungeon_brick3_c.png" alt="" loading="lazy"><span>ルイナ・ダンジョン・ブリック 3</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="ニヒルム・ダンジョン・ブリック 3 neovitae:dungeon_brick3_d 石切台 ニヒルム・ダンジョンストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:dungeon_brick3_d">ニヒルム・ダンジョン・ブリック 3</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:dungeon_stone_d"><img class="mc-icon-sm" src="../assets/icons/neovitae/dungeon_stone_d.png" alt="" loading="lazy"><span>ニヒルム・ダンジョンストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:dungeon_brick3_d"><img class="mc-icon-sm" src="../assets/icons/neovitae/dungeon_brick3_d.png" alt="" loading="lazy"><span>ニヒルム・ダンジョン・ブリック 3</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="ヴィンディクタ・ダンジョン・ブリック 3 neovitae:dungeon_brick3_v 石切台 ヴィンディクタ・ダンジョンストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:dungeon_brick3_v">ヴィンディクタ・ダンジョン・ブリック 3</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:dungeon_stone_v"><img class="mc-icon-sm" src="../assets/icons/neovitae/dungeon_stone_v.png" alt="" loading="lazy"><span>ヴィンディクタ・ダンジョンストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:dungeon_brick3_v"><img class="mc-icon-sm" src="../assets/icons/neovitae/dungeon_brick3_v.png" alt="" loading="lazy"><span>ヴィンディクタ・ダンジョン・ブリック 3</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="磨かれたダンジョンストーン neovitae:dungeon_polished 石切台 ダンジョンストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:dungeon_polished">磨かれたダンジョンストーン</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:dungeon_stone"><img class="mc-icon-sm" src="../assets/icons/neovitae/dungeon_stone.png" alt="" loading="lazy"><span>ダンジョンストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:dungeon_polished"><img class="mc-icon-sm" src="../assets/icons/neovitae/dungeon_polished.png" alt="" loading="lazy"><span>磨かれたダンジョンストーン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="alchemytable" data-search="bread minecraft:bread alchemytable 小麦">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:bread">Bread</span>
+        <span class="badge">alchemytable</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:crops/wheat"><img class="mc-icon-sm" src="../assets/icons/minecraft/wheat.png" alt="" loading="lazy"><span>小麦</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:bread"><img class="mc-icon-sm" src="../assets/icons/minecraft/bread.png" alt="" loading="lazy"><span>Bread</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="alchemytable" data-search="火打石 minecraft:flint alchemytable gravel">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:flint">火打石 ×2</span>
+        <span class="badge">alchemytable</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:gravel"><img class="mc-icon-sm" src="../assets/icons/minecraft/gravel.png" alt="" loading="lazy"><span>Gravel</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:flint"><img class="mc-icon-sm" src="../assets/icons/minecraft/flint.png" alt="" loading="lazy"><span>火打石 ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="alchemytable" data-search="硫黄 neovitae:sulfur alchemytable 溶岩バケツ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:sulfur">硫黄 ×4</span>
+        <span class="badge">alchemytable</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:lava_bucket"><img class="mc-icon-sm" src="../assets/icons/minecraft/lava_bucket.png" alt="" loading="lazy"><span>溶岩バケツ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:sulfur"><img class="mc-icon-sm" src="../assets/icons/neovitae/sulfur.png" alt="" loading="lazy"><span>硫黄 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="alchemytable" data-search="硫黄 neovitae:sulfur alchemytable 溶岩の印章">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:sulfur">硫黄 ×4</span>
+        <span class="badge">alchemytable</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:sigil_lava"><img class="mc-icon-sm" src="../assets/icons/neovitae/sigil_lava.png" alt="" loading="lazy"><span>溶岩の印章</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:sulfur"><img class="mc-icon-sm" src="../assets/icons/neovitae/sulfur.png" alt="" loading="lazy"><span>硫黄 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="alchemytable" data-search="cobweb minecraft:cobweb alchemytable 糸">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:cobweb">Cobweb</span>
+        <span class="badge">alchemytable</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:strings"><img class="mc-icon-sm" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span>糸</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:cobweb"><img class="mc-icon-sm" src="../assets/icons/minecraft/cobweb.png" alt="" loading="lazy"><span>Cobweb</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="alchemytable" data-search="糸 minecraft:string alchemytable 任意の羊毛">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:string">糸 ×4</span>
+        <span class="badge">alchemytable</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#minecraft:wool"><img class="mc-icon-sm" src="../assets/icons/minecraft/white_wool.png" alt="" loading="lazy"><span>任意の羊毛</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:string"><img class="mc-icon-sm" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span>糸 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="alchemytable" data-search="タウオイル neovitae:tau_oil alchemytable 弱いタウ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:tau_oil">タウオイル</span>
+        <span class="badge">alchemytable</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:weak_tau"><img class="mc-icon-sm" src="../assets/icons/neovitae/weak_tau.png" alt="" loading="lazy"><span>弱いタウ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:tau_oil"><img class="mc-icon-sm" src="../assets/icons/neovitae/tau_oil.png" alt="" loading="lazy"><span>タウオイル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="alchemytable" data-search="革 minecraft:leather alchemytable rotten flesh">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:leather">革 ×4</span>
+        <span class="badge">alchemytable</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:rotten_flesh"><img class="mc-icon-sm" src="../assets/icons/minecraft/rotten_flesh.png" alt="" loading="lazy"><span>Rotten Flesh</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:leather"><img class="mc-icon-sm" src="../assets/icons/minecraft/leather.png" alt="" loading="lazy"><span>革 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="alchemytable" data-search="革 minecraft:leather alchemytable rotten flesh">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:leather">革 ×4</span>
+        <span class="badge">alchemytable</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:rotten_flesh"><img class="mc-icon-sm" src="../assets/icons/minecraft/rotten_flesh.png" alt="" loading="lazy"><span>Rotten Flesh</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:leather"><img class="mc-icon-sm" src="../assets/icons/minecraft/leather.png" alt="" loading="lazy"><span>革 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="alchemytable" data-search="植物油 neovitae:plant_oil alchemytable #crops/beetroot">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:plant_oil">植物油</span>
+        <span class="badge">alchemytable</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:crops/beetroot"><span>#crops/beetroot</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:plant_oil"><img class="mc-icon-sm" src="../assets/icons/neovitae/plant_oil.png" alt="" loading="lazy"><span>植物油</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="alchemytable" data-search="植物油 neovitae:plant_oil alchemytable #crops/carrot">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:plant_oil">植物油</span>
+        <span class="badge">alchemytable</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:crops/carrot"><span>#crops/carrot</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:plant_oil"><img class="mc-icon-sm" src="../assets/icons/neovitae/plant_oil.png" alt="" loading="lazy"><span>植物油</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="alchemytable" data-search="植物油 neovitae:plant_oil alchemytable #crops/potato">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:plant_oil">植物油</span>
+        <span class="badge">alchemytable</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:crops/potato"><span>#crops/potato</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:plant_oil"><img class="mc-icon-sm" src="../assets/icons/neovitae/plant_oil.png" alt="" loading="lazy"><span>植物油</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="alchemytable" data-search="植物油 neovitae:plant_oil alchemytable 小麦">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:plant_oil">植物油</span>
+        <span class="badge">alchemytable</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:crops/wheat"><img class="mc-icon-sm" src="../assets/icons/minecraft/wheat.png" alt="" loading="lazy"><span>小麦</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:plant_oil"><img class="mc-icon-sm" src="../assets/icons/neovitae/plant_oil.png" alt="" loading="lazy"><span>植物油</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="ara vitae recipe" data-search="スパイク neovitae:spikes ara vitae recipe 鉄格子">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:spikes">スパイク</span>
+        <span class="badge">ara vitae recipe</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:iron_bars"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span>鉄格子</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:spikes"><img class="mc-icon-sm" src="../assets/icons/neovitae/spikes.png" alt="" loading="lazy"><span>スパイク</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="ara vitae recipe" data-search="ヴィータエ・リンク neovitae:vitae_link ara vitae recipe アラ・ヴィタエ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:vitae_link">ヴィータエ・リンク</span>
+        <span class="badge">ara vitae recipe</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:ara_vitae"><img class="mc-icon-sm" src="../assets/icons/neovitae/ara_vitae.png" alt="" loading="lazy"><span>アラ・ヴィタエ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:vitae_link"><img class="mc-icon-sm" src="../assets/icons/neovitae/vitae_link.png" alt="" loading="lazy"><span>ヴィータエ・リンク</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="ara vitae recipe" data-search="ブラッドパール neovitae:blood_pearl ara vitae recipe エンダーパール">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:blood_pearl">ブラッドパール</span>
+        <span class="badge">ara vitae recipe</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:ender_pearl"><img class="mc-icon-sm" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span>エンダーパール</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:blood_pearl"><img class="mc-icon-sm" src="../assets/icons/neovitae/blood_pearl.png" alt="" loading="lazy"><span>ブラッドパール</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="ara vitae recipe" data-search="タブラ・ラサ neovitae:tabula_rasa ara vitae recipe #vitae stone">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:tabula_rasa">タブラ・ラサ</span>
+        <span class="badge">ara vitae recipe</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#neovitae:vitae_stone"><span>#vitae stone</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:tabula_rasa"><img class="mc-icon-sm" src="../assets/icons/neovitae/tabula_rasa.png" alt="" loading="lazy"><span>タブラ・ラサ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="ara vitae recipe" data-search="タブラ・ロブル neovitae:tabula_robur ara vitae recipe タブラ・ラサ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:tabula_robur">タブラ・ロブル</span>
+        <span class="badge">ara vitae recipe</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:tabula_rasa"><img class="mc-icon-sm" src="../assets/icons/neovitae/tabula_rasa.png" alt="" loading="lazy"><span>タブラ・ラサ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:tabula_robur"><img class="mc-icon-sm" src="../assets/icons/neovitae/tabula_robur.png" alt="" loading="lazy"><span>タブラ・ロブル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="ara vitae recipe" data-search="錬金術のフラスコ neovitae:alchemy_flask ara vitae recipe ガラス瓶">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:alchemy_flask">錬金術のフラスコ</span>
+        <span class="badge">ara vitae recipe</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:glass_bottle"><img class="mc-icon-sm" src="../assets/icons/minecraft/glass_bottle.png" alt="" loading="lazy"><span>ガラス瓶</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:alchemy_flask"><img class="mc-icon-sm" src="../assets/icons/neovitae/alchemy_flask.png" alt="" loading="lazy"><span>錬金術のフラスコ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="ara vitae recipe" data-search="血のランタン neovitae:blood_lantern ara vitae recipe soul lantern">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:blood_lantern">血のランタン</span>
+        <span class="badge">ara vitae recipe</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:soul_lantern"><img class="mc-icon-sm" src="../assets/icons/minecraft/soul_lantern.png" alt="" loading="lazy"><span>Soul Lantern</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:blood_lantern"><img class="mc-icon-sm" src="../assets/icons/neovitae/blood_lantern.png" alt="" loading="lazy"><span>血のランタン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="ara vitae recipe" data-search="ノヴィキウスの生命の宝珠 neovitae:blood_orb_weak ara vitae recipe ダイヤモンド">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:blood_orb_weak">ノヴィキウスの生命の宝珠</span>
+        <span class="badge">ara vitae recipe</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:gems/diamond"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:blood_orb_weak"><img class="mc-icon-sm" src="../assets/icons/neovitae/blood_orb_weak.png" alt="" loading="lazy"><span>ノヴィキウスの生命の宝珠</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="ara vitae recipe" data-search="レヴナントプレート neovitae:revenant_plate ara vitae recipe 血まみれの牙">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:revenant_plate">レヴナントプレート</span>
+        <span class="badge">ara vitae recipe</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:gore_clotted_fang"><img class="mc-icon-sm" src="../assets/icons/neovitae/gore_clotted_fang.png" alt="" loading="lazy"><span>血まみれの牙</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:revenant_plate"><img class="mc-icon-sm" src="../assets/icons/neovitae/revenant_plate.png" alt="" loading="lazy"><span>レヴナントプレート</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="ara vitae recipe" data-search="ヴィータの砂 neovitae:sands_of_vitae ara vitae recipe soul sand">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:sands_of_vitae">ヴィータの砂</span>
+        <span class="badge">ara vitae recipe</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:soul_sand"><img class="mc-icon-sm" src="../assets/icons/minecraft/soul_sand.png" alt="" loading="lazy"><span>Soul Sand</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:sands_of_vitae"><img class="mc-icon-sm" src="../assets/icons/neovitae/sands_of_vitae.png" alt="" loading="lazy"><span>ヴィータの砂</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="ara vitae recipe" data-search="タブラ・アニマタ neovitae:tabula_animata ara vitae recipe タブラ・ロブル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:tabula_animata">タブラ・アニマタ</span>
+        <span class="badge">ara vitae recipe</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:tabula_robur"><img class="mc-icon-sm" src="../assets/icons/neovitae/tabula_robur.png" alt="" loading="lazy"><span>タブラ・ロブル</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:tabula_animata"><img class="mc-icon-sm" src="../assets/icons/neovitae/tabula_animata.png" alt="" loading="lazy"><span>タブラ・アニマタ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="ara vitae recipe" data-search="刻印ツール：空気 neovitae:air_scribe_tool ara vitae recipe ガストの涙">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:air_scribe_tool">刻印ツール：空気</span>
+        <span class="badge">ara vitae recipe</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:ghast_tear"><img class="mc-icon-sm" src="../assets/icons/minecraft/ghast_tear.png" alt="" loading="lazy"><span>ガストの涙</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:air_scribe_tool"><img class="mc-icon-sm" src="../assets/icons/neovitae/air_scribe_tool.png" alt="" loading="lazy"><span>刻印ツール：空気</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="ara vitae recipe" data-search="タブラ・アエテレア neovitae:tabula_aetherea ara vitae recipe タブラ・スピリトゥス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:tabula_aetherea">タブラ・アエテレア</span>
+        <span class="badge">ara vitae recipe</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:tabula_spiritus"><img class="mc-icon-sm" src="../assets/icons/neovitae/tabula_spiritus.png" alt="" loading="lazy"><span>タブラ・スピリトゥス</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:tabula_aetherea"><img class="mc-icon-sm" src="../assets/icons/neovitae/tabula_aetherea.png" alt="" loading="lazy"><span>タブラ・アエテレア</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="flask item transform" data-search="残留錬金術フラスコ neovitae:alchemy_flask_lingering flask item transform 簡易触媒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:alchemy_flask_lingering">残留錬金術フラスコ</span>
+        <span class="badge">flask item transform</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:simple_catalyst"><img class="mc-icon-sm" src="../assets/icons/neovitae/simple_catalyst.png" alt="" loading="lazy"><span>簡易触媒</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:alchemy_flask_lingering"><img class="mc-icon-sm" src="../assets/icons/neovitae/alchemy_flask_lingering.png" alt="" loading="lazy"><span>残留錬金術フラスコ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="flask item transform" data-search="投擲可能な錬金術フラスコ neovitae:alchemy_flask_throwable flask item transform 簡易触媒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:alchemy_flask_throwable">投擲可能な錬金術フラスコ</span>
+        <span class="badge">flask item transform</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:simple_catalyst"><img class="mc-icon-sm" src="../assets/icons/neovitae/simple_catalyst.png" alt="" loading="lazy"><span>簡易触媒</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:alchemy_flask_throwable"><img class="mc-icon-sm" src="../assets/icons/neovitae/alchemy_flask_throwable.png" alt="" loading="lazy"><span>投擲可能な錬金術フラスコ</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="animusnv.html">Animus: NeoVitae</a><a class="chip" href="ars_additions.html">Ars Additions</a><a class="chip" href="ars_controle.html">Ars Controle</a><a class="chip" href="ars_creo.html">Ars Creo</a><a class="chip" href="ars_elemancy.html">Ars Elemancy</a><a class="chip" href="ars_elemental.html">Ars Elemental</a><a class="chip" href="ars_musique.html">Ars Musique</a><a class="chip" href="ars_nouveau.html">Ars Nouveau</a><a class="chip" href="ars_ocultas.html">Ars Ocultas</a><a class="chip" href="ars_technica.html">Ars Technica</a><a class="chip" href="ars_unification.html">Ars Unification</a><a class="chip" href="ars_zero.html">Ars Zero</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

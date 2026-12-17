@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comforts | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 建築・装飾・ツール / <strong>Comforts</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">建築・装飾・ツール</span>
+      <h1>Comforts</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">リスポーン地点を上書きせずに寝られる寝袋と、昼を夜に変えられるハンモックを追加</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>comforts</code></div>
+        <div class="meta-item"><span>バージョン</span><code>9.0.5+1.21.1</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>132 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>なし（単独動作または標準APIのみ）</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>comforts-neoforge-9.0.5+1.21.1.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 40 / 132 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 132 件のうち、代表的な 40 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">40</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (20)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (20)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="赤色のハンモック comforts:hammock_red 作業台（定形） 棒 糸 red wool 糸 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:hammock_red">赤色のハンモック</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="Red Wool (minecraft:red_wool)"><img class="mc-icon" src="../assets/icons/minecraft/red_wool.png" alt="" loading="lazy"><span class="slot-label">Red Wool</span></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="赤色のハンモック (comforts:hammock_red)">
+            <img class="mc-icon" src="../assets/icons/comforts/hammock_red.png" alt="" loading="lazy"><span class="slot-label">赤色のハンモック</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="青色のハンモック comforts:hammock_blue 作業台（定形） 棒 糸 blue wool 糸 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:hammock_blue">青色のハンモック</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="Blue Wool (minecraft:blue_wool)"><img class="mc-icon" src="../assets/icons/minecraft/blue_wool.png" alt="" loading="lazy"><span class="slot-label">Blue Wool</span></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="青色のハンモック (comforts:hammock_blue)">
+            <img class="mc-icon" src="../assets/icons/comforts/hammock_blue.png" alt="" loading="lazy"><span class="slot-label">青色のハンモック</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="青緑色のハンモック comforts:hammock_cyan 作業台（定形） 棒 糸 cyan wool 糸 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:hammock_cyan">青緑色のハンモック</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="Cyan Wool (minecraft:cyan_wool)"><img class="mc-icon" src="../assets/icons/minecraft/cyan_wool.png" alt="" loading="lazy"><span class="slot-label">Cyan Wool</span></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="青緑色のハンモック (comforts:hammock_cyan)">
+            <img class="mc-icon" src="../assets/icons/comforts/hammock_cyan.png" alt="" loading="lazy"><span class="slot-label">青緑色のハンモック</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="灰色のハンモック comforts:hammock_gray 作業台（定形） 棒 糸 gray wool 糸 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:hammock_gray">灰色のハンモック</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="Gray Wool (minecraft:gray_wool)"><img class="mc-icon" src="../assets/icons/minecraft/gray_wool.png" alt="" loading="lazy"><span class="slot-label">Gray Wool</span></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="灰色のハンモック (comforts:hammock_gray)">
+            <img class="mc-icon" src="../assets/icons/comforts/hammock_gray.png" alt="" loading="lazy"><span class="slot-label">灰色のハンモック</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="黄緑色のハンモック comforts:hammock_lime 作業台（定形） 棒 糸 lime wool 糸 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:hammock_lime">黄緑色のハンモック</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="Lime Wool (minecraft:lime_wool)"><img class="mc-icon" src="../assets/icons/minecraft/lime_wool.png" alt="" loading="lazy"><span class="slot-label">Lime Wool</span></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="黄緑色のハンモック (comforts:hammock_lime)">
+            <img class="mc-icon" src="../assets/icons/comforts/hammock_lime.png" alt="" loading="lazy"><span class="slot-label">黄緑色のハンモック</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="桃色のハンモック comforts:hammock_pink 作業台（定形） 棒 糸 pink wool 糸 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:hammock_pink">桃色のハンモック</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="Pink Wool (minecraft:pink_wool)"><img class="mc-icon" src="../assets/icons/minecraft/pink_wool.png" alt="" loading="lazy"><span class="slot-label">Pink Wool</span></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="桃色のハンモック (comforts:hammock_pink)">
+            <img class="mc-icon" src="../assets/icons/comforts/hammock_pink.png" alt="" loading="lazy"><span class="slot-label">桃色のハンモック</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="黒色のハンモック comforts:hammock_black 作業台（定形） 棒 糸 black wool 糸 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:hammock_black">黒色のハンモック</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="Black Wool (minecraft:black_wool)"><img class="mc-icon" src="../assets/icons/minecraft/black_wool.png" alt="" loading="lazy"><span class="slot-label">Black Wool</span></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="黒色のハンモック (comforts:hammock_black)">
+            <img class="mc-icon" src="../assets/icons/comforts/hammock_black.png" alt="" loading="lazy"><span class="slot-label">黒色のハンモック</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="茶色のハンモック comforts:hammock_brown 作業台（定形） 棒 糸 brown wool 糸 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:hammock_brown">茶色のハンモック</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="Brown Wool (minecraft:brown_wool)"><img class="mc-icon" src="../assets/icons/minecraft/brown_wool.png" alt="" loading="lazy"><span class="slot-label">Brown Wool</span></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="茶色のハンモック (comforts:hammock_brown)">
+            <img class="mc-icon" src="../assets/icons/comforts/hammock_brown.png" alt="" loading="lazy"><span class="slot-label">茶色のハンモック</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="緑色のハンモック comforts:hammock_green 作業台（定形） 棒 糸 green wool 糸 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:hammock_green">緑色のハンモック</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="Green Wool (minecraft:green_wool)"><img class="mc-icon" src="../assets/icons/minecraft/green_wool.png" alt="" loading="lazy"><span class="slot-label">Green Wool</span></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="緑色のハンモック (comforts:hammock_green)">
+            <img class="mc-icon" src="../assets/icons/comforts/hammock_green.png" alt="" loading="lazy"><span class="slot-label">緑色のハンモック</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="白色のハンモック comforts:hammock_white 作業台（定形） 棒 糸 白色の羊毛 糸 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:hammock_white">白色のハンモック</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="白色の羊毛 (minecraft:white_wool)"><img class="mc-icon" src="../assets/icons/minecraft/white_wool.png" alt="" loading="lazy"><span class="slot-label">白色の羊毛</span></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="白色のハンモック (comforts:hammock_white)">
+            <img class="mc-icon" src="../assets/icons/comforts/hammock_white.png" alt="" loading="lazy"><span class="slot-label">白色のハンモック</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ロープと釘 comforts:rope_and_nail 作業台（定形） 糸 糸 糸 鉄インゴット 糸">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:rope_and_nail">ロープと釘 ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot empty"></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ロープと釘 ×2 (comforts:rope_and_nail)">
+            <img class="mc-icon" src="../assets/icons/comforts/rope_and_nail.png" alt="" loading="lazy"><span class="slot-label">ロープと釘 ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="橙色のハンモック comforts:hammock_orange 作業台（定形） 棒 糸 orange wool 糸 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:hammock_orange">橙色のハンモック</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="Orange Wool (minecraft:orange_wool)"><img class="mc-icon" src="../assets/icons/minecraft/orange_wool.png" alt="" loading="lazy"><span class="slot-label">Orange Wool</span></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="橙色のハンモック (comforts:hammock_orange)">
+            <img class="mc-icon" src="../assets/icons/comforts/hammock_orange.png" alt="" loading="lazy"><span class="slot-label">橙色のハンモック</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="紫色のハンモック comforts:hammock_purple 作業台（定形） 棒 糸 purple wool 糸 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:hammock_purple">紫色のハンモック</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="Purple Wool (minecraft:purple_wool)"><img class="mc-icon" src="../assets/icons/minecraft/purple_wool.png" alt="" loading="lazy"><span class="slot-label">Purple Wool</span></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="紫色のハンモック (comforts:hammock_purple)">
+            <img class="mc-icon" src="../assets/icons/comforts/hammock_purple.png" alt="" loading="lazy"><span class="slot-label">紫色のハンモック</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="黄色のハンモック comforts:hammock_yellow 作業台（定形） 棒 糸 yellow wool 糸 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:hammock_yellow">黄色のハンモック</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="Yellow Wool (minecraft:yellow_wool)"><img class="mc-icon" src="../assets/icons/minecraft/yellow_wool.png" alt="" loading="lazy"><span class="slot-label">Yellow Wool</span></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="黄色のハンモック (comforts:hammock_yellow)">
+            <img class="mc-icon" src="../assets/icons/comforts/hammock_yellow.png" alt="" loading="lazy"><span class="slot-label">黄色のハンモック</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="赤紫色のハンモック comforts:hammock_magenta 作業台（定形） 棒 糸 magenta wool 糸 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:hammock_magenta">赤紫色のハンモック</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="Magenta Wool (minecraft:magenta_wool)"><img class="mc-icon" src="../assets/icons/minecraft/magenta_wool.png" alt="" loading="lazy"><span class="slot-label">Magenta Wool</span></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="赤紫色のハンモック (comforts:hammock_magenta)">
+            <img class="mc-icon" src="../assets/icons/comforts/hammock_magenta.png" alt="" loading="lazy"><span class="slot-label">赤紫色のハンモック</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="赤色の寝袋 comforts:sleeping_bag_red 作業台（定形） red wool red wool red wool">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:sleeping_bag_red">赤色の寝袋</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="Red Wool (minecraft:red_wool)"><img class="mc-icon" src="../assets/icons/minecraft/red_wool.png" alt="" loading="lazy"><span class="slot-label">Red Wool</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="Red Wool (minecraft:red_wool)"><img class="mc-icon" src="../assets/icons/minecraft/red_wool.png" alt="" loading="lazy"><span class="slot-label">Red Wool</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="Red Wool (minecraft:red_wool)"><img class="mc-icon" src="../assets/icons/minecraft/red_wool.png" alt="" loading="lazy"><span class="slot-label">Red Wool</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="赤色の寝袋 (comforts:sleeping_bag_red)">
+            <img class="mc-icon" src="../assets/icons/comforts/sleeping_bag_red.png" alt="" loading="lazy"><span class="slot-label">赤色の寝袋</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="青色の寝袋 comforts:sleeping_bag_blue 作業台（定形） blue wool blue wool blue wool">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:sleeping_bag_blue">青色の寝袋</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="Blue Wool (minecraft:blue_wool)"><img class="mc-icon" src="../assets/icons/minecraft/blue_wool.png" alt="" loading="lazy"><span class="slot-label">Blue Wool</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="Blue Wool (minecraft:blue_wool)"><img class="mc-icon" src="../assets/icons/minecraft/blue_wool.png" alt="" loading="lazy"><span class="slot-label">Blue Wool</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="Blue Wool (minecraft:blue_wool)"><img class="mc-icon" src="../assets/icons/minecraft/blue_wool.png" alt="" loading="lazy"><span class="slot-label">Blue Wool</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="青色の寝袋 (comforts:sleeping_bag_blue)">
+            <img class="mc-icon" src="../assets/icons/comforts/sleeping_bag_blue.png" alt="" loading="lazy"><span class="slot-label">青色の寝袋</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="青緑色の寝袋 comforts:sleeping_bag_cyan 作業台（定形） cyan wool cyan wool cyan wool">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:sleeping_bag_cyan">青緑色の寝袋</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="Cyan Wool (minecraft:cyan_wool)"><img class="mc-icon" src="../assets/icons/minecraft/cyan_wool.png" alt="" loading="lazy"><span class="slot-label">Cyan Wool</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="Cyan Wool (minecraft:cyan_wool)"><img class="mc-icon" src="../assets/icons/minecraft/cyan_wool.png" alt="" loading="lazy"><span class="slot-label">Cyan Wool</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="Cyan Wool (minecraft:cyan_wool)"><img class="mc-icon" src="../assets/icons/minecraft/cyan_wool.png" alt="" loading="lazy"><span class="slot-label">Cyan Wool</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="青緑色の寝袋 (comforts:sleeping_bag_cyan)">
+            <img class="mc-icon" src="../assets/icons/comforts/sleeping_bag_cyan.png" alt="" loading="lazy"><span class="slot-label">青緑色の寝袋</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="灰色の寝袋 comforts:sleeping_bag_gray 作業台（定形） gray wool gray wool gray wool">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:sleeping_bag_gray">灰色の寝袋</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="Gray Wool (minecraft:gray_wool)"><img class="mc-icon" src="../assets/icons/minecraft/gray_wool.png" alt="" loading="lazy"><span class="slot-label">Gray Wool</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="Gray Wool (minecraft:gray_wool)"><img class="mc-icon" src="../assets/icons/minecraft/gray_wool.png" alt="" loading="lazy"><span class="slot-label">Gray Wool</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="Gray Wool (minecraft:gray_wool)"><img class="mc-icon" src="../assets/icons/minecraft/gray_wool.png" alt="" loading="lazy"><span class="slot-label">Gray Wool</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="灰色の寝袋 (comforts:sleeping_bag_gray)">
+            <img class="mc-icon" src="../assets/icons/comforts/sleeping_bag_gray.png" alt="" loading="lazy"><span class="slot-label">灰色の寝袋</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="黄緑色の寝袋 comforts:sleeping_bag_lime 作業台（定形） lime wool lime wool lime wool">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:sleeping_bag_lime">黄緑色の寝袋</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="Lime Wool (minecraft:lime_wool)"><img class="mc-icon" src="../assets/icons/minecraft/lime_wool.png" alt="" loading="lazy"><span class="slot-label">Lime Wool</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="Lime Wool (minecraft:lime_wool)"><img class="mc-icon" src="../assets/icons/minecraft/lime_wool.png" alt="" loading="lazy"><span class="slot-label">Lime Wool</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="Lime Wool (minecraft:lime_wool)"><img class="mc-icon" src="../assets/icons/minecraft/lime_wool.png" alt="" loading="lazy"><span class="slot-label">Lime Wool</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="黄緑色の寝袋 (comforts:sleeping_bag_lime)">
+            <img class="mc-icon" src="../assets/icons/comforts/sleeping_bag_lime.png" alt="" loading="lazy"><span class="slot-label">黄緑色の寝袋</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="赤色のハンモック comforts:hammock_red 作業台（不定形） #dyes/red 白色のハンモック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:hammock_red">赤色のハンモック</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dyes/red"><span>#dyes/red</span></span><span class="item-pill" title="comforts:hammock_white"><img class="mc-icon-sm" src="../assets/icons/comforts/hammock_white.png" alt="" loading="lazy"><span>白色のハンモック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="comforts:hammock_red"><img class="mc-icon-sm" src="../assets/icons/comforts/hammock_red.png" alt="" loading="lazy"><span>赤色のハンモック</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="青色のハンモック comforts:hammock_blue 作業台（不定形） #dyes/blue 白色のハンモック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:hammock_blue">青色のハンモック</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dyes/blue"><span>#dyes/blue</span></span><span class="item-pill" title="comforts:hammock_white"><img class="mc-icon-sm" src="../assets/icons/comforts/hammock_white.png" alt="" loading="lazy"><span>白色のハンモック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="comforts:hammock_blue"><img class="mc-icon-sm" src="../assets/icons/comforts/hammock_blue.png" alt="" loading="lazy"><span>青色のハンモック</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="青緑色のハンモック comforts:hammock_cyan 作業台（不定形） #dyes/cyan 白色のハンモック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:hammock_cyan">青緑色のハンモック</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dyes/cyan"><span>#dyes/cyan</span></span><span class="item-pill" title="comforts:hammock_white"><img class="mc-icon-sm" src="../assets/icons/comforts/hammock_white.png" alt="" loading="lazy"><span>白色のハンモック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="comforts:hammock_cyan"><img class="mc-icon-sm" src="../assets/icons/comforts/hammock_cyan.png" alt="" loading="lazy"><span>青緑色のハンモック</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="灰色のハンモック comforts:hammock_gray 作業台（不定形） #dyes/gray 白色のハンモック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:hammock_gray">灰色のハンモック</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dyes/gray"><span>#dyes/gray</span></span><span class="item-pill" title="comforts:hammock_white"><img class="mc-icon-sm" src="../assets/icons/comforts/hammock_white.png" alt="" loading="lazy"><span>白色のハンモック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="comforts:hammock_gray"><img class="mc-icon-sm" src="../assets/icons/comforts/hammock_gray.png" alt="" loading="lazy"><span>灰色のハンモック</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="黄緑色のハンモック comforts:hammock_lime 作業台（不定形） #dyes/lime 白色のハンモック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:hammock_lime">黄緑色のハンモック</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dyes/lime"><span>#dyes/lime</span></span><span class="item-pill" title="comforts:hammock_white"><img class="mc-icon-sm" src="../assets/icons/comforts/hammock_white.png" alt="" loading="lazy"><span>白色のハンモック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="comforts:hammock_lime"><img class="mc-icon-sm" src="../assets/icons/comforts/hammock_lime.png" alt="" loading="lazy"><span>黄緑色のハンモック</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="桃色のハンモック comforts:hammock_pink 作業台（不定形） #dyes/pink 白色のハンモック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:hammock_pink">桃色のハンモック</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dyes/pink"><span>#dyes/pink</span></span><span class="item-pill" title="comforts:hammock_white"><img class="mc-icon-sm" src="../assets/icons/comforts/hammock_white.png" alt="" loading="lazy"><span>白色のハンモック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="comforts:hammock_pink"><img class="mc-icon-sm" src="../assets/icons/comforts/hammock_pink.png" alt="" loading="lazy"><span>桃色のハンモック</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="黒色のハンモック comforts:hammock_black 作業台（不定形） #dyes/black 白色のハンモック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:hammock_black">黒色のハンモック</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dyes/black"><span>#dyes/black</span></span><span class="item-pill" title="comforts:hammock_white"><img class="mc-icon-sm" src="../assets/icons/comforts/hammock_white.png" alt="" loading="lazy"><span>白色のハンモック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="comforts:hammock_black"><img class="mc-icon-sm" src="../assets/icons/comforts/hammock_black.png" alt="" loading="lazy"><span>黒色のハンモック</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="茶色のハンモック comforts:hammock_brown 作業台（不定形） #dyes/brown 白色のハンモック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:hammock_brown">茶色のハンモック</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dyes/brown"><span>#dyes/brown</span></span><span class="item-pill" title="comforts:hammock_white"><img class="mc-icon-sm" src="../assets/icons/comforts/hammock_white.png" alt="" loading="lazy"><span>白色のハンモック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="comforts:hammock_brown"><img class="mc-icon-sm" src="../assets/icons/comforts/hammock_brown.png" alt="" loading="lazy"><span>茶色のハンモック</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="緑色のハンモック comforts:hammock_green 作業台（不定形） #dyes/green 白色のハンモック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:hammock_green">緑色のハンモック</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dyes/green"><span>#dyes/green</span></span><span class="item-pill" title="comforts:hammock_white"><img class="mc-icon-sm" src="../assets/icons/comforts/hammock_white.png" alt="" loading="lazy"><span>白色のハンモック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="comforts:hammock_green"><img class="mc-icon-sm" src="../assets/icons/comforts/hammock_green.png" alt="" loading="lazy"><span>緑色のハンモック</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="白色のハンモック comforts:hammock_white 作業台（不定形） #dyes/white 橙色のハンモック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:hammock_white">白色のハンモック</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dyes/white"><span>#dyes/white</span></span><span class="item-pill" title="comforts:hammock_orange"><img class="mc-icon-sm" src="../assets/icons/comforts/hammock_orange.png" alt="" loading="lazy"><span>橙色のハンモック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="comforts:hammock_white"><img class="mc-icon-sm" src="../assets/icons/comforts/hammock_white.png" alt="" loading="lazy"><span>白色のハンモック</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ロープと釘 comforts:rope_and_nail 作業台（不定形） 鉄インゴット #ropes">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:rope_and_nail">ロープと釘 ×2</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:ingots/iron"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット</span></span><span class="item-pill" title="#c:ropes"><span>#ropes</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="comforts:rope_and_nail"><img class="mc-icon-sm" src="../assets/icons/comforts/rope_and_nail.png" alt="" loading="lazy"><span>ロープと釘 ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="橙色のハンモック comforts:hammock_orange 作業台（不定形） #dyes/orange 白色のハンモック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:hammock_orange">橙色のハンモック</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dyes/orange"><span>#dyes/orange</span></span><span class="item-pill" title="comforts:hammock_white"><img class="mc-icon-sm" src="../assets/icons/comforts/hammock_white.png" alt="" loading="lazy"><span>白色のハンモック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="comforts:hammock_orange"><img class="mc-icon-sm" src="../assets/icons/comforts/hammock_orange.png" alt="" loading="lazy"><span>橙色のハンモック</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="紫色のハンモック comforts:hammock_purple 作業台（不定形） #dyes/purple 白色のハンモック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:hammock_purple">紫色のハンモック</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dyes/purple"><span>#dyes/purple</span></span><span class="item-pill" title="comforts:hammock_white"><img class="mc-icon-sm" src="../assets/icons/comforts/hammock_white.png" alt="" loading="lazy"><span>白色のハンモック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="comforts:hammock_purple"><img class="mc-icon-sm" src="../assets/icons/comforts/hammock_purple.png" alt="" loading="lazy"><span>紫色のハンモック</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="黄色のハンモック comforts:hammock_yellow 作業台（不定形） #dyes/yellow 白色のハンモック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:hammock_yellow">黄色のハンモック</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dyes/yellow"><span>#dyes/yellow</span></span><span class="item-pill" title="comforts:hammock_white"><img class="mc-icon-sm" src="../assets/icons/comforts/hammock_white.png" alt="" loading="lazy"><span>白色のハンモック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="comforts:hammock_yellow"><img class="mc-icon-sm" src="../assets/icons/comforts/hammock_yellow.png" alt="" loading="lazy"><span>黄色のハンモック</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="赤紫色のハンモック comforts:hammock_magenta 作業台（不定形） #dyes/magenta 白色のハンモック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:hammock_magenta">赤紫色のハンモック</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dyes/magenta"><span>#dyes/magenta</span></span><span class="item-pill" title="comforts:hammock_white"><img class="mc-icon-sm" src="../assets/icons/comforts/hammock_white.png" alt="" loading="lazy"><span>白色のハンモック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="comforts:hammock_magenta"><img class="mc-icon-sm" src="../assets/icons/comforts/hammock_magenta.png" alt="" loading="lazy"><span>赤紫色のハンモック</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="赤色の寝袋 comforts:sleeping_bag_red 作業台（不定形） #dyes/red 白色の寝袋">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:sleeping_bag_red">赤色の寝袋</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dyes/red"><span>#dyes/red</span></span><span class="item-pill" title="comforts:sleeping_bag_white"><img class="mc-icon-sm" src="../assets/icons/comforts/sleeping_bag_white.png" alt="" loading="lazy"><span>白色の寝袋</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="comforts:sleeping_bag_red"><img class="mc-icon-sm" src="../assets/icons/comforts/sleeping_bag_red.png" alt="" loading="lazy"><span>赤色の寝袋</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="青色の寝袋 comforts:sleeping_bag_blue 作業台（不定形） #dyes/blue 白色の寝袋">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:sleeping_bag_blue">青色の寝袋</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dyes/blue"><span>#dyes/blue</span></span><span class="item-pill" title="comforts:sleeping_bag_white"><img class="mc-icon-sm" src="../assets/icons/comforts/sleeping_bag_white.png" alt="" loading="lazy"><span>白色の寝袋</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="comforts:sleeping_bag_blue"><img class="mc-icon-sm" src="../assets/icons/comforts/sleeping_bag_blue.png" alt="" loading="lazy"><span>青色の寝袋</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="青緑色の寝袋 comforts:sleeping_bag_cyan 作業台（不定形） #dyes/cyan 白色の寝袋">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:sleeping_bag_cyan">青緑色の寝袋</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dyes/cyan"><span>#dyes/cyan</span></span><span class="item-pill" title="comforts:sleeping_bag_white"><img class="mc-icon-sm" src="../assets/icons/comforts/sleeping_bag_white.png" alt="" loading="lazy"><span>白色の寝袋</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="comforts:sleeping_bag_cyan"><img class="mc-icon-sm" src="../assets/icons/comforts/sleeping_bag_cyan.png" alt="" loading="lazy"><span>青緑色の寝袋</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="灰色の寝袋 comforts:sleeping_bag_gray 作業台（不定形） #dyes/gray 白色の寝袋">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:sleeping_bag_gray">灰色の寝袋</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dyes/gray"><span>#dyes/gray</span></span><span class="item-pill" title="comforts:sleeping_bag_white"><img class="mc-icon-sm" src="../assets/icons/comforts/sleeping_bag_white.png" alt="" loading="lazy"><span>白色の寝袋</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="comforts:sleeping_bag_gray"><img class="mc-icon-sm" src="../assets/icons/comforts/sleeping_bag_gray.png" alt="" loading="lazy"><span>灰色の寝袋</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="黄緑色の寝袋 comforts:sleeping_bag_lime 作業台（不定形） #dyes/lime 白色の寝袋">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="comforts:sleeping_bag_lime">黄緑色の寝袋</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:dyes/lime"><span>#dyes/lime</span></span><span class="item-pill" title="comforts:sleeping_bag_white"><img class="mc-icon-sm" src="../assets/icons/comforts/sleeping_bag_white.png" alt="" loading="lazy"><span>白色の寝袋</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="comforts:sleeping_bag_lime"><img class="mc-icon-sm" src="../assets/icons/comforts/sleeping_bag_lime.png" alt="" loading="lazy"><span>黄緑色の寝袋</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="arts_and_crafts.html">Arts &amp; Crafts</a><a class="chip" href="aurelj_paintings.html">Aurelj&#x27;s Paintings</a><a class="chip" href="blahaj.html">Blåhaj</a><a class="chip" href="buildinggadgets2.html">Building Gadgets 2</a><a class="chip" href="chipped.html">Chipped</a><a class="chip" href="chisel.html">Chisel Reborn</a><a class="chip" href="constructionstick.html">Construction Sticks</a><a class="chip" href="crystalix.html">Crystalix</a><a class="chip" href="exposure.html">Exposure</a><a class="chip" href="exposure_polaroid.html">Exposure Polaroid</a><a class="chip" href="factory_blocks.html">Factory Blocks</a><a class="chip" href="framedblocks.html">FramedBlocks</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Deco | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 技術・工業（機械・電力） / <strong>Create Deco</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">技術・工業（機械・電力）</span>
+      <h1>Create Deco</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">Createの工場に合うレンガ・鉄骨・キャットウォークなどの工業系装飾ブロックを追加</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>createdeco</code></div>
+        <div class="meta-item"><span>バージョン</span><code>2.1.3</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>3427 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>create</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>createdeco-2.1.3.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 40 / 3427 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 3427 件のうち、代表的な 40 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">40</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (12)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (12)</button><button class="chip type-chip" data-type="Create: プレス機">Create: プレス機 (10)</button><button class="chip type-chip" data-type="溶鉱炉">溶鉱炉 (6)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="鉄のトレインハル createdeco:iron_hull 作業台（定形） 鉄板 鉄板 #storage blocks/iron 鉄板 鉄板">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:iron_hull">鉄のトレインハル ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="鉄板 (#c:plates/iron)"><img class="mc-icon" src="../assets/icons/create/iron_sheet.png" alt="" loading="lazy"><span class="slot-label">鉄板</span></div><div class="slot empty"></div><div class="slot" title="鉄板 (#c:plates/iron)"><img class="mc-icon" src="../assets/icons/create/iron_sheet.png" alt="" loading="lazy"><span class="slot-label">鉄板</span></div><div class="slot" title="#storage blocks/iron (#c:storage_blocks/iron)"><span class="slot-label">#storage blocks/iron</span></div><div class="slot" title="鉄板 (#c:plates/iron)"><img class="mc-icon" src="../assets/icons/create/iron_sheet.png" alt="" loading="lazy"><span class="slot-label">鉄板</span></div><div class="slot empty"></div><div class="slot" title="鉄板 (#c:plates/iron)"><img class="mc-icon" src="../assets/icons/create/iron_sheet.png" alt="" loading="lazy"><span class="slot-label">鉄板</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="鉄のトレインハル ×2 (createdeco:iron_hull)">
+            <img class="mc-icon" src="../assets/icons/createdeco/iron_hull.png" alt="" loading="lazy"><span class="slot-label">鉄のトレインハル ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="亜鉛の格子 createdeco:zinc_bars 作業台（定形） 亜鉛インゴット 亜鉛インゴット 亜鉛インゴット 亜鉛インゴット 亜鉛インゴット 亜鉛インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:zinc_bars">亜鉛の格子 ×16</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="亜鉛インゴット (create:zinc_ingot)"><img class="mc-icon" src="../assets/icons/create/zinc_ingot.png" alt="" loading="lazy"><span class="slot-label">亜鉛インゴット</span></div><div class="slot" title="亜鉛インゴット (create:zinc_ingot)"><img class="mc-icon" src="../assets/icons/create/zinc_ingot.png" alt="" loading="lazy"><span class="slot-label">亜鉛インゴット</span></div><div class="slot" title="亜鉛インゴット (create:zinc_ingot)"><img class="mc-icon" src="../assets/icons/create/zinc_ingot.png" alt="" loading="lazy"><span class="slot-label">亜鉛インゴット</span></div><div class="slot" title="亜鉛インゴット (create:zinc_ingot)"><img class="mc-icon" src="../assets/icons/create/zinc_ingot.png" alt="" loading="lazy"><span class="slot-label">亜鉛インゴット</span></div><div class="slot" title="亜鉛インゴット (create:zinc_ingot)"><img class="mc-icon" src="../assets/icons/create/zinc_ingot.png" alt="" loading="lazy"><span class="slot-label">亜鉛インゴット</span></div><div class="slot" title="亜鉛インゴット (create:zinc_ingot)"><img class="mc-icon" src="../assets/icons/create/zinc_ingot.png" alt="" loading="lazy"><span class="slot-label">亜鉛インゴット</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="亜鉛の格子 ×16 (createdeco:zinc_bars)">
+            <img class="mc-icon" src="../assets/icons/createdeco/zinc_bars.png" alt="" loading="lazy"><span class="slot-label">亜鉛の格子 ×16</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="亜鉛のドア createdeco:zinc_door 作業台（定形） 亜鉛インゴット 亜鉛インゴット 亜鉛インゴット 亜鉛インゴット 亜鉛インゴット 亜鉛インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:zinc_door">亜鉛のドア ×3</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="亜鉛インゴット (create:zinc_ingot)"><img class="mc-icon" src="../assets/icons/create/zinc_ingot.png" alt="" loading="lazy"><span class="slot-label">亜鉛インゴット</span></div><div class="slot" title="亜鉛インゴット (create:zinc_ingot)"><img class="mc-icon" src="../assets/icons/create/zinc_ingot.png" alt="" loading="lazy"><span class="slot-label">亜鉛インゴット</span></div><div class="slot empty"></div><div class="slot" title="亜鉛インゴット (create:zinc_ingot)"><img class="mc-icon" src="../assets/icons/create/zinc_ingot.png" alt="" loading="lazy"><span class="slot-label">亜鉛インゴット</span></div><div class="slot" title="亜鉛インゴット (create:zinc_ingot)"><img class="mc-icon" src="../assets/icons/create/zinc_ingot.png" alt="" loading="lazy"><span class="slot-label">亜鉛インゴット</span></div><div class="slot empty"></div><div class="slot" title="亜鉛インゴット (create:zinc_ingot)"><img class="mc-icon" src="../assets/icons/create/zinc_ingot.png" alt="" loading="lazy"><span class="slot-label">亜鉛インゴット</span></div><div class="slot" title="亜鉛インゴット (create:zinc_ingot)"><img class="mc-icon" src="../assets/icons/create/zinc_ingot.png" alt="" loading="lazy"><span class="slot-label">亜鉛インゴット</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="亜鉛のドア ×3 (createdeco:zinc_door)">
+            <img class="mc-icon" src="../assets/icons/createdeco/zinc_door.png" alt="" loading="lazy"><span class="slot-label">亜鉛のドア ×3</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="亜鉛のトレインハル createdeco:zinc_hull 作業台（定形） #plates/zinc #plates/zinc #storage blocks/zinc #plates/zinc #plates/zinc">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:zinc_hull">亜鉛のトレインハル ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="#plates/zinc (#c:plates/zinc)"><span class="slot-label">#plates/zinc</span></div><div class="slot empty"></div><div class="slot" title="#plates/zinc (#c:plates/zinc)"><span class="slot-label">#plates/zinc</span></div><div class="slot" title="#storage blocks/zinc (#c:storage_blocks/zinc)"><span class="slot-label">#storage blocks/zinc</span></div><div class="slot" title="#plates/zinc (#c:plates/zinc)"><span class="slot-label">#plates/zinc</span></div><div class="slot empty"></div><div class="slot" title="#plates/zinc (#c:plates/zinc)"><span class="slot-label">#plates/zinc</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="亜鉛のトレインハル ×2 (createdeco:zinc_hull)">
+            <img class="mc-icon" src="../assets/icons/createdeco/zinc_hull.png" alt="" loading="lazy"><span class="slot-label">亜鉛のトレインハル ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="真鍮の格子 createdeco:brass_bars 作業台（定形） 真鍮インゴット 真鍮インゴット 真鍮インゴット 真鍮インゴット 真鍮インゴット 真鍮インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:brass_bars">真鍮の格子 ×16</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="真鍮インゴット (create:brass_ingot)"><img class="mc-icon" src="../assets/icons/create/brass_ingot.png" alt="" loading="lazy"><span class="slot-label">真鍮インゴット</span></div><div class="slot" title="真鍮インゴット (create:brass_ingot)"><img class="mc-icon" src="../assets/icons/create/brass_ingot.png" alt="" loading="lazy"><span class="slot-label">真鍮インゴット</span></div><div class="slot" title="真鍮インゴット (create:brass_ingot)"><img class="mc-icon" src="../assets/icons/create/brass_ingot.png" alt="" loading="lazy"><span class="slot-label">真鍮インゴット</span></div><div class="slot" title="真鍮インゴット (create:brass_ingot)"><img class="mc-icon" src="../assets/icons/create/brass_ingot.png" alt="" loading="lazy"><span class="slot-label">真鍮インゴット</span></div><div class="slot" title="真鍮インゴット (create:brass_ingot)"><img class="mc-icon" src="../assets/icons/create/brass_ingot.png" alt="" loading="lazy"><span class="slot-label">真鍮インゴット</span></div><div class="slot" title="真鍮インゴット (create:brass_ingot)"><img class="mc-icon" src="../assets/icons/create/brass_ingot.png" alt="" loading="lazy"><span class="slot-label">真鍮インゴット</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="真鍮の格子 ×16 (createdeco:brass_bars)">
+            <img class="mc-icon" src="../assets/icons/createdeco/brass_bars.png" alt="" loading="lazy"><span class="slot-label">真鍮の格子 ×16</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="真鍮のドア createdeco:brass_door 作業台（定形） 真鍮インゴット 真鍮インゴット 真鍮インゴット 真鍮インゴット 真鍮インゴット 真鍮インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:brass_door">真鍮のドア ×3</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="真鍮インゴット (create:brass_ingot)"><img class="mc-icon" src="../assets/icons/create/brass_ingot.png" alt="" loading="lazy"><span class="slot-label">真鍮インゴット</span></div><div class="slot" title="真鍮インゴット (create:brass_ingot)"><img class="mc-icon" src="../assets/icons/create/brass_ingot.png" alt="" loading="lazy"><span class="slot-label">真鍮インゴット</span></div><div class="slot empty"></div><div class="slot" title="真鍮インゴット (create:brass_ingot)"><img class="mc-icon" src="../assets/icons/create/brass_ingot.png" alt="" loading="lazy"><span class="slot-label">真鍮インゴット</span></div><div class="slot" title="真鍮インゴット (create:brass_ingot)"><img class="mc-icon" src="../assets/icons/create/brass_ingot.png" alt="" loading="lazy"><span class="slot-label">真鍮インゴット</span></div><div class="slot empty"></div><div class="slot" title="真鍮インゴット (create:brass_ingot)"><img class="mc-icon" src="../assets/icons/create/brass_ingot.png" alt="" loading="lazy"><span class="slot-label">真鍮インゴット</span></div><div class="slot" title="真鍮インゴット (create:brass_ingot)"><img class="mc-icon" src="../assets/icons/create/brass_ingot.png" alt="" loading="lazy"><span class="slot-label">真鍮インゴット</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="真鍮のドア ×3 (createdeco:brass_door)">
+            <img class="mc-icon" src="../assets/icons/createdeco/brass_door.png" alt="" loading="lazy"><span class="slot-label">真鍮のドア ×3</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="真鍮のトレインハル createdeco:brass_hull 作業台（定形） 真鍮板 真鍮板 #storage blocks/brass 真鍮板 真鍮板">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:brass_hull">真鍮のトレインハル ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="真鍮板 (#c:plates/brass)"><img class="mc-icon" src="../assets/icons/create/brass_sheet.png" alt="" loading="lazy"><span class="slot-label">真鍮板</span></div><div class="slot empty"></div><div class="slot" title="真鍮板 (#c:plates/brass)"><img class="mc-icon" src="../assets/icons/create/brass_sheet.png" alt="" loading="lazy"><span class="slot-label">真鍮板</span></div><div class="slot" title="#storage blocks/brass (#c:storage_blocks/brass)"><span class="slot-label">#storage blocks/brass</span></div><div class="slot" title="真鍮板 (#c:plates/brass)"><img class="mc-icon" src="../assets/icons/create/brass_sheet.png" alt="" loading="lazy"><span class="slot-label">真鍮板</span></div><div class="slot empty"></div><div class="slot" title="真鍮板 (#c:plates/brass)"><img class="mc-icon" src="../assets/icons/create/brass_sheet.png" alt="" loading="lazy"><span class="slot-label">真鍮板</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="真鍮のトレインハル ×2 (createdeco:brass_hull)">
+            <img class="mc-icon" src="../assets/icons/createdeco/brass_hull.png" alt="" loading="lazy"><span class="slot-label">真鍮のトレインハル ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="青レンガ createdeco:blue_bricks 作業台（定形） レンガ レンガ レンガ レンガ 瑠璃岩 レンガ レンガ レンガ レンガ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:blue_bricks">青レンガ ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div><div class="slot" title="瑠璃岩 (create:asurine)"><img class="mc-icon" src="../assets/icons/create/asurine.png" alt="" loading="lazy"><span class="slot-label">瑠璃岩</span></div><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="青レンガ ×4 (createdeco:blue_bricks)">
+            <img class="mc-icon" src="../assets/icons/createdeco/blue_bricks.png" alt="" loading="lazy"><span class="slot-label">青レンガ ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="銅のトレインハル createdeco:copper_hull 作業台（定形） 銅板 銅板 #storage blocks/copper 銅板 銅板">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:copper_hull">銅のトレインハル ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="銅板 (#c:plates/copper)"><img class="mc-icon" src="../assets/icons/create/copper_sheet.png" alt="" loading="lazy"><span class="slot-label">銅板</span></div><div class="slot empty"></div><div class="slot" title="銅板 (#c:plates/copper)"><img class="mc-icon" src="../assets/icons/create/copper_sheet.png" alt="" loading="lazy"><span class="slot-label">銅板</span></div><div class="slot" title="#storage blocks/copper (#c:storage_blocks/copper)"><span class="slot-label">#storage blocks/copper</span></div><div class="slot" title="銅板 (#c:plates/copper)"><img class="mc-icon" src="../assets/icons/create/copper_sheet.png" alt="" loading="lazy"><span class="slot-label">銅板</span></div><div class="slot empty"></div><div class="slot" title="銅板 (#c:plates/copper)"><img class="mc-icon" src="../assets/icons/create/copper_sheet.png" alt="" loading="lazy"><span class="slot-label">銅板</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="銅のトレインハル ×2 (createdeco:copper_hull)">
+            <img class="mc-icon" src="../assets/icons/createdeco/copper_hull.png" alt="" loading="lazy"><span class="slot-label">銅のトレインハル ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ロンドンレンガ createdeco:dean_bricks 作業台（定形） レンガ レンガ レンガ レンガ 黄土岩 レンガ レンガ レンガ レンガ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:dean_bricks">ロンドンレンガ ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div><div class="slot" title="黄土岩 (create:ochrum)"><img class="mc-icon" src="../assets/icons/create/ochrum.png" alt="" loading="lazy"><span class="slot-label">黄土岩</span></div><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ロンドンレンガ ×4 (createdeco:dean_bricks)">
+            <img class="mc-icon" src="../assets/icons/createdeco/dean_bricks.png" alt="" loading="lazy"><span class="slot-label">ロンドンレンガ ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="紺レンガ createdeco:dusk_bricks 作業台（定形） レンガ レンガ レンガ レンガ スコーチア レンガ レンガ レンガ レンガ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:dusk_bricks">紺レンガ ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div><div class="slot" title="スコーチア (create:scorchia)"><img class="mc-icon" src="../assets/icons/create/scorchia.png" alt="" loading="lazy"><span class="slot-label">スコーチア</span></div><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div><div class="slot" title="レンガ (minecraft:brick)"><img class="mc-icon" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span class="slot-label">レンガ</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="紺レンガ ×4 (createdeco:dusk_bricks)">
+            <img class="mc-icon" src="../assets/icons/createdeco/dusk_bricks.png" alt="" loading="lazy"><span class="slot-label">紺レンガ ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="鉄の窓 createdeco:iron_window 作業台（定形） 鉄インゴット 鉄インゴット 透明ガラス 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:iron_window">鉄の窓 ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="透明ガラス (#c:glass_blocks/colorless)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">透明ガラス</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="鉄の窓 ×2 (createdeco:iron_window)">
+            <img class="mc-icon" src="../assets/icons/createdeco/iron_window.png" alt="" loading="lazy"><span class="slot-label">鉄の窓 ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="プラカード create:placard 作業台（不定形） #placards white dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="create:placard">プラカード</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#createdeco:placards"><span>#placards</span></span><span class="item-pill" title="minecraft:white_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/white_dye.png" alt="" loading="lazy"><span>White Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="create:placard"><img class="mc-icon-sm" src="../assets/icons/create/placard.png" alt="" loading="lazy"><span>プラカード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="金のコイン createdeco:gold_coin 作業台（不定形） 金のコインの束">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:gold_coin">金のコイン ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="createdeco:gold_coinstack"><img class="mc-icon-sm" src="../assets/icons/createdeco/gold_coinstack.png" alt="" loading="lazy"><span>金のコインの束</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createdeco:gold_coin"><img class="mc-icon-sm" src="../assets/icons/createdeco/gold_coin.png" alt="" loading="lazy"><span>金のコイン ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="鉄のコイン createdeco:iron_coin 作業台（不定形） 鉄のコインの束">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:iron_coin">鉄のコイン ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="createdeco:iron_coinstack"><img class="mc-icon-sm" src="../assets/icons/createdeco/iron_coinstack.png" alt="" loading="lazy"><span>鉄のコインの束</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createdeco:iron_coin"><img class="mc-icon-sm" src="../assets/icons/createdeco/iron_coin.png" alt="" loading="lazy"><span>鉄のコイン ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="亜鉛のコイン createdeco:zinc_coin 作業台（不定形） 亜鉛のコインの束">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:zinc_coin">亜鉛のコイン ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="createdeco:zinc_coinstack"><img class="mc-icon-sm" src="../assets/icons/createdeco/zinc_coinstack.png" alt="" loading="lazy"><span>亜鉛のコインの束</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createdeco:zinc_coin"><img class="mc-icon-sm" src="../assets/icons/createdeco/zinc_coin.png" alt="" loading="lazy"><span>亜鉛のコイン ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="真鍮のコイン createdeco:brass_coin 作業台（不定形） 真鍮のコインの束">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:brass_coin">真鍮のコイン ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="createdeco:brass_coinstack"><img class="mc-icon-sm" src="../assets/icons/createdeco/brass_coinstack.png" alt="" loading="lazy"><span>真鍮のコインの束</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createdeco:brass_coin"><img class="mc-icon-sm" src="../assets/icons/createdeco/brass_coin.png" alt="" loading="lazy"><span>真鍮のコイン ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="銅のコイン createdeco:copper_coin 作業台（不定形） 銅のコインの束">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:copper_coin">銅のコイン ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="createdeco:copper_coinstack"><img class="mc-icon-sm" src="../assets/icons/createdeco/copper_coinstack.png" alt="" loading="lazy"><span>銅のコインの束</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createdeco:copper_coin"><img class="mc-icon-sm" src="../assets/icons/createdeco/copper_coin.png" alt="" loading="lazy"><span>銅のコイン ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="赤色のプラカード createdeco:red_placard 作業台（不定形） #placards red dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:red_placard">赤色のプラカード</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#createdeco:placards"><span>#placards</span></span><span class="item-pill" title="minecraft:red_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/red_dye.png" alt="" loading="lazy"><span>Red Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createdeco:red_placard"><img class="mc-icon-sm" src="../assets/icons/createdeco/red_placard.png" alt="" loading="lazy"><span>赤色のプラカード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="赤色のプラカード createdeco:red_placard 作業台（不定形） item frame 真鍮の板 red dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:red_placard">赤色のプラカード</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:item_frame"><img class="mc-icon-sm" src="../assets/icons/minecraft/item_frame.png" alt="" loading="lazy"><span>Item Frame</span></span><span class="item-pill" title="create:brass_sheet"><img class="mc-icon-sm" src="../assets/icons/create/brass_sheet.png" alt="" loading="lazy"><span>真鍮の板</span></span><span class="item-pill" title="minecraft:red_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/red_dye.png" alt="" loading="lazy"><span>Red Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createdeco:red_placard"><img class="mc-icon-sm" src="../assets/icons/createdeco/red_placard.png" alt="" loading="lazy"><span>赤色のプラカード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="青色のプラカード createdeco:blue_placard 作業台（不定形） item frame 真鍮の板 blue dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:blue_placard">青色のプラカード</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:item_frame"><img class="mc-icon-sm" src="../assets/icons/minecraft/item_frame.png" alt="" loading="lazy"><span>Item Frame</span></span><span class="item-pill" title="create:brass_sheet"><img class="mc-icon-sm" src="../assets/icons/create/brass_sheet.png" alt="" loading="lazy"><span>真鍮の板</span></span><span class="item-pill" title="minecraft:blue_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/blue_dye.png" alt="" loading="lazy"><span>Blue Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createdeco:blue_placard"><img class="mc-icon-sm" src="../assets/icons/createdeco/blue_placard.png" alt="" loading="lazy"><span>青色のプラカード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="青色のプラカード createdeco:blue_placard 作業台（不定形） #placards blue dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:blue_placard">青色のプラカード</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#createdeco:placards"><span>#placards</span></span><span class="item-pill" title="minecraft:blue_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/blue_dye.png" alt="" loading="lazy"><span>Blue Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createdeco:blue_placard"><img class="mc-icon-sm" src="../assets/icons/createdeco/blue_placard.png" alt="" loading="lazy"><span>青色のプラカード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="青緑色のプラカード createdeco:cyan_placard 作業台（不定形） item frame 真鍮の板 cyan dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:cyan_placard">青緑色のプラカード</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:item_frame"><img class="mc-icon-sm" src="../assets/icons/minecraft/item_frame.png" alt="" loading="lazy"><span>Item Frame</span></span><span class="item-pill" title="create:brass_sheet"><img class="mc-icon-sm" src="../assets/icons/create/brass_sheet.png" alt="" loading="lazy"><span>真鍮の板</span></span><span class="item-pill" title="minecraft:cyan_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/cyan_dye.png" alt="" loading="lazy"><span>Cyan Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createdeco:cyan_placard"><img class="mc-icon-sm" src="../assets/icons/createdeco/cyan_placard.png" alt="" loading="lazy"><span>青緑色のプラカード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="青緑色のプラカード createdeco:cyan_placard 作業台（不定形） #placards cyan dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:cyan_placard">青緑色のプラカード</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#createdeco:placards"><span>#placards</span></span><span class="item-pill" title="minecraft:cyan_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/cyan_dye.png" alt="" loading="lazy"><span>Cyan Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createdeco:cyan_placard"><img class="mc-icon-sm" src="../assets/icons/createdeco/cyan_placard.png" alt="" loading="lazy"><span>青緑色のプラカード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: プレス機" data-search="金のコイン createdeco:gold_coin create: プレス機 金塊">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:gold_coin">金のコイン</span>
+        <span class="badge">Create: プレス機</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:gold_nugget"><img class="mc-icon-sm" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span>金塊</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createdeco:gold_coin"><img class="mc-icon-sm" src="../assets/icons/createdeco/gold_coin.png" alt="" loading="lazy"><span>金のコイン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: プレス機" data-search="鉄のコイン createdeco:iron_coin create: プレス機 鉄塊">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:iron_coin">鉄のコイン</span>
+        <span class="badge">Create: プレス機</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:iron_nugget"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span>鉄塊</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createdeco:iron_coin"><img class="mc-icon-sm" src="../assets/icons/createdeco/iron_coin.png" alt="" loading="lazy"><span>鉄のコイン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: プレス機" data-search="亜鉛のコイン createdeco:zinc_coin create: プレス機 亜鉛塊">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:zinc_coin">亜鉛のコイン</span>
+        <span class="badge">Create: プレス機</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="create:zinc_nugget"><img class="mc-icon-sm" src="../assets/icons/create/zinc_nugget.png" alt="" loading="lazy"><span>亜鉛塊</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createdeco:zinc_coin"><img class="mc-icon-sm" src="../assets/icons/createdeco/zinc_coin.png" alt="" loading="lazy"><span>亜鉛のコイン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: プレス機" data-search="真鍮のコイン createdeco:brass_coin create: プレス機 真鍮塊">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:brass_coin">真鍮のコイン</span>
+        <span class="badge">Create: プレス機</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="create:brass_nugget"><img class="mc-icon-sm" src="../assets/icons/create/brass_nugget.png" alt="" loading="lazy"><span>真鍮塊</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createdeco:brass_coin"><img class="mc-icon-sm" src="../assets/icons/createdeco/brass_coin.png" alt="" loading="lazy"><span>真鍮のコイン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: プレス機" data-search="亜鉛の板金 createdeco:zinc_sheet create: プレス機 亜鉛インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:zinc_sheet">亜鉛の板金</span>
+        <span class="badge">Create: プレス機</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="create:zinc_ingot"><img class="mc-icon-sm" src="../assets/icons/create/zinc_ingot.png" alt="" loading="lazy"><span>亜鉛インゴット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createdeco:zinc_sheet"><img class="mc-icon-sm" src="../assets/icons/createdeco/zinc_sheet.png" alt="" loading="lazy"><span>亜鉛の板金</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: プレス機" data-search="銅のコイン createdeco:copper_coin create: プレス機 銅塊">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:copper_coin">銅のコイン</span>
+        <span class="badge">Create: プレス機</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="create:copper_nugget"><img class="mc-icon-sm" src="../assets/icons/create/copper_nugget.png" alt="" loading="lazy"><span>銅塊</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createdeco:copper_coin"><img class="mc-icon-sm" src="../assets/icons/createdeco/copper_coin.png" alt="" loading="lazy"><span>銅のコイン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: プレス機" data-search="安山岩合金板 createdeco:andesite_sheet create: プレス機 安山岩合金">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:andesite_sheet">安山岩合金板</span>
+        <span class="badge">Create: プレス機</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="create:andesite_alloy"><img class="mc-icon-sm" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span>安山岩合金</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createdeco:andesite_sheet"><img class="mc-icon-sm" src="../assets/icons/createdeco/andesite_sheet.png" alt="" loading="lazy"><span>安山岩合金板</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: プレス機" data-search="ネザライトのコイン createdeco:netherite_coin create: プレス機 ネザライトのナゲット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:netherite_coin">ネザライトのコイン</span>
+        <span class="badge">Create: プレス機</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="createdeco:netherite_nugget"><img class="mc-icon-sm" src="../assets/icons/createdeco/netherite_nugget.png" alt="" loading="lazy"><span>ネザライトのナゲット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createdeco:netherite_coin"><img class="mc-icon-sm" src="../assets/icons/createdeco/netherite_coin.png" alt="" loading="lazy"><span>ネザライトのコイン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: プレス機" data-search="鋼材のコイン createdeco:industrial_iron_coin create: プレス機 鋼材塊">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:industrial_iron_coin">鋼材のコイン</span>
+        <span class="badge">Create: プレス機</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="createdeco:industrial_iron_nugget"><img class="mc-icon-sm" src="../assets/icons/createdeco/industrial_iron_nugget.png" alt="" loading="lazy"><span>鋼材塊</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createdeco:industrial_iron_coin"><img class="mc-icon-sm" src="../assets/icons/createdeco/industrial_iron_coin.png" alt="" loading="lazy"><span>鋼材のコイン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: プレス機" data-search="鋼材の板 createdeco:industrial_iron_sheet create: プレス機 鋼材のインゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:industrial_iron_sheet">鋼材の板</span>
+        <span class="badge">Create: プレス機</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="createdeco:industrial_iron_ingot"><img class="mc-icon-sm" src="../assets/icons/createdeco/industrial_iron_ingot.png" alt="" loading="lazy"><span>鋼材のインゴット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createdeco:industrial_iron_sheet"><img class="mc-icon-sm" src="../assets/icons/createdeco/industrial_iron_sheet.png" alt="" loading="lazy"><span>鋼材の板</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="古びた赤レンガ createdeco:cracked_red_bricks 溶鉱炉 レンガブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:cracked_red_bricks">古びた赤レンガ</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:bricks"><img class="mc-icon-sm" src="../assets/icons/minecraft/bricks.png" alt="" loading="lazy"><span>レンガブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createdeco:cracked_red_bricks"><img class="mc-icon-sm" src="../assets/icons/createdeco/cracked_red_bricks.png" alt="" loading="lazy"><span>古びた赤レンガ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="古びた青レンガ createdeco:cracked_blue_bricks 溶鉱炉 青レンガ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:cracked_blue_bricks">古びた青レンガ</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="createdeco:blue_bricks"><img class="mc-icon-sm" src="../assets/icons/createdeco/blue_bricks.png" alt="" loading="lazy"><span>青レンガ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createdeco:cracked_blue_bricks"><img class="mc-icon-sm" src="../assets/icons/createdeco/cracked_blue_bricks.png" alt="" loading="lazy"><span>古びた青レンガ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="古びたロンドンレンガ createdeco:cracked_dean_bricks 溶鉱炉 ロンドンレンガ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:cracked_dean_bricks">古びたロンドンレンガ</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="createdeco:dean_bricks"><img class="mc-icon-sm" src="../assets/icons/createdeco/dean_bricks.png" alt="" loading="lazy"><span>ロンドンレンガ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createdeco:cracked_dean_bricks"><img class="mc-icon-sm" src="../assets/icons/createdeco/cracked_dean_bricks.png" alt="" loading="lazy"><span>古びたロンドンレンガ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="古びた紺レンガ createdeco:cracked_dusk_bricks 溶鉱炉 紺レンガ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:cracked_dusk_bricks">古びた紺レンガ</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="createdeco:dusk_bricks"><img class="mc-icon-sm" src="../assets/icons/createdeco/dusk_bricks.png" alt="" loading="lazy"><span>紺レンガ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createdeco:cracked_dusk_bricks"><img class="mc-icon-sm" src="../assets/icons/createdeco/cracked_dusk_bricks.png" alt="" loading="lazy"><span>古びた紺レンガ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="古びたパールレンガ createdeco:cracked_pearl_bricks 溶鉱炉 パールレンガ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:cracked_pearl_bricks">古びたパールレンガ</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="createdeco:pearl_bricks"><img class="mc-icon-sm" src="../assets/icons/createdeco/pearl_bricks.png" alt="" loading="lazy"><span>パールレンガ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createdeco:cracked_pearl_bricks"><img class="mc-icon-sm" src="../assets/icons/createdeco/cracked_pearl_bricks.png" alt="" loading="lazy"><span>古びたパールレンガ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="古びたアンバーレンガ createdeco:cracked_umber_bricks 溶鉱炉 アンバーレンガ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="createdeco:cracked_umber_bricks">古びたアンバーレンガ</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="createdeco:umber_bricks"><img class="mc-icon-sm" src="../assets/icons/createdeco/umber_bricks.png" alt="" loading="lazy"><span>アンバーレンガ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="createdeco:cracked_umber_bricks"><img class="mc-icon-sm" src="../assets/icons/createdeco/cracked_umber_bricks.png" alt="" loading="lazy"><span>古びたアンバーレンガ</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="actuallyadditions.html">Actually Additions</a><a class="chip" href="advancedperipherals.html">Advanced Peripherals</a><a class="chip" href="computercraft.html">CC: Tweaked</a><a class="chip" href="cfm_wap.html">CFM Refurbished: Watt about Power?</a><a class="chip" href="cognition.html">Cognition</a><a class="chip" href="compactmachines.html">Compact Machines</a><a class="chip" href="create.html">Create</a><a class="chip" href="createaddition.html">Create Crafts &amp; Additions</a><a class="chip" href="createcasing.html">Create Encased</a><a class="chip" href="createultimine.html">Create Ultimine</a><a class="chip" href="bellsandwhistles.html">Create: Bells &amp; Whistles</a><a class="chip" href="create_connected.html">Create: Connected</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

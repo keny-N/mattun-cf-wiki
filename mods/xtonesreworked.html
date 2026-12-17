@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XTones Reworked | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 建築・装飾・ツール / <strong>XTones Reworked</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">建築・装飾・ツール</span>
+      <h1>XTones Reworked</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">SF・近未来建築に最適な多数のテクスチャブロック群（Xtonesの移植版）</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>xtonesreworked</code></div>
+        <div class="meta-item"><span>バージョン</span><code>1.1.1-1.21.1</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>580 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>なし（単独動作または標準APIのみ）</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>xtonesreworked-1.1.1-1.21.1.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 40 / 580 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 580 件のうち、代表的な 40 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">40</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (20)</button><button class="chip type-chip" data-type="石切台">石切台 (20)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="フラットランプ xtonesreworked:flat_lamp 作業台（定形） 鉄インゴット グロウストーンダスト 鉄インゴット stone slab stone slab stone slab">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:flat_lamp">フラットランプ ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="グロウストーンダスト (minecraft:glowstone_dust)"><img class="mc-icon" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span class="slot-label">グロウストーンダスト</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="Stone Slab (minecraft:stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/stone_slab.png" alt="" loading="lazy"><span class="slot-label">Stone Slab</span></div><div class="slot" title="Stone Slab (minecraft:stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/stone_slab.png" alt="" loading="lazy"><span class="slot-label">Stone Slab</span></div><div class="slot" title="Stone Slab (minecraft:stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/stone_slab.png" alt="" loading="lazy"><span class="slot-label">Stone Slab</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="フラットランプ ×2 (xtonesreworked:flat_lamp)">
+            <img class="mc-icon" src="../assets/icons/xtonesreworked/flat_lamp.png" alt="" loading="lazy"><span class="slot-label">フラットランプ ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="アゴン xtonesreworked:agon_block_0 作業台（定形） xtoneタイル xtoneタイル xtoneタイル xtoneタイル stone slab xtoneタイル xtoneタイル xtoneタイル xtoneタイル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:agon_block_0">アゴン ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Xtoneタイル (xtonesreworked:xtone_tile)"><img class="mc-icon" src="../assets/icons/xtonesreworked/xtone_tile.png" alt="" loading="lazy"><span class="slot-label">Xtoneタイル</span></div><div class="slot" title="Xtoneタイル (xtonesreworked:xtone_tile)"><img class="mc-icon" src="../assets/icons/xtonesreworked/xtone_tile.png" alt="" loading="lazy"><span class="slot-label">Xtoneタイル</span></div><div class="slot" title="Xtoneタイル (xtonesreworked:xtone_tile)"><img class="mc-icon" src="../assets/icons/xtonesreworked/xtone_tile.png" alt="" loading="lazy"><span class="slot-label">Xtoneタイル</span></div><div class="slot" title="Xtoneタイル (xtonesreworked:xtone_tile)"><img class="mc-icon" src="../assets/icons/xtonesreworked/xtone_tile.png" alt="" loading="lazy"><span class="slot-label">Xtoneタイル</span></div><div class="slot" title="Stone Slab (minecraft:stone_slab)"><img class="mc-icon" src="../assets/icons/minecraft/stone_slab.png" alt="" loading="lazy"><span class="slot-label">Stone Slab</span></div><div class="slot" title="Xtoneタイル (xtonesreworked:xtone_tile)"><img class="mc-icon" src="../assets/icons/xtonesreworked/xtone_tile.png" alt="" loading="lazy"><span class="slot-label">Xtoneタイル</span></div><div class="slot" title="Xtoneタイル (xtonesreworked:xtone_tile)"><img class="mc-icon" src="../assets/icons/xtonesreworked/xtone_tile.png" alt="" loading="lazy"><span class="slot-label">Xtoneタイル</span></div><div class="slot" title="Xtoneタイル (xtonesreworked:xtone_tile)"><img class="mc-icon" src="../assets/icons/xtonesreworked/xtone_tile.png" alt="" loading="lazy"><span class="slot-label">Xtoneタイル</span></div><div class="slot" title="Xtoneタイル (xtonesreworked:xtone_tile)"><img class="mc-icon" src="../assets/icons/xtonesreworked/xtone_tile.png" alt="" loading="lazy"><span class="slot-label">Xtoneタイル</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="アゴン ×8 (xtonesreworked:agon_block_0)">
+            <img class="mc-icon" src="../assets/icons/xtonesreworked/agon_block_0.png" alt="" loading="lazy"><span class="slot-label">アゴン ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="アゴン xtonesreworked:agon_block_0 作業台（定形） #agon #agon #agon #agon #dyes/white #agon #agon #agon #agon">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:agon_block_0">アゴン ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#dyes/white (#c:dyes/white)"><span class="slot-label">#dyes/white</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="アゴン ×8 (xtonesreworked:agon_block_0)">
+            <img class="mc-icon" src="../assets/icons/xtonesreworked/agon_block_0.png" alt="" loading="lazy"><span class="slot-label">アゴン ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="アゴン バリアント1 xtonesreworked:agon_block_1 作業台（定形） #agon #agon #agon #agon #dyes/yellow #agon #agon #agon #agon">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:agon_block_1">アゴン バリアント1 ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#dyes/yellow (#c:dyes/yellow)"><span class="slot-label">#dyes/yellow</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="アゴン バリアント1 ×8 (xtonesreworked:agon_block_1)">
+            <img class="mc-icon" src="../assets/icons/xtonesreworked/agon_block_1.png" alt="" loading="lazy"><span class="slot-label">アゴン バリアント1 ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="アゴン バリアント2 xtonesreworked:agon_block_2 作業台（定形） #agon #agon #agon #agon #dyes/lime #agon #agon #agon #agon">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:agon_block_2">アゴン バリアント2 ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#dyes/lime (#c:dyes/lime)"><span class="slot-label">#dyes/lime</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="アゴン バリアント2 ×8 (xtonesreworked:agon_block_2)">
+            <img class="mc-icon" src="../assets/icons/xtonesreworked/agon_block_2.png" alt="" loading="lazy"><span class="slot-label">アゴン バリアント2 ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="アゴン バリアント3 xtonesreworked:agon_block_3 作業台（定形） #agon #agon #agon #agon #dyes/green #agon #agon #agon #agon">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:agon_block_3">アゴン バリアント3 ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#dyes/green (#c:dyes/green)"><span class="slot-label">#dyes/green</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="アゴン バリアント3 ×8 (xtonesreworked:agon_block_3)">
+            <img class="mc-icon" src="../assets/icons/xtonesreworked/agon_block_3.png" alt="" loading="lazy"><span class="slot-label">アゴン バリアント3 ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="アゴン バリアント 4 xtonesreworked:agon_block_4 作業台（定形） #agon #agon #agon #agon #dyes/cyan #agon #agon #agon #agon">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:agon_block_4">アゴン バリアント 4 ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#dyes/cyan (#c:dyes/cyan)"><span class="slot-label">#dyes/cyan</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="アゴン バリアント 4 ×8 (xtonesreworked:agon_block_4)">
+            <img class="mc-icon" src="../assets/icons/xtonesreworked/agon_block_4.png" alt="" loading="lazy"><span class="slot-label">アゴン バリアント 4 ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="アゴン変異体5 xtonesreworked:agon_block_5 作業台（定形） #agon #agon #agon #agon #dyes/light blue #agon #agon #agon #agon">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:agon_block_5">アゴン変異体5 ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#dyes/light blue (#c:dyes/light_blue)"><span class="slot-label">#dyes/light blue</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="アゴン変異体5 ×8 (xtonesreworked:agon_block_5)">
+            <img class="mc-icon" src="../assets/icons/xtonesreworked/agon_block_5.png" alt="" loading="lazy"><span class="slot-label">アゴン変異体5 ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="アゴン変異体6 xtonesreworked:agon_block_6 作業台（定形） #agon #agon #agon #agon #dyes/blue #agon #agon #agon #agon">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:agon_block_6">アゴン変異体6 ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#dyes/blue (#c:dyes/blue)"><span class="slot-label">#dyes/blue</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="アゴン変異体6 ×8 (xtonesreworked:agon_block_6)">
+            <img class="mc-icon" src="../assets/icons/xtonesreworked/agon_block_6.png" alt="" loading="lazy"><span class="slot-label">アゴン変異体6 ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="アゴン バリアント 7 xtonesreworked:agon_block_7 作業台（定形） #agon #agon #agon #agon #dyes/purple #agon #agon #agon #agon">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:agon_block_7">アゴン バリアント 7 ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#dyes/purple (#c:dyes/purple)"><span class="slot-label">#dyes/purple</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="アゴン バリアント 7 ×8 (xtonesreworked:agon_block_7)">
+            <img class="mc-icon" src="../assets/icons/xtonesreworked/agon_block_7.png" alt="" loading="lazy"><span class="slot-label">アゴン バリアント 7 ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="アゴン バリアント 8 xtonesreworked:agon_block_8 作業台（定形） #agon #agon #agon #agon #dyes/magenta #agon #agon #agon #agon">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:agon_block_8">アゴン バリアント 8 ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#dyes/magenta (#c:dyes/magenta)"><span class="slot-label">#dyes/magenta</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="アゴン バリアント 8 ×8 (xtonesreworked:agon_block_8)">
+            <img class="mc-icon" src="../assets/icons/xtonesreworked/agon_block_8.png" alt="" loading="lazy"><span class="slot-label">アゴン バリアント 8 ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="アゴン バリアント 9 xtonesreworked:agon_block_9 作業台（定形） #agon #agon #agon #agon #dyes/pink #agon #agon #agon #agon">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:agon_block_9">アゴン バリアント 9 ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#dyes/pink (#c:dyes/pink)"><span class="slot-label">#dyes/pink</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div><div class="slot" title="#agon (#xtonesreworked:agon)"><span class="slot-label">#agon</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="アゴン バリアント 9 ×8 (xtonesreworked:agon_block_9)">
+            <img class="mc-icon" src="../assets/icons/xtonesreworked/agon_block_9.png" alt="" loading="lazy"><span class="slot-label">アゴン バリアント 9 ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="アズール xtonesreworked:azur_block_0 作業台（定形） xtoneタイル xtoneタイル xtoneタイル xtoneタイル #dyes/blue xtoneタイル xtoneタイル xtoneタイル xtoneタイル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:azur_block_0">アズール ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Xtoneタイル (xtonesreworked:xtone_tile)"><img class="mc-icon" src="../assets/icons/xtonesreworked/xtone_tile.png" alt="" loading="lazy"><span class="slot-label">Xtoneタイル</span></div><div class="slot" title="Xtoneタイル (xtonesreworked:xtone_tile)"><img class="mc-icon" src="../assets/icons/xtonesreworked/xtone_tile.png" alt="" loading="lazy"><span class="slot-label">Xtoneタイル</span></div><div class="slot" title="Xtoneタイル (xtonesreworked:xtone_tile)"><img class="mc-icon" src="../assets/icons/xtonesreworked/xtone_tile.png" alt="" loading="lazy"><span class="slot-label">Xtoneタイル</span></div><div class="slot" title="Xtoneタイル (xtonesreworked:xtone_tile)"><img class="mc-icon" src="../assets/icons/xtonesreworked/xtone_tile.png" alt="" loading="lazy"><span class="slot-label">Xtoneタイル</span></div><div class="slot" title="#dyes/blue (#c:dyes/blue)"><span class="slot-label">#dyes/blue</span></div><div class="slot" title="Xtoneタイル (xtonesreworked:xtone_tile)"><img class="mc-icon" src="../assets/icons/xtonesreworked/xtone_tile.png" alt="" loading="lazy"><span class="slot-label">Xtoneタイル</span></div><div class="slot" title="Xtoneタイル (xtonesreworked:xtone_tile)"><img class="mc-icon" src="../assets/icons/xtonesreworked/xtone_tile.png" alt="" loading="lazy"><span class="slot-label">Xtoneタイル</span></div><div class="slot" title="Xtoneタイル (xtonesreworked:xtone_tile)"><img class="mc-icon" src="../assets/icons/xtonesreworked/xtone_tile.png" alt="" loading="lazy"><span class="slot-label">Xtoneタイル</span></div><div class="slot" title="Xtoneタイル (xtonesreworked:xtone_tile)"><img class="mc-icon" src="../assets/icons/xtonesreworked/xtone_tile.png" alt="" loading="lazy"><span class="slot-label">Xtoneタイル</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="アズール ×8 (xtonesreworked:azur_block_0)">
+            <img class="mc-icon" src="../assets/icons/xtonesreworked/azur_block_0.png" alt="" loading="lazy"><span class="slot-label">アズール ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ビット xtonesreworked:bitt_block_0 作業台（定形） xtoneタイル xtoneタイル xtoneタイル xtoneタイル 石炭 xtoneタイル xtoneタイル xtoneタイル xtoneタイル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:bitt_block_0">ビット ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Xtoneタイル (xtonesreworked:xtone_tile)"><img class="mc-icon" src="../assets/icons/xtonesreworked/xtone_tile.png" alt="" loading="lazy"><span class="slot-label">Xtoneタイル</span></div><div class="slot" title="Xtoneタイル (xtonesreworked:xtone_tile)"><img class="mc-icon" src="../assets/icons/xtonesreworked/xtone_tile.png" alt="" loading="lazy"><span class="slot-label">Xtoneタイル</span></div><div class="slot" title="Xtoneタイル (xtonesreworked:xtone_tile)"><img class="mc-icon" src="../assets/icons/xtonesreworked/xtone_tile.png" alt="" loading="lazy"><span class="slot-label">Xtoneタイル</span></div><div class="slot" title="Xtoneタイル (xtonesreworked:xtone_tile)"><img class="mc-icon" src="../assets/icons/xtonesreworked/xtone_tile.png" alt="" loading="lazy"><span class="slot-label">Xtoneタイル</span></div><div class="slot" title="石炭 (minecraft:coal)"><img class="mc-icon" src="../assets/icons/minecraft/coal.png" alt="" loading="lazy"><span class="slot-label">石炭</span></div><div class="slot" title="Xtoneタイル (xtonesreworked:xtone_tile)"><img class="mc-icon" src="../assets/icons/xtonesreworked/xtone_tile.png" alt="" loading="lazy"><span class="slot-label">Xtoneタイル</span></div><div class="slot" title="Xtoneタイル (xtonesreworked:xtone_tile)"><img class="mc-icon" src="../assets/icons/xtonesreworked/xtone_tile.png" alt="" loading="lazy"><span class="slot-label">Xtoneタイル</span></div><div class="slot" title="Xtoneタイル (xtonesreworked:xtone_tile)"><img class="mc-icon" src="../assets/icons/xtonesreworked/xtone_tile.png" alt="" loading="lazy"><span class="slot-label">Xtoneタイル</span></div><div class="slot" title="Xtoneタイル (xtonesreworked:xtone_tile)"><img class="mc-icon" src="../assets/icons/xtonesreworked/xtone_tile.png" alt="" loading="lazy"><span class="slot-label">Xtoneタイル</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ビット ×8 (xtonesreworked:bitt_block_0)">
+            <img class="mc-icon" src="../assets/icons/xtonesreworked/bitt_block_0.png" alt="" loading="lazy"><span class="slot-label">ビット ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ビット xtonesreworked:bitt_block_0 作業台（定形） #bitt #bitt #bitt #bitt #dyes/black #bitt #bitt #bitt #bitt">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:bitt_block_0">ビット ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#dyes/black (#c:dyes/black)"><span class="slot-label">#dyes/black</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ビット ×8 (xtonesreworked:bitt_block_0)">
+            <img class="mc-icon" src="../assets/icons/xtonesreworked/bitt_block_0.png" alt="" loading="lazy"><span class="slot-label">ビット ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="bitt バリアント 1 xtonesreworked:bitt_block_1 作業台（定形） #bitt #bitt #bitt #bitt #dyes/light gray #bitt #bitt #bitt #bitt">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:bitt_block_1">Bitt バリアント 1 ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#dyes/light gray (#c:dyes/light_gray)"><span class="slot-label">#dyes/light gray</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Bitt バリアント 1 ×8 (xtonesreworked:bitt_block_1)">
+            <img class="mc-icon" src="../assets/icons/xtonesreworked/bitt_block_1.png" alt="" loading="lazy"><span class="slot-label">Bitt バリアント 1 ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="bitt バリアント 2 xtonesreworked:bitt_block_2 作業台（定形） #bitt #bitt #bitt #bitt #dyes/yellow #bitt #bitt #bitt #bitt">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:bitt_block_2">Bitt バリアント 2 ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#dyes/yellow (#c:dyes/yellow)"><span class="slot-label">#dyes/yellow</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Bitt バリアント 2 ×8 (xtonesreworked:bitt_block_2)">
+            <img class="mc-icon" src="../assets/icons/xtonesreworked/bitt_block_2.png" alt="" loading="lazy"><span class="slot-label">Bitt バリアント 2 ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="bitt バリエーション 3 xtonesreworked:bitt_block_3 作業台（定形） #bitt #bitt #bitt #bitt #dyes/lime #bitt #bitt #bitt #bitt">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:bitt_block_3">Bitt バリエーション 3 ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#dyes/lime (#c:dyes/lime)"><span class="slot-label">#dyes/lime</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Bitt バリエーション 3 ×8 (xtonesreworked:bitt_block_3)">
+            <img class="mc-icon" src="../assets/icons/xtonesreworked/bitt_block_3.png" alt="" loading="lazy"><span class="slot-label">Bitt バリエーション 3 ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="bitt バリアント 4 xtonesreworked:bitt_block_4 作業台（定形） #bitt #bitt #bitt #bitt #dyes/green #bitt #bitt #bitt #bitt">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:bitt_block_4">Bitt バリアント 4 ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#dyes/green (#c:dyes/green)"><span class="slot-label">#dyes/green</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Bitt バリアント 4 ×8 (xtonesreworked:bitt_block_4)">
+            <img class="mc-icon" src="../assets/icons/xtonesreworked/bitt_block_4.png" alt="" loading="lazy"><span class="slot-label">Bitt バリアント 4 ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="bitt バリアント 5 xtonesreworked:bitt_block_5 作業台（定形） #bitt #bitt #bitt #bitt #dyes/cyan #bitt #bitt #bitt #bitt">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:bitt_block_5">Bitt バリアント 5 ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#dyes/cyan (#c:dyes/cyan)"><span class="slot-label">#dyes/cyan</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div><div class="slot" title="#bitt (#xtonesreworked:bitt)"><span class="slot-label">#bitt</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Bitt バリアント 5 ×8 (xtonesreworked:bitt_block_5)">
+            <img class="mc-icon" src="../assets/icons/xtonesreworked/bitt_block_5.png" alt="" loading="lazy"><span class="slot-label">Bitt バリアント 5 ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="アズール xtonesreworked:azur_block_0 石切台 #azur">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:azur_block_0">アズール</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#xtonesreworked:azur"><span>#azur</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xtonesreworked:azur_block_0"><img class="mc-icon-sm" src="../assets/icons/xtonesreworked/azur_block_0.png" alt="" loading="lazy"><span>アズール</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="アズール・バリアント1 xtonesreworked:azur_block_1 石切台 #azur">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:azur_block_1">アズール・バリアント1</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#xtonesreworked:azur"><span>#azur</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xtonesreworked:azur_block_1"><img class="mc-icon-sm" src="../assets/icons/xtonesreworked/azur_block_1.png" alt="" loading="lazy"><span>アズール・バリアント1</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="アズール・バリアント2 xtonesreworked:azur_block_2 石切台 #azur">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:azur_block_2">アズール・バリアント2</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#xtonesreworked:azur"><span>#azur</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xtonesreworked:azur_block_2"><img class="mc-icon-sm" src="../assets/icons/xtonesreworked/azur_block_2.png" alt="" loading="lazy"><span>アズール・バリアント2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="アズール・バリアント3 xtonesreworked:azur_block_3 石切台 #azur">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:azur_block_3">アズール・バリアント3</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#xtonesreworked:azur"><span>#azur</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xtonesreworked:azur_block_3"><img class="mc-icon-sm" src="../assets/icons/xtonesreworked/azur_block_3.png" alt="" loading="lazy"><span>アズール・バリアント3</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="アズール・バリアント4 xtonesreworked:azur_block_4 石切台 #azur">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:azur_block_4">アズール・バリアント4</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#xtonesreworked:azur"><span>#azur</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xtonesreworked:azur_block_4"><img class="mc-icon-sm" src="../assets/icons/xtonesreworked/azur_block_4.png" alt="" loading="lazy"><span>アズール・バリアント4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="アズール・バリアント5 xtonesreworked:azur_block_5 石切台 #azur">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:azur_block_5">アズール・バリアント5</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#xtonesreworked:azur"><span>#azur</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xtonesreworked:azur_block_5"><img class="mc-icon-sm" src="../assets/icons/xtonesreworked/azur_block_5.png" alt="" loading="lazy"><span>アズール・バリアント5</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="アズールバリアント6 xtonesreworked:azur_block_6 石切台 #azur">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:azur_block_6">アズールバリアント6</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#xtonesreworked:azur"><span>#azur</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xtonesreworked:azur_block_6"><img class="mc-icon-sm" src="../assets/icons/xtonesreworked/azur_block_6.png" alt="" loading="lazy"><span>アズールバリアント6</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="アズール・バリアント7 xtonesreworked:azur_block_7 石切台 #azur">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:azur_block_7">アズール・バリアント7</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#xtonesreworked:azur"><span>#azur</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xtonesreworked:azur_block_7"><img class="mc-icon-sm" src="../assets/icons/xtonesreworked/azur_block_7.png" alt="" loading="lazy"><span>アズール・バリアント7</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="アズール・バリアント 8 xtonesreworked:azur_block_8 石切台 #azur">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:azur_block_8">アズール・バリアント 8</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#xtonesreworked:azur"><span>#azur</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xtonesreworked:azur_block_8"><img class="mc-icon-sm" src="../assets/icons/xtonesreworked/azur_block_8.png" alt="" loading="lazy"><span>アズール・バリアント 8</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="アズール・バリアント9 xtonesreworked:azur_block_9 石切台 #azur">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:azur_block_9">アズール・バリアント9</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#xtonesreworked:azur"><span>#azur</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xtonesreworked:azur_block_9"><img class="mc-icon-sm" src="../assets/icons/xtonesreworked/azur_block_9.png" alt="" loading="lazy"><span>アズール・バリアント9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="ジェルト xtonesreworked:jelt_block_0 石切台 #jelt">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:jelt_block_0">ジェルト</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#xtonesreworked:jelt"><span>#jelt</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xtonesreworked:jelt_block_0"><img class="mc-icon-sm" src="../assets/icons/xtonesreworked/jelt_block_0.png" alt="" loading="lazy"><span>ジェルト</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="ジェルト・バリアント1 xtonesreworked:jelt_block_1 石切台 #jelt">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:jelt_block_1">ジェルト・バリアント1</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#xtonesreworked:jelt"><span>#jelt</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xtonesreworked:jelt_block_1"><img class="mc-icon-sm" src="../assets/icons/xtonesreworked/jelt_block_1.png" alt="" loading="lazy"><span>ジェルト・バリアント1</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="ジェルト・バリアント2 xtonesreworked:jelt_block_2 石切台 #jelt">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:jelt_block_2">ジェルト・バリアント2</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#xtonesreworked:jelt"><span>#jelt</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xtonesreworked:jelt_block_2"><img class="mc-icon-sm" src="../assets/icons/xtonesreworked/jelt_block_2.png" alt="" loading="lazy"><span>ジェルト・バリアント2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="ジェルト・バリアント3 xtonesreworked:jelt_block_3 石切台 #jelt">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:jelt_block_3">ジェルト・バリアント3</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#xtonesreworked:jelt"><span>#jelt</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xtonesreworked:jelt_block_3"><img class="mc-icon-sm" src="../assets/icons/xtonesreworked/jelt_block_3.png" alt="" loading="lazy"><span>ジェルト・バリアント3</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="ジェルト・バリアント4 xtonesreworked:jelt_block_4 石切台 #jelt">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:jelt_block_4">ジェルト・バリアント4</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#xtonesreworked:jelt"><span>#jelt</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xtonesreworked:jelt_block_4"><img class="mc-icon-sm" src="../assets/icons/xtonesreworked/jelt_block_4.png" alt="" loading="lazy"><span>ジェルト・バリアント4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="ジェルト・バリアント5 xtonesreworked:jelt_block_5 石切台 #jelt">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:jelt_block_5">ジェルト・バリアント5</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#xtonesreworked:jelt"><span>#jelt</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xtonesreworked:jelt_block_5"><img class="mc-icon-sm" src="../assets/icons/xtonesreworked/jelt_block_5.png" alt="" loading="lazy"><span>ジェルト・バリアント5</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="ジェルト・バリアント6 xtonesreworked:jelt_block_6 石切台 #jelt">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:jelt_block_6">ジェルト・バリアント6</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#xtonesreworked:jelt"><span>#jelt</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xtonesreworked:jelt_block_6"><img class="mc-icon-sm" src="../assets/icons/xtonesreworked/jelt_block_6.png" alt="" loading="lazy"><span>ジェルト・バリアント6</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="ジェルト・バリアント7 xtonesreworked:jelt_block_7 石切台 #jelt">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:jelt_block_7">ジェルト・バリアント7</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#xtonesreworked:jelt"><span>#jelt</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xtonesreworked:jelt_block_7"><img class="mc-icon-sm" src="../assets/icons/xtonesreworked/jelt_block_7.png" alt="" loading="lazy"><span>ジェルト・バリアント7</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="ジェルト・バリアント8 xtonesreworked:jelt_block_8 石切台 #jelt">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:jelt_block_8">ジェルト・バリアント8</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#xtonesreworked:jelt"><span>#jelt</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xtonesreworked:jelt_block_8"><img class="mc-icon-sm" src="../assets/icons/xtonesreworked/jelt_block_8.png" alt="" loading="lazy"><span>ジェルト・バリアント8</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="ジェルト・バリアント9 xtonesreworked:jelt_block_9 石切台 #jelt">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="xtonesreworked:jelt_block_9">ジェルト・バリアント9</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#xtonesreworked:jelt"><span>#jelt</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="xtonesreworked:jelt_block_9"><img class="mc-icon-sm" src="../assets/icons/xtonesreworked/jelt_block_9.png" alt="" loading="lazy"><span>ジェルト・バリアント9</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="arts_and_crafts.html">Arts &amp; Crafts</a><a class="chip" href="aurelj_paintings.html">Aurelj&#x27;s Paintings</a><a class="chip" href="blahaj.html">Blåhaj</a><a class="chip" href="buildinggadgets2.html">Building Gadgets 2</a><a class="chip" href="chipped.html">Chipped</a><a class="chip" href="chisel.html">Chisel Reborn</a><a class="chip" href="comforts.html">Comforts</a><a class="chip" href="constructionstick.html">Construction Sticks</a><a class="chip" href="crystalix.html">Crystalix</a><a class="chip" href="exposure.html">Exposure</a><a class="chip" href="exposure_polaroid.html">Exposure Polaroid</a><a class="chip" href="factory_blocks.html">Factory Blocks</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>L_Ender&#x27;s Cataclysm 1.21.1 | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 冒険・戦闘・装備 / <strong>L_Ender&#x27;s Cataclysm 1.21.1</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">冒険・戦闘・装備</span>
+      <h1>L_Ender&#x27;s Cataclysm 1.21.1</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">ネザー・エンド・オーバーワールドに圧倒的スケールの構造物と高難度ボス、最強クラスの装備を追加するMOD</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>cataclysm</code></div>
+        <div class="meta-item"><span>バージョン</span><code>3.33</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>210 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>curios, lionfishapi</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>L_Ender&#x27;s Cataclysm 1.21.1-3.33.jar</code></div>
+      </div>
+    </section>
+
+    
+        <h2 class="section-title">システム構成・進行フロー図</h2>
+        <div class="diagram-box">
+          <div class="mermaid">
+flowchart LR
+    Eye["1. 各種「〇〇の目 (Eye of ...)」をクラフトして遺跡を探索"] --> Boss["2. ボス戦: イグニス / リヴァイアサン / エンダーガーディアン等"]
+    Boss --> Loot["3. 強力な固有武器・防具・素材を獲得"]
+          </div>
+        </div>
+    
+        <h2 class="section-title">段階別の進め方ガイド</h2>
+        <div class="steps-grid">
+            <div class="step-card">
+              <span class="step-num">STAGE 1</span>
+              <h3>STEP 1：専用の「目」でボス構造物を探す</h3>
+              <ul><li>エンダーアイのように投げて場所を特定できる専用アイテム（Eye of Flame、Eye of Abyss 等）をEMIで確認して作成する。</li></ul>
+            </div>
+            <div class="step-card">
+              <span class="step-num">STAGE 2</span>
+              <h3>STEP 2：十分に装備を整えて挑戦</h3>
+              <ul><li>Apotheosis装備や魔法・ポーションを整えて挑むと攻略しやすい。討伐素材から極めて強力な固有装備を作れる。</li></ul>
+            </div></div>
+        <div class="notice-banner"><strong>Craftoriaでの攻略ヒント：</strong><ul><li>`Cataclysm: Spellbooks` や `Reliquified L_Ender&#x27;s Cataclysm` により、魔法やレリックとも連携しています。</li></ul></div>
+    
+        <h2 class="section-title">FTB Quests 収録クエスト（一部抜粋）</h2>
+        <div class="quest-list"><div class="quest-card"><h4>イグニス</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>古代の遺物</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>リヴァイアサン</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>ハービンジャー</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>エンダーガーディアン</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>ネザライトの怪物</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>ヴォイドブロッサム</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>ナイトリッチ</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>オブシディリス</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>ネザーガントレット</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>ナガ</h4><p>Courtyardには障害物がほとんどなく、Nagaはそれらを容易に破壊できる。 Nagaを倒し、その魔法の鱗に触れると、次のエリアに進むことができます。</p></div><div class="quest-card"><h4>リッチ</h4><p>Towerは、ブロックの破壊や敵への攻撃を防ぐ呪文によって保護されています。 入る唯一の方法は、Nagaを倒すことだ。 Lichを倒し、その魔法の笏のいずれかを入手すると、次に探索できる3つのエリアが解放されます： * 沼地 * 雪の森 * 闇の森</p></div></div>
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 60 / 210 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 210 件のうち、代表的な 60 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">60</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (13)</button><button class="chip type-chip" data-type="石切台">石切台 (13)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (12)</button><button class="chip type-chip" data-type="鍛冶台（強化）">鍛冶台（強化） (9)</button><button class="chip type-chip" data-type="weapon fusion">weapon fusion (8)</button><button class="chip type-chip" data-type="溶鉱炉">溶鉱炉 (2)</button><button class="chip type-chip" data-type="かまど精錬">かまど精錬 (2)</button><button class="chip type-chip" data-type="amethyst bless">amethyst bless (1)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="アストラップ cataclysm:astrape 作業台（定形） 嵐のエッセンス ラクリマ ラクリマ 嵐のエッセンス ラクリマ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:astrape">アストラップ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="嵐のエッセンス (cataclysm:essence_of_the_storm)"><img class="mc-icon" src="../assets/icons/cataclysm/essence_of_the_storm.png" alt="" loading="lazy"><span class="slot-label">嵐のエッセンス</span></div><div class="slot" title="ラクリマ (cataclysm:lacrima)"><img class="mc-icon" src="../assets/icons/cataclysm/lacrima.png" alt="" loading="lazy"><span class="slot-label">ラクリマ</span></div><div class="slot empty"></div><div class="slot" title="ラクリマ (cataclysm:lacrima)"><img class="mc-icon" src="../assets/icons/cataclysm/lacrima.png" alt="" loading="lazy"><span class="slot-label">ラクリマ</span></div><div class="slot" title="嵐のエッセンス (cataclysm:essence_of_the_storm)"><img class="mc-icon" src="../assets/icons/cataclysm/essence_of_the_storm.png" alt="" loading="lazy"><span class="slot-label">嵐のエッセンス</span></div><div class="slot" title="ラクリマ (cataclysm:lacrima)"><img class="mc-icon" src="../assets/icons/cataclysm/lacrima.png" alt="" loading="lazy"><span class="slot-label">ラクリマ</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="アストラップ (cataclysm:astrape)">
+            <img class="mc-icon" src="../assets/icons/cataclysm/astrape.png" alt="" loading="lazy"><span class="slot-label">アストラップ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ケラウヌス cataclysm:ceraunus 作業台（定形） 嵐のエッセンス ラクリマ 嵐のエッセンス ラクリマ ラクリマ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:ceraunus">ケラウヌス</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="嵐のエッセンス (cataclysm:essence_of_the_storm)"><img class="mc-icon" src="../assets/icons/cataclysm/essence_of_the_storm.png" alt="" loading="lazy"><span class="slot-label">嵐のエッセンス</span></div><div class="slot" title="ラクリマ (cataclysm:lacrima)"><img class="mc-icon" src="../assets/icons/cataclysm/lacrima.png" alt="" loading="lazy"><span class="slot-label">ラクリマ</span></div><div class="slot" title="嵐のエッセンス (cataclysm:essence_of_the_storm)"><img class="mc-icon" src="../assets/icons/cataclysm/essence_of_the_storm.png" alt="" loading="lazy"><span class="slot-label">嵐のエッセンス</span></div><div class="slot empty"></div><div class="slot" title="ラクリマ (cataclysm:lacrima)"><img class="mc-icon" src="../assets/icons/cataclysm/lacrima.png" alt="" loading="lazy"><span class="slot-label">ラクリマ</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="ラクリマ (cataclysm:lacrima)"><img class="mc-icon" src="../assets/icons/cataclysm/lacrima.png" alt="" loading="lazy"><span class="slot-label">ラクリマ</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ケラウヌス (cataclysm:ceraunus)">
+            <img class="mc-icon" src="../assets/icons/cataclysm/ceraunus.png" alt="" loading="lazy"><span class="slot-label">ケラウヌス</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="メカアイ cataclysm:mech_eye 作業台（定形） redstone block 鉄インゴット redstone block 鉄インゴット エンダーアイ 鉄インゴット redstone block 鉄インゴット redstone block">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:mech_eye">メカアイ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Redstone Block (minecraft:redstone_block)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_block.png" alt="" loading="lazy"><span class="slot-label">Redstone Block</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="Redstone Block (minecraft:redstone_block)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_block.png" alt="" loading="lazy"><span class="slot-label">Redstone Block</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="エンダーアイ (minecraft:ender_eye)"><img class="mc-icon" src="../assets/icons/minecraft/ender_eye.png" alt="" loading="lazy"><span class="slot-label">エンダーアイ</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="Redstone Block (minecraft:redstone_block)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_block.png" alt="" loading="lazy"><span class="slot-label">Redstone Block</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="Redstone Block (minecraft:redstone_block)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_block.png" alt="" loading="lazy"><span class="slot-label">Redstone Block</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="メカアイ (cataclysm:mech_eye)">
+            <img class="mc-icon" src="../assets/icons/cataclysm/mech_eye.png" alt="" loading="lazy"><span class="slot-label">メカアイ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ボイドアイ cataclysm:void_eye 作業台（定形） purpur pillar shulker shell purpur pillar end stone bricks エンダーアイ end stone bricks purpur block shulker shell purpur block">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:void_eye">ボイドアイ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Purpur Pillar (minecraft:purpur_pillar)"><img class="mc-icon" src="../assets/icons/minecraft/purpur_pillar.png" alt="" loading="lazy"><span class="slot-label">Purpur Pillar</span></div><div class="slot" title="Shulker Shell (minecraft:shulker_shell)"><img class="mc-icon" src="../assets/icons/minecraft/shulker_shell.png" alt="" loading="lazy"><span class="slot-label">Shulker Shell</span></div><div class="slot" title="Purpur Pillar (minecraft:purpur_pillar)"><img class="mc-icon" src="../assets/icons/minecraft/purpur_pillar.png" alt="" loading="lazy"><span class="slot-label">Purpur Pillar</span></div><div class="slot" title="End Stone Bricks (minecraft:end_stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/end_stone_bricks.png" alt="" loading="lazy"><span class="slot-label">End Stone Bricks</span></div><div class="slot" title="エンダーアイ (minecraft:ender_eye)"><img class="mc-icon" src="../assets/icons/minecraft/ender_eye.png" alt="" loading="lazy"><span class="slot-label">エンダーアイ</span></div><div class="slot" title="End Stone Bricks (minecraft:end_stone_bricks)"><img class="mc-icon" src="../assets/icons/minecraft/end_stone_bricks.png" alt="" loading="lazy"><span class="slot-label">End Stone Bricks</span></div><div class="slot" title="Purpur Block (minecraft:purpur_block)"><img class="mc-icon" src="../assets/icons/minecraft/purpur_block.png" alt="" loading="lazy"><span class="slot-label">Purpur Block</span></div><div class="slot" title="Shulker Shell (minecraft:shulker_shell)"><img class="mc-icon" src="../assets/icons/minecraft/shulker_shell.png" alt="" loading="lazy"><span class="slot-label">Shulker Shell</span></div><div class="slot" title="Purpur Block (minecraft:purpur_block)"><img class="mc-icon" src="../assets/icons/minecraft/purpur_block.png" alt="" loading="lazy"><span class="slot-label">Purpur Block</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ボイドアイ (cataclysm:void_eye)">
+            <img class="mc-icon" src="../assets/icons/cataclysm/void_eye.png" alt="" loading="lazy"><span class="slot-label">ボイドアイ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="アビスアイ cataclysm:abyss_eye 作業台（定形） 泣く黒曜石 黒曜石 泣く黒曜石 黒曜石 エンダーアイ 黒曜石 泣く黒曜石 黒曜石 泣く黒曜石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:abyss_eye">アビスアイ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="泣く黒曜石 (minecraft:crying_obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/crying_obsidian.png" alt="" loading="lazy"><span class="slot-label">泣く黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="泣く黒曜石 (minecraft:crying_obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/crying_obsidian.png" alt="" loading="lazy"><span class="slot-label">泣く黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="エンダーアイ (minecraft:ender_eye)"><img class="mc-icon" src="../assets/icons/minecraft/ender_eye.png" alt="" loading="lazy"><span class="slot-label">エンダーアイ</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="泣く黒曜石 (minecraft:crying_obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/crying_obsidian.png" alt="" loading="lazy"><span class="slot-label">泣く黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="泣く黒曜石 (minecraft:crying_obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/crying_obsidian.png" alt="" loading="lazy"><span class="slot-label">泣く黒曜石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="アビスアイ (cataclysm:abyss_eye)">
+            <img class="mc-icon" src="../assets/icons/cataclysm/abyss_eye.png" alt="" loading="lazy"><span class="slot-label">アビスアイ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="フレイムアイ cataclysm:flame_eye 作業台（定形） ブレイズパウダー ブレイズパウダー ブレイズパウダー netherite scrap エンダーアイ netherite scrap soul sand soul sand soul sand">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:flame_eye">フレイムアイ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ブレイズパウダー (minecraft:blaze_powder)"><img class="mc-icon" src="../assets/icons/minecraft/blaze_powder.png" alt="" loading="lazy"><span class="slot-label">ブレイズパウダー</span></div><div class="slot" title="ブレイズパウダー (minecraft:blaze_powder)"><img class="mc-icon" src="../assets/icons/minecraft/blaze_powder.png" alt="" loading="lazy"><span class="slot-label">ブレイズパウダー</span></div><div class="slot" title="ブレイズパウダー (minecraft:blaze_powder)"><img class="mc-icon" src="../assets/icons/minecraft/blaze_powder.png" alt="" loading="lazy"><span class="slot-label">ブレイズパウダー</span></div><div class="slot" title="Netherite Scrap (minecraft:netherite_scrap)"><img class="mc-icon" src="../assets/icons/minecraft/netherite_scrap.png" alt="" loading="lazy"><span class="slot-label">Netherite Scrap</span></div><div class="slot" title="エンダーアイ (minecraft:ender_eye)"><img class="mc-icon" src="../assets/icons/minecraft/ender_eye.png" alt="" loading="lazy"><span class="slot-label">エンダーアイ</span></div><div class="slot" title="Netherite Scrap (minecraft:netherite_scrap)"><img class="mc-icon" src="../assets/icons/minecraft/netherite_scrap.png" alt="" loading="lazy"><span class="slot-label">Netherite Scrap</span></div><div class="slot" title="Soul Sand (minecraft:soul_sand)"><img class="mc-icon" src="../assets/icons/minecraft/soul_sand.png" alt="" loading="lazy"><span class="slot-label">Soul Sand</span></div><div class="slot" title="Soul Sand (minecraft:soul_sand)"><img class="mc-icon" src="../assets/icons/minecraft/soul_sand.png" alt="" loading="lazy"><span class="slot-label">Soul Sand</span></div><div class="slot" title="Soul Sand (minecraft:soul_sand)"><img class="mc-icon" src="../assets/icons/minecraft/soul_sand.png" alt="" loading="lazy"><span class="slot-label">Soul Sand</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="フレイムアイ (cataclysm:flame_eye)">
+            <img class="mc-icon" src="../assets/icons/cataclysm/flame_eye.png" alt="" loading="lazy"><span class="slot-label">フレイムアイ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ストームアイ cataclysm:storm_eye 作業台（定形） プリズマリンの欠片 lightning rod プリズマリンの欠片 ダイヤモンド エンダーアイ ダイヤモンド プリズマリンクリスタル 水入りバケツ プリズマリンクリスタル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:storm_eye">ストームアイ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="プリズマリンの欠片 (minecraft:prismarine_shard)"><img class="mc-icon" src="../assets/icons/minecraft/prismarine_shard.png" alt="" loading="lazy"><span class="slot-label">プリズマリンの欠片</span></div><div class="slot" title="Lightning Rod (minecraft:lightning_rod)"><img class="mc-icon" src="../assets/icons/minecraft/lightning_rod.png" alt="" loading="lazy"><span class="slot-label">Lightning Rod</span></div><div class="slot" title="プリズマリンの欠片 (minecraft:prismarine_shard)"><img class="mc-icon" src="../assets/icons/minecraft/prismarine_shard.png" alt="" loading="lazy"><span class="slot-label">プリズマリンの欠片</span></div><div class="slot" title="ダイヤモンド (minecraft:diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot" title="エンダーアイ (minecraft:ender_eye)"><img class="mc-icon" src="../assets/icons/minecraft/ender_eye.png" alt="" loading="lazy"><span class="slot-label">エンダーアイ</span></div><div class="slot" title="ダイヤモンド (minecraft:diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot" title="プリズマリンクリスタル (minecraft:prismarine_crystals)"><img class="mc-icon" src="../assets/icons/minecraft/prismarine_crystals.png" alt="" loading="lazy"><span class="slot-label">プリズマリンクリスタル</span></div><div class="slot" title="水入りバケツ (minecraft:water_bucket)"><img class="mc-icon" src="../assets/icons/minecraft/water_bucket.png" alt="" loading="lazy"><span class="slot-label">水入りバケツ</span></div><div class="slot" title="プリズマリンクリスタル (minecraft:prismarine_crystals)"><img class="mc-icon" src="../assets/icons/minecraft/prismarine_crystals.png" alt="" loading="lazy"><span class="slot-label">プリズマリンクリスタル</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ストームアイ (cataclysm:storm_eye)">
+            <img class="mc-icon" src="../assets/icons/cataclysm/storm_eye.png" alt="" loading="lazy"><span class="slot-label">ストームアイ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="呪われし弓 cataclysm:cursed_bow 作業台（定形） カーシウムインゴット 糸 カーシウムインゴット 糸 黒い鉄インゴット 糸">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:cursed_bow">呪われし弓</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="カーシウムインゴット (cataclysm:cursium_ingot)"><img class="mc-icon" src="../assets/icons/cataclysm/cursium_ingot.png" alt="" loading="lazy"><span class="slot-label">カーシウムインゴット</span></div><div class="slot" title="糸 (minecraft:string)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="カーシウムインゴット (cataclysm:cursium_ingot)"><img class="mc-icon" src="../assets/icons/cataclysm/cursium_ingot.png" alt="" loading="lazy"><span class="slot-label">カーシウムインゴット</span></div><div class="slot empty"></div><div class="slot" title="糸 (minecraft:string)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot empty"></div><div class="slot" title="黒い鉄インゴット (cataclysm:black_steel_ingot)"><img class="mc-icon" src="../assets/icons/cataclysm/black_steel_ingot.png" alt="" loading="lazy"><span class="slot-label">黒い鉄インゴット</span></div><div class="slot" title="糸 (minecraft:string)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="呪われし弓 (cataclysm:cursed_bow)">
+            <img class="mc-icon" src="../assets/icons/cataclysm/cursed_bow.png" alt="" loading="lazy"><span class="slot-label">呪われし弓</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="カースアイ cataclysm:cursed_eye 作業台（定形） 金インゴット 骨 金インゴット ファントムの皮膜 エンダーアイ ファントムの皮膜 金インゴット rotten flesh 金インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:cursed_eye">カースアイ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="金インゴット (minecraft:gold_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="骨 (minecraft:bone)"><img class="mc-icon" src="../assets/icons/minecraft/bone.png" alt="" loading="lazy"><span class="slot-label">骨</span></div><div class="slot" title="金インゴット (minecraft:gold_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="ファントムの皮膜 (minecraft:phantom_membrane)"><img class="mc-icon" src="../assets/icons/minecraft/phantom_membrane.png" alt="" loading="lazy"><span class="slot-label">ファントムの皮膜</span></div><div class="slot" title="エンダーアイ (minecraft:ender_eye)"><img class="mc-icon" src="../assets/icons/minecraft/ender_eye.png" alt="" loading="lazy"><span class="slot-label">エンダーアイ</span></div><div class="slot" title="ファントムの皮膜 (minecraft:phantom_membrane)"><img class="mc-icon" src="../assets/icons/minecraft/phantom_membrane.png" alt="" loading="lazy"><span class="slot-label">ファントムの皮膜</span></div><div class="slot" title="金インゴット (minecraft:gold_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="Rotten Flesh (minecraft:rotten_flesh)"><img class="mc-icon" src="../assets/icons/minecraft/rotten_flesh.png" alt="" loading="lazy"><span class="slot-label">Rotten Flesh</span></div><div class="slot" title="金インゴット (minecraft:gold_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="カースアイ (cataclysm:cursed_eye)">
+            <img class="mc-icon" src="../assets/icons/cataclysm/cursed_eye.png" alt="" loading="lazy"><span class="slot-label">カースアイ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="デザートアイ cataclysm:desert_eye 作業台（定形） 金インゴット chiseled sandstone エメラルド dead bush エンダーアイ cactus rotten flesh chiseled sandstone 骨">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:desert_eye">デザートアイ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="金インゴット (minecraft:gold_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="Chiseled Sandstone (minecraft:chiseled_sandstone)"><img class="mc-icon" src="../assets/icons/minecraft/chiseled_sandstone.png" alt="" loading="lazy"><span class="slot-label">Chiseled Sandstone</span></div><div class="slot" title="エメラルド (minecraft:emerald)"><img class="mc-icon" src="../assets/icons/minecraft/emerald.png" alt="" loading="lazy"><span class="slot-label">エメラルド</span></div><div class="slot" title="Dead Bush (minecraft:dead_bush)"><img class="mc-icon" src="../assets/icons/minecraft/dead_bush.png" alt="" loading="lazy"><span class="slot-label">Dead Bush</span></div><div class="slot" title="エンダーアイ (minecraft:ender_eye)"><img class="mc-icon" src="../assets/icons/minecraft/ender_eye.png" alt="" loading="lazy"><span class="slot-label">エンダーアイ</span></div><div class="slot" title="Cactus (minecraft:cactus)"><img class="mc-icon" src="../assets/icons/minecraft/cactus.png" alt="" loading="lazy"><span class="slot-label">Cactus</span></div><div class="slot" title="Rotten Flesh (minecraft:rotten_flesh)"><img class="mc-icon" src="../assets/icons/minecraft/rotten_flesh.png" alt="" loading="lazy"><span class="slot-label">Rotten Flesh</span></div><div class="slot" title="Chiseled Sandstone (minecraft:chiseled_sandstone)"><img class="mc-icon" src="../assets/icons/minecraft/chiseled_sandstone.png" alt="" loading="lazy"><span class="slot-label">Chiseled Sandstone</span></div><div class="slot" title="骨 (minecraft:bone)"><img class="mc-icon" src="../assets/icons/minecraft/bone.png" alt="" loading="lazy"><span class="slot-label">骨</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="デザートアイ (cataclysm:desert_eye)">
+            <img class="mc-icon" src="../assets/icons/cataclysm/desert_eye.png" alt="" loading="lazy"><span class="slot-label">デザートアイ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="コーラスステム cataclysm:chorus_stem 作業台（定形） chorus fruit chorus fruit chorus fruit chorus fruit">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:chorus_stem">コーラスステム</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Chorus Fruit (minecraft:chorus_fruit)"><img class="mc-icon" src="../assets/icons/minecraft/chorus_fruit.png" alt="" loading="lazy"><span class="slot-label">Chorus Fruit</span></div><div class="slot" title="Chorus Fruit (minecraft:chorus_fruit)"><img class="mc-icon" src="../assets/icons/minecraft/chorus_fruit.png" alt="" loading="lazy"><span class="slot-label">Chorus Fruit</span></div><div class="slot empty"></div><div class="slot" title="Chorus Fruit (minecraft:chorus_fruit)"><img class="mc-icon" src="../assets/icons/minecraft/chorus_fruit.png" alt="" loading="lazy"><span class="slot-label">Chorus Fruit</span></div><div class="slot" title="Chorus Fruit (minecraft:chorus_fruit)"><img class="mc-icon" src="../assets/icons/minecraft/chorus_fruit.png" alt="" loading="lazy"><span class="slot-label">Chorus Fruit</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="コーラスステム (cataclysm:chorus_stem)">
+            <img class="mc-icon" src="../assets/icons/cataclysm/chorus_stem.png" alt="" loading="lazy"><span class="slot-label">コーラスステム</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ソウルレンダー cataclysm:soul_render 作業台（定形） カーシウムインゴット カーシウムインゴット カーシウムインゴット 黒い鉄インゴット 黒い鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:soul_render">ソウルレンダー</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="カーシウムインゴット (cataclysm:cursium_ingot)"><img class="mc-icon" src="../assets/icons/cataclysm/cursium_ingot.png" alt="" loading="lazy"><span class="slot-label">カーシウムインゴット</span></div><div class="slot" title="カーシウムインゴット (cataclysm:cursium_ingot)"><img class="mc-icon" src="../assets/icons/cataclysm/cursium_ingot.png" alt="" loading="lazy"><span class="slot-label">カーシウムインゴット</span></div><div class="slot empty"></div><div class="slot" title="カーシウムインゴット (cataclysm:cursium_ingot)"><img class="mc-icon" src="../assets/icons/cataclysm/cursium_ingot.png" alt="" loading="lazy"><span class="slot-label">カーシウムインゴット</span></div><div class="slot" title="黒い鉄インゴット (cataclysm:black_steel_ingot)"><img class="mc-icon" src="../assets/icons/cataclysm/black_steel_ingot.png" alt="" loading="lazy"><span class="slot-label">黒い鉄インゴット</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="黒い鉄インゴット (cataclysm:black_steel_ingot)"><img class="mc-icon" src="../assets/icons/cataclysm/black_steel_ingot.png" alt="" loading="lazy"><span class="slot-label">黒い鉄インゴット</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ソウルレンダー (cataclysm:soul_render)">
+            <img class="mc-icon" src="../assets/icons/cataclysm/soul_render.png" alt="" loading="lazy"><span class="slot-label">ソウルレンダー</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="古代の槍 cataclysm:ancient_spear 作業台（定形） 古代の鉄インゴット 古代の鉄インゴット 古代の鉄インゴット 古代の鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:ancient_spear">古代の槍</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="古代の鉄インゴット (cataclysm:ancient_metal_ingot)"><img class="mc-icon" src="../assets/icons/cataclysm/ancient_metal_ingot.png" alt="" loading="lazy"><span class="slot-label">古代の鉄インゴット</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="古代の鉄インゴット (cataclysm:ancient_metal_ingot)"><img class="mc-icon" src="../assets/icons/cataclysm/ancient_metal_ingot.png" alt="" loading="lazy"><span class="slot-label">古代の鉄インゴット</span></div><div class="slot" title="古代の鉄インゴット (cataclysm:ancient_metal_ingot)"><img class="mc-icon" src="../assets/icons/cataclysm/ancient_metal_ingot.png" alt="" loading="lazy"><span class="slot-label">古代の鉄インゴット</span></div><div class="slot" title="古代の鉄インゴット (cataclysm:ancient_metal_ingot)"><img class="mc-icon" src="../assets/icons/cataclysm/ancient_metal_ingot.png" alt="" loading="lazy"><span class="slot-label">古代の鉄インゴット</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="古代の槍 (cataclysm:ancient_spear)">
+            <img class="mc-icon" src="../assets/icons/cataclysm/ancient_spear.png" alt="" loading="lazy"><span class="slot-label">古代の槍</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="骨粉 minecraft:bone_meal 作業台（不定形） 爬虫類の骸骨の骨">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:bone_meal">骨粉 ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="cataclysm:koboleton_bone"><img class="mc-icon-sm" src="../assets/icons/cataclysm/koboleton_bone.png" alt="" loading="lazy"><span>爬虫類の骸骨の骨</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:bone_meal"><img class="mc-icon-sm" src="../assets/icons/minecraft/bone_meal.png" alt="" loading="lazy"><span>骨粉 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="コーラス材 cataclysm:chorus_planks 作業台（不定形） コーラスステム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:chorus_planks">コーラス材 ×2</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="cataclysm:chorus_stem"><img class="mc-icon-sm" src="../assets/icons/cataclysm/chorus_stem.png" alt="" loading="lazy"><span>コーラスステム</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:chorus_planks"><img class="mc-icon-sm" src="../assets/icons/cataclysm/chorus_planks.png" alt="" loading="lazy"><span>コーラス材 ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="カーシウムインゴット cataclysm:cursium_ingot 作業台（不定形） カーシウムブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:cursium_ingot">カーシウムインゴット ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="cataclysm:cursium_block"><img class="mc-icon-sm" src="../assets/icons/cataclysm/cursium_block.png" alt="" loading="lazy"><span>カーシウムブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:cursium_ingot"><img class="mc-icon-sm" src="../assets/icons/cataclysm/cursium_ingot.png" alt="" loading="lazy"><span>カーシウムインゴット ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="粘着手袋 cataclysm:sticky_gloves 作業台（不定形） 糸 革 スライムボール rabbit hide">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:sticky_gloves">粘着手袋</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:string"><img class="mc-icon-sm" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span>糸</span></span><span class="item-pill" title="minecraft:leather"><img class="mc-icon-sm" src="../assets/icons/minecraft/leather.png" alt="" loading="lazy"><span>革</span></span><span class="item-pill" title="minecraft:slime_ball"><img class="mc-icon-sm" src="../assets/icons/minecraft/slime_ball.png" alt="" loading="lazy"><span>スライムボール</span></span><span class="item-pill" title="minecraft:rabbit_hide"><img class="mc-icon-sm" src="../assets/icons/minecraft/rabbit_hide.png" alt="" loading="lazy"><span>Rabbit Hide</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:sticky_gloves"><img class="mc-icon-sm" src="../assets/icons/cataclysm/sticky_gloves.png" alt="" loading="lazy"><span>粘着手袋</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="イグニチウムインゴット cataclysm:ignitium_ingot 作業台（不定形） イグニチウムブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:ignitium_ingot">イグニチウムインゴット ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="cataclysm:ignitium_block"><img class="mc-icon-sm" src="../assets/icons/cataclysm/ignitium_block.png" alt="" loading="lazy"><span>イグニチウムブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:ignitium_ingot"><img class="mc-icon-sm" src="../assets/icons/cataclysm/ignitium_ingot.png" alt="" loading="lazy"><span>イグニチウムインゴット ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ウィザライトインゴット cataclysm:witherite_ingot 作業台（不定形） ウィザライトブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:witherite_ingot">ウィザライトインゴット ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="cataclysm:witherite_block"><img class="mc-icon-sm" src="../assets/icons/cataclysm/witherite_block.png" alt="" loading="lazy"><span>ウィザライトブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:witherite_ingot"><img class="mc-icon-sm" src="../assets/icons/cataclysm/witherite_ingot.png" alt="" loading="lazy"><span>ウィザライトインゴット ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="アビサルサクリファイス cataclysm:abyssal_sacrifice 作業台（不定形） nautilus shell 儀式の短剣 結晶化したサンゴ ダイヤモンドブロック heart of the sea emerald block 鉄ブロック amethyst block">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:abyssal_sacrifice">アビサルサクリファイス</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:nautilus_shell"><img class="mc-icon-sm" src="../assets/icons/minecraft/nautilus_shell.png" alt="" loading="lazy"><span>Nautilus Shell</span></span><span class="item-pill" title="cataclysm:athame"><img class="mc-icon-sm" src="../assets/icons/cataclysm/athame.png" alt="" loading="lazy"><span>儀式の短剣</span></span><span class="item-pill" title="cataclysm:crystallized_coral"><img class="mc-icon-sm" src="../assets/icons/cataclysm/crystallized_coral.png" alt="" loading="lazy"><span>結晶化したサンゴ</span></span><span class="item-pill" title="minecraft:diamond_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond_block.png" alt="" loading="lazy"><span>ダイヤモンドブロック</span></span><span class="item-pill" title="minecraft:heart_of_the_sea"><img class="mc-icon-sm" src="../assets/icons/minecraft/heart_of_the_sea.png" alt="" loading="lazy"><span>Heart Of The Sea</span></span><span class="item-pill" title="minecraft:emerald_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/emerald_block.png" alt="" loading="lazy"><span>Emerald Block</span></span><span class="item-pill" title="minecraft:iron_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_block.png" alt="" loading="lazy"><span>鉄ブロック</span></span><span class="item-pill" title="minecraft:amethyst_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/amethyst_block.png" alt="" loading="lazy"><span>Amethyst Block</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:abyssal_sacrifice"><img class="mc-icon-sm" src="../assets/icons/cataclysm/abyssal_sacrifice.png" alt="" loading="lazy"><span>アビサルサクリファイス</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="アビサルサクリファイス cataclysm:abyssal_sacrifice 作業台（不定形） nautilus shell 儀式の短剣 サンゴの塊 ダイヤモンドブロック heart of the sea emerald block 鉄ブロック amethyst block">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:abyssal_sacrifice">アビサルサクリファイス</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:nautilus_shell"><img class="mc-icon-sm" src="../assets/icons/minecraft/nautilus_shell.png" alt="" loading="lazy"><span>Nautilus Shell</span></span><span class="item-pill" title="cataclysm:athame"><img class="mc-icon-sm" src="../assets/icons/cataclysm/athame.png" alt="" loading="lazy"><span>儀式の短剣</span></span><span class="item-pill" title="cataclysm:coral_chunk"><img class="mc-icon-sm" src="../assets/icons/cataclysm/coral_chunk.png" alt="" loading="lazy"><span>サンゴの塊</span></span><span class="item-pill" title="minecraft:diamond_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond_block.png" alt="" loading="lazy"><span>ダイヤモンドブロック</span></span><span class="item-pill" title="minecraft:heart_of_the_sea"><img class="mc-icon-sm" src="../assets/icons/minecraft/heart_of_the_sea.png" alt="" loading="lazy"><span>Heart Of The Sea</span></span><span class="item-pill" title="minecraft:emerald_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/emerald_block.png" alt="" loading="lazy"><span>Emerald Block</span></span><span class="item-pill" title="minecraft:iron_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_block.png" alt="" loading="lazy"><span>鉄ブロック</span></span><span class="item-pill" title="minecraft:amethyst_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/amethyst_block.png" alt="" loading="lazy"><span>Amethyst Block</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:abyssal_sacrifice"><img class="mc-icon-sm" src="../assets/icons/cataclysm/abyssal_sacrifice.png" alt="" loading="lazy"><span>アビサルサクリファイス</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="黒い鉄インゴット cataclysm:black_steel_ingot 作業台（不定形） 黒い鉄ブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:black_steel_ingot">黒い鉄インゴット ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="cataclysm:black_steel_block"><img class="mc-icon-sm" src="../assets/icons/cataclysm/black_steel_block.png" alt="" loading="lazy"><span>黒い鉄ブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:black_steel_ingot"><img class="mc-icon-sm" src="../assets/icons/cataclysm/black_steel_ingot.png" alt="" loading="lazy"><span>黒い鉄インゴット ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="黒い鉄の欠片 cataclysm:black_steel_nugget 作業台（不定形） 黒い鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:black_steel_nugget">黒い鉄の欠片 ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="cataclysm:black_steel_ingot"><img class="mc-icon-sm" src="../assets/icons/cataclysm/black_steel_ingot.png" alt="" loading="lazy"><span>黒い鉄インゴット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:black_steel_nugget"><img class="mc-icon-sm" src="../assets/icons/cataclysm/black_steel_nugget.png" alt="" loading="lazy"><span>黒い鉄の欠片 ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="古代の鉄インゴット cataclysm:ancient_metal_ingot 作業台（不定形） 古代の鉄ブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:ancient_metal_ingot">古代の鉄インゴット ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="cataclysm:ancient_metal_block"><img class="mc-icon-sm" src="../assets/icons/cataclysm/ancient_metal_block.png" alt="" loading="lazy"><span>古代の鉄ブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:ancient_metal_ingot"><img class="mc-icon-sm" src="../assets/icons/cataclysm/ancient_metal_ingot.png" alt="" loading="lazy"><span>古代の鉄インゴット ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="古代の鉄の欠片 cataclysm:ancient_metal_nugget 作業台（不定形） 古代の鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:ancient_metal_nugget">古代の鉄の欠片 ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="cataclysm:ancient_metal_ingot"><img class="mc-icon-sm" src="../assets/icons/cataclysm/ancient_metal_ingot.png" alt="" loading="lazy"><span>古代の鉄インゴット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:ancient_metal_nugget"><img class="mc-icon-sm" src="../assets/icons/cataclysm/ancient_metal_nugget.png" alt="" loading="lazy"><span>古代の鉄の欠片 ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="カーシウムブーツ cataclysm:cursium_boots 鍛冶台（強化） netherite boots カーシウムインゴット cursium upgrade smithing template">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:cursium_boots">カーシウムブーツ</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:netherite_boots"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_boots.png" alt="" loading="lazy"><span>Netherite Boots</span></span><span class="item-pill" title="cataclysm:cursium_ingot"><img class="mc-icon-sm" src="../assets/icons/cataclysm/cursium_ingot.png" alt="" loading="lazy"><span>カーシウムインゴット</span></span><span class="item-pill" title="cataclysm:cursium_upgrade_smithing_template"><img class="mc-icon-sm" src="../assets/icons/cataclysm/cursium_upgrade_smithing_template.png" alt="" loading="lazy"><span>Cursium Upgrade Smithing Template</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:cursium_boots"><img class="mc-icon-sm" src="../assets/icons/cataclysm/cursium_boots.png" alt="" loading="lazy"><span>カーシウムブーツ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="カーシウムヘルメット cataclysm:cursium_helmet 鍛冶台（強化） netherite helmet カーシウムインゴット cursium upgrade smithing template">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:cursium_helmet">カーシウムヘルメット</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:netherite_helmet"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_helmet.png" alt="" loading="lazy"><span>Netherite Helmet</span></span><span class="item-pill" title="cataclysm:cursium_ingot"><img class="mc-icon-sm" src="../assets/icons/cataclysm/cursium_ingot.png" alt="" loading="lazy"><span>カーシウムインゴット</span></span><span class="item-pill" title="cataclysm:cursium_upgrade_smithing_template"><img class="mc-icon-sm" src="../assets/icons/cataclysm/cursium_upgrade_smithing_template.png" alt="" loading="lazy"><span>Cursium Upgrade Smithing Template</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:cursium_helmet"><img class="mc-icon-sm" src="../assets/icons/cataclysm/cursium_helmet.png" alt="" loading="lazy"><span>カーシウムヘルメット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="イグニチウムブーツ cataclysm:ignitium_boots 鍛冶台（強化） netherite boots イグニチウムインゴット 鍛冶型">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:ignitium_boots">イグニチウムブーツ</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:netherite_boots"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_boots.png" alt="" loading="lazy"><span>Netherite Boots</span></span><span class="item-pill" title="cataclysm:ignitium_ingot"><img class="mc-icon-sm" src="../assets/icons/cataclysm/ignitium_ingot.png" alt="" loading="lazy"><span>イグニチウムインゴット</span></span><span class="item-pill" title="cataclysm:ignitium_upgrade_smithing_template"><img class="mc-icon-sm" src="../assets/icons/cataclysm/ignitium_upgrade_smithing_template.png" alt="" loading="lazy"><span>鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:ignitium_boots"><img class="mc-icon-sm" src="../assets/icons/cataclysm/ignitium_boots.png" alt="" loading="lazy"><span>イグニチウムブーツ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="怪物の兜 cataclysm:monstrous_helm 鍛冶台（強化） netherite helmet 怪物の角 netherite upgrade smithing template">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:monstrous_helm">怪物の兜</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:netherite_helmet"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_helmet.png" alt="" loading="lazy"><span>Netherite Helmet</span></span><span class="item-pill" title="cataclysm:monstrous_horn"><img class="mc-icon-sm" src="../assets/icons/cataclysm/monstrous_horn.png" alt="" loading="lazy"><span>怪物の角</span></span><span class="item-pill" title="minecraft:netherite_upgrade_smithing_template"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_upgrade_smithing_template.png" alt="" loading="lazy"><span>Netherite Upgrade Smithing Template</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:monstrous_helm"><img class="mc-icon-sm" src="../assets/icons/cataclysm/monstrous_helm.png" alt="" loading="lazy"><span>怪物の兜</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="イグニチウムヘルメット cataclysm:ignitium_helmet 鍛冶台（強化） netherite helmet イグニチウムインゴット 鍛冶型">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:ignitium_helmet">イグニチウムヘルメット</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:netherite_helmet"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_helmet.png" alt="" loading="lazy"><span>Netherite Helmet</span></span><span class="item-pill" title="cataclysm:ignitium_ingot"><img class="mc-icon-sm" src="../assets/icons/cataclysm/ignitium_ingot.png" alt="" loading="lazy"><span>イグニチウムインゴット</span></span><span class="item-pill" title="cataclysm:ignitium_upgrade_smithing_template"><img class="mc-icon-sm" src="../assets/icons/cataclysm/ignitium_upgrade_smithing_template.png" alt="" loading="lazy"><span>鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:ignitium_helmet"><img class="mc-icon-sm" src="../assets/icons/cataclysm/ignitium_helmet.png" alt="" loading="lazy"><span>イグニチウムヘルメット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="カーシウムレギンス cataclysm:cursium_leggings 鍛冶台（強化） netherite leggings カーシウムインゴット cursium upgrade smithing template">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:cursium_leggings">カーシウムレギンス</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:netherite_leggings"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_leggings.png" alt="" loading="lazy"><span>Netherite Leggings</span></span><span class="item-pill" title="cataclysm:cursium_ingot"><img class="mc-icon-sm" src="../assets/icons/cataclysm/cursium_ingot.png" alt="" loading="lazy"><span>カーシウムインゴット</span></span><span class="item-pill" title="cataclysm:cursium_upgrade_smithing_template"><img class="mc-icon-sm" src="../assets/icons/cataclysm/cursium_upgrade_smithing_template.png" alt="" loading="lazy"><span>Cursium Upgrade Smithing Template</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:cursium_leggings"><img class="mc-icon-sm" src="../assets/icons/cataclysm/cursium_leggings.png" alt="" loading="lazy"><span>カーシウムレギンス</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="イグニチウムレギンス cataclysm:ignitium_leggings 鍛冶台（強化） netherite leggings イグニチウムインゴット 鍛冶型">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:ignitium_leggings">イグニチウムレギンス</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:netherite_leggings"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_leggings.png" alt="" loading="lazy"><span>Netherite Leggings</span></span><span class="item-pill" title="cataclysm:ignitium_ingot"><img class="mc-icon-sm" src="../assets/icons/cataclysm/ignitium_ingot.png" alt="" loading="lazy"><span>イグニチウムインゴット</span></span><span class="item-pill" title="cataclysm:ignitium_upgrade_smithing_template"><img class="mc-icon-sm" src="../assets/icons/cataclysm/ignitium_upgrade_smithing_template.png" alt="" loading="lazy"><span>鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:ignitium_leggings"><img class="mc-icon-sm" src="../assets/icons/cataclysm/ignitium_leggings.png" alt="" loading="lazy"><span>イグニチウムレギンス</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="カーシウムチェストプレート cataclysm:cursium_chestplate 鍛冶台（強化） netherite chestplate カーシウムインゴット cursium upgrade smithing template">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:cursium_chestplate">カーシウムチェストプレート</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:netherite_chestplate"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_chestplate.png" alt="" loading="lazy"><span>Netherite Chestplate</span></span><span class="item-pill" title="cataclysm:cursium_ingot"><img class="mc-icon-sm" src="../assets/icons/cataclysm/cursium_ingot.png" alt="" loading="lazy"><span>カーシウムインゴット</span></span><span class="item-pill" title="cataclysm:cursium_upgrade_smithing_template"><img class="mc-icon-sm" src="../assets/icons/cataclysm/cursium_upgrade_smithing_template.png" alt="" loading="lazy"><span>Cursium Upgrade Smithing Template</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:cursium_chestplate"><img class="mc-icon-sm" src="../assets/icons/cataclysm/cursium_chestplate.png" alt="" loading="lazy"><span>カーシウムチェストプレート</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="イグニチウムチェストプレート cataclysm:ignitium_chestplate 鍛冶台（強化） netherite chestplate イグニチウムインゴット 鍛冶型">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:ignitium_chestplate">イグニチウムチェストプレート</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:netherite_chestplate"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_chestplate.png" alt="" loading="lazy"><span>Netherite Chestplate</span></span><span class="item-pill" title="cataclysm:ignitium_ingot"><img class="mc-icon-sm" src="../assets/icons/cataclysm/ignitium_ingot.png" alt="" loading="lazy"><span>イグニチウムインゴット</span></span><span class="item-pill" title="cataclysm:ignitium_upgrade_smithing_template"><img class="mc-icon-sm" src="../assets/icons/cataclysm/ignitium_upgrade_smithing_template.png" alt="" loading="lazy"><span>鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:ignitium_chestplate"><img class="mc-icon-sm" src="../assets/icons/cataclysm/ignitium_chestplate.png" alt="" loading="lazy"><span>イグニチウムチェストプレート</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="amethyst bless" data-search="祝福されたアメジストガニの肉 cataclysm:blessed_amethyst_crab_meat amethyst bless アメジストガニの肉">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:blessed_amethyst_crab_meat">祝福されたアメジストガニの肉</span>
+        <span class="badge">amethyst bless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="cataclysm:amethyst_crab_meat"><img class="mc-icon-sm" src="../assets/icons/cataclysm/amethyst_crab_meat.png" alt="" loading="lazy"><span>アメジストガニの肉</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:blessed_amethyst_crab_meat"><img class="mc-icon-sm" src="../assets/icons/cataclysm/blessed_amethyst_crab_meat.png" alt="" loading="lazy"><span>祝福されたアメジストガニの肉</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="weapon fusion" data-search="ブロンテス cataclysm:brontes weapon fusion インファーナルフォージ アストラップ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:brontes">ブロンテス</span>
+        <span class="badge">weapon fusion</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="cataclysm:infernal_forge"><img class="mc-icon-sm" src="../assets/icons/cataclysm/infernal_forge.png" alt="" loading="lazy"><span>インファーナルフォージ</span></span><span class="item-pill" title="cataclysm:astrape"><img class="mc-icon-sm" src="../assets/icons/cataclysm/astrape.png" alt="" loading="lazy"><span>アストラップ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:brontes"><img class="mc-icon-sm" src="../assets/icons/cataclysm/brontes.png" alt="" loading="lazy"><span>ブロンテス</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="weapon fusion" data-search="ボイドフォージ cataclysm:void_forge weapon fusion インファーナルフォージ 虚空のコア">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:void_forge">ボイドフォージ</span>
+        <span class="badge">weapon fusion</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="cataclysm:infernal_forge"><img class="mc-icon-sm" src="../assets/icons/cataclysm/infernal_forge.png" alt="" loading="lazy"><span>インファーナルフォージ</span></span><span class="item-pill" title="cataclysm:void_core"><img class="mc-icon-sm" src="../assets/icons/cataclysm/void_core.png" alt="" loading="lazy"><span>虚空のコア</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:void_forge"><img class="mc-icon-sm" src="../assets/icons/cataclysm/void_forge.png" alt="" loading="lazy"><span>ボイドフォージ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="weapon fusion" data-search="ジ・イモレーター cataclysm:the_immolator weapon fusion ジ・アナイヒレーター イグニチウムインゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:the_immolator">ジ・イモレーター</span>
+        <span class="badge">weapon fusion</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="cataclysm:the_annihilator"><img class="mc-icon-sm" src="../assets/icons/cataclysm/the_annihilator.png" alt="" loading="lazy"><span>ジ・アナイヒレーター</span></span><span class="item-pill" title="cataclysm:ignitium_ingot"><img class="mc-icon-sm" src="../assets/icons/cataclysm/ignitium_ingot.png" alt="" loading="lazy"><span>イグニチウムインゴット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:the_immolator"><img class="mc-icon-sm" src="../assets/icons/cataclysm/the_immolator.png" alt="" loading="lazy"><span>ジ・イモレーター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="weapon fusion" data-search="ガントレット・オブ・ブルワーク cataclysm:gauntlet_of_bulwark weapon fusion 守護者の籠手 ブルワーク・オブ・ザ・フレイム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:gauntlet_of_bulwark">ガントレット・オブ・ブルワーク</span>
+        <span class="badge">weapon fusion</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="cataclysm:gauntlet_of_guard"><img class="mc-icon-sm" src="../assets/icons/cataclysm/gauntlet_of_guard.png" alt="" loading="lazy"><span>守護者の籠手</span></span><span class="item-pill" title="cataclysm:bulwark_of_the_flame"><img class="mc-icon-sm" src="../assets/icons/cataclysm/bulwark_of_the_flame.png" alt="" loading="lazy"><span>ブルワーク・オブ・ザ・フレイム</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:gauntlet_of_bulwark"><img class="mc-icon-sm" src="../assets/icons/cataclysm/gauntlet_of_bulwark.png" alt="" loading="lazy"><span>ガントレット・オブ・ブルワーク</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="weapon fusion" data-search="砂漠の憤怒 cataclysm:wrath_of_the_desert weapon fusion 呪われし弓 砂嵐入りの瓶">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:wrath_of_the_desert">砂漠の憤怒</span>
+        <span class="badge">weapon fusion</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="cataclysm:cursed_bow"><img class="mc-icon-sm" src="../assets/icons/cataclysm/cursed_bow.png" alt="" loading="lazy"><span>呪われし弓</span></span><span class="item-pill" title="cataclysm:sandstorm_in_a_bottle"><img class="mc-icon-sm" src="../assets/icons/cataclysm/sandstorm_in_a_bottle.png" alt="" loading="lazy"><span>砂嵐入りの瓶</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:wrath_of_the_desert"><span>砂漠の憤怒</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="weapon fusion" data-search="ガントレット・オブ・メイルストロム cataclysm:gauntlet_of_maelstrom weapon fusion 守護者の籠手 砂嵐入りの瓶">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:gauntlet_of_maelstrom">ガントレット・オブ・メイルストロム</span>
+        <span class="badge">weapon fusion</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="cataclysm:gauntlet_of_guard"><img class="mc-icon-sm" src="../assets/icons/cataclysm/gauntlet_of_guard.png" alt="" loading="lazy"><span>守護者の籠手</span></span><span class="item-pill" title="cataclysm:sandstorm_in_a_bottle"><img class="mc-icon-sm" src="../assets/icons/cataclysm/sandstorm_in_a_bottle.png" alt="" loading="lazy"><span>砂嵐入りの瓶</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:gauntlet_of_maelstrom"><img class="mc-icon-sm" src="../assets/icons/cataclysm/gauntlet_of_maelstrom.png" alt="" loading="lazy"><span>ガントレット・オブ・メイルストロム</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="weapon fusion" data-search="エリトラ付きイグニチウムチェストプレート cataclysm:ignitium_elytra_chestplate weapon fusion イグニチウムチェストプレート elytra">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:ignitium_elytra_chestplate">エリトラ付きイグニチウムチェストプレート</span>
+        <span class="badge">weapon fusion</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="cataclysm:ignitium_chestplate"><img class="mc-icon-sm" src="../assets/icons/cataclysm/ignitium_chestplate.png" alt="" loading="lazy"><span>イグニチウムチェストプレート</span></span><span class="item-pill" title="minecraft:elytra"><img class="mc-icon-sm" src="../assets/icons/minecraft/elytra.png" alt="" loading="lazy"><span>Elytra</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:ignitium_elytra_chestplate"><img class="mc-icon-sm" src="../assets/icons/cataclysm/ignitium_elytra_chestplate.png" alt="" loading="lazy"><span>エリトラ付きイグニチウムチェストプレート</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="weapon fusion" data-search="ボイドランチャー cataclysm:void_assault_shoulder_weapon weapon fusion ウィザーランチャー 虚空のコア">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:void_assault_shoulder_weapon">ボイドランチャー</span>
+        <span class="badge">weapon fusion</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="cataclysm:wither_assault_shoulder_weapon"><span>ウィザーランチャー</span></span><span class="item-pill" title="cataclysm:void_core"><img class="mc-icon-sm" src="../assets/icons/cataclysm/void_core.png" alt="" loading="lazy"><span>虚空のコア</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:void_assault_shoulder_weapon"><span>ボイドランチャー</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="黒い鉄の欠片 cataclysm:black_steel_nugget 溶鉱炉 黒い鉄の斧">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:black_steel_nugget">黒い鉄の欠片</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="cataclysm:black_steel_axe"><img class="mc-icon-sm" src="../assets/icons/cataclysm/black_steel_axe.png" alt="" loading="lazy"><span>黒い鉄の斧</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:black_steel_nugget"><img class="mc-icon-sm" src="../assets/icons/cataclysm/black_steel_nugget.png" alt="" loading="lazy"><span>黒い鉄の欠片</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="古代の鉄の欠片 cataclysm:ancient_metal_nugget 溶鉱炉 ケペシュ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:ancient_metal_nugget">古代の鉄の欠片</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="cataclysm:khopesh"><img class="mc-icon-sm" src="../assets/icons/cataclysm/khopesh.png" alt="" loading="lazy"><span>ケペシュ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:ancient_metal_nugget"><img class="mc-icon-sm" src="../assets/icons/cataclysm/ancient_metal_nugget.png" alt="" loading="lazy"><span>古代の鉄の欠片</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="黒い鉄の欠片 cataclysm:black_steel_nugget かまど精錬 黒い鉄の斧">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:black_steel_nugget">黒い鉄の欠片</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="cataclysm:black_steel_axe"><img class="mc-icon-sm" src="../assets/icons/cataclysm/black_steel_axe.png" alt="" loading="lazy"><span>黒い鉄の斧</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:black_steel_nugget"><img class="mc-icon-sm" src="../assets/icons/cataclysm/black_steel_nugget.png" alt="" loading="lazy"><span>黒い鉄の欠片</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="古代の鉄の欠片 cataclysm:ancient_metal_nugget かまど精錬 ケペシュ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:ancient_metal_nugget">古代の鉄の欠片</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="cataclysm:khopesh"><img class="mc-icon-sm" src="../assets/icons/cataclysm/khopesh.png" alt="" loading="lazy"><span>ケペシュ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:ancient_metal_nugget"><img class="mc-icon-sm" src="../assets/icons/cataclysm/ancient_metal_nugget.png" alt="" loading="lazy"><span>古代の鉄の欠片</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="黒曜石レンガ cataclysm:obsidian_bricks 石切台 黒曜石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:obsidian_bricks">黒曜石レンガ</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:obsidian"><img class="mc-icon-sm" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span>黒曜石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:obsidian_bricks"><img class="mc-icon-sm" src="../assets/icons/cataclysm/obsidian_bricks.png" alt="" loading="lazy"><span>黒曜石レンガ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="磨かれた黒曜石 cataclysm:polished_obsidian 石切台 黒曜石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:polished_obsidian">磨かれた黒曜石</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:obsidian"><img class="mc-icon-sm" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span>黒曜石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:polished_obsidian"><img class="mc-icon-sm" src="../assets/icons/cataclysm/polished_obsidian.png" alt="" loading="lazy"><span>磨かれた黒曜石</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="磨かれたエンドストーン cataclysm:polished_end_stone 石切台 end stone">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:polished_end_stone">磨かれたエンドストーン</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:end_stone"><img class="mc-icon-sm" src="../assets/icons/minecraft/end_stone.png" alt="" loading="lazy"><span>End Stone</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:polished_end_stone"><img class="mc-icon-sm" src="../assets/icons/cataclysm/polished_end_stone.png" alt="" loading="lazy"><span>磨かれたエンドストーン</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="蒼海石レンガ cataclysm:azure_seastone_bricks 石切台 蒼海石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:azure_seastone_bricks">蒼海石レンガ</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="cataclysm:azure_seastone"><img class="mc-icon-sm" src="../assets/icons/cataclysm/azure_seastone.png" alt="" loading="lazy"><span>蒼海石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:azure_seastone_bricks"><img class="mc-icon-sm" src="../assets/icons/cataclysm/azure_seastone_bricks.png" alt="" loading="lazy"><span>蒼海石レンガ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="模様入りプルプァブロック cataclysm:chiseled_purpur_block 石切台 purpur block">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:chiseled_purpur_block">模様入りプルプァブロック</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:purpur_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/purpur_block.png" alt="" loading="lazy"><span>Purpur Block</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:chiseled_purpur_block"><img class="mc-icon-sm" src="../assets/icons/cataclysm/chiseled_purpur_block.png" alt="" loading="lazy"><span>模様入りプルプァブロック</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="彫刻された蒼海石 cataclysm:chiseled_azure_seastone 石切台 蒼海石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:chiseled_azure_seastone">彫刻された蒼海石</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="cataclysm:azure_seastone"><img class="mc-icon-sm" src="../assets/icons/cataclysm/azure_seastone.png" alt="" loading="lazy"><span>蒼海石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:chiseled_azure_seastone"><img class="mc-icon-sm" src="../assets/icons/cataclysm/chiseled_azure_seastone.png" alt="" loading="lazy"><span>彫刻された蒼海石</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="磨かれた蒼海石 cataclysm:polished_azure_seastone 石切台 蒼海石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:polished_azure_seastone">磨かれた蒼海石</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="cataclysm:azure_seastone"><img class="mc-icon-sm" src="../assets/icons/cataclysm/azure_seastone.png" alt="" loading="lazy"><span>蒼海石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:polished_azure_seastone"><img class="mc-icon-sm" src="../assets/icons/cataclysm/polished_azure_seastone.png" alt="" loading="lazy"><span>磨かれた蒼海石</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="模様入り黒曜石レンガ cataclysm:chiseled_obsidian_bricks 石切台 黒曜石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:chiseled_obsidian_bricks">模様入り黒曜石レンガ</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:obsidian"><img class="mc-icon-sm" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span>黒曜石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:chiseled_obsidian_bricks"><img class="mc-icon-sm" src="../assets/icons/cataclysm/chiseled_obsidian_bricks.png" alt="" loading="lazy"><span>模様入り黒曜石レンガ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="模様入りのエンドストーンレンガ cataclysm:chiseled_end_stone_bricks 石切台 end stone">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:chiseled_end_stone_bricks">模様入りのエンドストーンレンガ</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:end_stone"><img class="mc-icon-sm" src="../assets/icons/minecraft/end_stone.png" alt="" loading="lazy"><span>End Stone</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:chiseled_end_stone_bricks"><img class="mc-icon-sm" src="../assets/icons/cataclysm/chiseled_end_stone_bricks.png" alt="" loading="lazy"><span>模様入りのエンドストーンレンガ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="湾曲した蒼海石(スキュラ1) cataclysm:curved_azure_seastone_scylla_1 石切台 蒼海石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:curved_azure_seastone_scylla_1">湾曲した蒼海石(スキュラ1)</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="cataclysm:azure_seastone"><img class="mc-icon-sm" src="../assets/icons/cataclysm/azure_seastone.png" alt="" loading="lazy"><span>蒼海石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:curved_azure_seastone_scylla_1"><img class="mc-icon-sm" src="../assets/icons/cataclysm/curved_azure_seastone_scylla_1.png" alt="" loading="lazy"><span>湾曲した蒼海石(スキュラ1)</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="湾曲した蒼海石(スキュラ2) cataclysm:curved_azure_seastone_scylla_2 石切台 蒼海石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:curved_azure_seastone_scylla_2">湾曲した蒼海石(スキュラ2)</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="cataclysm:azure_seastone"><img class="mc-icon-sm" src="../assets/icons/cataclysm/azure_seastone.png" alt="" loading="lazy"><span>蒼海石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:curved_azure_seastone_scylla_2"><img class="mc-icon-sm" src="../assets/icons/cataclysm/curved_azure_seastone_scylla_2.png" alt="" loading="lazy"><span>湾曲した蒼海石(スキュラ2)</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="湾曲した蒼海石(スキュラ3) cataclysm:curved_azure_seastone_scylla_3 石切台 蒼海石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:curved_azure_seastone_scylla_3">湾曲した蒼海石(スキュラ3)</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="cataclysm:azure_seastone"><img class="mc-icon-sm" src="../assets/icons/cataclysm/azure_seastone.png" alt="" loading="lazy"><span>蒼海石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:curved_azure_seastone_scylla_3"><img class="mc-icon-sm" src="../assets/icons/cataclysm/curved_azure_seastone_scylla_3.png" alt="" loading="lazy"><span>湾曲した蒼海石(スキュラ3)</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="湾曲した蒼海石(スキュラ4) cataclysm:curved_azure_seastone_scylla_4 石切台 蒼海石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm:curved_azure_seastone_scylla_4">湾曲した蒼海石(スキュラ4)</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="cataclysm:azure_seastone"><img class="mc-icon-sm" src="../assets/icons/cataclysm/azure_seastone.png" alt="" loading="lazy"><span>蒼海石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm:curved_azure_seastone_scylla_4"><img class="mc-icon-sm" src="../assets/icons/cataclysm/curved_azure_seastone_scylla_4.png" alt="" loading="lazy"><span>湾曲した蒼海石(スキュラ4)</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="adventurer_skills.html">Adventurer Skills</a><a class="chip" href="apotheosis.html">Apotheosis</a><a class="chip" href="apothic_enchanting.html">Apothic Enchanting</a><a class="chip" href="apothic_spawners.html">Apothic Spawners</a><a class="chip" href="artifacts.html">Artifacts</a><a class="chip" href="beer.html">BEER</a><a class="chip" href="boss_checklist.html">Boss Checklist</a><a class="chip" href="bosses_of_mass_destruction.html">Bosses of Mass Destruction</a><a class="chip" href="cant_sleep_clowns_will_eat_me.html">Can&#x27;t Sleep Clowns Will Eat Me</a><a class="chip" href="charmofundying.html">Charm of Undying</a><a class="chip" href="creeperoverhaul.html">Creeper Overhaul</a><a class="chip" href="curious_armor_stands.html">Curious Armor Stands</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

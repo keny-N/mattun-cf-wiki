@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aquaculture 2 | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 料理・農業・釣り / <strong>Aquaculture 2</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">料理・農業・釣り</span>
+      <h1>Aquaculture 2</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">多数の新魚種・釣り竿・ルアー・ネプチュニウム装備など釣りシステムを大幅拡張</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>aquaculture</code></div>
+        <div class="meta-item"><span>バージョン</span><code>2.7.21</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>123 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>なし（単独動作または標準APIのみ）</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>Aquaculture-1.21.1-2.7.21.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 35 / 123 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 123 件のうち、代表的な 35 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">35</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (12)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (12)</button><button class="chip type-chip" data-type="かまど精錬">かまど精錬 (5)</button><button class="chip type-chip" data-type="溶鉱炉">溶鉱炉 (4)</button><button class="chip type-chip" data-type="焚き火調理">焚き火調理 (1)</button><button class="chip type-chip" data-type="燻製器">燻製器 (1)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="浮き aquaculture:bobber 作業台（定形） 粘土玉 nautilus shell 粘土玉">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="aquaculture:bobber">浮き</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="粘土玉 (minecraft:clay_ball)"><img class="mc-icon" src="../assets/icons/minecraft/clay_ball.png" alt="" loading="lazy"><span class="slot-label">粘土玉</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="Nautilus Shell (minecraft:nautilus_shell)"><img class="mc-icon" src="../assets/icons/minecraft/nautilus_shell.png" alt="" loading="lazy"><span class="slot-label">Nautilus Shell</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="粘土玉 (minecraft:clay_ball)"><img class="mc-icon" src="../assets/icons/minecraft/clay_ball.png" alt="" loading="lazy"><span class="slot-label">粘土玉</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="浮き (aquaculture:bobber)">
+            <img class="mc-icon" src="../assets/icons/aquaculture/bobber.png" alt="" loading="lazy"><span class="slot-label">浮き</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="金の針 aquaculture:gold_hook 作業台（定形） 金塊 金塊 鉄の針 金塊 金塊">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="aquaculture:gold_hook">金の針</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot empty"></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="鉄の針 (aquaculture:iron_hook)"><img class="mc-icon" src="../assets/icons/aquaculture/iron_hook.png" alt="" loading="lazy"><span class="slot-label">鉄の針</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot empty"></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="金の針 (aquaculture:gold_hook)">
+            <img class="mc-icon" src="../assets/icons/aquaculture/gold_hook.png" alt="" loading="lazy"><span class="slot-label">金の針</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="鉄の針 aquaculture:iron_hook 作業台（定形） 鉄塊 鉄塊 鉄塊 鉄塊">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="aquaculture:iron_hook">鉄の針</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot empty"></div><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot empty"></div><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="鉄の針 (aquaculture:iron_hook)">
+            <img class="mc-icon" src="../assets/icons/aquaculture/iron_hook.png" alt="" loading="lazy"><span class="slot-label">鉄の針</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ワームファーム aquaculture:worm_farm 作業台（定形） #wooden fences #wooden fences #wooden fences dirt #wooden fences 任意の板材 任意の板材 任意の板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="aquaculture:worm_farm">ワームファーム</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#wooden fences (#minecraft:wooden_fences)"><span class="slot-label">#wooden fences</span></div><div class="slot empty"></div><div class="slot" title="#wooden fences (#minecraft:wooden_fences)"><span class="slot-label">#wooden fences</span></div><div class="slot" title="#wooden fences (#minecraft:wooden_fences)"><span class="slot-label">#wooden fences</span></div><div class="slot" title="Dirt (minecraft:dirt)"><img class="mc-icon" src="../assets/icons/minecraft/dirt.png" alt="" loading="lazy"><span class="slot-label">Dirt</span></div><div class="slot" title="#wooden fences (#minecraft:wooden_fences)"><span class="slot-label">#wooden fences</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ワームファーム (aquaculture:worm_farm)">
+            <img class="mc-icon" src="../assets/icons/aquaculture/worm_farm.png" alt="" loading="lazy"><span class="slot-label">ワームファーム</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="重い針 aquaculture:heavy_hook 作業台（定形） 鉄塊 鉄塊 鉄の針 鉄塊 鉄塊">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="aquaculture:heavy_hook">重い針</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot empty"></div><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="鉄の針 (aquaculture:iron_hook)"><img class="mc-icon" src="../assets/icons/aquaculture/iron_hook.png" alt="" loading="lazy"><span class="slot-label">鉄の針</span></div><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot empty"></div><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="重い針 (aquaculture:heavy_hook)">
+            <img class="mc-icon" src="../assets/icons/aquaculture/heavy_hook.png" alt="" loading="lazy"><span class="slot-label">重い針</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="軽い針 aquaculture:light_hook 作業台（定形） #feathers #feathers 鉄の針 #feathers #feathers">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="aquaculture:light_hook">軽い針</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="#feathers (#c:feathers)"><span class="slot-label">#feathers</span></div><div class="slot empty"></div><div class="slot" title="#feathers (#c:feathers)"><span class="slot-label">#feathers</span></div><div class="slot" title="鉄の針 (aquaculture:iron_hook)"><img class="mc-icon" src="../assets/icons/aquaculture/iron_hook.png" alt="" loading="lazy"><span class="slot-label">鉄の針</span></div><div class="slot" title="#feathers (#c:feathers)"><span class="slot-label">#feathers</span></div><div class="slot empty"></div><div class="slot" title="#feathers (#c:feathers)"><span class="slot-label">#feathers</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="軽い針 (aquaculture:light_hook)">
+            <img class="mc-icon" src="../assets/icons/aquaculture/light_hook.png" alt="" loading="lazy"><span class="slot-label">軽い針</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="タックルボックス aquaculture:tackle_box 作業台（定形） #tackle box green 鉄インゴット #tackle box green 鉄インゴット #chests 鉄インゴット 鉄インゴット #storage blocks/iron 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="aquaculture:tackle_box">タックルボックス</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#tackle box green (#aquaculture:tackle_box_green)"><span class="slot-label">#tackle box green</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="#tackle box green (#aquaculture:tackle_box_green)"><span class="slot-label">#tackle box green</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="#chests (#c:chests)"><span class="slot-label">#chests</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="#storage blocks/iron (#c:storage_blocks/iron)"><span class="slot-label">#storage blocks/iron</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="タックルボックス (aquaculture:tackle_box)">
+            <span class="slot-label">タックルボックス</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ダイヤモンドの針 aquaculture:diamond_hook 作業台（定形） ダイヤモンド ダイヤモンド 鉄の針 ダイヤモンド ダイヤモンド">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="aquaculture:diamond_hook">ダイヤモンドの針</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="ダイヤモンド (#c:gems/diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot empty"></div><div class="slot" title="ダイヤモンド (#c:gems/diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot" title="鉄の針 (aquaculture:iron_hook)"><img class="mc-icon" src="../assets/icons/aquaculture/iron_hook.png" alt="" loading="lazy"><span class="slot-label">鉄の針</span></div><div class="slot" title="ダイヤモンド (#c:gems/diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot empty"></div><div class="slot" title="ダイヤモンド (#c:gems/diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ダイヤモンドの針 (aquaculture:diamond_hook)">
+            <img class="mc-icon" src="../assets/icons/aquaculture/diamond_hook.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンドの針</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="釣り糸 aquaculture:fishing_line 作業台（定形） 糸 糸 鉄インゴット 糸 糸">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="aquaculture:fishing_line">釣り糸</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot empty"></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot empty"></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="釣り糸 (aquaculture:fishing_line)">
+            <img class="mc-icon" src="../assets/icons/aquaculture/fishing_line.png" alt="" loading="lazy"><span class="slot-label">釣り糸</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ネプツニウムの斧 aquaculture:neptunium_axe 作業台（定形） #ingots/neptunium #ingots/neptunium #ingots/neptunium 棒 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="aquaculture:neptunium_axe">ネプツニウムの斧</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#ingots/neptunium (#c:ingots/neptunium)"><span class="slot-label">#ingots/neptunium</span></div><div class="slot" title="#ingots/neptunium (#c:ingots/neptunium)"><span class="slot-label">#ingots/neptunium</span></div><div class="slot empty"></div><div class="slot" title="#ingots/neptunium (#c:ingots/neptunium)"><span class="slot-label">#ingots/neptunium</span></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ネプツニウムの斧 (aquaculture:neptunium_axe)">
+            <img class="mc-icon" src="../assets/icons/aquaculture/neptunium_axe.png" alt="" loading="lazy"><span class="slot-label">ネプツニウムの斧</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ネプツニウムの弓 aquaculture:neptunium_bow 作業台（定形） #ingots/neptunium 糸 #ingots/neptunium 糸 #ingots/neptunium 糸">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="aquaculture:neptunium_bow">ネプツニウムの弓</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="#ingots/neptunium (#c:ingots/neptunium)"><span class="slot-label">#ingots/neptunium</span></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="#ingots/neptunium (#c:ingots/neptunium)"><span class="slot-label">#ingots/neptunium</span></div><div class="slot empty"></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot empty"></div><div class="slot" title="#ingots/neptunium (#c:ingots/neptunium)"><span class="slot-label">#ingots/neptunium</span></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ネプツニウムの弓 (aquaculture:neptunium_bow)">
+            <img class="mc-icon" src="../assets/icons/aquaculture/neptunium_bow.png" alt="" loading="lazy"><span class="slot-label">ネプツニウムの弓</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ネプツニウムのクワ aquaculture:neptunium_hoe 作業台（定形） #ingots/neptunium #ingots/neptunium 棒 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="aquaculture:neptunium_hoe">ネプツニウムのクワ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#ingots/neptunium (#c:ingots/neptunium)"><span class="slot-label">#ingots/neptunium</span></div><div class="slot" title="#ingots/neptunium (#c:ingots/neptunium)"><span class="slot-label">#ingots/neptunium</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ネプツニウムのクワ (aquaculture:neptunium_hoe)">
+            <img class="mc-icon" src="../assets/icons/aquaculture/neptunium_hoe.png" alt="" loading="lazy"><span class="slot-label">ネプツニウムのクワ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="寿司 aquaculture:sushi 作業台（不定形） 生魚の切り身 seagrass">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="aquaculture:sushi">寿司</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="aquaculture:fish_fillet_raw"><img class="mc-icon-sm" src="../assets/icons/aquaculture/fish_fillet_raw.png" alt="" loading="lazy"><span>生魚の切り身</span></span><span class="item-pill" title="minecraft:seagrass"><img class="mc-icon-sm" src="../assets/icons/minecraft/seagrass.png" alt="" loading="lazy"><span>Seagrass</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="aquaculture:sushi"><img class="mc-icon-sm" src="../assets/icons/aquaculture/sushi.png" alt="" loading="lazy"><span>寿司</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="骨粉 minecraft:bone_meal 作業台（不定形） 魚の骨">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:bone_meal">骨粉 ×3</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="aquaculture:fish_bones"><img class="mc-icon-sm" src="../assets/icons/aquaculture/fish_bones.png" alt="" loading="lazy"><span>魚の骨</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:bone_meal"><img class="mc-icon-sm" src="../assets/icons/minecraft/bone_meal.png" alt="" loading="lazy"><span>骨粉 ×3</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="オークの板材 minecraft:oak_planks 作業台（不定形） 流木">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:oak_planks">オークの板材 ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="aquaculture:driftwood"><img class="mc-icon-sm" src="../assets/icons/aquaculture/driftwood.png" alt="" loading="lazy"><span>流木</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:oak_planks"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span>オークの板材 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="音符針 aquaculture:note_hook 作業台（不定形） 鉄の針 note block">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="aquaculture:note_hook">音符針</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="aquaculture:iron_hook"><img class="mc-icon-sm" src="../assets/icons/aquaculture/iron_hook.png" alt="" loading="lazy"><span>鉄の針</span></span><span class="item-pill" title="minecraft:note_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/note_block.png" alt="" loading="lazy"><span>Note Block</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="aquaculture:note_hook"><img class="mc-icon-sm" src="../assets/icons/aquaculture/note_hook.png" alt="" loading="lazy"><span>音符針</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="金塊 minecraft:gold_nugget 作業台（不定形） 金魚">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:gold_nugget">金塊</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="aquaculture:goldfish"><img class="mc-icon-sm" src="../assets/icons/aquaculture/goldfish.png" alt="" loading="lazy"><span>金魚</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:gold_nugget"><img class="mc-icon-sm" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span>金塊</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="赤色のキノコ minecraft:red_mushroom 作業台（不定形） レッドシュルーマ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:red_mushroom">赤色のキノコ ×5</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="aquaculture:red_shrooma"><img class="mc-icon-sm" src="../assets/icons/aquaculture/red_shrooma.png" alt="" loading="lazy"><span>レッドシュルーマ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:red_mushroom"><img class="mc-icon-sm" src="../assets/icons/minecraft/red_mushroom.png" alt="" loading="lazy"><span>赤色のキノコ ×5</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="二重針 aquaculture:double_hook 作業台（不定形） 鉄の針 ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="aquaculture:double_hook">二重針</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="aquaculture:iron_hook"><img class="mc-icon-sm" src="../assets/icons/aquaculture/iron_hook.png" alt="" loading="lazy"><span>鉄の針 ×2</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="aquaculture:double_hook"><img class="mc-icon-sm" src="../assets/icons/aquaculture/double_hook.png" alt="" loading="lazy"><span>二重針</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="亀のスープ aquaculture:turtle_soup 作業台（不定形） #turtle 水入りバケツ ボウル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="aquaculture:turtle_soup">亀のスープ</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#aquaculture:turtle"><span>#turtle</span></span><span class="item-pill" title="minecraft:water_bucket"><img class="mc-icon-sm" src="../assets/icons/minecraft/water_bucket.png" alt="" loading="lazy"><span>水入りバケツ</span></span><span class="item-pill" title="minecraft:bowl"><img class="mc-icon-sm" src="../assets/icons/minecraft/bowl.png" alt="" loading="lazy"><span>ボウル</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="aquaculture:turtle_soup"><img class="mc-icon-sm" src="../assets/icons/aquaculture/turtle_soup.png" alt="" loading="lazy"><span>亀のスープ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="茶色のキノコ minecraft:brown_mushroom 作業台（不定形） ブラウンシュルーマ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:brown_mushroom">茶色のキノコ ×5</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="aquaculture:brown_shrooma"><img class="mc-icon-sm" src="../assets/icons/aquaculture/brown_shrooma.png" alt="" loading="lazy"><span>ブラウンシュルーマ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:brown_mushroom"><img class="mc-icon-sm" src="../assets/icons/minecraft/brown_mushroom.png" alt="" loading="lazy"><span>茶色のキノコ ×5</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ネプツニウムインゴット aquaculture:neptunium_ingot 作業台（不定形） ネプツニウムブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="aquaculture:neptunium_ingot">ネプツニウムインゴット ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="aquaculture:neptunium_block"><img class="mc-icon-sm" src="../assets/icons/aquaculture/neptunium_block.png" alt="" loading="lazy"><span>ネプツニウムブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="aquaculture:neptunium_ingot"><img class="mc-icon-sm" src="../assets/icons/aquaculture/neptunium_ingot.png" alt="" loading="lazy"><span>ネプツニウムインゴット ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ネプツニウム塊 aquaculture:neptunium_nugget 作業台（不定形） ネプツニウムインゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="aquaculture:neptunium_nugget">ネプツニウム塊 ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="aquaculture:neptunium_ingot"><img class="mc-icon-sm" src="../assets/icons/aquaculture/neptunium_ingot.png" alt="" loading="lazy"><span>ネプツニウムインゴット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="aquaculture:neptunium_nugget"><img class="mc-icon-sm" src="../assets/icons/aquaculture/neptunium_nugget.png" alt="" loading="lazy"><span>ネプツニウム塊 ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ネザースターの針 aquaculture:nether_star_hook 作業台（不定形） ダイヤモンドの針 #nether stars">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="aquaculture:nether_star_hook">ネザースターの針</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="aquaculture:diamond_hook"><img class="mc-icon-sm" src="../assets/icons/aquaculture/diamond_hook.png" alt="" loading="lazy"><span>ダイヤモンドの針</span></span><span class="item-pill" title="#c:nether_stars"><span>#nether stars</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="aquaculture:nether_star_hook"><img class="mc-icon-sm" src="../assets/icons/aquaculture/nether_star_hook.png" alt="" loading="lazy"><span>ネザースターの針</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="金塊 minecraft:gold_nugget 溶鉱炉 金の釣竿">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:gold_nugget">金塊</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="aquaculture:gold_fishing_rod"><img class="mc-icon-sm" src="../assets/icons/aquaculture/gold_fishing_rod.png" alt="" loading="lazy"><span>金の釣竿</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:gold_nugget"><img class="mc-icon-sm" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span>金塊</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="鉄塊 minecraft:iron_nugget 溶鉱炉 缶詰">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:iron_nugget">鉄塊 ×7</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="aquaculture:tin_can"><img class="mc-icon-sm" src="../assets/icons/aquaculture/tin_can.png" alt="" loading="lazy"><span>缶詰</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:iron_nugget"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span>鉄塊 ×7</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="鉄塊 minecraft:iron_nugget 溶鉱炉 鉄の釣竿">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:iron_nugget">鉄塊</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="aquaculture:iron_fishing_rod"><img class="mc-icon-sm" src="../assets/icons/aquaculture/iron_fishing_rod.png" alt="" loading="lazy"><span>鉄の釣竿</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:iron_nugget"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span>鉄塊</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="ネプツニウムインゴット aquaculture:neptunium_ingot 溶鉱炉 ネプツニウムの斧">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="aquaculture:neptunium_ingot">ネプツニウムインゴット</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="aquaculture:neptunium_axe"><img class="mc-icon-sm" src="../assets/icons/aquaculture/neptunium_axe.png" alt="" loading="lazy"><span>ネプツニウムの斧</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="aquaculture:neptunium_ingot"><img class="mc-icon-sm" src="../assets/icons/aquaculture/neptunium_ingot.png" alt="" loading="lazy"><span>ネプツニウムインゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="焚き火調理" data-search="調理された魚の切り身 aquaculture:fish_fillet_cooked 焚き火調理 生魚の切り身">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="aquaculture:fish_fillet_cooked">調理された魚の切り身</span>
+        <span class="badge">焚き火調理</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="aquaculture:fish_fillet_raw"><img class="mc-icon-sm" src="../assets/icons/aquaculture/fish_fillet_raw.png" alt="" loading="lazy"><span>生魚の切り身</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="aquaculture:fish_fillet_cooked"><img class="mc-icon-sm" src="../assets/icons/aquaculture/fish_fillet_cooked.png" alt="" loading="lazy"><span>調理された魚の切り身</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="スライムボール minecraft:slime_ball かまど精錬 クラゲ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:slime_ball">スライムボール</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="aquaculture:jellyfish"><img class="mc-icon-sm" src="../assets/icons/aquaculture/jellyfish.png" alt="" loading="lazy"><span>クラゲ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:slime_ball"><img class="mc-icon-sm" src="../assets/icons/minecraft/slime_ball.png" alt="" loading="lazy"><span>スライムボール</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="金塊 minecraft:gold_nugget かまど精錬 金の釣竿">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:gold_nugget">金塊</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="aquaculture:gold_fishing_rod"><img class="mc-icon-sm" src="../assets/icons/aquaculture/gold_fishing_rod.png" alt="" loading="lazy"><span>金の釣竿</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:gold_nugget"><img class="mc-icon-sm" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span>金塊</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="鉄塊 minecraft:iron_nugget かまど精錬 缶詰">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:iron_nugget">鉄塊 ×7</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="aquaculture:tin_can"><img class="mc-icon-sm" src="../assets/icons/aquaculture/tin_can.png" alt="" loading="lazy"><span>缶詰</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:iron_nugget"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span>鉄塊 ×7</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="鉄塊 minecraft:iron_nugget かまど精錬 鉄の釣竿">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:iron_nugget">鉄塊</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="aquaculture:iron_fishing_rod"><img class="mc-icon-sm" src="../assets/icons/aquaculture/iron_fishing_rod.png" alt="" loading="lazy"><span>鉄の釣竿</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:iron_nugget"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span>鉄塊</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="調理された魚の切り身 aquaculture:fish_fillet_cooked かまど精錬 生魚の切り身">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="aquaculture:fish_fillet_cooked">調理された魚の切り身</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="aquaculture:fish_fillet_raw"><img class="mc-icon-sm" src="../assets/icons/aquaculture/fish_fillet_raw.png" alt="" loading="lazy"><span>生魚の切り身</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="aquaculture:fish_fillet_cooked"><img class="mc-icon-sm" src="../assets/icons/aquaculture/fish_fillet_cooked.png" alt="" loading="lazy"><span>調理された魚の切り身</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="燻製器" data-search="調理された魚の切り身 aquaculture:fish_fillet_cooked 燻製器 生魚の切り身">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="aquaculture:fish_fillet_cooked">調理された魚の切り身</span>
+        <span class="badge">燻製器</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="aquaculture:fish_fillet_raw"><img class="mc-icon-sm" src="../assets/icons/aquaculture/fish_fillet_raw.png" alt="" loading="lazy"><span>生魚の切り身</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="aquaculture:fish_fillet_cooked"><img class="mc-icon-sm" src="../assets/icons/aquaculture/fish_fillet_cooked.png" alt="" loading="lazy"><span>調理された魚の切り身</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="farmer_s_cutting_oh_the_biomes_we_ve_gone.html">Farmer&#x27;s Cutting: Oh The Biomes We&#x27;ve Gone</a><a class="chip" href="letsdocompat.html">[Let&#x27;s Do Addon] Compat</a><a class="chip" href="beachparty.html">[Let&#x27;s Do] Beachparty</a><a class="chip" href="brewery.html">[Let&#x27;s Do] Brewery</a><a class="chip" href="farm_and_charm.html">[Let&#x27;s Do] Farm &amp; Charm</a><a class="chip" href="herbalbrews.html">[Let&#x27;s Do] HerbalBrews</a><a class="chip" href="vinery.html">[Let&#x27;s Do] Vinery</a><a class="chip" href="animal_feeding_trough.html">Animal Feeding Trough</a><a class="chip" href="appleskin.html">AppleSkin</a><a class="chip" href="arsdelight.html">Ars Nouveau&#x27;s Flavors &amp; Delight</a><a class="chip" href="autochefsdelight.html">Autochef&#x27;s Delight</a><a class="chip" href="barbequesdelight.html">Barbeque&#x27;s Delight</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

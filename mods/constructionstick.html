@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Construction Sticks | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 建築・装飾・ツール / <strong>Construction Sticks</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">建築・装飾・ツール</span>
+      <h1>Construction Sticks</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">一度に最大1024ブロックまでまとめて延長設置できる建築用スティック（杖）</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>constructionstick</code></div>
+        <div class="meta-item"><span>バージョン</span><code>1.5.0</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>70 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>なし（単独動作または標準APIのみ）</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>ConstructionSticks-1.21.1-1.5.0.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 30 / 70 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 70 件のうち、代表的な 30 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">30</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="smithing upgrade">smithing upgrade (20)</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (10)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="鉄の建築の棒 constructionstick:iron_stick 作業台（定形） 鉄インゴット 棒 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="constructionstick:iron_stick">鉄の建築の棒</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="鉄の建築の棒 (constructionstick:iron_stick)">
+            <img class="mc-icon" src="../assets/icons/constructionstick/iron_stick.png" alt="" loading="lazy"><span class="slot-label">鉄の建築の棒</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="銅の建築の棒 constructionstick:copper_stick 作業台（定形） 銅インゴット 棒 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="constructionstick:copper_stick">銅の建築の棒</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="銅の建築の棒 (constructionstick:copper_stick)">
+            <img class="mc-icon" src="../assets/icons/constructionstick/copper_stick.png" alt="" loading="lazy"><span class="slot-label">銅の建築の棒</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ちょっとすごい棒 constructionstick:wooden_stick 作業台（定形） 棒 棒 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="constructionstick:wooden_stick">ちょっとすごい棒</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ちょっとすごい棒 (constructionstick:wooden_stick)">
+            <img class="mc-icon" src="../assets/icons/constructionstick/wooden_stick.png" alt="" loading="lazy"><span class="slot-label">ちょっとすごい棒</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ダイヤモンドの建築の棒 constructionstick:diamond_stick 作業台（定形） ダイヤモンド 棒 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="constructionstick:diamond_stick">ダイヤモンドの建築の棒</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="ダイヤモンド (#c:gems/diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ダイヤモンドの建築の棒 (constructionstick:diamond_stick)">
+            <img class="mc-icon" src="../assets/icons/constructionstick/diamond_stick.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンドの建築の棒</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="天使の棒用強化鍛冶型 constructionstick:template_angel 作業台（定形） ガラスブロック 金インゴット ガラスブロック #feathers ガラスブロック 金インゴット ガラスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="constructionstick:template_angel">天使の棒用強化鍛冶型</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="#feathers (#c:feathers)"><span class="slot-label">#feathers</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="天使の棒用強化鍛冶型 (constructionstick:template_angel)">
+            <img class="mc-icon" src="../assets/icons/constructionstick/template_angel.png" alt="" loading="lazy"><span class="slot-label">天使の棒用強化鍛冶型</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ネザライトの建築の棒 constructionstick:netherite_stick 作業台（定形） #ingots/netherite 棒 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="constructionstick:netherite_stick">ネザライトの建築の棒</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="#ingots/netherite (#c:ingots/netherite)"><span class="slot-label">#ingots/netherite</span></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ネザライトの建築の棒 (constructionstick:netherite_stick)">
+            <img class="mc-icon" src="../assets/icons/constructionstick/netherite_stick.png" alt="" loading="lazy"><span class="slot-label">ネザライトの建築の棒</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="電力の棒用強化鍛冶型 constructionstick:template_battery 作業台（定形） ガラスブロック レッドストーン ガラスブロック ジャガイモ ガラスブロック レッドストーン ガラスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="constructionstick:template_battery">電力の棒用強化鍛冶型</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="ジャガイモ (minecraft:potato)"><img class="mc-icon" src="../assets/icons/minecraft/potato.png" alt="" loading="lazy"><span class="slot-label">ジャガイモ</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="電力の棒用強化鍛冶型 (constructionstick:template_battery)">
+            <img class="mc-icon" src="../assets/icons/constructionstick/template_battery.png" alt="" loading="lazy"><span class="slot-label">電力の棒用強化鍛冶型</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="破壊の棒用強化鍛冶型 constructionstick:template_destruction 作業台（定形） ガラスブロック diamond pickaxe ガラスブロック tnt ガラスブロック diamond pickaxe ガラスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="constructionstick:template_destruction">破壊の棒用強化鍛冶型</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="Diamond Pickaxe (minecraft:diamond_pickaxe)"><img class="mc-icon" src="../assets/icons/minecraft/diamond_pickaxe.png" alt="" loading="lazy"><span class="slot-label">Diamond Pickaxe</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="TNT (minecraft:tnt)"><img class="mc-icon" src="../assets/icons/minecraft/tnt.png" alt="" loading="lazy"><span class="slot-label">TNT</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="Diamond Pickaxe (minecraft:diamond_pickaxe)"><img class="mc-icon" src="../assets/icons/minecraft/diamond_pickaxe.png" alt="" loading="lazy"><span class="slot-label">Diamond Pickaxe</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="破壊の棒用強化鍛冶型 (constructionstick:template_destruction)">
+            <img class="mc-icon" src="../assets/icons/constructionstick/template_destruction.png" alt="" loading="lazy"><span class="slot-label">破壊の棒用強化鍛冶型</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="置換の棒用強化鍛冶型 constructionstick:template_replacement 作業台（定形） ガラスブロック sculk ガラスブロック エンダーパール ガラスブロック sculk ガラスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="constructionstick:template_replacement">置換の棒用強化鍛冶型</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="Sculk (minecraft:sculk)"><img class="mc-icon" src="../assets/icons/minecraft/sculk.png" alt="" loading="lazy"><span class="slot-label">Sculk</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="エンダーパール (#c:ender_pearls)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="Sculk (minecraft:sculk)"><img class="mc-icon" src="../assets/icons/minecraft/sculk.png" alt="" loading="lazy"><span class="slot-label">Sculk</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="置換の棒用強化鍛冶型 (constructionstick:template_replacement)">
+            <img class="mc-icon" src="../assets/icons/constructionstick/template_replacement.png" alt="" loading="lazy"><span class="slot-label">置換の棒用強化鍛冶型</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="不壊の棒用強化鍛冶型 constructionstick:template_unbreakable 作業台（定形） ガラスブロック #obsidians/crying ガラスブロック #nether stars ガラスブロック #obsidians/crying ガラスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="constructionstick:template_unbreakable">不壊の棒用強化鍛冶型</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="#obsidians/crying (#c:obsidians/crying)"><span class="slot-label">#obsidians/crying</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="#nether stars (#c:nether_stars)"><span class="slot-label">#nether stars</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="#obsidians/crying (#c:obsidians/crying)"><span class="slot-label">#obsidians/crying</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="不壊の棒用強化鍛冶型 (constructionstick:template_unbreakable)">
+            <img class="mc-icon" src="../assets/icons/constructionstick/template_unbreakable.png" alt="" loading="lazy"><span class="slot-label">不壊の棒用強化鍛冶型</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="smithing upgrade" data-search="鉄の建築の棒 constructionstick:iron_stick smithing upgrade 鉄の建築の棒 #feathers 天使の棒用強化鍛冶型">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="constructionstick:iron_stick">鉄の建築の棒</span>
+        <span class="badge">smithing upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="constructionstick:iron_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/iron_stick.png" alt="" loading="lazy"><span>鉄の建築の棒</span></span><span class="item-pill" title="#c:feathers"><span>#feathers</span></span><span class="item-pill" title="constructionstick:template_angel"><img class="mc-icon-sm" src="../assets/icons/constructionstick/template_angel.png" alt="" loading="lazy"><span>天使の棒用強化鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="constructionstick:iron_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/iron_stick.png" alt="" loading="lazy"><span>鉄の建築の棒</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="smithing upgrade" data-search="鉄の建築の棒 constructionstick:iron_stick smithing upgrade 鉄の建築の棒 #storage blocks/copper 電力の棒用強化鍛冶型">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="constructionstick:iron_stick">鉄の建築の棒</span>
+        <span class="badge">smithing upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="constructionstick:iron_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/iron_stick.png" alt="" loading="lazy"><span>鉄の建築の棒</span></span><span class="item-pill" title="#c:storage_blocks/copper"><span>#storage blocks/copper</span></span><span class="item-pill" title="constructionstick:template_battery"><img class="mc-icon-sm" src="../assets/icons/constructionstick/template_battery.png" alt="" loading="lazy"><span>電力の棒用強化鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="constructionstick:iron_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/iron_stick.png" alt="" loading="lazy"><span>鉄の建築の棒</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="smithing upgrade" data-search="鉄の建築の棒 constructionstick:iron_stick smithing upgrade 鉄の建築の棒 #storage blocks/redstone 破壊の棒用強化鍛冶型">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="constructionstick:iron_stick">鉄の建築の棒</span>
+        <span class="badge">smithing upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="constructionstick:iron_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/iron_stick.png" alt="" loading="lazy"><span>鉄の建築の棒</span></span><span class="item-pill" title="#c:storage_blocks/redstone"><span>#storage blocks/redstone</span></span><span class="item-pill" title="constructionstick:template_destruction"><img class="mc-icon-sm" src="../assets/icons/constructionstick/template_destruction.png" alt="" loading="lazy"><span>破壊の棒用強化鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="constructionstick:iron_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/iron_stick.png" alt="" loading="lazy"><span>鉄の建築の棒</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="smithing upgrade" data-search="鉄の建築の棒 constructionstick:iron_stick smithing upgrade 鉄の建築の棒 エンダーパール 置換の棒用強化鍛冶型">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="constructionstick:iron_stick">鉄の建築の棒</span>
+        <span class="badge">smithing upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="constructionstick:iron_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/iron_stick.png" alt="" loading="lazy"><span>鉄の建築の棒</span></span><span class="item-pill" title="#c:ender_pearls"><img class="mc-icon-sm" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span>エンダーパール</span></span><span class="item-pill" title="constructionstick:template_replacement"><img class="mc-icon-sm" src="../assets/icons/constructionstick/template_replacement.png" alt="" loading="lazy"><span>置換の棒用強化鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="constructionstick:iron_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/iron_stick.png" alt="" loading="lazy"><span>鉄の建築の棒</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="smithing upgrade" data-search="鉄の建築の棒 constructionstick:iron_stick smithing upgrade 鉄の建築の棒 #obsidians/crying 不壊の棒用強化鍛冶型">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="constructionstick:iron_stick">鉄の建築の棒</span>
+        <span class="badge">smithing upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="constructionstick:iron_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/iron_stick.png" alt="" loading="lazy"><span>鉄の建築の棒</span></span><span class="item-pill" title="#c:obsidians/crying"><span>#obsidians/crying</span></span><span class="item-pill" title="constructionstick:template_unbreakable"><img class="mc-icon-sm" src="../assets/icons/constructionstick/template_unbreakable.png" alt="" loading="lazy"><span>不壊の棒用強化鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="constructionstick:iron_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/iron_stick.png" alt="" loading="lazy"><span>鉄の建築の棒</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="smithing upgrade" data-search="銅の建築の棒 constructionstick:copper_stick smithing upgrade 銅の建築の棒 #feathers 天使の棒用強化鍛冶型">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="constructionstick:copper_stick">銅の建築の棒</span>
+        <span class="badge">smithing upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="constructionstick:copper_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/copper_stick.png" alt="" loading="lazy"><span>銅の建築の棒</span></span><span class="item-pill" title="#c:feathers"><span>#feathers</span></span><span class="item-pill" title="constructionstick:template_angel"><img class="mc-icon-sm" src="../assets/icons/constructionstick/template_angel.png" alt="" loading="lazy"><span>天使の棒用強化鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="constructionstick:copper_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/copper_stick.png" alt="" loading="lazy"><span>銅の建築の棒</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="smithing upgrade" data-search="銅の建築の棒 constructionstick:copper_stick smithing upgrade 銅の建築の棒 #storage blocks/copper 電力の棒用強化鍛冶型">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="constructionstick:copper_stick">銅の建築の棒</span>
+        <span class="badge">smithing upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="constructionstick:copper_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/copper_stick.png" alt="" loading="lazy"><span>銅の建築の棒</span></span><span class="item-pill" title="#c:storage_blocks/copper"><span>#storage blocks/copper</span></span><span class="item-pill" title="constructionstick:template_battery"><img class="mc-icon-sm" src="../assets/icons/constructionstick/template_battery.png" alt="" loading="lazy"><span>電力の棒用強化鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="constructionstick:copper_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/copper_stick.png" alt="" loading="lazy"><span>銅の建築の棒</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="smithing upgrade" data-search="銅の建築の棒 constructionstick:copper_stick smithing upgrade 銅の建築の棒 #storage blocks/redstone 破壊の棒用強化鍛冶型">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="constructionstick:copper_stick">銅の建築の棒</span>
+        <span class="badge">smithing upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="constructionstick:copper_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/copper_stick.png" alt="" loading="lazy"><span>銅の建築の棒</span></span><span class="item-pill" title="#c:storage_blocks/redstone"><span>#storage blocks/redstone</span></span><span class="item-pill" title="constructionstick:template_destruction"><img class="mc-icon-sm" src="../assets/icons/constructionstick/template_destruction.png" alt="" loading="lazy"><span>破壊の棒用強化鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="constructionstick:copper_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/copper_stick.png" alt="" loading="lazy"><span>銅の建築の棒</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="smithing upgrade" data-search="銅の建築の棒 constructionstick:copper_stick smithing upgrade 銅の建築の棒 エンダーパール 置換の棒用強化鍛冶型">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="constructionstick:copper_stick">銅の建築の棒</span>
+        <span class="badge">smithing upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="constructionstick:copper_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/copper_stick.png" alt="" loading="lazy"><span>銅の建築の棒</span></span><span class="item-pill" title="#c:ender_pearls"><img class="mc-icon-sm" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span>エンダーパール</span></span><span class="item-pill" title="constructionstick:template_replacement"><img class="mc-icon-sm" src="../assets/icons/constructionstick/template_replacement.png" alt="" loading="lazy"><span>置換の棒用強化鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="constructionstick:copper_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/copper_stick.png" alt="" loading="lazy"><span>銅の建築の棒</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="smithing upgrade" data-search="銅の建築の棒 constructionstick:copper_stick smithing upgrade 銅の建築の棒 #obsidians/crying 不壊の棒用強化鍛冶型">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="constructionstick:copper_stick">銅の建築の棒</span>
+        <span class="badge">smithing upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="constructionstick:copper_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/copper_stick.png" alt="" loading="lazy"><span>銅の建築の棒</span></span><span class="item-pill" title="#c:obsidians/crying"><span>#obsidians/crying</span></span><span class="item-pill" title="constructionstick:template_unbreakable"><img class="mc-icon-sm" src="../assets/icons/constructionstick/template_unbreakable.png" alt="" loading="lazy"><span>不壊の棒用強化鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="constructionstick:copper_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/copper_stick.png" alt="" loading="lazy"><span>銅の建築の棒</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="smithing upgrade" data-search="ちょっとすごい棒 constructionstick:wooden_stick smithing upgrade ちょっとすごい棒 #feathers 天使の棒用強化鍛冶型">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="constructionstick:wooden_stick">ちょっとすごい棒</span>
+        <span class="badge">smithing upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="constructionstick:wooden_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/wooden_stick.png" alt="" loading="lazy"><span>ちょっとすごい棒</span></span><span class="item-pill" title="#c:feathers"><span>#feathers</span></span><span class="item-pill" title="constructionstick:template_angel"><img class="mc-icon-sm" src="../assets/icons/constructionstick/template_angel.png" alt="" loading="lazy"><span>天使の棒用強化鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="constructionstick:wooden_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/wooden_stick.png" alt="" loading="lazy"><span>ちょっとすごい棒</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="smithing upgrade" data-search="ちょっとすごい棒 constructionstick:wooden_stick smithing upgrade ちょっとすごい棒 #storage blocks/copper 電力の棒用強化鍛冶型">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="constructionstick:wooden_stick">ちょっとすごい棒</span>
+        <span class="badge">smithing upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="constructionstick:wooden_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/wooden_stick.png" alt="" loading="lazy"><span>ちょっとすごい棒</span></span><span class="item-pill" title="#c:storage_blocks/copper"><span>#storage blocks/copper</span></span><span class="item-pill" title="constructionstick:template_battery"><img class="mc-icon-sm" src="../assets/icons/constructionstick/template_battery.png" alt="" loading="lazy"><span>電力の棒用強化鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="constructionstick:wooden_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/wooden_stick.png" alt="" loading="lazy"><span>ちょっとすごい棒</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="smithing upgrade" data-search="ちょっとすごい棒 constructionstick:wooden_stick smithing upgrade ちょっとすごい棒 #storage blocks/redstone 破壊の棒用強化鍛冶型">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="constructionstick:wooden_stick">ちょっとすごい棒</span>
+        <span class="badge">smithing upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="constructionstick:wooden_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/wooden_stick.png" alt="" loading="lazy"><span>ちょっとすごい棒</span></span><span class="item-pill" title="#c:storage_blocks/redstone"><span>#storage blocks/redstone</span></span><span class="item-pill" title="constructionstick:template_destruction"><img class="mc-icon-sm" src="../assets/icons/constructionstick/template_destruction.png" alt="" loading="lazy"><span>破壊の棒用強化鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="constructionstick:wooden_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/wooden_stick.png" alt="" loading="lazy"><span>ちょっとすごい棒</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="smithing upgrade" data-search="ちょっとすごい棒 constructionstick:wooden_stick smithing upgrade ちょっとすごい棒 エンダーパール 置換の棒用強化鍛冶型">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="constructionstick:wooden_stick">ちょっとすごい棒</span>
+        <span class="badge">smithing upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="constructionstick:wooden_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/wooden_stick.png" alt="" loading="lazy"><span>ちょっとすごい棒</span></span><span class="item-pill" title="#c:ender_pearls"><img class="mc-icon-sm" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span>エンダーパール</span></span><span class="item-pill" title="constructionstick:template_replacement"><img class="mc-icon-sm" src="../assets/icons/constructionstick/template_replacement.png" alt="" loading="lazy"><span>置換の棒用強化鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="constructionstick:wooden_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/wooden_stick.png" alt="" loading="lazy"><span>ちょっとすごい棒</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="smithing upgrade" data-search="ちょっとすごい棒 constructionstick:wooden_stick smithing upgrade ちょっとすごい棒 #obsidians/crying 不壊の棒用強化鍛冶型">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="constructionstick:wooden_stick">ちょっとすごい棒</span>
+        <span class="badge">smithing upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="constructionstick:wooden_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/wooden_stick.png" alt="" loading="lazy"><span>ちょっとすごい棒</span></span><span class="item-pill" title="#c:obsidians/crying"><span>#obsidians/crying</span></span><span class="item-pill" title="constructionstick:template_unbreakable"><img class="mc-icon-sm" src="../assets/icons/constructionstick/template_unbreakable.png" alt="" loading="lazy"><span>不壊の棒用強化鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="constructionstick:wooden_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/wooden_stick.png" alt="" loading="lazy"><span>ちょっとすごい棒</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="smithing upgrade" data-search="ダイヤモンドの建築の棒 constructionstick:diamond_stick smithing upgrade ダイヤモンドの建築の棒 #feathers 天使の棒用強化鍛冶型">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="constructionstick:diamond_stick">ダイヤモンドの建築の棒</span>
+        <span class="badge">smithing upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="constructionstick:diamond_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/diamond_stick.png" alt="" loading="lazy"><span>ダイヤモンドの建築の棒</span></span><span class="item-pill" title="#c:feathers"><span>#feathers</span></span><span class="item-pill" title="constructionstick:template_angel"><img class="mc-icon-sm" src="../assets/icons/constructionstick/template_angel.png" alt="" loading="lazy"><span>天使の棒用強化鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="constructionstick:diamond_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/diamond_stick.png" alt="" loading="lazy"><span>ダイヤモンドの建築の棒</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="smithing upgrade" data-search="ダイヤモンドの建築の棒 constructionstick:diamond_stick smithing upgrade ダイヤモンドの建築の棒 #storage blocks/copper 電力の棒用強化鍛冶型">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="constructionstick:diamond_stick">ダイヤモンドの建築の棒</span>
+        <span class="badge">smithing upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="constructionstick:diamond_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/diamond_stick.png" alt="" loading="lazy"><span>ダイヤモンドの建築の棒</span></span><span class="item-pill" title="#c:storage_blocks/copper"><span>#storage blocks/copper</span></span><span class="item-pill" title="constructionstick:template_battery"><img class="mc-icon-sm" src="../assets/icons/constructionstick/template_battery.png" alt="" loading="lazy"><span>電力の棒用強化鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="constructionstick:diamond_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/diamond_stick.png" alt="" loading="lazy"><span>ダイヤモンドの建築の棒</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="smithing upgrade" data-search="ダイヤモンドの建築の棒 constructionstick:diamond_stick smithing upgrade ダイヤモンドの建築の棒 #storage blocks/redstone 破壊の棒用強化鍛冶型">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="constructionstick:diamond_stick">ダイヤモンドの建築の棒</span>
+        <span class="badge">smithing upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="constructionstick:diamond_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/diamond_stick.png" alt="" loading="lazy"><span>ダイヤモンドの建築の棒</span></span><span class="item-pill" title="#c:storage_blocks/redstone"><span>#storage blocks/redstone</span></span><span class="item-pill" title="constructionstick:template_destruction"><img class="mc-icon-sm" src="../assets/icons/constructionstick/template_destruction.png" alt="" loading="lazy"><span>破壊の棒用強化鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="constructionstick:diamond_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/diamond_stick.png" alt="" loading="lazy"><span>ダイヤモンドの建築の棒</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="smithing upgrade" data-search="ダイヤモンドの建築の棒 constructionstick:diamond_stick smithing upgrade ダイヤモンドの建築の棒 エンダーパール 置換の棒用強化鍛冶型">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="constructionstick:diamond_stick">ダイヤモンドの建築の棒</span>
+        <span class="badge">smithing upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="constructionstick:diamond_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/diamond_stick.png" alt="" loading="lazy"><span>ダイヤモンドの建築の棒</span></span><span class="item-pill" title="#c:ender_pearls"><img class="mc-icon-sm" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span>エンダーパール</span></span><span class="item-pill" title="constructionstick:template_replacement"><img class="mc-icon-sm" src="../assets/icons/constructionstick/template_replacement.png" alt="" loading="lazy"><span>置換の棒用強化鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="constructionstick:diamond_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/diamond_stick.png" alt="" loading="lazy"><span>ダイヤモンドの建築の棒</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="smithing upgrade" data-search="ダイヤモンドの建築の棒 constructionstick:diamond_stick smithing upgrade ダイヤモンドの建築の棒 #obsidians/crying 不壊の棒用強化鍛冶型">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="constructionstick:diamond_stick">ダイヤモンドの建築の棒</span>
+        <span class="badge">smithing upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="constructionstick:diamond_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/diamond_stick.png" alt="" loading="lazy"><span>ダイヤモンドの建築の棒</span></span><span class="item-pill" title="#c:obsidians/crying"><span>#obsidians/crying</span></span><span class="item-pill" title="constructionstick:template_unbreakable"><img class="mc-icon-sm" src="../assets/icons/constructionstick/template_unbreakable.png" alt="" loading="lazy"><span>不壊の棒用強化鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="constructionstick:diamond_stick"><img class="mc-icon-sm" src="../assets/icons/constructionstick/diamond_stick.png" alt="" loading="lazy"><span>ダイヤモンドの建築の棒</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="arts_and_crafts.html">Arts &amp; Crafts</a><a class="chip" href="aurelj_paintings.html">Aurelj&#x27;s Paintings</a><a class="chip" href="blahaj.html">Blåhaj</a><a class="chip" href="buildinggadgets2.html">Building Gadgets 2</a><a class="chip" href="chipped.html">Chipped</a><a class="chip" href="chisel.html">Chisel Reborn</a><a class="chip" href="comforts.html">Comforts</a><a class="chip" href="crystalix.html">Crystalix</a><a class="chip" href="exposure.html">Exposure</a><a class="chip" href="exposure_polaroid.html">Exposure Polaroid</a><a class="chip" href="factory_blocks.html">Factory Blocks</a><a class="chip" href="framedblocks.html">FramedBlocks</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

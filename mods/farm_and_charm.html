@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>[Let&#x27;s Do] Farm &amp; Charm | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 料理・農業・釣り / <strong>[Let&#x27;s Do] Farm &amp; Charm</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">料理・農業・釣り</span>
+      <h1>[Let&#x27;s Do] Farm &amp; Charm</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">ミンサーや調理鍋、新しい穀物・果物など本格的な農場料理システムを追加</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>farm_and_charm</code></div>
+        <div class="meta-item"><span>バージョン</span><code>1.1.23</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>199 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>architectury</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>letsdo-farm_and_charm-neoforge-1.1.23.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 40 / 199 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 199 件のうち、代表的な 40 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">40</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (12)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (9)</button><button class="chip type-chip" data-type="crafting shapeless">crafting shapeless (8)</button><button class="chip type-chip" data-type="crafting bowl">crafting bowl (6)</button><button class="chip type-chip" data-type="drying">drying (5)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="プラウ farm_and_charm:plow 作業台（定形） 鉄塊 鉄塊 鉄塊 任意の板材 任意の板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farm_and_charm:plow">プラウ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄塊 (minecraft:iron_nugget)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="鉄塊 (minecraft:iron_nugget)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="鉄塊 (minecraft:iron_nugget)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="プラウ (farm_and_charm:plow)">
+            <img class="mc-icon" src="../assets/icons/farm_and_charm/plow.png" alt="" loading="lazy"><span class="slot-label">プラウ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ロープ farm_and_charm:rope 作業台（定形） 糸 大麦 糸">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farm_and_charm:rope">ロープ ×6</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="糸 (minecraft:string)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot" title="大麦 (farm_and_charm:barley)"><img class="mc-icon" src="../assets/icons/farm_and_charm/barley.png" alt="" loading="lazy"><span class="slot-label">大麦</span></div><div class="slot" title="糸 (minecraft:string)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ロープ ×6 (farm_and_charm:rope)">
+            <img class="mc-icon" src="../assets/icons/farm_and_charm/rope.png" alt="" loading="lazy"><span class="slot-label">ロープ ×6</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="コンロ farm_and_charm:stove 作業台（定形） 鉄インゴット 鉄インゴット 鉄インゴット レンガブロック レンガブロック レンガブロック レンガブロック 焚き火 レンガブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farm_and_charm:stove">コンロ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="レンガブロック (minecraft:bricks)"><img class="mc-icon" src="../assets/icons/minecraft/bricks.png" alt="" loading="lazy"><span class="slot-label">レンガブロック</span></div><div class="slot" title="レンガブロック (minecraft:bricks)"><img class="mc-icon" src="../assets/icons/minecraft/bricks.png" alt="" loading="lazy"><span class="slot-label">レンガブロック</span></div><div class="slot" title="レンガブロック (minecraft:bricks)"><img class="mc-icon" src="../assets/icons/minecraft/bricks.png" alt="" loading="lazy"><span class="slot-label">レンガブロック</span></div><div class="slot" title="レンガブロック (minecraft:bricks)"><img class="mc-icon" src="../assets/icons/minecraft/bricks.png" alt="" loading="lazy"><span class="slot-label">レンガブロック</span></div><div class="slot" title="焚き火 (minecraft:campfire)"><img class="mc-icon" src="../assets/icons/minecraft/campfire.png" alt="" loading="lazy"><span class="slot-label">焚き火</span></div><div class="slot" title="レンガブロック (minecraft:bricks)"><img class="mc-icon" src="../assets/icons/minecraft/bricks.png" alt="" loading="lazy"><span class="slot-label">レンガブロック</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="コンロ (farm_and_charm:stove)">
+            <img class="mc-icon" src="../assets/icons/farm_and_charm/stove.png" alt="" loading="lazy"><span class="slot-label">コンロ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ミンサー farm_and_charm:mincer 作業台（定形） 鉄塊 鉄塊 任意の板材 鉄塊 鉄塊 任意の板材 鉄インゴット 鉄インゴット 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farm_and_charm:mincer">ミンサー</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄塊 (minecraft:iron_nugget)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="鉄塊 (minecraft:iron_nugget)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="鉄塊 (minecraft:iron_nugget)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="鉄塊 (minecraft:iron_nugget)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ミンサー (farm_and_charm:mincer)">
+            <img class="mc-icon" src="../assets/icons/farm_and_charm/mincer.png" alt="" loading="lazy"><span class="slot-label">ミンサー</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="トマト farm_and_charm:tomato 作業台（定形） トマト入りの袋">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farm_and_charm:tomato">トマト ×9</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="トマト入りの袋 (farm_and_charm:tomato_bag)"><img class="mc-icon" src="../assets/icons/farm_and_charm/tomato_bag.png" alt="" loading="lazy"><span class="slot-label">トマト入りの袋</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="トマト ×9 (farm_and_charm:tomato)">
+            <img class="mc-icon" src="../assets/icons/farm_and_charm/tomato.png" alt="" loading="lazy"><span class="slot-label">トマト ×9</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="堆肥 farm_and_charm:compost 作業台（定形） 加工肥料 加工肥料 加工肥料 加工肥料">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farm_and_charm:compost">堆肥</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="加工肥料 (farm_and_charm:fertilizer)"><img class="mc-icon" src="../assets/icons/farm_and_charm/fertilizer.png" alt="" loading="lazy"><span class="slot-label">加工肥料</span></div><div class="slot" title="加工肥料 (farm_and_charm:fertilizer)"><img class="mc-icon" src="../assets/icons/farm_and_charm/fertilizer.png" alt="" loading="lazy"><span class="slot-label">加工肥料</span></div><div class="slot empty"></div><div class="slot" title="加工肥料 (farm_and_charm:fertilizer)"><img class="mc-icon" src="../assets/icons/farm_and_charm/fertilizer.png" alt="" loading="lazy"><span class="slot-label">加工肥料</span></div><div class="slot" title="加工肥料 (farm_and_charm:fertilizer)"><img class="mc-icon" src="../assets/icons/farm_and_charm/fertilizer.png" alt="" loading="lazy"><span class="slot-label">加工肥料</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="堆肥 (farm_and_charm:compost)">
+            <img class="mc-icon" src="../assets/icons/farm_and_charm/compost.png" alt="" loading="lazy"><span class="slot-label">堆肥</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="レタス farm_and_charm:lettuce 作業台（定形） レタス入りの袋">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farm_and_charm:lettuce">レタス ×9</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レタス入りの袋 (farm_and_charm:lettuce_bag)"><img class="mc-icon" src="../assets/icons/farm_and_charm/lettuce_bag.png" alt="" loading="lazy"><span class="slot-label">レタス入りの袋</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="レタス ×9 (farm_and_charm:lettuce)">
+            <img class="mc-icon" src="../assets/icons/farm_and_charm/lettuce.png" alt="" loading="lazy"><span class="slot-label">レタス ×9</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ロースター farm_and_charm:roaster 作業台（定形） 鉄塊 鉄塊 鉄塊 鉄インゴット 鉄インゴット 鉄インゴット 鉄インゴット 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farm_and_charm:roaster">ロースター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄塊 (minecraft:iron_nugget)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="鉄塊 (minecraft:iron_nugget)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="鉄塊 (minecraft:iron_nugget)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ロースター (farm_and_charm:roaster)">
+            <img class="mc-icon" src="../assets/icons/farm_and_charm/roaster.png" alt="" loading="lazy"><span class="slot-label">ロースター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="トウモロコシ入りの袋 farm_and_charm:corn_bag 作業台（定形） トウモロコシ トウモロコシ トウモロコシ トウモロコシ トウモロコシ トウモロコシ トウモロコシ トウモロコシ トウモロコシ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farm_and_charm:corn_bag">トウモロコシ入りの袋</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="トウモロコシ (farm_and_charm:corn)"><img class="mc-icon" src="../assets/icons/farm_and_charm/corn.png" alt="" loading="lazy"><span class="slot-label">トウモロコシ</span></div><div class="slot" title="トウモロコシ (farm_and_charm:corn)"><img class="mc-icon" src="../assets/icons/farm_and_charm/corn.png" alt="" loading="lazy"><span class="slot-label">トウモロコシ</span></div><div class="slot" title="トウモロコシ (farm_and_charm:corn)"><img class="mc-icon" src="../assets/icons/farm_and_charm/corn.png" alt="" loading="lazy"><span class="slot-label">トウモロコシ</span></div><div class="slot" title="トウモロコシ (farm_and_charm:corn)"><img class="mc-icon" src="../assets/icons/farm_and_charm/corn.png" alt="" loading="lazy"><span class="slot-label">トウモロコシ</span></div><div class="slot" title="トウモロコシ (farm_and_charm:corn)"><img class="mc-icon" src="../assets/icons/farm_and_charm/corn.png" alt="" loading="lazy"><span class="slot-label">トウモロコシ</span></div><div class="slot" title="トウモロコシ (farm_and_charm:corn)"><img class="mc-icon" src="../assets/icons/farm_and_charm/corn.png" alt="" loading="lazy"><span class="slot-label">トウモロコシ</span></div><div class="slot" title="トウモロコシ (farm_and_charm:corn)"><img class="mc-icon" src="../assets/icons/farm_and_charm/corn.png" alt="" loading="lazy"><span class="slot-label">トウモロコシ</span></div><div class="slot" title="トウモロコシ (farm_and_charm:corn)"><img class="mc-icon" src="../assets/icons/farm_and_charm/corn.png" alt="" loading="lazy"><span class="slot-label">トウモロコシ</span></div><div class="slot" title="トウモロコシ (farm_and_charm:corn)"><img class="mc-icon" src="../assets/icons/farm_and_charm/corn.png" alt="" loading="lazy"><span class="slot-label">トウモロコシ</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="トウモロコシ入りの袋 (farm_and_charm:corn_bag)">
+            <img class="mc-icon" src="../assets/icons/farm_and_charm/corn_bag.png" alt="" loading="lazy"><span class="slot-label">トウモロコシ入りの袋</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="オート麦の俵 farm_and_charm:oat_ball 作業台（定形） オート麦 オート麦 オート麦 オート麦 オート麦 オート麦 オート麦 オート麦 オート麦">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farm_and_charm:oat_ball">オート麦の俵</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="オート麦 (farm_and_charm:oat)"><img class="mc-icon" src="../assets/icons/farm_and_charm/oat.png" alt="" loading="lazy"><span class="slot-label">オート麦</span></div><div class="slot" title="オート麦 (farm_and_charm:oat)"><img class="mc-icon" src="../assets/icons/farm_and_charm/oat.png" alt="" loading="lazy"><span class="slot-label">オート麦</span></div><div class="slot" title="オート麦 (farm_and_charm:oat)"><img class="mc-icon" src="../assets/icons/farm_and_charm/oat.png" alt="" loading="lazy"><span class="slot-label">オート麦</span></div><div class="slot" title="オート麦 (farm_and_charm:oat)"><img class="mc-icon" src="../assets/icons/farm_and_charm/oat.png" alt="" loading="lazy"><span class="slot-label">オート麦</span></div><div class="slot" title="オート麦 (farm_and_charm:oat)"><img class="mc-icon" src="../assets/icons/farm_and_charm/oat.png" alt="" loading="lazy"><span class="slot-label">オート麦</span></div><div class="slot" title="オート麦 (farm_and_charm:oat)"><img class="mc-icon" src="../assets/icons/farm_and_charm/oat.png" alt="" loading="lazy"><span class="slot-label">オート麦</span></div><div class="slot" title="オート麦 (farm_and_charm:oat)"><img class="mc-icon" src="../assets/icons/farm_and_charm/oat.png" alt="" loading="lazy"><span class="slot-label">オート麦</span></div><div class="slot" title="オート麦 (farm_and_charm:oat)"><img class="mc-icon" src="../assets/icons/farm_and_charm/oat.png" alt="" loading="lazy"><span class="slot-label">オート麦</span></div><div class="slot" title="オート麦 (farm_and_charm:oat)"><img class="mc-icon" src="../assets/icons/farm_and_charm/oat.png" alt="" loading="lazy"><span class="slot-label">オート麦</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="オート麦の俵 (farm_and_charm:oat_ball)">
+            <img class="mc-icon" src="../assets/icons/farm_and_charm/oat_ball.png" alt="" loading="lazy"><span class="slot-label">オート麦の俵</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ペットボウル farm_and_charm:pet_bowl 作業台（定形） 棒 棒 任意の木のハーフブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farm_and_charm:pet_bowl">ペットボウル</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="棒 (minecraft:stick)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot" title="棒 (minecraft:stick)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot" title="任意の木のハーフブロック (#minecraft:wooden_slabs)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の木のハーフブロック</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ペットボウル (farm_and_charm:pet_bowl)">
+            <img class="mc-icon" src="../assets/icons/farm_and_charm/pet_bowl.png" alt="" loading="lazy"><span class="slot-label">ペットボウル</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="小麦粉入りの袋 farm_and_charm:flour_bag 作業台（定形） 小麦粉 小麦粉 小麦粉 小麦粉 小麦粉 小麦粉 小麦粉 小麦粉 小麦粉">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farm_and_charm:flour_bag">小麦粉入りの袋</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="小麦粉 (farm_and_charm:flour)"><img class="mc-icon" src="../assets/icons/farm_and_charm/flour.png" alt="" loading="lazy"><span class="slot-label">小麦粉</span></div><div class="slot" title="小麦粉 (farm_and_charm:flour)"><img class="mc-icon" src="../assets/icons/farm_and_charm/flour.png" alt="" loading="lazy"><span class="slot-label">小麦粉</span></div><div class="slot" title="小麦粉 (farm_and_charm:flour)"><img class="mc-icon" src="../assets/icons/farm_and_charm/flour.png" alt="" loading="lazy"><span class="slot-label">小麦粉</span></div><div class="slot" title="小麦粉 (farm_and_charm:flour)"><img class="mc-icon" src="../assets/icons/farm_and_charm/flour.png" alt="" loading="lazy"><span class="slot-label">小麦粉</span></div><div class="slot" title="小麦粉 (farm_and_charm:flour)"><img class="mc-icon" src="../assets/icons/farm_and_charm/flour.png" alt="" loading="lazy"><span class="slot-label">小麦粉</span></div><div class="slot" title="小麦粉 (farm_and_charm:flour)"><img class="mc-icon" src="../assets/icons/farm_and_charm/flour.png" alt="" loading="lazy"><span class="slot-label">小麦粉</span></div><div class="slot" title="小麦粉 (farm_and_charm:flour)"><img class="mc-icon" src="../assets/icons/farm_and_charm/flour.png" alt="" loading="lazy"><span class="slot-label">小麦粉</span></div><div class="slot" title="小麦粉 (farm_and_charm:flour)"><img class="mc-icon" src="../assets/icons/farm_and_charm/flour.png" alt="" loading="lazy"><span class="slot-label">小麦粉</span></div><div class="slot" title="小麦粉 (farm_and_charm:flour)"><img class="mc-icon" src="../assets/icons/farm_and_charm/flour.png" alt="" loading="lazy"><span class="slot-label">小麦粉</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="小麦粉入りの袋 (farm_and_charm:flour_bag)">
+            <img class="mc-icon" src="../assets/icons/farm_and_charm/flour_bag.png" alt="" loading="lazy"><span class="slot-label">小麦粉入りの袋</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ニンジン minecraft:carrot 作業台（不定形） ニンジン入りの袋">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:carrot">ニンジン ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="farm_and_charm:carrot_bag"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/carrot_bag.png" alt="" loading="lazy"><span>ニンジン入りの袋</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:carrot"><img class="mc-icon-sm" src="../assets/icons/minecraft/carrot.png" alt="" loading="lazy"><span>ニンジン ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ジャガイモ minecraft:potato 作業台（不定形） ジャガイモ入りの袋">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:potato">ジャガイモ ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="farm_and_charm:potato_bag"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/potato_bag.png" alt="" loading="lazy"><span>ジャガイモ入りの袋</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:potato"><img class="mc-icon-sm" src="../assets/icons/minecraft/potato.png" alt="" loading="lazy"><span>ジャガイモ ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ビートルート minecraft:beetroot 作業台（不定形） ビートルート入りの袋">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:beetroot">ビートルート ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="farm_and_charm:beetroot_bag"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/beetroot_bag.png" alt="" loading="lazy"><span>ビートルート入りの袋</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:beetroot"><img class="mc-icon-sm" src="../assets/icons/minecraft/beetroot.png" alt="" loading="lazy"><span>ビートルート ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="トウモロコシの粒 farm_and_charm:kernels 作業台（不定形） トウモロコシ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farm_and_charm:kernels">トウモロコシの粒 ×3</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="farm_and_charm:corn"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/corn.png" alt="" loading="lazy"><span>トウモロコシ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farm_and_charm:kernels"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/kernels.png" alt="" loading="lazy"><span>トウモロコシの粒 ×3</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="オート麦の種 farm_and_charm:oat_seeds 作業台（不定形） wheat seeds ×2 骨粉 ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farm_and_charm:oat_seeds">オート麦の種 ×2</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:wheat_seeds"><img class="mc-icon-sm" src="../assets/icons/minecraft/wheat_seeds.png" alt="" loading="lazy"><span>Wheat Seeds ×2</span></span><span class="item-pill" title="minecraft:bone_meal"><img class="mc-icon-sm" src="../assets/icons/minecraft/bone_meal.png" alt="" loading="lazy"><span>骨粉 ×2</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farm_and_charm:oat_seeds"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/oat_seeds.png" alt="" loading="lazy"><span>オート麦の種 ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="トマトの種 farm_and_charm:tomato_seeds 作業台（不定形） トマト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farm_and_charm:tomato_seeds">トマトの種 ×3</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="farm_and_charm:tomato"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/tomato.png" alt="" loading="lazy"><span>トマト</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farm_and_charm:tomato_seeds"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/tomato_seeds.png" alt="" loading="lazy"><span>トマトの種 ×3</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="レタスの種 farm_and_charm:lettuce_seeds 作業台（不定形） レタス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farm_and_charm:lettuce_seeds">レタスの種 ×3</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="farm_and_charm:lettuce"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/lettuce.png" alt="" loading="lazy"><span>レタス</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farm_and_charm:lettuce_seeds"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/lettuce_seeds.png" alt="" loading="lazy"><span>レタスの種 ×3</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="イチゴの種 farm_and_charm:strawberry_seeds 作業台（不定形） イチゴ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farm_and_charm:strawberry_seeds">イチゴの種</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="farm_and_charm:strawberry"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/strawberry.png" alt="" loading="lazy"><span>イチゴ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farm_and_charm:strawberry_seeds"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/strawberry_seeds.png" alt="" loading="lazy"><span>イチゴの種</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="farmers breakfast farm_and_charm:farmers_breakfast 作業台（不定形） #bread ベーコンエッグ roasted corn">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farm_and_charm:farmers_breakfast">Farmers Breakfast</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#farm_and_charm:bread"><span>#bread</span></span><span class="item-pill" title="farm_and_charm:bacon_with_eggs"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/bacon_with_eggs.png" alt="" loading="lazy"><span>ベーコンエッグ</span></span><span class="item-pill" title="farm_and_charm:roasted_corn"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/roasted_corn.png" alt="" loading="lazy"><span>Roasted Corn</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farm_and_charm:farmers_breakfast"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/farmers_breakfast.png" alt="" loading="lazy"><span>Farmers Breakfast</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crafting shapeless" data-search="オート麦 farm_and_charm:oat crafting shapeless オート麦の俵">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farm_and_charm:oat">オート麦 ×9</span>
+        <span class="badge">crafting shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="farm_and_charm:oat_ball"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/oat_ball.png" alt="" loading="lazy"><span>オート麦の俵</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farm_and_charm:oat"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/oat.png" alt="" loading="lazy"><span>オート麦 ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crafting shapeless" data-search="トウモロコシ farm_and_charm:corn crafting shapeless トウモロコシ入りの袋">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farm_and_charm:corn">トウモロコシ ×9</span>
+        <span class="badge">crafting shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="farm_and_charm:corn_bag"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/corn_bag.png" alt="" loading="lazy"><span>トウモロコシ入りの袋</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farm_and_charm:corn"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/corn.png" alt="" loading="lazy"><span>トウモロコシ ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crafting shapeless" data-search="小麦粉 farm_and_charm:flour crafting shapeless 小麦粉入りの袋">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farm_and_charm:flour">小麦粉 ×9</span>
+        <span class="badge">crafting shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="farm_and_charm:flour_bag"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/flour_bag.png" alt="" loading="lazy"><span>小麦粉入りの袋</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farm_and_charm:flour"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/flour.png" alt="" loading="lazy"><span>小麦粉 ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crafting shapeless" data-search="タマネギ farm_and_charm:onion crafting shapeless タマネギ入りの袋">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farm_and_charm:onion">タマネギ ×9</span>
+        <span class="badge">crafting shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="farm_and_charm:onion_bag"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/onion_bag.png" alt="" loading="lazy"><span>タマネギ入りの袋</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farm_and_charm:onion"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/onion.png" alt="" loading="lazy"><span>タマネギ ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crafting shapeless" data-search="大麦 farm_and_charm:barley crafting shapeless 大麦の俵">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farm_and_charm:barley">大麦 ×9</span>
+        <span class="badge">crafting shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="farm_and_charm:barley_ball"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/barley_ball.png" alt="" loading="lazy"><span>大麦の俵</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farm_and_charm:barley"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/barley.png" alt="" loading="lazy"><span>大麦 ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crafting shapeless" data-search="キャットフード farm_and_charm:cat_food crafting shapeless キャットフードの袋">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farm_and_charm:cat_food">キャットフード ×9</span>
+        <span class="badge">crafting shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="farm_and_charm:cat_food_bag"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/cat_food_bag.png" alt="" loading="lazy"><span>キャットフードの袋</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farm_and_charm:cat_food"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/cat_food.png" alt="" loading="lazy"><span>キャットフード ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crafting shapeless" data-search="ドッグフード farm_and_charm:dog_food crafting shapeless ドッグフードの袋">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farm_and_charm:dog_food">ドッグフード ×9</span>
+        <span class="badge">crafting shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="farm_and_charm:dog_food_bag"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/dog_food_bag.png" alt="" loading="lazy"><span>ドッグフードの袋</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farm_and_charm:dog_food"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/dog_food.png" alt="" loading="lazy"><span>ドッグフード ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crafting shapeless" data-search="ニワトリのエサ farm_and_charm:chicken_feed crafting shapeless #wheat ×2 ニンジン ×2 wheat seeds ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farm_and_charm:chicken_feed">ニワトリのエサ ×3</span>
+        <span class="badge">crafting shapeless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#farm_and_charm:wheat"><span>#wheat ×2</span></span><span class="item-pill" title="minecraft:carrot"><img class="mc-icon-sm" src="../assets/icons/minecraft/carrot.png" alt="" loading="lazy"><span>ニンジン ×2</span></span><span class="item-pill" title="minecraft:wheat_seeds"><img class="mc-icon-sm" src="../assets/icons/minecraft/wheat_seeds.png" alt="" loading="lazy"><span>Wheat Seeds ×2</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farm_and_charm:chicken_feed"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/chicken_feed.png" alt="" loading="lazy"><span>ニワトリのエサ ×3</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crafting bowl" data-search="パン生地 farm_and_charm:dough crafting bowl #flour イースト #water bottles">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farm_and_charm:dough">パン生地 ×5</span>
+        <span class="badge">crafting bowl</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#farm_and_charm:flour"><span>#flour</span></span><span class="item-pill" title="farm_and_charm:yeast"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/yeast.png" alt="" loading="lazy"><span>イースト</span></span><span class="item-pill" title="#farm_and_charm:water_bottles"><span>#water bottles</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farm_and_charm:dough"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/dough.png" alt="" loading="lazy"><span>パン生地 ×5</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crafting bowl" data-search="バター farm_and_charm:butter crafting bowl #milk">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farm_and_charm:butter">バター ×4</span>
+        <span class="badge">crafting bowl</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#farm_and_charm:milk"><span>#milk</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farm_and_charm:butter"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/butter.png" alt="" loading="lazy"><span>バター ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crafting bowl" data-search="キャットフード farm_and_charm:cat_food crafting bowl #cooked beef #raw fishes #raw chicken #raw pork">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farm_and_charm:cat_food">キャットフード ×6</span>
+        <span class="badge">crafting bowl</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#farm_and_charm:cooked_beef"><span>#cooked beef</span></span><span class="item-pill" title="#farm_and_charm:raw_fishes"><span>#raw fishes</span></span><span class="item-pill" title="#farm_and_charm:raw_chicken"><span>#raw chicken</span></span><span class="item-pill" title="#farm_and_charm:raw_pork"><span>#raw pork</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farm_and_charm:cat_food"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/cat_food.png" alt="" loading="lazy"><span>キャットフード ×6</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crafting bowl" data-search="ドッグフード farm_and_charm:dog_food crafting bowl #cooked beef #raw beef #bones">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farm_and_charm:dog_food">ドッグフード ×4</span>
+        <span class="badge">crafting bowl</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#farm_and_charm:cooked_beef"><span>#cooked beef</span></span><span class="item-pill" title="#farm_and_charm:raw_beef"><span>#raw beef</span></span><span class="item-pill" title="#farm_and_charm:bones"><span>#bones</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farm_and_charm:dog_food"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/dog_food.png" alt="" loading="lazy"><span>ドッグフード ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crafting bowl" data-search="農家風サラダ farm_and_charm:farmer_salad crafting bowl #tomato #onion #cabbage #strawberry">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farm_and_charm:farmer_salad">農家風サラダ ×2</span>
+        <span class="badge">crafting bowl</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#farm_and_charm:tomato"><span>#tomato</span></span><span class="item-pill" title="#farm_and_charm:onion"><span>#onion</span></span><span class="item-pill" title="#farm_and_charm:cabbage"><span>#cabbage</span></span><span class="item-pill" title="#farm_and_charm:strawberry"><span>#strawberry</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farm_and_charm:farmer_salad"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/farmer_salad.png" alt="" loading="lazy"><span>農家風サラダ ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crafting bowl" data-search="イチゴ入りオートミール farm_and_charm:oatmeal_with_strawberries crafting bowl #milk #oat #strawberry">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farm_and_charm:oatmeal_with_strawberries">イチゴ入りオートミール ×2</span>
+        <span class="badge">crafting bowl</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#farm_and_charm:milk"><span>#milk</span></span><span class="item-pill" title="#farm_and_charm:oat"><span>#oat</span></span><span class="item-pill" title="#farm_and_charm:strawberry"><span>#strawberry</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farm_and_charm:oatmeal_with_strawberries"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/oatmeal_with_strawberries.png" alt="" loading="lazy"><span>イチゴ入りオートミール ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="drying" data-search="骨粉 minecraft:bone_meal drying 野生の大麦">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:bone_meal">骨粉</span>
+        <span class="badge">drying</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="farm_and_charm:wild_barley"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/wild_barley.png" alt="" loading="lazy"><span>野生の大麦</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:bone_meal"><img class="mc-icon-sm" src="../assets/icons/minecraft/bone_meal.png" alt="" loading="lazy"><span>骨粉</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="drying" data-search="骨粉 minecraft:bone_meal drying 野生のビートルート">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:bone_meal">骨粉</span>
+        <span class="badge">drying</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="farm_and_charm:wild_beetroots"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/wild_beetroots.png" alt="" loading="lazy"><span>野生のビートルート</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:bone_meal"><img class="mc-icon-sm" src="../assets/icons/minecraft/bone_meal.png" alt="" loading="lazy"><span>骨粉</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="drying" data-search="骨粉 minecraft:bone_meal drying 野生のニンジン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:bone_meal">骨粉</span>
+        <span class="badge">drying</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="farm_and_charm:wild_carrots"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/wild_carrots.png" alt="" loading="lazy"><span>野生のニンジン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:bone_meal"><img class="mc-icon-sm" src="../assets/icons/minecraft/bone_meal.png" alt="" loading="lazy"><span>骨粉</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="drying" data-search="骨粉 minecraft:bone_meal drying 野生のトウモロコシ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:bone_meal">骨粉</span>
+        <span class="badge">drying</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="farm_and_charm:wild_corn"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/wild_corn.png" alt="" loading="lazy"><span>野生のトウモロコシ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:bone_meal"><img class="mc-icon-sm" src="../assets/icons/minecraft/bone_meal.png" alt="" loading="lazy"><span>骨粉</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="drying" data-search="骨粉 minecraft:bone_meal drying 野生のエンマー小麦">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:bone_meal">骨粉</span>
+        <span class="badge">drying</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="farm_and_charm:wild_emmer"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/wild_emmer.png" alt="" loading="lazy"><span>野生のエンマー小麦</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:bone_meal"><img class="mc-icon-sm" src="../assets/icons/minecraft/bone_meal.png" alt="" loading="lazy"><span>骨粉</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="farmer_s_cutting_oh_the_biomes_we_ve_gone.html">Farmer&#x27;s Cutting: Oh The Biomes We&#x27;ve Gone</a><a class="chip" href="letsdocompat.html">[Let&#x27;s Do Addon] Compat</a><a class="chip" href="beachparty.html">[Let&#x27;s Do] Beachparty</a><a class="chip" href="brewery.html">[Let&#x27;s Do] Brewery</a><a class="chip" href="herbalbrews.html">[Let&#x27;s Do] HerbalBrews</a><a class="chip" href="vinery.html">[Let&#x27;s Do] Vinery</a><a class="chip" href="animal_feeding_trough.html">Animal Feeding Trough</a><a class="chip" href="appleskin.html">AppleSkin</a><a class="chip" href="aquaculture.html">Aquaculture 2</a><a class="chip" href="arsdelight.html">Ars Nouveau&#x27;s Flavors &amp; Delight</a><a class="chip" href="autochefsdelight.html">Autochef&#x27;s Delight</a><a class="chip" href="barbequesdelight.html">Barbeque&#x27;s Delight</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

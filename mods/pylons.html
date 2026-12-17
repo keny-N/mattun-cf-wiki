@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pylons | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 技術・工業（機械・電力） / <strong>Pylons</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">技術・工業（機械・電力）</span>
+      <h1>Pylons</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">収穫・ポーション効果永続化・モブ追放・チャンク読み込みなどを行う各種パイロンを追加</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>pylons</code></div>
+        <div class="meta-item"><span>バージョン</span><code>5.4.2</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>44 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>なし（単独動作または標準APIのみ）</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>pylons-1.21.1-5.4.2.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 13 / 44 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 44 件のうち、代表的な 13 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">13</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (10)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (3)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="モブフィルター pylons:mob_filter 作業台（定形） cyan terracotta #dyes/green cyan terracotta ガラスブロック #ingots/netherite ガラスブロック ガラスブロック ガラスブロック ガラスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pylons:mob_filter">モブフィルター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Cyan Terracotta (minecraft:cyan_terracotta)"><img class="mc-icon" src="../assets/icons/minecraft/cyan_terracotta.png" alt="" loading="lazy"><span class="slot-label">Cyan Terracotta</span></div><div class="slot" title="#dyes/green (#c:dyes/green)"><span class="slot-label">#dyes/green</span></div><div class="slot" title="Cyan Terracotta (minecraft:cyan_terracotta)"><img class="mc-icon" src="../assets/icons/minecraft/cyan_terracotta.png" alt="" loading="lazy"><span class="slot-label">Cyan Terracotta</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="#ingots/netherite (#c:ingots/netherite)"><span class="slot-label">#ingots/netherite</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="モブフィルター (pylons:mob_filter)">
+            <img class="mc-icon" src="../assets/icons/pylons/mob_filter.png" alt="" loading="lazy"><span class="slot-label">モブフィルター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ブロックフィルター pylons:block_filter 作業台（定形） cyan terracotta #dyes/green cyan terracotta ガラスブロック ハニカム ガラスブロック ガラスブロック ガラスブロック ガラスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pylons:block_filter">ブロックフィルター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Cyan Terracotta (minecraft:cyan_terracotta)"><img class="mc-icon" src="../assets/icons/minecraft/cyan_terracotta.png" alt="" loading="lazy"><span class="slot-label">Cyan Terracotta</span></div><div class="slot" title="#dyes/green (#c:dyes/green)"><span class="slot-label">#dyes/green</span></div><div class="slot" title="Cyan Terracotta (minecraft:cyan_terracotta)"><img class="mc-icon" src="../assets/icons/minecraft/cyan_terracotta.png" alt="" loading="lazy"><span class="slot-label">Cyan Terracotta</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="ハニカム (minecraft:honeycomb)"><img class="mc-icon" src="../assets/icons/minecraft/honeycomb.png" alt="" loading="lazy"><span class="slot-label">ハニカム</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ブロックフィルター (pylons:block_filter)">
+            <img class="mc-icon" src="../assets/icons/pylons/block_filter.png" alt="" loading="lazy"><span class="slot-label">ブロックフィルター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="プレイヤーフィルター pylons:player_filter 作業台（定形） cyan terracotta #dyes/green cyan terracotta ガラスブロック ダイヤモンド ガラスブロック ガラスブロック ガラスブロック ガラスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pylons:player_filter">プレイヤーフィルター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Cyan Terracotta (minecraft:cyan_terracotta)"><img class="mc-icon" src="../assets/icons/minecraft/cyan_terracotta.png" alt="" loading="lazy"><span class="slot-label">Cyan Terracotta</span></div><div class="slot" title="#dyes/green (#c:dyes/green)"><span class="slot-label">#dyes/green</span></div><div class="slot" title="Cyan Terracotta (minecraft:cyan_terracotta)"><img class="mc-icon" src="../assets/icons/minecraft/cyan_terracotta.png" alt="" loading="lazy"><span class="slot-label">Cyan Terracotta</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="ダイヤモンド (#c:gems/diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="プレイヤーフィルター (pylons:player_filter)">
+            <img class="mc-icon" src="../assets/icons/pylons/player_filter.png" alt="" loading="lazy"><span class="slot-label">プレイヤーフィルター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ポーションフィルター pylons:potion_filter 作業台（定形） cyan terracotta #dyes/green cyan terracotta ガラスブロック エメラルド ガラスブロック ガラスブロック ガラスブロック ガラスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pylons:potion_filter">ポーションフィルター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Cyan Terracotta (minecraft:cyan_terracotta)"><img class="mc-icon" src="../assets/icons/minecraft/cyan_terracotta.png" alt="" loading="lazy"><span class="slot-label">Cyan Terracotta</span></div><div class="slot" title="#dyes/green (#c:dyes/green)"><span class="slot-label">#dyes/green</span></div><div class="slot" title="Cyan Terracotta (minecraft:cyan_terracotta)"><img class="mc-icon" src="../assets/icons/minecraft/cyan_terracotta.png" alt="" loading="lazy"><span class="slot-label">Cyan Terracotta</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="エメラルド (#c:gems/emerald)"><img class="mc-icon" src="../assets/icons/minecraft/emerald.png" alt="" loading="lazy"><span class="slot-label">エメラルド</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ポーションフィルター (pylons:potion_filter)">
+            <img class="mc-icon" src="../assets/icons/pylons/potion_filter.png" alt="" loading="lazy"><span class="slot-label">ポーションフィルター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="インフュージョン・パイロン pylons:infusion_pylon 作業台（定形） quartz slab quartz slab quartz slab 鉄格子 emerald block 鉄格子 polished blackstone polished blackstone polished blackstone">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pylons:infusion_pylon">インフュージョン・パイロン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Quartz Slab (minecraft:quartz_slab)"><img class="mc-icon" src="../assets/icons/minecraft/quartz_slab.png" alt="" loading="lazy"><span class="slot-label">Quartz Slab</span></div><div class="slot" title="Quartz Slab (minecraft:quartz_slab)"><img class="mc-icon" src="../assets/icons/minecraft/quartz_slab.png" alt="" loading="lazy"><span class="slot-label">Quartz Slab</span></div><div class="slot" title="Quartz Slab (minecraft:quartz_slab)"><img class="mc-icon" src="../assets/icons/minecraft/quartz_slab.png" alt="" loading="lazy"><span class="slot-label">Quartz Slab</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="Emerald Block (minecraft:emerald_block)"><img class="mc-icon" src="../assets/icons/minecraft/emerald_block.png" alt="" loading="lazy"><span class="slot-label">Emerald Block</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="Polished Blackstone (minecraft:polished_blackstone)"><img class="mc-icon" src="../assets/icons/minecraft/polished_blackstone.png" alt="" loading="lazy"><span class="slot-label">Polished Blackstone</span></div><div class="slot" title="Polished Blackstone (minecraft:polished_blackstone)"><img class="mc-icon" src="../assets/icons/minecraft/polished_blackstone.png" alt="" loading="lazy"><span class="slot-label">Polished Blackstone</span></div><div class="slot" title="Polished Blackstone (minecraft:polished_blackstone)"><img class="mc-icon" src="../assets/icons/minecraft/polished_blackstone.png" alt="" loading="lazy"><span class="slot-label">Polished Blackstone</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="インフュージョン・パイロン (pylons:infusion_pylon)">
+            <img class="mc-icon" src="../assets/icons/pylons/infusion_pylon.png" alt="" loading="lazy"><span class="slot-label">インフュージョン・パイロン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="追放のパイロン pylons:expulsion_pylon 作業台（定形） quartz slab quartz slab quartz slab 鉄格子 ダイヤモンドブロック 鉄格子 polished blackstone polished blackstone polished blackstone">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pylons:expulsion_pylon">追放のパイロン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Quartz Slab (minecraft:quartz_slab)"><img class="mc-icon" src="../assets/icons/minecraft/quartz_slab.png" alt="" loading="lazy"><span class="slot-label">Quartz Slab</span></div><div class="slot" title="Quartz Slab (minecraft:quartz_slab)"><img class="mc-icon" src="../assets/icons/minecraft/quartz_slab.png" alt="" loading="lazy"><span class="slot-label">Quartz Slab</span></div><div class="slot" title="Quartz Slab (minecraft:quartz_slab)"><img class="mc-icon" src="../assets/icons/minecraft/quartz_slab.png" alt="" loading="lazy"><span class="slot-label">Quartz Slab</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="ダイヤモンドブロック (minecraft:diamond_block)"><img class="mc-icon" src="../assets/icons/minecraft/diamond_block.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンドブロック</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="Polished Blackstone (minecraft:polished_blackstone)"><img class="mc-icon" src="../assets/icons/minecraft/polished_blackstone.png" alt="" loading="lazy"><span class="slot-label">Polished Blackstone</span></div><div class="slot" title="Polished Blackstone (minecraft:polished_blackstone)"><img class="mc-icon" src="../assets/icons/minecraft/polished_blackstone.png" alt="" loading="lazy"><span class="slot-label">Polished Blackstone</span></div><div class="slot" title="Polished Blackstone (minecraft:polished_blackstone)"><img class="mc-icon" src="../assets/icons/minecraft/polished_blackstone.png" alt="" loading="lazy"><span class="slot-label">Polished Blackstone</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="追放のパイロン (pylons:expulsion_pylon)">
+            <img class="mc-icon" src="../assets/icons/pylons/expulsion_pylon.png" alt="" loading="lazy"><span class="slot-label">追放のパイロン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ハーベスター・パイロン pylons:harvester_pylon 作業台（定形） quartz slab quartz slab quartz slab 鉄格子 干草の俵 鉄格子 polished blackstone polished blackstone polished blackstone">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pylons:harvester_pylon">ハーベスター・パイロン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Quartz Slab (minecraft:quartz_slab)"><img class="mc-icon" src="../assets/icons/minecraft/quartz_slab.png" alt="" loading="lazy"><span class="slot-label">Quartz Slab</span></div><div class="slot" title="Quartz Slab (minecraft:quartz_slab)"><img class="mc-icon" src="../assets/icons/minecraft/quartz_slab.png" alt="" loading="lazy"><span class="slot-label">Quartz Slab</span></div><div class="slot" title="Quartz Slab (minecraft:quartz_slab)"><img class="mc-icon" src="../assets/icons/minecraft/quartz_slab.png" alt="" loading="lazy"><span class="slot-label">Quartz Slab</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="干草の俵 (minecraft:hay_block)"><img class="mc-icon" src="../assets/icons/minecraft/hay_block.png" alt="" loading="lazy"><span class="slot-label">干草の俵</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="Polished Blackstone (minecraft:polished_blackstone)"><img class="mc-icon" src="../assets/icons/minecraft/polished_blackstone.png" alt="" loading="lazy"><span class="slot-label">Polished Blackstone</span></div><div class="slot" title="Polished Blackstone (minecraft:polished_blackstone)"><img class="mc-icon" src="../assets/icons/minecraft/polished_blackstone.png" alt="" loading="lazy"><span class="slot-label">Polished Blackstone</span></div><div class="slot" title="Polished Blackstone (minecraft:polished_blackstone)"><img class="mc-icon" src="../assets/icons/minecraft/polished_blackstone.png" alt="" loading="lazy"><span class="slot-label">Polished Blackstone</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ハーベスター・パイロン (pylons:harvester_pylon)">
+            <img class="mc-icon" src="../assets/icons/pylons/harvester_pylon.png" alt="" loading="lazy"><span class="slot-label">ハーベスター・パイロン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ライフレスフィルター pylons:lifeless_filter 作業台（定形） cyan terracotta #dyes/green cyan terracotta ガラスブロック #nether stars ガラスブロック ガラスブロック ガラスブロック ガラスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pylons:lifeless_filter">ライフレスフィルター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Cyan Terracotta (minecraft:cyan_terracotta)"><img class="mc-icon" src="../assets/icons/minecraft/cyan_terracotta.png" alt="" loading="lazy"><span class="slot-label">Cyan Terracotta</span></div><div class="slot" title="#dyes/green (#c:dyes/green)"><span class="slot-label">#dyes/green</span></div><div class="slot" title="Cyan Terracotta (minecraft:cyan_terracotta)"><img class="mc-icon" src="../assets/icons/minecraft/cyan_terracotta.png" alt="" loading="lazy"><span class="slot-label">Cyan Terracotta</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="#nether stars (#c:nether_stars)"><span class="slot-label">#nether stars</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ライフレスフィルター (pylons:lifeless_filter)">
+            <img class="mc-icon" src="../assets/icons/pylons/lifeless_filter.png" alt="" loading="lazy"><span class="slot-label">ライフレスフィルター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="防護パイロン pylons:protection_pylon 作業台（定形） quartz slab quartz slab quartz slab 鉄格子 honeycomb block 鉄格子 polished blackstone polished blackstone polished blackstone">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pylons:protection_pylon">防護パイロン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Quartz Slab (minecraft:quartz_slab)"><img class="mc-icon" src="../assets/icons/minecraft/quartz_slab.png" alt="" loading="lazy"><span class="slot-label">Quartz Slab</span></div><div class="slot" title="Quartz Slab (minecraft:quartz_slab)"><img class="mc-icon" src="../assets/icons/minecraft/quartz_slab.png" alt="" loading="lazy"><span class="slot-label">Quartz Slab</span></div><div class="slot" title="Quartz Slab (minecraft:quartz_slab)"><img class="mc-icon" src="../assets/icons/minecraft/quartz_slab.png" alt="" loading="lazy"><span class="slot-label">Quartz Slab</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="Honeycomb Block (minecraft:honeycomb_block)"><img class="mc-icon" src="../assets/icons/minecraft/honeycomb_block.png" alt="" loading="lazy"><span class="slot-label">Honeycomb Block</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="Polished Blackstone (minecraft:polished_blackstone)"><img class="mc-icon" src="../assets/icons/minecraft/polished_blackstone.png" alt="" loading="lazy"><span class="slot-label">Polished Blackstone</span></div><div class="slot" title="Polished Blackstone (minecraft:polished_blackstone)"><img class="mc-icon" src="../assets/icons/minecraft/polished_blackstone.png" alt="" loading="lazy"><span class="slot-label">Polished Blackstone</span></div><div class="slot" title="Polished Blackstone (minecraft:polished_blackstone)"><img class="mc-icon" src="../assets/icons/minecraft/polished_blackstone.png" alt="" loading="lazy"><span class="slot-label">Polished Blackstone</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="防護パイロン (pylons:protection_pylon)">
+            <img class="mc-icon" src="../assets/icons/pylons/protection_pylon.png" alt="" loading="lazy"><span class="slot-label">防護パイロン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="禁止パイロン pylons:interdiction_pylon 作業台（定形） quartz slab quartz slab quartz slab 鉄格子 netherite block 鉄格子 polished blackstone polished blackstone polished blackstone">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pylons:interdiction_pylon">禁止パイロン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Quartz Slab (minecraft:quartz_slab)"><img class="mc-icon" src="../assets/icons/minecraft/quartz_slab.png" alt="" loading="lazy"><span class="slot-label">Quartz Slab</span></div><div class="slot" title="Quartz Slab (minecraft:quartz_slab)"><img class="mc-icon" src="../assets/icons/minecraft/quartz_slab.png" alt="" loading="lazy"><span class="slot-label">Quartz Slab</span></div><div class="slot" title="Quartz Slab (minecraft:quartz_slab)"><img class="mc-icon" src="../assets/icons/minecraft/quartz_slab.png" alt="" loading="lazy"><span class="slot-label">Quartz Slab</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="Netherite Block (minecraft:netherite_block)"><img class="mc-icon" src="../assets/icons/minecraft/netherite_block.png" alt="" loading="lazy"><span class="slot-label">Netherite Block</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="Polished Blackstone (minecraft:polished_blackstone)"><img class="mc-icon" src="../assets/icons/minecraft/polished_blackstone.png" alt="" loading="lazy"><span class="slot-label">Polished Blackstone</span></div><div class="slot" title="Polished Blackstone (minecraft:polished_blackstone)"><img class="mc-icon" src="../assets/icons/minecraft/polished_blackstone.png" alt="" loading="lazy"><span class="slot-label">Polished Blackstone</span></div><div class="slot" title="Polished Blackstone (minecraft:polished_blackstone)"><img class="mc-icon" src="../assets/icons/minecraft/polished_blackstone.png" alt="" loading="lazy"><span class="slot-label">Polished Blackstone</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="禁止パイロン (pylons:interdiction_pylon)">
+            <img class="mc-icon" src="../assets/icons/pylons/interdiction_pylon.png" alt="" loading="lazy"><span class="slot-label">禁止パイロン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="モブフィルター pylons:mob_filter 作業台（不定形） モブフィルター">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pylons:mob_filter">モブフィルター</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="pylons:mob_filter"><img class="mc-icon-sm" src="../assets/icons/pylons/mob_filter.png" alt="" loading="lazy"><span>モブフィルター</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="pylons:mob_filter"><img class="mc-icon-sm" src="../assets/icons/pylons/mob_filter.png" alt="" loading="lazy"><span>モブフィルター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="プレイヤーフィルター pylons:player_filter 作業台（不定形） プレイヤーフィルター">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pylons:player_filter">プレイヤーフィルター</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="pylons:player_filter"><img class="mc-icon-sm" src="../assets/icons/pylons/player_filter.png" alt="" loading="lazy"><span>プレイヤーフィルター</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="pylons:player_filter"><img class="mc-icon-sm" src="../assets/icons/pylons/player_filter.png" alt="" loading="lazy"><span>プレイヤーフィルター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ポーションフィルター pylons:potion_filter 作業台（不定形） ポーションフィルター">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pylons:potion_filter">ポーションフィルター</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="pylons:potion_filter"><img class="mc-icon-sm" src="../assets/icons/pylons/potion_filter.png" alt="" loading="lazy"><span>ポーションフィルター</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="pylons:potion_filter"><img class="mc-icon-sm" src="../assets/icons/pylons/potion_filter.png" alt="" loading="lazy"><span>ポーションフィルター</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="actuallyadditions.html">Actually Additions</a><a class="chip" href="advancedperipherals.html">Advanced Peripherals</a><a class="chip" href="computercraft.html">CC: Tweaked</a><a class="chip" href="cfm_wap.html">CFM Refurbished: Watt about Power?</a><a class="chip" href="cognition.html">Cognition</a><a class="chip" href="compactmachines.html">Compact Machines</a><a class="chip" href="create.html">Create</a><a class="chip" href="createaddition.html">Create Crafts &amp; Additions</a><a class="chip" href="createdeco.html">Create Deco</a><a class="chip" href="createcasing.html">Create Encased</a><a class="chip" href="createultimine.html">Create Ultimine</a><a class="chip" href="bellsandwhistles.html">Create: Bells &amp; Whistles</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animus: NeoVitae | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 魔法 / <strong>Animus: NeoVitae</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">魔法</span>
+      <h1>Animus: NeoVitae</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">Neo Vitaeに新たなツール・自動化・儀式メカニズムを追加するアドオン</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>animusnv</code></div>
+        <div class="meta-item"><span>バージョン</span><code>5.2.12</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>108 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>neovitae, modonomicon, geckolib, jei, curios, ars_nouveau, irons_spellbooks, malum, evilcraft</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>animusnv-1.21.1-5.2.12.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 31 / 108 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 108 件のうち、代表的な 31 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">31</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (12)</button><button class="chip type-chip" data-type="ara vitae recipe">ara vitae recipe (12)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (3)</button><button class="chip type-chip" data-type="石切台">石切台 (2)</button><button class="chip type-chip" data-type="alchemytable">alchemytable (2)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="鉄のやり animusnv:spear_iron 作業台（定形） 鉄インゴット 鉄インゴット 鉄インゴット 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animusnv:spear_iron">鉄のやり</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="鉄のやり (animusnv:spear_iron)">
+            <img class="mc-icon" src="../assets/icons/animusnv/spear_iron.png" alt="" loading="lazy"><span class="slot-label">鉄のやり</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="アーケイン・ルーン animusnv:arcane_rune 作業台（定形） 石 タブラ・ラサ 石 ソースジェム ブランクルーン ソースジェム 石 タブラ・ラサ 石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animusnv:arcane_rune">アーケイン・ルーン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="石 (#c:stones)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="タブラ・ラサ (neovitae:tabula_rasa)"><img class="mc-icon" src="../assets/icons/neovitae/tabula_rasa.png" alt="" loading="lazy"><span class="slot-label">タブラ・ラサ</span></div><div class="slot" title="石 (#c:stones)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="ソースジェム (ars_nouveau:source_gem)"><img class="mc-icon" src="../assets/icons/ars_nouveau/source_gem.png" alt="" loading="lazy"><span class="slot-label">ソースジェム</span></div><div class="slot" title="ブランクルーン (neovitae:rune_blank)"><img class="mc-icon" src="../assets/icons/neovitae/rune_blank.png" alt="" loading="lazy"><span class="slot-label">ブランクルーン</span></div><div class="slot" title="ソースジェム (ars_nouveau:source_gem)"><img class="mc-icon" src="../assets/icons/ars_nouveau/source_gem.png" alt="" loading="lazy"><span class="slot-label">ソースジェム</span></div><div class="slot" title="石 (#c:stones)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="タブラ・ラサ (neovitae:tabula_rasa)"><img class="mc-icon" src="../assets/icons/neovitae/tabula_rasa.png" alt="" loading="lazy"><span class="slot-label">タブラ・ラサ</span></div><div class="slot" title="石 (#c:stones)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="アーケイン・ルーン (animusnv:arcane_rune)">
+            <img class="mc-icon" src="../assets/icons/animusnv/arcane_rune.png" alt="" loading="lazy"><span class="slot-label">アーケイン・ルーン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ダイヤモンドのやり animusnv:spear_diamond 作業台（定形） ダイヤモンド ダイヤモンド ダイヤモンド 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animusnv:spear_diamond">ダイヤモンドのやり</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="ダイヤモンド (#c:gems/diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot empty"></div><div class="slot" title="ダイヤモンド (#c:gems/diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot empty"></div><div class="slot" title="ダイヤモンド (#c:gems/diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ダイヤモンドのやり (animusnv:spear_diamond)">
+            <img class="mc-icon" src="../assets/icons/animusnv/spear_diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンドのやり</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ウィルフルストーン animusnv:willful_stone 作業台（定形） #willful stones #willful stones #willful stones #willful stones #dyes/gray #willful stones #willful stones #willful stones #willful stones">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animusnv:willful_stone">ウィルフルストーン ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#dyes/gray (#c:dyes/gray)"><span class="slot-label">#dyes/gray</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ウィルフルストーン ×8 (animusnv:willful_stone)">
+            <img class="mc-icon" src="../assets/icons/animusnv/willful_stone.png" alt="" loading="lazy"><span class="slot-label">ウィルフルストーン ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="赤い意志の石 animusnv:willful_stone_red 作業台（定形） #willful stones #willful stones #willful stones #willful stones #dyes/red #willful stones #willful stones #willful stones #willful stones">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animusnv:willful_stone_red">赤い意志の石 ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#dyes/red (#c:dyes/red)"><span class="slot-label">#dyes/red</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="赤い意志の石 ×8 (animusnv:willful_stone_red)">
+            <img class="mc-icon" src="../assets/icons/animusnv/willful_stone_red.png" alt="" loading="lazy"><span class="slot-label">赤い意志の石 ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="青い意志の石 animusnv:willful_stone_blue 作業台（定形） #willful stones #willful stones #willful stones #willful stones #dyes/blue #willful stones #willful stones #willful stones #willful stones">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animusnv:willful_stone_blue">青い意志の石 ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#dyes/blue (#c:dyes/blue)"><span class="slot-label">#dyes/blue</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="青い意志の石 ×8 (animusnv:willful_stone_blue)">
+            <img class="mc-icon" src="../assets/icons/animusnv/willful_stone_blue.png" alt="" loading="lazy"><span class="slot-label">青い意志の石 ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="シアンのウィルフルストーン animusnv:willful_stone_cyan 作業台（定形） #willful stones #willful stones #willful stones #willful stones #dyes/cyan #willful stones #willful stones #willful stones #willful stones">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animusnv:willful_stone_cyan">シアンのウィルフルストーン ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#dyes/cyan (#c:dyes/cyan)"><span class="slot-label">#dyes/cyan</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="シアンのウィルフルストーン ×8 (animusnv:willful_stone_cyan)">
+            <img class="mc-icon" src="../assets/icons/animusnv/willful_stone_cyan.png" alt="" loading="lazy"><span class="slot-label">シアンのウィルフルストーン ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ライム・ウィルフルストーン animusnv:willful_stone_lime 作業台（定形） #willful stones #willful stones #willful stones #willful stones #dyes/lime #willful stones #willful stones #willful stones #willful stones">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animusnv:willful_stone_lime">ライム・ウィルフルストーン ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#dyes/lime (#c:dyes/lime)"><span class="slot-label">#dyes/lime</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ライム・ウィルフルストーン ×8 (animusnv:willful_stone_lime)">
+            <img class="mc-icon" src="../assets/icons/animusnv/willful_stone_lime.png" alt="" loading="lazy"><span class="slot-label">ライム・ウィルフルストーン ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ピンクのウィルフルストーン animusnv:willful_stone_pink 作業台（定形） #willful stones #willful stones #willful stones #willful stones #dyes/pink #willful stones #willful stones #willful stones #willful stones">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animusnv:willful_stone_pink">ピンクのウィルフルストーン ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#dyes/pink (#c:dyes/pink)"><span class="slot-label">#dyes/pink</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ピンクのウィルフルストーン ×8 (animusnv:willful_stone_pink)">
+            <img class="mc-icon" src="../assets/icons/animusnv/willful_stone_pink.png" alt="" loading="lazy"><span class="slot-label">ピンクのウィルフルストーン ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="黒のウィルフルストーン animusnv:willful_stone_black 作業台（定形） #willful stones #willful stones #willful stones #willful stones #dyes/black #willful stones #willful stones #willful stones #willful stones">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animusnv:willful_stone_black">黒のウィルフルストーン ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#dyes/black (#c:dyes/black)"><span class="slot-label">#dyes/black</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="黒のウィルフルストーン ×8 (animusnv:willful_stone_black)">
+            <img class="mc-icon" src="../assets/icons/animusnv/willful_stone_black.png" alt="" loading="lazy"><span class="slot-label">黒のウィルフルストーン ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ブラウン・ウィルフルストーン animusnv:willful_stone_brown 作業台（定形） #willful stones #willful stones #willful stones #willful stones #dyes/brown #willful stones #willful stones #willful stones #willful stones">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animusnv:willful_stone_brown">ブラウン・ウィルフルストーン ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#dyes/brown (#c:dyes/brown)"><span class="slot-label">#dyes/brown</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ブラウン・ウィルフルストーン ×8 (animusnv:willful_stone_brown)">
+            <img class="mc-icon" src="../assets/icons/animusnv/willful_stone_brown.png" alt="" loading="lazy"><span class="slot-label">ブラウン・ウィルフルストーン ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="緑の意志ある石 animusnv:willful_stone_green 作業台（定形） #willful stones #willful stones #willful stones #willful stones #dyes/green #willful stones #willful stones #willful stones #willful stones">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animusnv:willful_stone_green">緑の意志ある石 ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#dyes/green (#c:dyes/green)"><span class="slot-label">#dyes/green</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div><div class="slot" title="#willful stones (#animusnv:willful_stones)"><span class="slot-label">#willful stones</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="緑の意志ある石 ×8 (animusnv:willful_stone_green)">
+            <img class="mc-icon" src="../assets/icons/animusnv/willful_stone_green.png" alt="" loading="lazy"><span class="slot-label">緑の意志ある石 ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="コーデックス・アニムス animusnv:guide_book 作業台（不定形） 本 タブラ・ラサ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animusnv:guide_book">コーデックス・アニムス</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:book"><img class="mc-icon-sm" src="../assets/icons/minecraft/book.png" alt="" loading="lazy"><span>本</span></span><span class="item-pill" title="neovitae:tabula_rasa"><img class="mc-icon-sm" src="../assets/icons/neovitae/tabula_rasa.png" alt="" loading="lazy"><span>タブラ・ラサ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="animusnv:guide_book"><img class="mc-icon-sm" src="../assets/icons/animusnv/guide_book.png" alt="" loading="lazy"><span>コーデックス・アニムス</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="血の木の板 animusnv:blood_wood_planks 作業台（不定形） 血の木の丸太">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animusnv:blood_wood_planks">血の木の板 ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="animusnv:blood_wood"><img class="mc-icon-sm" src="../assets/icons/animusnv/blood_wood.png" alt="" loading="lazy"><span>血の木の丸太</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="animusnv:blood_wood_planks"><img class="mc-icon-sm" src="../assets/icons/animusnv/blood_wood_planks.png" alt="" loading="lazy"><span>血の木の板 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="血の木の板 animusnv:blood_wood_planks 作業台（不定形） 剥ぎ取られた血の木の丸太">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animusnv:blood_wood_planks">血の木の板 ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="animusnv:blood_wood_stripped"><img class="mc-icon-sm" src="../assets/icons/animusnv/blood_wood_stripped.png" alt="" loading="lazy"><span>剥ぎ取られた血の木の丸太</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="animusnv:blood_wood_planks"><img class="mc-icon-sm" src="../assets/icons/animusnv/blood_wood_planks.png" alt="" loading="lazy"><span>血の木の板 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="クリスタルクラスター neovitae:crystal_cluster 石切台 結晶化したスピリトゥスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="neovitae:crystal_cluster">クリスタルクラスター</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="animusnv:crystallized_spiritus_block"><img class="mc-icon-sm" src="../assets/icons/animusnv/crystallized_spiritus_block.png" alt="" loading="lazy"><span>結晶化したスピリトゥスブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="neovitae:crystal_cluster"><img class="mc-icon-sm" src="../assets/icons/neovitae/crystal_cluster.png" alt="" loading="lazy"><span>クリスタルクラスター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="結晶化したスピリトゥスブロック animusnv:crystallized_spiritus_block 石切台 クリスタルクラスター">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animusnv:crystallized_spiritus_block">結晶化したスピリトゥスブロック</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:crystal_cluster"><img class="mc-icon-sm" src="../assets/icons/neovitae/crystal_cluster.png" alt="" loading="lazy"><span>クリスタルクラスター</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="animusnv:crystallized_spiritus_block"><img class="mc-icon-sm" src="../assets/icons/animusnv/crystallized_spiritus_block.png" alt="" loading="lazy"><span>結晶化したスピリトゥスブロック</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="alchemytable" data-search="試薬：拳 animusnv:reagentfist alchemytable rotten flesh">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animusnv:reagentfist">試薬：拳</span>
+        <span class="badge">alchemytable</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:rotten_flesh"><img class="mc-icon-sm" src="../assets/icons/minecraft/rotten_flesh.png" alt="" loading="lazy"><span>Rotten Flesh</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="animusnv:reagentfist"><img class="mc-icon-sm" src="../assets/icons/animusnv/reagentfist.png" alt="" loading="lazy"><span>試薬：拳</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="alchemytable" data-search="リビング・テラ・バケット animusnv:living_terra_bucket alchemytable 水入りバケツ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animusnv:living_terra_bucket">リビング・テラ・バケット</span>
+        <span class="badge">alchemytable</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:water_bucket"><img class="mc-icon-sm" src="../assets/icons/minecraft/water_bucket.png" alt="" loading="lazy"><span>水入りバケツ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="animusnv:living_terra_bucket"><img class="mc-icon-sm" src="../assets/icons/animusnv/living_terra_bucket.png" alt="" loading="lazy"><span>リビング・テラ・バケット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="ara vitae recipe" data-search="キーバインド animusnv:key_binding ara vitae recipe 簡易ダンジョンキー">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animusnv:key_binding">キーバインド</span>
+        <span class="badge">ara vitae recipe</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:simple_key"><img class="mc-icon-sm" src="../assets/icons/neovitae/simple_key.png" alt="" loading="lazy"><span>簡易ダンジョンキー</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="animusnv:key_binding"><img class="mc-icon-sm" src="../assets/icons/animusnv/key_binding.png" alt="" loading="lazy"><span>キーバインド</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="ara vitae recipe" data-search="血の苗木 animusnv:blood_sapling ara vitae recipe #saplings">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animusnv:blood_sapling">血の苗木</span>
+        <span class="badge">ara vitae recipe</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#minecraft:saplings"><span>#saplings</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="animusnv:blood_sapling"><img class="mc-icon-sm" src="../assets/icons/animusnv/blood_sapling.png" alt="" loading="lazy"><span>血の苗木</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="ara vitae recipe" data-search="回復の欠片 animusnv:fragment_healing ara vitae recipe プリズマリンの欠片">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animusnv:fragment_healing">回復の欠片</span>
+        <span class="badge">ara vitae recipe</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:prismarine_shard"><img class="mc-icon-sm" src="../assets/icons/minecraft/prismarine_shard.png" alt="" loading="lazy"><span>プリズマリンの欠片</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="animusnv:fragment_healing"><img class="mc-icon-sm" src="../assets/icons/animusnv/fragment_healing.png" alt="" loading="lazy"><span>回復の欠片</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="ara vitae recipe" data-search="サングイン・ディヴァイナー animusnv:sanguine_diviner ara vitae recipe 儀式の占い師">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animusnv:sanguine_diviner">サングイン・ディヴァイナー</span>
+        <span class="badge">ara vitae recipe</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="neovitae:ritual_diviner"><img class="mc-icon-sm" src="../assets/icons/neovitae/ritual_diviner.png" alt="" loading="lazy"><span>儀式の占い師</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="animusnv:sanguine_diviner"><img class="mc-icon-sm" src="../assets/icons/animusnv/sanguine_diviner.png" alt="" loading="lazy"><span>サングイン・ディヴァイナー</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="ara vitae recipe" data-search="超越の生命のオーブ animusnv:blood_orb_transcendent ara vitae recipe 結晶化したスピリトゥスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animusnv:blood_orb_transcendent">超越の生命のオーブ</span>
+        <span class="badge">ara vitae recipe</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="animusnv:crystallized_spiritus_block"><img class="mc-icon-sm" src="../assets/icons/animusnv/crystallized_spiritus_block.png" alt="" loading="lazy"><span>結晶化したスピリトゥスブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="animusnv:blood_orb_transcendent"><img class="mc-icon-sm" src="../assets/icons/animusnv/blood_orb_transcendent.png" alt="" loading="lazy"><span>超越の生命のオーブ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="ara vitae recipe" data-search="血の込められた魔導書 animusnv:blood_infused_spellbook ara vitae recipe 薄っぺらい日記">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animusnv:blood_infused_spellbook">血の込められた魔導書</span>
+        <span class="badge">ara vitae recipe</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="irons_spellbooks:copper_spell_book"><img class="mc-icon-sm" src="../assets/icons/irons_spellbooks/copper_spell_book.png" alt="" loading="lazy"><span>薄っぺらい日記</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="animusnv:blood_infused_spellbook"><img class="mc-icon-sm" src="../assets/icons/animusnv/blood_infused_spellbook.png" alt="" loading="lazy"><span>血の込められた魔導書</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="ara vitae recipe" data-search="血の込められた魔導書 animusnv:blood_infused_spellbook ara vitae recipe エンチャントされた魔法書">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animusnv:blood_infused_spellbook">血の込められた魔導書</span>
+        <span class="badge">ara vitae recipe</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="irons_spellbooks:diamond_spell_book"><img class="mc-icon-sm" src="../assets/icons/irons_spellbooks/diamond_spell_book.png" alt="" loading="lazy"><span>エンチャントされた魔法書</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="animusnv:blood_infused_spellbook"><img class="mc-icon-sm" src="../assets/icons/animusnv/blood_infused_spellbook.png" alt="" loading="lazy"><span>血の込められた魔導書</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="ara vitae recipe" data-search="血の込められた魔導書 animusnv:blood_infused_spellbook ara vitae recipe 終龍の魔法書">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animusnv:blood_infused_spellbook">血の込められた魔導書</span>
+        <span class="badge">ara vitae recipe</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="irons_spellbooks:dragonskin_spell_book"><img class="mc-icon-sm" src="../assets/icons/irons_spellbooks/dragonskin_spell_book.png" alt="" loading="lazy"><span>終龍の魔法書</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="animusnv:blood_infused_spellbook"><img class="mc-icon-sm" src="../assets/icons/animusnv/blood_infused_spellbook.png" alt="" loading="lazy"><span>血の込められた魔導書</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="ara vitae recipe" data-search="血の込められた魔導書 animusnv:blood_infused_spellbook ara vitae recipe 見習いの魔法書">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animusnv:blood_infused_spellbook">血の込められた魔導書</span>
+        <span class="badge">ara vitae recipe</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="irons_spellbooks:gold_spell_book"><img class="mc-icon-sm" src="../assets/icons/irons_spellbooks/gold_spell_book.png" alt="" loading="lazy"><span>見習いの魔法書</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="animusnv:blood_infused_spellbook"><img class="mc-icon-sm" src="../assets/icons/animusnv/blood_infused_spellbook.png" alt="" loading="lazy"><span>血の込められた魔導書</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="ara vitae recipe" data-search="血の込められた魔導書 animusnv:blood_infused_spellbook ara vitae recipe 鉄縛の書">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animusnv:blood_infused_spellbook">血の込められた魔導書</span>
+        <span class="badge">ara vitae recipe</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="irons_spellbooks:iron_spell_book"><img class="mc-icon-sm" src="../assets/icons/irons_spellbooks/iron_spell_book.png" alt="" loading="lazy"><span>鉄縛の書</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="animusnv:blood_infused_spellbook"><img class="mc-icon-sm" src="../assets/icons/animusnv/blood_infused_spellbook.png" alt="" loading="lazy"><span>血の込められた魔導書</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="ara vitae recipe" data-search="血の込められた魔導書 animusnv:blood_infused_spellbook ara vitae recipe ダメ魔導士の書">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animusnv:blood_infused_spellbook">血の込められた魔導書</span>
+        <span class="badge">ara vitae recipe</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="irons_spellbooks:wimpy_spell_book"><img class="mc-icon-sm" src="../assets/icons/irons_spellbooks/wimpy_spell_book.png" alt="" loading="lazy"><span>ダメ魔導士の書</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="animusnv:blood_infused_spellbook"><img class="mc-icon-sm" src="../assets/icons/animusnv/blood_infused_spellbook.png" alt="" loading="lazy"><span>血の込められた魔導書</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="ara vitae recipe" data-search="血の込められた魔導書 animusnv:blood_infused_spellbook ara vitae recipe 古代の写本">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="animusnv:blood_infused_spellbook">血の込められた魔導書</span>
+        <span class="badge">ara vitae recipe</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="irons_spellbooks:netherite_spell_book"><img class="mc-icon-sm" src="../assets/icons/irons_spellbooks/netherite_spell_book.png" alt="" loading="lazy"><span>古代の写本</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="animusnv:blood_infused_spellbook"><img class="mc-icon-sm" src="../assets/icons/animusnv/blood_infused_spellbook.png" alt="" loading="lazy"><span>血の込められた魔導書</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="ars_additions.html">Ars Additions</a><a class="chip" href="ars_controle.html">Ars Controle</a><a class="chip" href="ars_creo.html">Ars Creo</a><a class="chip" href="ars_elemancy.html">Ars Elemancy</a><a class="chip" href="ars_elemental.html">Ars Elemental</a><a class="chip" href="ars_musique.html">Ars Musique</a><a class="chip" href="ars_nouveau.html">Ars Nouveau</a><a class="chip" href="ars_ocultas.html">Ars Ocultas</a><a class="chip" href="ars_technica.html">Ars Technica</a><a class="chip" href="ars_unification.html">Ars Unification</a><a class="chip" href="ars_zero.html">Ars Zero</a><a class="chip" href="cataclysm_spellbooks.html">Cataclysm: Spellbooks</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

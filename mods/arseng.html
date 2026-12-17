@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ars Énergistique | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / AE2（デジタル倉庫）関連 / <strong>Ars Énergistique</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">AE2（デジタル倉庫）関連</span>
+      <h1>Ars Énergistique</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">Ars Nouveauの魔力（ソース）をAE2でデジタル管理・P2P転送できるようにする</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>arseng</code></div>
+        <div class="meta-item"><span>バージョン</span><code>2.1.1-beta</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>37 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>ae2, ars_nouveau</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>arseng-2.1.1-beta.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 15 / 37 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 37 件のうち、代表的な 15 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">15</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (12)</button><button class="chip type-chip" data-type="Ars: エンチャント装置">Ars: エンチャント装置 (3)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="meソースコンバーター arseng:source_acceptor 作業台（不定形） meソースアクセプター">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="arseng:source_acceptor">MEソースコンバーター</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="arseng:cable_source_acceptor"><img class="mc-icon-sm" src="../assets/icons/arseng/cable_source_acceptor.png" alt="" loading="lazy"><span>MEソースアクセプター</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="arseng:source_acceptor"><img class="mc-icon-sm" src="../assets/icons/arseng/source_acceptor.png" alt="" loading="lazy"><span>MEソースコンバーター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="meソースアクセプター arseng:cable_source_acceptor 作業台（不定形） meソースコンバーター">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="arseng:cable_source_acceptor">MEソースアクセプター</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="arseng:source_acceptor"><img class="mc-icon-sm" src="../assets/icons/arseng/source_acceptor.png" alt="" loading="lazy"><span>MEソースコンバーター</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="arseng:cable_source_acceptor"><img class="mc-icon-sm" src="../assets/icons/arseng/cable_source_acceptor.png" alt="" loading="lazy"><span>MEソースアクセプター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="1k meソースストレージセル arseng:source_storage_cell_1k 作業台（不定形） meソースセル筐体 1k meストレージコンポーネント">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="arseng:source_storage_cell_1k">1k MEソースストレージセル</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="arseng:source_cell_housing"><img class="mc-icon-sm" src="../assets/icons/arseng/source_cell_housing.png" alt="" loading="lazy"><span>MEソースセル筐体</span></span><span class="item-pill" title="ae2:cell_component_1k"><img class="mc-icon-sm" src="../assets/icons/ae2/cell_component_1k.png" alt="" loading="lazy"><span>1k MEストレージコンポーネント</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="arseng:source_storage_cell_1k"><img class="mc-icon-sm" src="../assets/icons/arseng/source_storage_cell_1k.png" alt="" loading="lazy"><span>1k MEソースストレージセル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="4k meソースストレージセル arseng:source_storage_cell_4k 作業台（不定形） meソースセル筐体 4k meストレージコンポーネント">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="arseng:source_storage_cell_4k">4k MEソースストレージセル</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="arseng:source_cell_housing"><img class="mc-icon-sm" src="../assets/icons/arseng/source_cell_housing.png" alt="" loading="lazy"><span>MEソースセル筐体</span></span><span class="item-pill" title="ae2:cell_component_4k"><img class="mc-icon-sm" src="../assets/icons/ae2/cell_component_4k.png" alt="" loading="lazy"><span>4k MEストレージコンポーネント</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="arseng:source_storage_cell_4k"><img class="mc-icon-sm" src="../assets/icons/arseng/source_storage_cell_4k.png" alt="" loading="lazy"><span>4k MEソースストレージセル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="1k ポータブルソースセル arseng:portable_source_cell_1k 作業台（不定形） meチェスト 1k meストレージコンポーネント エネルギーセル meソースセル筐体">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="arseng:portable_source_cell_1k">1k ポータブルソースセル</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ae2:chest"><img class="mc-icon-sm" src="../assets/icons/ae2/chest.png" alt="" loading="lazy"><span>MEチェスト</span></span><span class="item-pill" title="ae2:cell_component_1k"><img class="mc-icon-sm" src="../assets/icons/ae2/cell_component_1k.png" alt="" loading="lazy"><span>1k MEストレージコンポーネント</span></span><span class="item-pill" title="ae2:energy_cell"><img class="mc-icon-sm" src="../assets/icons/ae2/energy_cell.png" alt="" loading="lazy"><span>エネルギーセル</span></span><span class="item-pill" title="arseng:source_cell_housing"><img class="mc-icon-sm" src="../assets/icons/arseng/source_cell_housing.png" alt="" loading="lazy"><span>MEソースセル筐体</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="arseng:portable_source_cell_1k"><img class="mc-icon-sm" src="../assets/icons/arseng/portable_source_cell_1k.png" alt="" loading="lazy"><span>1k ポータブルソースセル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="4k ポータブルソースセル arseng:portable_source_cell_4k 作業台（不定形） meチェスト 4k meストレージコンポーネント エネルギーセル meソースセル筐体">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="arseng:portable_source_cell_4k">4k ポータブルソースセル</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ae2:chest"><img class="mc-icon-sm" src="../assets/icons/ae2/chest.png" alt="" loading="lazy"><span>MEチェスト</span></span><span class="item-pill" title="ae2:cell_component_4k"><img class="mc-icon-sm" src="../assets/icons/ae2/cell_component_4k.png" alt="" loading="lazy"><span>4k MEストレージコンポーネント</span></span><span class="item-pill" title="ae2:energy_cell"><img class="mc-icon-sm" src="../assets/icons/ae2/energy_cell.png" alt="" loading="lazy"><span>エネルギーセル</span></span><span class="item-pill" title="arseng:source_cell_housing"><img class="mc-icon-sm" src="../assets/icons/arseng/source_cell_housing.png" alt="" loading="lazy"><span>MEソースセル筐体</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="arseng:portable_source_cell_4k"><img class="mc-icon-sm" src="../assets/icons/arseng/portable_source_cell_4k.png" alt="" loading="lazy"><span>4k ポータブルソースセル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="16k meソースストレージセル arseng:source_storage_cell_16k 作業台（不定形） meソースセル筐体 16k meストレージコンポーネント">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="arseng:source_storage_cell_16k">16k MEソースストレージセル</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="arseng:source_cell_housing"><img class="mc-icon-sm" src="../assets/icons/arseng/source_cell_housing.png" alt="" loading="lazy"><span>MEソースセル筐体</span></span><span class="item-pill" title="ae2:cell_component_16k"><img class="mc-icon-sm" src="../assets/icons/ae2/cell_component_16k.png" alt="" loading="lazy"><span>16k MEストレージコンポーネント</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="arseng:source_storage_cell_16k"><img class="mc-icon-sm" src="../assets/icons/arseng/source_storage_cell_16k.png" alt="" loading="lazy"><span>16k MEソースストレージセル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="64k meソースストレージセル arseng:source_storage_cell_64k 作業台（不定形） meソースセル筐体 64k meストレージコンポーネント">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="arseng:source_storage_cell_64k">64k MEソースストレージセル</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="arseng:source_cell_housing"><img class="mc-icon-sm" src="../assets/icons/arseng/source_cell_housing.png" alt="" loading="lazy"><span>MEソースセル筐体</span></span><span class="item-pill" title="ae2:cell_component_64k"><img class="mc-icon-sm" src="../assets/icons/ae2/cell_component_64k.png" alt="" loading="lazy"><span>64k MEストレージコンポーネント</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="arseng:source_storage_cell_64k"><img class="mc-icon-sm" src="../assets/icons/arseng/source_storage_cell_64k.png" alt="" loading="lazy"><span>64k MEソースストレージセル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="16k ポータブルソースセル arseng:portable_source_cell_16k 作業台（不定形） meチェスト 16k meストレージコンポーネント エネルギーセル meソースセル筐体">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="arseng:portable_source_cell_16k">16k ポータブルソースセル</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ae2:chest"><img class="mc-icon-sm" src="../assets/icons/ae2/chest.png" alt="" loading="lazy"><span>MEチェスト</span></span><span class="item-pill" title="ae2:cell_component_16k"><img class="mc-icon-sm" src="../assets/icons/ae2/cell_component_16k.png" alt="" loading="lazy"><span>16k MEストレージコンポーネント</span></span><span class="item-pill" title="ae2:energy_cell"><img class="mc-icon-sm" src="../assets/icons/ae2/energy_cell.png" alt="" loading="lazy"><span>エネルギーセル</span></span><span class="item-pill" title="arseng:source_cell_housing"><img class="mc-icon-sm" src="../assets/icons/arseng/source_cell_housing.png" alt="" loading="lazy"><span>MEソースセル筐体</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="arseng:portable_source_cell_16k"><img class="mc-icon-sm" src="../assets/icons/arseng/portable_source_cell_16k.png" alt="" loading="lazy"><span>16k ポータブルソースセル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="64k ポータブルソースセル arseng:portable_source_cell_64k 作業台（不定形） meチェスト 64k meストレージコンポーネント エネルギーセル meソースセル筐体">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="arseng:portable_source_cell_64k">64k ポータブルソースセル</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ae2:chest"><img class="mc-icon-sm" src="../assets/icons/ae2/chest.png" alt="" loading="lazy"><span>MEチェスト</span></span><span class="item-pill" title="ae2:cell_component_64k"><img class="mc-icon-sm" src="../assets/icons/ae2/cell_component_64k.png" alt="" loading="lazy"><span>64k MEストレージコンポーネント</span></span><span class="item-pill" title="ae2:energy_cell"><img class="mc-icon-sm" src="../assets/icons/ae2/energy_cell.png" alt="" loading="lazy"><span>エネルギーセル</span></span><span class="item-pill" title="arseng:source_cell_housing"><img class="mc-icon-sm" src="../assets/icons/arseng/source_cell_housing.png" alt="" loading="lazy"><span>MEソースセル筐体</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="arseng:portable_source_cell_64k"><img class="mc-icon-sm" src="../assets/icons/arseng/portable_source_cell_64k.png" alt="" loading="lazy"><span>64k ポータブルソースセル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="256k meソースストレージセル arseng:source_storage_cell_256k 作業台（不定形） meソースセル筐体 256k meストレージコンポーネント">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="arseng:source_storage_cell_256k">256k MEソースストレージセル</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="arseng:source_cell_housing"><img class="mc-icon-sm" src="../assets/icons/arseng/source_cell_housing.png" alt="" loading="lazy"><span>MEソースセル筐体</span></span><span class="item-pill" title="ae2:cell_component_256k"><img class="mc-icon-sm" src="../assets/icons/ae2/cell_component_256k.png" alt="" loading="lazy"><span>256k MEストレージコンポーネント</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="arseng:source_storage_cell_256k"><img class="mc-icon-sm" src="../assets/icons/arseng/source_storage_cell_256k.png" alt="" loading="lazy"><span>256k MEソースストレージセル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="256k ポータブルソースセル arseng:portable_source_cell_256k 作業台（不定形） meチェスト 256k meストレージコンポーネント エネルギーセル meソースセル筐体">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="arseng:portable_source_cell_256k">256k ポータブルソースセル</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ae2:chest"><img class="mc-icon-sm" src="../assets/icons/ae2/chest.png" alt="" loading="lazy"><span>MEチェスト</span></span><span class="item-pill" title="ae2:cell_component_256k"><img class="mc-icon-sm" src="../assets/icons/ae2/cell_component_256k.png" alt="" loading="lazy"><span>256k MEストレージコンポーネント</span></span><span class="item-pill" title="ae2:energy_cell"><img class="mc-icon-sm" src="../assets/icons/ae2/energy_cell.png" alt="" loading="lazy"><span>エネルギーセル</span></span><span class="item-pill" title="arseng:source_cell_housing"><img class="mc-icon-sm" src="../assets/icons/arseng/source_cell_housing.png" alt="" loading="lazy"><span>MEソースセル筐体</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="arseng:portable_source_cell_256k"><img class="mc-icon-sm" src="../assets/icons/arseng/portable_source_cell_256k.png" alt="" loading="lazy"><span>256k ポータブルソースセル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="meソース瓶 arseng:me_source_jar ars: エンチャント装置 支配のエッセンス #interface ソース瓶">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="arseng:me_source_jar">MEソース瓶</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス</span></span><span class="item-pill" title="#ae2:interface"><span>#interface</span></span><span class="item-pill" title="ars_nouveau:source_jar"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/source_jar.png" alt="" loading="lazy"><span>ソース瓶</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="arseng:me_source_jar"><img class="mc-icon-sm" src="../assets/icons/arseng/me_source_jar.png" alt="" loading="lazy"><span>MEソース瓶</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="meソースコンバーター arseng:source_acceptor ars: エンチャント装置 ソースジェムブロック ×4 金ブロック ×4 エネルギーアクセプター">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="arseng:source_acceptor">MEソースコンバーター</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:source_gem_block"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/source_gem_block.png" alt="" loading="lazy"><span>ソースジェムブロック ×4</span></span><span class="item-pill" title="minecraft:gold_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/gold_block.png" alt="" loading="lazy"><span>金ブロック ×4</span></span><span class="item-pill" title="ae2:energy_acceptor"><img class="mc-icon-sm" src="../assets/icons/ae2/energy_acceptor.png" alt="" loading="lazy"><span>エネルギーアクセプター</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="arseng:source_acceptor"><img class="mc-icon-sm" src="../assets/icons/arseng/source_acceptor.png" alt="" loading="lazy"><span>MEソースコンバーター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="meソースセル筐体 arseng:source_cell_housing ars: エンチャント装置 支配のエッセンス ×2 ソースジェム ×2 金インゴット ×4 meアイテムセル筐体">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="arseng:source_cell_housing">MEソースセル筐体</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="ars_nouveau:manipulation_essence"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/manipulation_essence.png" alt="" loading="lazy"><span>支配のエッセンス ×2</span></span><span class="item-pill" title="ars_nouveau:source_gem"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/source_gem.png" alt="" loading="lazy"><span>ソースジェム ×2</span></span><span class="item-pill" title="minecraft:gold_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span>金インゴット ×4</span></span><span class="item-pill" title="ae2:item_cell_housing"><img class="mc-icon-sm" src="../assets/icons/ae2/item_cell_housing.png" alt="" loading="lazy"><span>MEアイテムセル筐体</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="arseng:source_cell_housing"><img class="mc-icon-sm" src="../assets/icons/arseng/source_cell_housing.png" alt="" loading="lazy"><span>MEソースセル筐体</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="advanced_ae.html">Advanced AE</a><a class="chip" href="ae2importexportcard.html">AE2 Import Export Card</a><a class="chip" href="ae2tb.html">AE2 Tangible Bookmarks</a><a class="chip" href="wcwt.html">AE2 WCWT</a><a class="chip" href="ae2ct.html">AE2:Crafting Tree</a><a class="chip" href="ae2netanalyser.html">AE2NetworkAnalyzer</a><a class="chip" href="ae2wtlib.html">AE2WTLib</a><a class="chip" href="appliedsticks.html">Applied Construction Sticks</a><a class="chip" href="ae2.html">Applied Energistics 2</a><a class="chip" href="appmek.html">Applied Mekanistics</a><a class="chip" href="appliedpneumatics.html">Applied Pneumatics</a><a class="chip" href="apprep.html">Applied Replicatics</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

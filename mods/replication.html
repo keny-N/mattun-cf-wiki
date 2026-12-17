@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Replication | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 技術・工業（機械・電力） / <strong>Replication</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">技術・工業（機械・電力）</span>
+      <h1>Replication</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">アイテムを「物質（Matter）」に分解してネットワークに貯蔵し、別アイテムとして複製（Replicate）するMOD</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>replication</code></div>
+        <div class="meta-item"><span>バージョン</span><code>1.2.7</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>255 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>titanium</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>Replication-1.21.1-1.2.7.jar</code></div>
+      </div>
+    </section>
+
+    
+        <h2 class="section-title">システム構成・進行フロー図</h2>
+        <div class="diagram-box">
+          <div class="mermaid">
+flowchart LR
+    Dis["1. Disintegrator: 不要アイテムを物質 (Matter) に分解"] --> Net["2. Matter Network / タンクに貯蔵"]
+    Scan["3. Identification Chamber: 複製したいアイテムをスキャン登録"] --> Rep["4. Replicator: 物質と電力でアイテムを複製"]
+    Net --> Rep
+          </div>
+        </div>
+    
+        <h2 class="section-title">段階別の進め方ガイド</h2>
+        <div class="steps-grid">
+            <div class="step-card">
+              <span class="step-num">STAGE 1</span>
+              <h3>STEP 1：物質の分解と貯蔵</h3>
+              <ul><li>「Disintegrator」で余ったブロックやアイテムを各種Matter（金属・地球・有機・貴金属など）へ分解し、タンクに貯める。</li></ul>
+            </div>
+            <div class="step-card">
+              <span class="step-num">STAGE 2</span>
+              <h3>STEP 2：パターン登録と複製</h3>
+              <ul><li>「Identification Chamber」で複製したいアイテムをチップへ登録し、「Replicator」にセットすると物質を消費して量産できる。</li></ul>
+            </div></div>
+        <div class="notice-banner"><strong>Craftoriaでの攻略ヒント：</strong><ul><li>`Applied Replicatics` により、MatterをAE2のストレージセルに保存してMEネットワークから直接複製注文できます。</li></ul></div>
+    
+        <h2 class="section-title">FTB Quests 収録クエスト（一部抜粋）</h2>
+        <div class="quest-list"><div class="quest-card"><h4>複製！</h4><p>Replicationは、類似した種類のリソースをreplicateできるテックMODです。 dirtをstoneに変換することはできますが、dirtをdiamondsに変換することはできません。</p></div><div class="quest-card"><h4>複製端末</h4><p>いくつかのアイテムをスキャンし、その値をchipsに保存したら、Replication Terminalを使ってアイテムをリクエストできます。 リクエストが作成されると、Replicatorsはタンクに格納されているMatterを使用してアイテムをゼロから複製し、terminalへ返送します。 {@pagebreak} MatterOpedia is a searcheable list that will allow you to s</p></div></div>
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 16 / 255 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 255 件のうち、代表的な 16 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">16</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (10)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (4)</button><button class="chip type-chip" data-type="溶鉱炉">溶鉱炉 (1)</button><button class="chip type-chip" data-type="かまど精錬">かまど精錬 (1)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="複製機 replication:replicator 作業台（定形） レプリカインゴット ピストン レプリカインゴット レッドストーンダスト 鉄インゴット レプリカインゴット レプリカインゴット レプリカインゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="replication:replicator">複製機</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div><div class="slot" title="ピストン (minecraft:piston)"><img class="mc-icon" src="../assets/icons/minecraft/piston.png" alt="" loading="lazy"><span class="slot-label">ピストン</span></div><div class="slot empty"></div><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div><div class="slot" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="複製機 (replication:replicator)">
+            <img class="mc-icon" src="../assets/icons/replication/replicator.png" alt="" loading="lazy"><span class="slot-label">複製機</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="マター用タンク replication:matter_tank 作業台（定形） レプリカインゴット ガラスブロック レプリカインゴット ガラスブロック ガラスブロック レプリカインゴット ガラスブロック レプリカインゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="replication:matter_tank">マター用タンク</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot empty"></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="マター用タンク (replication:matter_tank)">
+            <img class="mc-icon" src="../assets/icons/replication/matter_tank.png" alt="" loading="lazy"><span class="slot-label">マター用タンク</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="メモリーチップ replication:memory_chip 作業台（定形） レッドストーンダスト レプリカインゴット レッドストーンダスト レプリカインゴット 金インゴット レプリカインゴット 金インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="replication:memory_chip">メモリーチップ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト</span></div><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div><div class="slot" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト</span></div><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div><div class="slot" title="金インゴット (minecraft:gold_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div><div class="slot" title="金インゴット (minecraft:gold_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="メモリーチップ (replication:memory_chip)">
+            <img class="mc-icon" src="../assets/icons/replication/memory_chip.png" alt="" loading="lazy"><span class="slot-label">メモリーチップ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="チップ保管機 replication:chip_storage 作業台（定形） 鉄インゴット 鉄インゴット レプリカインゴット 木のチェスト iron trapdoor レプリカインゴット レプリカインゴット レプリカインゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="replication:chip_storage">チップ保管機</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="Iron Trapdoor (minecraft:iron_trapdoor)"><img class="mc-icon" src="../assets/icons/minecraft/iron_trapdoor.png" alt="" loading="lazy"><span class="slot-label">Iron Trapdoor</span></div><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="チップ保管機 (replication:chip_storage)">
+            <img class="mc-icon" src="../assets/icons/replication/chip_storage.png" alt="" loading="lazy"><span class="slot-label">チップ保管機</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="崩壊機 replication:disintegrator 作業台（定形） レプリカインゴット マター用タンク ガラスブロック レプリカインゴット マター用タンク ガラスブロック レプリカインゴット レプリカインゴット レプリカインゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="replication:disintegrator">崩壊機</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div><div class="slot" title="マター用タンク (replication:matter_tank)"><img class="mc-icon" src="../assets/icons/replication/matter_tank.png" alt="" loading="lazy"><span class="slot-label">マター用タンク</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div><div class="slot" title="マター用タンク (replication:matter_tank)"><img class="mc-icon" src="../assets/icons/replication/matter_tank.png" alt="" loading="lazy"><span class="slot-label">マター用タンク</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="崩壊機 (replication:disintegrator)">
+            <img class="mc-icon" src="../assets/icons/replication/disintegrator.png" alt="" loading="lazy"><span class="slot-label">崩壊機</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="マター設計図 replication:matter_blueprint 作業台（定形） レプリカインゴット ブレイズパウダー レプリカインゴット レプリカインゴット 紙 レプリカインゴット レプリカインゴット ピストン レプリカインゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="replication:matter_blueprint">マター設計図</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div><div class="slot" title="ブレイズパウダー (minecraft:blaze_powder)"><img class="mc-icon" src="../assets/icons/minecraft/blaze_powder.png" alt="" loading="lazy"><span class="slot-label">ブレイズパウダー</span></div><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div><div class="slot" title="ピストン (minecraft:piston)"><img class="mc-icon" src="../assets/icons/minecraft/piston.png" alt="" loading="lazy"><span class="slot-label">ピストン</span></div><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="マター設計図 (replication:matter_blueprint)">
+            <img class="mc-icon" src="../assets/icons/replication/matter_blueprint.png" alt="" loading="lazy"><span class="slot-label">マター設計図</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="マターネットワークパイプ replication:matter_network_pipe 作業台（定形） #glass panes #glass panes #glass panes レプリカインゴット レッドストーンダスト レプリカインゴット #glass panes #glass panes #glass panes">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="replication:matter_network_pipe">マターネットワークパイプ ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div><div class="slot" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト</span></div><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="マターネットワークパイプ ×8 (replication:matter_network_pipe)">
+            <img class="mc-icon" src="../assets/icons/replication/matter_network_pipe.png" alt="" loading="lazy"><span class="slot-label">マターネットワークパイプ ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="複製ターミナル replication:replication_terminal 作業台（定形） レプリカインゴット レプリカインゴット レプリカインゴット レプリカインゴット ダイヤモンド #glass panes レプリカインゴット ダイヤモンド レプリカインゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="replication:replication_terminal">複製ターミナル</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div><div class="slot" title="ダイヤモンド (minecraft:diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div><div class="slot" title="ダイヤモンド (minecraft:diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="複製ターミナル (replication:replication_terminal)">
+            <img class="mc-icon" src="../assets/icons/replication/replication_terminal.png" alt="" loading="lazy"><span class="slot-label">複製ターミナル</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="レプリケーター筐体 replication:replicator_enclosure 作業台（定形） purple stained glass pane purple stained glass pane purple stained glass pane purple stained glass pane レプリカインゴット purple stained glass pane purple stained glass pane purple stained glass pane purple stained glass pane">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="replication:replicator_enclosure">レプリケーター筐体</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Purple Stained Glass Pane (minecraft:purple_stained_glass_pane)"><img class="mc-icon" src="../assets/icons/minecraft/purple_stained_glass_pane.png" alt="" loading="lazy"><span class="slot-label">Purple Stained Glass Pane</span></div><div class="slot" title="Purple Stained Glass Pane (minecraft:purple_stained_glass_pane)"><img class="mc-icon" src="../assets/icons/minecraft/purple_stained_glass_pane.png" alt="" loading="lazy"><span class="slot-label">Purple Stained Glass Pane</span></div><div class="slot" title="Purple Stained Glass Pane (minecraft:purple_stained_glass_pane)"><img class="mc-icon" src="../assets/icons/minecraft/purple_stained_glass_pane.png" alt="" loading="lazy"><span class="slot-label">Purple Stained Glass Pane</span></div><div class="slot" title="Purple Stained Glass Pane (minecraft:purple_stained_glass_pane)"><img class="mc-icon" src="../assets/icons/minecraft/purple_stained_glass_pane.png" alt="" loading="lazy"><span class="slot-label">Purple Stained Glass Pane</span></div><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div><div class="slot" title="Purple Stained Glass Pane (minecraft:purple_stained_glass_pane)"><img class="mc-icon" src="../assets/icons/minecraft/purple_stained_glass_pane.png" alt="" loading="lazy"><span class="slot-label">Purple Stained Glass Pane</span></div><div class="slot" title="Purple Stained Glass Pane (minecraft:purple_stained_glass_pane)"><img class="mc-icon" src="../assets/icons/minecraft/purple_stained_glass_pane.png" alt="" loading="lazy"><span class="slot-label">Purple Stained Glass Pane</span></div><div class="slot" title="Purple Stained Glass Pane (minecraft:purple_stained_glass_pane)"><img class="mc-icon" src="../assets/icons/minecraft/purple_stained_glass_pane.png" alt="" loading="lazy"><span class="slot-label">Purple Stained Glass Pane</span></div><div class="slot" title="Purple Stained Glass Pane (minecraft:purple_stained_glass_pane)"><img class="mc-icon" src="../assets/icons/minecraft/purple_stained_glass_pane.png" alt="" loading="lazy"><span class="slot-label">Purple Stained Glass Pane</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="レプリケーター筐体 (replication:replicator_enclosure)">
+            <img class="mc-icon" src="../assets/icons/replication/replicator_enclosure.png" alt="" loading="lazy"><span class="slot-label">レプリケーター筐体</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="識別室 replication:identification_chamber 作業台（定形） レプリカインゴット ダイヤモンド レプリカインゴット #glass panes ダイヤモンド レプリカインゴット レプリカインゴット レプリカインゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="replication:identification_chamber">識別室</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div><div class="slot" title="ダイヤモンド (minecraft:diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot empty"></div><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot" title="ダイヤモンド (minecraft:diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div><div class="slot" title="レプリカインゴット (replication:replica_ingot)"><img class="mc-icon" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span class="slot-label">レプリカインゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="識別室 (replication:identification_chamber)">
+            <img class="mc-icon" src="../assets/icons/replication/identification_chamber.png" alt="" loading="lazy"><span class="slot-label">識別室</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="レプリカの原石 replication:raw_replica 作業台（不定形） レプリカの原石ブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="replication:raw_replica">レプリカの原石 ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="replication:raw_replica_block"><img class="mc-icon-sm" src="../assets/icons/replication/raw_replica_block.png" alt="" loading="lazy"><span>レプリカの原石ブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="replication:raw_replica"><img class="mc-icon-sm" src="../assets/icons/replication/raw_replica.png" alt="" loading="lazy"><span>レプリカの原石 ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="レプリカブロック replication:replica_block 作業台（不定形） レプリカインゴット ×9">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="replication:replica_block">レプリカブロック</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="replication:replica_ingot"><img class="mc-icon-sm" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span>レプリカインゴット ×9</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="replication:replica_block"><img class="mc-icon-sm" src="../assets/icons/replication/replica_block.png" alt="" loading="lazy"><span>レプリカブロック</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="レプリカインゴット replication:replica_ingot 作業台（不定形） レプリカブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="replication:replica_ingot">レプリカインゴット ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="replication:replica_block"><img class="mc-icon-sm" src="../assets/icons/replication/replica_block.png" alt="" loading="lazy"><span>レプリカブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="replication:replica_ingot"><img class="mc-icon-sm" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span>レプリカインゴット ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="レプリカの原石ブロック replication:raw_replica_block 作業台（不定形） レプリカの原石 ×9">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="replication:raw_replica_block">レプリカの原石ブロック</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="replication:raw_replica"><img class="mc-icon-sm" src="../assets/icons/replication/raw_replica.png" alt="" loading="lazy"><span>レプリカの原石 ×9</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="replication:raw_replica_block"><img class="mc-icon-sm" src="../assets/icons/replication/raw_replica_block.png" alt="" loading="lazy"><span>レプリカの原石ブロック</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="レプリカインゴット replication:replica_ingot 溶鉱炉 レプリカの原石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="replication:replica_ingot">レプリカインゴット</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="replication:raw_replica"><img class="mc-icon-sm" src="../assets/icons/replication/raw_replica.png" alt="" loading="lazy"><span>レプリカの原石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="replication:replica_ingot"><img class="mc-icon-sm" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span>レプリカインゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="レプリカインゴット replication:replica_ingot かまど精錬 レプリカの原石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="replication:replica_ingot">レプリカインゴット</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="replication:raw_replica"><img class="mc-icon-sm" src="../assets/icons/replication/raw_replica.png" alt="" loading="lazy"><span>レプリカの原石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="replication:replica_ingot"><img class="mc-icon-sm" src="../assets/icons/replication/replica_ingot.png" alt="" loading="lazy"><span>レプリカインゴット</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="actuallyadditions.html">Actually Additions</a><a class="chip" href="advancedperipherals.html">Advanced Peripherals</a><a class="chip" href="computercraft.html">CC: Tweaked</a><a class="chip" href="cfm_wap.html">CFM Refurbished: Watt about Power?</a><a class="chip" href="cognition.html">Cognition</a><a class="chip" href="compactmachines.html">Compact Machines</a><a class="chip" href="create.html">Create</a><a class="chip" href="createaddition.html">Create Crafts &amp; Additions</a><a class="chip" href="createdeco.html">Create Deco</a><a class="chip" href="createcasing.html">Create Encased</a><a class="chip" href="createultimine.html">Create Ultimine</a><a class="chip" href="bellsandwhistles.html">Create: Bells &amp; Whistles</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

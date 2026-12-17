@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>More Red | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 技術・工業（機械・電力） / <strong>More Red</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">技術・工業（機械・電力）</span>
+      <h1>More Red</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">各種ロジックゲートや束ねケーブルなど、コンパクトなレッドストーン回路パーツを追加</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>morered</code></div>
+        <div class="meta-item"><span>バージョン</span><code>6.0.0.3</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>70 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>なし（単独動作または標準APIのみ）</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>morered-1.21.1-6.0.0.3.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 29 / 70 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 70 件のうち、代表的な 29 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">29</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (12)</button><button class="chip type-chip" data-type="soldering">soldering (12)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (2)</button><button class="chip type-chip" data-type="石切台">石切台 (2)</button><button class="chip type-chip" data-type="jumbo smelting">jumbo smelting (1)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ダイオード morered:diode 作業台（定形） レッドストーントーチ レッドストーン レッドストーントーチ #quarter slabs/smooth stone #quarter slabs/smooth stone #quarter slabs/smooth stone">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="morered:diode">ダイオード</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ダイオード (morered:diode)">
+            <img class="mc-icon" src="../assets/icons/morered/diode.png" alt="" loading="lazy"><span class="slot-label">ダイオード</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ラッチ morered:latch 作業台（定形） #quarter slabs/smooth stone レッドストーントーチ #quarter slabs/smooth stone レッドストーン レッドストーン #quarter slabs/smooth stone レッドストーントーチ #quarter slabs/smooth stone">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="morered:latch">ラッチ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot empty"></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ラッチ (morered:latch)">
+            <img class="mc-icon" src="../assets/icons/morered/latch.png" alt="" loading="lazy"><span class="slot-label">ラッチ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="orゲート morered:or_gate 作業台（定形） #quarter slabs/smooth stone レッドストーントーチ #quarter slabs/smooth stone レッドストーン レッドストーントーチ レッドストーン #quarter slabs/smooth stone レッドストーン #quarter slabs/smooth stone">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="morered:or_gate">ORゲート</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ORゲート (morered:or_gate)">
+            <img class="mc-icon" src="../assets/icons/morered/or_gate.png" alt="" loading="lazy"><span class="slot-label">ORゲート</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="andゲート morered:and_gate 作業台（定形） #quarter slabs/smooth stone レッドストーントーチ #quarter slabs/smooth stone レッドストーントーチ レッドストーン レッドストーントーチ #quarter slabs/smooth stone レッドストーントーチ #quarter slabs/smooth stone">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="morered:and_gate">ANDゲート</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ANDゲート (morered:and_gate)">
+            <img class="mc-icon" src="../assets/icons/morered/and_gate.png" alt="" loading="lazy"><span class="slot-label">ANDゲート</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="norゲート morered:nor_gate 作業台（定形） #quarter slabs/smooth stone レッドストーン #quarter slabs/smooth stone レッドストーン レッドストーントーチ レッドストーン #quarter slabs/smooth stone レッドストーン #quarter slabs/smooth stone">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="morered:nor_gate">NORゲート</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="NORゲート (morered:nor_gate)">
+            <img class="mc-icon" src="../assets/icons/morered/nor_gate.png" alt="" loading="lazy"><span class="slot-label">NORゲート</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="notゲート morered:not_gate 作業台（定形） レッドストーン レッドストーントーチ レッドストーン #quarter slabs/smooth stone #quarter slabs/smooth stone #quarter slabs/smooth stone">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="morered:not_gate">NOTゲート</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="NOTゲート (morered:not_gate)">
+            <img class="mc-icon" src="../assets/icons/morered/not_gate.png" alt="" loading="lazy"><span class="slot-label">NOTゲート</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="xorゲート morered:xor_gate 作業台（定形） #quarter slabs/smooth stone レッドストーン #quarter slabs/smooth stone レッドストーントーチ レッドストーントーチ レッドストーントーチ #quarter slabs/smooth stone #quarter slabs/smooth stone #quarter slabs/smooth stone">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="morered:xor_gate">XORゲート</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="XORゲート (morered:xor_gate)">
+            <img class="mc-icon" src="../assets/icons/morered/xor_gate.png" alt="" loading="lazy"><span class="slot-label">XORゲート</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="nandゲート morered:nand_gate 作業台（定形） #quarter slabs/smooth stone レッドストーン #quarter slabs/smooth stone レッドストーントーチ レッドストーン レッドストーントーチ #quarter slabs/smooth stone レッドストーントーチ #quarter slabs/smooth stone">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="morered:nand_gate">NANDゲート</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="NANDゲート (morered:nand_gate)">
+            <img class="mc-icon" src="../assets/icons/morered/nand_gate.png" alt="" loading="lazy"><span class="slot-label">NANDゲート</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="xnorゲート morered:xnor_gate 作業台（定形） #quarter slabs/smooth stone レッドストーントーチ #quarter slabs/smooth stone レッドストーントーチ レッドストーントーチ レッドストーントーチ #quarter slabs/smooth stone #quarter slabs/smooth stone #quarter slabs/smooth stone">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="morered:xnor_gate">XNORゲート</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="XNORゲート (morered:xnor_gate)">
+            <img class="mc-icon" src="../assets/icons/morered/xnor_gate.png" alt="" loading="lazy"><span class="slot-label">XNORゲート</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="2入力andゲート morered:and_2_gate 作業台（定形） #quarter slabs/smooth stone レッドストーントーチ #quarter slabs/smooth stone レッドストーントーチ レッドストーン レッドストーントーチ #quarter slabs/smooth stone #quarter slabs/smooth stone #quarter slabs/smooth stone">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="morered:and_2_gate">2入力ANDゲート</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="2入力ANDゲート (morered:and_2_gate)">
+            <img class="mc-icon" src="../assets/icons/morered/and_2_gate.png" alt="" loading="lazy"><span class="slot-label">2入力ANDゲート</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="パルスゲート morered:pulse_gate 作業台（定形） レッドストーン 鉄インゴット レッドストーン #quarter slabs/smooth stone #quarter slabs/smooth stone #quarter slabs/smooth stone">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="morered:pulse_gate">パルスゲート</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="パルスゲート (morered:pulse_gate)">
+            <img class="mc-icon" src="../assets/icons/morered/pulse_gate.png" alt="" loading="lazy"><span class="slot-label">パルスゲート</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="マルチプレクサ morered:multiplexer 作業台（定形） #quarter slabs/smooth stone レッドストーン #quarter slabs/smooth stone レッドストーン 鉄インゴット レッドストーン #quarter slabs/smooth stone レッドストーン #quarter slabs/smooth stone">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="morered:multiplexer">マルチプレクサ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="#quarter slabs/smooth stone (#c:quarter_slabs/smooth_stone)"><span class="slot-label">#quarter slabs/smooth stone</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="マルチプレクサ (morered:multiplexer)">
+            <img class="mc-icon" src="../assets/icons/morered/multiplexer.png" alt="" loading="lazy"><span class="slot-label">マルチプレクサ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="赤合金インゴット morered:red_alloy_ingot 作業台（不定形） #red alloyable ingots レッドストーン ×4">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="morered:red_alloy_ingot">赤合金インゴット</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#morered:red_alloyable_ingots"><span>#red alloyable ingots</span></span><span class="item-pill" title="#c:dusts/redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン ×4</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="morered:red_alloy_ingot"><img class="mc-icon-sm" src="../assets/icons/morered/red_alloy_ingot.png" alt="" loading="lazy"><span>赤合金インゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="束ねられたケーブルポスト morered:bundled_cable_post 作業台（不定形） #bundled network cables 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="morered:bundled_cable_post">束ねられたケーブルポスト</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#morered:bundled_network_cables"><span>#bundled network cables</span></span><span class="item-pill" title="#c:ingots/iron"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="morered:bundled_cable_post"><img class="mc-icon-sm" src="../assets/icons/morered/bundled_cable_post.png" alt="" loading="lazy"><span>束ねられたケーブルポスト</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="jumbo smelting" data-search="赤合金インゴット morered:red_alloy_ingot jumbo smelting #red alloyable ingots レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="morered:red_alloy_ingot">赤合金インゴット</span>
+        <span class="badge">jumbo smelting</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#morered:red_alloyable_ingots"><span>#red alloyable ingots</span></span><span class="item-pill" title="#c:dusts/redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="morered:red_alloy_ingot"><img class="mc-icon-sm" src="../assets/icons/morered/red_alloy_ingot.png" alt="" loading="lazy"><span>赤合金インゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="石の板 morered:stone_plate 石切台 #slabs/smooth stone">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="morered:stone_plate">石の板 ×4</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:slabs/smooth_stone"><span>#slabs/smooth stone</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="morered:stone_plate"><span>石の板 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="石の板 morered:stone_plate 石切台 #smooth stone">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="morered:stone_plate">石の板 ×8</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:smooth_stone"><span>#smooth stone</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="morered:stone_plate"><span>石の板 ×8</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="soldering" data-search="ダイオード morered:diode soldering #quarter slabs/smooth stone レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="morered:diode">ダイオード</span>
+        <span class="badge">soldering</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:quarter_slabs/smooth_stone"><span>#quarter slabs/smooth stone</span></span><span class="item-pill" title="#c:dusts/redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="morered:diode"><img class="mc-icon-sm" src="../assets/icons/morered/diode.png" alt="" loading="lazy"><span>ダイオード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="soldering" data-search="ラッチ morered:latch soldering #quarter slabs/smooth stone レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="morered:latch">ラッチ</span>
+        <span class="badge">soldering</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:quarter_slabs/smooth_stone"><span>#quarter slabs/smooth stone</span></span><span class="item-pill" title="#c:dusts/redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="morered:latch"><img class="mc-icon-sm" src="../assets/icons/morered/latch.png" alt="" loading="lazy"><span>ラッチ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="soldering" data-search="orゲート morered:or_gate soldering #quarter slabs/smooth stone レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="morered:or_gate">ORゲート</span>
+        <span class="badge">soldering</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:quarter_slabs/smooth_stone"><span>#quarter slabs/smooth stone</span></span><span class="item-pill" title="#c:dusts/redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="morered:or_gate"><img class="mc-icon-sm" src="../assets/icons/morered/or_gate.png" alt="" loading="lazy"><span>ORゲート</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="soldering" data-search="andゲート morered:and_gate soldering #quarter slabs/smooth stone レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="morered:and_gate">ANDゲート</span>
+        <span class="badge">soldering</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:quarter_slabs/smooth_stone"><span>#quarter slabs/smooth stone</span></span><span class="item-pill" title="#c:dusts/redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="morered:and_gate"><img class="mc-icon-sm" src="../assets/icons/morered/and_gate.png" alt="" loading="lazy"><span>ANDゲート</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="soldering" data-search="norゲート morered:nor_gate soldering #quarter slabs/smooth stone レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="morered:nor_gate">NORゲート</span>
+        <span class="badge">soldering</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:quarter_slabs/smooth_stone"><span>#quarter slabs/smooth stone</span></span><span class="item-pill" title="#c:dusts/redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="morered:nor_gate"><img class="mc-icon-sm" src="../assets/icons/morered/nor_gate.png" alt="" loading="lazy"><span>NORゲート</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="soldering" data-search="notゲート morered:not_gate soldering #quarter slabs/smooth stone レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="morered:not_gate">NOTゲート</span>
+        <span class="badge">soldering</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:quarter_slabs/smooth_stone"><span>#quarter slabs/smooth stone</span></span><span class="item-pill" title="#c:dusts/redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="morered:not_gate"><img class="mc-icon-sm" src="../assets/icons/morered/not_gate.png" alt="" loading="lazy"><span>NOTゲート</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="soldering" data-search="xorゲート morered:xor_gate soldering #quarter slabs/smooth stone レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="morered:xor_gate">XORゲート</span>
+        <span class="badge">soldering</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:quarter_slabs/smooth_stone"><span>#quarter slabs/smooth stone</span></span><span class="item-pill" title="#c:dusts/redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="morered:xor_gate"><img class="mc-icon-sm" src="../assets/icons/morered/xor_gate.png" alt="" loading="lazy"><span>XORゲート</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="soldering" data-search="nandゲート morered:nand_gate soldering #quarter slabs/smooth stone レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="morered:nand_gate">NANDゲート</span>
+        <span class="badge">soldering</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:quarter_slabs/smooth_stone"><span>#quarter slabs/smooth stone</span></span><span class="item-pill" title="#c:dusts/redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="morered:nand_gate"><img class="mc-icon-sm" src="../assets/icons/morered/nand_gate.png" alt="" loading="lazy"><span>NANDゲート</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="soldering" data-search="xnorゲート morered:xnor_gate soldering #quarter slabs/smooth stone レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="morered:xnor_gate">XNORゲート</span>
+        <span class="badge">soldering</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:quarter_slabs/smooth_stone"><span>#quarter slabs/smooth stone</span></span><span class="item-pill" title="#c:dusts/redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="morered:xnor_gate"><img class="mc-icon-sm" src="../assets/icons/morered/xnor_gate.png" alt="" loading="lazy"><span>XNORゲート</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="soldering" data-search="2入力andゲート morered:and_2_gate soldering #quarter slabs/smooth stone レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="morered:and_2_gate">2入力ANDゲート</span>
+        <span class="badge">soldering</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:quarter_slabs/smooth_stone"><span>#quarter slabs/smooth stone</span></span><span class="item-pill" title="#c:dusts/redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="morered:and_2_gate"><img class="mc-icon-sm" src="../assets/icons/morered/and_2_gate.png" alt="" loading="lazy"><span>2入力ANDゲート</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="soldering" data-search="パルスゲート morered:pulse_gate soldering #quarter slabs/smooth stone レッドストーン 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="morered:pulse_gate">パルスゲート</span>
+        <span class="badge">soldering</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:quarter_slabs/smooth_stone"><span>#quarter slabs/smooth stone</span></span><span class="item-pill" title="#c:dusts/redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン</span></span><span class="item-pill" title="#c:ingots/iron"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="morered:pulse_gate"><img class="mc-icon-sm" src="../assets/icons/morered/pulse_gate.png" alt="" loading="lazy"><span>パルスゲート</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="soldering" data-search="マルチプレクサ morered:multiplexer soldering #quarter slabs/smooth stone レッドストーン 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="morered:multiplexer">マルチプレクサ</span>
+        <span class="badge">soldering</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:quarter_slabs/smooth_stone"><span>#quarter slabs/smooth stone</span></span><span class="item-pill" title="#c:dusts/redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン</span></span><span class="item-pill" title="#c:ingots/iron"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="morered:multiplexer"><img class="mc-icon-sm" src="../assets/icons/morered/multiplexer.png" alt="" loading="lazy"><span>マルチプレクサ</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="actuallyadditions.html">Actually Additions</a><a class="chip" href="advancedperipherals.html">Advanced Peripherals</a><a class="chip" href="computercraft.html">CC: Tweaked</a><a class="chip" href="cfm_wap.html">CFM Refurbished: Watt about Power?</a><a class="chip" href="cognition.html">Cognition</a><a class="chip" href="compactmachines.html">Compact Machines</a><a class="chip" href="create.html">Create</a><a class="chip" href="createaddition.html">Create Crafts &amp; Additions</a><a class="chip" href="createdeco.html">Create Deco</a><a class="chip" href="createcasing.html">Create Encased</a><a class="chip" href="createultimine.html">Create Ultimine</a><a class="chip" href="bellsandwhistles.html">Create: Bells &amp; Whistles</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

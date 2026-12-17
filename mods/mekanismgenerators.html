@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mekanism: Generators | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 技術・工業（機械・電力） / <strong>Mekanism: Generators</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">技術・工業（機械・電力）</span>
+      <h1>Mekanism: Generators</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">Mekanism向けに風力・太陽光・ガス燃焼・核分裂・核融合などの発電施設を追加</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>mekanismgenerators</code></div>
+        <div class="meta-item"><span>バージョン</span><code>10.7.19</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>35 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>mekanism</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>MekanismGenerators-1.21.1-10.7.19.85.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 27 / 35 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 35 件のうち、代表的な 27 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">27</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (27)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="蒸気排出口 mekanismgenerators:turbine_vent 作業台（定形） タービンケース タービンケース 鉄格子 タービンケース タービンケース">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismgenerators:turbine_vent">蒸気排出口 ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="タービンケース (mekanismgenerators:turbine_casing)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/turbine_casing.png" alt="" loading="lazy"><span class="slot-label">タービンケース</span></div><div class="slot empty"></div><div class="slot" title="タービンケース (mekanismgenerators:turbine_casing)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/turbine_casing.png" alt="" loading="lazy"><span class="slot-label">タービンケース</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="タービンケース (mekanismgenerators:turbine_casing)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/turbine_casing.png" alt="" loading="lazy"><span class="slot-label">タービンケース</span></div><div class="slot empty"></div><div class="slot" title="タービンケース (mekanismgenerators:turbine_casing)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/turbine_casing.png" alt="" loading="lazy"><span class="slot-label">タービンケース</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="蒸気排出口 ×2 (mekanismgenerators:turbine_vent)">
+            <img class="mc-icon" src="../assets/icons/mekanismgenerators/turbine_vent.png" alt="" loading="lazy"><span class="slot-label">蒸気排出口 ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="バイオ発電機 mekanismgenerators:bio_generator 作業台（定形） レッドストーン #alloys/infused レッドストーン #fuels/bio #circuits/basic #fuels/bio 鉄インゴット #alloys/infused 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismgenerators:bio_generator">バイオ発電機</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="#alloys/infused (#mekanism:alloys/infused)"><span class="slot-label">#alloys/infused</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="#fuels/bio (#c:fuels/bio)"><span class="slot-label">#fuels/bio</span></div><div class="slot" title="#circuits/basic (#c:circuits/basic)"><span class="slot-label">#circuits/basic</span></div><div class="slot" title="#fuels/bio (#c:fuels/bio)"><span class="slot-label">#fuels/bio</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="#alloys/infused (#mekanism:alloys/infused)"><span class="slot-label">#alloys/infused</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="バイオ発電機 (mekanismgenerators:bio_generator)">
+            <img class="mc-icon" src="../assets/icons/mekanismgenerators/bio_generator.png" alt="" loading="lazy"><span class="slot-label">バイオ発電機</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="反応炉窓 mekanismgenerators:reactor_glass 作業台（定形） 濃縮鉄 #ingots/lead 濃縮鉄 #ingots/lead #glass blocks/cheap #ingots/lead 濃縮鉄 #ingots/lead 濃縮鉄">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismgenerators:reactor_glass">反応炉窓 ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="濃縮鉄 (mekanism:enriched_iron)"><img class="mc-icon" src="../assets/icons/mekanism/enriched_iron.png" alt="" loading="lazy"><span class="slot-label">濃縮鉄</span></div><div class="slot" title="#ingots/lead (#c:ingots/lead)"><span class="slot-label">#ingots/lead</span></div><div class="slot" title="濃縮鉄 (mekanism:enriched_iron)"><img class="mc-icon" src="../assets/icons/mekanism/enriched_iron.png" alt="" loading="lazy"><span class="slot-label">濃縮鉄</span></div><div class="slot" title="#ingots/lead (#c:ingots/lead)"><span class="slot-label">#ingots/lead</span></div><div class="slot" title="#glass blocks/cheap (#c:glass_blocks/cheap)"><span class="slot-label">#glass blocks/cheap</span></div><div class="slot" title="#ingots/lead (#c:ingots/lead)"><span class="slot-label">#ingots/lead</span></div><div class="slot" title="濃縮鉄 (mekanism:enriched_iron)"><img class="mc-icon" src="../assets/icons/mekanism/enriched_iron.png" alt="" loading="lazy"><span class="slot-label">濃縮鉄</span></div><div class="slot" title="#ingots/lead (#c:ingots/lead)"><span class="slot-label">#ingots/lead</span></div><div class="slot" title="濃縮鉄 (mekanism:enriched_iron)"><img class="mc-icon" src="../assets/icons/mekanism/enriched_iron.png" alt="" loading="lazy"><span class="slot-label">濃縮鉄</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="反応炉窓 ×4 (mekanismgenerators:reactor_glass)">
+            <img class="mc-icon" src="../assets/icons/mekanismgenerators/reactor_glass.png" alt="" loading="lazy"><span class="slot-label">反応炉窓 ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="タービンの羽 mekanismgenerators:turbine_blade 作業台（定形） #ingots/steel #ingots/steel #alloys/infused #ingots/steel #ingots/steel">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismgenerators:turbine_blade">タービンの羽</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot empty"></div><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot" title="#alloys/infused (#mekanism:alloys/infused)"><span class="slot-label">#alloys/infused</span></div><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot empty"></div><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="タービンの羽 (mekanismgenerators:turbine_blade)">
+            <img class="mc-icon" src="../assets/icons/mekanismgenerators/turbine_blade.png" alt="" loading="lazy"><span class="slot-label">タービンの羽</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="タービンローター mekanismgenerators:turbine_rotor 作業台（定形） #ingots/steel #alloys/infused #ingots/steel #ingots/steel #alloys/infused #ingots/steel #ingots/steel #alloys/infused #ingots/steel">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismgenerators:turbine_rotor">タービンローター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot" title="#alloys/infused (#mekanism:alloys/infused)"><span class="slot-label">#alloys/infused</span></div><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot" title="#alloys/infused (#mekanism:alloys/infused)"><span class="slot-label">#alloys/infused</span></div><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot" title="#alloys/infused (#mekanism:alloys/infused)"><span class="slot-label">#alloys/infused</span></div><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="タービンローター (mekanismgenerators:turbine_rotor)">
+            <img class="mc-icon" src="../assets/icons/mekanismgenerators/turbine_rotor.png" alt="" loading="lazy"><span class="slot-label">タービンローター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="タービンバルブ mekanismgenerators:turbine_valve 作業台（定形） タービンケース タービンケース #circuits/advanced タービンケース タービンケース">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismgenerators:turbine_valve">タービンバルブ ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="タービンケース (mekanismgenerators:turbine_casing)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/turbine_casing.png" alt="" loading="lazy"><span class="slot-label">タービンケース</span></div><div class="slot empty"></div><div class="slot" title="タービンケース (mekanismgenerators:turbine_casing)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/turbine_casing.png" alt="" loading="lazy"><span class="slot-label">タービンケース</span></div><div class="slot" title="#circuits/advanced (#c:circuits/advanced)"><span class="slot-label">#circuits/advanced</span></div><div class="slot" title="タービンケース (mekanismgenerators:turbine_casing)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/turbine_casing.png" alt="" loading="lazy"><span class="slot-label">タービンケース</span></div><div class="slot empty"></div><div class="slot" title="タービンケース (mekanismgenerators:turbine_casing)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/turbine_casing.png" alt="" loading="lazy"><span class="slot-label">タービンケース</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="タービンバルブ ×2 (mekanismgenerators:turbine_valve)">
+            <img class="mc-icon" src="../assets/icons/mekanismgenerators/turbine_valve.png" alt="" loading="lazy"><span class="slot-label">タービンバルブ ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="熱発電機 mekanismgenerators:heat_generator 作業台（定形） 鉄インゴット 鉄インゴット 鉄インゴット 任意の板材 #ingots/osmium 任意の板材 銅インゴット かまど 銅インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismgenerators:heat_generator">熱発電機</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="#ingots/osmium (#c:ingots/osmium)"><span class="slot-label">#ingots/osmium</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="かまど (minecraft:furnace)"><img class="mc-icon" src="../assets/icons/minecraft/furnace.png" alt="" loading="lazy"><span class="slot-label">かまど</span></div><div class="slot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="熱発電機 (mekanismgenerators:heat_generator)">
+            <img class="mc-icon" src="../assets/icons/mekanismgenerators/heat_generator.png" alt="" loading="lazy"><span class="slot-label">熱発電機</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="タービンケース mekanismgenerators:turbine_casing 作業台（定形） #ingots/steel #ingots/steel #ingots/osmium #ingots/steel #ingots/steel">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismgenerators:turbine_casing">タービンケース ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot empty"></div><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot" title="#ingots/osmium (#c:ingots/osmium)"><span class="slot-label">#ingots/osmium</span></div><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot empty"></div><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="タービンケース ×4 (mekanismgenerators:turbine_casing)">
+            <img class="mc-icon" src="../assets/icons/mekanismgenerators/turbine_casing.png" alt="" loading="lazy"><span class="slot-label">タービンケース ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="太陽光発電機 mekanismgenerators:solar_generator 作業台（定形） ソーラーパネル ソーラーパネル ソーラーパネル #alloys/infused 鉄インゴット #alloys/infused #ingots/osmium エネルギータブレット #ingots/osmium">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismgenerators:solar_generator">太陽光発電機</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ソーラーパネル (mekanismgenerators:solar_panel)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/solar_panel.png" alt="" loading="lazy"><span class="slot-label">ソーラーパネル</span></div><div class="slot" title="ソーラーパネル (mekanismgenerators:solar_panel)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/solar_panel.png" alt="" loading="lazy"><span class="slot-label">ソーラーパネル</span></div><div class="slot" title="ソーラーパネル (mekanismgenerators:solar_panel)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/solar_panel.png" alt="" loading="lazy"><span class="slot-label">ソーラーパネル</span></div><div class="slot" title="#alloys/infused (#mekanism:alloys/infused)"><span class="slot-label">#alloys/infused</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="#alloys/infused (#mekanism:alloys/infused)"><span class="slot-label">#alloys/infused</span></div><div class="slot" title="#ingots/osmium (#c:ingots/osmium)"><span class="slot-label">#ingots/osmium</span></div><div class="slot" title="エネルギータブレット (mekanism:energy_tablet)"><img class="mc-icon" src="../assets/icons/mekanism/energy_tablet.png" alt="" loading="lazy"><span class="slot-label">エネルギータブレット</span></div><div class="slot" title="#ingots/osmium (#c:ingots/osmium)"><span class="slot-label">#ingots/osmium</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="太陽光発電機 (mekanismgenerators:solar_generator)">
+            <img class="mc-icon" src="../assets/icons/mekanismgenerators/solar_generator.png" alt="" loading="lazy"><span class="slot-label">太陽光発電機</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="レーザーフォーカスマトリックス mekanismgenerators:laser_focus_matrix 作業台（定形） 反応炉窓 反応炉窓 #storage blocks/redstone 反応炉窓 反応炉窓">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismgenerators:laser_focus_matrix">レーザーフォーカスマトリックス ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="反応炉窓 (mekanismgenerators:reactor_glass)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/reactor_glass.png" alt="" loading="lazy"><span class="slot-label">反応炉窓</span></div><div class="slot empty"></div><div class="slot" title="反応炉窓 (mekanismgenerators:reactor_glass)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/reactor_glass.png" alt="" loading="lazy"><span class="slot-label">反応炉窓</span></div><div class="slot" title="#storage blocks/redstone (#c:storage_blocks/redstone)"><span class="slot-label">#storage blocks/redstone</span></div><div class="slot" title="反応炉窓 (mekanismgenerators:reactor_glass)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/reactor_glass.png" alt="" loading="lazy"><span class="slot-label">反応炉窓</span></div><div class="slot empty"></div><div class="slot" title="反応炉窓 (mekanismgenerators:reactor_glass)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/reactor_glass.png" alt="" loading="lazy"><span class="slot-label">反応炉窓</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="レーザーフォーカスマトリックス ×2 (mekanismgenerators:laser_focus_matrix)">
+            <img class="mc-icon" src="../assets/icons/mekanismgenerators/laser_focus_matrix.png" alt="" loading="lazy"><span class="slot-label">レーザーフォーカスマトリックス ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="回転機構 mekanismgenerators:rotational_complex 作業台（定形） #ingots/steel #alloys/infused #ingots/steel #circuits/advanced #alloys/infused #circuits/advanced #ingots/steel #alloys/infused #ingots/steel">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismgenerators:rotational_complex">回転機構</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot" title="#alloys/infused (#mekanism:alloys/infused)"><span class="slot-label">#alloys/infused</span></div><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot" title="#circuits/advanced (#c:circuits/advanced)"><span class="slot-label">#circuits/advanced</span></div><div class="slot" title="#alloys/infused (#mekanism:alloys/infused)"><span class="slot-label">#alloys/infused</span></div><div class="slot" title="#circuits/advanced (#c:circuits/advanced)"><span class="slot-label">#circuits/advanced</span></div><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot" title="#alloys/infused (#mekanism:alloys/infused)"><span class="slot-label">#alloys/infused</span></div><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="回転機構 (mekanismgenerators:rotational_complex)">
+            <img class="mc-icon" src="../assets/icons/mekanismgenerators/rotational_complex.png" alt="" loading="lazy"><span class="slot-label">回転機構</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="核融合炉ポート mekanismgenerators:fusion_reactor_port 作業台（定形） 核融合炉フレーム 核融合炉フレーム #circuits/ultimate 核融合炉フレーム 核融合炉フレーム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismgenerators:fusion_reactor_port">核融合炉ポート ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="核融合炉フレーム (mekanismgenerators:fusion_reactor_frame)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/fusion_reactor_frame.png" alt="" loading="lazy"><span class="slot-label">核融合炉フレーム</span></div><div class="slot empty"></div><div class="slot" title="核融合炉フレーム (mekanismgenerators:fusion_reactor_frame)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/fusion_reactor_frame.png" alt="" loading="lazy"><span class="slot-label">核融合炉フレーム</span></div><div class="slot" title="#circuits/ultimate (#c:circuits/ultimate)"><span class="slot-label">#circuits/ultimate</span></div><div class="slot" title="核融合炉フレーム (mekanismgenerators:fusion_reactor_frame)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/fusion_reactor_frame.png" alt="" loading="lazy"><span class="slot-label">核融合炉フレーム</span></div><div class="slot empty"></div><div class="slot" title="核融合炉フレーム (mekanismgenerators:fusion_reactor_frame)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/fusion_reactor_frame.png" alt="" loading="lazy"><span class="slot-label">核融合炉フレーム</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="核融合炉ポート ×2 (mekanismgenerators:fusion_reactor_port)">
+            <img class="mc-icon" src="../assets/icons/mekanismgenerators/fusion_reactor_port.png" alt="" loading="lazy"><span class="slot-label">核融合炉ポート ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="制御棒の部品 mekanismgenerators:control_rod_assembly 作業台（定形） #ingots/lead #circuits/elite #ingots/lead #ingots/steel #ingots/lead #ingots/steel #ingots/steel #ingots/lead #ingots/steel">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismgenerators:control_rod_assembly">制御棒の部品</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#ingots/lead (#c:ingots/lead)"><span class="slot-label">#ingots/lead</span></div><div class="slot" title="#circuits/elite (#c:circuits/elite)"><span class="slot-label">#circuits/elite</span></div><div class="slot" title="#ingots/lead (#c:ingots/lead)"><span class="slot-label">#ingots/lead</span></div><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot" title="#ingots/lead (#c:ingots/lead)"><span class="slot-label">#ingots/lead</span></div><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot" title="#ingots/lead (#c:ingots/lead)"><span class="slot-label">#ingots/lead</span></div><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="制御棒の部品 (mekanismgenerators:control_rod_assembly)">
+            <img class="mc-icon" src="../assets/icons/mekanismgenerators/control_rod_assembly.png" alt="" loading="lazy"><span class="slot-label">制御棒の部品</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="電磁コイル mekanismgenerators:electromagnetic_coil 作業台（定形） #ingots/steel 金インゴット #ingots/steel 金インゴット エネルギータブレット 金インゴット #ingots/steel 金インゴット #ingots/steel">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismgenerators:electromagnetic_coil">電磁コイル</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="エネルギータブレット (mekanism:energy_tablet)"><img class="mc-icon" src="../assets/icons/mekanism/energy_tablet.png" alt="" loading="lazy"><span class="slot-label">エネルギータブレット</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="電磁コイル (mekanismgenerators:electromagnetic_coil)">
+            <img class="mc-icon" src="../assets/icons/mekanismgenerators/electromagnetic_coil.png" alt="" loading="lazy"><span class="slot-label">電磁コイル</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="核分裂炉ポート mekanismgenerators:fission_reactor_port 作業台（定形） 核分裂炉筐体 核分裂炉筐体 #circuits/elite 核分裂炉筐体 核分裂炉筐体">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismgenerators:fission_reactor_port">核分裂炉ポート ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="核分裂炉筐体 (mekanismgenerators:fission_reactor_casing)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/fission_reactor_casing.png" alt="" loading="lazy"><span class="slot-label">核分裂炉筐体</span></div><div class="slot empty"></div><div class="slot" title="核分裂炉筐体 (mekanismgenerators:fission_reactor_casing)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/fission_reactor_casing.png" alt="" loading="lazy"><span class="slot-label">核分裂炉筐体</span></div><div class="slot" title="#circuits/elite (#c:circuits/elite)"><span class="slot-label">#circuits/elite</span></div><div class="slot" title="核分裂炉筐体 (mekanismgenerators:fission_reactor_casing)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/fission_reactor_casing.png" alt="" loading="lazy"><span class="slot-label">核分裂炉筐体</span></div><div class="slot empty"></div><div class="slot" title="核分裂炉筐体 (mekanismgenerators:fission_reactor_casing)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/fission_reactor_casing.png" alt="" loading="lazy"><span class="slot-label">核分裂炉筐体</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="核分裂炉ポート ×2 (mekanismgenerators:fission_reactor_port)">
+            <img class="mc-icon" src="../assets/icons/mekanismgenerators/fission_reactor_port.png" alt="" loading="lazy"><span class="slot-label">核分裂炉ポート ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="核融合炉フレーム mekanismgenerators:fusion_reactor_frame 作業台（定形） #alloys/ultimate #pellets/polonium #alloys/ultimate #pellets/polonium 鋼鉄ケーシング #pellets/polonium #alloys/ultimate #pellets/polonium #alloys/ultimate">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismgenerators:fusion_reactor_frame">核融合炉フレーム ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#alloys/ultimate (#c:alloys/ultimate)"><span class="slot-label">#alloys/ultimate</span></div><div class="slot" title="#pellets/polonium (#c:pellets/polonium)"><span class="slot-label">#pellets/polonium</span></div><div class="slot" title="#alloys/ultimate (#c:alloys/ultimate)"><span class="slot-label">#alloys/ultimate</span></div><div class="slot" title="#pellets/polonium (#c:pellets/polonium)"><span class="slot-label">#pellets/polonium</span></div><div class="slot" title="鋼鉄ケーシング (mekanism:steel_casing)"><img class="mc-icon" src="../assets/icons/mekanism/steel_casing.png" alt="" loading="lazy"><span class="slot-label">鋼鉄ケーシング</span></div><div class="slot" title="#pellets/polonium (#c:pellets/polonium)"><span class="slot-label">#pellets/polonium</span></div><div class="slot" title="#alloys/ultimate (#c:alloys/ultimate)"><span class="slot-label">#alloys/ultimate</span></div><div class="slot" title="#pellets/polonium (#c:pellets/polonium)"><span class="slot-label">#pellets/polonium</span></div><div class="slot" title="#alloys/ultimate (#c:alloys/ultimate)"><span class="slot-label">#alloys/ultimate</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="核融合炉フレーム ×4 (mekanismgenerators:fusion_reactor_frame)">
+            <img class="mc-icon" src="../assets/icons/mekanismgenerators/fusion_reactor_frame.png" alt="" loading="lazy"><span class="slot-label">核融合炉フレーム ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="飽和凝縮器 mekanismgenerators:saturating_condenser 作業台（定形） #ingots/steel #ingots/tin #ingots/steel #ingots/tin バケツ #ingots/tin #ingots/steel #ingots/tin #ingots/steel">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismgenerators:saturating_condenser">飽和凝縮器</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot" title="#ingots/tin (#c:ingots/tin)"><span class="slot-label">#ingots/tin</span></div><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot" title="#ingots/tin (#c:ingots/tin)"><span class="slot-label">#ingots/tin</span></div><div class="slot" title="バケツ (minecraft:bucket)"><img class="mc-icon" src="../assets/icons/minecraft/bucket.png" alt="" loading="lazy"><span class="slot-label">バケツ</span></div><div class="slot" title="#ingots/tin (#c:ingots/tin)"><span class="slot-label">#ingots/tin</span></div><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot" title="#ingots/tin (#c:ingots/tin)"><span class="slot-label">#ingots/tin</span></div><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="飽和凝縮器 (mekanismgenerators:saturating_condenser)">
+            <img class="mc-icon" src="../assets/icons/mekanismgenerators/saturating_condenser.png" alt="" loading="lazy"><span class="slot-label">飽和凝縮器</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="核分裂炉燃料の部品 mekanismgenerators:fission_fuel_assembly 作業台（定形） #ingots/lead #ingots/steel #ingots/lead #ingots/lead 基本化学タンク #ingots/lead #ingots/lead #ingots/steel #ingots/lead">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismgenerators:fission_fuel_assembly">核分裂炉燃料の部品</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#ingots/lead (#c:ingots/lead)"><span class="slot-label">#ingots/lead</span></div><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot" title="#ingots/lead (#c:ingots/lead)"><span class="slot-label">#ingots/lead</span></div><div class="slot" title="#ingots/lead (#c:ingots/lead)"><span class="slot-label">#ingots/lead</span></div><div class="slot" title="基本化学タンク (mekanism:basic_chemical_tank)"><img class="mc-icon" src="../assets/icons/mekanism/basic_chemical_tank.png" alt="" loading="lazy"><span class="slot-label">基本化学タンク</span></div><div class="slot" title="#ingots/lead (#c:ingots/lead)"><span class="slot-label">#ingots/lead</span></div><div class="slot" title="#ingots/lead (#c:ingots/lead)"><span class="slot-label">#ingots/lead</span></div><div class="slot" title="#ingots/steel (#c:ingots/steel)"><span class="slot-label">#ingots/steel</span></div><div class="slot" title="#ingots/lead (#c:ingots/lead)"><span class="slot-label">#ingots/lead</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="核分裂炉燃料の部品 (mekanismgenerators:fission_fuel_assembly)">
+            <img class="mc-icon" src="../assets/icons/mekanismgenerators/fission_fuel_assembly.png" alt="" loading="lazy"><span class="slot-label">核分裂炉燃料の部品</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ガス燃焼発電機 mekanismgenerators:gas_burning_generator 作業台（定形） #ingots/osmium #alloys/infused #ingots/osmium 鋼鉄ケーシング 電解コア 鋼鉄ケーシング #ingots/osmium #alloys/infused #ingots/osmium">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismgenerators:gas_burning_generator">ガス燃焼発電機</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#ingots/osmium (#c:ingots/osmium)"><span class="slot-label">#ingots/osmium</span></div><div class="slot" title="#alloys/infused (#mekanism:alloys/infused)"><span class="slot-label">#alloys/infused</span></div><div class="slot" title="#ingots/osmium (#c:ingots/osmium)"><span class="slot-label">#ingots/osmium</span></div><div class="slot" title="鋼鉄ケーシング (mekanism:steel_casing)"><img class="mc-icon" src="../assets/icons/mekanism/steel_casing.png" alt="" loading="lazy"><span class="slot-label">鋼鉄ケーシング</span></div><div class="slot" title="電解コア (mekanism:electrolytic_core)"><img class="mc-icon" src="../assets/icons/mekanism/electrolytic_core.png" alt="" loading="lazy"><span class="slot-label">電解コア</span></div><div class="slot" title="鋼鉄ケーシング (mekanism:steel_casing)"><img class="mc-icon" src="../assets/icons/mekanism/steel_casing.png" alt="" loading="lazy"><span class="slot-label">鋼鉄ケーシング</span></div><div class="slot" title="#ingots/osmium (#c:ingots/osmium)"><span class="slot-label">#ingots/osmium</span></div><div class="slot" title="#alloys/infused (#mekanism:alloys/infused)"><span class="slot-label">#alloys/infused</span></div><div class="slot" title="#ingots/osmium (#c:ingots/osmium)"><span class="slot-label">#ingots/osmium</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ガス燃焼発電機 (mekanismgenerators:gas_burning_generator)">
+            <img class="mc-icon" src="../assets/icons/mekanismgenerators/gas_burning_generator.png" alt="" loading="lazy"><span class="slot-label">ガス燃焼発電機</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="核分裂炉筐体 mekanismgenerators:fission_reactor_casing 作業台（定形） #ingots/lead #ingots/lead 鋼鉄ケーシング #ingots/lead #ingots/lead">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismgenerators:fission_reactor_casing">核分裂炉筐体 ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="#ingots/lead (#c:ingots/lead)"><span class="slot-label">#ingots/lead</span></div><div class="slot empty"></div><div class="slot" title="#ingots/lead (#c:ingots/lead)"><span class="slot-label">#ingots/lead</span></div><div class="slot" title="鋼鉄ケーシング (mekanism:steel_casing)"><img class="mc-icon" src="../assets/icons/mekanism/steel_casing.png" alt="" loading="lazy"><span class="slot-label">鋼鉄ケーシング</span></div><div class="slot" title="#ingots/lead (#c:ingots/lead)"><span class="slot-label">#ingots/lead</span></div><div class="slot empty"></div><div class="slot" title="#ingots/lead (#c:ingots/lead)"><span class="slot-label">#ingots/lead</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="核分裂炉筐体 ×4 (mekanismgenerators:fission_reactor_casing)">
+            <img class="mc-icon" src="../assets/icons/mekanismgenerators/fission_reactor_casing.png" alt="" loading="lazy"><span class="slot-label">核分裂炉筐体 ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="発展型太陽光発電機 mekanismgenerators:advanced_solar_generator 作業台（定形） 太陽光発電機 #alloys/infused 太陽光発電機 太陽光発電機 #alloys/infused 太陽光発電機 鉄インゴット 鉄インゴット 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismgenerators:advanced_solar_generator">発展型太陽光発電機</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="太陽光発電機 (mekanismgenerators:solar_generator)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/solar_generator.png" alt="" loading="lazy"><span class="slot-label">太陽光発電機</span></div><div class="slot" title="#alloys/infused (#mekanism:alloys/infused)"><span class="slot-label">#alloys/infused</span></div><div class="slot" title="太陽光発電機 (mekanismgenerators:solar_generator)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/solar_generator.png" alt="" loading="lazy"><span class="slot-label">太陽光発電機</span></div><div class="slot" title="太陽光発電機 (mekanismgenerators:solar_generator)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/solar_generator.png" alt="" loading="lazy"><span class="slot-label">太陽光発電機</span></div><div class="slot" title="#alloys/infused (#mekanism:alloys/infused)"><span class="slot-label">#alloys/infused</span></div><div class="slot" title="太陽光発電機 (mekanismgenerators:solar_generator)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/solar_generator.png" alt="" loading="lazy"><span class="slot-label">太陽光発電機</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="発展型太陽光発電機 (mekanismgenerators:advanced_solar_generator)">
+            <img class="mc-icon" src="../assets/icons/mekanismgenerators/advanced_solar_generator.png" alt="" loading="lazy"><span class="slot-label">発展型太陽光発電機</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="核融合炉制御装置 mekanismgenerators:fusion_reactor_controller 作業台（定形） #circuits/ultimate #glass panes #circuits/ultimate 核融合炉フレーム 基本化学タンク 核融合炉フレーム 核融合炉フレーム 核融合炉フレーム 核融合炉フレーム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismgenerators:fusion_reactor_controller">核融合炉制御装置</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#circuits/ultimate (#c:circuits/ultimate)"><span class="slot-label">#circuits/ultimate</span></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot" title="#circuits/ultimate (#c:circuits/ultimate)"><span class="slot-label">#circuits/ultimate</span></div><div class="slot" title="核融合炉フレーム (mekanismgenerators:fusion_reactor_frame)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/fusion_reactor_frame.png" alt="" loading="lazy"><span class="slot-label">核融合炉フレーム</span></div><div class="slot" title="基本化学タンク (mekanism:basic_chemical_tank)"><img class="mc-icon" src="../assets/icons/mekanism/basic_chemical_tank.png" alt="" loading="lazy"><span class="slot-label">基本化学タンク</span></div><div class="slot" title="核融合炉フレーム (mekanismgenerators:fusion_reactor_frame)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/fusion_reactor_frame.png" alt="" loading="lazy"><span class="slot-label">核融合炉フレーム</span></div><div class="slot" title="核融合炉フレーム (mekanismgenerators:fusion_reactor_frame)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/fusion_reactor_frame.png" alt="" loading="lazy"><span class="slot-label">核融合炉フレーム</span></div><div class="slot" title="核融合炉フレーム (mekanismgenerators:fusion_reactor_frame)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/fusion_reactor_frame.png" alt="" loading="lazy"><span class="slot-label">核融合炉フレーム</span></div><div class="slot" title="核融合炉フレーム (mekanismgenerators:fusion_reactor_frame)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/fusion_reactor_frame.png" alt="" loading="lazy"><span class="slot-label">核融合炉フレーム</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="核融合炉制御装置 (mekanismgenerators:fusion_reactor_controller)">
+            <img class="mc-icon" src="../assets/icons/mekanismgenerators/fusion_reactor_controller.png" alt="" loading="lazy"><span class="slot-label">核融合炉制御装置</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="核融合炉論理アダプター mekanismgenerators:fusion_reactor_logic_adapter 作業台（定形） レッドストーン レッドストーン 核融合炉フレーム レッドストーン レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismgenerators:fusion_reactor_logic_adapter">核融合炉論理アダプター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot empty"></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="核融合炉フレーム (mekanismgenerators:fusion_reactor_frame)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/fusion_reactor_frame.png" alt="" loading="lazy"><span class="slot-label">核融合炉フレーム</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot empty"></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="核融合炉論理アダプター (mekanismgenerators:fusion_reactor_logic_adapter)">
+            <img class="mc-icon" src="../assets/icons/mekanismgenerators/fusion_reactor_logic_adapter.png" alt="" loading="lazy"><span class="slot-label">核融合炉論理アダプター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="module solar recharging unit mekanismgenerators:module_solar_recharging_unit 作業台（定形） #alloys/elite 発展型太陽光発電機 #alloys/elite #alloys/elite モジュールベース #alloys/elite #pellets/polonium #pellets/polonium #pellets/polonium">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismgenerators:module_solar_recharging_unit">Module Solar Recharging Unit</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#alloys/elite (#c:alloys/elite)"><span class="slot-label">#alloys/elite</span></div><div class="slot" title="発展型太陽光発電機 (mekanismgenerators:advanced_solar_generator)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/advanced_solar_generator.png" alt="" loading="lazy"><span class="slot-label">発展型太陽光発電機</span></div><div class="slot" title="#alloys/elite (#c:alloys/elite)"><span class="slot-label">#alloys/elite</span></div><div class="slot" title="#alloys/elite (#c:alloys/elite)"><span class="slot-label">#alloys/elite</span></div><div class="slot" title="モジュールベース (mekanism:module_base)"><img class="mc-icon" src="../assets/icons/mekanism/module_base.png" alt="" loading="lazy"><span class="slot-label">モジュールベース</span></div><div class="slot" title="#alloys/elite (#c:alloys/elite)"><span class="slot-label">#alloys/elite</span></div><div class="slot" title="#pellets/polonium (#c:pellets/polonium)"><span class="slot-label">#pellets/polonium</span></div><div class="slot" title="#pellets/polonium (#c:pellets/polonium)"><span class="slot-label">#pellets/polonium</span></div><div class="slot" title="#pellets/polonium (#c:pellets/polonium)"><span class="slot-label">#pellets/polonium</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Module Solar Recharging Unit (mekanismgenerators:module_solar_recharging_unit)">
+            <img class="mc-icon" src="../assets/icons/mekanismgenerators/module_solar_recharging_unit.png" alt="" loading="lazy"><span class="slot-label">Module Solar Recharging Unit</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="核分裂炉論理アダプター mekanismgenerators:fission_reactor_logic_adapter 作業台（定形） レッドストーン レッドストーン 核分裂炉筐体 レッドストーン レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismgenerators:fission_reactor_logic_adapter">核分裂炉論理アダプター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot empty"></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="核分裂炉筐体 (mekanismgenerators:fission_reactor_casing)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/fission_reactor_casing.png" alt="" loading="lazy"><span class="slot-label">核分裂炉筐体</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot empty"></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="核分裂炉論理アダプター (mekanismgenerators:fission_reactor_logic_adapter)">
+            <img class="mc-icon" src="../assets/icons/mekanismgenerators/fission_reactor_logic_adapter.png" alt="" loading="lazy"><span class="slot-label">核分裂炉論理アダプター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="module geothermal generator unit mekanismgenerators:module_geothermal_generator_unit 作業台（定形） #alloys/elite 熱発電機 #alloys/elite #alloys/elite モジュールベース #alloys/elite #pellets/polonium #pellets/polonium #pellets/polonium">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismgenerators:module_geothermal_generator_unit">Module Geothermal Generator Unit</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#alloys/elite (#c:alloys/elite)"><span class="slot-label">#alloys/elite</span></div><div class="slot" title="熱発電機 (mekanismgenerators:heat_generator)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/heat_generator.png" alt="" loading="lazy"><span class="slot-label">熱発電機</span></div><div class="slot" title="#alloys/elite (#c:alloys/elite)"><span class="slot-label">#alloys/elite</span></div><div class="slot" title="#alloys/elite (#c:alloys/elite)"><span class="slot-label">#alloys/elite</span></div><div class="slot" title="モジュールベース (mekanism:module_base)"><img class="mc-icon" src="../assets/icons/mekanism/module_base.png" alt="" loading="lazy"><span class="slot-label">モジュールベース</span></div><div class="slot" title="#alloys/elite (#c:alloys/elite)"><span class="slot-label">#alloys/elite</span></div><div class="slot" title="#pellets/polonium (#c:pellets/polonium)"><span class="slot-label">#pellets/polonium</span></div><div class="slot" title="#pellets/polonium (#c:pellets/polonium)"><span class="slot-label">#pellets/polonium</span></div><div class="slot" title="#pellets/polonium (#c:pellets/polonium)"><span class="slot-label">#pellets/polonium</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Module Geothermal Generator Unit (mekanismgenerators:module_geothermal_generator_unit)">
+            <img class="mc-icon" src="../assets/icons/mekanismgenerators/module_geothermal_generator_unit.png" alt="" loading="lazy"><span class="slot-label">Module Geothermal Generator Unit</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ソーラーパネル mekanismgenerators:solar_panel 作業台（定形） #glass panes #glass panes #glass panes レッドストーン #alloys/infused レッドストーン #ingots/osmium #ingots/osmium #ingots/osmium">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanismgenerators:solar_panel">ソーラーパネル</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="#alloys/infused (#mekanism:alloys/infused)"><span class="slot-label">#alloys/infused</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="#ingots/osmium (#c:ingots/osmium)"><span class="slot-label">#ingots/osmium</span></div><div class="slot" title="#ingots/osmium (#c:ingots/osmium)"><span class="slot-label">#ingots/osmium</span></div><div class="slot" title="#ingots/osmium (#c:ingots/osmium)"><span class="slot-label">#ingots/osmium</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ソーラーパネル (mekanismgenerators:solar_panel)">
+            <img class="mc-icon" src="../assets/icons/mekanismgenerators/solar_panel.png" alt="" loading="lazy"><span class="slot-label">ソーラーパネル</span>
+          </div>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="actuallyadditions.html">Actually Additions</a><a class="chip" href="advancedperipherals.html">Advanced Peripherals</a><a class="chip" href="computercraft.html">CC: Tweaked</a><a class="chip" href="cfm_wap.html">CFM Refurbished: Watt about Power?</a><a class="chip" href="cognition.html">Cognition</a><a class="chip" href="compactmachines.html">Compact Machines</a><a class="chip" href="create.html">Create</a><a class="chip" href="createaddition.html">Create Crafts &amp; Additions</a><a class="chip" href="createdeco.html">Create Deco</a><a class="chip" href="createcasing.html">Create Encased</a><a class="chip" href="createultimine.html">Create Ultimine</a><a class="chip" href="bellsandwhistles.html">Create: Bells &amp; Whistles</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

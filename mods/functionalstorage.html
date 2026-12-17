@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Functional Storage | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 収納・インベントリ / <strong>Functional Storage</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">収納・インベントリ</span>
+      <h1>Functional Storage</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">1〜4種類の大量アイテムをコンパクトに保管・アイコン表示できる高機能ドロワー（引き出し）収納MOD</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>functionalstorage</code></div>
+        <div class="meta-item"><span>バージョン</span><code>1.5.8</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>149 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>titanium</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>functionalstorage-1.21.1-1.5.8.jar</code></div>
+      </div>
+    </section>
+
+    
+        <h2 class="section-title">システム構成・進行フロー図</h2>
+        <div class="diagram-box">
+          <div class="mermaid">
+flowchart LR
+    Drawer["1. 1×1 / 1×2 / 2×2 ドロワーを設置"] --> Ctrl["2. Storage Controller + Linking Tool で一括リンク"]
+    Ctrl --> AE2["3. AE2ストレージバスを接続して大容量倉庫に統合"]
+          </div>
+        </div>
+    
+        <h2 class="section-title">段階別の進め方ガイド</h2>
+        <div class="steps-grid">
+            <div class="step-card">
+              <span class="step-num">STAGE 1</span>
+              <h3>STEP 1：ドロワーの作成とロック</h3>
+              <ul><li>丸石・原木・鉱石など大量に溜まるアイテム用にドロワーを作成。設定ツールでロックすると空になっても種類を記憶する。</li></ul>
+            </div>
+            <div class="step-card">
+              <span class="step-num">STAGE 2</span>
+              <h3>STEP 2：コントローラーでまとめて管理</h3>
+              <ul><li>「Storage Controller」を置き、Linking Toolで周囲のドロワーを登録すると、1か所に搬入するだけで自動仕分けされる。</li></ul>
+            </div></div>
+        <div class="notice-banner"><strong>Craftoriaでの攻略ヒント：</strong><ul><li>Void Upgrade（余剰破棄）を入れると、モブトラップや採掘機から溢れたアイテムを自動消去できて詰まりを防げます。</li></ul></div>
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 30 / 149 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 149 件のうち、代表的な 30 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">30</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (26)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (3)</button><button class="chip type-chip" data-type="鍛冶台（強化）">鍛冶台（強化） (1)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="オークのドロワー (1x1) functionalstorage:oak_1 作業台（定形） 木のチェスト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="functionalstorage:oak_1">オークのドロワー (1x1)</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="オークのドロワー (1x1) (functionalstorage:oak_1)">
+            <img class="mc-icon" src="../assets/icons/functionalstorage/oak_1.png" alt="" loading="lazy"><span class="slot-label">オークのドロワー (1x1)</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="オークのドロワー (1x2) functionalstorage:oak_2 作業台（定形） 木のチェスト 木のチェスト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="functionalstorage:oak_2">オークのドロワー (1x2) ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="オークのドロワー (1x2) ×2 (functionalstorage:oak_2)">
+            <img class="mc-icon" src="../assets/icons/functionalstorage/oak_2.png" alt="" loading="lazy"><span class="slot-label">オークのドロワー (1x2) ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="オークのドロワー (2x2) functionalstorage:oak_4 作業台（定形） 木のチェスト 木のチェスト 木のチェスト 木のチェスト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="functionalstorage:oak_4">オークのドロワー (2x2) ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot empty"></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot empty"></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="オークのドロワー (2x2) ×4 (functionalstorage:oak_4)">
+            <img class="mc-icon" src="../assets/icons/functionalstorage/oak_4.png" alt="" loading="lazy"><span class="slot-label">オークのドロワー (2x2) ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="シラカバのドロワー (1x1) functionalstorage:birch_1 作業台（定形） birch planks birch planks birch planks birch planks 木のチェスト birch planks birch planks birch planks birch planks">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="functionalstorage:birch_1">シラカバのドロワー (1x1)</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Birch Planks (minecraft:birch_planks)"><img class="mc-icon" src="../assets/icons/minecraft/birch_planks.png" alt="" loading="lazy"><span class="slot-label">Birch Planks</span></div><div class="slot" title="Birch Planks (minecraft:birch_planks)"><img class="mc-icon" src="../assets/icons/minecraft/birch_planks.png" alt="" loading="lazy"><span class="slot-label">Birch Planks</span></div><div class="slot" title="Birch Planks (minecraft:birch_planks)"><img class="mc-icon" src="../assets/icons/minecraft/birch_planks.png" alt="" loading="lazy"><span class="slot-label">Birch Planks</span></div><div class="slot" title="Birch Planks (minecraft:birch_planks)"><img class="mc-icon" src="../assets/icons/minecraft/birch_planks.png" alt="" loading="lazy"><span class="slot-label">Birch Planks</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="Birch Planks (minecraft:birch_planks)"><img class="mc-icon" src="../assets/icons/minecraft/birch_planks.png" alt="" loading="lazy"><span class="slot-label">Birch Planks</span></div><div class="slot" title="Birch Planks (minecraft:birch_planks)"><img class="mc-icon" src="../assets/icons/minecraft/birch_planks.png" alt="" loading="lazy"><span class="slot-label">Birch Planks</span></div><div class="slot" title="Birch Planks (minecraft:birch_planks)"><img class="mc-icon" src="../assets/icons/minecraft/birch_planks.png" alt="" loading="lazy"><span class="slot-label">Birch Planks</span></div><div class="slot" title="Birch Planks (minecraft:birch_planks)"><img class="mc-icon" src="../assets/icons/minecraft/birch_planks.png" alt="" loading="lazy"><span class="slot-label">Birch Planks</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="シラカバのドロワー (1x1) (functionalstorage:birch_1)">
+            <img class="mc-icon" src="../assets/icons/functionalstorage/birch_1.png" alt="" loading="lazy"><span class="slot-label">シラカバのドロワー (1x1)</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="シラカバのドロワー (1x2) functionalstorage:birch_2 作業台（定形） birch planks 木のチェスト birch planks birch planks birch planks birch planks birch planks 木のチェスト birch planks">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="functionalstorage:birch_2">シラカバのドロワー (1x2) ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Birch Planks (minecraft:birch_planks)"><img class="mc-icon" src="../assets/icons/minecraft/birch_planks.png" alt="" loading="lazy"><span class="slot-label">Birch Planks</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="Birch Planks (minecraft:birch_planks)"><img class="mc-icon" src="../assets/icons/minecraft/birch_planks.png" alt="" loading="lazy"><span class="slot-label">Birch Planks</span></div><div class="slot" title="Birch Planks (minecraft:birch_planks)"><img class="mc-icon" src="../assets/icons/minecraft/birch_planks.png" alt="" loading="lazy"><span class="slot-label">Birch Planks</span></div><div class="slot" title="Birch Planks (minecraft:birch_planks)"><img class="mc-icon" src="../assets/icons/minecraft/birch_planks.png" alt="" loading="lazy"><span class="slot-label">Birch Planks</span></div><div class="slot" title="Birch Planks (minecraft:birch_planks)"><img class="mc-icon" src="../assets/icons/minecraft/birch_planks.png" alt="" loading="lazy"><span class="slot-label">Birch Planks</span></div><div class="slot" title="Birch Planks (minecraft:birch_planks)"><img class="mc-icon" src="../assets/icons/minecraft/birch_planks.png" alt="" loading="lazy"><span class="slot-label">Birch Planks</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="Birch Planks (minecraft:birch_planks)"><img class="mc-icon" src="../assets/icons/minecraft/birch_planks.png" alt="" loading="lazy"><span class="slot-label">Birch Planks</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="シラカバのドロワー (1x2) ×2 (functionalstorage:birch_2)">
+            <img class="mc-icon" src="../assets/icons/functionalstorage/birch_2.png" alt="" loading="lazy"><span class="slot-label">シラカバのドロワー (1x2) ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="シラカバのドロワー (2x2) functionalstorage:birch_4 作業台（定形） 木のチェスト birch planks 木のチェスト birch planks birch planks birch planks 木のチェスト birch planks 木のチェスト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="functionalstorage:birch_4">シラカバのドロワー (2x2) ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="Birch Planks (minecraft:birch_planks)"><img class="mc-icon" src="../assets/icons/minecraft/birch_planks.png" alt="" loading="lazy"><span class="slot-label">Birch Planks</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="Birch Planks (minecraft:birch_planks)"><img class="mc-icon" src="../assets/icons/minecraft/birch_planks.png" alt="" loading="lazy"><span class="slot-label">Birch Planks</span></div><div class="slot" title="Birch Planks (minecraft:birch_planks)"><img class="mc-icon" src="../assets/icons/minecraft/birch_planks.png" alt="" loading="lazy"><span class="slot-label">Birch Planks</span></div><div class="slot" title="Birch Planks (minecraft:birch_planks)"><img class="mc-icon" src="../assets/icons/minecraft/birch_planks.png" alt="" loading="lazy"><span class="slot-label">Birch Planks</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="Birch Planks (minecraft:birch_planks)"><img class="mc-icon" src="../assets/icons/minecraft/birch_planks.png" alt="" loading="lazy"><span class="slot-label">Birch Planks</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="シラカバのドロワー (2x2) ×4 (functionalstorage:birch_4)">
+            <img class="mc-icon" src="../assets/icons/functionalstorage/birch_4.png" alt="" loading="lazy"><span class="slot-label">シラカバのドロワー (2x2) ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="液体ドロワー (1x1) functionalstorage:fluid_1 作業台（定形） 任意の板材 任意の板材 任意の板材 任意の板材 #buckets/empty 任意の板材 任意の板材 任意の板材 任意の板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="functionalstorage:fluid_1">液体ドロワー (1x1)</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="#buckets/empty (#c:buckets/empty)"><span class="slot-label">#buckets/empty</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="液体ドロワー (1x1) (functionalstorage:fluid_1)">
+            <img class="mc-icon" src="../assets/icons/functionalstorage/fluid_1.png" alt="" loading="lazy"><span class="slot-label">液体ドロワー (1x1)</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="液体ドロワー (1x2) functionalstorage:fluid_2 作業台（定形） 任意の板材 #buckets/empty 任意の板材 任意の板材 任意の板材 任意の板材 任意の板材 #buckets/empty 任意の板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="functionalstorage:fluid_2">液体ドロワー (1x2) ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="#buckets/empty (#c:buckets/empty)"><span class="slot-label">#buckets/empty</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="#buckets/empty (#c:buckets/empty)"><span class="slot-label">#buckets/empty</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="液体ドロワー (1x2) ×2 (functionalstorage:fluid_2)">
+            <img class="mc-icon" src="../assets/icons/functionalstorage/fluid_2.png" alt="" loading="lazy"><span class="slot-label">液体ドロワー (1x2) ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="液体ドロワー (2x2) functionalstorage:fluid_4 作業台（定形） #buckets/empty 任意の板材 #buckets/empty 任意の板材 任意の板材 任意の板材 #buckets/empty 任意の板材 #buckets/empty">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="functionalstorage:fluid_4">液体ドロワー (2x2) ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#buckets/empty (#c:buckets/empty)"><span class="slot-label">#buckets/empty</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="#buckets/empty (#c:buckets/empty)"><span class="slot-label">#buckets/empty</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="#buckets/empty (#c:buckets/empty)"><span class="slot-label">#buckets/empty</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="#buckets/empty (#c:buckets/empty)"><span class="slot-label">#buckets/empty</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="液体ドロワー (2x2) ×4 (functionalstorage:fluid_4)">
+            <img class="mc-icon" src="../assets/icons/functionalstorage/fluid_4.png" alt="" loading="lazy"><span class="slot-label">液体ドロワー (2x2) ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="アカシアのドロワー (1x1) functionalstorage:acacia_1 作業台（定形） acacia planks acacia planks acacia planks acacia planks 木のチェスト acacia planks acacia planks acacia planks acacia planks">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="functionalstorage:acacia_1">アカシアのドロワー (1x1)</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Acacia Planks (minecraft:acacia_planks)"><img class="mc-icon" src="../assets/icons/minecraft/acacia_planks.png" alt="" loading="lazy"><span class="slot-label">Acacia Planks</span></div><div class="slot" title="Acacia Planks (minecraft:acacia_planks)"><img class="mc-icon" src="../assets/icons/minecraft/acacia_planks.png" alt="" loading="lazy"><span class="slot-label">Acacia Planks</span></div><div class="slot" title="Acacia Planks (minecraft:acacia_planks)"><img class="mc-icon" src="../assets/icons/minecraft/acacia_planks.png" alt="" loading="lazy"><span class="slot-label">Acacia Planks</span></div><div class="slot" title="Acacia Planks (minecraft:acacia_planks)"><img class="mc-icon" src="../assets/icons/minecraft/acacia_planks.png" alt="" loading="lazy"><span class="slot-label">Acacia Planks</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="Acacia Planks (minecraft:acacia_planks)"><img class="mc-icon" src="../assets/icons/minecraft/acacia_planks.png" alt="" loading="lazy"><span class="slot-label">Acacia Planks</span></div><div class="slot" title="Acacia Planks (minecraft:acacia_planks)"><img class="mc-icon" src="../assets/icons/minecraft/acacia_planks.png" alt="" loading="lazy"><span class="slot-label">Acacia Planks</span></div><div class="slot" title="Acacia Planks (minecraft:acacia_planks)"><img class="mc-icon" src="../assets/icons/minecraft/acacia_planks.png" alt="" loading="lazy"><span class="slot-label">Acacia Planks</span></div><div class="slot" title="Acacia Planks (minecraft:acacia_planks)"><img class="mc-icon" src="../assets/icons/minecraft/acacia_planks.png" alt="" loading="lazy"><span class="slot-label">Acacia Planks</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="アカシアのドロワー (1x1) (functionalstorage:acacia_1)">
+            <img class="mc-icon" src="../assets/icons/functionalstorage/acacia_1.png" alt="" loading="lazy"><span class="slot-label">アカシアのドロワー (1x1)</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="アカシアのドロワー (1x2) functionalstorage:acacia_2 作業台（定形） acacia planks 木のチェスト acacia planks acacia planks acacia planks acacia planks acacia planks 木のチェスト acacia planks">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="functionalstorage:acacia_2">アカシアのドロワー (1x2) ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Acacia Planks (minecraft:acacia_planks)"><img class="mc-icon" src="../assets/icons/minecraft/acacia_planks.png" alt="" loading="lazy"><span class="slot-label">Acacia Planks</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="Acacia Planks (minecraft:acacia_planks)"><img class="mc-icon" src="../assets/icons/minecraft/acacia_planks.png" alt="" loading="lazy"><span class="slot-label">Acacia Planks</span></div><div class="slot" title="Acacia Planks (minecraft:acacia_planks)"><img class="mc-icon" src="../assets/icons/minecraft/acacia_planks.png" alt="" loading="lazy"><span class="slot-label">Acacia Planks</span></div><div class="slot" title="Acacia Planks (minecraft:acacia_planks)"><img class="mc-icon" src="../assets/icons/minecraft/acacia_planks.png" alt="" loading="lazy"><span class="slot-label">Acacia Planks</span></div><div class="slot" title="Acacia Planks (minecraft:acacia_planks)"><img class="mc-icon" src="../assets/icons/minecraft/acacia_planks.png" alt="" loading="lazy"><span class="slot-label">Acacia Planks</span></div><div class="slot" title="Acacia Planks (minecraft:acacia_planks)"><img class="mc-icon" src="../assets/icons/minecraft/acacia_planks.png" alt="" loading="lazy"><span class="slot-label">Acacia Planks</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="Acacia Planks (minecraft:acacia_planks)"><img class="mc-icon" src="../assets/icons/minecraft/acacia_planks.png" alt="" loading="lazy"><span class="slot-label">Acacia Planks</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="アカシアのドロワー (1x2) ×2 (functionalstorage:acacia_2)">
+            <img class="mc-icon" src="../assets/icons/functionalstorage/acacia_2.png" alt="" loading="lazy"><span class="slot-label">アカシアのドロワー (1x2) ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="アカシアのドロワー (2x2) functionalstorage:acacia_4 作業台（定形） 木のチェスト acacia planks 木のチェスト acacia planks acacia planks acacia planks 木のチェスト acacia planks 木のチェスト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="functionalstorage:acacia_4">アカシアのドロワー (2x2) ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="Acacia Planks (minecraft:acacia_planks)"><img class="mc-icon" src="../assets/icons/minecraft/acacia_planks.png" alt="" loading="lazy"><span class="slot-label">Acacia Planks</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="Acacia Planks (minecraft:acacia_planks)"><img class="mc-icon" src="../assets/icons/minecraft/acacia_planks.png" alt="" loading="lazy"><span class="slot-label">Acacia Planks</span></div><div class="slot" title="Acacia Planks (minecraft:acacia_planks)"><img class="mc-icon" src="../assets/icons/minecraft/acacia_planks.png" alt="" loading="lazy"><span class="slot-label">Acacia Planks</span></div><div class="slot" title="Acacia Planks (minecraft:acacia_planks)"><img class="mc-icon" src="../assets/icons/minecraft/acacia_planks.png" alt="" loading="lazy"><span class="slot-label">Acacia Planks</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="Acacia Planks (minecraft:acacia_planks)"><img class="mc-icon" src="../assets/icons/minecraft/acacia_planks.png" alt="" loading="lazy"><span class="slot-label">Acacia Planks</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="アカシアのドロワー (2x2) ×4 (functionalstorage:acacia_4)">
+            <img class="mc-icon" src="../assets/icons/functionalstorage/acacia_4.png" alt="" loading="lazy"><span class="slot-label">アカシアのドロワー (2x2) ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="サクラのドロワー (1x1) functionalstorage:cherry_1 作業台（定形） cherry planks cherry planks cherry planks cherry planks 木のチェスト cherry planks cherry planks cherry planks cherry planks">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="functionalstorage:cherry_1">サクラのドロワー (1x1)</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Cherry Planks (minecraft:cherry_planks)"><img class="mc-icon" src="../assets/icons/minecraft/cherry_planks.png" alt="" loading="lazy"><span class="slot-label">Cherry Planks</span></div><div class="slot" title="Cherry Planks (minecraft:cherry_planks)"><img class="mc-icon" src="../assets/icons/minecraft/cherry_planks.png" alt="" loading="lazy"><span class="slot-label">Cherry Planks</span></div><div class="slot" title="Cherry Planks (minecraft:cherry_planks)"><img class="mc-icon" src="../assets/icons/minecraft/cherry_planks.png" alt="" loading="lazy"><span class="slot-label">Cherry Planks</span></div><div class="slot" title="Cherry Planks (minecraft:cherry_planks)"><img class="mc-icon" src="../assets/icons/minecraft/cherry_planks.png" alt="" loading="lazy"><span class="slot-label">Cherry Planks</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="Cherry Planks (minecraft:cherry_planks)"><img class="mc-icon" src="../assets/icons/minecraft/cherry_planks.png" alt="" loading="lazy"><span class="slot-label">Cherry Planks</span></div><div class="slot" title="Cherry Planks (minecraft:cherry_planks)"><img class="mc-icon" src="../assets/icons/minecraft/cherry_planks.png" alt="" loading="lazy"><span class="slot-label">Cherry Planks</span></div><div class="slot" title="Cherry Planks (minecraft:cherry_planks)"><img class="mc-icon" src="../assets/icons/minecraft/cherry_planks.png" alt="" loading="lazy"><span class="slot-label">Cherry Planks</span></div><div class="slot" title="Cherry Planks (minecraft:cherry_planks)"><img class="mc-icon" src="../assets/icons/minecraft/cherry_planks.png" alt="" loading="lazy"><span class="slot-label">Cherry Planks</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="サクラのドロワー (1x1) (functionalstorage:cherry_1)">
+            <img class="mc-icon" src="../assets/icons/functionalstorage/cherry_1.png" alt="" loading="lazy"><span class="slot-label">サクラのドロワー (1x1)</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="サクラのドロワー (1x2) functionalstorage:cherry_2 作業台（定形） cherry planks 木のチェスト cherry planks cherry planks cherry planks cherry planks cherry planks 木のチェスト cherry planks">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="functionalstorage:cherry_2">サクラのドロワー (1x2) ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Cherry Planks (minecraft:cherry_planks)"><img class="mc-icon" src="../assets/icons/minecraft/cherry_planks.png" alt="" loading="lazy"><span class="slot-label">Cherry Planks</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="Cherry Planks (minecraft:cherry_planks)"><img class="mc-icon" src="../assets/icons/minecraft/cherry_planks.png" alt="" loading="lazy"><span class="slot-label">Cherry Planks</span></div><div class="slot" title="Cherry Planks (minecraft:cherry_planks)"><img class="mc-icon" src="../assets/icons/minecraft/cherry_planks.png" alt="" loading="lazy"><span class="slot-label">Cherry Planks</span></div><div class="slot" title="Cherry Planks (minecraft:cherry_planks)"><img class="mc-icon" src="../assets/icons/minecraft/cherry_planks.png" alt="" loading="lazy"><span class="slot-label">Cherry Planks</span></div><div class="slot" title="Cherry Planks (minecraft:cherry_planks)"><img class="mc-icon" src="../assets/icons/minecraft/cherry_planks.png" alt="" loading="lazy"><span class="slot-label">Cherry Planks</span></div><div class="slot" title="Cherry Planks (minecraft:cherry_planks)"><img class="mc-icon" src="../assets/icons/minecraft/cherry_planks.png" alt="" loading="lazy"><span class="slot-label">Cherry Planks</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="Cherry Planks (minecraft:cherry_planks)"><img class="mc-icon" src="../assets/icons/minecraft/cherry_planks.png" alt="" loading="lazy"><span class="slot-label">Cherry Planks</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="サクラのドロワー (1x2) ×2 (functionalstorage:cherry_2)">
+            <img class="mc-icon" src="../assets/icons/functionalstorage/cherry_2.png" alt="" loading="lazy"><span class="slot-label">サクラのドロワー (1x2) ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="サクラのドロワー (2x2) functionalstorage:cherry_4 作業台（定形） 木のチェスト cherry planks 木のチェスト cherry planks cherry planks cherry planks 木のチェスト cherry planks 木のチェスト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="functionalstorage:cherry_4">サクラのドロワー (2x2) ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="Cherry Planks (minecraft:cherry_planks)"><img class="mc-icon" src="../assets/icons/minecraft/cherry_planks.png" alt="" loading="lazy"><span class="slot-label">Cherry Planks</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="Cherry Planks (minecraft:cherry_planks)"><img class="mc-icon" src="../assets/icons/minecraft/cherry_planks.png" alt="" loading="lazy"><span class="slot-label">Cherry Planks</span></div><div class="slot" title="Cherry Planks (minecraft:cherry_planks)"><img class="mc-icon" src="../assets/icons/minecraft/cherry_planks.png" alt="" loading="lazy"><span class="slot-label">Cherry Planks</span></div><div class="slot" title="Cherry Planks (minecraft:cherry_planks)"><img class="mc-icon" src="../assets/icons/minecraft/cherry_planks.png" alt="" loading="lazy"><span class="slot-label">Cherry Planks</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="Cherry Planks (minecraft:cherry_planks)"><img class="mc-icon" src="../assets/icons/minecraft/cherry_planks.png" alt="" loading="lazy"><span class="slot-label">Cherry Planks</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="サクラのドロワー (2x2) ×4 (functionalstorage:cherry_4)">
+            <img class="mc-icon" src="../assets/icons/functionalstorage/cherry_4.png" alt="" loading="lazy"><span class="slot-label">サクラのドロワー (2x2) ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="フレーム付きドロワー (1x1) functionalstorage:framed_1 作業台（定形） 鉄塊 鉄塊 鉄塊 鉄塊 木のチェスト 鉄塊 鉄塊 鉄塊 鉄塊">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="functionalstorage:framed_1">フレーム付きドロワー (1x1)</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="フレーム付きドロワー (1x1) (functionalstorage:framed_1)">
+            <img class="mc-icon" src="../assets/icons/functionalstorage/framed_1.png" alt="" loading="lazy"><span class="slot-label">フレーム付きドロワー (1x1)</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="フレーム付きドロワー (1x2) functionalstorage:framed_2 作業台（定形） 鉄塊 木のチェスト 鉄塊 鉄塊 鉄塊 鉄塊 鉄塊 木のチェスト 鉄塊">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="functionalstorage:framed_2">フレーム付きドロワー (1x2) ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="フレーム付きドロワー (1x2) ×2 (functionalstorage:framed_2)">
+            <img class="mc-icon" src="../assets/icons/functionalstorage/framed_2.png" alt="" loading="lazy"><span class="slot-label">フレーム付きドロワー (1x2) ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="フレーム付きドロワー (2x2) functionalstorage:framed_4 作業台（定形） 木のチェスト 鉄塊 木のチェスト 鉄塊 鉄塊 鉄塊 木のチェスト 鉄塊 木のチェスト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="functionalstorage:framed_4">フレーム付きドロワー (2x2) ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="フレーム付きドロワー (2x2) ×4 (functionalstorage:framed_4)">
+            <img class="mc-icon" src="../assets/icons/functionalstorage/framed_4.png" alt="" loading="lazy"><span class="slot-label">フレーム付きドロワー (2x2) ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ジャングルのドロワー (1x1) functionalstorage:jungle_1 作業台（定形） jungle planks jungle planks jungle planks jungle planks 木のチェスト jungle planks jungle planks jungle planks jungle planks">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="functionalstorage:jungle_1">ジャングルのドロワー (1x1)</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Jungle Planks (minecraft:jungle_planks)"><img class="mc-icon" src="../assets/icons/minecraft/jungle_planks.png" alt="" loading="lazy"><span class="slot-label">Jungle Planks</span></div><div class="slot" title="Jungle Planks (minecraft:jungle_planks)"><img class="mc-icon" src="../assets/icons/minecraft/jungle_planks.png" alt="" loading="lazy"><span class="slot-label">Jungle Planks</span></div><div class="slot" title="Jungle Planks (minecraft:jungle_planks)"><img class="mc-icon" src="../assets/icons/minecraft/jungle_planks.png" alt="" loading="lazy"><span class="slot-label">Jungle Planks</span></div><div class="slot" title="Jungle Planks (minecraft:jungle_planks)"><img class="mc-icon" src="../assets/icons/minecraft/jungle_planks.png" alt="" loading="lazy"><span class="slot-label">Jungle Planks</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="Jungle Planks (minecraft:jungle_planks)"><img class="mc-icon" src="../assets/icons/minecraft/jungle_planks.png" alt="" loading="lazy"><span class="slot-label">Jungle Planks</span></div><div class="slot" title="Jungle Planks (minecraft:jungle_planks)"><img class="mc-icon" src="../assets/icons/minecraft/jungle_planks.png" alt="" loading="lazy"><span class="slot-label">Jungle Planks</span></div><div class="slot" title="Jungle Planks (minecraft:jungle_planks)"><img class="mc-icon" src="../assets/icons/minecraft/jungle_planks.png" alt="" loading="lazy"><span class="slot-label">Jungle Planks</span></div><div class="slot" title="Jungle Planks (minecraft:jungle_planks)"><img class="mc-icon" src="../assets/icons/minecraft/jungle_planks.png" alt="" loading="lazy"><span class="slot-label">Jungle Planks</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ジャングルのドロワー (1x1) (functionalstorage:jungle_1)">
+            <img class="mc-icon" src="../assets/icons/functionalstorage/jungle_1.png" alt="" loading="lazy"><span class="slot-label">ジャングルのドロワー (1x1)</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ジャングルのドロワー (1x2) functionalstorage:jungle_2 作業台（定形） jungle planks 木のチェスト jungle planks jungle planks jungle planks jungle planks jungle planks 木のチェスト jungle planks">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="functionalstorage:jungle_2">ジャングルのドロワー (1x2) ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Jungle Planks (minecraft:jungle_planks)"><img class="mc-icon" src="../assets/icons/minecraft/jungle_planks.png" alt="" loading="lazy"><span class="slot-label">Jungle Planks</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="Jungle Planks (minecraft:jungle_planks)"><img class="mc-icon" src="../assets/icons/minecraft/jungle_planks.png" alt="" loading="lazy"><span class="slot-label">Jungle Planks</span></div><div class="slot" title="Jungle Planks (minecraft:jungle_planks)"><img class="mc-icon" src="../assets/icons/minecraft/jungle_planks.png" alt="" loading="lazy"><span class="slot-label">Jungle Planks</span></div><div class="slot" title="Jungle Planks (minecraft:jungle_planks)"><img class="mc-icon" src="../assets/icons/minecraft/jungle_planks.png" alt="" loading="lazy"><span class="slot-label">Jungle Planks</span></div><div class="slot" title="Jungle Planks (minecraft:jungle_planks)"><img class="mc-icon" src="../assets/icons/minecraft/jungle_planks.png" alt="" loading="lazy"><span class="slot-label">Jungle Planks</span></div><div class="slot" title="Jungle Planks (minecraft:jungle_planks)"><img class="mc-icon" src="../assets/icons/minecraft/jungle_planks.png" alt="" loading="lazy"><span class="slot-label">Jungle Planks</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="Jungle Planks (minecraft:jungle_planks)"><img class="mc-icon" src="../assets/icons/minecraft/jungle_planks.png" alt="" loading="lazy"><span class="slot-label">Jungle Planks</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ジャングルのドロワー (1x2) ×2 (functionalstorage:jungle_2)">
+            <img class="mc-icon" src="../assets/icons/functionalstorage/jungle_2.png" alt="" loading="lazy"><span class="slot-label">ジャングルのドロワー (1x2) ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ジャングルのドロワー (2x2) functionalstorage:jungle_4 作業台（定形） 木のチェスト jungle planks 木のチェスト jungle planks jungle planks jungle planks 木のチェスト jungle planks 木のチェスト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="functionalstorage:jungle_4">ジャングルのドロワー (2x2) ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="Jungle Planks (minecraft:jungle_planks)"><img class="mc-icon" src="../assets/icons/minecraft/jungle_planks.png" alt="" loading="lazy"><span class="slot-label">Jungle Planks</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="Jungle Planks (minecraft:jungle_planks)"><img class="mc-icon" src="../assets/icons/minecraft/jungle_planks.png" alt="" loading="lazy"><span class="slot-label">Jungle Planks</span></div><div class="slot" title="Jungle Planks (minecraft:jungle_planks)"><img class="mc-icon" src="../assets/icons/minecraft/jungle_planks.png" alt="" loading="lazy"><span class="slot-label">Jungle Planks</span></div><div class="slot" title="Jungle Planks (minecraft:jungle_planks)"><img class="mc-icon" src="../assets/icons/minecraft/jungle_planks.png" alt="" loading="lazy"><span class="slot-label">Jungle Planks</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="Jungle Planks (minecraft:jungle_planks)"><img class="mc-icon" src="../assets/icons/minecraft/jungle_planks.png" alt="" loading="lazy"><span class="slot-label">Jungle Planks</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ジャングルのドロワー (2x2) ×4 (functionalstorage:jungle_4)">
+            <img class="mc-icon" src="../assets/icons/functionalstorage/jungle_4.png" alt="" loading="lazy"><span class="slot-label">ジャングルのドロワー (2x2) ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="トウヒのドロワー (1x1) functionalstorage:spruce_1 作業台（定形） トウヒの板材 トウヒの板材 トウヒの板材 トウヒの板材 木のチェスト トウヒの板材 トウヒの板材 トウヒの板材 トウヒの板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="functionalstorage:spruce_1">トウヒのドロワー (1x1)</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="トウヒの板材 (minecraft:spruce_planks)"><img class="mc-icon" src="../assets/icons/minecraft/spruce_planks.png" alt="" loading="lazy"><span class="slot-label">トウヒの板材</span></div><div class="slot" title="トウヒの板材 (minecraft:spruce_planks)"><img class="mc-icon" src="../assets/icons/minecraft/spruce_planks.png" alt="" loading="lazy"><span class="slot-label">トウヒの板材</span></div><div class="slot" title="トウヒの板材 (minecraft:spruce_planks)"><img class="mc-icon" src="../assets/icons/minecraft/spruce_planks.png" alt="" loading="lazy"><span class="slot-label">トウヒの板材</span></div><div class="slot" title="トウヒの板材 (minecraft:spruce_planks)"><img class="mc-icon" src="../assets/icons/minecraft/spruce_planks.png" alt="" loading="lazy"><span class="slot-label">トウヒの板材</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="トウヒの板材 (minecraft:spruce_planks)"><img class="mc-icon" src="../assets/icons/minecraft/spruce_planks.png" alt="" loading="lazy"><span class="slot-label">トウヒの板材</span></div><div class="slot" title="トウヒの板材 (minecraft:spruce_planks)"><img class="mc-icon" src="../assets/icons/minecraft/spruce_planks.png" alt="" loading="lazy"><span class="slot-label">トウヒの板材</span></div><div class="slot" title="トウヒの板材 (minecraft:spruce_planks)"><img class="mc-icon" src="../assets/icons/minecraft/spruce_planks.png" alt="" loading="lazy"><span class="slot-label">トウヒの板材</span></div><div class="slot" title="トウヒの板材 (minecraft:spruce_planks)"><img class="mc-icon" src="../assets/icons/minecraft/spruce_planks.png" alt="" loading="lazy"><span class="slot-label">トウヒの板材</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="トウヒのドロワー (1x1) (functionalstorage:spruce_1)">
+            <img class="mc-icon" src="../assets/icons/functionalstorage/spruce_1.png" alt="" loading="lazy"><span class="slot-label">トウヒのドロワー (1x1)</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="トウヒのドロワー (1x2) functionalstorage:spruce_2 作業台（定形） トウヒの板材 木のチェスト トウヒの板材 トウヒの板材 トウヒの板材 トウヒの板材 トウヒの板材 木のチェスト トウヒの板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="functionalstorage:spruce_2">トウヒのドロワー (1x2) ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="トウヒの板材 (minecraft:spruce_planks)"><img class="mc-icon" src="../assets/icons/minecraft/spruce_planks.png" alt="" loading="lazy"><span class="slot-label">トウヒの板材</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="トウヒの板材 (minecraft:spruce_planks)"><img class="mc-icon" src="../assets/icons/minecraft/spruce_planks.png" alt="" loading="lazy"><span class="slot-label">トウヒの板材</span></div><div class="slot" title="トウヒの板材 (minecraft:spruce_planks)"><img class="mc-icon" src="../assets/icons/minecraft/spruce_planks.png" alt="" loading="lazy"><span class="slot-label">トウヒの板材</span></div><div class="slot" title="トウヒの板材 (minecraft:spruce_planks)"><img class="mc-icon" src="../assets/icons/minecraft/spruce_planks.png" alt="" loading="lazy"><span class="slot-label">トウヒの板材</span></div><div class="slot" title="トウヒの板材 (minecraft:spruce_planks)"><img class="mc-icon" src="../assets/icons/minecraft/spruce_planks.png" alt="" loading="lazy"><span class="slot-label">トウヒの板材</span></div><div class="slot" title="トウヒの板材 (minecraft:spruce_planks)"><img class="mc-icon" src="../assets/icons/minecraft/spruce_planks.png" alt="" loading="lazy"><span class="slot-label">トウヒの板材</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="トウヒの板材 (minecraft:spruce_planks)"><img class="mc-icon" src="../assets/icons/minecraft/spruce_planks.png" alt="" loading="lazy"><span class="slot-label">トウヒの板材</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="トウヒのドロワー (1x2) ×2 (functionalstorage:spruce_2)">
+            <img class="mc-icon" src="../assets/icons/functionalstorage/spruce_2.png" alt="" loading="lazy"><span class="slot-label">トウヒのドロワー (1x2) ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="トウヒのドロワー (2x2) functionalstorage:spruce_4 作業台（定形） 木のチェスト トウヒの板材 木のチェスト トウヒの板材 トウヒの板材 トウヒの板材 木のチェスト トウヒの板材 木のチェスト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="functionalstorage:spruce_4">トウヒのドロワー (2x2) ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="トウヒの板材 (minecraft:spruce_planks)"><img class="mc-icon" src="../assets/icons/minecraft/spruce_planks.png" alt="" loading="lazy"><span class="slot-label">トウヒの板材</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="トウヒの板材 (minecraft:spruce_planks)"><img class="mc-icon" src="../assets/icons/minecraft/spruce_planks.png" alt="" loading="lazy"><span class="slot-label">トウヒの板材</span></div><div class="slot" title="トウヒの板材 (minecraft:spruce_planks)"><img class="mc-icon" src="../assets/icons/minecraft/spruce_planks.png" alt="" loading="lazy"><span class="slot-label">トウヒの板材</span></div><div class="slot" title="トウヒの板材 (minecraft:spruce_planks)"><img class="mc-icon" src="../assets/icons/minecraft/spruce_planks.png" alt="" loading="lazy"><span class="slot-label">トウヒの板材</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="トウヒの板材 (minecraft:spruce_planks)"><img class="mc-icon" src="../assets/icons/minecraft/spruce_planks.png" alt="" loading="lazy"><span class="slot-label">トウヒの板材</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="トウヒのドロワー (2x2) ×4 (functionalstorage:spruce_4)">
+            <img class="mc-icon" src="../assets/icons/functionalstorage/spruce_4.png" alt="" loading="lazy"><span class="slot-label">トウヒのドロワー (2x2) ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="歪んだドロワー (1x1) functionalstorage:warped_1 作業台（定形） warped planks warped planks warped planks warped planks 木のチェスト warped planks warped planks warped planks warped planks">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="functionalstorage:warped_1">歪んだドロワー (1x1)</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Warped Planks (minecraft:warped_planks)"><img class="mc-icon" src="../assets/icons/minecraft/warped_planks.png" alt="" loading="lazy"><span class="slot-label">Warped Planks</span></div><div class="slot" title="Warped Planks (minecraft:warped_planks)"><img class="mc-icon" src="../assets/icons/minecraft/warped_planks.png" alt="" loading="lazy"><span class="slot-label">Warped Planks</span></div><div class="slot" title="Warped Planks (minecraft:warped_planks)"><img class="mc-icon" src="../assets/icons/minecraft/warped_planks.png" alt="" loading="lazy"><span class="slot-label">Warped Planks</span></div><div class="slot" title="Warped Planks (minecraft:warped_planks)"><img class="mc-icon" src="../assets/icons/minecraft/warped_planks.png" alt="" loading="lazy"><span class="slot-label">Warped Planks</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="Warped Planks (minecraft:warped_planks)"><img class="mc-icon" src="../assets/icons/minecraft/warped_planks.png" alt="" loading="lazy"><span class="slot-label">Warped Planks</span></div><div class="slot" title="Warped Planks (minecraft:warped_planks)"><img class="mc-icon" src="../assets/icons/minecraft/warped_planks.png" alt="" loading="lazy"><span class="slot-label">Warped Planks</span></div><div class="slot" title="Warped Planks (minecraft:warped_planks)"><img class="mc-icon" src="../assets/icons/minecraft/warped_planks.png" alt="" loading="lazy"><span class="slot-label">Warped Planks</span></div><div class="slot" title="Warped Planks (minecraft:warped_planks)"><img class="mc-icon" src="../assets/icons/minecraft/warped_planks.png" alt="" loading="lazy"><span class="slot-label">Warped Planks</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="歪んだドロワー (1x1) (functionalstorage:warped_1)">
+            <img class="mc-icon" src="../assets/icons/functionalstorage/warped_1.png" alt="" loading="lazy"><span class="slot-label">歪んだドロワー (1x1)</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="歪んだドロワー (1x2) functionalstorage:warped_2 作業台（定形） warped planks 木のチェスト warped planks warped planks warped planks warped planks warped planks 木のチェスト warped planks">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="functionalstorage:warped_2">歪んだドロワー (1x2) ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Warped Planks (minecraft:warped_planks)"><img class="mc-icon" src="../assets/icons/minecraft/warped_planks.png" alt="" loading="lazy"><span class="slot-label">Warped Planks</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="Warped Planks (minecraft:warped_planks)"><img class="mc-icon" src="../assets/icons/minecraft/warped_planks.png" alt="" loading="lazy"><span class="slot-label">Warped Planks</span></div><div class="slot" title="Warped Planks (minecraft:warped_planks)"><img class="mc-icon" src="../assets/icons/minecraft/warped_planks.png" alt="" loading="lazy"><span class="slot-label">Warped Planks</span></div><div class="slot" title="Warped Planks (minecraft:warped_planks)"><img class="mc-icon" src="../assets/icons/minecraft/warped_planks.png" alt="" loading="lazy"><span class="slot-label">Warped Planks</span></div><div class="slot" title="Warped Planks (minecraft:warped_planks)"><img class="mc-icon" src="../assets/icons/minecraft/warped_planks.png" alt="" loading="lazy"><span class="slot-label">Warped Planks</span></div><div class="slot" title="Warped Planks (minecraft:warped_planks)"><img class="mc-icon" src="../assets/icons/minecraft/warped_planks.png" alt="" loading="lazy"><span class="slot-label">Warped Planks</span></div><div class="slot" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" title="Warped Planks (minecraft:warped_planks)"><img class="mc-icon" src="../assets/icons/minecraft/warped_planks.png" alt="" loading="lazy"><span class="slot-label">Warped Planks</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="歪んだドロワー (1x2) ×2 (functionalstorage:warped_2)">
+            <img class="mc-icon" src="../assets/icons/functionalstorage/warped_2.png" alt="" loading="lazy"><span class="slot-label">歪んだドロワー (1x2) ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="搬入アップグレード functionalstorage:puller_upgrade 作業台（不定形） 搬出アップグレード">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="functionalstorage:puller_upgrade">搬入アップグレード</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="functionalstorage:pusher_upgrade"><img class="mc-icon-sm" src="../assets/icons/functionalstorage/pusher_upgrade.png" alt="" loading="lazy"><span>搬出アップグレード</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="functionalstorage:puller_upgrade"><img class="mc-icon-sm" src="../assets/icons/functionalstorage/puller_upgrade.png" alt="" loading="lazy"><span>搬入アップグレード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="搬出アップグレード functionalstorage:pusher_upgrade 作業台（不定形） 搬入アップグレード">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="functionalstorage:pusher_upgrade">搬出アップグレード</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="functionalstorage:puller_upgrade"><img class="mc-icon-sm" src="../assets/icons/functionalstorage/puller_upgrade.png" alt="" loading="lazy"><span>搬入アップグレード</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="functionalstorage:pusher_upgrade"><img class="mc-icon-sm" src="../assets/icons/functionalstorage/pusher_upgrade.png" alt="" loading="lazy"><span>搬出アップグレード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="黒曜石生成アップグレード functionalstorage:obsidian_upgrade 作業台（不定形） 鍾乳石アップグレード ×4 水生成アップグレード">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="functionalstorage:obsidian_upgrade">黒曜石生成アップグレード</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="functionalstorage:dripping_upgrade"><img class="mc-icon-sm" src="../assets/icons/functionalstorage/dripping_upgrade.png" alt="" loading="lazy"><span>鍾乳石アップグレード ×4</span></span><span class="item-pill" title="functionalstorage:water_generator_upgrade"><img class="mc-icon-sm" src="../assets/icons/functionalstorage/water_generator_upgrade.png" alt="" loading="lazy"><span>水生成アップグレード</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="functionalstorage:obsidian_upgrade"><img class="mc-icon-sm" src="../assets/icons/functionalstorage/obsidian_upgrade.png" alt="" loading="lazy"><span>黒曜石生成アップグレード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="ネザライトアップグレード functionalstorage:netherite_upgrade 鍛冶台（強化） ダイアモンドアップグレード ネザライトインゴット netherite upgrade smithing template">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="functionalstorage:netherite_upgrade">ネザライトアップグレード</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="functionalstorage:diamond_upgrade"><img class="mc-icon-sm" src="../assets/icons/functionalstorage/diamond_upgrade.png" alt="" loading="lazy"><span>ダイアモンドアップグレード</span></span><span class="item-pill" title="minecraft:netherite_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span>ネザライトインゴット</span></span><span class="item-pill" title="minecraft:netherite_upgrade_smithing_template"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_upgrade_smithing_template.png" alt="" loading="lazy"><span>Netherite Upgrade Smithing Template</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="functionalstorage:netherite_upgrade"><img class="mc-icon-sm" src="../assets/icons/functionalstorage/netherite_upgrade.png" alt="" loading="lazy"><span>ネザライトアップグレード</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="akashictome.html">Akashic Tome</a><a class="chip" href="bankstorage.html">Bank Storage</a><a class="chip" href="craftingtweaks.html">Crafting Tweaks</a><a class="chip" href="craftingstation.html">CraftingStation</a><a class="chip" href="findme.html">FindMe</a><a class="chip" href="inventoryessentials.html">Inventory Essentials</a><a class="chip" href="inventoryprofilesnext.html">Inventory Profiles Next</a><a class="chip" href="morefunctionalstorage.html">More Functional Storage</a><a class="chip" href="moremousetweaks.html">MoreMouseTweaks</a><a class="chip" href="mousetweaks.html">Mouse Tweaks</a><a class="chip" href="sophisticatedbackpacks.html">Sophisticated Backpacks</a><a class="chip" href="sophisticatedstorage.html">Sophisticated Storage</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

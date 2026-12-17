@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cataclysm: Spellbooks | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 魔法 / <strong>Cataclysm: Spellbooks</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">魔法</span>
+      <h1>Cataclysm: Spellbooks</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">L_Ender&#x27;s CataclysmとIron&#x27;s Spellsを連携し、深淵などの専用防具・魔導書・呪文を追加</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>cataclysm_spellbooks</code></div>
+        <div class="meta-item"><span>バージョン</span><code>1.1.14-1.21</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>87 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>azurelib, aces_spell_utils</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>cataclysm_spellbooks-1.1.14-1.21.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 40 / 87 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 87 件のうち、代表的な 40 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">40</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (12)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (12)</button><button class="chip type-chip" data-type="鍛冶台（強化）">鍛冶台（強化） (12)</button><button class="chip type-chip" data-type="amethyst bless">amethyst bless (2)</button><button class="chip type-chip" data-type="weapon fusion">weapon fusion (2)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="アダプター cataclysm_spellbooks:adapter 作業台（定形） 雷のルーン ウィザライトインゴット ウィザライトインゴット テクノマンシーのルーン ミスリルのスクラップ ミスリルのスクラップ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:adapter">アダプター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="雷のルーン (irons_spellbooks:lightning_rune)"><img class="mc-icon" src="../assets/icons/irons_spellbooks/lightning_rune.png" alt="" loading="lazy"><span class="slot-label">雷のルーン</span></div><div class="slot" title="ウィザライトインゴット (cataclysm:witherite_ingot)"><img class="mc-icon" src="../assets/icons/cataclysm/witherite_ingot.png" alt="" loading="lazy"><span class="slot-label">ウィザライトインゴット</span></div><div class="slot empty"></div><div class="slot" title="ウィザライトインゴット (cataclysm:witherite_ingot)"><img class="mc-icon" src="../assets/icons/cataclysm/witherite_ingot.png" alt="" loading="lazy"><span class="slot-label">ウィザライトインゴット</span></div><div class="slot" title="テクノマンシーのルーン (cataclysm_spellbooks:technomancy_rune)"><img class="mc-icon" src="../assets/icons/cataclysm_spellbooks/technomancy_rune.png" alt="" loading="lazy"><span class="slot-label">テクノマンシーのルーン</span></div><div class="slot empty"></div><div class="slot" title="ミスリルのスクラップ (irons_spellbooks:mithril_scrap)"><img class="mc-icon" src="../assets/icons/irons_spellbooks/mithril_scrap.png" alt="" loading="lazy"><span class="slot-label">ミスリルのスクラップ</span></div><div class="slot" title="ミスリルのスクラップ (irons_spellbooks:mithril_scrap)"><img class="mc-icon" src="../assets/icons/irons_spellbooks/mithril_scrap.png" alt="" loading="lazy"><span class="slot-label">ミスリルのスクラップ</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="アダプター (cataclysm_spellbooks:adapter)">
+            <img class="mc-icon" src="../assets/icons/cataclysm_spellbooks/adapter.png" alt="" loading="lazy"><span class="slot-label">アダプター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="アダプター cataclysm_spellbooks:adapter 作業台（定形） テクノマンシーのルーン ウィザライトインゴット ウィザライトインゴット 雷のルーン ミスリルのスクラップ ミスリルのスクラップ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:adapter">アダプター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="テクノマンシーのルーン (cataclysm_spellbooks:technomancy_rune)"><img class="mc-icon" src="../assets/icons/cataclysm_spellbooks/technomancy_rune.png" alt="" loading="lazy"><span class="slot-label">テクノマンシーのルーン</span></div><div class="slot" title="ウィザライトインゴット (cataclysm:witherite_ingot)"><img class="mc-icon" src="../assets/icons/cataclysm/witherite_ingot.png" alt="" loading="lazy"><span class="slot-label">ウィザライトインゴット</span></div><div class="slot empty"></div><div class="slot" title="ウィザライトインゴット (cataclysm:witherite_ingot)"><img class="mc-icon" src="../assets/icons/cataclysm/witherite_ingot.png" alt="" loading="lazy"><span class="slot-label">ウィザライトインゴット</span></div><div class="slot" title="雷のルーン (irons_spellbooks:lightning_rune)"><img class="mc-icon" src="../assets/icons/irons_spellbooks/lightning_rune.png" alt="" loading="lazy"><span class="slot-label">雷のルーン</span></div><div class="slot empty"></div><div class="slot" title="ミスリルのスクラップ (irons_spellbooks:mithril_scrap)"><img class="mc-icon" src="../assets/icons/irons_spellbooks/mithril_scrap.png" alt="" loading="lazy"><span class="slot-label">ミスリルのスクラップ</span></div><div class="slot" title="ミスリルのスクラップ (irons_spellbooks:mithril_scrap)"><img class="mc-icon" src="../assets/icons/irons_spellbooks/mithril_scrap.png" alt="" loading="lazy"><span class="slot-label">ミスリルのスクラップ</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="アダプター (cataclysm_spellbooks:adapter)">
+            <img class="mc-icon" src="../assets/icons/cataclysm_spellbooks/adapter.png" alt="" loading="lazy"><span class="slot-label">アダプター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="秘術のインゴット irons_spellbooks:arcane_ingot 作業台（定形） 秘術のエッセンス 秘術のエッセンス #advanced arcane ingot base 秘術のエッセンス 秘術のエッセンス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="irons_spellbooks:arcane_ingot">秘術のインゴット</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="秘術のエッセンス (irons_spellbooks:arcane_essence)"><img class="mc-icon" src="../assets/icons/irons_spellbooks/arcane_essence.png" alt="" loading="lazy"><span class="slot-label">秘術のエッセンス</span></div><div class="slot empty"></div><div class="slot" title="秘術のエッセンス (irons_spellbooks:arcane_essence)"><img class="mc-icon" src="../assets/icons/irons_spellbooks/arcane_essence.png" alt="" loading="lazy"><span class="slot-label">秘術のエッセンス</span></div><div class="slot" title="#advanced arcane ingot base (#cataclysm_spellbooks:advanced_arcane_ingot_base)"><span class="slot-label">#advanced arcane ingot base</span></div><div class="slot" title="秘術のエッセンス (irons_spellbooks:arcane_essence)"><img class="mc-icon" src="../assets/icons/irons_spellbooks/arcane_essence.png" alt="" loading="lazy"><span class="slot-label">秘術のエッセンス</span></div><div class="slot empty"></div><div class="slot" title="秘術のエッセンス (irons_spellbooks:arcane_essence)"><img class="mc-icon" src="../assets/icons/irons_spellbooks/arcane_essence.png" alt="" loading="lazy"><span class="slot-label">秘術のエッセンス</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="秘術のインゴット (irons_spellbooks:arcane_ingot)">
+            <img class="mc-icon" src="../assets/icons/irons_spellbooks/arcane_ingot.png" alt="" loading="lazy"><span class="slot-label">秘術のインゴット</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="アーケイン・コグ cataclysm_spellbooks:arcane_cog 作業台（定形） レッドストーンダスト #arcane ingot base レッドストーンダスト #arcane ingot base 秘術のエッセンス #arcane ingot base レッドストーンダスト #arcane ingot base レッドストーンダスト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:arcane_cog">アーケイン・コグ ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト</span></div><div class="slot" title="#arcane ingot base (#irons_spellbooks:arcane_ingot_base)"><span class="slot-label">#arcane ingot base</span></div><div class="slot" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト</span></div><div class="slot" title="#arcane ingot base (#irons_spellbooks:arcane_ingot_base)"><span class="slot-label">#arcane ingot base</span></div><div class="slot" title="秘術のエッセンス (irons_spellbooks:arcane_essence)"><img class="mc-icon" src="../assets/icons/irons_spellbooks/arcane_essence.png" alt="" loading="lazy"><span class="slot-label">秘術のエッセンス</span></div><div class="slot" title="#arcane ingot base (#irons_spellbooks:arcane_ingot_base)"><span class="slot-label">#arcane ingot base</span></div><div class="slot" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト</span></div><div class="slot" title="#arcane ingot base (#irons_spellbooks:arcane_ingot_base)"><span class="slot-label">#arcane ingot base</span></div><div class="slot" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="アーケイン・コグ ×2 (cataclysm_spellbooks:arcane_cog)">
+            <img class="mc-icon" src="../assets/icons/cataclysm_spellbooks/arcane_cog.png" alt="" loading="lazy"><span class="slot-label">アーケイン・コグ ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="琥珀の杖 cataclysm_spellbooks:amber_staff 作業台（定形） 古代の鉄インゴット 古代の琥珀 爬虫類の骸骨の骨 古代の鉄インゴット 爬虫類の骸骨の骨">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:amber_staff">琥珀の杖</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="古代の鉄インゴット (cataclysm:ancient_metal_ingot)"><img class="mc-icon" src="../assets/icons/cataclysm/ancient_metal_ingot.png" alt="" loading="lazy"><span class="slot-label">古代の鉄インゴット</span></div><div class="slot" title="古代の琥珀 (cataclysm_spellbooks:ancient_amber)"><img class="mc-icon" src="../assets/icons/cataclysm_spellbooks/ancient_amber.png" alt="" loading="lazy"><span class="slot-label">古代の琥珀</span></div><div class="slot empty"></div><div class="slot" title="爬虫類の骸骨の骨 (cataclysm:koboleton_bone)"><img class="mc-icon" src="../assets/icons/cataclysm/koboleton_bone.png" alt="" loading="lazy"><span class="slot-label">爬虫類の骸骨の骨</span></div><div class="slot" title="古代の鉄インゴット (cataclysm:ancient_metal_ingot)"><img class="mc-icon" src="../assets/icons/cataclysm/ancient_metal_ingot.png" alt="" loading="lazy"><span class="slot-label">古代の鉄インゴット</span></div><div class="slot" title="爬虫類の骸骨の骨 (cataclysm:koboleton_bone)"><img class="mc-icon" src="../assets/icons/cataclysm/koboleton_bone.png" alt="" loading="lazy"><span class="slot-label">爬虫類の骸骨の骨</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="琥珀の杖 (cataclysm_spellbooks:amber_staff)">
+            <img class="mc-icon" src="../assets/icons/cataclysm_spellbooks/amber_staff.png" alt="" loading="lazy"><span class="slot-label">琥珀の杖</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="サンゴの杖 cataclysm_spellbooks:coral_staff 作業台（定形） #coral items 結晶化したサンゴ サンゴの塊 #coral items サンゴの塊">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:coral_staff">サンゴの杖</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="#coral items (#cataclysm_spellbooks:coral_items)"><span class="slot-label">#coral items</span></div><div class="slot" title="結晶化したサンゴ (cataclysm:crystallized_coral)"><img class="mc-icon" src="../assets/icons/cataclysm/crystallized_coral.png" alt="" loading="lazy"><span class="slot-label">結晶化したサンゴ</span></div><div class="slot empty"></div><div class="slot" title="サンゴの塊 (cataclysm:coral_chunk)"><img class="mc-icon" src="../assets/icons/cataclysm/coral_chunk.png" alt="" loading="lazy"><span class="slot-label">サンゴの塊</span></div><div class="slot" title="#coral items (#cataclysm_spellbooks:coral_items)"><span class="slot-label">#coral items</span></div><div class="slot" title="サンゴの塊 (cataclysm:coral_chunk)"><img class="mc-icon" src="../assets/icons/cataclysm/coral_chunk.png" alt="" loading="lazy"><span class="slot-label">サンゴの塊</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="サンゴの杖 (cataclysm_spellbooks:coral_staff)">
+            <img class="mc-icon" src="../assets/icons/cataclysm_spellbooks/coral_staff.png" alt="" loading="lazy"><span class="slot-label">サンゴの杖</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="アビサルルーン cataclysm_spellbooks:abyssal_rune 作業台（定形） #abyssal focus #abyssal focus #abyssal focus #abyssal focus 空白のルーンストーン #abyssal focus #abyssal focus #abyssal focus #abyssal focus">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:abyssal_rune">アビサルルーン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#abyssal focus (#cataclysm_spellbooks:abyssal_focus)"><span class="slot-label">#abyssal focus</span></div><div class="slot" title="#abyssal focus (#cataclysm_spellbooks:abyssal_focus)"><span class="slot-label">#abyssal focus</span></div><div class="slot" title="#abyssal focus (#cataclysm_spellbooks:abyssal_focus)"><span class="slot-label">#abyssal focus</span></div><div class="slot" title="#abyssal focus (#cataclysm_spellbooks:abyssal_focus)"><span class="slot-label">#abyssal focus</span></div><div class="slot" title="空白のルーンストーン (irons_spellbooks:blank_rune)"><img class="mc-icon" src="../assets/icons/irons_spellbooks/blank_rune.png" alt="" loading="lazy"><span class="slot-label">空白のルーンストーン</span></div><div class="slot" title="#abyssal focus (#cataclysm_spellbooks:abyssal_focus)"><span class="slot-label">#abyssal focus</span></div><div class="slot" title="#abyssal focus (#cataclysm_spellbooks:abyssal_focus)"><span class="slot-label">#abyssal focus</span></div><div class="slot" title="#abyssal focus (#cataclysm_spellbooks:abyssal_focus)"><span class="slot-label">#abyssal focus</span></div><div class="slot" title="#abyssal focus (#cataclysm_spellbooks:abyssal_focus)"><span class="slot-label">#abyssal focus</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="アビサルルーン (cataclysm_spellbooks:abyssal_rune)">
+            <img class="mc-icon" src="../assets/icons/cataclysm_spellbooks/abyssal_rune.png" alt="" loading="lazy"><span class="slot-label">アビサルルーン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="奇妙なディスク cataclysm_spellbooks:strange_disc 作業台（定形） 奇妙な円盤の破片 奇妙な円盤の破片 奇妙な円盤の破片 奇妙な円盤の破片 ウィザライトインゴット 奇妙な円盤の破片 奇妙な円盤の破片 奇妙な円盤の破片 奇妙な円盤の破片">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:strange_disc">奇妙なディスク</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="奇妙な円盤の破片 (cataclysm_spellbooks:strange_disc_fragment)"><img class="mc-icon" src="../assets/icons/cataclysm_spellbooks/strange_disc_fragment.png" alt="" loading="lazy"><span class="slot-label">奇妙な円盤の破片</span></div><div class="slot" title="奇妙な円盤の破片 (cataclysm_spellbooks:strange_disc_fragment)"><img class="mc-icon" src="../assets/icons/cataclysm_spellbooks/strange_disc_fragment.png" alt="" loading="lazy"><span class="slot-label">奇妙な円盤の破片</span></div><div class="slot" title="奇妙な円盤の破片 (cataclysm_spellbooks:strange_disc_fragment)"><img class="mc-icon" src="../assets/icons/cataclysm_spellbooks/strange_disc_fragment.png" alt="" loading="lazy"><span class="slot-label">奇妙な円盤の破片</span></div><div class="slot" title="奇妙な円盤の破片 (cataclysm_spellbooks:strange_disc_fragment)"><img class="mc-icon" src="../assets/icons/cataclysm_spellbooks/strange_disc_fragment.png" alt="" loading="lazy"><span class="slot-label">奇妙な円盤の破片</span></div><div class="slot" title="ウィザライトインゴット (cataclysm:witherite_ingot)"><img class="mc-icon" src="../assets/icons/cataclysm/witherite_ingot.png" alt="" loading="lazy"><span class="slot-label">ウィザライトインゴット</span></div><div class="slot" title="奇妙な円盤の破片 (cataclysm_spellbooks:strange_disc_fragment)"><img class="mc-icon" src="../assets/icons/cataclysm_spellbooks/strange_disc_fragment.png" alt="" loading="lazy"><span class="slot-label">奇妙な円盤の破片</span></div><div class="slot" title="奇妙な円盤の破片 (cataclysm_spellbooks:strange_disc_fragment)"><img class="mc-icon" src="../assets/icons/cataclysm_spellbooks/strange_disc_fragment.png" alt="" loading="lazy"><span class="slot-label">奇妙な円盤の破片</span></div><div class="slot" title="奇妙な円盤の破片 (cataclysm_spellbooks:strange_disc_fragment)"><img class="mc-icon" src="../assets/icons/cataclysm_spellbooks/strange_disc_fragment.png" alt="" loading="lazy"><span class="slot-label">奇妙な円盤の破片</span></div><div class="slot" title="奇妙な円盤の破片 (cataclysm_spellbooks:strange_disc_fragment)"><img class="mc-icon" src="../assets/icons/cataclysm_spellbooks/strange_disc_fragment.png" alt="" loading="lazy"><span class="slot-label">奇妙な円盤の破片</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="奇妙なディスク (cataclysm_spellbooks:strange_disc)">
+            <img class="mc-icon" src="../assets/icons/cataclysm_spellbooks/strange_disc.png" alt="" loading="lazy"><span class="slot-label">奇妙なディスク</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="凍った石板 cataclysm_spellbooks:frozen_tablet 作業台（定形） 凍結した知識の断片 凍結した知識の断片 凍結した知識の断片 凍結した知識の断片 カーシウムインゴット 凍結した知識の断片 凍結した知識の断片 凍結した知識の断片 凍結した知識の断片">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:frozen_tablet">凍った石板</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="凍結した知識の断片 (cataclysm_spellbooks:frozen_knowledge_fragment)"><img class="mc-icon" src="../assets/icons/cataclysm_spellbooks/frozen_knowledge_fragment.png" alt="" loading="lazy"><span class="slot-label">凍結した知識の断片</span></div><div class="slot" title="凍結した知識の断片 (cataclysm_spellbooks:frozen_knowledge_fragment)"><img class="mc-icon" src="../assets/icons/cataclysm_spellbooks/frozen_knowledge_fragment.png" alt="" loading="lazy"><span class="slot-label">凍結した知識の断片</span></div><div class="slot" title="凍結した知識の断片 (cataclysm_spellbooks:frozen_knowledge_fragment)"><img class="mc-icon" src="../assets/icons/cataclysm_spellbooks/frozen_knowledge_fragment.png" alt="" loading="lazy"><span class="slot-label">凍結した知識の断片</span></div><div class="slot" title="凍結した知識の断片 (cataclysm_spellbooks:frozen_knowledge_fragment)"><img class="mc-icon" src="../assets/icons/cataclysm_spellbooks/frozen_knowledge_fragment.png" alt="" loading="lazy"><span class="slot-label">凍結した知識の断片</span></div><div class="slot" title="カーシウムインゴット (cataclysm:cursium_ingot)"><img class="mc-icon" src="../assets/icons/cataclysm/cursium_ingot.png" alt="" loading="lazy"><span class="slot-label">カーシウムインゴット</span></div><div class="slot" title="凍結した知識の断片 (cataclysm_spellbooks:frozen_knowledge_fragment)"><img class="mc-icon" src="../assets/icons/cataclysm_spellbooks/frozen_knowledge_fragment.png" alt="" loading="lazy"><span class="slot-label">凍結した知識の断片</span></div><div class="slot" title="凍結した知識の断片 (cataclysm_spellbooks:frozen_knowledge_fragment)"><img class="mc-icon" src="../assets/icons/cataclysm_spellbooks/frozen_knowledge_fragment.png" alt="" loading="lazy"><span class="slot-label">凍結した知識の断片</span></div><div class="slot" title="凍結した知識の断片 (cataclysm_spellbooks:frozen_knowledge_fragment)"><img class="mc-icon" src="../assets/icons/cataclysm_spellbooks/frozen_knowledge_fragment.png" alt="" loading="lazy"><span class="slot-label">凍結した知識の断片</span></div><div class="slot" title="凍結した知識の断片 (cataclysm_spellbooks:frozen_knowledge_fragment)"><img class="mc-icon" src="../assets/icons/cataclysm_spellbooks/frozen_knowledge_fragment.png" alt="" loading="lazy"><span class="slot-label">凍結した知識の断片</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="凍った石板 (cataclysm_spellbooks:frozen_tablet)">
+            <img class="mc-icon" src="../assets/icons/cataclysm_spellbooks/frozen_tablet.png" alt="" loading="lazy"><span class="slot-label">凍った石板</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ムラサマ cataclysm_spellbooks:murasama_blade 作業台（定形） 機械スクラップ 機械武器パーツ ウィザライトインゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:murasama_blade">ムラサマ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="機械スクラップ (cataclysm_spellbooks:mechanical_scrap)"><img class="mc-icon" src="../assets/icons/cataclysm_spellbooks/mechanical_scrap.png" alt="" loading="lazy"><span class="slot-label">機械スクラップ</span></div><div class="slot empty"></div><div class="slot" title="機械武器パーツ (cataclysm_spellbooks:mechanical_weapon_parts)"><img class="mc-icon" src="../assets/icons/cataclysm_spellbooks/mechanical_weapon_parts.png" alt="" loading="lazy"><span class="slot-label">機械武器パーツ</span></div><div class="slot empty"></div><div class="slot" title="ウィザライトインゴット (cataclysm:witherite_ingot)"><img class="mc-icon" src="../assets/icons/cataclysm/witherite_ingot.png" alt="" loading="lazy"><span class="slot-label">ウィザライトインゴット</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ムラサマ (cataclysm_spellbooks:murasama_blade)">
+            <span class="slot-label">ムラサマ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ファラオの聖なる頭飾り cataclysm_spellbooks:pharaoh_helmet 作業台（定形） ミスリルの織物 古の重戦士の骸の頭蓋骨 ミスリルの織物 ミスリルの織物 自然のルーン ミスリルの織物">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:pharaoh_helmet">ファラオの聖なる頭飾り</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ミスリルの織物 (irons_spellbooks:mithril_weave)"><img class="mc-icon" src="../assets/icons/irons_spellbooks/mithril_weave.png" alt="" loading="lazy"><span class="slot-label">ミスリルの織物</span></div><div class="slot" title="古の重戦士の骸の頭蓋骨 (cataclysm:kobolediator_skull)"><span class="slot-label">古の重戦士の骸の頭蓋骨</span></div><div class="slot" title="ミスリルの織物 (irons_spellbooks:mithril_weave)"><img class="mc-icon" src="../assets/icons/irons_spellbooks/mithril_weave.png" alt="" loading="lazy"><span class="slot-label">ミスリルの織物</span></div><div class="slot" title="ミスリルの織物 (irons_spellbooks:mithril_weave)"><img class="mc-icon" src="../assets/icons/irons_spellbooks/mithril_weave.png" alt="" loading="lazy"><span class="slot-label">ミスリルの織物</span></div><div class="slot" title="自然のルーン (irons_spellbooks:nature_rune)"><img class="mc-icon" src="../assets/icons/irons_spellbooks/nature_rune.png" alt="" loading="lazy"><span class="slot-label">自然のルーン</span></div><div class="slot" title="ミスリルの織物 (irons_spellbooks:mithril_weave)"><img class="mc-icon" src="../assets/icons/irons_spellbooks/mithril_weave.png" alt="" loading="lazy"><span class="slot-label">ミスリルの織物</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ファラオの聖なる頭飾り (cataclysm_spellbooks:pharaoh_helmet)">
+            <img class="mc-icon" src="../assets/icons/cataclysm_spellbooks/pharaoh_helmet.png" alt="" loading="lazy"><span class="slot-label">ファラオの聖なる頭飾り</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ファラオの聖なる脛当て cataclysm_spellbooks:pharaoh_greaves 作業台（定形） ミスリルの織物 ミスリルの織物 古代の鉄インゴット 自然のルーン 古代の鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:pharaoh_greaves">ファラオの聖なる脛当て</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ミスリルの織物 (irons_spellbooks:mithril_weave)"><img class="mc-icon" src="../assets/icons/irons_spellbooks/mithril_weave.png" alt="" loading="lazy"><span class="slot-label">ミスリルの織物</span></div><div class="slot empty"></div><div class="slot" title="ミスリルの織物 (irons_spellbooks:mithril_weave)"><img class="mc-icon" src="../assets/icons/irons_spellbooks/mithril_weave.png" alt="" loading="lazy"><span class="slot-label">ミスリルの織物</span></div><div class="slot" title="古代の鉄インゴット (cataclysm:ancient_metal_ingot)"><img class="mc-icon" src="../assets/icons/cataclysm/ancient_metal_ingot.png" alt="" loading="lazy"><span class="slot-label">古代の鉄インゴット</span></div><div class="slot" title="自然のルーン (irons_spellbooks:nature_rune)"><img class="mc-icon" src="../assets/icons/irons_spellbooks/nature_rune.png" alt="" loading="lazy"><span class="slot-label">自然のルーン</span></div><div class="slot" title="古代の鉄インゴット (cataclysm:ancient_metal_ingot)"><img class="mc-icon" src="../assets/icons/cataclysm/ancient_metal_ingot.png" alt="" loading="lazy"><span class="slot-label">古代の鉄インゴット</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ファラオの聖なる脛当て (cataclysm_spellbooks:pharaoh_greaves)">
+            <img class="mc-icon" src="../assets/icons/cataclysm_spellbooks/pharaoh_greaves.png" alt="" loading="lazy"><span class="slot-label">ファラオの聖なる脛当て</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ディスクドライバー cataclysm_spellbooks:disc_driver 作業台（不定形） jukebox #music discs テクノマンシーのルーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:disc_driver">ディスクドライバー</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:jukebox"><img class="mc-icon-sm" src="../assets/icons/minecraft/jukebox.png" alt="" loading="lazy"><span>Jukebox</span></span><span class="item-pill" title="#c:music_discs"><span>#music discs</span></span><span class="item-pill" title="cataclysm_spellbooks:technomancy_rune"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/technomancy_rune.png" alt="" loading="lazy"><span>テクノマンシーのルーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm_spellbooks:disc_driver"><span>ディスクドライバー</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="エンジニアのフード cataclysm_spellbooks:engineer_hood 作業台（不定形） #wizard base helmet テクノマンシーのルーン 秘術のエッセンス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:engineer_hood">エンジニアのフード</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#irons_spellbooks:wizard_base_helmet"><span>#wizard base helmet</span></span><span class="item-pill" title="cataclysm_spellbooks:technomancy_rune"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/technomancy_rune.png" alt="" loading="lazy"><span>テクノマンシーのルーン</span></span><span class="item-pill" title="irons_spellbooks:arcane_essence"><img class="mc-icon-sm" src="../assets/icons/irons_spellbooks/arcane_essence.png" alt="" loading="lazy"><span>秘術のエッセンス</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm_spellbooks:engineer_hood"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/engineer_hood.png" alt="" loading="lazy"><span>エンジニアのフード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="エンジニアスーツ cataclysm_spellbooks:engineer_suit 作業台（不定形） #wizard base chestplate テクノマンシーのルーン 秘術のエッセンス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:engineer_suit">エンジニアスーツ</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#irons_spellbooks:wizard_base_chestplate"><span>#wizard base chestplate</span></span><span class="item-pill" title="cataclysm_spellbooks:technomancy_rune"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/technomancy_rune.png" alt="" loading="lazy"><span>テクノマンシーのルーン</span></span><span class="item-pill" title="irons_spellbooks:arcane_essence"><img class="mc-icon-sm" src="../assets/icons/irons_spellbooks/arcane_essence.png" alt="" loading="lazy"><span>秘術のエッセンス</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm_spellbooks:engineer_suit"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/engineer_suit.png" alt="" loading="lazy"><span>エンジニアスーツ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="バーサーカー cataclysm_spellbooks:the_berserker 作業台（不定形） 征服者 カーシウムインゴット 機械武器パーツ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:the_berserker">バーサーカー</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="cataclysm_spellbooks:gauntlet_of_gattling"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/gauntlet_of_gattling.png" alt="" loading="lazy"><span>征服者</span></span><span class="item-pill" title="cataclysm:cursium_ingot"><img class="mc-icon-sm" src="../assets/icons/cataclysm/cursium_ingot.png" alt="" loading="lazy"><span>カーシウムインゴット</span></span><span class="item-pill" title="cataclysm_spellbooks:mechanical_weapon_parts"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/mechanical_weapon_parts.png" alt="" loading="lazy"><span>機械武器パーツ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm_spellbooks:the_berserker"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/the_berserker.png" alt="" loading="lazy"><span>バーサーカー</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="コムバスター cataclysm_spellbooks:the_combuster 作業台（不定形） 征服者 イグニチウムインゴット 機械武器パーツ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:the_combuster">コムバスター</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="cataclysm_spellbooks:gauntlet_of_gattling"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/gauntlet_of_gattling.png" alt="" loading="lazy"><span>征服者</span></span><span class="item-pill" title="cataclysm:ignitium_ingot"><img class="mc-icon-sm" src="../assets/icons/cataclysm/ignitium_ingot.png" alt="" loading="lazy"><span>イグニチウムインゴット</span></span><span class="item-pill" title="cataclysm_spellbooks:mechanical_weapon_parts"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/mechanical_weapon_parts.png" alt="" loading="lazy"><span>機械武器パーツ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm_spellbooks:the_combuster"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/the_combuster.png" alt="" loading="lazy"><span>コムバスター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="エンジニアのブーツ cataclysm_spellbooks:engineer_boots 作業台（不定形） #wizard base boots テクノマンシーのルーン 秘術のエッセンス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:engineer_boots">エンジニアのブーツ</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#irons_spellbooks:wizard_base_boots"><span>#wizard base boots</span></span><span class="item-pill" title="cataclysm_spellbooks:technomancy_rune"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/technomancy_rune.png" alt="" loading="lazy"><span>テクノマンシーのルーン</span></span><span class="item-pill" title="irons_spellbooks:arcane_essence"><img class="mc-icon-sm" src="../assets/icons/irons_spellbooks/arcane_essence.png" alt="" loading="lazy"><span>秘術のエッセンス</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm_spellbooks:engineer_boots"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/engineer_boots.png" alt="" loading="lazy"><span>エンジニアのブーツ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ナイトストーカー cataclysm_spellbooks:the_nightstalker 作業台（不定形） 征服者 血液瓶 機械武器パーツ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:the_nightstalker">ナイトストーカー</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="cataclysm_spellbooks:gauntlet_of_gattling"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/gauntlet_of_gattling.png" alt="" loading="lazy"><span>征服者</span></span><span class="item-pill" title="irons_spellbooks:blood_vial"><img class="mc-icon-sm" src="../assets/icons/irons_spellbooks/blood_vial.png" alt="" loading="lazy"><span>血液瓶</span></span><span class="item-pill" title="cataclysm_spellbooks:mechanical_weapon_parts"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/mechanical_weapon_parts.png" alt="" loading="lazy"><span>機械武器パーツ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm_spellbooks:the_nightstalker"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/the_nightstalker.png" alt="" loading="lazy"><span>ナイトストーカー</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="エンジニアのパンツ cataclysm_spellbooks:engineer_leggings 作業台（不定形） #wizard base leggings テクノマンシーのルーン 秘術のエッセンス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:engineer_leggings">エンジニアのパンツ</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#irons_spellbooks:wizard_base_leggings"><span>#wizard base leggings</span></span><span class="item-pill" title="cataclysm_spellbooks:technomancy_rune"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/technomancy_rune.png" alt="" loading="lazy"><span>テクノマンシーのルーン</span></span><span class="item-pill" title="irons_spellbooks:arcane_essence"><img class="mc-icon-sm" src="../assets/icons/irons_spellbooks/arcane_essence.png" alt="" loading="lazy"><span>秘術のエッセンス</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm_spellbooks:engineer_leggings"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/engineer_leggings.png" alt="" loading="lazy"><span>エンジニアのパンツ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="アビサル・ウォーロックのマスク cataclysm_spellbooks:abyssal_warlock_mask 作業台（不定形） wizard hat アビサルルーン 秘術のエッセンス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:abyssal_warlock_mask">アビサル・ウォーロックのマスク</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="irons_spellbooks:wizard_hat"><img class="mc-icon-sm" src="../assets/icons/irons_spellbooks/wizard_hat.png" alt="" loading="lazy"><span>Wizard Hat</span></span><span class="item-pill" title="cataclysm_spellbooks:abyssal_rune"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/abyssal_rune.png" alt="" loading="lazy"><span>アビサルルーン</span></span><span class="item-pill" title="irons_spellbooks:arcane_essence"><img class="mc-icon-sm" src="../assets/icons/irons_spellbooks/arcane_essence.png" alt="" loading="lazy"><span>秘術のエッセンス</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm_spellbooks:abyssal_warlock_mask"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/abyssal_warlock_mask.png" alt="" loading="lazy"><span>アビサル・ウォーロックのマスク</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="アビサル・ウォーロックのグリーヴ cataclysm_spellbooks:abyssal_warlock_boots 作業台（不定形） #wizard base boots アビサルルーン 秘術のエッセンス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:abyssal_warlock_boots">アビサル・ウォーロックのグリーヴ</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#irons_spellbooks:wizard_base_boots"><span>#wizard base boots</span></span><span class="item-pill" title="cataclysm_spellbooks:abyssal_rune"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/abyssal_rune.png" alt="" loading="lazy"><span>アビサルルーン</span></span><span class="item-pill" title="irons_spellbooks:arcane_essence"><img class="mc-icon-sm" src="../assets/icons/irons_spellbooks/arcane_essence.png" alt="" loading="lazy"><span>秘術のエッセンス</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm_spellbooks:abyssal_warlock_boots"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/abyssal_warlock_boots.png" alt="" loading="lazy"><span>アビサル・ウォーロックのグリーヴ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="アビサル・ウォーロックのフード cataclysm_spellbooks:abyssal_warlock_helmet 作業台（不定形） ウィザードのヘルメット アビサルルーン 秘術のエッセンス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:abyssal_warlock_helmet">アビサル・ウォーロックのフード</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="irons_spellbooks:wizard_helmet"><img class="mc-icon-sm" src="../assets/icons/irons_spellbooks/wizard_helmet.png" alt="" loading="lazy"><span>ウィザードのヘルメット</span></span><span class="item-pill" title="cataclysm_spellbooks:abyssal_rune"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/abyssal_rune.png" alt="" loading="lazy"><span>アビサルルーン</span></span><span class="item-pill" title="irons_spellbooks:arcane_essence"><img class="mc-icon-sm" src="../assets/icons/irons_spellbooks/arcane_essence.png" alt="" loading="lazy"><span>秘術のエッセンス</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm_spellbooks:abyssal_warlock_helmet"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/abyssal_warlock_helmet.png" alt="" loading="lazy"><span>アビサル・ウォーロックのフード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="アビサル・ウォーロックのレギンス cataclysm_spellbooks:abyssal_warlock_leggings 作業台（不定形） #wizard base leggings アビサルルーン 秘術のエッセンス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:abyssal_warlock_leggings">アビサル・ウォーロックのレギンス</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#irons_spellbooks:wizard_base_leggings"><span>#wizard base leggings</span></span><span class="item-pill" title="cataclysm_spellbooks:abyssal_rune"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/abyssal_rune.png" alt="" loading="lazy"><span>アビサルルーン</span></span><span class="item-pill" title="irons_spellbooks:arcane_essence"><img class="mc-icon-sm" src="../assets/icons/irons_spellbooks/arcane_essence.png" alt="" loading="lazy"><span>秘術のエッセンス</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm_spellbooks:abyssal_warlock_leggings"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/abyssal_warlock_leggings.png" alt="" loading="lazy"><span>アビサル・ウォーロックのレギンス</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="イグニス魔導師の脛当て cataclysm_spellbooks:ignis_boots 鍛冶台（強化） 紅蓮術師のブーツ イグニチウムインゴット 鍛冶型">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:ignis_boots">イグニス魔導師の脛当て</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="irons_spellbooks:pyromancer_boots"><img class="mc-icon-sm" src="../assets/icons/irons_spellbooks/pyromancer_boots.png" alt="" loading="lazy"><span>紅蓮術師のブーツ</span></span><span class="item-pill" title="cataclysm:ignitium_ingot"><img class="mc-icon-sm" src="../assets/icons/cataclysm/ignitium_ingot.png" alt="" loading="lazy"><span>イグニチウムインゴット</span></span><span class="item-pill" title="cataclysm:ignitium_upgrade_smithing_template"><img class="mc-icon-sm" src="../assets/icons/cataclysm/ignitium_upgrade_smithing_template.png" alt="" loading="lazy"><span>鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm_spellbooks:ignis_boots"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/ignis_boots.png" alt="" loading="lazy"><span>イグニス魔導師の脛当て</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="イグニス魔導士の帽子 cataclysm_spellbooks:ignis_helmet 鍛冶台（強化） 紅蓮術師の帽子 イグニチウムインゴット 鍛冶型">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:ignis_helmet">イグニス魔導士の帽子</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="irons_spellbooks:pyromancer_helmet"><img class="mc-icon-sm" src="../assets/icons/irons_spellbooks/pyromancer_helmet.png" alt="" loading="lazy"><span>紅蓮術師の帽子</span></span><span class="item-pill" title="cataclysm:ignitium_ingot"><img class="mc-icon-sm" src="../assets/icons/cataclysm/ignitium_ingot.png" alt="" loading="lazy"><span>イグニチウムインゴット</span></span><span class="item-pill" title="cataclysm:ignitium_upgrade_smithing_template"><img class="mc-icon-sm" src="../assets/icons/cataclysm/ignitium_upgrade_smithing_template.png" alt="" loading="lazy"><span>鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm_spellbooks:ignis_helmet"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/ignis_helmet.png" alt="" loading="lazy"><span>イグニス魔導士の帽子</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="ソウル・ブレイジャー cataclysm_spellbooks:soul_brazier 鍛冶台（強化） 氷の杖 カーシウムインゴット cursium upgrade smithing template">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:soul_brazier">ソウル・ブレイジャー</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="irons_spellbooks:ice_staff"><img class="mc-icon-sm" src="../assets/icons/irons_spellbooks/ice_staff.png" alt="" loading="lazy"><span>氷の杖</span></span><span class="item-pill" title="cataclysm:cursium_ingot"><img class="mc-icon-sm" src="../assets/icons/cataclysm/cursium_ingot.png" alt="" loading="lazy"><span>カーシウムインゴット</span></span><span class="item-pill" title="cataclysm:cursium_upgrade_smithing_template"><img class="mc-icon-sm" src="../assets/icons/cataclysm/cursium_upgrade_smithing_template.png" alt="" loading="lazy"><span>Cursium Upgrade Smithing Template</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm_spellbooks:soul_brazier"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/soul_brazier.png" alt="" loading="lazy"><span>ソウル・ブレイジャー</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="エンジニアのフード cataclysm_spellbooks:engineer_hood 鍛冶台（強化） #wizard base helmet 秘術のエッセンス テクノマンシーのルーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:engineer_hood">エンジニアのフード</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#irons_spellbooks:wizard_base_helmet"><span>#wizard base helmet</span></span><span class="item-pill" title="irons_spellbooks:arcane_essence"><img class="mc-icon-sm" src="../assets/icons/irons_spellbooks/arcane_essence.png" alt="" loading="lazy"><span>秘術のエッセンス</span></span><span class="item-pill" title="cataclysm_spellbooks:technomancy_rune"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/technomancy_rune.png" alt="" loading="lazy"><span>テクノマンシーのルーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm_spellbooks:engineer_hood"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/engineer_hood.png" alt="" loading="lazy"><span>エンジニアのフード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="エンジニアスーツ cataclysm_spellbooks:engineer_suit 鍛冶台（強化） #wizard base chestplate 秘術のエッセンス テクノマンシーのルーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:engineer_suit">エンジニアスーツ</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#irons_spellbooks:wizard_base_chestplate"><span>#wizard base chestplate</span></span><span class="item-pill" title="irons_spellbooks:arcane_essence"><img class="mc-icon-sm" src="../assets/icons/irons_spellbooks/arcane_essence.png" alt="" loading="lazy"><span>秘術のエッセンス</span></span><span class="item-pill" title="cataclysm_spellbooks:technomancy_rune"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/technomancy_rune.png" alt="" loading="lazy"><span>テクノマンシーのルーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm_spellbooks:engineer_suit"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/engineer_suit.png" alt="" loading="lazy"><span>エンジニアスーツ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="エンジニアのブーツ cataclysm_spellbooks:engineer_boots 鍛冶台（強化） #wizard base boots 秘術のエッセンス テクノマンシーのルーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:engineer_boots">エンジニアのブーツ</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#irons_spellbooks:wizard_base_boots"><span>#wizard base boots</span></span><span class="item-pill" title="irons_spellbooks:arcane_essence"><img class="mc-icon-sm" src="../assets/icons/irons_spellbooks/arcane_essence.png" alt="" loading="lazy"><span>秘術のエッセンス</span></span><span class="item-pill" title="cataclysm_spellbooks:technomancy_rune"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/technomancy_rune.png" alt="" loading="lazy"><span>テクノマンシーのルーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm_spellbooks:engineer_boots"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/engineer_boots.png" alt="" loading="lazy"><span>エンジニアのブーツ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="イグニス魔導士のレギンス cataclysm_spellbooks:ignis_leggings 鍛冶台（強化） 紅蓮術師のレギンス イグニチウムインゴット 鍛冶型">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:ignis_leggings">イグニス魔導士のレギンス</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="irons_spellbooks:pyromancer_leggings"><img class="mc-icon-sm" src="../assets/icons/irons_spellbooks/pyromancer_leggings.png" alt="" loading="lazy"><span>紅蓮術師のレギンス</span></span><span class="item-pill" title="cataclysm:ignitium_ingot"><img class="mc-icon-sm" src="../assets/icons/cataclysm/ignitium_ingot.png" alt="" loading="lazy"><span>イグニチウムインゴット</span></span><span class="item-pill" title="cataclysm:ignitium_upgrade_smithing_template"><img class="mc-icon-sm" src="../assets/icons/cataclysm/ignitium_upgrade_smithing_template.png" alt="" loading="lazy"><span>鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm_spellbooks:ignis_leggings"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/ignis_leggings.png" alt="" loading="lazy"><span>イグニス魔導士のレギンス</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="ブルームストーンマスク cataclysm_spellbooks:bloom_stone_hat 鍛冶台（強化） 疫病医師の仮面 アメジストガニの甲殻 自然のルーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:bloom_stone_hat">ブルームストーンマスク</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="irons_spellbooks:plagued_helmet"><img class="mc-icon-sm" src="../assets/icons/irons_spellbooks/plagued_helmet.png" alt="" loading="lazy"><span>疫病医師の仮面</span></span><span class="item-pill" title="cataclysm:amethyst_crab_shell"><img class="mc-icon-sm" src="../assets/icons/cataclysm/amethyst_crab_shell.png" alt="" loading="lazy"><span>アメジストガニの甲殻</span></span><span class="item-pill" title="irons_spellbooks:nature_rune"><img class="mc-icon-sm" src="../assets/icons/irons_spellbooks/nature_rune.png" alt="" loading="lazy"><span>自然のルーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm_spellbooks:bloom_stone_hat"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/bloom_stone_hat.png" alt="" loading="lazy"><span>ブルームストーンマスク</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="イグニスの魔導師ローブ cataclysm_spellbooks:ignis_chestplate 鍛冶台（強化） 紅蓮術師のローブ イグニチウムインゴット 鍛冶型">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:ignis_chestplate">イグニスの魔導師ローブ</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="irons_spellbooks:pyromancer_chestplate"><img class="mc-icon-sm" src="../assets/icons/irons_spellbooks/pyromancer_chestplate.png" alt="" loading="lazy"><span>紅蓮術師のローブ</span></span><span class="item-pill" title="cataclysm:ignitium_ingot"><img class="mc-icon-sm" src="../assets/icons/cataclysm/ignitium_ingot.png" alt="" loading="lazy"><span>イグニチウムインゴット</span></span><span class="item-pill" title="cataclysm:ignitium_upgrade_smithing_template"><img class="mc-icon-sm" src="../assets/icons/cataclysm/ignitium_upgrade_smithing_template.png" alt="" loading="lazy"><span>鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm_spellbooks:ignis_chestplate"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/ignis_chestplate.png" alt="" loading="lazy"><span>イグニスの魔導師ローブ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="イグニスの魔導書 cataclysm_spellbooks:ignis_spell_book 鍛冶台（強化） 煉獄のマニュアル イグニチウムインゴット 鍛冶型">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:ignis_spell_book">イグニスの魔導書</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="irons_spellbooks:blaze_spell_book"><img class="mc-icon-sm" src="../assets/icons/irons_spellbooks/blaze_spell_book.png" alt="" loading="lazy"><span>煉獄のマニュアル</span></span><span class="item-pill" title="cataclysm:ignitium_ingot"><img class="mc-icon-sm" src="../assets/icons/cataclysm/ignitium_ingot.png" alt="" loading="lazy"><span>イグニチウムインゴット</span></span><span class="item-pill" title="cataclysm:ignitium_upgrade_smithing_template"><img class="mc-icon-sm" src="../assets/icons/cataclysm/ignitium_upgrade_smithing_template.png" alt="" loading="lazy"><span>鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm_spellbooks:ignis_spell_book"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/ignis_spell_book.png" alt="" loading="lazy"><span>イグニスの魔導書</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="ブルームストーン・レギンス cataclysm_spellbooks:bloom_stone_skirt 鍛冶台（強化） 疫病医師のレギンス アメジストガニの甲殻 自然のルーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:bloom_stone_skirt">ブルームストーン・レギンス</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="irons_spellbooks:plagued_leggings"><img class="mc-icon-sm" src="../assets/icons/irons_spellbooks/plagued_leggings.png" alt="" loading="lazy"><span>疫病医師のレギンス</span></span><span class="item-pill" title="cataclysm:amethyst_crab_shell"><img class="mc-icon-sm" src="../assets/icons/cataclysm/amethyst_crab_shell.png" alt="" loading="lazy"><span>アメジストガニの甲殻</span></span><span class="item-pill" title="irons_spellbooks:nature_rune"><img class="mc-icon-sm" src="../assets/icons/irons_spellbooks/nature_rune.png" alt="" loading="lazy"><span>自然のルーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm_spellbooks:bloom_stone_skirt"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/bloom_stone_skirt.png" alt="" loading="lazy"><span>ブルームストーン・レギンス</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="エンジニアのパンツ cataclysm_spellbooks:engineer_leggings 鍛冶台（強化） #wizard base leggings 秘術のエッセンス テクノマンシーのルーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:engineer_leggings">エンジニアのパンツ</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#irons_spellbooks:wizard_base_leggings"><span>#wizard base leggings</span></span><span class="item-pill" title="irons_spellbooks:arcane_essence"><img class="mc-icon-sm" src="../assets/icons/irons_spellbooks/arcane_essence.png" alt="" loading="lazy"><span>秘術のエッセンス</span></span><span class="item-pill" title="cataclysm_spellbooks:technomancy_rune"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/technomancy_rune.png" alt="" loading="lazy"><span>テクノマンシーのルーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm_spellbooks:engineer_leggings"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/engineer_leggings.png" alt="" loading="lazy"><span>エンジニアのパンツ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="amethyst bless" data-search="ラーリェの書 cataclysm_spellbooks:abyss_spell_book amethyst bless ボロボロの本">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:abyss_spell_book">ラーリェの書</span>
+        <span class="badge">amethyst bless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="irons_spellbooks:ruined_book"><img class="mc-icon-sm" src="../assets/icons/irons_spellbooks/ruined_book.png" alt="" loading="lazy"><span>ボロボロの本</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm_spellbooks:abyss_spell_book"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/abyss_spell_book.png" alt="" loading="lazy"><span>ラーリェの書</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="amethyst bless" data-search="祝福された結晶化写本 cataclysm_spellbooks:blessed_crystallized_manuscript amethyst bless 結晶化した写本">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:blessed_crystallized_manuscript">祝福された結晶化写本</span>
+        <span class="badge">amethyst bless</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="cataclysm_spellbooks:crystallized_manuscript"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/crystallized_manuscript.png" alt="" loading="lazy"><span>結晶化した写本</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm_spellbooks:blessed_crystallized_manuscript"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/blessed_crystallized_manuscript.png" alt="" loading="lazy"><span>祝福された結晶化写本</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="weapon fusion" data-search="ヴォイドスタッフ cataclysm_spellbooks:void_staff weapon fusion 熟練の杖 虚空のコア">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:void_staff">ヴォイドスタッフ</span>
+        <span class="badge">weapon fusion</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="irons_spellbooks:artificer_cane"><img class="mc-icon-sm" src="../assets/icons/irons_spellbooks/artificer_cane.png" alt="" loading="lazy"><span>熟練の杖</span></span><span class="item-pill" title="cataclysm:void_core"><img class="mc-icon-sm" src="../assets/icons/cataclysm/void_core.png" alt="" loading="lazy"><span>虚空のコア</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm_spellbooks:void_staff"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/void_staff.png" alt="" loading="lazy"><span>ヴォイドスタッフ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="weapon fusion" data-search="スペルスティーラー cataclysm_spellbooks:spellstealer weapon fusion スペルブレイカー ケペシュ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cataclysm_spellbooks:spellstealer">スペルスティーラー</span>
+        <span class="badge">weapon fusion</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="irons_spellbooks:spellbreaker"><img class="mc-icon-sm" src="../assets/icons/irons_spellbooks/spellbreaker.png" alt="" loading="lazy"><span>スペルブレイカー</span></span><span class="item-pill" title="cataclysm:khopesh"><img class="mc-icon-sm" src="../assets/icons/cataclysm/khopesh.png" alt="" loading="lazy"><span>ケペシュ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="cataclysm_spellbooks:spellstealer"><img class="mc-icon-sm" src="../assets/icons/cataclysm_spellbooks/spellstealer.png" alt="" loading="lazy"><span>スペルスティーラー</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="animusnv.html">Animus: NeoVitae</a><a class="chip" href="ars_additions.html">Ars Additions</a><a class="chip" href="ars_controle.html">Ars Controle</a><a class="chip" href="ars_creo.html">Ars Creo</a><a class="chip" href="ars_elemancy.html">Ars Elemancy</a><a class="chip" href="ars_elemental.html">Ars Elemental</a><a class="chip" href="ars_musique.html">Ars Musique</a><a class="chip" href="ars_nouveau.html">Ars Nouveau</a><a class="chip" href="ars_ocultas.html">Ars Ocultas</a><a class="chip" href="ars_technica.html">Ars Technica</a><a class="chip" href="ars_unification.html">Ars Unification</a><a class="chip" href="ars_zero.html">Ars Zero</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

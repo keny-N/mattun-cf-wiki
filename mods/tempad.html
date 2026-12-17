@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tempad | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 移動・テレポート / <strong>Tempad</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">移動・テレポート</span>
+      <h1>Tempad</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">任意の座標を登録し、どこからでも次元を超えてポータルを開ける転送デバイス</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>tempad</code></div>
+        <div class="meta-item"><span>バージョン</span><code>3.0.4</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>57 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>resourcefullib, resourcefulconfig, kotlinforforge</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>tempad-1.21.1-3.0.4-all.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 20 / 57 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 57 件のうち、代表的な 20 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">20</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (13)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (6)</button><button class="chip type-chip" data-type="Create: ミキサー">Create: ミキサー (1)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="テンパド tempad:tempad 作業台（定形） #glass blocks/tinted #glass blocks/tinted #glass blocks/tinted クォーツ エンダーパール redstone lamp タイムスチール クロノンバッテリー タイムスチール">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="tempad:tempad">テンパド</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#glass blocks/tinted (#c:glass_blocks/tinted)"><span class="slot-label">#glass blocks/tinted</span></div><div class="slot" title="#glass blocks/tinted (#c:glass_blocks/tinted)"><span class="slot-label">#glass blocks/tinted</span></div><div class="slot" title="#glass blocks/tinted (#c:glass_blocks/tinted)"><span class="slot-label">#glass blocks/tinted</span></div><div class="slot" title="クォーツ (#c:gems/quartz)"><img class="mc-icon" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span class="slot-label">クォーツ</span></div><div class="slot" title="エンダーパール (#c:ender_pearls)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="Redstone Lamp (minecraft:redstone_lamp)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_lamp.png" alt="" loading="lazy"><span class="slot-label">Redstone Lamp</span></div><div class="slot" title="タイムスチール (tempad:time_steel)"><img class="mc-icon" src="../assets/icons/tempad/time_steel.png" alt="" loading="lazy"><span class="slot-label">タイムスチール</span></div><div class="slot" title="クロノンバッテリー (tempad:chronon_battery)"><img class="mc-icon" src="../assets/icons/tempad/chronon_battery.png" alt="" loading="lazy"><span class="slot-label">クロノンバッテリー</span></div><div class="slot" title="タイムスチール (tempad:time_steel)"><img class="mc-icon" src="../assets/icons/tempad/time_steel.png" alt="" loading="lazy"><span class="slot-label">タイムスチール</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="テンパド (tempad:tempad)">
+            <img class="mc-icon" src="../assets/icons/tempad/tempad.png" alt="" loading="lazy"><span class="slot-label">テンパド</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="メトロノーム tempad:metronome 作業台（定形） タイムスチール ender chest タイムスチール タイムスチール クロノンバッテリー タイムスチール タイムスチール クロノンバッテリー タイムスチール">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="tempad:metronome">メトロノーム</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="タイムスチール (tempad:time_steel)"><img class="mc-icon" src="../assets/icons/tempad/time_steel.png" alt="" loading="lazy"><span class="slot-label">タイムスチール</span></div><div class="slot" title="Ender Chest (minecraft:ender_chest)"><img class="mc-icon" src="../assets/icons/minecraft/ender_chest.png" alt="" loading="lazy"><span class="slot-label">Ender Chest</span></div><div class="slot" title="タイムスチール (tempad:time_steel)"><img class="mc-icon" src="../assets/icons/tempad/time_steel.png" alt="" loading="lazy"><span class="slot-label">タイムスチール</span></div><div class="slot" title="タイムスチール (tempad:time_steel)"><img class="mc-icon" src="../assets/icons/tempad/time_steel.png" alt="" loading="lazy"><span class="slot-label">タイムスチール</span></div><div class="slot" title="クロノンバッテリー (tempad:chronon_battery)"><img class="mc-icon" src="../assets/icons/tempad/chronon_battery.png" alt="" loading="lazy"><span class="slot-label">クロノンバッテリー</span></div><div class="slot" title="タイムスチール (tempad:time_steel)"><img class="mc-icon" src="../assets/icons/tempad/time_steel.png" alt="" loading="lazy"><span class="slot-label">タイムスチール</span></div><div class="slot" title="タイムスチール (tempad:time_steel)"><img class="mc-icon" src="../assets/icons/tempad/time_steel.png" alt="" loading="lazy"><span class="slot-label">タイムスチール</span></div><div class="slot" title="クロノンバッテリー (tempad:chronon_battery)"><img class="mc-icon" src="../assets/icons/tempad/chronon_battery.png" alt="" loading="lazy"><span class="slot-label">クロノンバッテリー</span></div><div class="slot" title="タイムスチール (tempad:time_steel)"><img class="mc-icon" src="../assets/icons/tempad/time_steel.png" alt="" loading="lazy"><span class="slot-label">タイムスチール</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="メトロノーム (tempad:metronome)">
+            <img class="mc-icon" src="../assets/icons/tempad/metronome.png" alt="" loading="lazy"><span class="slot-label">メトロノーム</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="クロノマーク tempad:chronomark 作業台（定形） 鉄インゴット #glass blocks/tinted 鉄インゴット タイムスチール エンダーパール タイムスチール 鉄インゴット #storage blocks/iron 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="tempad:chronomark">クロノマーク</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="#glass blocks/tinted (#c:glass_blocks/tinted)"><span class="slot-label">#glass blocks/tinted</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="タイムスチール (tempad:time_steel)"><img class="mc-icon" src="../assets/icons/tempad/time_steel.png" alt="" loading="lazy"><span class="slot-label">タイムスチール</span></div><div class="slot" title="エンダーパール (#c:ender_pearls)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="タイムスチール (tempad:time_steel)"><img class="mc-icon" src="../assets/icons/tempad/time_steel.png" alt="" loading="lazy"><span class="slot-label">タイムスチール</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="#storage blocks/iron (#c:storage_blocks/iron)"><span class="slot-label">#storage blocks/iron</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="クロノマーク (tempad:chronomark)">
+            <img class="mc-icon" src="../assets/icons/tempad/chronomark.png" alt="" loading="lazy"><span class="slot-label">クロノマーク</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="タイムスチール tempad:time_steel 作業台（定形） netherite scrap 鉄インゴット 鉄インゴット netherite scrap">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="tempad:time_steel">タイムスチール ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Netherite Scrap (minecraft:netherite_scrap)"><img class="mc-icon" src="../assets/icons/minecraft/netherite_scrap.png" alt="" loading="lazy"><span class="slot-label">Netherite Scrap</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="Netherite Scrap (minecraft:netherite_scrap)"><img class="mc-icon" src="../assets/icons/minecraft/netherite_scrap.png" alt="" loading="lazy"><span class="slot-label">Netherite Scrap</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="タイムスチール ×2 (tempad:time_steel)">
+            <img class="mc-icon" src="../assets/icons/tempad/time_steel.png" alt="" loading="lazy"><span class="slot-label">タイムスチール ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="クロノメーター tempad:chronometer 作業台（定形） #glass blocks/tinted タイムスチール 時計 タイムスチール クロノンバッテリー">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="tempad:chronometer">クロノメーター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="#glass blocks/tinted (#c:glass_blocks/tinted)"><span class="slot-label">#glass blocks/tinted</span></div><div class="slot empty"></div><div class="slot" title="タイムスチール (tempad:time_steel)"><img class="mc-icon" src="../assets/icons/tempad/time_steel.png" alt="" loading="lazy"><span class="slot-label">タイムスチール</span></div><div class="slot" title="時計 (minecraft:clock)"><img class="mc-icon" src="../assets/icons/minecraft/clock.png" alt="" loading="lazy"><span class="slot-label">時計</span></div><div class="slot" title="タイムスチール (tempad:time_steel)"><img class="mc-icon" src="../assets/icons/tempad/time_steel.png" alt="" loading="lazy"><span class="slot-label">タイムスチール</span></div><div class="slot empty"></div><div class="slot" title="クロノンバッテリー (tempad:chronon_battery)"><img class="mc-icon" src="../assets/icons/tempad/chronon_battery.png" alt="" loading="lazy"><span class="slot-label">クロノンバッテリー</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="クロノメーター (tempad:chronometer)">
+            <img class="mc-icon" src="../assets/icons/tempad/chronometer.png" alt="" loading="lazy"><span class="slot-label">クロノメーター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ワークステーション tempad:workstation 作業台（定形） #glass blocks/tinted #glass blocks/tinted 銅インゴット 銅インゴット 銅インゴット タイムスチール クォーツ タイムスチール">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="tempad:workstation">ワークステーション</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#glass blocks/tinted (#c:glass_blocks/tinted)"><span class="slot-label">#glass blocks/tinted</span></div><div class="slot" title="#glass blocks/tinted (#c:glass_blocks/tinted)"><span class="slot-label">#glass blocks/tinted</span></div><div class="slot empty"></div><div class="slot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="タイムスチール (tempad:time_steel)"><img class="mc-icon" src="../assets/icons/tempad/time_steel.png" alt="" loading="lazy"><span class="slot-label">タイムスチール</span></div><div class="slot" title="クォーツ (#c:gems/quartz)"><img class="mc-icon" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span class="slot-label">クォーツ</span></div><div class="slot" title="タイムスチール (tempad:time_steel)"><img class="mc-icon" src="../assets/icons/tempad/time_steel.png" alt="" loading="lazy"><span class="slot-label">タイムスチール</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ワークステーション (tempad:workstation)">
+            <img class="mc-icon" src="../assets/icons/tempad/workstation.png" alt="" loading="lazy"><span class="slot-label">ワークステーション</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="クロノンセル tempad:chronon_cell 作業台（定形） 鉄インゴット 銅インゴット 鉄インゴット レッドストーン アメジスト レッドストーン 鉄インゴット 銅インゴット 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="tempad:chronon_cell">クロノンセル</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="アメジスト (#c:gems/amethyst)"><img class="mc-icon" src="../assets/icons/minecraft/amethyst_shard.png" alt="" loading="lazy"><span class="slot-label">アメジスト</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="クロノンセル (tempad:chronon_cell)">
+            <img class="mc-icon" src="../assets/icons/tempad/chronon_cell.png" alt="" loading="lazy"><span class="slot-label">クロノンセル</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="タイムツイスター tempad:time_twister 作業台（定形） タイムスチール #glass blocks/tinted クロノンバッテリー エンダーパール #glass blocks/tinted タイムスチール #glass blocks/tinted">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="tempad:time_twister">タイムツイスター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="タイムスチール (tempad:time_steel)"><img class="mc-icon" src="../assets/icons/tempad/time_steel.png" alt="" loading="lazy"><span class="slot-label">タイムスチール</span></div><div class="slot" title="#glass blocks/tinted (#c:glass_blocks/tinted)"><span class="slot-label">#glass blocks/tinted</span></div><div class="slot empty"></div><div class="slot" title="クロノンバッテリー (tempad:chronon_battery)"><img class="mc-icon" src="../assets/icons/tempad/chronon_battery.png" alt="" loading="lazy"><span class="slot-label">クロノンバッテリー</span></div><div class="slot" title="エンダーパール (#c:ender_pearls)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="#glass blocks/tinted (#c:glass_blocks/tinted)"><span class="slot-label">#glass blocks/tinted</span></div><div class="slot" title="タイムスチール (tempad:time_steel)"><img class="mc-icon" src="../assets/icons/tempad/time_steel.png" alt="" loading="lazy"><span class="slot-label">タイムスチール</span></div><div class="slot" title="#glass blocks/tinted (#c:glass_blocks/tinted)"><span class="slot-label">#glass blocks/tinted</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="タイムツイスター (tempad:time_twister)">
+            <img class="mc-icon" src="../assets/icons/tempad/time_twister.png" alt="" loading="lazy"><span class="slot-label">タイムツイスター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="クロノンバッテリー tempad:chronon_battery 作業台（定形） 鉄インゴット タイムスチール 鉄インゴット クロノンセル アメジスト クロノンセル 鉄インゴット タイムスチール 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="tempad:chronon_battery">クロノンバッテリー</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="タイムスチール (tempad:time_steel)"><img class="mc-icon" src="../assets/icons/tempad/time_steel.png" alt="" loading="lazy"><span class="slot-label">タイムスチール</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="クロノンセル (tempad:chronon_cell)"><img class="mc-icon" src="../assets/icons/tempad/chronon_cell.png" alt="" loading="lazy"><span class="slot-label">クロノンセル</span></div><div class="slot" title="アメジスト (#c:gems/amethyst)"><img class="mc-icon" src="../assets/icons/minecraft/amethyst_shard.png" alt="" loading="lazy"><span class="slot-label">アメジスト</span></div><div class="slot" title="クロノンセル (tempad:chronon_cell)"><img class="mc-icon" src="../assets/icons/tempad/chronon_cell.png" alt="" loading="lazy"><span class="slot-label">クロノンセル</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="タイムスチール (tempad:time_steel)"><img class="mc-icon" src="../assets/icons/tempad/time_steel.png" alt="" loading="lazy"><span class="slot-label">タイムスチール</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="クロノンバッテリー (tempad:chronon_battery)">
+            <img class="mc-icon" src="../assets/icons/tempad/chronon_battery.png" alt="" loading="lazy"><span class="slot-label">クロノンバッテリー</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="タイムドアマーカー tempad:timedoor_marker 作業台（定形） 鉄インゴット 透明ガラス 鉄インゴット 鉄インゴット エンダーパール 鉄インゴット 鉄インゴット #storage blocks/iron 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="tempad:timedoor_marker">タイムドアマーカー</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="透明ガラス (#c:glass_blocks/colorless)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">透明ガラス</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="エンダーパール (#c:ender_pearls)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="#storage blocks/iron (#c:storage_blocks/iron)"><span class="slot-label">#storage blocks/iron</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="タイムドアマーカー (tempad:timedoor_marker)">
+            <img class="mc-icon" src="../assets/icons/tempad/timedoor_marker.png" alt="" loading="lazy"><span class="slot-label">タイムドアマーカー</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="選別装置 tempad:screening_device 作業台（定形） #glass blocks/tinted エメラルド コンパス レッドストーン タイムスチール">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="tempad:screening_device">選別装置</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="#glass blocks/tinted (#c:glass_blocks/tinted)"><span class="slot-label">#glass blocks/tinted</span></div><div class="slot empty"></div><div class="slot" title="エメラルド (#c:gems/emerald)"><img class="mc-icon" src="../assets/icons/minecraft/emerald.png" alt="" loading="lazy"><span class="slot-label">エメラルド</span></div><div class="slot" title="コンパス (minecraft:compass)"><img class="mc-icon" src="../assets/icons/minecraft/compass.png" alt="" loading="lazy"><span class="slot-label">コンパス</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot empty"></div><div class="slot" title="タイムスチール (tempad:time_steel)"><img class="mc-icon" src="../assets/icons/tempad/time_steel.png" alt="" loading="lazy"><span class="slot-label">タイムスチール</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="選別装置 (tempad:screening_device)">
+            <img class="mc-icon" src="../assets/icons/tempad/screening_device.png" alt="" loading="lazy"><span class="slot-label">選別装置</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="クロノンジェネレーター tempad:chronon_generator 作業台（定形） 透明ガラス 鉄インゴット 時計 鉄インゴット クロノンセル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="tempad:chronon_generator">クロノンジェネレーター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="透明ガラス (#c:glass_blocks/colorless)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">透明ガラス</span></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="時計 (minecraft:clock)"><img class="mc-icon" src="../assets/icons/minecraft/clock.png" alt="" loading="lazy"><span class="slot-label">時計</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" title="クロノンセル (tempad:chronon_cell)"><img class="mc-icon" src="../assets/icons/tempad/chronon_cell.png" alt="" loading="lazy"><span class="slot-label">クロノンセル</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="クロノンジェネレーター (tempad:chronon_generator)">
+            <img class="mc-icon" src="../assets/icons/tempad/chronon_generator.png" alt="" loading="lazy"><span class="slot-label">クロノンジェネレーター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="タイムドア・プロジェクター tempad:timedoor_projector 作業台（定形） 銅インゴット 銅インゴット 透明ガラス エンダーパール クロノンセル #storage blocks/iron #storage blocks/iron #storage blocks/iron">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="tempad:timedoor_projector">タイムドア・プロジェクター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot empty"></div><div class="slot" title="透明ガラス (#c:glass_blocks/colorless)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">透明ガラス</span></div><div class="slot" title="エンダーパール (#c:ender_pearls)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="クロノンセル (tempad:chronon_cell)"><img class="mc-icon" src="../assets/icons/tempad/chronon_cell.png" alt="" loading="lazy"><span class="slot-label">クロノンセル</span></div><div class="slot" title="#storage blocks/iron (#c:storage_blocks/iron)"><span class="slot-label">#storage blocks/iron</span></div><div class="slot" title="#storage blocks/iron (#c:storage_blocks/iron)"><span class="slot-label">#storage blocks/iron</span></div><div class="slot" title="#storage blocks/iron (#c:storage_blocks/iron)"><span class="slot-label">#storage blocks/iron</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="タイムドア・プロジェクター (tempad:timedoor_projector)">
+            <img class="mc-icon" src="../assets/icons/tempad/timedoor_projector.png" alt="" loading="lazy"><span class="slot-label">タイムドア・プロジェクター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="クロノマーク tempad:chronomark 作業台（不定形） クロノマーク">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="tempad:chronomark">クロノマーク</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="tempad:chronomark"><img class="mc-icon-sm" src="../assets/icons/tempad/chronomark.png" alt="" loading="lazy"><span>クロノマーク</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="tempad:chronomark"><img class="mc-icon-sm" src="../assets/icons/tempad/chronomark.png" alt="" loading="lazy"><span>クロノマーク</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="タイムスチール tempad:time_steel 作業台（不定形） 鉄インゴット ×2 netherite scrap ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="tempad:time_steel">タイムスチール ×2</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:iron_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット ×2</span></span><span class="item-pill" title="minecraft:netherite_scrap"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_scrap.png" alt="" loading="lazy"><span>Netherite Scrap ×2</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="tempad:time_steel"><img class="mc-icon-sm" src="../assets/icons/tempad/time_steel.png" alt="" loading="lazy"><span>タイムスチール ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ロケーションカード tempad:location_card 作業台（不定形） 鉄インゴット 任意の染料">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="tempad:location_card">ロケーションカード ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:ingots/iron"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット</span></span><span class="item-pill" title="#c:dyes"><img class="mc-icon-sm" src="../assets/icons/minecraft/red_dye.png" alt="" loading="lazy"><span>任意の染料</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="tempad:location_card"><img class="mc-icon-sm" src="../assets/icons/tempad/location_card.png" alt="" loading="lazy"><span>ロケーションカード ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ロケーションカード tempad:location_card 作業台（不定形） タイムスチール 任意の染料">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="tempad:location_card">ロケーションカード ×16</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="tempad:time_steel"><img class="mc-icon-sm" src="../assets/icons/tempad/time_steel.png" alt="" loading="lazy"><span>タイムスチール</span></span><span class="item-pill" title="#c:dyes"><img class="mc-icon-sm" src="../assets/icons/minecraft/red_dye.png" alt="" loading="lazy"><span>任意の染料</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="tempad:location_card"><img class="mc-icon-sm" src="../assets/icons/tempad/location_card.png" alt="" loading="lazy"><span>ロケーションカード ×16</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ロケーションカード tempad:location_card 作業台（不定形） ロケーションカード">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="tempad:location_card">ロケーションカード</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="tempad:location_card"><img class="mc-icon-sm" src="../assets/icons/tempad/location_card.png" alt="" loading="lazy"><span>ロケーションカード</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="tempad:location_card"><img class="mc-icon-sm" src="../assets/icons/tempad/location_card.png" alt="" loading="lazy"><span>ロケーションカード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="タイムドアマーカー tempad:timedoor_marker 作業台（不定形） タイムドアマーカー">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="tempad:timedoor_marker">タイムドアマーカー</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="tempad:timedoor_marker"><img class="mc-icon-sm" src="../assets/icons/tempad/timedoor_marker.png" alt="" loading="lazy"><span>タイムドアマーカー</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="tempad:timedoor_marker"><img class="mc-icon-sm" src="../assets/icons/tempad/timedoor_marker.png" alt="" loading="lazy"><span>タイムドアマーカー</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: ミキサー" data-search="タイムスチール tempad:time_steel create: ミキサー 鉄インゴット netherite scrap">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="tempad:time_steel">タイムスチール ×2</span>
+        <span class="badge">Create: ミキサー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:ingots/iron"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット</span></span><span class="item-pill" title="minecraft:netherite_scrap"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_scrap.png" alt="" loading="lazy"><span>Netherite Scrap</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="tempad:time_steel"><img class="mc-icon-sm" src="../assets/icons/tempad/time_steel.png" alt="" loading="lazy"><span>タイムスチール ×2</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="bridgingmod.html">Bridging Mod</a><a class="chip" href="create_hypertube.html">Create Hypertube</a><a class="chip" href="immersive_aircraft.html">Immersive Aircraft</a><a class="chip" href="jumpoverfences.html">Jump Over Fences</a><a class="chip" href="jumpboat.html">Jumpy Boats</a><a class="chip" href="naturescompass.html">Nature&#x27;s Compass</a><a class="chip" href="netherportalfix.html">NetherPortalFix</a><a class="chip" href="waystones.html">Waystones</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ME Requester | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / AE2（デジタル倉庫）関連 / <strong>ME Requester</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">AE2（デジタル倉庫）関連</span>
+      <h1>ME Requester</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">ME倉庫内の指定アイテムが一定数を下回ると自動でクラフト補充し続ける機械を追加</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>merequester</code></div>
+        <div class="meta-item"><span>バージョン</span><code>1.21.1-1.5.0</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>10 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>ae2, ae2wtlib</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>merequester-neoforge-1.21.1-1.5.0.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 3 / 10 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 10 件のうち、代表的な 3 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">3</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (2)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (1)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="meリクエスター merequester:requester 作業台（定形） 鉄インゴット #interface 鉄インゴット 並列クラフトユニット 情報処理プロセッサ 並列クラフトユニット 銅インゴット アメジストの欠片 銅インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="merequester:requester">MEリクエスター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="#interface (#ae2:interface)"><span class="slot-label">#interface</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="並列クラフトユニット (ae2:crafting_accelerator)"><img class="mc-icon" src="../assets/icons/ae2/crafting_accelerator.png" alt="" loading="lazy"><span class="slot-label">並列クラフトユニット</span></div><div class="slot" title="情報処理プロセッサ (ae2:engineering_processor)"><img class="mc-icon" src="../assets/icons/ae2/engineering_processor.png" alt="" loading="lazy"><span class="slot-label">情報処理プロセッサ</span></div><div class="slot" title="並列クラフトユニット (ae2:crafting_accelerator)"><img class="mc-icon" src="../assets/icons/ae2/crafting_accelerator.png" alt="" loading="lazy"><span class="slot-label">並列クラフトユニット</span></div><div class="slot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="アメジストの欠片 (minecraft:amethyst_shard)"><img class="mc-icon" src="../assets/icons/minecraft/amethyst_shard.png" alt="" loading="lazy"><span class="slot-label">アメジストの欠片</span></div><div class="slot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="MEリクエスター (merequester:requester)">
+            <img class="mc-icon" src="../assets/icons/merequester/requester.png" alt="" loading="lazy"><span class="slot-label">MEリクエスター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ワイヤレスリクエスタ端末 merequester:wireless_requester_terminal 作業台（定形） 無線受信機 meリクエスターターミナル 濃縮エネルギーセル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="merequester:wireless_requester_terminal">ワイヤレスリクエスタ端末</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="無線受信機 (ae2:wireless_receiver)"><img class="mc-icon" src="../assets/icons/ae2/wireless_receiver.png" alt="" loading="lazy"><span class="slot-label">無線受信機</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="MEリクエスターターミナル (merequester:requester_terminal)"><img class="mc-icon" src="../assets/icons/merequester/requester_terminal.png" alt="" loading="lazy"><span class="slot-label">MEリクエスターターミナル</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="濃縮エネルギーセル (ae2:dense_energy_cell)"><img class="mc-icon" src="../assets/icons/ae2/dense_energy_cell.png" alt="" loading="lazy"><span class="slot-label">濃縮エネルギーセル</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ワイヤレスリクエスタ端末 (merequester:wireless_requester_terminal)">
+            <img class="mc-icon" src="../assets/icons/merequester/wireless_requester_terminal.png" alt="" loading="lazy"><span class="slot-label">ワイヤレスリクエスタ端末</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="meリクエスターターミナル merequester:requester_terminal 作業台（不定形） #illuminated panel 論理プロセッサ meリクエスター">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="merequester:requester_terminal">MEリクエスターターミナル</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#ae2:illuminated_panel"><span>#illuminated panel</span></span><span class="item-pill" title="ae2:logic_processor"><img class="mc-icon-sm" src="../assets/icons/ae2/logic_processor.png" alt="" loading="lazy"><span>論理プロセッサ</span></span><span class="item-pill" title="merequester:requester"><img class="mc-icon-sm" src="../assets/icons/merequester/requester.png" alt="" loading="lazy"><span>MEリクエスター</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="merequester:requester_terminal"><img class="mc-icon-sm" src="../assets/icons/merequester/requester_terminal.png" alt="" loading="lazy"><span>MEリクエスターターミナル</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="advanced_ae.html">Advanced AE</a><a class="chip" href="ae2importexportcard.html">AE2 Import Export Card</a><a class="chip" href="ae2tb.html">AE2 Tangible Bookmarks</a><a class="chip" href="wcwt.html">AE2 WCWT</a><a class="chip" href="ae2ct.html">AE2:Crafting Tree</a><a class="chip" href="ae2netanalyser.html">AE2NetworkAnalyzer</a><a class="chip" href="ae2wtlib.html">AE2WTLib</a><a class="chip" href="appliedsticks.html">Applied Construction Sticks</a><a class="chip" href="ae2.html">Applied Energistics 2</a><a class="chip" href="appmek.html">Applied Mekanistics</a><a class="chip" href="appliedpneumatics.html">Applied Pneumatics</a><a class="chip" href="apprep.html">Applied Replicatics</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

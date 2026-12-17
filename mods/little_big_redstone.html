@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Little Big Redstone | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 技術・工業（機械・電力） / <strong>Little Big Redstone</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">技術・工業（機械・電力）</span>
+      <h1>Little Big Redstone</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">複雑なレッドストーン回路を1ブロック内のマイクロチップに圧縮できる</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>little_big_redstone</code></div>
+        <div class="meta-item"><span>バージョン</span><code>1.9.11-1.21.1</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>87 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>tesseract_api, emi, jei, guideme</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>little-big-redstone-1.9.11-1.21.1.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 36 / 87 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 87 件のうち、代表的な 36 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">36</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (20)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (16)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="入出力ポート little_big_redstone:io 作業台（定形） レッドストーン レッドストーンビット レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="little_big_redstone:io">入出力ポート</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="レッドストーンビット (little_big_redstone:redstone_bit)"><img class="mc-icon" src="../assets/icons/little_big_redstone/redstone_bit.png" alt="" loading="lazy"><span class="slot-label">レッドストーンビット</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="入出力ポート (little_big_redstone:io)">
+            <span class="slot-label">入出力ポート</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="タグ little_big_redstone:tag 作業台（定形） エンダーパール クォーツ 金インゴット エンダーパール レッドストーンビット レッドストーン エンダーパール クォーツ 金インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="little_big_redstone:tag">タグ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="エンダーパール (#c:ender_pearls)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="クォーツ (#c:gems/quartz)"><img class="mc-icon" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span class="slot-label">クォーツ</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="エンダーパール (#c:ender_pearls)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="レッドストーンビット (little_big_redstone:redstone_bit)"><img class="mc-icon" src="../assets/icons/little_big_redstone/redstone_bit.png" alt="" loading="lazy"><span class="slot-label">レッドストーンビット</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="エンダーパール (#c:ender_pearls)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" title="クォーツ (#c:gems/quartz)"><img class="mc-icon" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span class="slot-label">クォーツ</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="タグ (little_big_redstone:tag)">
+            <span class="slot-label">タグ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="リーダー little_big_redstone:reader 作業台（定形） レッドストーン クォーツ レッドストーンビット レッドストーン レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="little_big_redstone:reader">リーダー</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="クォーツ (#c:gems/quartz)"><img class="mc-icon" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span class="slot-label">クォーツ</span></div><div class="slot" title="レッドストーンビット (little_big_redstone:redstone_bit)"><img class="mc-icon" src="../assets/icons/little_big_redstone/redstone_bit.png" alt="" loading="lazy"><span class="slot-label">レッドストーンビット</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="リーダー (little_big_redstone:reader)">
+            <span class="slot-label">リーダー</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="orゲート little_big_redstone:or_gate 作業台（定形） レッドストーン レッドストーン レッドストーンビット レッドストーン レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="little_big_redstone:or_gate">ORゲート</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="レッドストーンビット (little_big_redstone:redstone_bit)"><img class="mc-icon" src="../assets/icons/little_big_redstone/redstone_bit.png" alt="" loading="lazy"><span class="slot-label">レッドストーンビット</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ORゲート (little_big_redstone:or_gate)">
+            <span class="slot-label">ORゲート</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="andゲート little_big_redstone:and_gate 作業台（定形） レッドストーントーチ レッドストーン レッドストーンビット レッドストーントーチ レッドストーントーチ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="little_big_redstone:and_gate">ANDゲート</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="レッドストーンビット (little_big_redstone:redstone_bit)"><img class="mc-icon" src="../assets/icons/little_big_redstone/redstone_bit.png" alt="" loading="lazy"><span class="slot-label">レッドストーンビット</span></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ANDゲート (little_big_redstone:and_gate)">
+            <span class="slot-label">ANDゲート</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="norゲート little_big_redstone:nor_gate 作業台（定形） レッドストーン レッドストーン レッドストーンビット レッドストーントーチ レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="little_big_redstone:nor_gate">NORゲート</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="レッドストーンビット (little_big_redstone:redstone_bit)"><img class="mc-icon" src="../assets/icons/little_big_redstone/redstone_bit.png" alt="" loading="lazy"><span class="slot-label">レッドストーンビット</span></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="NORゲート (little_big_redstone:nor_gate)">
+            <span class="slot-label">NORゲート</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="notゲート little_big_redstone:not_gate 作業台（定形） レッドストーン レッドストーンビット レッドストーントーチ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="little_big_redstone:not_gate">NOTゲート</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="レッドストーンビット (little_big_redstone:redstone_bit)"><img class="mc-icon" src="../assets/icons/little_big_redstone/redstone_bit.png" alt="" loading="lazy"><span class="slot-label">レッドストーンビット</span></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="NOTゲート (little_big_redstone:not_gate)">
+            <span class="slot-label">NOTゲート</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="セレクタ little_big_redstone:selector 作業台（定形） リピーター 金インゴット レッドストーン リピーター レッドストーンビット レッドストーン リピーター 金インゴット レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="little_big_redstone:selector">セレクタ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="リピーター (minecraft:repeater)"><img class="mc-icon" src="../assets/icons/minecraft/repeater.png" alt="" loading="lazy"><span class="slot-label">リピーター</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="リピーター (minecraft:repeater)"><img class="mc-icon" src="../assets/icons/minecraft/repeater.png" alt="" loading="lazy"><span class="slot-label">リピーター</span></div><div class="slot" title="レッドストーンビット (little_big_redstone:redstone_bit)"><img class="mc-icon" src="../assets/icons/little_big_redstone/redstone_bit.png" alt="" loading="lazy"><span class="slot-label">レッドストーンビット</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="リピーター (minecraft:repeater)"><img class="mc-icon" src="../assets/icons/minecraft/repeater.png" alt="" loading="lazy"><span class="slot-label">リピーター</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="セレクタ (little_big_redstone:selector)">
+            <span class="slot-label">セレクタ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="xorゲート little_big_redstone:xor_gate 作業台（定形） andゲート レッドストーン レッドストーンビット norゲート norゲート">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="little_big_redstone:xor_gate">XORゲート</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ANDゲート (little_big_redstone:and_gate)"><span class="slot-label">ANDゲート</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="レッドストーンビット (little_big_redstone:redstone_bit)"><img class="mc-icon" src="../assets/icons/little_big_redstone/redstone_bit.png" alt="" loading="lazy"><span class="slot-label">レッドストーンビット</span></div><div class="slot" title="NORゲート (little_big_redstone:nor_gate)"><span class="slot-label">NORゲート</span></div><div class="slot" title="NORゲート (little_big_redstone:nor_gate)"><span class="slot-label">NORゲート</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="XORゲート (little_big_redstone:xor_gate)">
+            <span class="slot-label">XORゲート</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="nandゲート little_big_redstone:nand_gate 作業台（定形） レッドストーントーチ レッドストーン レッドストーンビット レッドストーン レッドストーントーチ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="little_big_redstone:nand_gate">NANDゲート</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="レッドストーンビット (little_big_redstone:redstone_bit)"><img class="mc-icon" src="../assets/icons/little_big_redstone/redstone_bit.png" alt="" loading="lazy"><span class="slot-label">レッドストーンビット</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="NANDゲート (little_big_redstone:nand_gate)">
+            <span class="slot-label">NANDゲート</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="シーケンサー little_big_redstone:sequencer 作業台（定形） 金インゴット 金インゴット 金インゴット リピーター レッドストーンビット レッドストーン 金インゴット 金インゴット 金インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="little_big_redstone:sequencer">シーケンサー</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="リピーター (minecraft:repeater)"><img class="mc-icon" src="../assets/icons/minecraft/repeater.png" alt="" loading="lazy"><span class="slot-label">リピーター</span></div><div class="slot" title="レッドストーンビット (little_big_redstone:redstone_bit)"><img class="mc-icon" src="../assets/icons/little_big_redstone/redstone_bit.png" alt="" loading="lazy"><span class="slot-label">レッドストーンビット</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="シーケンサー (little_big_redstone:sequencer)">
+            <span class="slot-label">シーケンサー</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="電卓 little_big_redstone:calculator 作業台（定形） 銅インゴット 銅インゴット 金インゴット レッドストーン レッドストーンビット クォーツ 銅インゴット 銅インゴット 金インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="little_big_redstone:calculator">電卓</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="レッドストーンビット (little_big_redstone:redstone_bit)"><img class="mc-icon" src="../assets/icons/little_big_redstone/redstone_bit.png" alt="" loading="lazy"><span class="slot-label">レッドストーンビット</span></div><div class="slot" title="クォーツ (#c:gems/quartz)"><img class="mc-icon" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span class="slot-label">クォーツ</span></div><div class="slot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="電卓 (little_big_redstone:calculator)">
+            <span class="slot-label">電卓</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="コンパレーター little_big_redstone:comparator 作業台（定形） レッドストーン レッドストーントーチ クォーツ レッドストーンビット レッドストーントーチ レッドストーン レッドストーントーチ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="little_big_redstone:comparator">コンパレーター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot empty"></div><div class="slot" title="クォーツ (#c:gems/quartz)"><img class="mc-icon" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span class="slot-label">クォーツ</span></div><div class="slot" title="レッドストーンビット (little_big_redstone:redstone_bit)"><img class="mc-icon" src="../assets/icons/little_big_redstone/redstone_bit.png" alt="" loading="lazy"><span class="slot-label">レッドストーンビット</span></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="コンパレーター (little_big_redstone:comparator)">
+            <span class="slot-label">コンパレーター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ランダマイザー little_big_redstone:randomizer 作業台（定形） 金インゴット 金インゴット レッドストーン ドロッパー レッドストーンビット レッドストーン 金インゴット 金インゴット レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="little_big_redstone:randomizer">ランダマイザー</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="ドロッパー (minecraft:dropper)"><img class="mc-icon" src="../assets/icons/minecraft/dropper.png" alt="" loading="lazy"><span class="slot-label">ドロッパー</span></div><div class="slot" title="レッドストーンビット (little_big_redstone:redstone_bit)"><img class="mc-icon" src="../assets/icons/little_big_redstone/redstone_bit.png" alt="" loading="lazy"><span class="slot-label">レッドストーンビット</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ランダマイザー (little_big_redstone:randomizer)">
+            <span class="slot-label">ランダマイザー</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="tフリップフロップ little_big_redstone:t_flip_flop 作業台（定形） nandゲート rs nor ラッチ レッドストーンビット レッドストーン nandゲート">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="little_big_redstone:t_flip_flop">Tフリップフロップ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="NANDゲート (little_big_redstone:nand_gate)"><span class="slot-label">NANDゲート</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="RS NOR ラッチ (little_big_redstone:rs_nor_latch)"><span class="slot-label">RS NOR ラッチ</span></div><div class="slot" title="レッドストーンビット (little_big_redstone:redstone_bit)"><img class="mc-icon" src="../assets/icons/little_big_redstone/redstone_bit.png" alt="" loading="lazy"><span class="slot-label">レッドストーンビット</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="NANDゲート (little_big_redstone:nand_gate)"><span class="slot-label">NANDゲート</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Tフリップフロップ (little_big_redstone:t_flip_flop)">
+            <span class="slot-label">Tフリップフロップ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="レッドストーンビット little_big_redstone:redstone_bit 作業台（定形） レッドストーン レッドストーン レッドストーン レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="little_big_redstone:redstone_bit">レッドストーンビット ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot empty"></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot empty"></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot empty"></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="レッドストーンビット ×8 (little_big_redstone:redstone_bit)">
+            <img class="mc-icon" src="../assets/icons/little_big_redstone/redstone_bit.png" alt="" loading="lazy"><span class="slot-label">レッドストーンビット ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="rs nor ラッチ little_big_redstone:rs_nor_latch 作業台（定形） レッドストーン norゲート レッドストーンビット レッドストーン レッドストーン norゲート">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="little_big_redstone:rs_nor_latch">RS NOR ラッチ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="NORゲート (little_big_redstone:nor_gate)"><span class="slot-label">NORゲート</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="レッドストーンビット (little_big_redstone:redstone_bit)"><img class="mc-icon" src="../assets/icons/little_big_redstone/redstone_bit.png" alt="" loading="lazy"><span class="slot-label">レッドストーンビット</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="NORゲート (little_big_redstone:nor_gate)"><span class="slot-label">NORゲート</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="RS NOR ラッチ (little_big_redstone:rs_nor_latch)">
+            <span class="slot-label">RS NOR ラッチ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="レッドマイクロチップ little_big_redstone:red_microchip 作業台（定形） 鉄インゴット #storage blocks/iron 鉄インゴット レッドストーン レッドストーン回路基板 レッドストーン 鉄インゴット #dyes/red 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="little_big_redstone:red_microchip">レッドマイクロチップ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="#storage blocks/iron (#c:storage_blocks/iron)"><span class="slot-label">#storage blocks/iron</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="レッドストーン回路基板 (little_big_redstone:redstone_circuit_board)"><img class="mc-icon" src="../assets/icons/little_big_redstone/redstone_circuit_board.png" alt="" loading="lazy"><span class="slot-label">レッドストーン回路基板</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="#dyes/red (#c:dyes/red)"><span class="slot-label">#dyes/red</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="レッドマイクロチップ (little_big_redstone:red_microchip)">
+            <img class="mc-icon" src="../assets/icons/little_big_redstone/red_microchip.png" alt="" loading="lazy"><span class="slot-label">レッドマイクロチップ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ブルーマイクロチップ little_big_redstone:blue_microchip 作業台（定形） 鉄インゴット #storage blocks/iron 鉄インゴット レッドストーン レッドストーン回路基板 レッドストーン 鉄インゴット #dyes/blue 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="little_big_redstone:blue_microchip">ブルーマイクロチップ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="#storage blocks/iron (#c:storage_blocks/iron)"><span class="slot-label">#storage blocks/iron</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="レッドストーン回路基板 (little_big_redstone:redstone_circuit_board)"><img class="mc-icon" src="../assets/icons/little_big_redstone/redstone_circuit_board.png" alt="" loading="lazy"><span class="slot-label">レッドストーン回路基板</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="#dyes/blue (#c:dyes/blue)"><span class="slot-label">#dyes/blue</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ブルーマイクロチップ (little_big_redstone:blue_microchip)">
+            <img class="mc-icon" src="../assets/icons/little_big_redstone/blue_microchip.png" alt="" loading="lazy"><span class="slot-label">ブルーマイクロチップ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="シアンマイクロチップ little_big_redstone:cyan_microchip 作業台（定形） 鉄インゴット #storage blocks/iron 鉄インゴット レッドストーン レッドストーン回路基板 レッドストーン 鉄インゴット #dyes/cyan 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="little_big_redstone:cyan_microchip">シアンマイクロチップ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="#storage blocks/iron (#c:storage_blocks/iron)"><span class="slot-label">#storage blocks/iron</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="レッドストーン回路基板 (little_big_redstone:redstone_circuit_board)"><img class="mc-icon" src="../assets/icons/little_big_redstone/redstone_circuit_board.png" alt="" loading="lazy"><span class="slot-label">レッドストーン回路基板</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="#dyes/cyan (#c:dyes/cyan)"><span class="slot-label">#dyes/cyan</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="シアンマイクロチップ (little_big_redstone:cyan_microchip)">
+            <img class="mc-icon" src="../assets/icons/little_big_redstone/cyan_microchip.png" alt="" loading="lazy"><span class="slot-label">シアンマイクロチップ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="赤い付箋 little_big_redstone:red_sticky_note 作業台（不定形） 紙 スライムボール 鉄塊 #dyes/red">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="little_big_redstone:red_sticky_note">赤い付箋</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:paper"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙</span></span><span class="item-pill" title="#c:slime_balls"><img class="mc-icon-sm" src="../assets/icons/minecraft/slime_ball.png" alt="" loading="lazy"><span>スライムボール</span></span><span class="item-pill" title="#c:nuggets/iron"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span>鉄塊</span></span><span class="item-pill" title="#c:dyes/red"><span>#dyes/red</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="little_big_redstone:red_sticky_note"><img class="mc-icon-sm" src="../assets/icons/little_big_redstone/red_sticky_note.png" alt="" loading="lazy"><span>赤い付箋</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="青い付箋 little_big_redstone:blue_sticky_note 作業台（不定形） 紙 スライムボール 鉄塊 #dyes/blue">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="little_big_redstone:blue_sticky_note">青い付箋</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:paper"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙</span></span><span class="item-pill" title="#c:slime_balls"><img class="mc-icon-sm" src="../assets/icons/minecraft/slime_ball.png" alt="" loading="lazy"><span>スライムボール</span></span><span class="item-pill" title="#c:nuggets/iron"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span>鉄塊</span></span><span class="item-pill" title="#c:dyes/blue"><span>#dyes/blue</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="little_big_redstone:blue_sticky_note"><img class="mc-icon-sm" src="../assets/icons/little_big_redstone/blue_sticky_note.png" alt="" loading="lazy"><span>青い付箋</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="シアンの付箋 little_big_redstone:cyan_sticky_note 作業台（不定形） 紙 スライムボール 鉄塊 #dyes/cyan">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="little_big_redstone:cyan_sticky_note">シアンの付箋</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:paper"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙</span></span><span class="item-pill" title="#c:slime_balls"><img class="mc-icon-sm" src="../assets/icons/minecraft/slime_ball.png" alt="" loading="lazy"><span>スライムボール</span></span><span class="item-pill" title="#c:nuggets/iron"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span>鉄塊</span></span><span class="item-pill" title="#c:dyes/cyan"><span>#dyes/cyan</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="little_big_redstone:cyan_sticky_note"><img class="mc-icon-sm" src="../assets/icons/little_big_redstone/cyan_sticky_note.png" alt="" loading="lazy"><span>シアンの付箋</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="グレーの付箋 little_big_redstone:gray_sticky_note 作業台（不定形） 紙 スライムボール 鉄塊 #dyes/gray">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="little_big_redstone:gray_sticky_note">グレーの付箋</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:paper"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙</span></span><span class="item-pill" title="#c:slime_balls"><img class="mc-icon-sm" src="../assets/icons/minecraft/slime_ball.png" alt="" loading="lazy"><span>スライムボール</span></span><span class="item-pill" title="#c:nuggets/iron"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span>鉄塊</span></span><span class="item-pill" title="#c:dyes/gray"><span>#dyes/gray</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="little_big_redstone:gray_sticky_note"><img class="mc-icon-sm" src="../assets/icons/little_big_redstone/gray_sticky_note.png" alt="" loading="lazy"><span>グレーの付箋</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ライム色の付箋 little_big_redstone:lime_sticky_note 作業台（不定形） 紙 スライムボール 鉄塊 #dyes/lime">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="little_big_redstone:lime_sticky_note">ライム色の付箋</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:paper"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙</span></span><span class="item-pill" title="#c:slime_balls"><img class="mc-icon-sm" src="../assets/icons/minecraft/slime_ball.png" alt="" loading="lazy"><span>スライムボール</span></span><span class="item-pill" title="#c:nuggets/iron"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span>鉄塊</span></span><span class="item-pill" title="#c:dyes/lime"><span>#dyes/lime</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="little_big_redstone:lime_sticky_note"><img class="mc-icon-sm" src="../assets/icons/little_big_redstone/lime_sticky_note.png" alt="" loading="lazy"><span>ライム色の付箋</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ピンクの付箋 little_big_redstone:pink_sticky_note 作業台（不定形） 紙 スライムボール 鉄塊 #dyes/pink">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="little_big_redstone:pink_sticky_note">ピンクの付箋</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:paper"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙</span></span><span class="item-pill" title="#c:slime_balls"><img class="mc-icon-sm" src="../assets/icons/minecraft/slime_ball.png" alt="" loading="lazy"><span>スライムボール</span></span><span class="item-pill" title="#c:nuggets/iron"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span>鉄塊</span></span><span class="item-pill" title="#c:dyes/pink"><span>#dyes/pink</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="little_big_redstone:pink_sticky_note"><img class="mc-icon-sm" src="../assets/icons/little_big_redstone/pink_sticky_note.png" alt="" loading="lazy"><span>ピンクの付箋</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="黒い付箋 little_big_redstone:black_sticky_note 作業台（不定形） 紙 スライムボール 鉄塊 #dyes/black">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="little_big_redstone:black_sticky_note">黒い付箋</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:paper"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙</span></span><span class="item-pill" title="#c:slime_balls"><img class="mc-icon-sm" src="../assets/icons/minecraft/slime_ball.png" alt="" loading="lazy"><span>スライムボール</span></span><span class="item-pill" title="#c:nuggets/iron"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span>鉄塊</span></span><span class="item-pill" title="#c:dyes/black"><span>#dyes/black</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="little_big_redstone:black_sticky_note"><img class="mc-icon-sm" src="../assets/icons/little_big_redstone/black_sticky_note.png" alt="" loading="lazy"><span>黒い付箋</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="茶色の付箋 little_big_redstone:brown_sticky_note 作業台（不定形） 紙 スライムボール 鉄塊 #dyes/brown">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="little_big_redstone:brown_sticky_note">茶色の付箋</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:paper"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙</span></span><span class="item-pill" title="#c:slime_balls"><img class="mc-icon-sm" src="../assets/icons/minecraft/slime_ball.png" alt="" loading="lazy"><span>スライムボール</span></span><span class="item-pill" title="#c:nuggets/iron"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span>鉄塊</span></span><span class="item-pill" title="#c:dyes/brown"><span>#dyes/brown</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="little_big_redstone:brown_sticky_note"><img class="mc-icon-sm" src="../assets/icons/little_big_redstone/brown_sticky_note.png" alt="" loading="lazy"><span>茶色の付箋</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="緑色の付箋 little_big_redstone:green_sticky_note 作業台（不定形） 紙 スライムボール 鉄塊 #dyes/green">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="little_big_redstone:green_sticky_note">緑色の付箋</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:paper"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙</span></span><span class="item-pill" title="#c:slime_balls"><img class="mc-icon-sm" src="../assets/icons/minecraft/slime_ball.png" alt="" loading="lazy"><span>スライムボール</span></span><span class="item-pill" title="#c:nuggets/iron"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span>鉄塊</span></span><span class="item-pill" title="#c:dyes/green"><span>#dyes/green</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="little_big_redstone:green_sticky_note"><img class="mc-icon-sm" src="../assets/icons/little_big_redstone/green_sticky_note.png" alt="" loading="lazy"><span>緑色の付箋</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="白い付箋 little_big_redstone:white_sticky_note 作業台（不定形） 紙 スライムボール 鉄塊 #dyes/white">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="little_big_redstone:white_sticky_note">白い付箋</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:paper"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙</span></span><span class="item-pill" title="#c:slime_balls"><img class="mc-icon-sm" src="../assets/icons/minecraft/slime_ball.png" alt="" loading="lazy"><span>スライムボール</span></span><span class="item-pill" title="#c:nuggets/iron"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span>鉄塊</span></span><span class="item-pill" title="#c:dyes/white"><span>#dyes/white</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="little_big_redstone:white_sticky_note"><img class="mc-icon-sm" src="../assets/icons/little_big_redstone/white_sticky_note.png" alt="" loading="lazy"><span>白い付箋</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="オレンジ色の付箋 little_big_redstone:orange_sticky_note 作業台（不定形） 紙 スライムボール 鉄塊 #dyes/orange">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="little_big_redstone:orange_sticky_note">オレンジ色の付箋</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:paper"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙</span></span><span class="item-pill" title="#c:slime_balls"><img class="mc-icon-sm" src="../assets/icons/minecraft/slime_ball.png" alt="" loading="lazy"><span>スライムボール</span></span><span class="item-pill" title="#c:nuggets/iron"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span>鉄塊</span></span><span class="item-pill" title="#c:dyes/orange"><span>#dyes/orange</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="little_big_redstone:orange_sticky_note"><img class="mc-icon-sm" src="../assets/icons/little_big_redstone/orange_sticky_note.png" alt="" loading="lazy"><span>オレンジ色の付箋</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="紫色の付箋 little_big_redstone:purple_sticky_note 作業台（不定形） 紙 スライムボール 鉄塊 #dyes/purple">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="little_big_redstone:purple_sticky_note">紫色の付箋</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:paper"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙</span></span><span class="item-pill" title="#c:slime_balls"><img class="mc-icon-sm" src="../assets/icons/minecraft/slime_ball.png" alt="" loading="lazy"><span>スライムボール</span></span><span class="item-pill" title="#c:nuggets/iron"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span>鉄塊</span></span><span class="item-pill" title="#c:dyes/purple"><span>#dyes/purple</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="little_big_redstone:purple_sticky_note"><img class="mc-icon-sm" src="../assets/icons/little_big_redstone/purple_sticky_note.png" alt="" loading="lazy"><span>紫色の付箋</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="黄色い付箋 little_big_redstone:yellow_sticky_note 作業台（不定形） 紙 スライムボール 鉄塊 #dyes/yellow">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="little_big_redstone:yellow_sticky_note">黄色い付箋</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:paper"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙</span></span><span class="item-pill" title="#c:slime_balls"><img class="mc-icon-sm" src="../assets/icons/minecraft/slime_ball.png" alt="" loading="lazy"><span>スライムボール</span></span><span class="item-pill" title="#c:nuggets/iron"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span>鉄塊</span></span><span class="item-pill" title="#c:dyes/yellow"><span>#dyes/yellow</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="little_big_redstone:yellow_sticky_note"><img class="mc-icon-sm" src="../assets/icons/little_big_redstone/yellow_sticky_note.png" alt="" loading="lazy"><span>黄色い付箋</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="マゼンタ色の付箋 little_big_redstone:magenta_sticky_note 作業台（不定形） 紙 スライムボール 鉄塊 #dyes/magenta">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="little_big_redstone:magenta_sticky_note">マゼンタ色の付箋</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:paper"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙</span></span><span class="item-pill" title="#c:slime_balls"><img class="mc-icon-sm" src="../assets/icons/minecraft/slime_ball.png" alt="" loading="lazy"><span>スライムボール</span></span><span class="item-pill" title="#c:nuggets/iron"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span>鉄塊</span></span><span class="item-pill" title="#c:dyes/magenta"><span>#dyes/magenta</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="little_big_redstone:magenta_sticky_note"><img class="mc-icon-sm" src="../assets/icons/little_big_redstone/magenta_sticky_note.png" alt="" loading="lazy"><span>マゼンタ色の付箋</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="水色の付箋 little_big_redstone:light_blue_sticky_note 作業台（不定形） 紙 スライムボール 鉄塊 #dyes/light blue">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="little_big_redstone:light_blue_sticky_note">水色の付箋</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:paper"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙</span></span><span class="item-pill" title="#c:slime_balls"><img class="mc-icon-sm" src="../assets/icons/minecraft/slime_ball.png" alt="" loading="lazy"><span>スライムボール</span></span><span class="item-pill" title="#c:nuggets/iron"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span>鉄塊</span></span><span class="item-pill" title="#c:dyes/light_blue"><span>#dyes/light blue</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="little_big_redstone:light_blue_sticky_note"><img class="mc-icon-sm" src="../assets/icons/little_big_redstone/light_blue_sticky_note.png" alt="" loading="lazy"><span>水色の付箋</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ライトグレーの付箋 little_big_redstone:light_gray_sticky_note 作業台（不定形） 紙 スライムボール 鉄塊 #dyes/light gray">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="little_big_redstone:light_gray_sticky_note">ライトグレーの付箋</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:paper"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙</span></span><span class="item-pill" title="#c:slime_balls"><img class="mc-icon-sm" src="../assets/icons/minecraft/slime_ball.png" alt="" loading="lazy"><span>スライムボール</span></span><span class="item-pill" title="#c:nuggets/iron"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span>鉄塊</span></span><span class="item-pill" title="#c:dyes/light_gray"><span>#dyes/light gray</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="little_big_redstone:light_gray_sticky_note"><img class="mc-icon-sm" src="../assets/icons/little_big_redstone/light_gray_sticky_note.png" alt="" loading="lazy"><span>ライトグレーの付箋</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="actuallyadditions.html">Actually Additions</a><a class="chip" href="advancedperipherals.html">Advanced Peripherals</a><a class="chip" href="computercraft.html">CC: Tweaked</a><a class="chip" href="cfm_wap.html">CFM Refurbished: Watt about Power?</a><a class="chip" href="cognition.html">Cognition</a><a class="chip" href="compactmachines.html">Compact Machines</a><a class="chip" href="create.html">Create</a><a class="chip" href="createaddition.html">Create Crafts &amp; Additions</a><a class="chip" href="createdeco.html">Create Deco</a><a class="chip" href="createcasing.html">Create Encased</a><a class="chip" href="createultimine.html">Create Ultimine</a><a class="chip" href="bellsandwhistles.html">Create: Bells &amp; Whistles</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

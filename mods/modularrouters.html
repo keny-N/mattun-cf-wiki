@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modular Routers | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 物流・パイプ・エネルギー転送 / <strong>Modular Routers</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">物流・パイプ・エネルギー転送</span>
+      <h1>Modular Routers</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">モジュールを差し込むだけで遠隔輸送・設置・破壊・回収をこなす万能ルーター</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>modularrouters</code></div>
+        <div class="meta-item"><span>バージョン</span><code>13.2.7</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>112 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>なし（単独動作または標準APIのみ）</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>modular-routers-13.2.7+mc1.21.1.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 40 / 112 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 112 件のうち、代表的な 40 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">40</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (20)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (20)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="空白モジュール modularrouters:blank_module 作業台（定形） レッドストーン 紙 紙 紙 金塊 金塊 金塊">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:blank_module">空白モジュール ×6</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot empty"></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="空白モジュール ×6 (modularrouters:blank_module)">
+            <img class="mc-icon" src="../assets/icons/modularrouters/blank_module.png" alt="" loading="lazy"><span class="slot-label">空白モジュール ×6</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="流体モジュール mk1 modularrouters:fluid_module 作業台（定形） 大釜 ガラスブロック 空白モジュール ガラスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:fluid_module">流体モジュール Mk1</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="大釜 (minecraft:cauldron)"><img class="mc-icon" src="../assets/icons/minecraft/cauldron.png" alt="" loading="lazy"><span class="slot-label">大釜</span></div><div class="slot empty"></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="空白モジュール (modularrouters:blank_module)"><img class="mc-icon" src="../assets/icons/modularrouters/blank_module.png" alt="" loading="lazy"><span class="slot-label">空白モジュール</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="流体モジュール Mk1 (modularrouters:fluid_module)">
+            <img class="mc-icon" src="../assets/icons/modularrouters/fluid_module.png" alt="" loading="lazy"><span class="slot-label">流体モジュール Mk1</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="同期アップグレード modularrouters:sync_upgrade 作業台（定形） レッドストーン 石 レッドストーントーチ レッドストーン 空白アップグレード レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:sync_upgrade">同期アップグレード ×16</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="石 (#c:stones)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="空白アップグレード (modularrouters:blank_upgrade)"><img class="mc-icon" src="../assets/icons/modularrouters/blank_upgrade.png" alt="" loading="lazy"><span class="slot-label">空白アップグレード</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="同期アップグレード ×16 (modularrouters:sync_upgrade)">
+            <img class="mc-icon" src="../assets/icons/modularrouters/sync_upgrade.png" alt="" loading="lazy"><span class="slot-label">同期アップグレード ×16</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="空白アップグレード modularrouters:blank_upgrade 作業台（定形） 紙 紙 金塊 紙 ラピスラズリ 金塊 紙 金塊">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:blank_upgrade">空白アップグレード ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" title="ラピスラズリ (#c:gems/lapis)"><img class="mc-icon" src="../assets/icons/minecraft/lapis_lazuli.png" alt="" loading="lazy"><span class="slot-label">ラピスラズリ</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot empty"></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="空白アップグレード ×4 (modularrouters:blank_upgrade)">
+            <img class="mc-icon" src="../assets/icons/modularrouters/blank_upgrade.png" alt="" loading="lazy"><span class="slot-label">空白アップグレード ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="耐爆アップグレード modularrouters:blast_upgrade 作業台（定形） 鉄格子 #obsidians 鉄格子 #obsidians 空白アップグレード #obsidians 鉄格子 #obsidians 鉄格子">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:blast_upgrade">耐爆アップグレード</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="#obsidians (#c:obsidians)"><span class="slot-label">#obsidians</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="#obsidians (#c:obsidians)"><span class="slot-label">#obsidians</span></div><div class="slot" title="空白アップグレード (modularrouters:blank_upgrade)"><img class="mc-icon" src="../assets/icons/modularrouters/blank_upgrade.png" alt="" loading="lazy"><span class="slot-label">空白アップグレード</span></div><div class="slot" title="#obsidians (#c:obsidians)"><span class="slot-label">#obsidians</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="#obsidians (#c:obsidians)"><span class="slot-label">#obsidians</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="耐爆アップグレード (modularrouters:blast_upgrade)">
+            <img class="mc-icon" src="../assets/icons/modularrouters/blast_upgrade.png" alt="" loading="lazy"><span class="slot-label">耐爆アップグレード</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="流体転送アップグレード modularrouters:fluid_upgrade 作業台（定形） バケツ ガラスブロック 空白アップグレード ガラスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:fluid_upgrade">流体転送アップグレード ×3</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="バケツ (minecraft:bucket)"><img class="mc-icon" src="../assets/icons/minecraft/bucket.png" alt="" loading="lazy"><span class="slot-label">バケツ</span></div><div class="slot empty"></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="空白アップグレード (modularrouters:blank_upgrade)"><img class="mc-icon" src="../assets/icons/modularrouters/blank_upgrade.png" alt="" loading="lazy"><span class="slot-label">空白アップグレード</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="流体転送アップグレード ×3 (modularrouters:fluid_upgrade)">
+            <img class="mc-icon" src="../assets/icons/modularrouters/fluid_upgrade.png" alt="" loading="lazy"><span class="slot-label">流体転送アップグレード ×3</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="プレイヤーモジュール modularrouters:player_module 作業台（定形） diamond helmet 送信モジュール mk3 wither skeleton skull 引き込みモジュール mk2 diamond chestplate">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:player_module">プレイヤーモジュール</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="Diamond Helmet (minecraft:diamond_helmet)"><img class="mc-icon" src="../assets/icons/minecraft/diamond_helmet.png" alt="" loading="lazy"><span class="slot-label">Diamond Helmet</span></div><div class="slot empty"></div><div class="slot" title="送信モジュール Mk3 (modularrouters:sender_module_3)"><img class="mc-icon" src="../assets/icons/modularrouters/sender_module_3.png" alt="" loading="lazy"><span class="slot-label">送信モジュール Mk3</span></div><div class="slot" title="Wither Skeleton Skull (minecraft:wither_skeleton_skull)"><img class="mc-icon" src="../assets/icons/minecraft/wither_skeleton_skull.png" alt="" loading="lazy"><span class="slot-label">Wither Skeleton Skull</span></div><div class="slot" title="引き込みモジュール Mk2 (modularrouters:puller_module_2)"><img class="mc-icon" src="../assets/icons/modularrouters/puller_module_2.png" alt="" loading="lazy"><span class="slot-label">引き込みモジュール Mk2</span></div><div class="slot empty"></div><div class="slot" title="Diamond Chestplate (minecraft:diamond_chestplate)"><img class="mc-icon" src="../assets/icons/minecraft/diamond_chestplate.png" alt="" loading="lazy"><span class="slot-label">Diamond Chestplate</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="プレイヤーモジュール (modularrouters:player_module)">
+            <img class="mc-icon" src="../assets/icons/modularrouters/player_module.png" alt="" loading="lazy"><span class="slot-label">プレイヤーモジュール</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="スピードアップグレード modularrouters:speed_upgrade 作業台（定形） レッドストーン 金インゴット レッドストーン 金塊 空白アップグレード 金塊 #gunpowders ブレイズロッド #gunpowders">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:speed_upgrade">スピードアップグレード ×3</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="空白アップグレード (modularrouters:blank_upgrade)"><img class="mc-icon" src="../assets/icons/modularrouters/blank_upgrade.png" alt="" loading="lazy"><span class="slot-label">空白アップグレード</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="#gunpowders (#c:gunpowders)"><span class="slot-label">#gunpowders</span></div><div class="slot" title="ブレイズロッド (#c:rods/blaze)"><img class="mc-icon" src="../assets/icons/minecraft/blaze_rod.png" alt="" loading="lazy"><span class="slot-label">ブレイズロッド</span></div><div class="slot" title="#gunpowders (#c:gunpowders)"><span class="slot-label">#gunpowders</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="スピードアップグレード ×3 (modularrouters:speed_upgrade)">
+            <img class="mc-icon" src="../assets/icons/modularrouters/speed_upgrade.png" alt="" loading="lazy"><span class="slot-label">スピードアップグレード ×3</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="エネルギーアップグレード modularrouters:energy_upgrade 作業台（定形） クォーツ #storage blocks/redstone クォーツ 空白アップグレード クォーツ 金インゴット クォーツ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:energy_upgrade">エネルギーアップグレード</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="クォーツ (#c:gems/quartz)"><img class="mc-icon" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span class="slot-label">クォーツ</span></div><div class="slot" title="#storage blocks/redstone (#c:storage_blocks/redstone)"><span class="slot-label">#storage blocks/redstone</span></div><div class="slot" title="クォーツ (#c:gems/quartz)"><img class="mc-icon" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span class="slot-label">クォーツ</span></div><div class="slot empty"></div><div class="slot" title="空白アップグレード (modularrouters:blank_upgrade)"><img class="mc-icon" src="../assets/icons/modularrouters/blank_upgrade.png" alt="" loading="lazy"><span class="slot-label">空白アップグレード</span></div><div class="slot empty"></div><div class="slot" title="クォーツ (#c:gems/quartz)"><img class="mc-icon" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span class="slot-label">クォーツ</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="クォーツ (#c:gems/quartz)"><img class="mc-icon" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span class="slot-label">クォーツ</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="エネルギーアップグレード (modularrouters:energy_upgrade)">
+            <img class="mc-icon" src="../assets/icons/modularrouters/energy_upgrade.png" alt="" loading="lazy"><span class="slot-label">エネルギーアップグレード</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="モジュラールーター modularrouters:modular_router 作業台（定形） 鉄インゴット 鉄格子 鉄インゴット 鉄格子 空白モジュール 鉄格子 鉄インゴット 鉄格子 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:modular_router">モジュラールーター ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="空白モジュール (modularrouters:blank_module)"><img class="mc-icon" src="../assets/icons/modularrouters/blank_module.png" alt="" loading="lazy"><span class="slot-label">空白モジュール</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="モジュラールーター ×4 (modularrouters:modular_router)">
+            <img class="mc-icon" src="../assets/icons/modularrouters/modular_router.png" alt="" loading="lazy"><span class="slot-label">モジュラールーター ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="消音アップグレード modularrouters:muffler_upgrade 作業台（定形） 任意の羊毛 任意の羊毛 空白アップグレード 任意の羊毛 任意の羊毛">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:muffler_upgrade">消音アップグレード ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="任意の羊毛 (#minecraft:wool)"><img class="mc-icon" src="../assets/icons/minecraft/white_wool.png" alt="" loading="lazy"><span class="slot-label">任意の羊毛</span></div><div class="slot empty"></div><div class="slot" title="任意の羊毛 (#minecraft:wool)"><img class="mc-icon" src="../assets/icons/minecraft/white_wool.png" alt="" loading="lazy"><span class="slot-label">任意の羊毛</span></div><div class="slot" title="空白アップグレード (modularrouters:blank_upgrade)"><img class="mc-icon" src="../assets/icons/modularrouters/blank_upgrade.png" alt="" loading="lazy"><span class="slot-label">空白アップグレード</span></div><div class="slot" title="任意の羊毛 (#minecraft:wool)"><img class="mc-icon" src="../assets/icons/minecraft/white_wool.png" alt="" loading="lazy"><span class="slot-label">任意の羊毛</span></div><div class="slot empty"></div><div class="slot" title="任意の羊毛 (#minecraft:wool)"><img class="mc-icon" src="../assets/icons/minecraft/white_wool.png" alt="" loading="lazy"><span class="slot-label">任意の羊毛</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="消音アップグレード ×4 (modularrouters:muffler_upgrade)">
+            <img class="mc-icon" src="../assets/icons/modularrouters/muffler_upgrade.png" alt="" loading="lazy"><span class="slot-label">消音アップグレード ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="押し込みオーグメント modularrouters:pushing_augment 作業台（定形） ピストン オーグメントコア ピストン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:pushing_augment">押し込みオーグメント</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ピストン (minecraft:piston)"><img class="mc-icon" src="../assets/icons/minecraft/piston.png" alt="" loading="lazy"><span class="slot-label">ピストン</span></div><div class="slot" title="オーグメントコア (modularrouters:augment_core)"><img class="mc-icon" src="../assets/icons/modularrouters/augment_core.png" alt="" loading="lazy"><span class="slot-label">オーグメントコア</span></div><div class="slot" title="ピストン (minecraft:piston)"><img class="mc-icon" src="../assets/icons/minecraft/piston.png" alt="" loading="lazy"><span class="slot-label">ピストン</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="押し込みオーグメント (modularrouters:pushing_augment)">
+            <img class="mc-icon" src="../assets/icons/modularrouters/pushing_augment.png" alt="" loading="lazy"><span class="slot-label">押し込みオーグメント</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="アクティベーターモジュール modularrouters:activator_module 作業台（定形） レッドストーン lever レッドストーン ディスペンサー 空白モジュール ディスペンサー レッドストーン クォーツ レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:activator_module">アクティベーターモジュール</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="Lever (minecraft:lever)"><img class="mc-icon" src="../assets/icons/minecraft/lever.png" alt="" loading="lazy"><span class="slot-label">Lever</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="ディスペンサー (minecraft:dispenser)"><img class="mc-icon" src="../assets/icons/minecraft/dispenser.png" alt="" loading="lazy"><span class="slot-label">ディスペンサー</span></div><div class="slot" title="空白モジュール (modularrouters:blank_module)"><img class="mc-icon" src="../assets/icons/modularrouters/blank_module.png" alt="" loading="lazy"><span class="slot-label">空白モジュール</span></div><div class="slot" title="ディスペンサー (minecraft:dispenser)"><img class="mc-icon" src="../assets/icons/minecraft/dispenser.png" alt="" loading="lazy"><span class="slot-label">ディスペンサー</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="クォーツ (#c:gems/quartz)"><img class="mc-icon" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span class="slot-label">クォーツ</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="アクティベーターモジュール (modularrouters:activator_module)">
+            <img class="mc-icon" src="../assets/icons/modularrouters/activator_module.png" alt="" loading="lazy"><span class="slot-label">アクティベーターモジュール</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="一括アイテムフィルター modularrouters:bulk_item_filter 作業台（定形） 鉄インゴット ガラスブロック 鉄インゴット 空白モジュール ダイヤモンド 空白モジュール 鉄インゴット ガラスブロック 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:bulk_item_filter">一括アイテムフィルター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="空白モジュール (modularrouters:blank_module)"><img class="mc-icon" src="../assets/icons/modularrouters/blank_module.png" alt="" loading="lazy"><span class="slot-label">空白モジュール</span></div><div class="slot" title="ダイヤモンド (#c:gems/diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot" title="空白モジュール (modularrouters:blank_module)"><img class="mc-icon" src="../assets/icons/modularrouters/blank_module.png" alt="" loading="lazy"><span class="slot-label">空白モジュール</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="一括アイテムフィルター (modularrouters:bulk_item_filter)">
+            <img class="mc-icon" src="../assets/icons/modularrouters/bulk_item_filter.png" alt="" loading="lazy"><span class="slot-label">一括アイテムフィルター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="範囲拡大オーグメント modularrouters:range_up_augment 作業台（定形） クォーツ クォーツ オーグメントコア クォーツ 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:range_up_augment">範囲拡大オーグメント ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="クォーツ (#c:gems/quartz)"><img class="mc-icon" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span class="slot-label">クォーツ</span></div><div class="slot empty"></div><div class="slot" title="クォーツ (#c:gems/quartz)"><img class="mc-icon" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span class="slot-label">クォーツ</span></div><div class="slot" title="オーグメントコア (modularrouters:augment_core)"><img class="mc-icon" src="../assets/icons/modularrouters/augment_core.png" alt="" loading="lazy"><span class="slot-label">オーグメントコア</span></div><div class="slot" title="クォーツ (#c:gems/quartz)"><img class="mc-icon" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span class="slot-label">クォーツ</span></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="範囲拡大オーグメント ×4 (modularrouters:range_up_augment)">
+            <img class="mc-icon" src="../assets/icons/modularrouters/range_up_augment.png" alt="" loading="lazy"><span class="slot-label">範囲拡大オーグメント ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="レッドストーンオーグメント modularrouters:redstone_augment 作業台（定形） レッドストーントーチ レッドストーン オーグメントコア レッドストーン レッドストーントーチ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:redstone_augment">レッドストーンオーグメント</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot empty"></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="オーグメントコア (modularrouters:augment_core)"><img class="mc-icon" src="../assets/icons/modularrouters/augment_core.png" alt="" loading="lazy"><span class="slot-label">オーグメントコア</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot empty"></div><div class="slot" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="レッドストーンオーグメント (modularrouters:redstone_augment)">
+            <img class="mc-icon" src="../assets/icons/modularrouters/redstone_augment.png" alt="" loading="lazy"><span class="slot-label">レッドストーンオーグメント</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="セキュリティアップグレード modularrouters:security_upgrade 作業台（定形） クォーツ 金塊 空白アップグレード 金塊 レッドストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:security_upgrade">セキュリティアップグレード</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="クォーツ (#c:gems/quartz)"><img class="mc-icon" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span class="slot-label">クォーツ</span></div><div class="slot empty"></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot" title="空白アップグレード (modularrouters:blank_upgrade)"><img class="mc-icon" src="../assets/icons/modularrouters/blank_upgrade.png" alt="" loading="lazy"><span class="slot-label">空白アップグレード</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot empty"></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="セキュリティアップグレード (modularrouters:security_upgrade)">
+            <img class="mc-icon" src="../assets/icons/modularrouters/security_upgrade.png" alt="" loading="lazy"><span class="slot-label">セキュリティアップグレード</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="検査フィルター modularrouters:inspection_filter 作業台（定形） spider eye 一括アイテムフィルター spider eye 紙">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:inspection_filter">検査フィルター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Spider Eye (minecraft:spider_eye)"><img class="mc-icon" src="../assets/icons/minecraft/spider_eye.png" alt="" loading="lazy"><span class="slot-label">Spider Eye</span></div><div class="slot" title="一括アイテムフィルター (modularrouters:bulk_item_filter)"><img class="mc-icon" src="../assets/icons/modularrouters/bulk_item_filter.png" alt="" loading="lazy"><span class="slot-label">一括アイテムフィルター</span></div><div class="slot" title="Spider Eye (minecraft:spider_eye)"><img class="mc-icon" src="../assets/icons/minecraft/spider_eye.png" alt="" loading="lazy"><span class="slot-label">Spider Eye</span></div><div class="slot empty"></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="検査フィルター (modularrouters:inspection_filter)">
+            <img class="mc-icon" src="../assets/icons/modularrouters/inspection_filter.png" alt="" loading="lazy"><span class="slot-label">検査フィルター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="レギュレーターオーグメント modularrouters:regulator_augment 作業台（定形） クォーツ コンパレーター オーグメントコア コンパレーター クォーツ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:regulator_augment">レギュレーターオーグメント</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="クォーツ (#c:gems/quartz)"><img class="mc-icon" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span class="slot-label">クォーツ</span></div><div class="slot empty"></div><div class="slot" title="コンパレーター (minecraft:comparator)"><img class="mc-icon" src="../assets/icons/minecraft/comparator.png" alt="" loading="lazy"><span class="slot-label">コンパレーター</span></div><div class="slot" title="オーグメントコア (modularrouters:augment_core)"><img class="mc-icon" src="../assets/icons/modularrouters/augment_core.png" alt="" loading="lazy"><span class="slot-label">オーグメントコア</span></div><div class="slot" title="コンパレーター (minecraft:comparator)"><img class="mc-icon" src="../assets/icons/minecraft/comparator.png" alt="" loading="lazy"><span class="slot-label">コンパレーター</span></div><div class="slot empty"></div><div class="slot" title="クォーツ (#c:gems/quartz)"><img class="mc-icon" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span class="slot-label">クォーツ</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="レギュレーターオーグメント (modularrouters:regulator_augment)">
+            <img class="mc-icon" src="../assets/icons/modularrouters/regulator_augment.png" alt="" loading="lazy"><span class="slot-label">レギュレーターオーグメント</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="分配モジュール modularrouters:distributor_module 作業台（定形） 送信モジュール mk2 送信モジュール mk2 空白モジュール 送信モジュール mk2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:distributor_module">分配モジュール</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="送信モジュール Mk2 (modularrouters:sender_module_2)"><img class="mc-icon" src="../assets/icons/modularrouters/sender_module_2.png" alt="" loading="lazy"><span class="slot-label">送信モジュール Mk2</span></div><div class="slot empty"></div><div class="slot" title="送信モジュール Mk2 (modularrouters:sender_module_2)"><img class="mc-icon" src="../assets/icons/modularrouters/sender_module_2.png" alt="" loading="lazy"><span class="slot-label">送信モジュール Mk2</span></div><div class="slot" title="空白モジュール (modularrouters:blank_module)"><img class="mc-icon" src="../assets/icons/modularrouters/blank_module.png" alt="" loading="lazy"><span class="slot-label">空白モジュール</span></div><div class="slot" title="送信モジュール Mk2 (modularrouters:sender_module_2)"><img class="mc-icon" src="../assets/icons/modularrouters/sender_module_2.png" alt="" loading="lazy"><span class="slot-label">送信モジュール Mk2</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="分配モジュール (modularrouters:distributor_module)">
+            <img class="mc-icon" src="../assets/icons/modularrouters/distributor_module.png" alt="" loading="lazy"><span class="slot-label">分配モジュール</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="modフィルター modularrouters:mod_filter 作業台（不定形） 一括アイテムフィルター リピーター レッドストーントーチ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:mod_filter">Modフィルター</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="modularrouters:bulk_item_filter"><img class="mc-icon-sm" src="../assets/icons/modularrouters/bulk_item_filter.png" alt="" loading="lazy"><span>一括アイテムフィルター</span></span><span class="item-pill" title="minecraft:repeater"><img class="mc-icon-sm" src="../assets/icons/minecraft/repeater.png" alt="" loading="lazy"><span>リピーター</span></span><span class="item-pill" title="minecraft:redstone_torch"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span>レッドストーントーチ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="modularrouters:mod_filter"><img class="mc-icon-sm" src="../assets/icons/modularrouters/mod_filter.png" alt="" loading="lazy"><span>Modフィルター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="タグフィルター modularrouters:tag_filter 作業台（不定形） 一括アイテムフィルター 紙 #dyes/black">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:tag_filter">タグフィルター</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="modularrouters:bulk_item_filter"><img class="mc-icon-sm" src="../assets/icons/modularrouters/bulk_item_filter.png" alt="" loading="lazy"><span>一括アイテムフィルター</span></span><span class="item-pill" title="minecraft:paper"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙</span></span><span class="item-pill" title="#c:dyes/black"><span>#dyes/black</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="modularrouters:tag_filter"><img class="mc-icon-sm" src="../assets/icons/modularrouters/tag_filter.png" alt="" loading="lazy"><span>タグフィルター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="虚空モジュール modularrouters:void_module 作業台（不定形） 空白モジュール 溶岩バケツ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:void_module">虚空モジュール</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="modularrouters:blank_module"><img class="mc-icon-sm" src="../assets/icons/modularrouters/blank_module.png" alt="" loading="lazy"><span>空白モジュール</span></span><span class="item-pill" title="minecraft:lava_bucket"><img class="mc-icon-sm" src="../assets/icons/minecraft/lava_bucket.png" alt="" loading="lazy"><span>溶岩バケツ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="modularrouters:void_module"><img class="mc-icon-sm" src="../assets/icons/modularrouters/void_module.png" alt="" loading="lazy"><span>虚空モジュール</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="オーグメントコア modularrouters:augment_core 作業台（不定形） 空白モジュール 空白アップグレード">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:augment_core">オーグメントコア ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="modularrouters:blank_module"><img class="mc-icon-sm" src="../assets/icons/modularrouters/blank_module.png" alt="" loading="lazy"><span>空白モジュール</span></span><span class="item-pill" title="modularrouters:blank_upgrade"><img class="mc-icon-sm" src="../assets/icons/modularrouters/blank_upgrade.png" alt="" loading="lazy"><span>空白アップグレード</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="modularrouters:augment_core"><img class="mc-icon-sm" src="../assets/icons/modularrouters/augment_core.png" alt="" loading="lazy"><span>オーグメントコア ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="正規表現フィルター modularrouters:regex_filter 作業台（不定形） 一括アイテムフィルター コンパレーター">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:regex_filter">正規表現フィルター</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="modularrouters:bulk_item_filter"><img class="mc-icon-sm" src="../assets/icons/modularrouters/bulk_item_filter.png" alt="" loading="lazy"><span>一括アイテムフィルター</span></span><span class="item-pill" title="minecraft:comparator"><img class="mc-icon-sm" src="../assets/icons/minecraft/comparator.png" alt="" loading="lazy"><span>コンパレーター</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="modularrouters:regex_filter"><img class="mc-icon-sm" src="../assets/icons/modularrouters/regex_filter.png" alt="" loading="lazy"><span>正規表現フィルター</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ミミックオーグメント modularrouters:mimic_augment 作業台（不定形） オーグメントコア #obsidians レッドストーン グロウストーンダスト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:mimic_augment">ミミックオーグメント</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="modularrouters:augment_core"><img class="mc-icon-sm" src="../assets/icons/modularrouters/augment_core.png" alt="" loading="lazy"><span>オーグメントコア</span></span><span class="item-pill" title="#c:obsidians"><span>#obsidians</span></span><span class="item-pill" title="#c:dusts/redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン</span></span><span class="item-pill" title="#c:dusts/glowstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/glowstone_dust.png" alt="" loading="lazy"><span>グロウストーンダスト</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="modularrouters:mimic_augment"><img class="mc-icon-sm" src="../assets/icons/modularrouters/mimic_augment.png" alt="" loading="lazy"><span>ミミックオーグメント</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="配置モジュール modularrouters:placer_module 作業台（不定形） 空白モジュール ディスペンサー dirt">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:placer_module">配置モジュール</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="modularrouters:blank_module"><img class="mc-icon-sm" src="../assets/icons/modularrouters/blank_module.png" alt="" loading="lazy"><span>空白モジュール</span></span><span class="item-pill" title="minecraft:dispenser"><img class="mc-icon-sm" src="../assets/icons/minecraft/dispenser.png" alt="" loading="lazy"><span>ディスペンサー</span></span><span class="item-pill" title="minecraft:dirt"><img class="mc-icon-sm" src="../assets/icons/minecraft/dirt.png" alt="" loading="lazy"><span>Dirt</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="modularrouters:placer_module"><img class="mc-icon-sm" src="../assets/icons/modularrouters/placer_module.png" alt="" loading="lazy"><span>配置モジュール</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="スタックオーグメント modularrouters:stack_augment 作業台（不定形） オーグメントコア スタックアップグレード">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:stack_augment">スタックオーグメント</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="modularrouters:augment_core"><img class="mc-icon-sm" src="../assets/icons/modularrouters/augment_core.png" alt="" loading="lazy"><span>オーグメントコア</span></span><span class="item-pill" title="modularrouters:stack_upgrade"><img class="mc-icon-sm" src="../assets/icons/modularrouters/stack_upgrade.png" alt="" loading="lazy"><span>スタックアップグレード</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="modularrouters:stack_augment"><img class="mc-icon-sm" src="../assets/icons/modularrouters/stack_augment.png" alt="" loading="lazy"><span>スタックオーグメント</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="スタックアップグレード modularrouters:stack_upgrade 作業台（不定形） 空白アップグレード #stone bricks #bricks">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:stack_upgrade">スタックアップグレード</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="modularrouters:blank_upgrade"><img class="mc-icon-sm" src="../assets/icons/modularrouters/blank_upgrade.png" alt="" loading="lazy"><span>空白アップグレード</span></span><span class="item-pill" title="#minecraft:stone_bricks"><span>#stone bricks</span></span><span class="item-pill" title="#c:bricks"><span>#bricks</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="modularrouters:stack_upgrade"><img class="mc-icon-sm" src="../assets/icons/modularrouters/stack_upgrade.png" alt="" loading="lazy"><span>スタックアップグレード</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="吸引モジュール modularrouters:vacuum_module 作業台（不定形） 空白モジュール ホッパー エンダーアイ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:vacuum_module">吸引モジュール</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="modularrouters:blank_module"><img class="mc-icon-sm" src="../assets/icons/modularrouters/blank_module.png" alt="" loading="lazy"><span>空白モジュール</span></span><span class="item-pill" title="minecraft:hopper"><img class="mc-icon-sm" src="../assets/icons/minecraft/hopper.png" alt="" loading="lazy"><span>ホッパー</span></span><span class="item-pill" title="minecraft:ender_eye"><img class="mc-icon-sm" src="../assets/icons/minecraft/ender_eye.png" alt="" loading="lazy"><span>エンダーアイ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="modularrouters:vacuum_module"><img class="mc-icon-sm" src="../assets/icons/modularrouters/vacuum_module.png" alt="" loading="lazy"><span>吸引モジュール</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ドロッパ―モジュール modularrouters:dropper_module 作業台（不定形） 空白モジュール ドロッパー">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:dropper_module">ドロッパ―モジュール</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="modularrouters:blank_module"><img class="mc-icon-sm" src="../assets/icons/modularrouters/blank_module.png" alt="" loading="lazy"><span>空白モジュール</span></span><span class="item-pill" title="minecraft:dropper"><img class="mc-icon-sm" src="../assets/icons/minecraft/dropper.png" alt="" loading="lazy"><span>ドロッパー</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="modularrouters:dropper_module"><img class="mc-icon-sm" src="../assets/icons/modularrouters/dropper_module.png" alt="" loading="lazy"><span>ドロッパ―モジュール</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="投げ出しモジュール modularrouters:flinger_module 作業台（不定形） ドロッパ―モジュール 火薬">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:flinger_module">投げ出しモジュール</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="modularrouters:dropper_module"><img class="mc-icon-sm" src="../assets/icons/modularrouters/dropper_module.png" alt="" loading="lazy"><span>ドロッパ―モジュール</span></span><span class="item-pill" title="minecraft:gunpowder"><img class="mc-icon-sm" src="../assets/icons/minecraft/gunpowder.png" alt="" loading="lazy"><span>火薬</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="modularrouters:flinger_module"><img class="mc-icon-sm" src="../assets/icons/modularrouters/flinger_module.png" alt="" loading="lazy"><span>投げ出しモジュール</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="流体モジュール mk2 modularrouters:fluid_module_2 作業台（不定形） 流体モジュール mk1 ×4 プリズマリンの欠片">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:fluid_module_2">流体モジュール Mk2 ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="modularrouters:fluid_module"><img class="mc-icon-sm" src="../assets/icons/modularrouters/fluid_module.png" alt="" loading="lazy"><span>流体モジュール Mk1 ×4</span></span><span class="item-pill" title="minecraft:prismarine_shard"><img class="mc-icon-sm" src="../assets/icons/minecraft/prismarine_shard.png" alt="" loading="lazy"><span>プリズマリンの欠片</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="modularrouters:fluid_module_2"><img class="mc-icon-sm" src="../assets/icons/modularrouters/fluid_module_2.png" alt="" loading="lazy"><span>流体モジュール Mk2 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="流体モジュール mk2 modularrouters:fluid_module_2 作業台（不定形） 流体モジュール mk1 プリズマリンの欠片">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:fluid_module_2">流体モジュール Mk2</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="modularrouters:fluid_module"><img class="mc-icon-sm" src="../assets/icons/modularrouters/fluid_module.png" alt="" loading="lazy"><span>流体モジュール Mk1</span></span><span class="item-pill" title="minecraft:prismarine_shard"><img class="mc-icon-sm" src="../assets/icons/minecraft/prismarine_shard.png" alt="" loading="lazy"><span>プリズマリンの欠片</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="modularrouters:fluid_module_2"><img class="mc-icon-sm" src="../assets/icons/modularrouters/fluid_module_2.png" alt="" loading="lazy"><span>流体モジュール Mk2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="検出モジュール modularrouters:detector_module 作業台（不定形） 空白モジュール コンパレーター">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:detector_module">検出モジュール</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="modularrouters:blank_module"><img class="mc-icon-sm" src="../assets/icons/modularrouters/blank_module.png" alt="" loading="lazy"><span>空白モジュール</span></span><span class="item-pill" title="minecraft:comparator"><img class="mc-icon-sm" src="../assets/icons/minecraft/comparator.png" alt="" loading="lazy"><span>コンパレーター</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="modularrouters:detector_module"><img class="mc-icon-sm" src="../assets/icons/modularrouters/detector_module.png" alt="" loading="lazy"><span>検出モジュール</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="引き込みモジュール mk1 modularrouters:puller_module_1 作業台（不定形） 空白モジュール 粘着ピストン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:puller_module_1">引き込みモジュール Mk1</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="modularrouters:blank_module"><img class="mc-icon-sm" src="../assets/icons/modularrouters/blank_module.png" alt="" loading="lazy"><span>空白モジュール</span></span><span class="item-pill" title="minecraft:sticky_piston"><img class="mc-icon-sm" src="../assets/icons/minecraft/sticky_piston.png" alt="" loading="lazy"><span>粘着ピストン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="modularrouters:puller_module_1"><img class="mc-icon-sm" src="../assets/icons/modularrouters/puller_module_1.png" alt="" loading="lazy"><span>引き込みモジュール Mk1</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="引き込みモジュール mk2 modularrouters:puller_module_2 作業台（不定形） 引き込みモジュール mk1 エンダーパール">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:puller_module_2">引き込みモジュール Mk2</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="modularrouters:puller_module_1"><img class="mc-icon-sm" src="../assets/icons/modularrouters/puller_module_1.png" alt="" loading="lazy"><span>引き込みモジュール Mk1</span></span><span class="item-pill" title="#c:ender_pearls"><img class="mc-icon-sm" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span>エンダーパール</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="modularrouters:puller_module_2"><img class="mc-icon-sm" src="../assets/icons/modularrouters/puller_module_2.png" alt="" loading="lazy"><span>引き込みモジュール Mk2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="引き込みモジュール mk2 modularrouters:puller_module_2 作業台（不定形） 引き込みモジュール mk1 ×4 エンダーパール">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:puller_module_2">引き込みモジュール Mk2 ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="modularrouters:puller_module_1"><img class="mc-icon-sm" src="../assets/icons/modularrouters/puller_module_1.png" alt="" loading="lazy"><span>引き込みモジュール Mk1 ×4</span></span><span class="item-pill" title="#c:ender_pearls"><img class="mc-icon-sm" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span>エンダーパール</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="modularrouters:puller_module_2"><img class="mc-icon-sm" src="../assets/icons/modularrouters/puller_module_2.png" alt="" loading="lazy"><span>引き込みモジュール Mk2 ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="送信モジュール mk1 modularrouters:sender_module_1 作業台（不定形） 空白モジュール bow #arrows">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:sender_module_1">送信モジュール Mk1</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="modularrouters:blank_module"><img class="mc-icon-sm" src="../assets/icons/modularrouters/blank_module.png" alt="" loading="lazy"><span>空白モジュール</span></span><span class="item-pill" title="minecraft:bow"><img class="mc-icon-sm" src="../assets/icons/minecraft/bow.png" alt="" loading="lazy"><span>Bow</span></span><span class="item-pill" title="#minecraft:arrows"><span>#arrows</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="modularrouters:sender_module_1"><img class="mc-icon-sm" src="../assets/icons/modularrouters/sender_module_1.png" alt="" loading="lazy"><span>送信モジュール Mk1</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="送信モジュール mk1 modularrouters:sender_module_1 作業台（不定形） 空白モジュール ピストン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="modularrouters:sender_module_1">送信モジュール Mk1</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="modularrouters:blank_module"><img class="mc-icon-sm" src="../assets/icons/modularrouters/blank_module.png" alt="" loading="lazy"><span>空白モジュール</span></span><span class="item-pill" title="minecraft:piston"><img class="mc-icon-sm" src="../assets/icons/minecraft/piston.png" alt="" loading="lazy"><span>ピストン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="modularrouters:sender_module_1"><img class="mc-icon-sm" src="../assets/icons/modularrouters/sender_module_1.png" alt="" loading="lazy"><span>送信モジュール Mk1</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="enderstorage.html">EnderStorage</a><a class="chip" href="entangled.html">Entangled</a><a class="chip" href="fluxnetworks.html">Flux Networks</a><a class="chip" href="ftbfiltersystem.html">FTB Filter System</a><a class="chip" href="laserio.html">LaserIO</a><a class="chip" href="logisticsnetworks.html">LogisticsNetworks</a><a class="chip" href="moderndynamics.html">Modern Dynamics</a><a class="chip" href="modernindustrialrouters.html">Modern Industrial Routers</a><a class="chip" href="pipe_connector.html">Pipe Connector</a><a class="chip" href="pipez.html">Pipez</a><a class="chip" href="sfm.html">Super Factory Manager (SFM)</a><a class="chip" href="tesseract.html">Tesseract</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

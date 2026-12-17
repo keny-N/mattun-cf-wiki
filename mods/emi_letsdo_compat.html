@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>emi-letsdo-compat | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / UI・情報表示・レシピ確認 / <strong>emi-letsdo-compat</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">UI・情報表示・レシピ確認</span>
+      <h1>emi-letsdo-compat</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">Let&#x27;s Doシリーズの専用調理・醸造レシピをEMIで正しく表示する互換アドオン</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>emi_letsdo_compat</code></div>
+        <div class="meta-item"><span>バージョン</span><code>2.0.3</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>15 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>architectury, emi</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>emi-letsdo-compat-2.0.3.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 13 / 15 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 15 件のうち、代表的な 13 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">13</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="cake cut">cake cut (12)</button><button class="chip type-chip" data-type="fondue use">fondue use (1)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="cake cut" data-search="pudding slice bakery:pudding_slice cake cut pudding">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="bakery:pudding_slice">Pudding Slice ×4</span>
+        <span class="badge">cake cut</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="bakery:pudding"><span>Pudding</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="bakery:pudding_slice"><span>Pudding Slice ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="cake cut" data-search="apple pie slice bakery:apple_pie_slice cake cut apple pie">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="bakery:apple_pie_slice">Apple Pie Slice ×4</span>
+        <span class="badge">cake cut</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="bakery:apple_pie"><span>Apple Pie</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="bakery:apple_pie_slice"><span>Apple Pie Slice ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="cake cut" data-search="bundt cake slice bakery:bundt_cake_slice cake cut bundt cake">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="bakery:bundt_cake_slice">Bundt Cake Slice ×4</span>
+        <span class="badge">cake cut</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="bakery:bundt_cake"><span>Bundt Cake</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="bakery:bundt_cake_slice"><span>Bundt Cake Slice ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="cake cut" data-search="cheesecake slice meadow:cheesecake_slice cake cut cheesecake">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="meadow:cheesecake_slice">Cheesecake Slice ×4</span>
+        <span class="badge">cake cut</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="meadow:cheesecake"><span>Cheesecake</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="meadow:cheesecake_slice"><span>Cheesecake Slice ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="cake cut" data-search="linzer tart slice bakery:linzer_tart_slice cake cut linzer tart">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="bakery:linzer_tart_slice">Linzer Tart Slice ×4</span>
+        <span class="badge">cake cut</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="bakery:linzer_tart"><span>Linzer Tart</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="bakery:linzer_tart_slice"><span>Linzer Tart Slice ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="cake cut" data-search="cheese tart slice meadow:cheese_tart_slice cake cut cheese tart">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="meadow:cheese_tart_slice">Cheese Tart Slice ×4</span>
+        <span class="badge">cake cut</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="meadow:cheese_tart"><span>Cheese Tart</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="meadow:cheese_tart_slice"><span>Cheese Tart Slice ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="cake cut" data-search="glowberry pie slice bakery:glowberry_pie_slice cake cut glowberry tart">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="bakery:glowberry_pie_slice">Glowberry Pie Slice ×4</span>
+        <span class="badge">cake cut</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="bakery:glowberry_tart"><span>Glowberry Tart</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="bakery:glowberry_pie_slice"><span>Glowberry Pie Slice ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="cake cut" data-search="chocolate cake slice bakery:chocolate_cake_slice cake cut chocolate cake">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="bakery:chocolate_cake_slice">Chocolate Cake Slice ×4</span>
+        <span class="badge">cake cut</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="bakery:chocolate_cake"><span>Chocolate Cake</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="bakery:chocolate_cake_slice"><span>Chocolate Cake Slice ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="cake cut" data-search="chocolate tart slice bakery:chocolate_tart_slice cake cut chocolate tart">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="bakery:chocolate_tart_slice">Chocolate Tart Slice ×4</span>
+        <span class="badge">cake cut</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="bakery:chocolate_tart"><span>Chocolate Tart</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="bakery:chocolate_tart_slice"><span>Chocolate Tart Slice ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="cake cut" data-search="strawberry cake slice bakery:strawberry_cake_slice cake cut strawberry cake">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="bakery:strawberry_cake_slice">Strawberry Cake Slice ×4</span>
+        <span class="badge">cake cut</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="bakery:strawberry_cake"><span>Strawberry Cake</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="bakery:strawberry_cake_slice"><span>Strawberry Cake Slice ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="cake cut" data-search="sweetberry cake slice bakery:sweetberry_cake_slice cake cut sweetberry cake">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="bakery:sweetberry_cake_slice">Sweetberry Cake Slice ×4</span>
+        <span class="badge">cake cut</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="bakery:sweetberry_cake"><span>Sweetberry Cake</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="bakery:sweetberry_cake_slice"><span>Sweetberry Cake Slice ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="cake cut" data-search="chocolate gateau slice bakery:chocolate_gateau_slice cake cut chocolate gateau">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="bakery:chocolate_gateau_slice">Chocolate Gateau Slice ×4</span>
+        <span class="badge">cake cut</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="bakery:chocolate_gateau"><span>Chocolate Gateau</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="bakery:chocolate_gateau_slice"><span>Chocolate Gateau Slice ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="fondue use" data-search="cheese stick meadow:cheese_stick fondue use bread">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="meadow:cheese_stick">Cheese Stick</span>
+        <span class="badge">fondue use</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:bread"><img class="mc-icon-sm" src="../assets/icons/minecraft/bread.png" alt="" loading="lazy"><span>Bread</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="meadow:cheese_stick"><span>Cheese Stick</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="mod_menu.html">Better ModList</a><a class="chip" href="chat_heads.html">Chat Heads</a><a class="chip" href="chatimpressiveanimation.html">Chat Impressive Animation</a><a class="chip" href="cherishedworlds.html">Cherished Worlds</a><a class="chip" href="cleanswing.html">Clean Swing</a><a class="chip" href="clienttweaks.html">Client Tweaks</a><a class="chip" href="colorfulhearts.html">Colorful Hearts</a><a class="chip" href="controlling.html">Controlling</a><a class="chip" href="emi_create_schematics.html">Create: EMI Schematics</a><a class="chip" href="darkmodeeverywhere.html">Dark Mode Everywhere</a><a class="chip" href="emi.html">EMI</a><a class="chip" href="emi_enchanting.html">EMI Enchanting</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

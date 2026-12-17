@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Super Factory Manager (SFM) | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 物流・パイプ・エネルギー転送 / <strong>Super Factory Manager (SFM)</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">物流・パイプ・エネルギー転送</span>
+      <h1>Super Factory Manager (SFM)</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">専用スクリプトで大量の機械・倉庫間の搬入出を低負荷かつ精密に一括制御</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>sfm</code></div>
+        <div class="meta-item"><span>バージョン</span><code>4.34.0</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>52 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>mekanism</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>Super Factory Manager (SFM)-MC1.21.1-4.34.0.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 23 / 52 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 52 件のうち、代表的な 23 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">23</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (17)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (6)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ファクトリーマネージャー・プログラムディスク sfm:disk 作業台（定形） 紙 #dyes/green 紙 #dyes/red redstone block #dyes/blue レッドストーンダスト リピーター レッドストーンダスト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sfm:disk">ファクトリーマネージャー・プログラムディスク</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" title="#dyes/green (#c:dyes/green)"><span class="slot-label">#dyes/green</span></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" title="#dyes/red (#c:dyes/red)"><span class="slot-label">#dyes/red</span></div><div class="slot" title="Redstone Block (minecraft:redstone_block)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_block.png" alt="" loading="lazy"><span class="slot-label">Redstone Block</span></div><div class="slot" title="#dyes/blue (#c:dyes/blue)"><span class="slot-label">#dyes/blue</span></div><div class="slot" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト</span></div><div class="slot" title="リピーター (minecraft:repeater)"><img class="mc-icon" src="../assets/icons/minecraft/repeater.png" alt="" loading="lazy"><span class="slot-label">リピーター</span></div><div class="slot" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ファクトリーマネージャー・プログラムディスク (sfm:disk)">
+            <img class="mc-icon" src="../assets/icons/sfm/disk.png" alt="" loading="lazy"><span class="slot-label">ファクトリーマネージャー・プログラムディスク</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="インベントリケーブル sfm:cable 作業台（定形） #dyes/black light weighted pressure plate #dyes/black 鉄格子 #chests 鉄格子 #dyes/black light weighted pressure plate #dyes/black">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sfm:cable">インベントリケーブル ×16</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#dyes/black (#c:dyes/black)"><span class="slot-label">#dyes/black</span></div><div class="slot" title="Light Weighted Pressure Plate (minecraft:light_weighted_pressure_plate)"><img class="mc-icon" src="../assets/icons/minecraft/light_weighted_pressure_plate.png" alt="" loading="lazy"><span class="slot-label">Light Weighted Pressure Plate</span></div><div class="slot" title="#dyes/black (#c:dyes/black)"><span class="slot-label">#dyes/black</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="#chests (#c:chests)"><span class="slot-label">#chests</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="#dyes/black (#c:dyes/black)"><span class="slot-label">#dyes/black</span></div><div class="slot" title="Light Weighted Pressure Plate (minecraft:light_weighted_pressure_plate)"><img class="mc-icon" src="../assets/icons/minecraft/light_weighted_pressure_plate.png" alt="" loading="lazy"><span class="slot-label">Light Weighted Pressure Plate</span></div><div class="slot" title="#dyes/black (#c:dyes/black)"><span class="slot-label">#dyes/black</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="インベントリケーブル ×16 (sfm:cable)">
+            <img class="mc-icon" src="../assets/icons/sfm/cable.png" alt="" loading="lazy"><span class="slot-label">インベントリケーブル ×16</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ファクトリーマネージャー sfm:manager 作業台（定形） #chests インベントリケーブル #chests インベントリケーブル リピーター インベントリケーブル #chests インベントリケーブル #chests">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sfm:manager">ファクトリーマネージャー</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#chests (#c:chests)"><span class="slot-label">#chests</span></div><div class="slot" title="インベントリケーブル (sfm:cable)"><img class="mc-icon" src="../assets/icons/sfm/cable.png" alt="" loading="lazy"><span class="slot-label">インベントリケーブル</span></div><div class="slot" title="#chests (#c:chests)"><span class="slot-label">#chests</span></div><div class="slot" title="インベントリケーブル (sfm:cable)"><img class="mc-icon" src="../assets/icons/sfm/cable.png" alt="" loading="lazy"><span class="slot-label">インベントリケーブル</span></div><div class="slot" title="リピーター (minecraft:repeater)"><img class="mc-icon" src="../assets/icons/minecraft/repeater.png" alt="" loading="lazy"><span class="slot-label">リピーター</span></div><div class="slot" title="インベントリケーブル (sfm:cable)"><img class="mc-icon" src="../assets/icons/sfm/cable.png" alt="" loading="lazy"><span class="slot-label">インベントリケーブル</span></div><div class="slot" title="#chests (#c:chests)"><span class="slot-label">#chests</span></div><div class="slot" title="インベントリケーブル (sfm:cable)"><img class="mc-icon" src="../assets/icons/sfm/cable.png" alt="" loading="lazy"><span class="slot-label">インベントリケーブル</span></div><div class="slot" title="#chests (#c:chests)"><span class="slot-label">#chests</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ファクトリーマネージャー (sfm:manager)">
+            <img class="mc-icon" src="../assets/icons/sfm/manager.png" alt="" loading="lazy"><span class="slot-label">ファクトリーマネージャー</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ラベルガン sfm:labelgun 作業台（定形） #dyes/blue #signs 棒 #dyes/black 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sfm:labelgun">ラベルガン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="#dyes/blue (#c:dyes/blue)"><span class="slot-label">#dyes/blue</span></div><div class="slot" title="#signs (#minecraft:signs)"><span class="slot-label">#signs</span></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" title="#dyes/black (#c:dyes/black)"><span class="slot-label">#dyes/black</span></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ラベルガン (sfm:labelgun)">
+            <img class="mc-icon" src="../assets/icons/sfm/labelgun.png" alt="" loading="lazy"><span class="slot-label">ラベルガン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="水槽 sfm:water_tank 作業台（定形） 鉄格子 水入りバケツ 鉄格子 鉄格子 light weighted pressure plate 鉄格子 鉄格子 水入りバケツ 鉄格子">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sfm:water_tank">水槽</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="水入りバケツ (minecraft:water_bucket)"><img class="mc-icon" src="../assets/icons/minecraft/water_bucket.png" alt="" loading="lazy"><span class="slot-label">水入りバケツ</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="Light Weighted Pressure Plate (minecraft:light_weighted_pressure_plate)"><img class="mc-icon" src="../assets/icons/minecraft/light_weighted_pressure_plate.png" alt="" loading="lazy"><span class="slot-label">Light Weighted Pressure Plate</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="水入りバケツ (minecraft:water_bucket)"><img class="mc-icon" src="../assets/icons/minecraft/water_bucket.png" alt="" loading="lazy"><span class="slot-label">水入りバケツ</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="水槽 (sfm:water_tank)">
+            <img class="mc-icon" src="../assets/icons/sfm/water_tank.png" alt="" loading="lazy"><span class="slot-label">水槽</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="頑丈なインベントリケーブル sfm:tough_cable 作業台（定形） 黒曜石 黒曜石 黒曜石 インベントリケーブル 黒曜石 黒曜石 黒曜石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sfm:tough_cable">頑丈なインベントリケーブル</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot empty"></div><div class="slot" title="インベントリケーブル (sfm:cable)"><img class="mc-icon" src="../assets/icons/sfm/cable.png" alt="" loading="lazy"><span class="slot-label">インベントリケーブル</span></div><div class="slot empty"></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="頑丈なインベントリケーブル (sfm:tough_cable)">
+            <img class="mc-icon" src="../assets/icons/sfm/tough_cable.png" alt="" loading="lazy"><span class="slot-label">頑丈なインベントリケーブル</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="頑丈なインベントリケーブル sfm:tough_cable 作業台（定形） 黒曜石 黒曜石 黒曜石 インベントリケーブル 黒曜石 黒曜石 黒曜石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sfm:tough_cable">頑丈なインベントリケーブル</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot empty"></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="インベントリケーブル (sfm:cable)"><img class="mc-icon" src="../assets/icons/sfm/cable.png" alt="" loading="lazy"><span class="slot-label">インベントリケーブル</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot empty"></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="頑丈なインベントリケーブル (sfm:tough_cable)">
+            <img class="mc-icon" src="../assets/icons/sfm/tough_cable.png" alt="" loading="lazy"><span class="slot-label">頑丈なインベントリケーブル</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ネットワークツール sfm:network_tool 作業台（定形） redstone lamp #signs 鉄インゴット heavy weighted pressure plate 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sfm:network_tool">ネットワークツール</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="Redstone Lamp (minecraft:redstone_lamp)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_lamp.png" alt="" loading="lazy"><span class="slot-label">Redstone Lamp</span></div><div class="slot" title="#signs (#minecraft:signs)"><span class="slot-label">#signs</span></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="Heavy Weighted Pressure Plate (minecraft:heavy_weighted_pressure_plate)"><img class="mc-icon" src="../assets/icons/minecraft/heavy_weighted_pressure_plate.png" alt="" loading="lazy"><span class="slot-label">Heavy Weighted Pressure Plate</span></div><div class="slot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ネットワークツール (sfm:network_tool)">
+            <img class="mc-icon" src="../assets/icons/sfm/network_tool.png" alt="" loading="lazy"><span class="slot-label">ネットワークツール</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="印刷機 sfm:printing_press 作業台（定形） light weighted pressure plate #dyes/black light weighted pressure plate 石 金床 石 鉄格子 ピストン 鉄格子">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sfm:printing_press">印刷機</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Light Weighted Pressure Plate (minecraft:light_weighted_pressure_plate)"><img class="mc-icon" src="../assets/icons/minecraft/light_weighted_pressure_plate.png" alt="" loading="lazy"><span class="slot-label">Light Weighted Pressure Plate</span></div><div class="slot" title="#dyes/black (#c:dyes/black)"><span class="slot-label">#dyes/black</span></div><div class="slot" title="Light Weighted Pressure Plate (minecraft:light_weighted_pressure_plate)"><img class="mc-icon" src="../assets/icons/minecraft/light_weighted_pressure_plate.png" alt="" loading="lazy"><span class="slot-label">Light Weighted Pressure Plate</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="金床 (minecraft:anvil)"><img class="mc-icon" src="../assets/icons/minecraft/anvil.png" alt="" loading="lazy"><span class="slot-label">金床</span></div><div class="slot" title="石 (minecraft:stone)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" title="ピストン (minecraft:piston)"><img class="mc-icon" src="../assets/icons/minecraft/piston.png" alt="" loading="lazy"><span class="slot-label">ピストン</span></div><div class="slot" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="印刷機 (sfm:printing_press)">
+            <img class="mc-icon" src="../assets/icons/sfm/printing_press.png" alt="" loading="lazy"><span class="slot-label">印刷機</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="トンネル型インベントリケーブル sfm:tunnelled_cable 作業台（定形） #fences #fences #fences インベントリケーブル #fences #fences #fences">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sfm:tunnelled_cable">トンネル型インベントリケーブル</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#fences (#c:fences)"><span class="slot-label">#fences</span></div><div class="slot" title="#fences (#c:fences)"><span class="slot-label">#fences</span></div><div class="slot" title="#fences (#c:fences)"><span class="slot-label">#fences</span></div><div class="slot empty"></div><div class="slot" title="インベントリケーブル (sfm:cable)"><img class="mc-icon" src="../assets/icons/sfm/cable.png" alt="" loading="lazy"><span class="slot-label">インベントリケーブル</span></div><div class="slot empty"></div><div class="slot" title="#fences (#c:fences)"><span class="slot-label">#fences</span></div><div class="slot" title="#fences (#c:fences)"><span class="slot-label">#fences</span></div><div class="slot" title="#fences (#c:fences)"><span class="slot-label">#fences</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="トンネル型インベントリケーブル (sfm:tunnelled_cable)">
+            <img class="mc-icon" src="../assets/icons/sfm/tunnelled_cable.png" alt="" loading="lazy"><span class="slot-label">トンネル型インベントリケーブル</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="トンネル型インベントリケーブル sfm:tunnelled_cable 作業台（定形） #fences #fences #fences インベントリケーブル #fences #fences #fences">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sfm:tunnelled_cable">トンネル型インベントリケーブル</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#fences (#c:fences)"><span class="slot-label">#fences</span></div><div class="slot empty"></div><div class="slot" title="#fences (#c:fences)"><span class="slot-label">#fences</span></div><div class="slot" title="#fences (#c:fences)"><span class="slot-label">#fences</span></div><div class="slot" title="インベントリケーブル (sfm:cable)"><img class="mc-icon" src="../assets/icons/sfm/cable.png" alt="" loading="lazy"><span class="slot-label">インベントリケーブル</span></div><div class="slot" title="#fences (#c:fences)"><span class="slot-label">#fences</span></div><div class="slot" title="#fences (#c:fences)"><span class="slot-label">#fences</span></div><div class="slot empty"></div><div class="slot" title="#fences (#c:fences)"><span class="slot-label">#fences</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="トンネル型インベントリケーブル (sfm:tunnelled_cable)">
+            <img class="mc-icon" src="../assets/icons/sfm/tunnelled_cable.png" alt="" loading="lazy"><span class="slot-label">トンネル型インベントリケーブル</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="タフ・ファンシー・インベントリケーブル sfm:tough_fancy_cable 作業台（定形） 黒曜石 黒曜石 黒曜石 ファンシーインベントリケーブル 黒曜石 黒曜石 黒曜石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sfm:tough_fancy_cable">タフ・ファンシー・インベントリケーブル</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot empty"></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="ファンシーインベントリケーブル (sfm:fancy_cable)"><img class="mc-icon" src="../assets/icons/sfm/fancy_cable.png" alt="" loading="lazy"><span class="slot-label">ファンシーインベントリケーブル</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot empty"></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="タフ・ファンシー・インベントリケーブル (sfm:tough_fancy_cable)">
+            <img class="mc-icon" src="../assets/icons/sfm/tough_fancy_cable.png" alt="" loading="lazy"><span class="slot-label">タフ・ファンシー・インベントリケーブル</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="タフ・ファンシー・インベントリケーブル sfm:tough_fancy_cable 作業台（定形） 黒曜石 黒曜石 黒曜石 ファンシーインベントリケーブル 黒曜石 黒曜石 黒曜石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sfm:tough_fancy_cable">タフ・ファンシー・インベントリケーブル</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot empty"></div><div class="slot" title="ファンシーインベントリケーブル (sfm:fancy_cable)"><img class="mc-icon" src="../assets/icons/sfm/fancy_cable.png" alt="" loading="lazy"><span class="slot-label">ファンシーインベントリケーブル</span></div><div class="slot empty"></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="タフ・ファンシー・インベントリケーブル (sfm:tough_fancy_cable)">
+            <img class="mc-icon" src="../assets/icons/sfm/tough_fancy_cable.png" alt="" loading="lazy"><span class="slot-label">タフ・ファンシー・インベントリケーブル</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="トンネル工場マネージャー sfm:tunnelled_manager 作業台（定形） #fences #fences #fences ファクトリーマネージャー #fences #fences #fences">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sfm:tunnelled_manager">トンネル工場マネージャー</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#fences (#c:fences)"><span class="slot-label">#fences</span></div><div class="slot" title="#fences (#c:fences)"><span class="slot-label">#fences</span></div><div class="slot" title="#fences (#c:fences)"><span class="slot-label">#fences</span></div><div class="slot empty"></div><div class="slot" title="ファクトリーマネージャー (sfm:manager)"><img class="mc-icon" src="../assets/icons/sfm/manager.png" alt="" loading="lazy"><span class="slot-label">ファクトリーマネージャー</span></div><div class="slot empty"></div><div class="slot" title="#fences (#c:fences)"><span class="slot-label">#fences</span></div><div class="slot" title="#fences (#c:fences)"><span class="slot-label">#fences</span></div><div class="slot" title="#fences (#c:fences)"><span class="slot-label">#fences</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="トンネル工場マネージャー (sfm:tunnelled_manager)">
+            <img class="mc-icon" src="../assets/icons/sfm/tunnelled_manager.png" alt="" loading="lazy"><span class="slot-label">トンネル工場マネージャー</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="トンネル工場マネージャー sfm:tunnelled_manager 作業台（定形） #fences #fences #fences ファクトリーマネージャー #fences #fences #fences">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sfm:tunnelled_manager">トンネル工場マネージャー</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#fences (#c:fences)"><span class="slot-label">#fences</span></div><div class="slot empty"></div><div class="slot" title="#fences (#c:fences)"><span class="slot-label">#fences</span></div><div class="slot" title="#fences (#c:fences)"><span class="slot-label">#fences</span></div><div class="slot" title="ファクトリーマネージャー (sfm:manager)"><img class="mc-icon" src="../assets/icons/sfm/manager.png" alt="" loading="lazy"><span class="slot-label">ファクトリーマネージャー</span></div><div class="slot" title="#fences (#c:fences)"><span class="slot-label">#fences</span></div><div class="slot" title="#fences (#c:fences)"><span class="slot-label">#fences</span></div><div class="slot empty"></div><div class="slot" title="#fences (#c:fences)"><span class="slot-label">#fences</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="トンネル工場マネージャー (sfm:tunnelled_manager)">
+            <img class="mc-icon" src="../assets/icons/sfm/tunnelled_manager.png" alt="" loading="lazy"><span class="slot-label">トンネル工場マネージャー</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="トンネル付きファンシーインベントリケーブル sfm:tunnelled_fancy_cable 作業台（定形） #fences #fences #fences ファンシーインベントリケーブル #fences #fences #fences">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sfm:tunnelled_fancy_cable">トンネル付きファンシーインベントリケーブル</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#fences (#c:fences)"><span class="slot-label">#fences</span></div><div class="slot" title="#fences (#c:fences)"><span class="slot-label">#fences</span></div><div class="slot" title="#fences (#c:fences)"><span class="slot-label">#fences</span></div><div class="slot empty"></div><div class="slot" title="ファンシーインベントリケーブル (sfm:fancy_cable)"><img class="mc-icon" src="../assets/icons/sfm/fancy_cable.png" alt="" loading="lazy"><span class="slot-label">ファンシーインベントリケーブル</span></div><div class="slot empty"></div><div class="slot" title="#fences (#c:fences)"><span class="slot-label">#fences</span></div><div class="slot" title="#fences (#c:fences)"><span class="slot-label">#fences</span></div><div class="slot" title="#fences (#c:fences)"><span class="slot-label">#fences</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="トンネル付きファンシーインベントリケーブル (sfm:tunnelled_fancy_cable)">
+            <img class="mc-icon" src="../assets/icons/sfm/tunnelled_fancy_cable.png" alt="" loading="lazy"><span class="slot-label">トンネル付きファンシーインベントリケーブル</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="トンネル付きファンシーインベントリケーブル sfm:tunnelled_fancy_cable 作業台（定形） #fences #fences #fences ファンシーインベントリケーブル #fences #fences #fences">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sfm:tunnelled_fancy_cable">トンネル付きファンシーインベントリケーブル</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#fences (#c:fences)"><span class="slot-label">#fences</span></div><div class="slot empty"></div><div class="slot" title="#fences (#c:fences)"><span class="slot-label">#fences</span></div><div class="slot" title="#fences (#c:fences)"><span class="slot-label">#fences</span></div><div class="slot" title="ファンシーインベントリケーブル (sfm:fancy_cable)"><img class="mc-icon" src="../assets/icons/sfm/fancy_cable.png" alt="" loading="lazy"><span class="slot-label">ファンシーインベントリケーブル</span></div><div class="slot" title="#fences (#c:fences)"><span class="slot-label">#fences</span></div><div class="slot" title="#fences (#c:fences)"><span class="slot-label">#fences</span></div><div class="slot empty"></div><div class="slot" title="#fences (#c:fences)"><span class="slot-label">#fences</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="トンネル付きファンシーインベントリケーブル (sfm:tunnelled_fancy_cable)">
+            <img class="mc-icon" src="../assets/icons/sfm/tunnelled_fancy_cable.png" alt="" loading="lazy"><span class="slot-label">トンネル付きファンシーインベントリケーブル</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="インベントリケーブル sfm:cable 作業台（不定形） ファンシーインベントリケーブル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sfm:cable">インベントリケーブル</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="sfm:fancy_cable"><img class="mc-icon-sm" src="../assets/icons/sfm/fancy_cable.png" alt="" loading="lazy"><span>ファンシーインベントリケーブル</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="sfm:cable"><img class="mc-icon-sm" src="../assets/icons/sfm/cable.png" alt="" loading="lazy"><span>インベントリケーブル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="インベントリケーブル sfm:cable 作業台（不定形） 頑丈なインベントリケーブル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sfm:cable">インベントリケーブル</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="sfm:tough_cable"><img class="mc-icon-sm" src="../assets/icons/sfm/tough_cable.png" alt="" loading="lazy"><span>頑丈なインベントリケーブル</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="sfm:cable"><img class="mc-icon-sm" src="../assets/icons/sfm/cable.png" alt="" loading="lazy"><span>インベントリケーブル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ファクトリーマネージャー sfm:manager 作業台（不定形） トンネル工場マネージャー">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sfm:manager">ファクトリーマネージャー</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="sfm:tunnelled_manager"><img class="mc-icon-sm" src="../assets/icons/sfm/tunnelled_manager.png" alt="" loading="lazy"><span>トンネル工場マネージャー</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="sfm:manager"><img class="mc-icon-sm" src="../assets/icons/sfm/manager.png" alt="" loading="lazy"><span>ファクトリーマネージャー</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="グープを体験 sfm:xp_goop 作業台（不定形） 経験値の欠片 ×9">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sfm:xp_goop">グープを体験</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="sfm:xp_shard"><img class="mc-icon-sm" src="../assets/icons/sfm/xp_shard.png" alt="" loading="lazy"><span>経験値の欠片 ×9</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="sfm:xp_goop"><img class="mc-icon-sm" src="../assets/icons/sfm/xp_goop.png" alt="" loading="lazy"><span>グープを体験</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ファンシーインベントリケーブル sfm:fancy_cable 作業台（不定形） インベントリケーブル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sfm:fancy_cable">ファンシーインベントリケーブル</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="sfm:cable"><img class="mc-icon-sm" src="../assets/icons/sfm/cable.png" alt="" loading="lazy"><span>インベントリケーブル</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="sfm:fancy_cable"><img class="mc-icon-sm" src="../assets/icons/sfm/fancy_cable.png" alt="" loading="lazy"><span>ファンシーインベントリケーブル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ファンシーインベントリケーブル sfm:fancy_cable 作業台（不定形） タフ・ファンシー・インベントリケーブル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sfm:fancy_cable">ファンシーインベントリケーブル</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="sfm:tough_fancy_cable"><img class="mc-icon-sm" src="../assets/icons/sfm/tough_fancy_cable.png" alt="" loading="lazy"><span>タフ・ファンシー・インベントリケーブル</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="sfm:fancy_cable"><img class="mc-icon-sm" src="../assets/icons/sfm/fancy_cable.png" alt="" loading="lazy"><span>ファンシーインベントリケーブル</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="enderstorage.html">EnderStorage</a><a class="chip" href="entangled.html">Entangled</a><a class="chip" href="fluxnetworks.html">Flux Networks</a><a class="chip" href="ftbfiltersystem.html">FTB Filter System</a><a class="chip" href="laserio.html">LaserIO</a><a class="chip" href="logisticsnetworks.html">LogisticsNetworks</a><a class="chip" href="moderndynamics.html">Modern Dynamics</a><a class="chip" href="modernindustrialrouters.html">Modern Industrial Routers</a><a class="chip" href="modularrouters.html">Modular Routers</a><a class="chip" href="pipe_connector.html">Pipe Connector</a><a class="chip" href="pipez.html">Pipez</a><a class="chip" href="tesseract.html">Tesseract</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

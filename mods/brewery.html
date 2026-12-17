@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>[Let&#x27;s Do] Brewery | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 料理・農業・釣り / <strong>[Let&#x27;s Do] Brewery</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">料理・農業・釣り</span>
+      <h1>[Let&#x27;s Do] Brewery</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">麦芽やホップから多彩なビールやプレッツェルを醸造・調理できる</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>brewery</code></div>
+        <div class="meta-item"><span>バージョン</span><code>2.1.9</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>63 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>architectury, farm_and_charm</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>letsdo-brewery-neoforge-2.1.9.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 40 / 63 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 63 件のうち、代表的な 40 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">40</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (12)</button><button class="chip type-chip" data-type="brewing">brewing (12)</button><button class="chip type-chip" data-type="drying">drying (4)</button><button class="chip type-chip" data-type="鍛冶台（強化）">鍛冶台（強化） (3)</button><button class="chip type-chip" data-type="stove">stove (3)</button><button class="chip type-chip" data-type="mincer">mincer (2)</button><button class="chip type-chip" data-type="pot cooking">pot cooking (2)</button><button class="chip type-chip" data-type="crafting bowl">crafting bowl (1)</button><button class="chip type-chip" data-type="roaster">roaster (1)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="作業台 brewery:bench 作業台（定形） 任意の板材 任意の板材 任意の板材 任意の板材 任意の板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:bench">作業台 ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot empty"></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="作業台 ×2 (brewery:bench)">
+            <img class="mc-icon" src="../assets/icons/brewery/bench.png" alt="" loading="lazy"><span class="slot-label">作業台 ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="テーブル brewery:table 作業台（定形） 任意の板材 任意の板材 任意の板材 任意の板材 任意の板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:table">テーブル</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot empty"></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="テーブル (brewery:table)">
+            <img class="mc-icon" src="../assets/icons/brewery/table.png" alt="" loading="lazy"><span class="slot-label">テーブル</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="引き出し brewery:drawer 作業台（定形） 任意の板材 任意の板材 任意の板材 任意の板材 barrel 任意の板材 任意の板材 barrel 任意の板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:drawer">引き出し ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="Barrel (minecraft:barrel)"><img class="mc-icon" src="../assets/icons/minecraft/barrel.png" alt="" loading="lazy"><span class="slot-label">Barrel</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="Barrel (minecraft:barrel)"><img class="mc-icon" src="../assets/icons/minecraft/barrel.png" alt="" loading="lazy"><span class="slot-label">Barrel</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="引き出し ×2 (brewery:drawer)">
+            <img class="mc-icon" src="../assets/icons/brewery/drawer.png" alt="" loading="lazy"><span class="slot-label">引き出し ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="キャビネット brewery:cabinet 作業台（定形） 任意の板材 barrel 任意の板材 任意の板材 barrel 任意の板材 任意の板材 barrel 任意の板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:cabinet">キャビネット ×3</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="Barrel (minecraft:barrel)"><img class="mc-icon" src="../assets/icons/minecraft/barrel.png" alt="" loading="lazy"><span class="slot-label">Barrel</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="Barrel (minecraft:barrel)"><img class="mc-icon" src="../assets/icons/minecraft/barrel.png" alt="" loading="lazy"><span class="slot-label">Barrel</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="Barrel (minecraft:barrel)"><img class="mc-icon" src="../assets/icons/minecraft/barrel.png" alt="" loading="lazy"><span class="slot-label">Barrel</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="キャビネット ×3 (brewery:cabinet)">
+            <img class="mc-icon" src="../assets/icons/brewery/cabinet.png" alt="" loading="lazy"><span class="slot-label">キャビネット ×3</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ビールジョッキ brewery:beer_mug 作業台（定形） 任意の板材 任意の板材 任意の板材 任意の板材 任意の板材 任意の板材 任意の板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:beer_mug">ビールジョッキ ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot empty"></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ビールジョッキ ×8 (brewery:beer_mug)">
+            <img class="mc-icon" src="../assets/icons/brewery/beer_mug.png" alt="" loading="lazy"><span class="slot-label">ビールジョッキ ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="サイドボード brewery:sideboard 作業台（定形） 任意の板材 任意の板材 任意の板材 任意の板材 チェスト 任意の板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:sideboard">サイドボード ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="チェスト (minecraft:chest)"><img class="mc-icon" src="../assets/icons/minecraft/chest.png" alt="" loading="lazy"><span class="slot-label">チェスト</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="サイドボード ×2 (brewery:sideboard)">
+            <img class="mc-icon" src="../assets/icons/brewery/sideboard.png" alt="" loading="lazy"><span class="slot-label">サイドボード ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="バーカウンター brewery:bar_counter 作業台（定形） 任意の板材 任意の板材 任意の木のハーフブロック 任意の板材 任意の板材 任意の板材 任意の板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:bar_counter">バーカウンター ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の木のハーフブロック (#minecraft:wooden_slabs)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の木のハーフブロック</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot empty"></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="バーカウンター ×2 (brewery:bar_counter)">
+            <img class="mc-icon" src="../assets/icons/brewery/bar_counter.png" alt="" loading="lazy"><span class="slot-label">バーカウンター ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="大樽 brewery:barrel_main 作業台（定形） barrel barrel barrel barrel">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:barrel_main">大樽</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Barrel (minecraft:barrel)"><img class="mc-icon" src="../assets/icons/minecraft/barrel.png" alt="" loading="lazy"><span class="slot-label">Barrel</span></div><div class="slot" title="Barrel (minecraft:barrel)"><img class="mc-icon" src="../assets/icons/minecraft/barrel.png" alt="" loading="lazy"><span class="slot-label">Barrel</span></div><div class="slot empty"></div><div class="slot" title="Barrel (minecraft:barrel)"><img class="mc-icon" src="../assets/icons/minecraft/barrel.png" alt="" loading="lazy"><span class="slot-label">Barrel</span></div><div class="slot" title="Barrel (minecraft:barrel)"><img class="mc-icon" src="../assets/icons/minecraft/barrel.png" alt="" loading="lazy"><span class="slot-label">Barrel</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="大樽 (brewery:barrel_main)">
+            <img class="mc-icon" src="../assets/icons/brewery/barrel_main.png" alt="" loading="lazy"><span class="slot-label">大樽</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ブレステスター brewery:breathalyzer 作業台（定形） 鉄塊 レッドストーンダスト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:breathalyzer">ブレステスター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄塊 (minecraft:iron_nugget)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ブレステスター (brewery:breathalyzer)">
+            <img class="mc-icon" src="../assets/icons/brewery/breathalyzer.png" alt="" loading="lazy"><span class="slot-label">ブレステスター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ブリューフェスト・ハット brewery:brewfest_hat 作業台（定形） 柄入りウール 柄入りウール 柄入りウール 柄入りウール 柄入りウール">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:brewfest_hat">ブリューフェスト・ハット</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="柄入りウール (brewery:patterned_wool)"><img class="mc-icon" src="../assets/icons/brewery/patterned_wool.png" alt="" loading="lazy"><span class="slot-label">柄入りウール</span></div><div class="slot" title="柄入りウール (brewery:patterned_wool)"><img class="mc-icon" src="../assets/icons/brewery/patterned_wool.png" alt="" loading="lazy"><span class="slot-label">柄入りウール</span></div><div class="slot" title="柄入りウール (brewery:patterned_wool)"><img class="mc-icon" src="../assets/icons/brewery/patterned_wool.png" alt="" loading="lazy"><span class="slot-label">柄入りウール</span></div><div class="slot" title="柄入りウール (brewery:patterned_wool)"><img class="mc-icon" src="../assets/icons/brewery/patterned_wool.png" alt="" loading="lazy"><span class="slot-label">柄入りウール</span></div><div class="slot empty"></div><div class="slot" title="柄入りウール (brewery:patterned_wool)"><img class="mc-icon" src="../assets/icons/brewery/patterned_wool.png" alt="" loading="lazy"><span class="slot-label">柄入りウール</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ブリューフェスト・ハット (brewery:brewfest_hat)">
+            <img class="mc-icon" src="../assets/icons/brewery/brewfest_hat.png" alt="" loading="lazy"><span class="slot-label">ブリューフェスト・ハット</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ブリューフェストブーツ brewery:brewfest_boots 作業台（定形） 柄入りウール 柄入りウール 柄入りウール 柄入りウール">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:brewfest_boots">ブリューフェストブーツ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="柄入りウール (brewery:patterned_wool)"><img class="mc-icon" src="../assets/icons/brewery/patterned_wool.png" alt="" loading="lazy"><span class="slot-label">柄入りウール</span></div><div class="slot empty"></div><div class="slot" title="柄入りウール (brewery:patterned_wool)"><img class="mc-icon" src="../assets/icons/brewery/patterned_wool.png" alt="" loading="lazy"><span class="slot-label">柄入りウール</span></div><div class="slot" title="柄入りウール (brewery:patterned_wool)"><img class="mc-icon" src="../assets/icons/brewery/patterned_wool.png" alt="" loading="lazy"><span class="slot-label">柄入りウール</span></div><div class="slot empty"></div><div class="slot" title="柄入りウール (brewery:patterned_wool)"><img class="mc-icon" src="../assets/icons/brewery/patterned_wool.png" alt="" loading="lazy"><span class="slot-label">柄入りウール</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ブリューフェストブーツ (brewery:brewfest_boots)">
+            <img class="mc-icon" src="../assets/icons/brewery/brewfest_boots.png" alt="" loading="lazy"><span class="slot-label">ブリューフェストブーツ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ブリューフェストドレス brewery:brewfest_dress 作業台（定形） black wool black wool black wool red wool black wool red wool red wool red wool">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:brewfest_dress">ブリューフェストドレス</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Black Wool (minecraft:black_wool)"><img class="mc-icon" src="../assets/icons/minecraft/black_wool.png" alt="" loading="lazy"><span class="slot-label">Black Wool</span></div><div class="slot empty"></div><div class="slot" title="Black Wool (minecraft:black_wool)"><img class="mc-icon" src="../assets/icons/minecraft/black_wool.png" alt="" loading="lazy"><span class="slot-label">Black Wool</span></div><div class="slot" title="Black Wool (minecraft:black_wool)"><img class="mc-icon" src="../assets/icons/minecraft/black_wool.png" alt="" loading="lazy"><span class="slot-label">Black Wool</span></div><div class="slot" title="Red Wool (minecraft:red_wool)"><img class="mc-icon" src="../assets/icons/minecraft/red_wool.png" alt="" loading="lazy"><span class="slot-label">Red Wool</span></div><div class="slot" title="Black Wool (minecraft:black_wool)"><img class="mc-icon" src="../assets/icons/minecraft/black_wool.png" alt="" loading="lazy"><span class="slot-label">Black Wool</span></div><div class="slot" title="Red Wool (minecraft:red_wool)"><img class="mc-icon" src="../assets/icons/minecraft/red_wool.png" alt="" loading="lazy"><span class="slot-label">Red Wool</span></div><div class="slot" title="Red Wool (minecraft:red_wool)"><img class="mc-icon" src="../assets/icons/minecraft/red_wool.png" alt="" loading="lazy"><span class="slot-label">Red Wool</span></div><div class="slot" title="Red Wool (minecraft:red_wool)"><img class="mc-icon" src="../assets/icons/minecraft/red_wool.png" alt="" loading="lazy"><span class="slot-label">Red Wool</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ブリューフェストドレス (brewery:brewfest_dress)">
+            <img class="mc-icon" src="../assets/icons/brewery/brewfest_dress.png" alt="" loading="lazy"><span class="slot-label">ブリューフェストドレス</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="醸造所のバナー brewery:brewery_banner 鍛冶台（強化） 醸造所のバナー ネザライトインゴット netherite upgrade smithing template">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:brewery_banner">醸造所のバナー ×2</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="brewery:brewery_banner"><img class="mc-icon-sm" src="../assets/icons/brewery/brewery_banner.png" alt="" loading="lazy"><span>醸造所のバナー</span></span><span class="item-pill" title="minecraft:netherite_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span>ネザライトインゴット</span></span><span class="item-pill" title="minecraft:netherite_upgrade_smithing_template"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_upgrade_smithing_template.png" alt="" loading="lazy"><span>Netherite Upgrade Smithing Template</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="brewery:brewery_banner"><img class="mc-icon-sm" src="../assets/icons/brewery/brewery_banner.png" alt="" loading="lazy"><span>醸造所のバナー ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="銅の醸造所 brewery:copper_brewingstation 鍛冶台（強化） 木製醸造所 銅インゴット sentry armor trim smithing template">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:copper_brewingstation">銅の醸造所</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="brewery:wooden_brewingstation"><img class="mc-icon-sm" src="../assets/icons/brewery/wooden_brewingstation.png" alt="" loading="lazy"><span>木製醸造所</span></span><span class="item-pill" title="minecraft:copper_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span>銅インゴット</span></span><span class="item-pill" title="minecraft:sentry_armor_trim_smithing_template"><img class="mc-icon-sm" src="../assets/icons/minecraft/sentry_armor_trim_smithing_template.png" alt="" loading="lazy"><span>Sentry Armor Trim Smithing Template</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="brewery:copper_brewingstation"><img class="mc-icon-sm" src="../assets/icons/brewery/copper_brewingstation.png" alt="" loading="lazy"><span>銅の醸造所</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="ネザライト醸造台 brewery:netherite_brewingstation 鍛冶台（強化） 銅の醸造所 ネザライトインゴット netherite upgrade smithing template">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:netherite_brewingstation">ネザライト醸造台</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="brewery:copper_brewingstation"><img class="mc-icon-sm" src="../assets/icons/brewery/copper_brewingstation.png" alt="" loading="lazy"><span>銅の醸造所</span></span><span class="item-pill" title="minecraft:netherite_ingot"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span>ネザライトインゴット</span></span><span class="item-pill" title="minecraft:netherite_upgrade_smithing_template"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_upgrade_smithing_template.png" alt="" loading="lazy"><span>Netherite Upgrade Smithing Template</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="brewery:netherite_brewingstation"><img class="mc-icon-sm" src="../assets/icons/brewery/netherite_brewingstation.png" alt="" loading="lazy"><span>ネザライト醸造台</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="brewing" data-search="オートビール brewery:beer_oat brewing ホップ 乾燥オート麦 イースト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:beer_oat">オートビール</span>
+        <span class="badge">brewing</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="brewery:hops"><img class="mc-icon-sm" src="../assets/icons/brewery/hops.png" alt="" loading="lazy"><span>ホップ</span></span><span class="item-pill" title="brewery:dried_oat"><img class="mc-icon-sm" src="../assets/icons/brewery/dried_oat.png" alt="" loading="lazy"><span>乾燥オート麦</span></span><span class="item-pill" title="farm_and_charm:yeast"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/yeast.png" alt="" loading="lazy"><span>イースト</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="brewery:beer_oat"><img class="mc-icon-sm" src="../assets/icons/brewery/beer_oat.png" alt="" loading="lazy"><span>オートビール</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="brewing" data-search="ホップビール brewery:beer_hops brewing ホップ ×2 イースト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:beer_hops">ホップビール</span>
+        <span class="badge">brewing</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="brewery:hops"><img class="mc-icon-sm" src="../assets/icons/brewery/hops.png" alt="" loading="lazy"><span>ホップ ×2</span></span><span class="item-pill" title="farm_and_charm:yeast"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/yeast.png" alt="" loading="lazy"><span>イースト</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="brewery:beer_hops"><img class="mc-icon-sm" src="../assets/icons/brewery/beer_hops.png" alt="" loading="lazy"><span>ホップビール</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="brewing" data-search="ダークブリュー brewery:dark_brew brewing jojannik select リリトゥ・シングルモルト マグゴアラン、熟成">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:dark_brew">ダークブリュー</span>
+        <span class="badge">brewing</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="brewery:whiskey_jojannik"><img class="mc-icon-sm" src="../assets/icons/brewery/whiskey_jojannik.png" alt="" loading="lazy"><span>JoJannik Select</span></span><span class="item-pill" title="brewery:whiskey_lilitusinglemalt"><img class="mc-icon-sm" src="../assets/icons/brewery/whiskey_lilitusinglemalt.png" alt="" loading="lazy"><span>リリトゥ・シングルモルト</span></span><span class="item-pill" title="brewery:whiskey_maggoallan"><img class="mc-icon-sm" src="../assets/icons/brewery/whiskey_maggoallan.png" alt="" loading="lazy"><span>マグゴアラン、熟成</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="brewery:dark_brew"><img class="mc-icon-sm" src="../assets/icons/brewery/dark_brew.png" alt="" loading="lazy"><span>ダークブリュー</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="brewing" data-search="ヘイリー・ビール brewery:beer_haley brewing ホップ popped chorus fruit イースト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:beer_haley">ヘイリー・ビール</span>
+        <span class="badge">brewing</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="brewery:hops"><img class="mc-icon-sm" src="../assets/icons/brewery/hops.png" alt="" loading="lazy"><span>ホップ</span></span><span class="item-pill" title="minecraft:popped_chorus_fruit"><img class="mc-icon-sm" src="../assets/icons/minecraft/popped_chorus_fruit.png" alt="" loading="lazy"><span>Popped Chorus Fruit</span></span><span class="item-pill" title="farm_and_charm:yeast"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/yeast.png" alt="" loading="lazy"><span>イースト</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="brewery:beer_haley"><img class="mc-icon-sm" src="../assets/icons/brewery/beer_haley.png" alt="" loading="lazy"><span>ヘイリー・ビール</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="brewing" data-search="小麦ビール brewery:beer_wheat brewing ホップ 乾燥小麦 イースト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:beer_wheat">小麦ビール</span>
+        <span class="badge">brewing</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="brewery:hops"><img class="mc-icon-sm" src="../assets/icons/brewery/hops.png" alt="" loading="lazy"><span>ホップ</span></span><span class="item-pill" title="brewery:dried_wheat"><img class="mc-icon-sm" src="../assets/icons/brewery/dried_wheat.png" alt="" loading="lazy"><span>乾燥小麦</span></span><span class="item-pill" title="farm_and_charm:yeast"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/yeast.png" alt="" loading="lazy"><span>イースト</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="brewery:beer_wheat"><img class="mc-icon-sm" src="../assets/icons/brewery/beer_wheat.png" alt="" loading="lazy"><span>小麦ビール</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="brewing" data-search="akリザーブ brewery:whiskey_ak brewing 乾燥オート麦 乾燥トウモロコシ イースト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:whiskey_ak">AKリザーブ</span>
+        <span class="badge">brewing</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="brewery:dried_oat"><img class="mc-icon-sm" src="../assets/icons/brewery/dried_oat.png" alt="" loading="lazy"><span>乾燥オート麦</span></span><span class="item-pill" title="brewery:dried_corn"><img class="mc-icon-sm" src="../assets/icons/brewery/dried_corn.png" alt="" loading="lazy"><span>乾燥トウモロコシ</span></span><span class="item-pill" title="farm_and_charm:yeast"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/yeast.png" alt="" loading="lazy"><span>イースト</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="brewery:whiskey_ak"><img class="mc-icon-sm" src="../assets/icons/brewery/whiskey_ak.png" alt="" loading="lazy"><span>AKリザーブ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="brewing" data-search="大麦ビール brewery:beer_barley brewing ホップ 乾燥大麦 イースト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:beer_barley">大麦ビール</span>
+        <span class="badge">brewing</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="brewery:hops"><img class="mc-icon-sm" src="../assets/icons/brewery/hops.png" alt="" loading="lazy"><span>ホップ</span></span><span class="item-pill" title="brewery:dried_barley"><img class="mc-icon-sm" src="../assets/icons/brewery/dried_barley.png" alt="" loading="lazy"><span>乾燥大麦</span></span><span class="item-pill" title="farm_and_charm:yeast"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/yeast.png" alt="" loading="lazy"><span>イースト</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="brewery:beer_barley"><img class="mc-icon-sm" src="../assets/icons/brewery/beer_barley.png" alt="" loading="lazy"><span>大麦ビール</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="brewing" data-search="ネトルビール brewery:beer_nettle brewing ホップ 野生のイラクサ イースト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:beer_nettle">ネトルビール</span>
+        <span class="badge">brewing</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="brewery:hops"><img class="mc-icon-sm" src="../assets/icons/brewery/hops.png" alt="" loading="lazy"><span>ホップ</span></span><span class="item-pill" title="farm_and_charm:wild_nettle"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/wild_nettle.png" alt="" loading="lazy"><span>野生のイラクサ</span></span><span class="item-pill" title="farm_and_charm:yeast"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/yeast.png" alt="" loading="lazy"><span>イースト</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="brewery:beer_nettle"><img class="mc-icon-sm" src="../assets/icons/brewery/beer_nettle.png" alt="" loading="lazy"><span>ネトルビール</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="brewing" data-search="jojannik select brewery:whiskey_jojannik brewing 乾燥大麦 ×2 イースト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:whiskey_jojannik">JoJannik Select</span>
+        <span class="badge">brewing</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="brewery:dried_barley"><img class="mc-icon-sm" src="../assets/icons/brewery/dried_barley.png" alt="" loading="lazy"><span>乾燥大麦 ×2</span></span><span class="item-pill" title="farm_and_charm:yeast"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/yeast.png" alt="" loading="lazy"><span>イースト</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="brewery:whiskey_jojannik"><img class="mc-icon-sm" src="../assets/icons/brewery/whiskey_jojannik.png" alt="" loading="lazy"><span>JoJannik Select</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="brewing" data-search="マグゴアラン、熟成 brewery:whiskey_maggoallan brewing 乾燥小麦 ×2 イースト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:whiskey_maggoallan">マグゴアラン、熟成</span>
+        <span class="badge">brewing</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="brewery:dried_wheat"><img class="mc-icon-sm" src="../assets/icons/brewery/dried_wheat.png" alt="" loading="lazy"><span>乾燥小麦 ×2</span></span><span class="item-pill" title="farm_and_charm:yeast"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/yeast.png" alt="" loading="lazy"><span>イースト</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="brewery:whiskey_maggoallan"><img class="mc-icon-sm" src="../assets/icons/brewery/whiskey_maggoallan.png" alt="" loading="lazy"><span>マグゴアラン、熟成</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="brewing" data-search="クリステルウォーカー・オリジナル brewery:whiskey_cristelwalker brewing 乾燥トウモロコシ ×2 イースト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:whiskey_cristelwalker">クリステルウォーカー・オリジナル</span>
+        <span class="badge">brewing</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="brewery:dried_corn"><img class="mc-icon-sm" src="../assets/icons/brewery/dried_corn.png" alt="" loading="lazy"><span>乾燥トウモロコシ ×2</span></span><span class="item-pill" title="farm_and_charm:yeast"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/yeast.png" alt="" loading="lazy"><span>イースト</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="brewery:whiskey_cristelwalker"><img class="mc-icon-sm" src="../assets/icons/brewery/whiskey_cristelwalker.png" alt="" loading="lazy"><span>クリステルウォーカー・オリジナル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="brewing" data-search="ジェームソン・モルトウイスキー brewery:whiskey_jamesons_malt brewing 乾燥大麦 乾燥オート麦 イースト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:whiskey_jamesons_malt">ジェームソン・モルトウイスキー</span>
+        <span class="badge">brewing</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="brewery:dried_barley"><img class="mc-icon-sm" src="../assets/icons/brewery/dried_barley.png" alt="" loading="lazy"><span>乾燥大麦</span></span><span class="item-pill" title="brewery:dried_oat"><img class="mc-icon-sm" src="../assets/icons/brewery/dried_oat.png" alt="" loading="lazy"><span>乾燥オート麦</span></span><span class="item-pill" title="farm_and_charm:yeast"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/yeast.png" alt="" loading="lazy"><span>イースト</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="brewery:whiskey_jamesons_malt"><img class="mc-icon-sm" src="../assets/icons/brewery/whiskey_jamesons_malt.png" alt="" loading="lazy"><span>ジェームソン・モルトウイスキー</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="crafting bowl" data-search="ポテトサラダ brewery:potato_salad crafting bowl ビートルート baked potato #cabbage #tomato">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:potato_salad">ポテトサラダ ×2</span>
+        <span class="badge">crafting bowl</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:beetroot"><img class="mc-icon-sm" src="../assets/icons/minecraft/beetroot.png" alt="" loading="lazy"><span>ビートルート</span></span><span class="item-pill" title="minecraft:baked_potato"><img class="mc-icon-sm" src="../assets/icons/minecraft/baked_potato.png" alt="" loading="lazy"><span>Baked Potato</span></span><span class="item-pill" title="#farm_and_charm:cabbage"><span>#cabbage</span></span><span class="item-pill" title="#farm_and_charm:tomato"><span>#tomato</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="brewery:potato_salad"><img class="mc-icon-sm" src="../assets/icons/brewery/potato_salad.png" alt="" loading="lazy"><span>ポテトサラダ ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="drying" data-search="乾燥オート麦 brewery:dried_oat drying オート麦">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:dried_oat">乾燥オート麦</span>
+        <span class="badge">drying</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="farm_and_charm:oat"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/oat.png" alt="" loading="lazy"><span>オート麦</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="brewery:dried_oat"><img class="mc-icon-sm" src="../assets/icons/brewery/dried_oat.png" alt="" loading="lazy"><span>乾燥オート麦</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="drying" data-search="乾燥トウモロコシ brewery:dried_corn drying #crops/corn">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:dried_corn">乾燥トウモロコシ</span>
+        <span class="badge">drying</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:crops/corn"><span>#crops/corn</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="brewery:dried_corn"><img class="mc-icon-sm" src="../assets/icons/brewery/dried_corn.png" alt="" loading="lazy"><span>乾燥トウモロコシ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="drying" data-search="乾燥小麦 brewery:dried_wheat drying 小麦">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:dried_wheat">乾燥小麦</span>
+        <span class="badge">drying</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:wheat"><img class="mc-icon-sm" src="../assets/icons/minecraft/wheat.png" alt="" loading="lazy"><span>小麦</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="brewery:dried_wheat"><img class="mc-icon-sm" src="../assets/icons/brewery/dried_wheat.png" alt="" loading="lazy"><span>乾燥小麦</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="drying" data-search="乾燥大麦 brewery:dried_barley drying 大麦">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:dried_barley">乾燥大麦</span>
+        <span class="badge">drying</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="farm_and_charm:barley"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/barley.png" alt="" loading="lazy"><span>大麦</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="brewery:dried_barley"><img class="mc-icon-sm" src="../assets/icons/brewery/dried_barley.png" alt="" loading="lazy"><span>乾燥大麦</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="mincer" data-search="ハーフチキン brewery:half_chicken mincer cooked chicken">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:half_chicken">ハーフチキン ×2</span>
+        <span class="badge">mincer</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:cooked_chicken"><img class="mc-icon-sm" src="../assets/icons/minecraft/cooked_chicken.png" alt="" loading="lazy"><span>Cooked Chicken</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="brewery:half_chicken"><img class="mc-icon-sm" src="../assets/icons/brewery/half_chicken.png" alt="" loading="lazy"><span>ハーフチキン ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="mincer" data-search="マッシュポテト brewery:mashed_potatoes mincer baked potato">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:mashed_potatoes">マッシュポテト ×2</span>
+        <span class="badge">mincer</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:baked_potato"><img class="mc-icon-sm" src="../assets/icons/minecraft/baked_potato.png" alt="" loading="lazy"><span>Baked Potato</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="brewery:mashed_potatoes"><img class="mc-icon-sm" src="../assets/icons/brewery/mashed_potatoes.png" alt="" loading="lazy"><span>マッシュポテト ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="pot cooking" data-search="ソーセージ brewery:sausage pot cooking 牛挽き肉 ×2 #cabbage 器: ボウル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:sausage">ソーセージ</span>
+        <span class="badge">pot cooking</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="farm_and_charm:minced_beef"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/minced_beef.png" alt="" loading="lazy"><span>牛挽き肉 ×2</span></span><span class="item-pill" title="#farm_and_charm:cabbage"><span>#cabbage</span></span><span class="item-pill" title="minecraft:bowl"><img class="mc-icon-sm" src="../assets/icons/minecraft/bowl.png" alt="" loading="lazy"><span>器: ボウル</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="brewery:sausage"><img class="mc-icon-sm" src="../assets/icons/brewery/sausage.png" alt="" loading="lazy"><span>ソーセージ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="pot cooking" data-search="ダンプリング brewery:dumplings pot cooking マッシュポテト #cabbage 器: ボウル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:dumplings">ダンプリング</span>
+        <span class="badge">pot cooking</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="brewery:mashed_potatoes"><img class="mc-icon-sm" src="../assets/icons/brewery/mashed_potatoes.png" alt="" loading="lazy"><span>マッシュポテト</span></span><span class="item-pill" title="#farm_and_charm:cabbage"><span>#cabbage</span></span><span class="item-pill" title="minecraft:bowl"><img class="mc-icon-sm" src="../assets/icons/minecraft/bowl.png" alt="" loading="lazy"><span>器: ボウル</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="brewery:dumplings"><img class="mc-icon-sm" src="../assets/icons/brewery/dumplings.png" alt="" loading="lazy"><span>ダンプリング</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="roaster" data-search="フライドチキン brewery:fried_chicken roaster 鶏挽き肉 生の鶏肉 #tomato #flour #butter 器: ボウル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:fried_chicken">フライドチキン ×2</span>
+        <span class="badge">roaster</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="farm_and_charm:chicken_parts"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/chicken_parts.png" alt="" loading="lazy"><span>鶏挽き肉</span></span><span class="item-pill" title="minecraft:chicken"><img class="mc-icon-sm" src="../assets/icons/minecraft/chicken.png" alt="" loading="lazy"><span>生の鶏肉</span></span><span class="item-pill" title="#farm_and_charm:tomato"><span>#tomato</span></span><span class="item-pill" title="#farm_and_charm:flour"><span>#flour</span></span><span class="item-pill" title="#farm_and_charm:butter"><span>#butter</span></span><span class="item-pill" title="minecraft:bowl"><img class="mc-icon-sm" src="../assets/icons/minecraft/bowl.png" alt="" loading="lazy"><span>器: ボウル</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="brewery:fried_chicken"><img class="mc-icon-sm" src="../assets/icons/brewery/fried_chicken.png" alt="" loading="lazy"><span>フライドチキン ×2</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="stove" data-search="プレッツェル brewery:pretzel stove #dough イースト #butter">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:pretzel">プレッツェル ×4</span>
+        <span class="badge">stove</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#farm_and_charm:dough"><span>#dough</span></span><span class="item-pill" title="farm_and_charm:yeast"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/yeast.png" alt="" loading="lazy"><span>イースト</span></span><span class="item-pill" title="#farm_and_charm:butter"><span>#butter</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="brewery:pretzel"><img class="mc-icon-sm" src="../assets/icons/brewery/pretzel.png" alt="" loading="lazy"><span>プレッツェル ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="stove" data-search="ジンジャーブレッド brewery:gingerbread stove #flour イースト #butter">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:gingerbread">ジンジャーブレッド ×4</span>
+        <span class="badge">stove</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#farm_and_charm:flour"><span>#flour</span></span><span class="item-pill" title="farm_and_charm:yeast"><img class="mc-icon-sm" src="../assets/icons/farm_and_charm/yeast.png" alt="" loading="lazy"><span>イースト</span></span><span class="item-pill" title="#farm_and_charm:butter"><span>#butter</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="brewery:gingerbread"><img class="mc-icon-sm" src="../assets/icons/brewery/gingerbread.png" alt="" loading="lazy"><span>ジンジャーブレッド ×4</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="stove" data-search="豚の膝肉 brewery:pork_knuckle stove #beer 生の豚肉">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brewery:pork_knuckle">豚の膝肉 ×4</span>
+        <span class="badge">stove</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#brewery:beer"><span>#beer</span></span><span class="item-pill" title="minecraft:porkchop"><img class="mc-icon-sm" src="../assets/icons/minecraft/porkchop.png" alt="" loading="lazy"><span>生の豚肉</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="brewery:pork_knuckle"><img class="mc-icon-sm" src="../assets/icons/brewery/pork_knuckle.png" alt="" loading="lazy"><span>豚の膝肉 ×4</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="farmer_s_cutting_oh_the_biomes_we_ve_gone.html">Farmer&#x27;s Cutting: Oh The Biomes We&#x27;ve Gone</a><a class="chip" href="letsdocompat.html">[Let&#x27;s Do Addon] Compat</a><a class="chip" href="beachparty.html">[Let&#x27;s Do] Beachparty</a><a class="chip" href="farm_and_charm.html">[Let&#x27;s Do] Farm &amp; Charm</a><a class="chip" href="herbalbrews.html">[Let&#x27;s Do] HerbalBrews</a><a class="chip" href="vinery.html">[Let&#x27;s Do] Vinery</a><a class="chip" href="animal_feeding_trough.html">Animal Feeding Trough</a><a class="chip" href="appleskin.html">AppleSkin</a><a class="chip" href="aquaculture.html">Aquaculture 2</a><a class="chip" href="arsdelight.html">Ars Nouveau&#x27;s Flavors &amp; Delight</a><a class="chip" href="autochefsdelight.html">Autochef&#x27;s Delight</a><a class="chip" href="barbequesdelight.html">Barbeque&#x27;s Delight</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

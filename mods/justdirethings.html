@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Just Dire Things | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 技術・工業（機械・電力） / <strong>Just Dire Things</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">技術・工業（機械・電力）</span>
+      <h1>Just Dire Things</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">段階的な独自鉱石とスライム（Goo）変換で、高機能ツール・装備・時間加速・自動化装置を作るMOD</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>justdirethings</code></div>
+        <div class="meta-item"><span>バージョン</span><code>1.5.7</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>785 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>なし（単独動作または標準APIのみ）</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>justdirethings-1.5.7.jar</code></div>
+      </div>
+    </section>
+
+    
+        <h2 class="section-title">システム構成・進行フロー図</h2>
+        <div class="diagram-box">
+          <div class="mermaid">
+flowchart LR
+    Goo["1. Gooブロックに鉄・金・ダイヤ等を隣接させて独自鉱石へ変換"] --> Tier["2. Ferricore → Blazegold → Celestigem → Eclipse Alloy"]
+    Tier --> Tool["3. 多機能ツール & 防具 (アビリティ搭載)"]
+    Tier --> Util["4. 自動化: ブロック設置/破壊機 / センサー / Time Wand"]
+          </div>
+        </div>
+    
+        <h2 class="section-title">段階別の進め方ガイド</h2>
+        <div class="steps-grid">
+            <div class="step-card">
+              <span class="step-num">STAGE 1</span>
+              <h3>STEP 1：Primogel GooでFerricoreを作る</h3>
+              <ul><li>最初のGooブロックを設置し、隣接させた鉄ブロックを変換して「Ferricore」を入手する。</li></ul>
+            </div>
+            <div class="step-card">
+              <span class="step-num">STAGE 2</span>
+              <h3>STEP 2：上位Gooと独自鉱石の解放</h3>
+              <ul><li>ネザーやエンドの素材を使って上位のGooを作り、Blazegold → Celestigem → Eclipse Alloy へと強化する。</li></ul>
+            </div>
+            <div class="step-card">
+              <span class="step-num">STAGE 3</span>
+              <h3>STEP 3：アビリティ付きツールとTime Wand</h3>
+              <ul><li>ツールや防具に範囲採掘・自動精錬・飛行・暗視などのアビリティを自由に付与できる。Time Wandを使えば機械の処理速度を大幅に加速可能。</li></ul>
+            </div></div>
+        <div class="notice-banner"><strong>Craftoriaでの攻略ヒント：</strong><ul><li>ツールのアビリティ設定は専用キーで開くメニューからオン／オフや詳細調整ができます。</li></ul></div>
+    
+        <h2 class="section-title">FTB Quests 収録クエスト（一部抜粋）</h2>
+        <div class="quest-list"><div class="quest-card"><h4>フェリコアの鎧</h4><p>フェリコアの防具は、鉄の防具と同等の強度と耐久性を備えています。 It can also be upgraded to higher tiers with the appropiate template. It can accept upgrades for a variety of special abilities. • ヘルメット: マインドフォグ • チェストプレート: 無敵状態 • レギンス: 走行速度, 歩行速度 • ブーツ</p></div><div class="quest-card"><h4>フェリコアの道具・武器</h4><p>Ferricore Tools and Weapons are as strong and durable as their iron equivalents. They can also be upgraded to higher tiers with the appropiate template. They can accept upgrades for a variety of special abilities. • ツルハシ</p></div><div class="quest-card"><h4>ブレイズゴールドアーマー</h4><p>ferricoreの防具に似ているけど、は溶岩に入ると修復される――ただ、先に脱いでおいたほうがいいかも。 新たに追加されたupgradesに対応： • Helment: Stupefy • チェストプレート: 消火 • レギンス:  水泳速度 • Boots: Ground Stomp {image:justdirethings:item/template_blazegold width:100 height:100 align:ce</p></div><div class="quest-card"><h4>セレスティジェムの鎧</h4><p>poweredは、ダイヤモンドアーマーレベルの防具と防具の耐久力を付与します。 新たに追加されたupgradesに対応： • Helment: 夜間視認 • Chestplate: Elytra • レギンス: デコイ • Boots: 落下ダメージ無効化 {image:justdirethings:item/template_celestigem width:100 height:100 align:center fit:true}</p></div><div class="quest-card"><h4>エクリプス合金の鎧</h4><p>トップレベルの upgrades を受け付けます： • Helment: デバフ除去器, 精神的抹消 • Chestplate: Flight, (そう、creative-style フライト！) 死亡保護, 溶岩耐性 • レギンス: フェーズ • Boots: Earthquake {image:justdirethings:item/template_eclipsealloy width:100 height:100 align:c</p></div><div class="quest-card"><h4>ブレイズゴールドの道具・武器</h4><p>ferricoreのツールや武器\\&amp;兵器と同様だが、溶岩中では修理される。 新たに追加されたupgradesに対応： • ツルハシ: 自動精錬機, ハンマー • シャベル: 自動精錬機, ハンマー • Axe: 自動精錬機 • 剣: 自動燻製機, 傷口焼灼 • Bow: Splash {image:justdirethings:item/blazegold_sword_active width:100 height:100 align</p></div><div class="quest-card"><h4>エクリプス合金製ツール＆武器</h4><p>トップレベルの upgrades を受け付けます： • ツルハシ: インスタントブレイク, X線 • ショベル: インスタントブレイク • Axe: インスタントブレイク • Sword: Mob X-Ray • Bow: Phase, Yondu Arrow {image:justdirethings:item/eclipsealloy_pickaxe_active width:100 height:100 align:center </p></div><div class="quest-card"><h4>セレスティジェムの道具・武器</h4><p>poweredは、耐久値が減少しない。 新たに追加されたupgradesに対応： • ツルハシ: テレポーターをドロップ • ショベル: テレポーターをドロップ • Axe: ドロップ テレポーター • Hoe: ドロップテレポーター • Sword: ドロップテレポーター • Bow: Lingering, Homing Arrow {image:justdirethings:item/celestigem_shovel_active</p></div><div class="quest-card"><h4>ただ恐ろしいものたちを始めよ</h4><p>Just Dire Thingsの進行は、4種類のgooに紐付いている。 各gooのクラフトには、それぞれ異なる地域を訪れる必要があります。 • プリモゲル・グー—オーバーワールド • ブレイズブルーム・グー—ネザー • ヴォイドシマーグー—ジ・エンド • シャドウパルスグー—ディープダーク {image:justdirethings:block/gooblock_tier4 width:32 height:32 align:cente</p></div><div class="quest-card"><h4>液体燃料</h4><p>ブレイズエンバー + PF → ブレイズエンバー Ø VoidFlame Coal + Blaze Emberƒ → VoidFlame Ø エクリプスエンバー + ヴォイドフレイムƒ → Eclipse Ember Ø X Ø + goo* ➠ X ƒ ( ※ gooはtier以上であること) PF = 多形流体 Ø = unrefined 燃料 ƒ = 燃料</p></div></div>
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 47 / 785 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 785 件のうち、代表的な 47 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">47</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (13)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (13)</button><button class="chip type-chip" data-type="鍛冶台（強化）">鍛冶台（強化） (13)</button><button class="chip type-chip" data-type="溶鉱炉">溶鉱炉 (3)</button><button class="chip type-chip" data-type="かまど精錬">かまど精錬 (3)</button><button class="chip type-chip" data-type="paxel">paxel (2)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="木炭ブロック justdirethings:charcoal 作業台（定形） 木炭 木炭 木炭 木炭 木炭 木炭 木炭 木炭 木炭">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:charcoal">木炭ブロック</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="木炭 (minecraft:charcoal)"><img class="mc-icon" src="../assets/icons/minecraft/charcoal.png" alt="" loading="lazy"><span class="slot-label">木炭</span></div><div class="slot" title="木炭 (minecraft:charcoal)"><img class="mc-icon" src="../assets/icons/minecraft/charcoal.png" alt="" loading="lazy"><span class="slot-label">木炭</span></div><div class="slot" title="木炭 (minecraft:charcoal)"><img class="mc-icon" src="../assets/icons/minecraft/charcoal.png" alt="" loading="lazy"><span class="slot-label">木炭</span></div><div class="slot" title="木炭 (minecraft:charcoal)"><img class="mc-icon" src="../assets/icons/minecraft/charcoal.png" alt="" loading="lazy"><span class="slot-label">木炭</span></div><div class="slot" title="木炭 (minecraft:charcoal)"><img class="mc-icon" src="../assets/icons/minecraft/charcoal.png" alt="" loading="lazy"><span class="slot-label">木炭</span></div><div class="slot" title="木炭 (minecraft:charcoal)"><img class="mc-icon" src="../assets/icons/minecraft/charcoal.png" alt="" loading="lazy"><span class="slot-label">木炭</span></div><div class="slot" title="木炭 (minecraft:charcoal)"><img class="mc-icon" src="../assets/icons/minecraft/charcoal.png" alt="" loading="lazy"><span class="slot-label">木炭</span></div><div class="slot" title="木炭 (minecraft:charcoal)"><img class="mc-icon" src="../assets/icons/minecraft/charcoal.png" alt="" loading="lazy"><span class="slot-label">木炭</span></div><div class="slot" title="木炭 (minecraft:charcoal)"><img class="mc-icon" src="../assets/icons/minecraft/charcoal.png" alt="" loading="lazy"><span class="slot-label">木炭</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="木炭ブロック (justdirethings:charcoal)">
+            <img class="mc-icon" src="../assets/icons/justdirethings/charcoal.png" alt="" loading="lazy"><span class="slot-label">木炭ブロック</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="基本型センサー justdirethings:sensort1 作業台（定形） フェリコアインゴット エンダーアイ フェリコアインゴット ラピスラズリ オブザーバー ラピスラズリ フェリコアインゴット レッドストーンダスト フェリコアインゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:sensort1">基本型センサー</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="フェリコアインゴット (justdirethings:ferricore_ingot)"><img class="mc-icon" src="../assets/icons/justdirethings/ferricore_ingot.png" alt="" loading="lazy"><span class="slot-label">フェリコアインゴット</span></div><div class="slot" title="エンダーアイ (minecraft:ender_eye)"><img class="mc-icon" src="../assets/icons/minecraft/ender_eye.png" alt="" loading="lazy"><span class="slot-label">エンダーアイ</span></div><div class="slot" title="フェリコアインゴット (justdirethings:ferricore_ingot)"><img class="mc-icon" src="../assets/icons/justdirethings/ferricore_ingot.png" alt="" loading="lazy"><span class="slot-label">フェリコアインゴット</span></div><div class="slot" title="ラピスラズリ (minecraft:lapis_lazuli)"><img class="mc-icon" src="../assets/icons/minecraft/lapis_lazuli.png" alt="" loading="lazy"><span class="slot-label">ラピスラズリ</span></div><div class="slot" title="オブザーバー (minecraft:observer)"><img class="mc-icon" src="../assets/icons/minecraft/observer.png" alt="" loading="lazy"><span class="slot-label">オブザーバー</span></div><div class="slot" title="ラピスラズリ (minecraft:lapis_lazuli)"><img class="mc-icon" src="../assets/icons/minecraft/lapis_lazuli.png" alt="" loading="lazy"><span class="slot-label">ラピスラズリ</span></div><div class="slot" title="フェリコアインゴット (justdirethings:ferricore_ingot)"><img class="mc-icon" src="../assets/icons/justdirethings/ferricore_ingot.png" alt="" loading="lazy"><span class="slot-label">フェリコアインゴット</span></div><div class="slot" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト</span></div><div class="slot" title="フェリコアインゴット (justdirethings:ferricore_ingot)"><img class="mc-icon" src="../assets/icons/justdirethings/ferricore_ingot.png" alt="" loading="lazy"><span class="slot-label">フェリコアインゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="基本型センサー (justdirethings:sensort1)">
+            <img class="mc-icon" src="../assets/icons/justdirethings/sensort1.png" alt="" loading="lazy"><span class="slot-label">基本型センサー</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="発展型センサー justdirethings:sensort2 作業台（定形） セレスティジェム エンダーアイ セレスティジェム エンダーアイ 基本型センサー エンダーアイ セレスティジェム レッドストーンダスト セレスティジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:sensort2">発展型センサー</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="セレスティジェム (justdirethings:celestigem)"><img class="mc-icon" src="../assets/icons/justdirethings/celestigem.png" alt="" loading="lazy"><span class="slot-label">セレスティジェム</span></div><div class="slot" title="エンダーアイ (minecraft:ender_eye)"><img class="mc-icon" src="../assets/icons/minecraft/ender_eye.png" alt="" loading="lazy"><span class="slot-label">エンダーアイ</span></div><div class="slot" title="セレスティジェム (justdirethings:celestigem)"><img class="mc-icon" src="../assets/icons/justdirethings/celestigem.png" alt="" loading="lazy"><span class="slot-label">セレスティジェム</span></div><div class="slot" title="エンダーアイ (minecraft:ender_eye)"><img class="mc-icon" src="../assets/icons/minecraft/ender_eye.png" alt="" loading="lazy"><span class="slot-label">エンダーアイ</span></div><div class="slot" title="基本型センサー (justdirethings:sensort1)"><img class="mc-icon" src="../assets/icons/justdirethings/sensort1.png" alt="" loading="lazy"><span class="slot-label">基本型センサー</span></div><div class="slot" title="エンダーアイ (minecraft:ender_eye)"><img class="mc-icon" src="../assets/icons/minecraft/ender_eye.png" alt="" loading="lazy"><span class="slot-label">エンダーアイ</span></div><div class="slot" title="セレスティジェム (justdirethings:celestigem)"><img class="mc-icon" src="../assets/icons/justdirethings/celestigem.png" alt="" loading="lazy"><span class="slot-label">セレスティジェム</span></div><div class="slot" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト</span></div><div class="slot" title="セレスティジェム (justdirethings:celestigem)"><img class="mc-icon" src="../assets/icons/justdirethings/celestigem.png" alt="" loading="lazy"><span class="slot-label">セレスティジェム</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="発展型センサー (justdirethings:sensort2)">
+            <img class="mc-icon" src="../assets/icons/justdirethings/sensort2.png" alt="" loading="lazy"><span class="slot-label">発展型センサー</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="基本型クリック機 justdirethings:clickert1 作業台（定形） フェリコアインゴット エンダーアイ フェリコアインゴット ラピスラズリ ディスペンサー ラピスラズリ フェリコアインゴット レッドストーンダスト フェリコアインゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:clickert1">基本型クリック機</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="フェリコアインゴット (justdirethings:ferricore_ingot)"><img class="mc-icon" src="../assets/icons/justdirethings/ferricore_ingot.png" alt="" loading="lazy"><span class="slot-label">フェリコアインゴット</span></div><div class="slot" title="エンダーアイ (minecraft:ender_eye)"><img class="mc-icon" src="../assets/icons/minecraft/ender_eye.png" alt="" loading="lazy"><span class="slot-label">エンダーアイ</span></div><div class="slot" title="フェリコアインゴット (justdirethings:ferricore_ingot)"><img class="mc-icon" src="../assets/icons/justdirethings/ferricore_ingot.png" alt="" loading="lazy"><span class="slot-label">フェリコアインゴット</span></div><div class="slot" title="ラピスラズリ (minecraft:lapis_lazuli)"><img class="mc-icon" src="../assets/icons/minecraft/lapis_lazuli.png" alt="" loading="lazy"><span class="slot-label">ラピスラズリ</span></div><div class="slot" title="ディスペンサー (minecraft:dispenser)"><img class="mc-icon" src="../assets/icons/minecraft/dispenser.png" alt="" loading="lazy"><span class="slot-label">ディスペンサー</span></div><div class="slot" title="ラピスラズリ (minecraft:lapis_lazuli)"><img class="mc-icon" src="../assets/icons/minecraft/lapis_lazuli.png" alt="" loading="lazy"><span class="slot-label">ラピスラズリ</span></div><div class="slot" title="フェリコアインゴット (justdirethings:ferricore_ingot)"><img class="mc-icon" src="../assets/icons/justdirethings/ferricore_ingot.png" alt="" loading="lazy"><span class="slot-label">フェリコアインゴット</span></div><div class="slot" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト</span></div><div class="slot" title="フェリコアインゴット (justdirethings:ferricore_ingot)"><img class="mc-icon" src="../assets/icons/justdirethings/ferricore_ingot.png" alt="" loading="lazy"><span class="slot-label">フェリコアインゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="基本型クリック機 (justdirethings:clickert1)">
+            <img class="mc-icon" src="../assets/icons/justdirethings/clickert1.png" alt="" loading="lazy"><span class="slot-label">基本型クリック機</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="発展型クリック機 justdirethings:clickert2 作業台（定形） セレスティジェム エンダーアイ セレスティジェム エンダーアイ 基本型クリック機 エンダーアイ セレスティジェム レッドストーンダスト セレスティジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:clickert2">発展型クリック機</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="セレスティジェム (justdirethings:celestigem)"><img class="mc-icon" src="../assets/icons/justdirethings/celestigem.png" alt="" loading="lazy"><span class="slot-label">セレスティジェム</span></div><div class="slot" title="エンダーアイ (minecraft:ender_eye)"><img class="mc-icon" src="../assets/icons/minecraft/ender_eye.png" alt="" loading="lazy"><span class="slot-label">エンダーアイ</span></div><div class="slot" title="セレスティジェム (justdirethings:celestigem)"><img class="mc-icon" src="../assets/icons/justdirethings/celestigem.png" alt="" loading="lazy"><span class="slot-label">セレスティジェム</span></div><div class="slot" title="エンダーアイ (minecraft:ender_eye)"><img class="mc-icon" src="../assets/icons/minecraft/ender_eye.png" alt="" loading="lazy"><span class="slot-label">エンダーアイ</span></div><div class="slot" title="基本型クリック機 (justdirethings:clickert1)"><img class="mc-icon" src="../assets/icons/justdirethings/clickert1.png" alt="" loading="lazy"><span class="slot-label">基本型クリック機</span></div><div class="slot" title="エンダーアイ (minecraft:ender_eye)"><img class="mc-icon" src="../assets/icons/minecraft/ender_eye.png" alt="" loading="lazy"><span class="slot-label">エンダーアイ</span></div><div class="slot" title="セレスティジェム (justdirethings:celestigem)"><img class="mc-icon" src="../assets/icons/justdirethings/celestigem.png" alt="" loading="lazy"><span class="slot-label">セレスティジェム</span></div><div class="slot" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト</span></div><div class="slot" title="セレスティジェム (justdirethings:celestigem)"><img class="mc-icon" src="../assets/icons/justdirethings/celestigem.png" alt="" loading="lazy"><span class="slot-label">セレスティジェム</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="発展型クリック機 (justdirethings:clickert2)">
+            <img class="mc-icon" src="../assets/icons/justdirethings/clickert2.png" alt="" loading="lazy"><span class="slot-label">発展型クリック機</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="基本型ドロッパー justdirethings:droppert1 作業台（定形） フェリコアインゴット レッドストーンダスト フェリコアインゴット ラピスラズリ ドロッパー ラピスラズリ フェリコアインゴット レッドストーンダスト フェリコアインゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:droppert1">基本型ドロッパー</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="フェリコアインゴット (justdirethings:ferricore_ingot)"><img class="mc-icon" src="../assets/icons/justdirethings/ferricore_ingot.png" alt="" loading="lazy"><span class="slot-label">フェリコアインゴット</span></div><div class="slot" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト</span></div><div class="slot" title="フェリコアインゴット (justdirethings:ferricore_ingot)"><img class="mc-icon" src="../assets/icons/justdirethings/ferricore_ingot.png" alt="" loading="lazy"><span class="slot-label">フェリコアインゴット</span></div><div class="slot" title="ラピスラズリ (minecraft:lapis_lazuli)"><img class="mc-icon" src="../assets/icons/minecraft/lapis_lazuli.png" alt="" loading="lazy"><span class="slot-label">ラピスラズリ</span></div><div class="slot" title="ドロッパー (minecraft:dropper)"><img class="mc-icon" src="../assets/icons/minecraft/dropper.png" alt="" loading="lazy"><span class="slot-label">ドロッパー</span></div><div class="slot" title="ラピスラズリ (minecraft:lapis_lazuli)"><img class="mc-icon" src="../assets/icons/minecraft/lapis_lazuli.png" alt="" loading="lazy"><span class="slot-label">ラピスラズリ</span></div><div class="slot" title="フェリコアインゴット (justdirethings:ferricore_ingot)"><img class="mc-icon" src="../assets/icons/justdirethings/ferricore_ingot.png" alt="" loading="lazy"><span class="slot-label">フェリコアインゴット</span></div><div class="slot" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト</span></div><div class="slot" title="フェリコアインゴット (justdirethings:ferricore_ingot)"><img class="mc-icon" src="../assets/icons/justdirethings/ferricore_ingot.png" alt="" loading="lazy"><span class="slot-label">フェリコアインゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="基本型ドロッパー (justdirethings:droppert1)">
+            <img class="mc-icon" src="../assets/icons/justdirethings/droppert1.png" alt="" loading="lazy"><span class="slot-label">基本型ドロッパー</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="発展型ドロッパー justdirethings:droppert2 作業台（定形） セレスティジェム エンダーアイ セレスティジェム エンダーアイ 基本型ドロッパー エンダーアイ セレスティジェム レッドストーンダスト セレスティジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:droppert2">発展型ドロッパー</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="セレスティジェム (justdirethings:celestigem)"><img class="mc-icon" src="../assets/icons/justdirethings/celestigem.png" alt="" loading="lazy"><span class="slot-label">セレスティジェム</span></div><div class="slot" title="エンダーアイ (minecraft:ender_eye)"><img class="mc-icon" src="../assets/icons/minecraft/ender_eye.png" alt="" loading="lazy"><span class="slot-label">エンダーアイ</span></div><div class="slot" title="セレスティジェム (justdirethings:celestigem)"><img class="mc-icon" src="../assets/icons/justdirethings/celestigem.png" alt="" loading="lazy"><span class="slot-label">セレスティジェム</span></div><div class="slot" title="エンダーアイ (minecraft:ender_eye)"><img class="mc-icon" src="../assets/icons/minecraft/ender_eye.png" alt="" loading="lazy"><span class="slot-label">エンダーアイ</span></div><div class="slot" title="基本型ドロッパー (justdirethings:droppert1)"><img class="mc-icon" src="../assets/icons/justdirethings/droppert1.png" alt="" loading="lazy"><span class="slot-label">基本型ドロッパー</span></div><div class="slot" title="エンダーアイ (minecraft:ender_eye)"><img class="mc-icon" src="../assets/icons/minecraft/ender_eye.png" alt="" loading="lazy"><span class="slot-label">エンダーアイ</span></div><div class="slot" title="セレスティジェム (justdirethings:celestigem)"><img class="mc-icon" src="../assets/icons/justdirethings/celestigem.png" alt="" loading="lazy"><span class="slot-label">セレスティジェム</span></div><div class="slot" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト</span></div><div class="slot" title="セレスティジェム (justdirethings:celestigem)"><img class="mc-icon" src="../assets/icons/justdirethings/celestigem.png" alt="" loading="lazy"><span class="slot-label">セレスティジェム</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="発展型ドロッパー (justdirethings:droppert2)">
+            <img class="mc-icon" src="../assets/icons/justdirethings/droppert2.png" alt="" loading="lazy"><span class="slot-label">発展型ドロッパー</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ポータルガン justdirethings:portalgun 作業台（定形） ブレイズゴールドインゴット ブレイズゴールドインゴット ブレイズゴールドインゴット エンダーアイ ブレイズゴールドインゴット ブレイズゴールドインゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:portalgun">ポータルガン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="ブレイズゴールドインゴット (justdirethings:blazegold_ingot)"><img class="mc-icon" src="../assets/icons/justdirethings/blazegold_ingot.png" alt="" loading="lazy"><span class="slot-label">ブレイズゴールドインゴット</span></div><div class="slot" title="ブレイズゴールドインゴット (justdirethings:blazegold_ingot)"><img class="mc-icon" src="../assets/icons/justdirethings/blazegold_ingot.png" alt="" loading="lazy"><span class="slot-label">ブレイズゴールドインゴット</span></div><div class="slot" title="ブレイズゴールドインゴット (justdirethings:blazegold_ingot)"><img class="mc-icon" src="../assets/icons/justdirethings/blazegold_ingot.png" alt="" loading="lazy"><span class="slot-label">ブレイズゴールドインゴット</span></div><div class="slot" title="エンダーアイ (minecraft:ender_eye)"><img class="mc-icon" src="../assets/icons/minecraft/ender_eye.png" alt="" loading="lazy"><span class="slot-label">エンダーアイ</span></div><div class="slot" title="ブレイズゴールドインゴット (justdirethings:blazegold_ingot)"><img class="mc-icon" src="../assets/icons/justdirethings/blazegold_ingot.png" alt="" loading="lazy"><span class="slot-label">ブレイズゴールドインゴット</span></div><div class="slot" title="ブレイズゴールドインゴット (justdirethings:blazegold_ingot)"><img class="mc-icon" src="../assets/icons/justdirethings/blazegold_ingot.png" alt="" loading="lazy"><span class="slot-label">ブレイズゴールドインゴット</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ポータルガン (justdirethings:portalgun)">
+            <img class="mc-icon" src="../assets/icons/justdirethings/portalgun.png" alt="" loading="lazy"><span class="slot-label">ポータルガン</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="時流の杖 justdirethings:time_wand 作業台（定形） ブレイズゴールドインゴット タイムクリスタル フェリコアインゴット ブレイズゴールドインゴット フェリコアインゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:time_wand">時流の杖</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="ブレイズゴールドインゴット (justdirethings:blazegold_ingot)"><img class="mc-icon" src="../assets/icons/justdirethings/blazegold_ingot.png" alt="" loading="lazy"><span class="slot-label">ブレイズゴールドインゴット</span></div><div class="slot" title="タイムクリスタル (justdirethings:time_crystal)"><img class="mc-icon" src="../assets/icons/justdirethings/time_crystal.png" alt="" loading="lazy"><span class="slot-label">タイムクリスタル</span></div><div class="slot empty"></div><div class="slot" title="フェリコアインゴット (justdirethings:ferricore_ingot)"><img class="mc-icon" src="../assets/icons/justdirethings/ferricore_ingot.png" alt="" loading="lazy"><span class="slot-label">フェリコアインゴット</span></div><div class="slot" title="ブレイズゴールドインゴット (justdirethings:blazegold_ingot)"><img class="mc-icon" src="../assets/icons/justdirethings/blazegold_ingot.png" alt="" loading="lazy"><span class="slot-label">ブレイズゴールドインゴット</span></div><div class="slot" title="フェリコアインゴット (justdirethings:ferricore_ingot)"><img class="mc-icon" src="../assets/icons/justdirethings/ferricore_ingot.png" alt="" loading="lazy"><span class="slot-label">フェリコアインゴット</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="時流の杖 (justdirethings:time_wand)">
+            <img class="mc-icon" src="../assets/icons/justdirethings/time_wand.png" alt="" loading="lazy"><span class="slot-label">時流の杖</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="基本型固体燃料発電機 justdirethings:generatort1 作業台（定形） フェリコアインゴット レッドストーンダスト フェリコアインゴット 石炭 blast furnace 石炭 フェリコアインゴット レッドストーンダスト フェリコアインゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:generatort1">基本型固体燃料発電機</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="フェリコアインゴット (justdirethings:ferricore_ingot)"><img class="mc-icon" src="../assets/icons/justdirethings/ferricore_ingot.png" alt="" loading="lazy"><span class="slot-label">フェリコアインゴット</span></div><div class="slot" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト</span></div><div class="slot" title="フェリコアインゴット (justdirethings:ferricore_ingot)"><img class="mc-icon" src="../assets/icons/justdirethings/ferricore_ingot.png" alt="" loading="lazy"><span class="slot-label">フェリコアインゴット</span></div><div class="slot" title="石炭 (minecraft:coal)"><img class="mc-icon" src="../assets/icons/minecraft/coal.png" alt="" loading="lazy"><span class="slot-label">石炭</span></div><div class="slot" title="Blast Furnace (minecraft:blast_furnace)"><img class="mc-icon" src="../assets/icons/minecraft/blast_furnace.png" alt="" loading="lazy"><span class="slot-label">Blast Furnace</span></div><div class="slot" title="石炭 (minecraft:coal)"><img class="mc-icon" src="../assets/icons/minecraft/coal.png" alt="" loading="lazy"><span class="slot-label">石炭</span></div><div class="slot" title="フェリコアインゴット (justdirethings:ferricore_ingot)"><img class="mc-icon" src="../assets/icons/justdirethings/ferricore_ingot.png" alt="" loading="lazy"><span class="slot-label">フェリコアインゴット</span></div><div class="slot" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト</span></div><div class="slot" title="フェリコアインゴット (justdirethings:ferricore_ingot)"><img class="mc-icon" src="../assets/icons/justdirethings/ferricore_ingot.png" alt="" loading="lazy"><span class="slot-label">フェリコアインゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="基本型固体燃料発電機 (justdirethings:generatort1)">
+            <img class="mc-icon" src="../assets/icons/justdirethings/generatort1.png" alt="" loading="lazy"><span class="slot-label">基本型固体燃料発電機</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="プライマルコールブロック justdirethings:coalblock_t1 作業台（定形） プライマルコール プライマルコール プライマルコール プライマルコール プライマルコール プライマルコール プライマルコール プライマルコール プライマルコール">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:coalblock_t1">プライマルコールブロック</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="プライマルコール (justdirethings:coal_t1)"><img class="mc-icon" src="../assets/icons/justdirethings/coal_t1.png" alt="" loading="lazy"><span class="slot-label">プライマルコール</span></div><div class="slot" title="プライマルコール (justdirethings:coal_t1)"><img class="mc-icon" src="../assets/icons/justdirethings/coal_t1.png" alt="" loading="lazy"><span class="slot-label">プライマルコール</span></div><div class="slot" title="プライマルコール (justdirethings:coal_t1)"><img class="mc-icon" src="../assets/icons/justdirethings/coal_t1.png" alt="" loading="lazy"><span class="slot-label">プライマルコール</span></div><div class="slot" title="プライマルコール (justdirethings:coal_t1)"><img class="mc-icon" src="../assets/icons/justdirethings/coal_t1.png" alt="" loading="lazy"><span class="slot-label">プライマルコール</span></div><div class="slot" title="プライマルコール (justdirethings:coal_t1)"><img class="mc-icon" src="../assets/icons/justdirethings/coal_t1.png" alt="" loading="lazy"><span class="slot-label">プライマルコール</span></div><div class="slot" title="プライマルコール (justdirethings:coal_t1)"><img class="mc-icon" src="../assets/icons/justdirethings/coal_t1.png" alt="" loading="lazy"><span class="slot-label">プライマルコール</span></div><div class="slot" title="プライマルコール (justdirethings:coal_t1)"><img class="mc-icon" src="../assets/icons/justdirethings/coal_t1.png" alt="" loading="lazy"><span class="slot-label">プライマルコール</span></div><div class="slot" title="プライマルコール (justdirethings:coal_t1)"><img class="mc-icon" src="../assets/icons/justdirethings/coal_t1.png" alt="" loading="lazy"><span class="slot-label">プライマルコール</span></div><div class="slot" title="プライマルコール (justdirethings:coal_t1)"><img class="mc-icon" src="../assets/icons/justdirethings/coal_t1.png" alt="" loading="lazy"><span class="slot-label">プライマルコール</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="プライマルコールブロック (justdirethings:coalblock_t1)">
+            <img class="mc-icon" src="../assets/icons/justdirethings/coalblock_t1.png" alt="" loading="lazy"><span class="slot-label">プライマルコールブロック</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ブレイズエンバーブロック justdirethings:coalblock_t2 作業台（定形） ブレイズエンバー ブレイズエンバー ブレイズエンバー ブレイズエンバー ブレイズエンバー ブレイズエンバー ブレイズエンバー ブレイズエンバー ブレイズエンバー">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:coalblock_t2">ブレイズエンバーブロック</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ブレイズエンバー (justdirethings:coal_t2)"><img class="mc-icon" src="../assets/icons/justdirethings/coal_t2.png" alt="" loading="lazy"><span class="slot-label">ブレイズエンバー</span></div><div class="slot" title="ブレイズエンバー (justdirethings:coal_t2)"><img class="mc-icon" src="../assets/icons/justdirethings/coal_t2.png" alt="" loading="lazy"><span class="slot-label">ブレイズエンバー</span></div><div class="slot" title="ブレイズエンバー (justdirethings:coal_t2)"><img class="mc-icon" src="../assets/icons/justdirethings/coal_t2.png" alt="" loading="lazy"><span class="slot-label">ブレイズエンバー</span></div><div class="slot" title="ブレイズエンバー (justdirethings:coal_t2)"><img class="mc-icon" src="../assets/icons/justdirethings/coal_t2.png" alt="" loading="lazy"><span class="slot-label">ブレイズエンバー</span></div><div class="slot" title="ブレイズエンバー (justdirethings:coal_t2)"><img class="mc-icon" src="../assets/icons/justdirethings/coal_t2.png" alt="" loading="lazy"><span class="slot-label">ブレイズエンバー</span></div><div class="slot" title="ブレイズエンバー (justdirethings:coal_t2)"><img class="mc-icon" src="../assets/icons/justdirethings/coal_t2.png" alt="" loading="lazy"><span class="slot-label">ブレイズエンバー</span></div><div class="slot" title="ブレイズエンバー (justdirethings:coal_t2)"><img class="mc-icon" src="../assets/icons/justdirethings/coal_t2.png" alt="" loading="lazy"><span class="slot-label">ブレイズエンバー</span></div><div class="slot" title="ブレイズエンバー (justdirethings:coal_t2)"><img class="mc-icon" src="../assets/icons/justdirethings/coal_t2.png" alt="" loading="lazy"><span class="slot-label">ブレイズエンバー</span></div><div class="slot" title="ブレイズエンバー (justdirethings:coal_t2)"><img class="mc-icon" src="../assets/icons/justdirethings/coal_t2.png" alt="" loading="lazy"><span class="slot-label">ブレイズエンバー</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ブレイズエンバーブロック (justdirethings:coalblock_t2)">
+            <img class="mc-icon" src="../assets/icons/justdirethings/coalblock_t2.png" alt="" loading="lazy"><span class="slot-label">ブレイズエンバーブロック</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ボイドフレイムコールブロック justdirethings:coalblock_t3 作業台（定形） ボイドフレイムコール ボイドフレイムコール ボイドフレイムコール ボイドフレイムコール ボイドフレイムコール ボイドフレイムコール ボイドフレイムコール ボイドフレイムコール ボイドフレイムコール">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:coalblock_t3">ボイドフレイムコールブロック</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ボイドフレイムコール (justdirethings:coal_t3)"><img class="mc-icon" src="../assets/icons/justdirethings/coal_t3.png" alt="" loading="lazy"><span class="slot-label">ボイドフレイムコール</span></div><div class="slot" title="ボイドフレイムコール (justdirethings:coal_t3)"><img class="mc-icon" src="../assets/icons/justdirethings/coal_t3.png" alt="" loading="lazy"><span class="slot-label">ボイドフレイムコール</span></div><div class="slot" title="ボイドフレイムコール (justdirethings:coal_t3)"><img class="mc-icon" src="../assets/icons/justdirethings/coal_t3.png" alt="" loading="lazy"><span class="slot-label">ボイドフレイムコール</span></div><div class="slot" title="ボイドフレイムコール (justdirethings:coal_t3)"><img class="mc-icon" src="../assets/icons/justdirethings/coal_t3.png" alt="" loading="lazy"><span class="slot-label">ボイドフレイムコール</span></div><div class="slot" title="ボイドフレイムコール (justdirethings:coal_t3)"><img class="mc-icon" src="../assets/icons/justdirethings/coal_t3.png" alt="" loading="lazy"><span class="slot-label">ボイドフレイムコール</span></div><div class="slot" title="ボイドフレイムコール (justdirethings:coal_t3)"><img class="mc-icon" src="../assets/icons/justdirethings/coal_t3.png" alt="" loading="lazy"><span class="slot-label">ボイドフレイムコール</span></div><div class="slot" title="ボイドフレイムコール (justdirethings:coal_t3)"><img class="mc-icon" src="../assets/icons/justdirethings/coal_t3.png" alt="" loading="lazy"><span class="slot-label">ボイドフレイムコール</span></div><div class="slot" title="ボイドフレイムコール (justdirethings:coal_t3)"><img class="mc-icon" src="../assets/icons/justdirethings/coal_t3.png" alt="" loading="lazy"><span class="slot-label">ボイドフレイムコール</span></div><div class="slot" title="ボイドフレイムコール (justdirethings:coal_t3)"><img class="mc-icon" src="../assets/icons/justdirethings/coal_t3.png" alt="" loading="lazy"><span class="slot-label">ボイドフレイムコール</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ボイドフレイムコールブロック (justdirethings:coalblock_t3)">
+            <img class="mc-icon" src="../assets/icons/justdirethings/coalblock_t3.png" alt="" loading="lazy"><span class="slot-label">ボイドフレイムコールブロック</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="木炭 minecraft:charcoal 作業台（不定形） 木炭ブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:charcoal">木炭 ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="justdirethings:charcoal"><img class="mc-icon-sm" src="../assets/icons/justdirethings/charcoal.png" alt="" loading="lazy"><span>木炭ブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:charcoal"><img class="mc-icon-sm" src="../assets/icons/minecraft/charcoal.png" alt="" loading="lazy"><span>木炭 ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ガイドブック patchouli:guide_book 作業台（不定形） プリモジェル浸食体 本">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="patchouli:guide_book">ガイドブック</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="justdirethings:gooblock_tier1"><img class="mc-icon-sm" src="../assets/icons/justdirethings/gooblock_tier1.png" alt="" loading="lazy"><span>プリモジェル浸食体</span></span><span class="item-pill" title="minecraft:book"><img class="mc-icon-sm" src="../assets/icons/minecraft/book.png" alt="" loading="lazy"><span>本</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="patchouli:guide_book"><img class="mc-icon-sm" src="../assets/icons/patchouli/guide_book.png" alt="" loading="lazy"><span>ガイドブック</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="プライマルコール justdirethings:coal_t1 作業台（不定形） プライマルコールブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:coal_t1">プライマルコール ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="justdirethings:coalblock_t1"><img class="mc-icon-sm" src="../assets/icons/justdirethings/coalblock_t1.png" alt="" loading="lazy"><span>プライマルコールブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="justdirethings:coal_t1"><img class="mc-icon-sm" src="../assets/icons/justdirethings/coal_t1.png" alt="" loading="lazy"><span>プライマルコール ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ブレイズエンバー justdirethings:coal_t2 作業台（不定形） ブレイズエンバーブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:coal_t2">ブレイズエンバー ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="justdirethings:coalblock_t2"><img class="mc-icon-sm" src="../assets/icons/justdirethings/coalblock_t2.png" alt="" loading="lazy"><span>ブレイズエンバーブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="justdirethings:coal_t2"><img class="mc-icon-sm" src="../assets/icons/justdirethings/coal_t2.png" alt="" loading="lazy"><span>ブレイズエンバー ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ボイドフレイムコール justdirethings:coal_t3 作業台（不定形） ボイドフレイムコールブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:coal_t3">ボイドフレイムコール ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="justdirethings:coalblock_t3"><img class="mc-icon-sm" src="../assets/icons/justdirethings/coalblock_t3.png" alt="" loading="lazy"><span>ボイドフレイムコールブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="justdirethings:coal_t3"><img class="mc-icon-sm" src="../assets/icons/justdirethings/coal_t3.png" alt="" loading="lazy"><span>ボイドフレイムコール ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="エクリプスエンバー justdirethings:coal_t4 作業台（不定形） エクリプスエンバーブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:coal_t4">エクリプスエンバー ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="justdirethings:coalblock_t4"><img class="mc-icon-sm" src="../assets/icons/justdirethings/coalblock_t4.png" alt="" loading="lazy"><span>エクリプスエンバーブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="justdirethings:coal_t4"><img class="mc-icon-sm" src="../assets/icons/justdirethings/coal_t4.png" alt="" loading="lazy"><span>エクリプスエンバー ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="基本型センサー justdirethings:sensort1 作業台（不定形） 基本型センサー">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:sensort1">基本型センサー</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="justdirethings:sensort1"><img class="mc-icon-sm" src="../assets/icons/justdirethings/sensort1.png" alt="" loading="lazy"><span>基本型センサー</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="justdirethings:sensort1"><img class="mc-icon-sm" src="../assets/icons/justdirethings/sensort1.png" alt="" loading="lazy"><span>基本型センサー</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="発展型センサー justdirethings:sensort2 作業台（不定形） 発展型センサー">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:sensort2">発展型センサー</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="justdirethings:sensort2"><img class="mc-icon-sm" src="../assets/icons/justdirethings/sensort2.png" alt="" loading="lazy"><span>発展型センサー</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="justdirethings:sensort2"><img class="mc-icon-sm" src="../assets/icons/justdirethings/sensort2.png" alt="" loading="lazy"><span>発展型センサー</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="基本型クリック機 justdirethings:clickert1 作業台（不定形） 基本型クリック機">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:clickert1">基本型クリック機</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="justdirethings:clickert1"><img class="mc-icon-sm" src="../assets/icons/justdirethings/clickert1.png" alt="" loading="lazy"><span>基本型クリック機</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="justdirethings:clickert1"><img class="mc-icon-sm" src="../assets/icons/justdirethings/clickert1.png" alt="" loading="lazy"><span>基本型クリック機</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="発展型クリック機 justdirethings:clickert2 作業台（不定形） 発展型クリック機">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:clickert2">発展型クリック機</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="justdirethings:clickert2"><img class="mc-icon-sm" src="../assets/icons/justdirethings/clickert2.png" alt="" loading="lazy"><span>発展型クリック機</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="justdirethings:clickert2"><img class="mc-icon-sm" src="../assets/icons/justdirethings/clickert2.png" alt="" loading="lazy"><span>発展型クリック機</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="基本型ドロッパー justdirethings:droppert1 作業台（不定形） 基本型ドロッパー">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:droppert1">基本型ドロッパー</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="justdirethings:droppert1"><img class="mc-icon-sm" src="../assets/icons/justdirethings/droppert1.png" alt="" loading="lazy"><span>基本型ドロッパー</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="justdirethings:droppert1"><img class="mc-icon-sm" src="../assets/icons/justdirethings/droppert1.png" alt="" loading="lazy"><span>基本型ドロッパー</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="発展型ドロッパー justdirethings:droppert2 作業台（不定形） 発展型ドロッパー">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:droppert2">発展型ドロッパー</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="justdirethings:droppert2"><img class="mc-icon-sm" src="../assets/icons/justdirethings/droppert2.png" alt="" loading="lazy"><span>発展型ドロッパー</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="justdirethings:droppert2"><img class="mc-icon-sm" src="../assets/icons/justdirethings/droppert2.png" alt="" loading="lazy"><span>発展型ドロッパー</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="セレスティジェム justdirethings:celestigem 作業台（不定形） セレスティジェムブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:celestigem">セレスティジェム ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="justdirethings:celestigem_block"><img class="mc-icon-sm" src="../assets/icons/justdirethings/celestigem_block.png" alt="" loading="lazy"><span>セレスティジェムブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="justdirethings:celestigem"><img class="mc-icon-sm" src="../assets/icons/justdirethings/celestigem.png" alt="" loading="lazy"><span>セレスティジェム ×9</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="ブレイズゴールドの斧 justdirethings:blazegold_axe 鍛冶台（強化） フェリコアの斧 ブレイズゴールドインゴット 鍛冶型:ブレイズゴールド">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:blazegold_axe">ブレイズゴールドの斧</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="justdirethings:ferricore_axe"><img class="mc-icon-sm" src="../assets/icons/justdirethings/ferricore_axe.png" alt="" loading="lazy"><span>フェリコアの斧</span></span><span class="item-pill" title="justdirethings:blazegold_ingot"><img class="mc-icon-sm" src="../assets/icons/justdirethings/blazegold_ingot.png" alt="" loading="lazy"><span>ブレイズゴールドインゴット</span></span><span class="item-pill" title="justdirethings:template_blazegold"><img class="mc-icon-sm" src="../assets/icons/justdirethings/template_blazegold.png" alt="" loading="lazy"><span>鍛冶型:ブレイズゴールド</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="justdirethings:blazegold_axe"><img class="mc-icon-sm" src="../assets/icons/justdirethings/blazegold_axe.png" alt="" loading="lazy"><span>ブレイズゴールドの斧</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="ブレイズゴールドのクワ justdirethings:blazegold_hoe 鍛冶台（強化） フェリコアのクワ ブレイズゴールドインゴット 鍛冶型:ブレイズゴールド">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:blazegold_hoe">ブレイズゴールドのクワ</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="justdirethings:ferricore_hoe"><img class="mc-icon-sm" src="../assets/icons/justdirethings/ferricore_hoe.png" alt="" loading="lazy"><span>フェリコアのクワ</span></span><span class="item-pill" title="justdirethings:blazegold_ingot"><img class="mc-icon-sm" src="../assets/icons/justdirethings/blazegold_ingot.png" alt="" loading="lazy"><span>ブレイズゴールドインゴット</span></span><span class="item-pill" title="justdirethings:template_blazegold"><img class="mc-icon-sm" src="../assets/icons/justdirethings/template_blazegold.png" alt="" loading="lazy"><span>鍛冶型:ブレイズゴールド</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="justdirethings:blazegold_hoe"><img class="mc-icon-sm" src="../assets/icons/justdirethings/blazegold_hoe.png" alt="" loading="lazy"><span>ブレイズゴールドのクワ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="ブレイズゴールドの弓 justdirethings:bow_blazegold 鍛冶台（強化） フェリコアの弓 ブレイズゴールドインゴット 鍛冶型:ブレイズゴールド">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:bow_blazegold">ブレイズゴールドの弓</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="justdirethings:bow_ferricore"><img class="mc-icon-sm" src="../assets/icons/justdirethings/bow_ferricore.png" alt="" loading="lazy"><span>フェリコアの弓</span></span><span class="item-pill" title="justdirethings:blazegold_ingot"><img class="mc-icon-sm" src="../assets/icons/justdirethings/blazegold_ingot.png" alt="" loading="lazy"><span>ブレイズゴールドインゴット</span></span><span class="item-pill" title="justdirethings:template_blazegold"><img class="mc-icon-sm" src="../assets/icons/justdirethings/template_blazegold.png" alt="" loading="lazy"><span>鍛冶型:ブレイズゴールド</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="justdirethings:bow_blazegold"><img class="mc-icon-sm" src="../assets/icons/justdirethings/bow_blazegold.png" alt="" loading="lazy"><span>ブレイズゴールドの弓</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="セレスティジェムの弓 justdirethings:bow_celestigem 鍛冶台（強化） ブレイズゴールドの弓 セレスティジェム 鍛冶型:セレスティジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:bow_celestigem">セレスティジェムの弓</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="justdirethings:bow_blazegold"><img class="mc-icon-sm" src="../assets/icons/justdirethings/bow_blazegold.png" alt="" loading="lazy"><span>ブレイズゴールドの弓</span></span><span class="item-pill" title="justdirethings:celestigem"><img class="mc-icon-sm" src="../assets/icons/justdirethings/celestigem.png" alt="" loading="lazy"><span>セレスティジェム</span></span><span class="item-pill" title="justdirethings:template_celestigem"><img class="mc-icon-sm" src="../assets/icons/justdirethings/template_celestigem.png" alt="" loading="lazy"><span>鍛冶型:セレスティジェム</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="justdirethings:bow_celestigem"><img class="mc-icon-sm" src="../assets/icons/justdirethings/bow_celestigem.png" alt="" loading="lazy"><span>セレスティジェムの弓</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="セレスティジェムの斧 justdirethings:celestigem_axe 鍛冶台（強化） ブレイズゴールドの斧 セレスティジェム 鍛冶型:セレスティジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:celestigem_axe">セレスティジェムの斧</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="justdirethings:blazegold_axe"><img class="mc-icon-sm" src="../assets/icons/justdirethings/blazegold_axe.png" alt="" loading="lazy"><span>ブレイズゴールドの斧</span></span><span class="item-pill" title="justdirethings:celestigem"><img class="mc-icon-sm" src="../assets/icons/justdirethings/celestigem.png" alt="" loading="lazy"><span>セレスティジェム</span></span><span class="item-pill" title="justdirethings:template_celestigem"><img class="mc-icon-sm" src="../assets/icons/justdirethings/template_celestigem.png" alt="" loading="lazy"><span>鍛冶型:セレスティジェム</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="justdirethings:celestigem_axe"><img class="mc-icon-sm" src="../assets/icons/justdirethings/celestigem_axe.png" alt="" loading="lazy"><span>セレスティジェムの斧</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="セレスティジェムのクワ justdirethings:celestigem_hoe 鍛冶台（強化） ブレイズゴールドのクワ セレスティジェム 鍛冶型:セレスティジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:celestigem_hoe">セレスティジェムのクワ</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="justdirethings:blazegold_hoe"><img class="mc-icon-sm" src="../assets/icons/justdirethings/blazegold_hoe.png" alt="" loading="lazy"><span>ブレイズゴールドのクワ</span></span><span class="item-pill" title="justdirethings:celestigem"><img class="mc-icon-sm" src="../assets/icons/justdirethings/celestigem.png" alt="" loading="lazy"><span>セレスティジェム</span></span><span class="item-pill" title="justdirethings:template_celestigem"><img class="mc-icon-sm" src="../assets/icons/justdirethings/template_celestigem.png" alt="" loading="lazy"><span>鍛冶型:セレスティジェム</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="justdirethings:celestigem_hoe"><img class="mc-icon-sm" src="../assets/icons/justdirethings/celestigem_hoe.png" alt="" loading="lazy"><span>セレスティジェムのクワ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="ブレイズゴールドのブーツ justdirethings:blazegold_boots 鍛冶台（強化） フェリコアのブーツ ブレイズゴールドインゴット 鍛冶型:ブレイズゴールド">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:blazegold_boots">ブレイズゴールドのブーツ</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="justdirethings:ferricore_boots"><img class="mc-icon-sm" src="../assets/icons/justdirethings/ferricore_boots.png" alt="" loading="lazy"><span>フェリコアのブーツ</span></span><span class="item-pill" title="justdirethings:blazegold_ingot"><img class="mc-icon-sm" src="../assets/icons/justdirethings/blazegold_ingot.png" alt="" loading="lazy"><span>ブレイズゴールドインゴット</span></span><span class="item-pill" title="justdirethings:template_blazegold"><img class="mc-icon-sm" src="../assets/icons/justdirethings/template_blazegold.png" alt="" loading="lazy"><span>鍛冶型:ブレイズゴールド</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="justdirethings:blazegold_boots"><img class="mc-icon-sm" src="../assets/icons/justdirethings/blazegold_boots.png" alt="" loading="lazy"><span>ブレイズゴールドのブーツ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="ブレイズゴールドの剣 justdirethings:blazegold_sword 鍛冶台（強化） フェリコアの剣 ブレイズゴールドインゴット 鍛冶型:ブレイズゴールド">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:blazegold_sword">ブレイズゴールドの剣</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="justdirethings:ferricore_sword"><img class="mc-icon-sm" src="../assets/icons/justdirethings/ferricore_sword.png" alt="" loading="lazy"><span>フェリコアの剣</span></span><span class="item-pill" title="justdirethings:blazegold_ingot"><img class="mc-icon-sm" src="../assets/icons/justdirethings/blazegold_ingot.png" alt="" loading="lazy"><span>ブレイズゴールドインゴット</span></span><span class="item-pill" title="justdirethings:template_blazegold"><img class="mc-icon-sm" src="../assets/icons/justdirethings/template_blazegold.png" alt="" loading="lazy"><span>鍛冶型:ブレイズゴールド</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="justdirethings:blazegold_sword"><img class="mc-icon-sm" src="../assets/icons/justdirethings/blazegold_sword.png" alt="" loading="lazy"><span>ブレイズゴールドの剣</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="ブレイズゴールドのヘルメット justdirethings:blazegold_helmet 鍛冶台（強化） フェリコアのヘルメット ブレイズゴールドインゴット 鍛冶型:ブレイズゴールド">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:blazegold_helmet">ブレイズゴールドのヘルメット</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="justdirethings:ferricore_helmet"><img class="mc-icon-sm" src="../assets/icons/justdirethings/ferricore_helmet.png" alt="" loading="lazy"><span>フェリコアのヘルメット</span></span><span class="item-pill" title="justdirethings:blazegold_ingot"><img class="mc-icon-sm" src="../assets/icons/justdirethings/blazegold_ingot.png" alt="" loading="lazy"><span>ブレイズゴールドインゴット</span></span><span class="item-pill" title="justdirethings:template_blazegold"><img class="mc-icon-sm" src="../assets/icons/justdirethings/template_blazegold.png" alt="" loading="lazy"><span>鍛冶型:ブレイズゴールド</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="justdirethings:blazegold_helmet"><img class="mc-icon-sm" src="../assets/icons/justdirethings/blazegold_helmet.png" alt="" loading="lazy"><span>ブレイズゴールドのヘルメット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="ブレイズゴールドのシャベル justdirethings:blazegold_shovel 鍛冶台（強化） フェリコアのシャベル ブレイズゴールドインゴット 鍛冶型:ブレイズゴールド">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:blazegold_shovel">ブレイズゴールドのシャベル</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="justdirethings:ferricore_shovel"><img class="mc-icon-sm" src="../assets/icons/justdirethings/ferricore_shovel.png" alt="" loading="lazy"><span>フェリコアのシャベル</span></span><span class="item-pill" title="justdirethings:blazegold_ingot"><img class="mc-icon-sm" src="../assets/icons/justdirethings/blazegold_ingot.png" alt="" loading="lazy"><span>ブレイズゴールドインゴット</span></span><span class="item-pill" title="justdirethings:template_blazegold"><img class="mc-icon-sm" src="../assets/icons/justdirethings/template_blazegold.png" alt="" loading="lazy"><span>鍛冶型:ブレイズゴールド</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="justdirethings:blazegold_shovel"><img class="mc-icon-sm" src="../assets/icons/justdirethings/blazegold_shovel.png" alt="" loading="lazy"><span>ブレイズゴールドのシャベル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="エクリプス合金の弓 justdirethings:bow_eclipsealloy 鍛冶台（強化） セレスティジェムの弓 エクリプス合金インゴット 鍛冶型:エクリプス合金">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:bow_eclipsealloy">エクリプス合金の弓</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="justdirethings:bow_celestigem"><img class="mc-icon-sm" src="../assets/icons/justdirethings/bow_celestigem.png" alt="" loading="lazy"><span>セレスティジェムの弓</span></span><span class="item-pill" title="justdirethings:eclipsealloy_ingot"><img class="mc-icon-sm" src="../assets/icons/justdirethings/eclipsealloy_ingot.png" alt="" loading="lazy"><span>エクリプス合金インゴット</span></span><span class="item-pill" title="justdirethings:template_eclipsealloy"><img class="mc-icon-sm" src="../assets/icons/justdirethings/template_eclipsealloy.png" alt="" loading="lazy"><span>鍛冶型:エクリプス合金</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="justdirethings:bow_eclipsealloy"><img class="mc-icon-sm" src="../assets/icons/justdirethings/bow_eclipsealloy.png" alt="" loading="lazy"><span>エクリプス合金の弓</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="セレスティジェムのブーツ justdirethings:celestigem_boots 鍛冶台（強化） ブレイズゴールドのブーツ セレスティジェム 鍛冶型:セレスティジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:celestigem_boots">セレスティジェムのブーツ</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="justdirethings:blazegold_boots"><img class="mc-icon-sm" src="../assets/icons/justdirethings/blazegold_boots.png" alt="" loading="lazy"><span>ブレイズゴールドのブーツ</span></span><span class="item-pill" title="justdirethings:celestigem"><img class="mc-icon-sm" src="../assets/icons/justdirethings/celestigem.png" alt="" loading="lazy"><span>セレスティジェム</span></span><span class="item-pill" title="justdirethings:template_celestigem"><img class="mc-icon-sm" src="../assets/icons/justdirethings/template_celestigem.png" alt="" loading="lazy"><span>鍛冶型:セレスティジェム</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="justdirethings:celestigem_boots"><img class="mc-icon-sm" src="../assets/icons/justdirethings/celestigem_boots.png" alt="" loading="lazy"><span>セレスティジェムのブーツ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="セレスティジェムの剣 justdirethings:celestigem_sword 鍛冶台（強化） ブレイズゴールドの剣 セレスティジェム 鍛冶型:セレスティジェム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:celestigem_sword">セレスティジェムの剣</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="justdirethings:blazegold_sword"><img class="mc-icon-sm" src="../assets/icons/justdirethings/blazegold_sword.png" alt="" loading="lazy"><span>ブレイズゴールドの剣</span></span><span class="item-pill" title="justdirethings:celestigem"><img class="mc-icon-sm" src="../assets/icons/justdirethings/celestigem.png" alt="" loading="lazy"><span>セレスティジェム</span></span><span class="item-pill" title="justdirethings:template_celestigem"><img class="mc-icon-sm" src="../assets/icons/justdirethings/template_celestigem.png" alt="" loading="lazy"><span>鍛冶型:セレスティジェム</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="justdirethings:celestigem_sword"><img class="mc-icon-sm" src="../assets/icons/justdirethings/celestigem_sword.png" alt="" loading="lazy"><span>セレスティジェムの剣</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="paxel" data-search="セレスティジェムのパクセル justdirethings:celestigem_paxel paxel セレスティジェムの斧 セレスティジェムのシャベル セレスティジェムのツルハシ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:celestigem_paxel">セレスティジェムのパクセル</span>
+        <span class="badge">paxel</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="justdirethings:celestigem_axe"><img class="mc-icon-sm" src="../assets/icons/justdirethings/celestigem_axe.png" alt="" loading="lazy"><span>セレスティジェムの斧</span></span><span class="item-pill" title="justdirethings:celestigem_shovel"><img class="mc-icon-sm" src="../assets/icons/justdirethings/celestigem_shovel.png" alt="" loading="lazy"><span>セレスティジェムのシャベル</span></span><span class="item-pill" title="justdirethings:celestigem_pickaxe"><img class="mc-icon-sm" src="../assets/icons/justdirethings/celestigem_pickaxe.png" alt="" loading="lazy"><span>セレスティジェムのツルハシ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="justdirethings:celestigem_paxel"><img class="mc-icon-sm" src="../assets/icons/justdirethings/celestigem_paxel.png" alt="" loading="lazy"><span>セレスティジェムのパクセル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="paxel" data-search="エクリプス合金のパクセル justdirethings:eclipsealloy_paxel paxel エクリプス合金の斧 エクリプス合金のシャベル エクリプス合金のツルハシ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:eclipsealloy_paxel">エクリプス合金のパクセル</span>
+        <span class="badge">paxel</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="justdirethings:eclipsealloy_axe"><img class="mc-icon-sm" src="../assets/icons/justdirethings/eclipsealloy_axe.png" alt="" loading="lazy"><span>エクリプス合金の斧</span></span><span class="item-pill" title="justdirethings:eclipsealloy_shovel"><img class="mc-icon-sm" src="../assets/icons/justdirethings/eclipsealloy_shovel.png" alt="" loading="lazy"><span>エクリプス合金のシャベル</span></span><span class="item-pill" title="justdirethings:eclipsealloy_pickaxe"><img class="mc-icon-sm" src="../assets/icons/justdirethings/eclipsealloy_pickaxe.png" alt="" loading="lazy"><span>エクリプス合金のツルハシ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="justdirethings:eclipsealloy_paxel"><img class="mc-icon-sm" src="../assets/icons/justdirethings/eclipsealloy_paxel.png" alt="" loading="lazy"><span>エクリプス合金のパクセル</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="ブレイズゴールドインゴット justdirethings:blazegold_ingot 溶鉱炉 ブレイズゴールドの原石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:blazegold_ingot">ブレイズゴールドインゴット</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="justdirethings:raw_blazegold"><img class="mc-icon-sm" src="../assets/icons/justdirethings/raw_blazegold.png" alt="" loading="lazy"><span>ブレイズゴールドの原石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="justdirethings:blazegold_ingot"><img class="mc-icon-sm" src="../assets/icons/justdirethings/blazegold_ingot.png" alt="" loading="lazy"><span>ブレイズゴールドインゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="フェリコアインゴット justdirethings:ferricore_ingot 溶鉱炉 フェリコアの原石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:ferricore_ingot">フェリコアインゴット</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="justdirethings:raw_ferricore"><img class="mc-icon-sm" src="../assets/icons/justdirethings/raw_ferricore.png" alt="" loading="lazy"><span>フェリコアの原石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="justdirethings:ferricore_ingot"><img class="mc-icon-sm" src="../assets/icons/justdirethings/ferricore_ingot.png" alt="" loading="lazy"><span>フェリコアインゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="エクリプス合金インゴット justdirethings:eclipsealloy_ingot 溶鉱炉 エクリプス合金の原石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:eclipsealloy_ingot">エクリプス合金インゴット</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="justdirethings:raw_eclipsealloy"><img class="mc-icon-sm" src="../assets/icons/justdirethings/raw_eclipsealloy.png" alt="" loading="lazy"><span>エクリプス合金の原石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="justdirethings:eclipsealloy_ingot"><img class="mc-icon-sm" src="../assets/icons/justdirethings/eclipsealloy_ingot.png" alt="" loading="lazy"><span>エクリプス合金インゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="ブレイズゴールドインゴット justdirethings:blazegold_ingot かまど精錬 ブレイズゴールドの原石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:blazegold_ingot">ブレイズゴールドインゴット</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="justdirethings:raw_blazegold"><img class="mc-icon-sm" src="../assets/icons/justdirethings/raw_blazegold.png" alt="" loading="lazy"><span>ブレイズゴールドの原石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="justdirethings:blazegold_ingot"><img class="mc-icon-sm" src="../assets/icons/justdirethings/blazegold_ingot.png" alt="" loading="lazy"><span>ブレイズゴールドインゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="フェリコアインゴット justdirethings:ferricore_ingot かまど精錬 フェリコアの原石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:ferricore_ingot">フェリコアインゴット</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="justdirethings:raw_ferricore"><img class="mc-icon-sm" src="../assets/icons/justdirethings/raw_ferricore.png" alt="" loading="lazy"><span>フェリコアの原石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="justdirethings:ferricore_ingot"><img class="mc-icon-sm" src="../assets/icons/justdirethings/ferricore_ingot.png" alt="" loading="lazy"><span>フェリコアインゴット</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="エクリプス合金インゴット justdirethings:eclipsealloy_ingot かまど精錬 エクリプス合金の原石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="justdirethings:eclipsealloy_ingot">エクリプス合金インゴット</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="justdirethings:raw_eclipsealloy"><img class="mc-icon-sm" src="../assets/icons/justdirethings/raw_eclipsealloy.png" alt="" loading="lazy"><span>エクリプス合金の原石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="justdirethings:eclipsealloy_ingot"><img class="mc-icon-sm" src="../assets/icons/justdirethings/eclipsealloy_ingot.png" alt="" loading="lazy"><span>エクリプス合金インゴット</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="actuallyadditions.html">Actually Additions</a><a class="chip" href="advancedperipherals.html">Advanced Peripherals</a><a class="chip" href="computercraft.html">CC: Tweaked</a><a class="chip" href="cfm_wap.html">CFM Refurbished: Watt about Power?</a><a class="chip" href="cognition.html">Cognition</a><a class="chip" href="compactmachines.html">Compact Machines</a><a class="chip" href="create.html">Create</a><a class="chip" href="createaddition.html">Create Crafts &amp; Additions</a><a class="chip" href="createdeco.html">Create Deco</a><a class="chip" href="createcasing.html">Create Encased</a><a class="chip" href="createultimine.html">Create Ultimine</a><a class="chip" href="bellsandwhistles.html">Create: Bells &amp; Whistles</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

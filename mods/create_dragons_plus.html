@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create: Dragons Plus | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 技術・工業（機械・電力） / <strong>Create: Dragons Plus</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">技術・工業（機械・電力）</span>
+      <h1>Create: Dragons Plus</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">DragonsPlus製Createアドオン群の共通基盤ライブラリ</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>create_dragons_plus</code></div>
+        <div class="meta-item"><span>バージョン</span><code>1.11.8b</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>123 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>create</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>CreateDragonsPlus-1.11.8b.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 29 / 123 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 123 件のうち、代表的な 29 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">29</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="Create: ミキサー">Create: ミキサー (12)</button><button class="chip type-chip" data-type="ending">ending (7)</button><button class="chip type-chip" data-type="freezing">freezing (4)</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (3)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (1)</button><button class="chip type-chip" data-type="Create: 排液">Create: 排液 (1)</button><button class="chip type-chip" data-type="Create: 注液機">Create: 注液機 (1)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="fragile fluid tank create_dragons_plus:fragile_fluid_tank 作業台（定形） 銅の板 金インゴット barrel 金インゴット 銅の板">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="create_dragons_plus:fragile_fluid_tank">Fragile Fluid Tank</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="銅の板 (create:copper_sheet)"><img class="mc-icon" src="../assets/icons/create/copper_sheet.png" alt="" loading="lazy"><span class="slot-label">銅の板</span></div><div class="slot empty"></div><div class="slot" title="金インゴット (minecraft:gold_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="Barrel (minecraft:barrel)"><img class="mc-icon" src="../assets/icons/minecraft/barrel.png" alt="" loading="lazy"><span class="slot-label">Barrel</span></div><div class="slot" title="金インゴット (minecraft:gold_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot empty"></div><div class="slot" title="銅の板 (create:copper_sheet)"><img class="mc-icon" src="../assets/icons/create/copper_sheet.png" alt="" loading="lazy"><span class="slot-label">銅の板</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Fragile Fluid Tank (create_dragons_plus:fragile_fluid_tank)">
+            <img class="mc-icon" src="../assets/icons/create_dragons_plus/fragile_fluid_tank.png" alt="" loading="lazy"><span class="slot-label">Fragile Fluid Tank</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="levitite fragile fluid tank create_dragons_plus:levitite_fragile_fluid_tank 作業台（定形） fragile fluid tank fragile fluid tank fragile fluid tank fragile fluid tank levitite blend bucket fragile fluid tank fragile fluid tank fragile fluid tank fragile fluid tank">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="create_dragons_plus:levitite_fragile_fluid_tank">Levitite Fragile Fluid Tank ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Fragile Fluid Tank (create_dragons_plus:fragile_fluid_tank)"><img class="mc-icon" src="../assets/icons/create_dragons_plus/fragile_fluid_tank.png" alt="" loading="lazy"><span class="slot-label">Fragile Fluid Tank</span></div><div class="slot" title="Fragile Fluid Tank (create_dragons_plus:fragile_fluid_tank)"><img class="mc-icon" src="../assets/icons/create_dragons_plus/fragile_fluid_tank.png" alt="" loading="lazy"><span class="slot-label">Fragile Fluid Tank</span></div><div class="slot" title="Fragile Fluid Tank (create_dragons_plus:fragile_fluid_tank)"><img class="mc-icon" src="../assets/icons/create_dragons_plus/fragile_fluid_tank.png" alt="" loading="lazy"><span class="slot-label">Fragile Fluid Tank</span></div><div class="slot" title="Fragile Fluid Tank (create_dragons_plus:fragile_fluid_tank)"><img class="mc-icon" src="../assets/icons/create_dragons_plus/fragile_fluid_tank.png" alt="" loading="lazy"><span class="slot-label">Fragile Fluid Tank</span></div><div class="slot" title="Levitite Blend Bucket (aeronautics:levitite_blend_bucket)"><span class="slot-label">Levitite Blend Bucket</span></div><div class="slot" title="Fragile Fluid Tank (create_dragons_plus:fragile_fluid_tank)"><img class="mc-icon" src="../assets/icons/create_dragons_plus/fragile_fluid_tank.png" alt="" loading="lazy"><span class="slot-label">Fragile Fluid Tank</span></div><div class="slot" title="Fragile Fluid Tank (create_dragons_plus:fragile_fluid_tank)"><img class="mc-icon" src="../assets/icons/create_dragons_plus/fragile_fluid_tank.png" alt="" loading="lazy"><span class="slot-label">Fragile Fluid Tank</span></div><div class="slot" title="Fragile Fluid Tank (create_dragons_plus:fragile_fluid_tank)"><img class="mc-icon" src="../assets/icons/create_dragons_plus/fragile_fluid_tank.png" alt="" loading="lazy"><span class="slot-label">Fragile Fluid Tank</span></div><div class="slot" title="Fragile Fluid Tank (create_dragons_plus:fragile_fluid_tank)"><img class="mc-icon" src="../assets/icons/create_dragons_plus/fragile_fluid_tank.png" alt="" loading="lazy"><span class="slot-label">Fragile Fluid Tank</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="Levitite Fragile Fluid Tank ×8 (create_dragons_plus:levitite_fragile_fluid_tank)">
+            <img class="mc-icon" src="../assets/icons/create_dragons_plus/levitite_fragile_fluid_tank.png" alt="" loading="lazy"><span class="slot-label">Levitite Fragile Fluid Tank ×8</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="鍛冶型 create_dragons_plus:blaze_upgrade_smithing_template 作業台（定形） ブレイズロッド 鍛冶型 ブレイズロッド ブレイズロッド netherrack ブレイズロッド ブレイズロッド ブレイズロッド ブレイズロッド">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="create_dragons_plus:blaze_upgrade_smithing_template">鍛冶型 ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ブレイズロッド (minecraft:blaze_rod)"><img class="mc-icon" src="../assets/icons/minecraft/blaze_rod.png" alt="" loading="lazy"><span class="slot-label">ブレイズロッド</span></div><div class="slot" title="鍛冶型 (create_dragons_plus:blaze_upgrade_smithing_template)"><img class="mc-icon" src="../assets/icons/create_dragons_plus/blaze_upgrade_smithing_template.png" alt="" loading="lazy"><span class="slot-label">鍛冶型</span></div><div class="slot" title="ブレイズロッド (minecraft:blaze_rod)"><img class="mc-icon" src="../assets/icons/minecraft/blaze_rod.png" alt="" loading="lazy"><span class="slot-label">ブレイズロッド</span></div><div class="slot" title="ブレイズロッド (minecraft:blaze_rod)"><img class="mc-icon" src="../assets/icons/minecraft/blaze_rod.png" alt="" loading="lazy"><span class="slot-label">ブレイズロッド</span></div><div class="slot" title="Netherrack (minecraft:netherrack)"><img class="mc-icon" src="../assets/icons/minecraft/netherrack.png" alt="" loading="lazy"><span class="slot-label">Netherrack</span></div><div class="slot" title="ブレイズロッド (minecraft:blaze_rod)"><img class="mc-icon" src="../assets/icons/minecraft/blaze_rod.png" alt="" loading="lazy"><span class="slot-label">ブレイズロッド</span></div><div class="slot" title="ブレイズロッド (minecraft:blaze_rod)"><img class="mc-icon" src="../assets/icons/minecraft/blaze_rod.png" alt="" loading="lazy"><span class="slot-label">ブレイズロッド</span></div><div class="slot" title="ブレイズロッド (minecraft:blaze_rod)"><img class="mc-icon" src="../assets/icons/minecraft/blaze_rod.png" alt="" loading="lazy"><span class="slot-label">ブレイズロッド</span></div><div class="slot" title="ブレイズロッド (minecraft:blaze_rod)"><img class="mc-icon" src="../assets/icons/minecraft/blaze_rod.png" alt="" loading="lazy"><span class="slot-label">ブレイズロッド</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="鍛冶型 ×2 (create_dragons_plus:blaze_upgrade_smithing_template)">
+            <img class="mc-icon" src="../assets/icons/create_dragons_plus/blaze_upgrade_smithing_template.png" alt="" loading="lazy"><span class="slot-label">鍛冶型 ×2</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="液体ハッチ create_dragons_plus:fluid_hatch 作業台（不定形） 銅インゴット アイテム排液口">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="create_dragons_plus:fluid_hatch">液体ハッチ</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:ingots/copper"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span>銅インゴット</span></span><span class="item-pill" title="create:item_drain"><img class="mc-icon-sm" src="../assets/icons/create/item_drain.png" alt="" loading="lazy"><span>アイテム排液口</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="create_dragons_plus:fluid_hatch"><img class="mc-icon-sm" src="../assets/icons/create_dragons_plus/fluid_hatch.png" alt="" loading="lazy"><span>液体ハッチ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: ミキサー" data-search="tan dye dye_depot:tan_dye create: ミキサー dye depot tan dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="dye_depot:tan_dye">Tan Dye</span>
+        <span class="badge">Create: ミキサー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="create_dragons_plus:dye_depot_tan_dye"><img class="mc-icon-sm" src="../assets/icons/create_dragons_plus/dye_depot_tan_dye.png" alt="" loading="lazy"><span>Dye Depot Tan Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="dye_depot:tan_dye"><span>Tan Dye</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: ミキサー" data-search="red dye minecraft:red_dye create: ミキサー 赤色の液体染料">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:red_dye">Red Dye</span>
+        <span class="badge">Create: ミキサー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="create_dragons_plus:red_dye"><img class="mc-icon-sm" src="../assets/icons/create_dragons_plus/red_dye.png" alt="" loading="lazy"><span>赤色の液体染料</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:red_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/red_dye.png" alt="" loading="lazy"><span>Red Dye</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: ミキサー" data-search="aqua dye dye_depot:aqua_dye create: ミキサー dye depot aqua dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="dye_depot:aqua_dye">Aqua Dye</span>
+        <span class="badge">Create: ミキサー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="create_dragons_plus:dye_depot_aqua_dye"><img class="mc-icon-sm" src="../assets/icons/create_dragons_plus/dye_depot_aqua_dye.png" alt="" loading="lazy"><span>Dye Depot Aqua Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="dye_depot:aqua_dye"><span>Aqua Dye</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: ミキサー" data-search="mint dye dye_depot:mint_dye create: ミキサー dye depot mint dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="dye_depot:mint_dye">Mint Dye</span>
+        <span class="badge">Create: ミキサー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="create_dragons_plus:dye_depot_mint_dye"><img class="mc-icon-sm" src="../assets/icons/create_dragons_plus/dye_depot_mint_dye.png" alt="" loading="lazy"><span>Dye Depot Mint Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="dye_depot:mint_dye"><span>Mint Dye</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: ミキサー" data-search="navy dye dye_depot:navy_dye create: ミキサー dye depot navy dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="dye_depot:navy_dye">Navy Dye</span>
+        <span class="badge">Create: ミキサー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="create_dragons_plus:dye_depot_navy_dye"><img class="mc-icon-sm" src="../assets/icons/create_dragons_plus/dye_depot_navy_dye.png" alt="" loading="lazy"><span>Dye Depot Navy Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="dye_depot:navy_dye"><span>Navy Dye</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: ミキサー" data-search="rose dye dye_depot:rose_dye create: ミキサー dye depot rose dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="dye_depot:rose_dye">Rose Dye</span>
+        <span class="badge">Create: ミキサー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="create_dragons_plus:dye_depot_rose_dye"><img class="mc-icon-sm" src="../assets/icons/create_dragons_plus/dye_depot_rose_dye.png" alt="" loading="lazy"><span>Dye Depot Rose Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="dye_depot:rose_dye"><span>Rose Dye</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: ミキサー" data-search="teal dye dye_depot:teal_dye create: ミキサー dye depot teal dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="dye_depot:teal_dye">Teal Dye</span>
+        <span class="badge">Create: ミキサー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="create_dragons_plus:dye_depot_teal_dye"><img class="mc-icon-sm" src="../assets/icons/create_dragons_plus/dye_depot_teal_dye.png" alt="" loading="lazy"><span>Dye Depot Teal Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="dye_depot:teal_dye"><span>Teal Dye</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: ミキサー" data-search="mint dye dyenamics:mint_dye create: ミキサー dyenamics mint dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="dyenamics:mint_dye">Mint Dye</span>
+        <span class="badge">Create: ミキサー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="create_dragons_plus:dyenamics_mint_dye"><img class="mc-icon-sm" src="../assets/icons/create_dragons_plus/dyenamics_mint_dye.png" alt="" loading="lazy"><span>Dyenamics Mint Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="dyenamics:mint_dye"><span>Mint Dye</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: ミキサー" data-search="navy dye dyenamics:navy_dye create: ミキサー dyenamics navy dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="dyenamics:navy_dye">Navy Dye</span>
+        <span class="badge">Create: ミキサー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="create_dragons_plus:dyenamics_navy_dye"><img class="mc-icon-sm" src="../assets/icons/create_dragons_plus/dyenamics_navy_dye.png" alt="" loading="lazy"><span>Dyenamics Navy Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="dyenamics:navy_dye"><span>Navy Dye</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: ミキサー" data-search="rose dye dyenamics:rose_dye create: ミキサー dyenamics rose dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="dyenamics:rose_dye">Rose Dye</span>
+        <span class="badge">Create: ミキサー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="create_dragons_plus:dyenamics_rose_dye"><img class="mc-icon-sm" src="../assets/icons/create_dragons_plus/dyenamics_rose_dye.png" alt="" loading="lazy"><span>Dyenamics Rose Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="dyenamics:rose_dye"><span>Rose Dye</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: ミキサー" data-search="wine dye dyenamics:wine_dye create: ミキサー dyenamics wine dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="dyenamics:wine_dye">Wine Dye</span>
+        <span class="badge">Create: ミキサー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="create_dragons_plus:dyenamics_wine_dye"><img class="mc-icon-sm" src="../assets/icons/create_dragons_plus/dyenamics_wine_dye.png" alt="" loading="lazy"><span>Dyenamics Wine Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="dyenamics:wine_dye"><span>Wine Dye</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: ミキサー" data-search="blue dye minecraft:blue_dye create: ミキサー 青色の液体染料">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:blue_dye">Blue Dye</span>
+        <span class="badge">Create: ミキサー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="create_dragons_plus:blue_dye"><img class="mc-icon-sm" src="../assets/icons/create_dragons_plus/blue_dye.png" alt="" loading="lazy"><span>青色の液体染料</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:blue_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/blue_dye.png" alt="" loading="lazy"><span>Blue Dye</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 排液" data-search="ガラス瓶 minecraft:glass_bottle create: 排液 dragon breath">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:glass_bottle">ガラス瓶</span>
+        <span class="badge">Create: 排液</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:dragon_breath"><img class="mc-icon-sm" src="../assets/icons/minecraft/dragon_breath.png" alt="" loading="lazy"><span>Dragon Breath</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:glass_bottle"><img class="mc-icon-sm" src="../assets/icons/minecraft/glass_bottle.png" alt="" loading="lazy"><span>ガラス瓶</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 注液機" data-search="dragon breath minecraft:dragon_breath create: 注液機 ガラス瓶 液体ドラゴンブレス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:dragon_breath">Dragon Breath</span>
+        <span class="badge">Create: 注液機</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:glass_bottle"><img class="mc-icon-sm" src="../assets/icons/minecraft/glass_bottle.png" alt="" loading="lazy"><span>ガラス瓶</span></span><span class="item-pill" title="create_dragons_plus:dragon_breath"><img class="mc-icon-sm" src="../assets/icons/create_dragons_plus/dragon_breath.png" alt="" loading="lazy"><span>液体ドラゴンブレス</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:dragon_breath"><img class="mc-icon-sm" src="../assets/icons/minecraft/dragon_breath.png" alt="" loading="lazy"><span>Dragon Breath</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="ending" data-search="end stone minecraft:end_stone ending 丸石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:end_stone">End Stone</span>
+        <span class="badge">ending</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:cobblestone"><img class="mc-icon-sm" src="../assets/icons/minecraft/cobblestone.png" alt="" loading="lazy"><span>丸石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:end_stone"><img class="mc-icon-sm" src="../assets/icons/minecraft/end_stone.png" alt="" loading="lazy"><span>End Stone</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="ending" data-search="chorus fruit minecraft:chorus_fruit ending リンゴ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:chorus_fruit">Chorus Fruit</span>
+        <span class="badge">ending</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:apple"><img class="mc-icon-sm" src="../assets/icons/minecraft/apple.png" alt="" loading="lazy"><span>リンゴ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:chorus_fruit"><img class="mc-icon-sm" src="../assets/icons/minecraft/chorus_fruit.png" alt="" loading="lazy"><span>Chorus Fruit</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="ending" data-search="end stone bricks minecraft:end_stone_bricks ending stone bricks">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:end_stone_bricks">End Stone Bricks</span>
+        <span class="badge">ending</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:stone_bricks"><img class="mc-icon-sm" src="../assets/icons/minecraft/stone_bricks.png" alt="" loading="lazy"><span>Stone Bricks</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:end_stone_bricks"><img class="mc-icon-sm" src="../assets/icons/minecraft/end_stone_bricks.png" alt="" loading="lazy"><span>End Stone Bricks</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="ending" data-search="ファントムの皮膜 minecraft:phantom_membrane ending 革">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:phantom_membrane">ファントムの皮膜</span>
+        <span class="badge">ending</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="#c:leathers"><img class="mc-icon-sm" src="../assets/icons/minecraft/leather.png" alt="" loading="lazy"><span>革</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:phantom_membrane"><img class="mc-icon-sm" src="../assets/icons/minecraft/phantom_membrane.png" alt="" loading="lazy"><span>ファントムの皮膜</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="ending" data-search="end stone brick slab minecraft:end_stone_brick_slab ending stone brick slab">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:end_stone_brick_slab">End Stone Brick Slab</span>
+        <span class="badge">ending</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:stone_brick_slab"><img class="mc-icon-sm" src="../assets/icons/minecraft/stone_brick_slab.png" alt="" loading="lazy"><span>Stone Brick Slab</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:end_stone_brick_slab"><img class="mc-icon-sm" src="../assets/icons/minecraft/end_stone_brick_slab.png" alt="" loading="lazy"><span>End Stone Brick Slab</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="ending" data-search="end stone brick wall minecraft:end_stone_brick_wall ending stone brick wall">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:end_stone_brick_wall">End Stone Brick Wall</span>
+        <span class="badge">ending</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:stone_brick_wall"><img class="mc-icon-sm" src="../assets/icons/minecraft/stone_brick_wall.png" alt="" loading="lazy"><span>Stone Brick Wall</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:end_stone_brick_wall"><img class="mc-icon-sm" src="../assets/icons/minecraft/end_stone_brick_wall.png" alt="" loading="lazy"><span>End Stone Brick Wall</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="ending" data-search="end stone brick stairs minecraft:end_stone_brick_stairs ending stone brick stairs">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:end_stone_brick_stairs">End Stone Brick Stairs</span>
+        <span class="badge">ending</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:stone_brick_stairs"><img class="mc-icon-sm" src="../assets/icons/minecraft/stone_brick_stairs.png" alt="" loading="lazy"><span>Stone Brick Stairs</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:end_stone_brick_stairs"><img class="mc-icon-sm" src="../assets/icons/minecraft/end_stone_brick_stairs.png" alt="" loading="lazy"><span>End Stone Brick Stairs</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="freezing" data-search="blue ice minecraft:blue_ice freezing packed ice">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:blue_ice">Blue Ice</span>
+        <span class="badge">freezing</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:packed_ice"><img class="mc-icon-sm" src="../assets/icons/minecraft/packed_ice.png" alt="" loading="lazy"><span>Packed Ice</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:blue_ice"><img class="mc-icon-sm" src="../assets/icons/minecraft/blue_ice.png" alt="" loading="lazy"><span>Blue Ice</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="freezing" data-search="breeze rod minecraft:breeze_rod freezing ブレイズロッド">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:breeze_rod">Breeze Rod</span>
+        <span class="badge">freezing</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:blaze_rod"><img class="mc-icon-sm" src="../assets/icons/minecraft/blaze_rod.png" alt="" loading="lazy"><span>ブレイズロッド</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:breeze_rod"><img class="mc-icon-sm" src="../assets/icons/minecraft/breeze_rod.png" alt="" loading="lazy"><span>Breeze Rod</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="freezing" data-search="packed ice minecraft:packed_ice freezing ice">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:packed_ice">Packed Ice</span>
+        <span class="badge">freezing</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:ice"><img class="mc-icon-sm" src="../assets/icons/minecraft/ice.png" alt="" loading="lazy"><span>Ice</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:packed_ice"><img class="mc-icon-sm" src="../assets/icons/minecraft/packed_ice.png" alt="" loading="lazy"><span>Packed Ice</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="freezing" data-search="スライムボール minecraft:slime_ball freezing マグマクリーム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:slime_ball">スライムボール</span>
+        <span class="badge">freezing</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="minecraft:magma_cream"><img class="mc-icon-sm" src="../assets/icons/minecraft/magma_cream.png" alt="" loading="lazy"><span>マグマクリーム</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:slime_ball"><img class="mc-icon-sm" src="../assets/icons/minecraft/slime_ball.png" alt="" loading="lazy"><span>スライムボール</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="actuallyadditions.html">Actually Additions</a><a class="chip" href="advancedperipherals.html">Advanced Peripherals</a><a class="chip" href="computercraft.html">CC: Tweaked</a><a class="chip" href="cfm_wap.html">CFM Refurbished: Watt about Power?</a><a class="chip" href="cognition.html">Cognition</a><a class="chip" href="compactmachines.html">Compact Machines</a><a class="chip" href="create.html">Create</a><a class="chip" href="createaddition.html">Create Crafts &amp; Additions</a><a class="chip" href="createdeco.html">Create Deco</a><a class="chip" href="createcasing.html">Create Encased</a><a class="chip" href="createultimine.html">Create Ultimine</a><a class="chip" href="bellsandwhistles.html">Create: Bells &amp; Whistles</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

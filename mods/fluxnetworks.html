@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flux Networks | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 物流・パイプ・エネルギー転送 / <strong>Flux Networks</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">物流・パイプ・エネルギー転送</span>
+      <h1>Flux Networks</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">無制限の送電速度と次元間対応を備えた無線エネルギーネットワークを構築</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>fluxnetworks</code></div>
+        <div class="meta-item"><span>バージョン</span><code>8.0.0</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>15 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>modernui, jei, the_one_probe</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>FluxNetworks-1.21.1-8.0.0.jar</code></div>
+      </div>
+    </section>
+
+    
+    
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 13 / 15 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 15 件のうち、代表的な 13 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">13</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (7)</button><button class="chip type-chip" data-type="config wipe recipe">config wipe recipe (6)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="フラックスコア fluxnetworks:flux_core 作業台（定形） フラックスの粉 黒曜石 フラックスの粉 黒曜石 エンダーアイ 黒曜石 フラックスの粉 黒曜石 フラックスの粉">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="fluxnetworks:flux_core">フラックスコア ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="フラックスの粉 (fluxnetworks:flux_dust)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_dust.png" alt="" loading="lazy"><span class="slot-label">フラックスの粉</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="フラックスの粉 (fluxnetworks:flux_dust)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_dust.png" alt="" loading="lazy"><span class="slot-label">フラックスの粉</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="エンダーアイ (minecraft:ender_eye)"><img class="mc-icon" src="../assets/icons/minecraft/ender_eye.png" alt="" loading="lazy"><span class="slot-label">エンダーアイ</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="フラックスの粉 (fluxnetworks:flux_dust)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_dust.png" alt="" loading="lazy"><span class="slot-label">フラックスの粉</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="フラックスの粉 (fluxnetworks:flux_dust)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_dust.png" alt="" loading="lazy"><span class="slot-label">フラックスの粉</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="フラックスコア ×4 (fluxnetworks:flux_core)">
+            <img class="mc-icon" src="../assets/icons/fluxnetworks/flux_core.png" alt="" loading="lazy"><span class="slot-label">フラックスコア ×4</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="フラックスプラグ fluxnetworks:flux_plug 作業台（定形） フラックスコア フラックスコア フラックスブロック フラックスコア フラックスコア">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="fluxnetworks:flux_plug">フラックスプラグ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="フラックスコア (fluxnetworks:flux_core)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_core.png" alt="" loading="lazy"><span class="slot-label">フラックスコア</span></div><div class="slot empty"></div><div class="slot" title="フラックスコア (fluxnetworks:flux_core)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_core.png" alt="" loading="lazy"><span class="slot-label">フラックスコア</span></div><div class="slot" title="フラックスブロック (fluxnetworks:flux_block)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_block.png" alt="" loading="lazy"><span class="slot-label">フラックスブロック</span></div><div class="slot" title="フラックスコア (fluxnetworks:flux_core)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_core.png" alt="" loading="lazy"><span class="slot-label">フラックスコア</span></div><div class="slot empty"></div><div class="slot" title="フラックスコア (fluxnetworks:flux_core)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_core.png" alt="" loading="lazy"><span class="slot-label">フラックスコア</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="フラックスプラグ (fluxnetworks:flux_plug)">
+            <img class="mc-icon" src="../assets/icons/fluxnetworks/flux_plug.png" alt="" loading="lazy"><span class="slot-label">フラックスプラグ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="フラックスブロック fluxnetworks:flux_block 作業台（定形） フラックスの粉 フラックスコア フラックスの粉 フラックスコア フラックスの粉 フラックスコア フラックスの粉 フラックスコア フラックスの粉">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="fluxnetworks:flux_block">フラックスブロック</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="フラックスの粉 (fluxnetworks:flux_dust)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_dust.png" alt="" loading="lazy"><span class="slot-label">フラックスの粉</span></div><div class="slot" title="フラックスコア (fluxnetworks:flux_core)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_core.png" alt="" loading="lazy"><span class="slot-label">フラックスコア</span></div><div class="slot" title="フラックスの粉 (fluxnetworks:flux_dust)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_dust.png" alt="" loading="lazy"><span class="slot-label">フラックスの粉</span></div><div class="slot" title="フラックスコア (fluxnetworks:flux_core)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_core.png" alt="" loading="lazy"><span class="slot-label">フラックスコア</span></div><div class="slot" title="フラックスの粉 (fluxnetworks:flux_dust)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_dust.png" alt="" loading="lazy"><span class="slot-label">フラックスの粉</span></div><div class="slot" title="フラックスコア (fluxnetworks:flux_core)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_core.png" alt="" loading="lazy"><span class="slot-label">フラックスコア</span></div><div class="slot" title="フラックスの粉 (fluxnetworks:flux_dust)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_dust.png" alt="" loading="lazy"><span class="slot-label">フラックスの粉</span></div><div class="slot" title="フラックスコア (fluxnetworks:flux_core)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_core.png" alt="" loading="lazy"><span class="slot-label">フラックスコア</span></div><div class="slot" title="フラックスの粉 (fluxnetworks:flux_dust)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_dust.png" alt="" loading="lazy"><span class="slot-label">フラックスの粉</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="フラックスブロック (fluxnetworks:flux_block)">
+            <img class="mc-icon" src="../assets/icons/fluxnetworks/flux_block.png" alt="" loading="lazy"><span class="slot-label">フラックスブロック</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="フラックスポイント fluxnetworks:flux_point 作業台（定形） フラックスコア フラックスコア redstone block フラックスコア フラックスコア">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="fluxnetworks:flux_point">フラックスポイント</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="フラックスコア (fluxnetworks:flux_core)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_core.png" alt="" loading="lazy"><span class="slot-label">フラックスコア</span></div><div class="slot empty"></div><div class="slot" title="フラックスコア (fluxnetworks:flux_core)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_core.png" alt="" loading="lazy"><span class="slot-label">フラックスコア</span></div><div class="slot" title="Redstone Block (minecraft:redstone_block)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_block.png" alt="" loading="lazy"><span class="slot-label">Redstone Block</span></div><div class="slot" title="フラックスコア (fluxnetworks:flux_core)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_core.png" alt="" loading="lazy"><span class="slot-label">フラックスコア</span></div><div class="slot empty"></div><div class="slot" title="フラックスコア (fluxnetworks:flux_core)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_core.png" alt="" loading="lazy"><span class="slot-label">フラックスコア</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="フラックスポイント (fluxnetworks:flux_point)">
+            <img class="mc-icon" src="../assets/icons/fluxnetworks/flux_point.png" alt="" loading="lazy"><span class="slot-label">フラックスポイント</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="フラックスコントローラー fluxnetworks:flux_controller 作業台（定形） フラックスブロック フラックスコア フラックスブロック フラックスの粉 フラックスの粉 フラックスブロック フラックスブロック フラックスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="fluxnetworks:flux_controller">フラックスコントローラー</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="フラックスブロック (fluxnetworks:flux_block)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_block.png" alt="" loading="lazy"><span class="slot-label">フラックスブロック</span></div><div class="slot" title="フラックスコア (fluxnetworks:flux_core)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_core.png" alt="" loading="lazy"><span class="slot-label">フラックスコア</span></div><div class="slot" title="フラックスブロック (fluxnetworks:flux_block)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_block.png" alt="" loading="lazy"><span class="slot-label">フラックスブロック</span></div><div class="slot" title="フラックスの粉 (fluxnetworks:flux_dust)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_dust.png" alt="" loading="lazy"><span class="slot-label">フラックスの粉</span></div><div class="slot empty"></div><div class="slot" title="フラックスの粉 (fluxnetworks:flux_dust)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_dust.png" alt="" loading="lazy"><span class="slot-label">フラックスの粉</span></div><div class="slot" title="フラックスブロック (fluxnetworks:flux_block)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_block.png" alt="" loading="lazy"><span class="slot-label">フラックスブロック</span></div><div class="slot" title="フラックスブロック (fluxnetworks:flux_block)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_block.png" alt="" loading="lazy"><span class="slot-label">フラックスブロック</span></div><div class="slot" title="フラックスブロック (fluxnetworks:flux_block)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_block.png" alt="" loading="lazy"><span class="slot-label">フラックスブロック</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="フラックスコントローラー (fluxnetworks:flux_controller)">
+            <img class="mc-icon" src="../assets/icons/fluxnetworks/flux_controller.png" alt="" loading="lazy"><span class="slot-label">フラックスコントローラー</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="フラックスコンフィギュレーター fluxnetworks:flux_configurator 作業台（定形） フラックスの粉 エンダーアイ 黒曜石 フラックスの粉 黒曜石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="fluxnetworks:flux_configurator">フラックスコンフィギュレーター</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="フラックスの粉 (fluxnetworks:flux_dust)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_dust.png" alt="" loading="lazy"><span class="slot-label">フラックスの粉</span></div><div class="slot" title="エンダーアイ (minecraft:ender_eye)"><img class="mc-icon" src="../assets/icons/minecraft/ender_eye.png" alt="" loading="lazy"><span class="slot-label">エンダーアイ</span></div><div class="slot empty"></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot" title="フラックスの粉 (fluxnetworks:flux_dust)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_dust.png" alt="" loading="lazy"><span class="slot-label">フラックスの粉</span></div><div class="slot" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="フラックスコンフィギュレーター (fluxnetworks:flux_configurator)">
+            <img class="mc-icon" src="../assets/icons/fluxnetworks/flux_configurator.png" alt="" loading="lazy"><span class="slot-label">フラックスコンフィギュレーター</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="基本フラックスストレージ fluxnetworks:basic_flux_storage 作業台（定形） フラックスブロック フラックスブロック フラックスブロック #glass panes #glass panes フラックスブロック フラックスブロック フラックスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="fluxnetworks:basic_flux_storage">基本フラックスストレージ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="フラックスブロック (fluxnetworks:flux_block)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_block.png" alt="" loading="lazy"><span class="slot-label">フラックスブロック</span></div><div class="slot" title="フラックスブロック (fluxnetworks:flux_block)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_block.png" alt="" loading="lazy"><span class="slot-label">フラックスブロック</span></div><div class="slot" title="フラックスブロック (fluxnetworks:flux_block)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_block.png" alt="" loading="lazy"><span class="slot-label">フラックスブロック</span></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot empty"></div><div class="slot" title="#glass panes (#c:glass_panes)"><span class="slot-label">#glass panes</span></div><div class="slot" title="フラックスブロック (fluxnetworks:flux_block)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_block.png" alt="" loading="lazy"><span class="slot-label">フラックスブロック</span></div><div class="slot" title="フラックスブロック (fluxnetworks:flux_block)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_block.png" alt="" loading="lazy"><span class="slot-label">フラックスブロック</span></div><div class="slot" title="フラックスブロック (fluxnetworks:flux_block)"><img class="mc-icon" src="../assets/icons/fluxnetworks/flux_block.png" alt="" loading="lazy"><span class="slot-label">フラックスブロック</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="基本フラックスストレージ (fluxnetworks:basic_flux_storage)">
+            <img class="mc-icon" src="../assets/icons/fluxnetworks/basic_flux_storage.png" alt="" loading="lazy"><span class="slot-label">基本フラックスストレージ</span>
+          </div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="config wipe recipe" data-search="フラックスプラグ fluxnetworks:flux_plug config wipe recipe フラックスプラグ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="fluxnetworks:flux_plug">フラックスプラグ</span>
+        <span class="badge">config wipe recipe</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="fluxnetworks:flux_plug"><img class="mc-icon-sm" src="../assets/icons/fluxnetworks/flux_plug.png" alt="" loading="lazy"><span>フラックスプラグ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="fluxnetworks:flux_plug"><img class="mc-icon-sm" src="../assets/icons/fluxnetworks/flux_plug.png" alt="" loading="lazy"><span>フラックスプラグ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="config wipe recipe" data-search="フラックスポイント fluxnetworks:flux_point config wipe recipe フラックスポイント">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="fluxnetworks:flux_point">フラックスポイント</span>
+        <span class="badge">config wipe recipe</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="fluxnetworks:flux_point"><img class="mc-icon-sm" src="../assets/icons/fluxnetworks/flux_point.png" alt="" loading="lazy"><span>フラックスポイント</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="fluxnetworks:flux_point"><img class="mc-icon-sm" src="../assets/icons/fluxnetworks/flux_point.png" alt="" loading="lazy"><span>フラックスポイント</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="config wipe recipe" data-search="フラックスコントローラー fluxnetworks:flux_controller config wipe recipe フラックスコントローラー">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="fluxnetworks:flux_controller">フラックスコントローラー</span>
+        <span class="badge">config wipe recipe</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="fluxnetworks:flux_controller"><img class="mc-icon-sm" src="../assets/icons/fluxnetworks/flux_controller.png" alt="" loading="lazy"><span>フラックスコントローラー</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="fluxnetworks:flux_controller"><img class="mc-icon-sm" src="../assets/icons/fluxnetworks/flux_controller.png" alt="" loading="lazy"><span>フラックスコントローラー</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="config wipe recipe" data-search="基本フラックスストレージ fluxnetworks:basic_flux_storage config wipe recipe 基本フラックスストレージ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="fluxnetworks:basic_flux_storage">基本フラックスストレージ</span>
+        <span class="badge">config wipe recipe</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="fluxnetworks:basic_flux_storage"><img class="mc-icon-sm" src="../assets/icons/fluxnetworks/basic_flux_storage.png" alt="" loading="lazy"><span>基本フラックスストレージ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="fluxnetworks:basic_flux_storage"><img class="mc-icon-sm" src="../assets/icons/fluxnetworks/basic_flux_storage.png" alt="" loading="lazy"><span>基本フラックスストレージ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="config wipe recipe" data-search="超絶技巧フラックスストレージ fluxnetworks:herculean_flux_storage config wipe recipe 超絶技巧フラックスストレージ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="fluxnetworks:herculean_flux_storage">超絶技巧フラックスストレージ</span>
+        <span class="badge">config wipe recipe</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="fluxnetworks:herculean_flux_storage"><img class="mc-icon-sm" src="../assets/icons/fluxnetworks/herculean_flux_storage.png" alt="" loading="lazy"><span>超絶技巧フラックスストレージ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="fluxnetworks:herculean_flux_storage"><img class="mc-icon-sm" src="../assets/icons/fluxnetworks/herculean_flux_storage.png" alt="" loading="lazy"><span>超絶技巧フラックスストレージ</span></span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="config wipe recipe" data-search="巨大なフラックスストレージ fluxnetworks:gargantuan_flux_storage config wipe recipe 巨大なフラックスストレージ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="fluxnetworks:gargantuan_flux_storage">巨大なフラックスストレージ</span>
+        <span class="badge">config wipe recipe</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" title="fluxnetworks:gargantuan_flux_storage"><img class="mc-icon-sm" src="../assets/icons/fluxnetworks/gargantuan_flux_storage.png" alt="" loading="lazy"><span>巨大なフラックスストレージ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="fluxnetworks:gargantuan_flux_storage"><img class="mc-icon-sm" src="../assets/icons/fluxnetworks/gargantuan_flux_storage.png" alt="" loading="lazy"><span>巨大なフラックスストレージ</span></span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="chip" href="enderstorage.html">EnderStorage</a><a class="chip" href="entangled.html">Entangled</a><a class="chip" href="ftbfiltersystem.html">FTB Filter System</a><a class="chip" href="laserio.html">LaserIO</a><a class="chip" href="logisticsnetworks.html">LogisticsNetworks</a><a class="chip" href="moderndynamics.html">Modern Dynamics</a><a class="chip" href="modernindustrialrouters.html">Modern Industrial Routers</a><a class="chip" href="modularrouters.html">Modular Routers</a><a class="chip" href="pipe_connector.html">Pipe Connector</a><a class="chip" href="pipez.html">Pipez</a><a class="chip" href="sfm.html">Super Factory Manager (SFM)</a><a class="chip" href="tesseract.html">Tesseract</a></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
