@@ -5,10 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Functional Storage | Craftoria MOD完全ガイド</title>
   <link rel="stylesheet" href="../assets/style.css">
-  <script type="module">
-    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
-    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
-  </script>
 </head>
 <body>
   <header class="topbar">
@@ -42,13 +38,12 @@
     </section>
 
     
-        <h2 class="section-title">システム構成・進行フロー図</h2>
+        <h2 class="section-title">システム構成・進行フロー図解</h2>
         <div class="diagram-box">
-          <div class="mermaid">
-flowchart LR
-    Drawer["1. 1×1 / 1×2 / 2×2 ドロワーを設置"] --> Ctrl["2. Storage Controller + Linking Tool で一括リンク"]
-    Ctrl --> AE2["3. AE2ストレージバスを接続して大容量倉庫に統合"]
-          </div>
+          <a href="../assets/diagrams/functionalstorage.png" target="_blank" title="クリックで原寸画像を開く">
+            <img class="diagram-img" src="../assets/diagrams/functionalstorage.png" alt="Functional Storage 進行・システム図解">
+          </a>
+          <p class="diagram-caption">画像をクリックすると原寸サイズで表示・保存できます（Discord等での共有にも便利です）</p>
         </div>
     
         <h2 class="section-title">段階別の進め方ガイド</h2>

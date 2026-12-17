@@ -5,10 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mekanism | Craftoria MOD完全ガイド</title>
   <link rel="stylesheet" href="../assets/style.css">
-  <script type="module">
-    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
-    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
-  </script>
 </head>
 <body>
   <header class="topbar">
@@ -42,15 +38,12 @@
     </section>
 
     
-        <h2 class="section-title">システム構成・進行フロー図</h2>
+        <h2 class="section-title">システム構成・進行フロー図解</h2>
         <div class="diagram-box">
-          <div class="mermaid">
-flowchart LR
-    Inf["1. 冶金吹込機: 合金・制御回路を製造"] --> Ore2["2. 濃縮室 + 粉砕機: 鉱石2倍化"]
-    Ore2 --> Ore5["3. 化学処理ライン: 鉱石3〜5倍化"]
-    Gen["4. 発電: 風力 → ガス燃焼 → 核分裂炉"] --> Fusion["5. 核融合炉 + タービン発電"]
-    Gen --> Suit["6. 終盤装備: MekaSuit / Meka-Tool / デジタルマイナー"]
-          </div>
+          <a href="../assets/diagrams/mekanism.png" target="_blank" title="クリックで原寸画像を開く">
+            <img class="diagram-img" src="../assets/diagrams/mekanism.png" alt="Mekanism 進行・システム図解">
+          </a>
+          <p class="diagram-caption">画像をクリックすると原寸サイズで表示・保存できます（Discord等での共有にも便利です）</p>
         </div>
     
         <h2 class="section-title">段階別の進め方ガイド</h2>

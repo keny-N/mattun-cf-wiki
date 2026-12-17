@@ -5,10 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Craftoria 全523MOD 完全攻略Wiki</title>
   <link rel="stylesheet" href="assets/style.css">
-  <script type="module">
-    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
-    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
-  </script>
 </head>
 <body>
   <header class="topbar">
@@ -414,17 +410,10 @@
 
     <h2 class="section-title">Craftoria 全体進行マップ</h2>
     <div class="diagram-box">
-      <div class="mermaid">
-flowchart LR
-    Start["序盤: 探索と拠点づくり"] --> Life["生活基盤: バックパック・料理・ウェイストーン"]
-    Life --> Tech["工業ルート: Create / Mekanism / MI / Powah"]
-    Life --> Magic["魔法ルート: Ars Nouveau / Iron's Spells / Occultism"]
-    Life --> Adv["冒険ルート: Apotheosis / Relics / 各ディメンション"]
-    Tech --> AE2["中盤の要: AE2 デジタル倉庫・自動クラフト"]
-    Magic --> AE2
-    Adv --> End["終盤: ボス討伐・量子時代・Replication"]
-    AE2 --> End
-      </div>
+      <a href="assets/diagrams/overview.png" target="_blank" title="クリックで原寸画像を開く">
+        <img class="diagram-img" src="assets/diagrams/overview.png" alt="Craftoria 全体進行マップ">
+      </a>
+      <p class="diagram-caption">画像をクリックすると原寸サイズで表示・保存できます</p>
     </div>
 
     <h2 class="section-title">全523MOD 検索・カテゴリ一覧</h2>

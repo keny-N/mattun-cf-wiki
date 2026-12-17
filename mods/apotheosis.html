@@ -5,10 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Apotheosis | Craftoria MOD完全ガイド</title>
   <link rel="stylesheet" href="../assets/style.css">
-  <script type="module">
-    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
-    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
-  </script>
 </head>
 <body>
   <header class="topbar">
@@ -42,16 +38,12 @@
     </section>
 
     
-        <h2 class="section-title">システム構成・進行フロー図</h2>
+        <h2 class="section-title">システム構成・進行フロー図解</h2>
         <div class="diagram-box">
-          <div class="mermaid">
-flowchart LR
-    Tier["1. ワールドティア上昇 (Ctrl+T)"] --> Drop["2. 強敵・ボス・宝箱からアフィックス装備 & 宝石獲得"]
-    Drop --> Salv["3. 分解台: 不要装備・宝石を素材や宝石の粉に分解"]
-    Drop --> Socket["4. 鍛冶台: 装備のソケットに宝石を装着"]
-    Salv --> Reforge["5. 再鍛造台: 装備に強力な特殊効果を再付与"]
-    Ench["6. エンチャント強化: 専用本棚でレベル上限突破"]
-          </div>
+          <a href="../assets/diagrams/apotheosis.png" target="_blank" title="クリックで原寸画像を開く">
+            <img class="diagram-img" src="../assets/diagrams/apotheosis.png" alt="Apotheosis 進行・システム図解">
+          </a>
+          <p class="diagram-caption">画像をクリックすると原寸サイズで表示・保存できます（Discord等での共有にも便利です）</p>
         </div>
     
         <h2 class="section-title">段階別の進め方ガイド</h2>

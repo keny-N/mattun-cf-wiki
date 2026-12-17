@@ -5,10 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>PneumaticCraft: Repressurized | Craftoria MOD完全ガイド</title>
   <link rel="stylesheet" href="../assets/style.css">
-  <script type="module">
-    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
-    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
-  </script>
 </head>
 <body>
   <header class="topbar">
@@ -42,15 +38,12 @@
     </section>
 
     
-        <h2 class="section-title">システム構成・進行フロー図</h2>
+        <h2 class="section-title">システム構成・進行フロー図解</h2>
         <div class="diagram-box">
-          <div class="mermaid">
-flowchart LR
-    Comp["1. 空気圧縮機 + 圧力チューブ (安全弁必須)"] --> Press["2. 圧力室: 圧縮鉄 / プラスチック製造"]
-    Press --> PCB["3. UVライトボックス + エッチング: PCB回路"]
-    PCB --> Drone["4. ドローン: プログラミング自動作業"]
-    PCB --> Armor["5. 空気圧アーマー: 多機能アップグレード"]
-          </div>
+          <a href="../assets/diagrams/pneumaticcraft.png" target="_blank" title="クリックで原寸画像を開く">
+            <img class="diagram-img" src="../assets/diagrams/pneumaticcraft.png" alt="PneumaticCraft: Repressurized 進行・システム図解">
+          </a>
+          <p class="diagram-caption">画像をクリックすると原寸サイズで表示・保存できます（Discord等での共有にも便利です）</p>
         </div>
     
         <h2 class="section-title">段階別の進め方ガイド</h2>
