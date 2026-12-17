@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>マルチプレイ攻略＆おすすめ職業診断 | Craftoria MOD完全攻略Wiki</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <style>
+    .quiz-box {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+    }
+    .quiz-q {
+      margin-bottom: 1.1rem;
+    }
+    .quiz-q-title {
+      font-weight: 700;
+      font-size: 0.96rem;
+      margin-bottom: 0.5rem;
+    }
+    .quiz-opts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .quiz-opt {
+      padding: 0.48rem 0.9rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text);
+      font-size: 0.86rem;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .quiz-opt:hover { border-color: var(--accent); }
+    .quiz-opt.selected {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+      font-weight: 700;
+    }
+    .quiz-results {
+      margin-top: 1.25rem;
+      padding-top: 1.15rem;
+      border-top: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 0.9rem;
+    }
+    .quiz-rank-card {
+      background: var(--bg-card);
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+    .quiz-rank-card.rank-1 {
+      border-color: var(--amber);
+      box-shadow: 0 0 0 2px var(--amber-soft);
+    }
+    .roles-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="inventory.html">📦 拠点在庫</a>
+        <a class="btn" href="useful.html">✨ 便利機能・逆引き</a>
+        <a class="btn" href="index.html">← 全523MOD一覧へ</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="index.html">トップ</a> / <strong>マルチプレイ攻略＆おすすめ職業診断</strong></nav>
+
+    <section class="hero">
+      <h1>👥 マルチプレイ攻略＆おすすめ職業診断</h1>
+      <p>523個のMODがある Craftoria は、友達と「役割分担」すると何倍も楽しくなります！まずは下の4問診断で自分にぴったりの職業を見つけたり、みんなで挑戦できるマルチコンテンツをチェックしてみてください。</p>
+      <div class="stats-row">
+        <span class="stat-pill">おすすめ職業：<strong>10 職</strong></span>
+        <span class="stat-pill">マルチ向けコンテンツ：<strong>9 選</strong></span>
+        <span class="stat-pill">FTB Teams：<strong>クエスト＆チャンク共有対応</strong></span>
+      </div>
+    </section>
+
+    <h2 class="section-title">🎯 プレイスタイル別：おすすめ職業診断（4問）</h2>
+    <section class="quiz-box">
+      <div class="quiz-q" data-q="vibe">
+        <div class="quiz-q-title">Q1. マイクラで一番ワクワクする瞬間は？</div>
+        <div class="quiz-opts">
+          <button type="button" class="quiz-opt" data-v="factory">⚙️ 自動工場や機械を組む</button>
+          <button type="button" class="quiz-opt" data-v="magic">✨ 魔法や神秘の力を操る</button>
+          <button type="button" class="quiz-opt" data-v="combat">⚔️ 強い装備でボスを倒す</button>
+          <button type="button" class="quiz-opt" data-v="explore">🗺️ 未知の絶景・遺跡を探す</button>
+          <button type="button" class="quiz-opt" data-v="life">🍳 料理・農業・釣りでのんびり</button>
+          <button type="button" class="quiz-opt" data-v="build">🏗️ おしゃれな拠点や街を作る</button>
+        </div>
+      </div>
+      <div class="quiz-q" data-q="complex">
+        <div class="quiz-q-title">Q2. 複雑な仕組みや設定を突き詰めるのは好き？</div>
+        <div class="quiz-opts">
+          <button type="button" class="quiz-opt" data-v="high">🧠 大好き！沼にハマりたい</button>
+          <button type="button" class="quiz-opt" data-v="mid">👍 ほどほどなら楽しめる</button>
+          <button type="button" class="quiz-opt" data-v="low">🌿 直感的にシンプルに遊びたい</button>
+        </div>
+      </div>
+      <div class="quiz-q" data-q="help">
+        <div class="quiz-q-title">Q3. マルチで仲間にどんな貢献をしたい？</div>
+        <div class="quiz-opts">
+          <button type="button" class="quiz-opt" data-v="infra">⚡ 電力・倉庫・移動網などインフラ整備</button>
+          <button type="button" class="quiz-opt" data-v="support">🍖 バフ飯・レア素材・便利アイテム供給</button>
+          <button type="button" class="quiz-opt" data-v="combat">🛡️ 前線でボス討伐＆レア装備ハンター</button>
+          <button type="button" class="quiz-opt" data-v="beauty">🎨 拠点を美しく＆思い出づくり</button>
+        </div>
+      </div>
+      <div class="quiz-q" data-q="style">
+        <div class="quiz-q-title">Q4. 普段の活動スタイルは？</div>
+        <div class="quiz-opts">
+          <button type="button" class="quiz-opt" data-v="base">🏠 拠点でコツコツ職人派</button>
+          <button type="button" class="quiz-opt" data-v="out">🧭 外を飛び回る冒険派</button>
+          <button type="button" class="quiz-opt" data-v="both">⚖️ 拠点と冒険を半々くらい</button>
+        </div>
+      </div>
+
+      <div id="quiz-output">
+        <div class="empty-state" style="padding:1.25rem;">上のボタンをいくつか選ぶと、あなたにおすすめの職業 TOP 3 がここに表示されます！</div>
+      </div>
+    </section>
+
+    <h2 class="section-title">🧑‍🌾 全10職：Craftoria マルチおすすめ役割・職業一覧</h2>
+    <section class="roles-grid">
+      
+        <article id="role-create_engineer" class="step-card" style="display:flex;flex-direction:column;gap:0.55rem;">
+          <div style="display:flex;align-items:center;gap:0.75rem;">
+            <img class="mc-icon" src="assets/icons/create/cogwheel.png" alt="" loading="lazy">
+            <div>
+              <h3 style="margin:0;font-size:1.08rem;">⚙️ 歯車技師（Createエンジニア）</h3>
+              <div style="font-size:0.8rem;color:var(--accent);">水車・歯車・鉄道で「動く自動工場」を創るロマン職人</div>
+            </div>
+          </div>
+          <ul style="margin:0.2rem 0;padding-left:1.2rem;font-size:0.84rem;color:var(--text-muted);">
+            <li><strong>向いている人：</strong>物理ギミックやからくり、鉄道網づくり、見て楽しい自動化が好きな人</li>
+            <li><strong>仲間への貢献：</strong>木材・パン・鉄などの自動生産ライン、拠点を繋ぐ列車網、便利なエレベーターや自動ドアを整備</li>
+            <li><strong>最初に作ると喜ばれるもの：</strong>水車・メカニカルプレス・安山岩合金・飛行船（Immersive Aircraft）</li>
+          </ul>
+          <div style="margin-top:auto;padding-top:0.45rem;border-top:1px solid var(--border);display:flex;flex-wrap:wrap;gap:0.35rem;">
+            <a class="chip" href="mods/create.html">Create</a><a class="chip" href="mods/createaddition.html">Create Crafts &amp; Additions</a><a class="chip" href="mods/immersive_aircraft.html">Immersive Aircraft</a><a class="chip" href="mods/create_enchantment_industry.html">Create: Enchantment Industry</a>
+          </div>
+        </article>
+        <article id="role-power_engineer" class="step-card" style="display:flex;flex-direction:column;gap:0.55rem;">
+          <div style="display:flex;align-items:center;gap:0.75rem;">
+            <img class="mc-icon" src="assets/icons/mekanism/metallurgic_infuser.png" alt="" loading="lazy">
+            <div>
+              <h3 style="margin:0;font-size:1.08rem;">🔋 電力・ハイテク技師（インフラ担当）</h3>
+              <div style="font-size:0.8rem;color:var(--accent);">発電・鉱石5倍化・無線充電・MekaSuitで仲間の生活水準を一気に引き上げる</div>
+            </div>
+          </div>
+          <ul style="margin:0.2rem 0;padding-left:1.2rem;font-size:0.84rem;color:var(--text-muted);">
+            <li><strong>向いている人：</strong>効率重視・大規模ライン・ハイテク工業・数値がどんどん増えるのが気持ちいい人</li>
+            <li><strong>仲間への貢献：</strong>全員の持ち物を別次元からでも無線充電（Powah / Flux Networks）、鉱石倍化、最強パワードスーツ量産</li>
+            <li><strong>最初に作ると喜ばれるもの：</strong>Powah熱発電機＋プレイヤー送信機、Mekanism濃縮室、デジタルマイナー</li>
+          </ul>
+          <div style="margin-top:auto;padding-top:0.45rem;border-top:1px solid var(--border);display:flex;flex-wrap:wrap;gap:0.35rem;">
+            <a class="chip" href="mods/mekanism.html">Mekanism</a><a class="chip" href="mods/powah.html">Powah</a><a class="chip" href="mods/modern_industrialization.html">Modern Industrialization</a><a class="chip" href="mods/fluxnetworks.html">Flux Networks</a><a class="chip" href="mods/industrialforegoing.html">Industrial Foregoing</a>
+          </div>
+        </article>
+        <article id="role-storage_master" class="step-card" style="display:flex;flex-direction:column;gap:0.55rem;">
+          <div style="display:flex;align-items:center;gap:0.75rem;">
+            <img class="mc-icon" src="assets/icons/ae2/controller.png" alt="" loading="lazy">
+            <div>
+              <h3 style="margin:0;font-size:1.08rem;">💻 デジタル倉庫管理者（AE2・物流担当）</h3>
+              <div style="font-size:0.8rem;color:var(--accent);">「あれどこ？」をゼロにする拠点の司令塔＆自動クラフト設計士</div>
+            </div>
+          </div>
+          <ul style="margin:0.2rem 0;padding-left:1.2rem;font-size:0.84rem;color:var(--text-muted);">
+            <li><strong>向いている人：</strong>整理整頓が好き、パズルやネットワーク配線、みんなの作業を快適にするのが好きな人</li>
+            <li><strong>仲間への貢献：</strong>全アイテムを検索できるAE2デジタル倉庫、ワンクリック自動クラフト、拠点在庫ページ（CC: Tweaked）の管理</li>
+            <li><strong>最初に作ると喜ばれるもの：</strong>ストレージコントローラー、ドロワー（Functional Storage）、MEクラフトターミナル</li>
+          </ul>
+          <div style="margin-top:auto;padding-top:0.45rem;border-top:1px solid var(--border);display:flex;flex-wrap:wrap;gap:0.35rem;">
+            <a class="chip" href="mods/ae2.html">Applied Energistics 2</a><a class="chip" href="mods/functionalstorage.html">Functional Storage</a><a class="chip" href="mods/sophisticatedstorage.html">Sophisticated Storage</a><a class="chip" href="mods/computercraft.html">CC: Tweaked</a><a class="chip" href="mods/pipez.html">Pipez</a>
+          </div>
+        </article>
+        <article id="role-archmage" class="step-card" style="display:flex;flex-direction:column;gap:0.55rem;">
+          <div style="display:flex;align-items:center;gap:0.75rem;">
+            <img class="mc-icon" src="assets/icons/ars_nouveau/source_gem.png" alt="" loading="lazy">
+            <div>
+              <h3 style="margin:0;font-size:1.08rem;">✨ 魔導士（自作魔法＆属性キャスター）</h3>
+              <div style="font-size:0.8rem;color:var(--accent);">自作呪文・属性魔法・次元ワープ網で探索も戦闘も華麗にこなす</div>
+            </div>
+          </div>
+          <ul style="margin:0.2rem 0;padding-left:1.2rem;font-size:0.84rem;color:var(--text-muted);">
+            <li><strong>向いている人：</strong>RPGの魔法使いが好き、自分で魔法をカスタマイズしたり多彩なスキルを撃ちたい人</li>
+            <li><strong>仲間への貢献：</strong>9か所ワープできるワープネクサス設置、範囲回復・バフ魔法、スターバンクルによる可愛らしい自動運搬</li>
+            <li><strong>最初に作ると喜ばれるもの：</strong>初心者の魔導書、ソースジャー、ワープネクサス、Iron&#x27;s Spells魔導書</li>
+          </ul>
+          <div style="margin-top:auto;padding-top:0.45rem;border-top:1px solid var(--border);display:flex;flex-wrap:wrap;gap:0.35rem;">
+            <a class="chip" href="mods/ars_nouveau.html">Ars Nouveau</a><a class="chip" href="mods/irons_spellbooks.html">Iron&#x27;s Spells &#x27;n Spellbooks</a><a class="chip" href="mods/ars_additions.html">Ars Additions</a><a class="chip" href="mods/ars_elemental.html">Ars Elemental</a>
+          </div>
+        </article>
+        <article id="role-occult_alchemist" class="step-card" style="display:flex;flex-direction:column;gap:0.55rem;">
+          <div style="display:flex;align-items:center;gap:0.75rem;">
+            <img class="mc-icon" src="assets/icons/occultism/dictionary_of_spirits.png" alt="" loading="lazy">
+            <div>
+              <h3 style="margin:0;font-size:1.08rem;">🕯️ 秘術師・錬金術師（召喚＆複製担当）</h3>
+              <div style="font-size:0.8rem;color:var(--accent);">魔法陣・魂・色彩・錬金術でレア素材を増やし、神秘の力を解き明かす</div>
+            </div>
+          </div>
+          <ul style="margin:0.2rem 0;padding-left:1.2rem;font-size:0.84rem;color:var(--text-muted);">
+            <li><strong>向いている人：</strong>ダークファンタジーやオカルト儀式、謎解き・発見型のMODをじっくり楽しむのが好きな人</li>
+            <li><strong>仲間への貢献：</strong>精霊による鉱石倍化・自動採掘、異次元倉庫、TheurgyやReplicationによる希少素材の複製供給</li>
+            <li><strong>最初に作ると喜ばれるもの：</strong>精霊の炎（Occultism）、血の祭壇（Neo Vitae）、魂の鎌（Malum）、Disintegrator</li>
+          </ul>
+          <div style="margin-top:auto;padding-top:0.45rem;border-top:1px solid var(--border);display:flex;flex-wrap:wrap;gap:0.35rem;">
+            <a class="chip" href="mods/occultism.html">Occultism</a><a class="chip" href="mods/neovitae.html">Neo Vitae</a><a class="chip" href="mods/malum.html">Malum</a><a class="chip" href="mods/spectrum.html">Spectrum</a><a class="chip" href="mods/theurgy.html">Theurgy</a><a class="chip" href="mods/replication.html">Replication</a>
+          </div>
+        </article>
+        <article id="role-chef_farmer" class="step-card" style="display:flex;flex-direction:column;gap:0.55rem;">
+          <div style="display:flex;align-items:center;gap:0.75rem;">
+            <img class="mc-icon" src="assets/icons/farmersdelight/cooking_pot.png" alt="" loading="lazy">
+            <div>
+              <h3 style="margin:0;font-size:1.08rem;">🍳 料理人＆農家（バフ飯＆最大体力UP担当）</h3>
+              <div style="font-size:0.8rem;color:var(--accent);">多彩な料理・ワイン・お茶で仲間全員の最大ハートとバフを底上げする拠点の母</div>
+            </div>
+          </div>
+          <ul style="margin:0.2rem 0;padding-left:1.2rem;font-size:0.84rem;color:var(--text-muted);">
+            <li><strong>向いている人：</strong>まったり農業や料理、お酒・お茶づくり、みんなに差し入れして喜ばれるのが好きな人</li>
+            <li><strong>仲間への貢献：</strong>Spice of Lifeの効果で全員の最大体力を大幅アップ！キッチン整備・強力バフ料理・ワイン/ビール醸造</li>
+            <li><strong>最初に作ると喜ばれるもの：</strong>まな板＆ナイフ、調理鍋、Cooking for Blockheadsの料理本＆キッチン、種マーケット</li>
+          </ul>
+          <div style="margin-top:auto;padding-top:0.45rem;border-top:1px solid var(--border);display:flex;flex-wrap:wrap;gap:0.35rem;">
+            <a class="chip" href="mods/farmersdelight.html">Farmer&#x27;s Delight</a><a class="chip" href="mods/cookingforblockheads.html">Cooking for Blockheads</a><a class="chip" href="mods/vinery.html">[Let&#x27;s Do] Vinery</a><a class="chip" href="mods/brewery.html">[Let&#x27;s Do] Brewery</a><a class="chip" href="mods/herbalbrews.html">[Let&#x27;s Do] HerbalBrews</a><a class="chip" href="mods/solcarrot.html">Spice of Life: Carrot Edition</a>
+          </div>
+        </article>
+        <article id="role-angler_rancher" class="step-card" style="display:flex;flex-direction:column;gap:0.55rem;">
+          <div style="display:flex;align-items:center;gap:0.75rem;">
+            <img class="mc-icon" src="assets/icons/aquaculture/iron_fishing_rod.png" alt="" loading="lazy">
+            <div>
+              <h3 style="margin:0;font-size:1.08rem;">🎣 釣り師＆牧場主（レア魚＆素材供給）</h3>
+              <div style="font-size:0.8rem;color:var(--accent);">世界中のレア魚を釣り上げ、動物とモブ素材を平和に安定供給する癒し系プロ</div>
+            </div>
+          </div>
+          <ul style="margin:0.2rem 0;padding-left:1.2rem;font-size:0.84rem;color:var(--text-muted);">
+            <li><strong>向いている人：</strong>コレクション集め、釣り、牧場づくり、戦闘を避けつつレア素材を集めたい人</li>
+            <li><strong>仲間への貢献：</strong>ネプチュニウム装備や魚料理の供給、1ブロック飼育でサーバー軽量化、HNNでボス素材を安全量産</li>
+            <li><strong>最初に作ると喜ばれるもの：</strong>Aquaculture釣り竿、Starcatcher図鑑、Animal Pen、ディープラーナー（HNN）</li>
+          </ul>
+          <div style="margin-top:auto;padding-top:0.45rem;border-top:1px solid var(--border);display:flex;flex-wrap:wrap;gap:0.35rem;">
+            <a class="chip" href="mods/aquaculture.html">Aquaculture 2</a><a class="chip" href="mods/starcatcher.html">Starcatcher</a><a class="chip" href="mods/animal_pen.html">Animal Pen</a><a class="chip" href="mods/hostilenetworks.html">Hostile Neural Networks</a><a class="chip" href="mods/sushigocrafting.html">Sushi Go Crafting</a>
+          </div>
+        </article>
+        <article id="role-boss_hunter" class="step-card" style="display:flex;flex-direction:column;gap:0.55rem;">
+          <div style="display:flex;align-items:center;gap:0.75rem;">
+            <img class="mc-icon" src="assets/icons/apotheosis/sigil_of_socketing.png" alt="" loading="lazy">
+            <div>
+              <h3 style="margin:0;font-size:1.08rem;">⚔️ 冒険家・ボス討伐隊（前衛＆トレジャーハンター）</h3>
+              <div style="font-size:0.8rem;color:var(--accent);">ダンジョンを踏破して宝石・レリックを集め、強敵ボスの先陣を切るエース</div>
+            </div>
+          </div>
+          <ul style="margin:0.2rem 0;padding-left:1.2rem;font-size:0.84rem;color:var(--text-muted);">
+            <li><strong>向いている人：</strong>戦闘・アクション・ハクスラ装備厳選・ダンジョン攻略やボス戦が大好きな人</li>
+            <li><strong>仲間への貢献：</strong>Apotheosisの高レア装備・宝石・Relics収集、ボス討伐の先導、スキルツリー＆再鍛造で最強武具を制作</li>
+            <li><strong>最初に作ると喜ばれるもの：</strong>バックパック、分解台＆再鍛造台、Boss Checklist、各種ボスの「目」</li>
+          </ul>
+          <div style="margin-top:auto;padding-top:0.45rem;border-top:1px solid var(--border);display:flex;flex-wrap:wrap;gap:0.35rem;">
+            <a class="chip" href="mods/apotheosis.html">Apotheosis</a><a class="chip" href="mods/cataclysm.html">L_Ender&#x27;s Cataclysm 1.21.1</a><a class="chip" href="mods/relics.html">Relics</a><a class="chip" href="mods/artifacts.html">Artifacts</a><a class="chip" href="mods/bosses_of_mass_destruction.html">Bosses of Mass Destruction</a><a class="chip" href="mods/gateways.html">Gateways To Eternity</a>
+          </div>
+        </article>
+        <article id="role-architect" class="step-card" style="display:flex;flex-direction:column;gap:0.55rem;">
+          <div style="display:flex;align-items:center;gap:0.75rem;">
+            <img class="mc-icon" src="assets/icons/buildinggadgets2/gadget_building.png" alt="" loading="lazy">
+            <div>
+              <h3 style="margin:0;font-size:1.08rem;">🏗️ 建築家・インテリアデザイナー（拠点クリエイター）</h3>
+              <div style="font-size:0.8rem;color:var(--accent);">数千種の建材と動く家具・写真館で、みんなの拠点を最高のホームに仕立てる</div>
+            </div>
+          </div>
+          <ul style="margin:0.2rem 0;padding-left:1.2rem;font-size:0.84rem;color:var(--text-muted);">
+            <li><strong>向いている人：</strong>建築・内装・おしゃれな街づくり、写真撮影やぬいぐるみ飾り付けが好きな人</li>
+            <li><strong>仲間への貢献：</strong>共同拠点・工場棟・酒場・温室の建築、家具＆照明デザイン、カメラ（Exposure）でマルチの思い出アルバム作成</li>
+            <li><strong>最初に作ると喜ばれるもの：</strong>Building Gadgets 2、Construction Sticks、Chipped作業台、FramedBlocks、カメラ（Exposure）</li>
+          </ul>
+          <div style="margin-top:auto;padding-top:0.45rem;border-top:1px solid var(--border);display:flex;flex-wrap:wrap;gap:0.35rem;">
+            <a class="chip" href="mods/buildinggadgets2.html">Building Gadgets 2</a><a class="chip" href="mods/chipped.html">Chipped</a><a class="chip" href="mods/framedblocks.html">FramedBlocks</a><a class="chip" href="mods/refurbished_furniture.html">MrCrayfish&#x27;s Furniture Mod: Refurbished</a><a class="chip" href="mods/handcrafted.html">Handcrafted</a><a class="chip" href="mods/exposure.html">Exposure</a>
+          </div>
+        </article>
+        <article id="role-pioneer" class="step-card" style="display:flex;flex-direction:column;gap:0.55rem;">
+          <div style="display:flex;align-items:center;gap:0.75rem;">
+            <img class="mc-icon" src="assets/icons/waystones/waystone.png" alt="" loading="lazy">
+            <div>
+              <h3 style="margin:0;font-size:1.08rem;">🗺️ 開拓者・交通インフラ担当（探索＆安全管理）</h3>
+              <div style="font-size:0.8rem;color:var(--accent);">世界を飛び回ってバイオームと石碑を開拓し、全員が迷わず安全に旅できる網を張る</div>
+            </div>
+          </div>
+          <ul style="margin:0.2rem 0;padding-left:1.2rem;font-size:0.84rem;color:var(--text-muted);">
+            <li><strong>向いている人：</strong>広い世界を旅するのが好き、地図埋め、便利な移動ルートや安全拠点づくりが好きな人</li>
+            <li><strong>仲間への貢献：</strong>各地のウェイストーン開通、採掘/虚空ディメンション開通、メガ松明で完全湧き潰し＆FTB Chunks拠点保護</li>
+            <li><strong>最初に作ると喜ばれるもの：</strong>Nature&#x27;s Compass、ワープストーン、メガ松明（Torchmaster）、Tempad、JAMDポータル</li>
+          </ul>
+          <div style="margin-top:auto;padding-top:0.45rem;border-top:1px solid var(--border);display:flex;flex-wrap:wrap;gap:0.35rem;">
+            <a class="chip" href="mods/waystones.html">Waystones</a><a class="chip" href="mods/naturescompass.html">Nature&#x27;s Compass</a><a class="chip" href="mods/tempad.html">Tempad</a><a class="chip" href="mods/torchmaster.html">Torchmaster</a><a class="chip" href="mods/jamd.html">Just Another Mining Dimension</a><a class="chip" href="mods/twilightforest.html">The Twilight Forest</a>
+          </div>
+        </article>
+    </section>
+
+    <h2 class="section-title">🎉 みんなで一緒にやれる！マルチプレイおすすめコンテンツ一覧</h2>
+    <section class="mod-grid">
+      
+        <article class="mod-card has-page" style="padding:1.1rem;">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:0.5rem;margin-bottom:0.35rem;">
+            <span class="badge">🐉 協力ボス討伐レイド</span>
+            <span class="badge badge-green">2〜6人おすすめ</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:0.75rem;margin:0.2rem 0 0.45rem;">
+            <img class="mc-icon" src="assets/icons/cataclysm/flame_eye.png" alt="" loading="lazy">
+            <div class="mod-card-title" style="font-size:1.04rem;">L_Ender&#x27;s Cataclysm 古代遺跡レイド</div>
+          </div>
+          <p class="mod-card-desc" style="margin-bottom:0.6rem;">イグニス・リヴァイアサン・エンダーガーディアンなど圧倒的スケールの強敵ボスに全員で挑戦！タンク・魔法・回復・バフ飯の役割分担が光ります。</p>
+          <div style="margin-top:auto;display:flex;flex-wrap:wrap;gap:0.35rem;">
+            <a class="chip" href="mods/cataclysm.html">L_Ender&#x27;s Cataclysm</a><a class="chip" href="mods/boss_checklist.html">Boss Checklist</a>
+          </div>
+        </article>
+        <article class="mod-card has-page" style="padding:1.1rem;">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:0.5rem;margin-bottom:0.35rem;">
+            <span class="badge">🐉 協力ボス討伐レイド</span>
+            <span class="badge badge-green">2〜6人おすすめ</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:0.75rem;margin:0.2rem 0 0.45rem;">
+            <img class="mc-icon" src="assets/icons/twilightforest/magic_map.png" alt="" loading="lazy">
+            <div class="mod-card-title" style="font-size:1.04rem;">黄昏の森 ＆ Eternal Starlight 異世界ツアー</div>
+          </div>
+          <p class="mod-card-desc" style="margin-bottom:0.6rem;">ポータルを開いて全員で別ディメンションへ遠征！黄昏の森の段階的ボス攻略や、星明かりの神秘世界・ハチの巣（Bumblezone）探検が楽しめます。</p>
+          <div style="margin-top:auto;display:flex;flex-wrap:wrap;gap:0.35rem;">
+            <a class="chip" href="mods/twilightforest.html">The Twilight Forest</a><a class="chip" href="mods/eternal_starlight.html">Eternal Starlight</a><a class="chip" href="mods/the_bumblezone.html">The Bumblezone</a>
+          </div>
+        </article>
+        <article class="mod-card has-page" style="padding:1.1rem;">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:0.5rem;margin-bottom:0.35rem;">
+            <span class="badge">🐉 協力ボス討伐レイド</span>
+            <span class="badge badge-green">2〜5人おすすめ</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:0.75rem;margin:0.2rem 0 0.45rem;">
+            <img class="mc-icon" src="assets/icons/gateways/gate_pearl.png" alt="" loading="lazy">
+            <div class="mod-card-title" style="font-size:1.04rem;">Gateways To Eternity ウェーブ防衛戦</div>
+          </div>
+          <p class="mod-card-desc" style="margin-bottom:0.6rem;">ゲートパールを使って拠点外にアリーナを作り、次々押し寄せる敵ウェーブをみんなで撃退！クリアすると豪華な報酬が手に入ります。</p>
+          <div style="margin-top:auto;display:flex;flex-wrap:wrap;gap:0.35rem;">
+            <a class="chip" href="mods/gateways.html">Gateways To Eternity</a><a class="chip" href="mods/apotheosis.html">Apotheosis</a>
+          </div>
+        </article>
+        <article class="mod-card has-page" style="padding:1.1rem;">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:0.5rem;margin-bottom:0.35rem;">
+            <span class="badge">🏰 ダンジョン探検＆トレジャーハント</span>
+            <span class="badge badge-green">2〜6人おすすめ</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:0.75rem;margin:0.2rem 0 0.45rem;">
+            <img class="mc-icon" src="assets/icons/artifacts/running_shoes.png" alt="" loading="lazy">
+            <div class="mod-card-title" style="font-size:1.04rem;">巨大ダンジョン攻略（宝箱取り合いゼロ！）</div>
+          </div>
+          <p class="mod-card-desc" style="margin-bottom:0.6rem;">When Dungeons Arise の巨大城塞や海賊船、YUNG&#x27;s系の刷新遺跡をみんなで探検。Lootr のおかげで宝箱の中身は全員分が個別生成されるため、仲良くレア装備（Relics / Artifacts）を漁れます！</p>
+          <div style="margin-top:auto;display:flex;flex-wrap:wrap;gap:0.35rem;">
+            <a class="chip" href="mods/dungeons_arise.html">When Dungeons Arise</a><a class="chip" href="mods/lootr.html">Lootr</a><a class="chip" href="mods/relics.html">Relics</a><a class="chip" href="mods/artifacts.html">Artifacts</a>
+          </div>
+        </article>
+        <article class="mod-card has-page" style="padding:1.1rem;">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:0.5rem;margin-bottom:0.35rem;">
+            <span class="badge">🍻 拠点フェス＆まったりライフ</span>
+            <span class="badge badge-green">何人でも</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:0.75rem;margin:0.2rem 0 0.45rem;">
+            <img class="mc-icon" src="assets/icons/vinery/red_grape.png" alt="" loading="lazy">
+            <div class="mod-card-title" style="font-size:1.04rem;">拠点に酒場・カフェ・ビーチリゾートを作る</div>
+          </div>
+          <p class="mod-card-desc" style="margin-bottom:0.6rem;">ワイン（Vinery）・ビール（Brewery）・ハーブティー（HerbalBrews）・カクテル（Beachparty）や寿司（Sushi Go Crafting）を持ち寄って乾杯！バフ効果も強力です。</p>
+          <div style="margin-top:auto;display:flex;flex-wrap:wrap;gap:0.35rem;">
+            <a class="chip" href="mods/vinery.html">[Let&#x27;s Do] Vinery</a><a class="chip" href="mods/brewery.html">[Let&#x27;s Do] Brewery</a><a class="chip" href="mods/beachparty.html">[Let&#x27;s Do] Beachparty</a><a class="chip" href="mods/sushigocrafting.html">Sushi Go Crafting</a>
+          </div>
+        </article>
+        <article class="mod-card has-page" style="padding:1.1rem;">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:0.5rem;margin-bottom:0.35rem;">
+            <span class="badge">🍻 拠点フェス＆まったりライフ</span>
+            <span class="badge badge-green">何人でも</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:0.75rem;margin:0.2rem 0 0.45rem;">
+            <img class="mc-icon" src="assets/icons/exposure/camera.png" alt="" loading="lazy">
+            <div class="mod-card-title" style="font-size:1.04rem;">カメラ＆ポラロイドでマルチ思い出写真館</div>
+          </div>
+          <p class="mod-card-desc" style="margin-bottom:0.6rem;">Exposureのカメラやポラロイドでボス討伐の記念写真や拠点の成長記録を撮影し、額縁に並べてミュージアムを作ろう！Emotecraftでポーズも決められます。</p>
+          <div style="margin-top:auto;display:flex;flex-wrap:wrap;gap:0.35rem;">
+            <a class="chip" href="mods/exposure.html">Exposure</a><a class="chip" href="mods/exposure_polaroid.html">Exposure Polaroid</a><a class="chip" href="mods/emotecraft.html">Emotecraft</a><a class="chip" href="mods/voicechat.html">Simple Voice Chat</a>
+          </div>
+        </article>
+        <article class="mod-card has-page" style="padding:1.1rem;">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:0.5rem;margin-bottom:0.35rem;">
+            <span class="badge">🍻 拠点フェス＆まったりライフ</span>
+            <span class="badge badge-green">2〜6人おすすめ</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:0.75rem;margin:0.2rem 0 0.45rem;">
+            <img class="mc-icon" src="assets/icons/aquaculture/iron_fishing_rod.png" alt="" loading="lazy">
+            <div class="mod-card-title" style="font-size:1.04rem;">みんなで釣り大会＆図鑑コンプリート</div>
+          </div>
+          <p class="mod-card-desc" style="margin-bottom:0.6rem;">Starcatcher と Aquaculture 2 で追加される膨大な魚を、海やジャングル・異世界を巡ってみんなで釣り大会！釣った魚は料理人へ渡してご馳走に。</p>
+          <div style="margin-top:auto;display:flex;flex-wrap:wrap;gap:0.35rem;">
+            <a class="chip" href="mods/starcatcher.html">Starcatcher</a><a class="chip" href="mods/aquaculture.html">Aquaculture 2</a>
+          </div>
+        </article>
+        <article class="mod-card has-page" style="padding:1.1rem;">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:0.5rem;margin-bottom:0.35rem;">
+            <span class="badge">🏭 巨大共同プロジェクト</span>
+            <span class="badge badge-green">2〜6人おすすめ</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:0.75rem;margin:0.2rem 0 0.45rem;">
+            <img class="mc-icon" src="assets/icons/create/track.png" alt="" loading="lazy">
+            <div class="mod-card-title" style="font-size:1.04rem;">みんなの拠点を繋ぐ大陸横断鉄道＆空路網</div>
+          </div>
+          <p class="mod-card-desc" style="margin-bottom:0.6rem;">Create の本格的な列車と駅を建設して各自の拠点や工場を接続！空は Immersive Aircraft の飛行船で物資輸送すれば、巨大な生活圏が完成します。</p>
+          <div style="margin-top:auto;display:flex;flex-wrap:wrap;gap:0.35rem;">
+            <a class="chip" href="mods/create.html">Create</a><a class="chip" href="mods/bellsandwhistles.html">Create: Bells &amp; Whistles</a><a class="chip" href="mods/immersive_aircraft.html">Immersive Aircraft</a>
+          </div>
+        </article>
+        <article class="mod-card has-page" style="padding:1.1rem;">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:0.5rem;margin-bottom:0.35rem;">
+            <span class="badge">🏭 巨大共同プロジェクト</span>
+            <span class="badge badge-green">2〜6人おすすめ</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:0.75rem;margin:0.2rem 0 0.45rem;">
+            <img class="mc-icon" src="assets/icons/ae2/controller.png" alt="" loading="lazy">
+            <div class="mod-card-title" style="font-size:1.04rem;">FTB Teams 共同クエスト＆エンドゲーム制覇</div>
+          </div>
+          <p class="mod-card-desc" style="margin-bottom:0.6rem;">FTB Teamsでチームを組むとクエスト進捗・チャンク保護を共有可能！工業・魔法・冒険を分担し、AE2共同倉庫・MI量子時代・Replication・コンプリート章を全員で目指せます。</p>
+          <div style="margin-top:auto;display:flex;flex-wrap:wrap;gap:0.35rem;">
+            <a class="chip" href="mods/ftbteams.html">FTB Teams</a><a class="chip" href="mods/ftbquests.html">FTB Quests</a><a class="chip" href="mods/ae2.html">Applied Energistics 2</a><a class="chip" href="mods/replication.html">Replication</a>
+          </div>
+        </article>
+    </section>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）マルチプレイガイド
+    </footer>
+  </main>
+
+  <script src="assets/app.js"></script>
+  <script>
+  (function () {
+    const ROLES = [{"id":"create_engineer","title":"⚙️ 歯車技師（Createエンジニア）","catch":"水車・歯車・鉄道で「動く自動工場」を創るロマン職人","contrib":"木材・パン・鉄などの自動生産ライン、拠点を繋ぐ列車網、便利なエレベーターや自動ドアを整備","icon":"assets/icons/create/cogwheel.png","first_mod":"create","first_mod_name":"Create","weights":{"vibe":{"factory":3,"build":2},"complex":{"high":2,"mid":3},"help":{"infra":3,"beauty":2},"style":{"base":3,"both":2}}},{"id":"power_engineer","title":"🔋 電力・ハイテク技師（インフラ担当）","catch":"発電・鉱石5倍化・無線充電・MekaSuitで仲間の生活水準を一気に引き上げる","contrib":"全員の持ち物を別次元からでも無線充電（Powah / Flux Networks）、鉱石倍化、最強パワードスーツ量産","icon":"assets/icons/mekanism/metallurgic_infuser.png","first_mod":"mekanism","first_mod_name":"Mekanism","weights":{"vibe":{"factory":3,"combat":1},"complex":{"high":3,"mid":1},"help":{"infra":3,"combat":1},"style":{"base":3,"both":1}}},{"id":"storage_master","title":"💻 デジタル倉庫管理者（AE2・物流担当）","catch":"「あれどこ？」をゼロにする拠点の司令塔＆自動クラフト設計士","contrib":"全アイテムを検索できるAE2デジタル倉庫、ワンクリック自動クラフト、拠点在庫ページ（CC: Tweaked）の管理","icon":"assets/icons/ae2/controller.png","first_mod":"ae2","first_mod_name":"Applied Energistics 2","weights":{"vibe":{"factory":2,"build":1},"complex":{"high":3,"mid":2},"help":{"infra":3,"support":2},"style":{"base":3,"both":2}}},{"id":"archmage","title":"✨ 魔導士（自作魔法＆属性キャスター）","catch":"自作呪文・属性魔法・次元ワープ網で探索も戦闘も華麗にこなす","contrib":"9か所ワープできるワープネクサス設置、範囲回復・バフ魔法、スターバンクルによる可愛らしい自動運搬","icon":"assets/icons/ars_nouveau/source_gem.png","first_mod":"ars_nouveau","first_mod_name":"Ars Nouveau","weights":{"vibe":{"magic":3,"combat":2,"explore":1},"complex":{"mid":3,"low":2},"help":{"combat":2,"support":2,"infra":1},"style":{"both":3,"out":2}}},{"id":"occult_alchemist","title":"🕯️ 秘術師・錬金術師（召喚＆複製担当）","catch":"魔法陣・魂・色彩・錬金術でレア素材を増やし、神秘の力を解き明かす","contrib":"精霊による鉱石倍化・自動採掘、異次元倉庫、TheurgyやReplicationによる希少素材の複製供給","icon":"assets/icons/occultism/dictionary_of_spirits.png","first_mod":"occultism","first_mod_name":"Occultism","weights":{"vibe":{"magic":3,"factory":1},"complex":{"high":3,"mid":2},"help":{"infra":2,"support":2},"style":{"base":2,"both":3}}},{"id":"chef_farmer","title":"🍳 料理人＆農家（バフ飯＆最大体力UP担当）","catch":"多彩な料理・ワイン・お茶で仲間全員の最大ハートとバフを底上げする拠点の母","contrib":"Spice of Lifeの効果で全員の最大体力を大幅アップ！キッチン整備・強力バフ料理・ワイン/ビール醸造","icon":"assets/icons/farmersdelight/cooking_pot.png","first_mod":"farmersdelight","first_mod_name":"Farmer's Delight","weights":{"vibe":{"life":3,"build":2},"complex":{"low":3,"mid":2},"help":{"support":3,"beauty":2},"style":{"base":3,"both":2}}},{"id":"angler_rancher","title":"🎣 釣り師＆牧場主（レア魚＆素材供給）","catch":"世界中のレア魚を釣り上げ、動物とモブ素材を平和に安定供給する癒し系プロ","contrib":"ネプチュニウム装備や魚料理の供給、1ブロック飼育でサーバー軽量化、HNNでボス素材を安全量産","icon":"assets/icons/aquaculture/iron_fishing_rod.png","first_mod":"aquaculture","first_mod_name":"Aquaculture 2","weights":{"vibe":{"life":3,"explore":1},"complex":{"low":3,"mid":2},"help":{"support":3,"infra":1},"style":{"base":2,"both":3}}},{"id":"boss_hunter","title":"⚔️ 冒険家・ボス討伐隊（前衛＆トレジャーハンター）","catch":"ダンジョンを踏破して宝石・レリックを集め、強敵ボスの先陣を切るエース","contrib":"Apotheosisの高レア装備・宝石・Relics収集、ボス討伐の先導、スキルツリー＆再鍛造で最強武具を制作","icon":"assets/icons/apotheosis/sigil_of_socketing.png","first_mod":"apotheosis","first_mod_name":"Apotheosis","weights":{"vibe":{"combat":3,"explore":3},"complex":{"low":2,"mid":3},"help":{"combat":3},"style":{"out":3,"both":2}}},{"id":"architect","title":"🏗️ 建築家・インテリアデザイナー（拠点クリエイター）","catch":"数千種の建材と動く家具・写真館で、みんなの拠点を最高のホームに仕立てる","contrib":"共同拠点・工場棟・酒場・温室の建築、家具＆照明デザイン、カメラ（Exposure）でマルチの思い出アルバム作成","icon":"assets/icons/buildinggadgets2/gadget_building.png","first_mod":"buildinggadgets2","first_mod_name":"Building Gadgets 2","weights":{"vibe":{"build":3,"life":2},"complex":{"low":3,"mid":2},"help":{"beauty":3,"support":1},"style":{"base":3,"both":2}}},{"id":"pioneer","title":"🗺️ 開拓者・交通インフラ担当（探索＆安全管理）","catch":"世界を飛び回ってバイオームと石碑を開拓し、全員が迷わず安全に旅できる網を張る","contrib":"各地のウェイストーン開通、採掘/虚空ディメンション開通、メガ松明で完全湧き潰し＆FTB Chunks拠点保護","icon":"assets/icons/waystones/waystone.png","first_mod":"waystones","first_mod_name":"Waystones","weights":{"vibe":{"explore":3,"life":1},"complex":{"low":3,"mid":2},"help":{"infra":2,"support":2,"combat":1},"style":{"out":3,"both":2}}}];
+    const esc = (s) => String(s || '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    const answers = {};
+    const out = document.getElementById('quiz-output');
+
+    const update = () => {
+      const keys = Object.keys(answers);
+      if (!keys.length) return;
+      const scored = ROLES.map((r) => {
+        let score = 0;
+        let maxScore = 0;
+        for (const q of keys) {
+          maxScore += 3;
+          score += (r.weights[q] && r.weights[q][answers[q]]) ? r.weights[q][answers[q]] : 0;
+        }
+        const pct = Math.min(99, Math.round((score / Math.max(1, maxScore)) * 100));
+        return { r, score, pct };
+      }).sort((a, b) => b.score - a.score);
+
+      const top3 = scored.slice(0, 3);
+      const medals = ['🥇 第1位（イチオシ！）', '🥈 第2位', '🥉 第3位'];
+      const html = top3.map((item, idx) => {
+        const r = item.r;
+        const img = r.icon ? `<img class="mc-icon" src="${esc(r.icon)}" alt="">` : '';
+        const modBtn = r.first_mod
+          ? `<a class="btn" href="mods/${esc(r.first_mod)}.html">${esc(r.first_mod_name)} のページを見る →</a>`
+          : '';
+        return `
+          <div class="quiz-rank-card ${idx === 0 ? 'rank-1' : ''}">
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+              <span class="badge ${idx === 0 ? '' : 'badge-muted'}">${medals[idx]}</span>
+              <span style="font-weight:800;color:var(--green);">マッチ度 ${item.pct}%</span>
+            </div>
+            <div style="display:flex;align-items:center;gap:0.65rem;margin-top:0.2rem;">
+              ${img}
+              <div>
+                <div style="font-weight:700;font-size:1rem;">${esc(r.title)}</div>
+                <div style="font-size:0.78rem;color:var(--text-muted);">${esc(r.catch)}</div>
+              </div>
+            </div>
+            <p style="margin:0.25rem 0;font-size:0.82rem;color:var(--text-muted);">${esc(r.contrib)}</p>
+            <div style="margin-top:auto;display:flex;gap:0.45rem;flex-wrap:wrap;padding-top:0.35rem;">
+              <a class="btn" href="#role-${esc(r.id)}">詳細を見る ↓</a>
+              ${modBtn}
+            </div>
+          </div>`;
+      }).join('');
+      out.innerHTML = `<div class="quiz-results">${html}</div>`;
+    };
+
+    document.querySelectorAll('.quiz-q').forEach((qEl) => {
+      const qKey = qEl.dataset.q;
+      qEl.querySelectorAll('.quiz-opt').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          qEl.querySelectorAll('.quiz-opt').forEach((b) => b.classList.remove('selected'));
+          btn.classList.add('selected');
+          answers[qKey] = btn.dataset.v;
+          update();
+        });
+      });
+    });
+  })();
+  </script>
+</body>
+</html>
