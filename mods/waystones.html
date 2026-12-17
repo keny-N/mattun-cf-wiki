@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Waystones | Craftoria MOD完全ガイド</title>
+  <script>(function(){try{var t=localStorage.getItem('craftoria-theme');if(t){document.documentElement.setAttribute('data-theme',t);}else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches){document.documentElement.setAttribute('data-theme','light');}}catch(e){}})();</script>
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -13,22 +14,21 @@
         <span class="brand-badge">Craftoria 1.21.1</span>
         <span>MOD完全攻略Wiki</span>
       </a>
-      <div class="topbar-actions">
-        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
-        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
-        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
-      </div>
+      <nav class="topbar-nav" aria-label="メインナビゲーション">
+        <a href="../index.html" aria-current="page" class="nav-link active">🏠 MOD一覧</a><a href="../useful.html" class="nav-link">✨ 便利機能・逆引き</a><a href="../party.html" class="nav-link">👥 マルチ＆職業診断</a><a href="../inventory.html" class="nav-link">📦 拠点在庫</a>
+        <button id="theme-toggle" class="btn" type="button" aria-label="表示テーマ切り替え">☀️ ライト</button>
+      </nav>
     </div>
   </header>
 
   <main class="container">
-    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 移動・テレポート / <strong>Waystones</strong></nav>
+    <nav class="breadcrumb" aria-label="パンくずリスト"><a href="../index.html">トップ</a> / 移動・テレポート / <strong>Waystones</strong></nav>
 
     <section class="mod-hero">
-      <span class="badge">移動・テレポート</span>
+      <span class="badge badge-amber">移動・テレポート</span>
       <h1>Waystones</h1>
-      <p style="margin:0.35rem 0 0;color:var(--text-muted);">各地に生成されるウェイストーン（石碑）やクラフトしたワープ石で、拠点や遠方へ瞬時にワープできる移動MOD</p>
-      <div style="display:flex;flex-wrap:wrap;gap:0.55rem;margin-top:1rem;"><a class="btn" style="border-color:var(--accent);color:var(--accent);font-weight:600;" href="https://mods.twelveiterations.com/minecraft/waystones" target="_blank" rel="noopener noreferrer">🔗 公式ページ / MOD元リンク ↗</a><a class="btn" href="https://github.com/TwelveIterations/Waystones/issues" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=Waystones" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=Waystones" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
+      <p class="mod-hero-sub">各地に生成されるウェイストーン（石碑）やクラフトしたワープ石で、拠点や遠方へ瞬時にワープできる移動MOD</p>
+      <div class="mod-external-links"><a class="btn btn-primary" href="https://mods.twelveiterations.com/minecraft/waystones" target="_blank" rel="noopener noreferrer">🔗 公式ページ / MOD元リンク ↗</a><a class="btn" href="https://github.com/TwelveIterations/Waystones/issues" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=Waystones" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=Waystones" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
       <div class="mod-meta-grid">
         <div class="meta-item"><span>MOD ID</span><code>waystones</code></div>
         <div class="meta-item"><span>バージョン</span><code>21.1.44</code></div>
@@ -38,16 +38,17 @@
       </div>
     </section>
 
+    <nav class="toc-bar" aria-label="ページ内目次"><span class="toc-label">目次：</span><a class="toc-link" href="#sec-diagram">🗺️ 進行図解</a><a class="toc-link" href="#sec-steps">📖 進め方</a><a class="toc-link" href="#sec-recipes">🛠️ 実レシピ (46)</a><a class="toc-link" href="#sec-related">🔗 関連MOD</a></nav>
     
-        <h2 class="section-title">システム構成・進行フロー図解</h2>
+        <h2 id="sec-diagram" class="section-title">システム構成・進行フロー図解</h2>
         <div class="diagram-box">
-          <a href="../assets/diagrams/waystones.png" target="_blank" title="クリックで原寸画像を開く">
+          <a href="../assets/diagrams/waystones.png" target="_blank" rel="noopener noreferrer" title="クリックで原寸画像を開く">
             <img class="diagram-img" src="../assets/diagrams/waystones.png" alt="Waystones 進行・システム図解">
           </a>
           <p class="diagram-caption">画像をクリックすると原寸サイズで表示・保存できます（Discord等での共有にも便利です）</p>
         </div>
     
-        <h2 class="section-title">段階別の進め方ガイド</h2>
+        <h2 id="sec-steps" class="section-title">段階別の進め方ガイド</h2>
         <div class="steps-grid">
             <div class="step-card">
               <span class="step-num">STAGE 1</span>
@@ -62,13 +63,13 @@
         <div class="notice-banner"><strong>Craftoriaでの攻略ヒント：</strong><ul><li>ウェイストーン自体はツルハシで回収して拠点へ持ち帰ることもできます。</li></ul></div>
     
     
-        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 46 / 108 件</span></h2>
-        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 108 件のうち、代表的な 46 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <h2 id="sec-recipes" class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 46 / 108 件</span></h2>
+        <p class="recipe-note">MOD本体から抽出した全 108 件のうち代表的な 46 件を掲載（未掲載レシピはゲーム内のEMIで確認できます）</p>
         <div class="controls">
-          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
-          <span class="stat-pill">表示中：<strong id="recipe-visible-count">46</strong> 件</span>
+          <input id="recipe-search" class="search-input" type="search" aria-label="抽出済みレシピを検索" placeholder="抽出済み 46 件から検索（スペース区切りAND検索可：例 鉄 インゴット）…">
+          <span class="stat-pill" aria-live="polite">表示中：<strong id="recipe-visible-count">46</strong> 件</span>
         </div>
-        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (40)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (6)</button></div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="作業台（定形）" aria-pressed="false">作業台（定形） (40)</button><button class="chip type-chip" data-type="作業台（不定形）" aria-pressed="false">作業台（不定形） (6)</button></div>
         <div id="recipe-grid" class="recipe-grid">
     <article id="recipe-epitaph" class="recipe-card" data-type="作業台（定形）" data-search="碑文 waystones:epitaph 作業台（定形） 金塊 金塊 金塊 アメジストの欠片 深層岩 アメジストの欠片 金塊 金塊 金塊">
       <div class="recipe-head">
@@ -168,7 +169,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-red_portstone" class="recipe-card" data-type="作業台（定形）" data-search="レッドポートストーン waystones:red_portstone 作業台（定形） #dyes/red stone bricks #dyes/red stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
+    <article id="recipe-red_portstone" class="recipe-card" data-type="作業台（定形）" data-search="レッドポートストーン waystones:red_portstone 作業台（定形） flowing red dye 等 stone bricks flowing red dye 等 stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
       <div class="recipe-head">
         <span class="recipe-result-name" title="waystones:red_portstone">レッドポートストーン</span>
         <span class="badge">作業台（定形）</span>
@@ -196,7 +197,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-blue_portstone" class="recipe-card" data-type="作業台（定形）" data-search="ブルーポートストーン waystones:blue_portstone 作業台（定形） #dyes/blue stone bricks #dyes/blue stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
+    <article id="recipe-blue_portstone" class="recipe-card" data-type="作業台（定形）" data-search="ブルーポートストーン waystones:blue_portstone 作業台（定形） flowing blue dye 等 stone bricks flowing blue dye 等 stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
       <div class="recipe-head">
         <span class="recipe-result-name" title="waystones:blue_portstone">ブルーポートストーン</span>
         <span class="badge">作業台（定形）</span>
@@ -210,7 +211,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-cyan_portstone" class="recipe-card" data-type="作業台（定形）" data-search="シアンポートストーン waystones:cyan_portstone 作業台（定形） #dyes/cyan stone bricks #dyes/cyan stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
+    <article id="recipe-cyan_portstone" class="recipe-card" data-type="作業台（定形）" data-search="シアンポートストーン waystones:cyan_portstone 作業台（定形） flowing cyan dye 等 stone bricks flowing cyan dye 等 stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
       <div class="recipe-head">
         <span class="recipe-result-name" title="waystones:cyan_portstone">シアンポートストーン</span>
         <span class="badge">作業台（定形）</span>
@@ -224,7 +225,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-gray_portstone" class="recipe-card" data-type="作業台（定形）" data-search="灰色のポートストーン waystones:gray_portstone 作業台（定形） #dyes/gray stone bricks #dyes/gray stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
+    <article id="recipe-gray_portstone" class="recipe-card" data-type="作業台（定形）" data-search="灰色のポートストーン waystones:gray_portstone 作業台（定形） flowing gray dye 等 stone bricks flowing gray dye 等 stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
       <div class="recipe-head">
         <span class="recipe-result-name" title="waystones:gray_portstone">灰色のポートストーン</span>
         <span class="badge">作業台（定形）</span>
@@ -238,7 +239,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-lime_portstone" class="recipe-card" data-type="作業台（定形）" data-search="ライムポートストーン waystones:lime_portstone 作業台（定形） #dyes/lime stone bricks #dyes/lime stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
+    <article id="recipe-lime_portstone" class="recipe-card" data-type="作業台（定形）" data-search="ライムポートストーン waystones:lime_portstone 作業台（定形） flowing lime dye 等 stone bricks flowing lime dye 等 stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
       <div class="recipe-head">
         <span class="recipe-result-name" title="waystones:lime_portstone">ライムポートストーン</span>
         <span class="badge">作業台（定形）</span>
@@ -266,7 +267,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-pink_portstone" class="recipe-card" data-type="作業台（定形）" data-search="ピンクポートストーン waystones:pink_portstone 作業台（定形） #dyes/pink stone bricks #dyes/pink stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
+    <article id="recipe-pink_portstone" class="recipe-card" data-type="作業台（定形）" data-search="ピンクポートストーン waystones:pink_portstone 作業台（定形） flowing pink dye 等 stone bricks flowing pink dye 等 stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
       <div class="recipe-head">
         <span class="recipe-result-name" title="waystones:pink_portstone">ピンクポートストーン</span>
         <span class="badge">作業台（定形）</span>
@@ -280,7 +281,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-red_sharestone" class="recipe-card" data-type="作業台（定形）" data-search="赤色の共有転移ポイント waystones:red_sharestone 作業台（定形） stone bricks stone bricks stone bricks #dyes/red ワープストーン #dyes/red 黒曜石 黒曜石 黒曜石">
+    <article id="recipe-red_sharestone" class="recipe-card" data-type="作業台（定形）" data-search="赤色の共有転移ポイント waystones:red_sharestone 作業台（定形） stone bricks stone bricks stone bricks flowing red dye 等 ワープストーン flowing red dye 等 黒曜石 黒曜石 黒曜石">
       <div class="recipe-head">
         <span class="recipe-result-name" title="waystones:red_sharestone">赤色の共有転移ポイント</span>
         <span class="badge">作業台（定形）</span>
@@ -308,7 +309,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-black_portstone" class="recipe-card" data-type="作業台（定形）" data-search="黒のポートストーン waystones:black_portstone 作業台（定形） #dyes/black stone bricks #dyes/black stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
+    <article id="recipe-black_portstone" class="recipe-card" data-type="作業台（定形）" data-search="黒のポートストーン waystones:black_portstone 作業台（定形） flowing black dye 等 stone bricks flowing black dye 等 stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
       <div class="recipe-head">
         <span class="recipe-result-name" title="waystones:black_portstone">黒のポートストーン</span>
         <span class="badge">作業台（定形）</span>
@@ -322,7 +323,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-blue_sharestone" class="recipe-card" data-type="作業台（定形）" data-search="青色の共有転移ポイント waystones:blue_sharestone 作業台（定形） stone bricks stone bricks stone bricks #dyes/blue ワープストーン #dyes/blue 黒曜石 黒曜石 黒曜石">
+    <article id="recipe-blue_sharestone" class="recipe-card" data-type="作業台（定形）" data-search="青色の共有転移ポイント waystones:blue_sharestone 作業台（定形） stone bricks stone bricks stone bricks flowing blue dye 等 ワープストーン flowing blue dye 等 黒曜石 黒曜石 黒曜石">
       <div class="recipe-head">
         <span class="recipe-result-name" title="waystones:blue_sharestone">青色の共有転移ポイント</span>
         <span class="badge">作業台（定形）</span>
@@ -336,7 +337,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-brown_portstone" class="recipe-card" data-type="作業台（定形）" data-search="茶色のポートストーン waystones:brown_portstone 作業台（定形） #dyes/brown stone bricks #dyes/brown stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
+    <article id="recipe-brown_portstone" class="recipe-card" data-type="作業台（定形）" data-search="茶色のポートストーン waystones:brown_portstone 作業台（定形） flowing brown dye 等 stone bricks flowing brown dye 等 stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
       <div class="recipe-head">
         <span class="recipe-result-name" title="waystones:brown_portstone">茶色のポートストーン</span>
         <span class="badge">作業台（定形）</span>
@@ -350,7 +351,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-cyan_sharestone" class="recipe-card" data-type="作業台（定形）" data-search="青緑色の共有転移ポイント waystones:cyan_sharestone 作業台（定形） stone bricks stone bricks stone bricks #dyes/cyan ワープストーン #dyes/cyan 黒曜石 黒曜石 黒曜石">
+    <article id="recipe-cyan_sharestone" class="recipe-card" data-type="作業台（定形）" data-search="青緑色の共有転移ポイント waystones:cyan_sharestone 作業台（定形） stone bricks stone bricks stone bricks flowing cyan dye 等 ワープストーン flowing cyan dye 等 黒曜石 黒曜石 黒曜石">
       <div class="recipe-head">
         <span class="recipe-result-name" title="waystones:cyan_sharestone">青緑色の共有転移ポイント</span>
         <span class="badge">作業台（定形）</span>
@@ -364,7 +365,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-gray_sharestone" class="recipe-card" data-type="作業台（定形）" data-search="灰色の共有転移ポイント waystones:gray_sharestone 作業台（定形） stone bricks stone bricks stone bricks #dyes/gray ワープストーン #dyes/gray 黒曜石 黒曜石 黒曜石">
+    <article id="recipe-gray_sharestone" class="recipe-card" data-type="作業台（定形）" data-search="灰色の共有転移ポイント waystones:gray_sharestone 作業台（定形） stone bricks stone bricks stone bricks flowing gray dye 等 ワープストーン flowing gray dye 等 黒曜石 黒曜石 黒曜石">
       <div class="recipe-head">
         <span class="recipe-result-name" title="waystones:gray_sharestone">灰色の共有転移ポイント</span>
         <span class="badge">作業台（定形）</span>
@@ -378,7 +379,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-green_portstone" class="recipe-card" data-type="作業台（定形）" data-search="緑のポートストーン waystones:green_portstone 作業台（定形） #dyes/green stone bricks #dyes/green stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
+    <article id="recipe-green_portstone" class="recipe-card" data-type="作業台（定形）" data-search="緑のポートストーン waystones:green_portstone 作業台（定形） flowing green dye 等 stone bricks flowing green dye 等 stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
       <div class="recipe-head">
         <span class="recipe-result-name" title="waystones:green_portstone">緑のポートストーン</span>
         <span class="badge">作業台（定形）</span>
@@ -392,7 +393,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-lime_sharestone" class="recipe-card" data-type="作業台（定形）" data-search="黄緑色の共有転移ポイント waystones:lime_sharestone 作業台（定形） stone bricks stone bricks stone bricks #dyes/lime ワープストーン #dyes/lime 黒曜石 黒曜石 黒曜石">
+    <article id="recipe-lime_sharestone" class="recipe-card" data-type="作業台（定形）" data-search="黄緑色の共有転移ポイント waystones:lime_sharestone 作業台（定形） stone bricks stone bricks stone bricks flowing lime dye 等 ワープストーン flowing lime dye 等 黒曜石 黒曜石 黒曜石">
       <div class="recipe-head">
         <span class="recipe-result-name" title="waystones:lime_sharestone">黄緑色の共有転移ポイント</span>
         <span class="badge">作業台（定形）</span>
@@ -406,7 +407,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-pink_sharestone" class="recipe-card" data-type="作業台（定形）" data-search="桃色の共有転移ポイント waystones:pink_sharestone 作業台（定形） stone bricks stone bricks stone bricks #dyes/pink ワープストーン #dyes/pink 黒曜石 黒曜石 黒曜石">
+    <article id="recipe-pink_sharestone" class="recipe-card" data-type="作業台（定形）" data-search="桃色の共有転移ポイント waystones:pink_sharestone 作業台（定形） stone bricks stone bricks stone bricks flowing pink dye 等 ワープストーン flowing pink dye 等 黒曜石 黒曜石 黒曜石">
       <div class="recipe-head">
         <span class="recipe-result-name" title="waystones:pink_sharestone">桃色の共有転移ポイント</span>
         <span class="badge">作業台（定形）</span>
@@ -434,7 +435,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-white_portstone" class="recipe-card" data-type="作業台（定形）" data-search="ポートストーン waystones:white_portstone 作業台（定形） #dyes/white stone bricks #dyes/white stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
+    <article id="recipe-white_portstone" class="recipe-card" data-type="作業台（定形）" data-search="ポートストーン waystones:white_portstone 作業台（定形） flowing white dye 等 stone bricks flowing white dye 等 stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
       <div class="recipe-head">
         <span class="recipe-result-name" title="waystones:white_portstone">ポートストーン</span>
         <span class="badge">作業台（定形）</span>
@@ -448,7 +449,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-black_sharestone" class="recipe-card" data-type="作業台（定形）" data-search="黒色の共有転移ポイント waystones:black_sharestone 作業台（定形） stone bricks stone bricks stone bricks #dyes/black ワープストーン #dyes/black 黒曜石 黒曜石 黒曜石">
+    <article id="recipe-black_sharestone" class="recipe-card" data-type="作業台（定形）" data-search="黒色の共有転移ポイント waystones:black_sharestone 作業台（定形） stone bricks stone bricks stone bricks flowing black dye 等 ワープストーン flowing black dye 等 黒曜石 黒曜石 黒曜石">
       <div class="recipe-head">
         <span class="recipe-result-name" title="waystones:black_sharestone">黒色の共有転移ポイント</span>
         <span class="badge">作業台（定形）</span>
@@ -462,7 +463,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-brown_sharestone" class="recipe-card" data-type="作業台（定形）" data-search="茶色の共有転移ポイント waystones:brown_sharestone 作業台（定形） stone bricks stone bricks stone bricks #dyes/brown ワープストーン #dyes/brown 黒曜石 黒曜石 黒曜石">
+    <article id="recipe-brown_sharestone" class="recipe-card" data-type="作業台（定形）" data-search="茶色の共有転移ポイント waystones:brown_sharestone 作業台（定形） stone bricks stone bricks stone bricks flowing brown dye 等 ワープストーン flowing brown dye 等 黒曜石 黒曜石 黒曜石">
       <div class="recipe-head">
         <span class="recipe-result-name" title="waystones:brown_sharestone">茶色の共有転移ポイント</span>
         <span class="badge">作業台（定形）</span>
@@ -476,7 +477,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-green_sharestone" class="recipe-card" data-type="作業台（定形）" data-search="緑色の共有転移ポイント waystones:green_sharestone 作業台（定形） stone bricks stone bricks stone bricks #dyes/green ワープストーン #dyes/green 黒曜石 黒曜石 黒曜石">
+    <article id="recipe-green_sharestone" class="recipe-card" data-type="作業台（定形）" data-search="緑色の共有転移ポイント waystones:green_sharestone 作業台（定形） stone bricks stone bricks stone bricks flowing green dye 等 ワープストーン flowing green dye 等 黒曜石 黒曜石 黒曜石">
       <div class="recipe-head">
         <span class="recipe-result-name" title="waystones:green_sharestone">緑色の共有転移ポイント</span>
         <span class="badge">作業台（定形）</span>
@@ -490,7 +491,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-orange_portstone" class="recipe-card" data-type="作業台（定形）" data-search="オレンジポートストーン waystones:orange_portstone 作業台（定形） #dyes/orange stone bricks #dyes/orange stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
+    <article id="recipe-orange_portstone" class="recipe-card" data-type="作業台（定形）" data-search="オレンジポートストーン waystones:orange_portstone 作業台（定形） flowing orange dye 等 stone bricks flowing orange dye 等 stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
       <div class="recipe-head">
         <span class="recipe-result-name" title="waystones:orange_portstone">オレンジポートストーン</span>
         <span class="badge">作業台（定形）</span>
@@ -504,7 +505,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-purple_portstone" class="recipe-card" data-type="作業台（定形）" data-search="紫のポートストーン waystones:purple_portstone 作業台（定形） #dyes/purple stone bricks #dyes/purple stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
+    <article id="recipe-purple_portstone" class="recipe-card" data-type="作業台（定形）" data-search="紫のポートストーン waystones:purple_portstone 作業台（定形） flowing purple dye 等 stone bricks flowing purple dye 等 stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
       <div class="recipe-head">
         <span class="recipe-result-name" title="waystones:purple_portstone">紫のポートストーン</span>
         <span class="badge">作業台（定形）</span>
@@ -518,7 +519,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-yellow_portstone" class="recipe-card" data-type="作業台（定形）" data-search="イエローポートストーン waystones:yellow_portstone 作業台（定形） #dyes/yellow stone bricks #dyes/yellow stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
+    <article id="recipe-yellow_portstone" class="recipe-card" data-type="作業台（定形）" data-search="イエローポートストーン waystones:yellow_portstone 作業台（定形） flowing yellow dye 等 stone bricks flowing yellow dye 等 stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
       <div class="recipe-head">
         <span class="recipe-result-name" title="waystones:yellow_portstone">イエローポートストーン</span>
         <span class="badge">作業台（定形）</span>
@@ -532,7 +533,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-magenta_portstone" class="recipe-card" data-type="作業台（定形）" data-search="マゼンタポートストーン waystones:magenta_portstone 作業台（定形） #dyes/magenta stone bricks #dyes/magenta stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
+    <article id="recipe-magenta_portstone" class="recipe-card" data-type="作業台（定形）" data-search="マゼンタポートストーン waystones:magenta_portstone 作業台（定形） flowing magenta dye 等 stone bricks flowing magenta dye 等 stone bricks ワープストーン stone bricks polished andesite polished andesite polished andesite">
       <div class="recipe-head">
         <span class="recipe-result-name" title="waystones:magenta_portstone">マゼンタポートストーン</span>
         <span class="badge">作業台（定形）</span>
@@ -546,7 +547,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-orange_sharestone" class="recipe-card" data-type="作業台（定形）" data-search="橙色の共有転移ポイント waystones:orange_sharestone 作業台（定形） stone bricks stone bricks stone bricks #dyes/orange ワープストーン #dyes/orange 黒曜石 黒曜石 黒曜石">
+    <article id="recipe-orange_sharestone" class="recipe-card" data-type="作業台（定形）" data-search="橙色の共有転移ポイント waystones:orange_sharestone 作業台（定形） stone bricks stone bricks stone bricks flowing orange dye 等 ワープストーン flowing orange dye 等 黒曜石 黒曜石 黒曜石">
       <div class="recipe-head">
         <span class="recipe-result-name" title="waystones:orange_sharestone">橙色の共有転移ポイント</span>
         <span class="badge">作業台（定形）</span>
@@ -560,7 +561,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-purple_sharestone" class="recipe-card" data-type="作業台（定形）" data-search="紫色の共有転移ポイント waystones:purple_sharestone 作業台（定形） stone bricks stone bricks stone bricks #dyes/purple ワープストーン #dyes/purple 黒曜石 黒曜石 黒曜石">
+    <article id="recipe-purple_sharestone" class="recipe-card" data-type="作業台（定形）" data-search="紫色の共有転移ポイント waystones:purple_sharestone 作業台（定形） stone bricks stone bricks stone bricks flowing purple dye 等 ワープストーン flowing purple dye 等 黒曜石 黒曜石 黒曜石">
       <div class="recipe-head">
         <span class="recipe-result-name" title="waystones:purple_sharestone">紫色の共有転移ポイント</span>
         <span class="badge">作業台（定形）</span>
@@ -574,7 +575,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-yellow_sharestone" class="recipe-card" data-type="作業台（定形）" data-search="黄色の共有転移ポイント waystones:yellow_sharestone 作業台（定形） stone bricks stone bricks stone bricks #dyes/yellow ワープストーン #dyes/yellow 黒曜石 黒曜石 黒曜石">
+    <article id="recipe-yellow_sharestone" class="recipe-card" data-type="作業台（定形）" data-search="黄色の共有転移ポイント waystones:yellow_sharestone 作業台（定形） stone bricks stone bricks stone bricks flowing yellow dye 等 ワープストーン flowing yellow dye 等 黒曜石 黒曜石 黒曜石">
       <div class="recipe-head">
         <span class="recipe-result-name" title="waystones:yellow_sharestone">黄色の共有転移ポイント</span>
         <span class="badge">作業台（定形）</span>
@@ -616,7 +617,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-magenta_sharestone" class="recipe-card" data-type="作業台（定形）" data-search="赤紫色の共有転移ポイント waystones:magenta_sharestone 作業台（定形） stone bricks stone bricks stone bricks #dyes/magenta ワープストーン #dyes/magenta 黒曜石 黒曜石 黒曜石">
+    <article id="recipe-magenta_sharestone" class="recipe-card" data-type="作業台（定形）" data-search="赤紫色の共有転移ポイント waystones:magenta_sharestone 作業台（定形） stone bricks stone bricks stone bricks flowing magenta dye 等 ワープストーン flowing magenta dye 等 黒曜石 黒曜石 黒曜石">
       <div class="recipe-head">
         <span class="recipe-result-name" title="waystones:magenta_sharestone">赤紫色の共有転移ポイント</span>
         <span class="badge">作業台（定形）</span>
@@ -703,13 +704,13 @@
         </div>
     </article></div>
     
-        <h2 class="section-title">同じカテゴリの関連MOD</h2>
-        <div class="filter-chips"><a class="chip" href="bridgingmod.html">Bridging Mod</a><a class="chip" href="create_hypertube.html">Create Hypertube</a><a class="chip" href="immersive_aircraft.html">Immersive Aircraft</a><a class="chip" href="jumpoverfences.html">Jump Over Fences</a><a class="chip" href="jumpboat.html">Jumpy Boats</a><a class="chip" href="naturescompass.html">Nature&#x27;s Compass</a><a class="chip" href="netherportalfix.html">NetherPortalFix</a><a class="chip" href="tempad.html">Tempad</a></div>
+        <h2 id="sec-related" class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="mod-link-tag" href="bridgingmod.html">Bridging Mod →</a><a class="mod-link-tag" href="create_hypertube.html">Create Hypertube →</a><a class="mod-link-tag" href="immersive_aircraft.html">Immersive Aircraft →</a><a class="mod-link-tag" href="jumpoverfences.html">Jump Over Fences →</a><a class="mod-link-tag" href="jumpboat.html">Jumpy Boats →</a><a class="mod-link-tag" href="naturescompass.html">Nature&#x27;s Compass →</a><a class="mod-link-tag" href="netherportalfix.html">NetherPortalFix →</a><a class="mod-link-tag" href="tempad.html">Tempad →</a></div>
 
     <footer>
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
-  <script src="../assets/app.js"></script>
+  <script src="../assets/app.js" defer></script>
 </body>
 </html>

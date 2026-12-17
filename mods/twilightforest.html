@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Twilight Forest | Craftoria MOD完全ガイド</title>
+  <script>(function(){try{var t=localStorage.getItem('craftoria-theme');if(t){document.documentElement.setAttribute('data-theme',t);}else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches){document.documentElement.setAttribute('data-theme','light');}}catch(e){}})();</script>
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -13,22 +14,21 @@
         <span class="brand-badge">Craftoria 1.21.1</span>
         <span>MOD完全攻略Wiki</span>
       </a>
-      <div class="topbar-actions">
-        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
-        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
-        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
-      </div>
+      <nav class="topbar-nav" aria-label="メインナビゲーション">
+        <a href="../index.html" aria-current="page" class="nav-link active">🏠 MOD一覧</a><a href="../useful.html" class="nav-link">✨ 便利機能・逆引き</a><a href="../party.html" class="nav-link">👥 マルチ＆職業診断</a><a href="../inventory.html" class="nav-link">📦 拠点在庫</a>
+        <button id="theme-toggle" class="btn" type="button" aria-label="表示テーマ切り替え">☀️ ライト</button>
+      </nav>
     </div>
   </header>
 
   <main class="container">
-    <nav class="breadcrumb"><a href="../index.html">トップ</a> / ワールド生成・構造物・ディメンション / <strong>The Twilight Forest</strong></nav>
+    <nav class="breadcrumb" aria-label="パンくずリスト"><a href="../index.html">トップ</a> / ワールド生成・構造物・ディメンション / <strong>The Twilight Forest</strong></nav>
 
     <section class="mod-hero">
-      <span class="badge">ワールド生成・構造物・ディメンション</span>
+      <span class="badge badge-orange">ワールド生成・構造物・ディメンション</span>
       <h1>The Twilight Forest</h1>
-      <p style="margin:0.35rem 0 0;color:var(--text-muted);">段階的なボス攻略とユニークなダンジョン探索を楽しめる定番の「黄昏の森」ディメンションMOD</p>
-      <div style="display:flex;flex-wrap:wrap;gap:0.55rem;margin-top:1rem;"><a class="btn" style="border-color:var(--accent);color:var(--accent);font-weight:600;" href="https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest" target="_blank" rel="noopener noreferrer">🔗 公式ページ / MOD元リンク ↗</a><a class="btn" href="https://github.com/TeamTwilight/twilightforest/issues" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=The+Twilight+Forest" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=The+Twilight+Forest" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
+      <p class="mod-hero-sub">段階的なボス攻略とユニークなダンジョン探索を楽しめる定番の「黄昏の森」ディメンションMOD</p>
+      <div class="mod-external-links"><a class="btn btn-primary" href="https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest" target="_blank" rel="noopener noreferrer">🔗 公式ページ / MOD元リンク ↗</a><a class="btn" href="https://github.com/TeamTwilight/twilightforest/issues" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=The+Twilight+Forest" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=The+Twilight+Forest" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
       <div class="mod-meta-grid">
         <div class="meta-item"><span>MOD ID</span><code>twilightforest</code></div>
         <div class="meta-item"><span>バージョン</span><code>4.8.3345</code></div>
@@ -38,16 +38,17 @@
       </div>
     </section>
 
+    <nav class="toc-bar" aria-label="ページ内目次"><span class="toc-label">目次：</span><a class="toc-link" href="#sec-diagram">🗺️ 進行図解</a><a class="toc-link" href="#sec-steps">📖 進め方</a><a class="toc-link" href="#sec-quests">📜 クエスト (12)</a><a class="toc-link" href="#sec-recipes">🛠️ 実レシピ (74)</a><a class="toc-link" href="#sec-related">🔗 関連MOD</a></nav>
     
-        <h2 class="section-title">システム構成・進行フロー図解</h2>
+        <h2 id="sec-diagram" class="section-title">システム構成・進行フロー図解</h2>
         <div class="diagram-box">
-          <a href="../assets/diagrams/twilightforest.png" target="_blank" title="クリックで原寸画像を開く">
+          <a href="../assets/diagrams/twilightforest.png" target="_blank" rel="noopener noreferrer" title="クリックで原寸画像を開く">
             <img class="diagram-img" src="../assets/diagrams/twilightforest.png" alt="The Twilight Forest 進行・システム図解">
           </a>
           <p class="diagram-caption">画像をクリックすると原寸サイズで表示・保存できます（Discord等での共有にも便利です）</p>
         </div>
     
-        <h2 class="section-title">段階別の進め方ガイド</h2>
+        <h2 id="sec-steps" class="section-title">段階別の進め方ガイド</h2>
         <div class="steps-grid">
             <div class="step-card">
               <span class="step-num">STAGE 1</span>
@@ -59,18 +60,18 @@
               <h3>STEP 2：魔法の地図を作って順番に攻略</h3>
               <ul><li>黄昏の森は前のボスを倒さないと次のエリアに結界が張られているため、まず「魔法の地図」を作ってナーガ→リッチの順に攻略する。</li></ul>
             </div></div>
-        <div class="notice-banner"><strong>Craftoriaでの攻略ヒント：</strong><ul><li>`Twilight Flavors &amp; Delight` により黄昏の森の食材を使った料理も楽しめます。</li></ul></div>
+        <div class="notice-banner"><strong>Craftoriaでの攻略ヒント：</strong><ul><li><code>Twilight Flavors &amp; Delight</code> により黄昏の森の食材を使った料理も楽しめます。</li></ul></div>
     
-        <h2 class="section-title">FTB Quests 収録クエスト（一部抜粋）</h2>
+        <h2 id="sec-quests" class="section-title">FTB Quests 収録クエスト（一部抜粋）</h2>
         <div class="quest-list"><div class="quest-card"><h4>イグニス</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>古代の遺物</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>リヴァイアサン</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>ハービンジャー</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>エンダーガーディアン</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>ネザライトの怪物</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>ヴォイドブロッサム</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>ナイトリッチ</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>オブシディリス</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>ネザーガントレット</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>ナガ</h4><p>Courtyardには障害物がほとんどなく、Nagaはそれらを容易に破壊できる。 Nagaを倒し、その魔法の鱗に触れると、次のエリアに進むことができます。</p></div><div class="quest-card"><h4>リッチ</h4><p>Towerは、ブロックの破壊や敵への攻撃を防ぐ呪文によって保護されています。 入る唯一の方法は、Nagaを倒すことだ。 Lichを倒し、その魔法の笏のいずれかを入手すると、次に探索できる3つのエリアが解放されます： * 沼地 * 雪の森 * 闇の森</p></div></div>
     
-        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 74 / 1053 件</span></h2>
-        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 1053 件のうち、代表的な 74 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <h2 id="sec-recipes" class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 74 / 1053 件</span></h2>
+        <p class="recipe-note">MOD本体から抽出した全 1053 件のうち代表的な 74 件を掲載（未掲載レシピはゲーム内のEMIで確認できます）</p>
         <div class="controls">
-          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
-          <span class="stat-pill">表示中：<strong id="recipe-visible-count">74</strong> 件</span>
+          <input id="recipe-search" class="search-input" type="search" aria-label="抽出済みレシピを検索" placeholder="抽出済み 74 件から検索（スペース区切りAND検索可：例 鉄 インゴット）…">
+          <span class="stat-pill" aria-live="polite">表示中：<strong id="recipe-visible-count">74</strong> 件</span>
         </div>
-        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (13)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (13)</button><button class="chip type-chip" data-type="石切台">石切台 (13)</button><button class="chip type-chip" data-type="drying">drying (13)</button><button class="chip type-chip" data-type="かまど精錬">かまど精錬 (12)</button><button class="chip type-chip" data-type="溶鉱炉">溶鉱炉 (5)</button><button class="chip type-chip" data-type="燻製器">燻製器 (3)</button><button class="chip type-chip" data-type="焚き火調理">焚き火調理 (2)</button></div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="作業台（定形）" aria-pressed="false">作業台（定形） (13)</button><button class="chip type-chip" data-type="作業台（不定形）" aria-pressed="false">作業台（不定形） (13)</button><button class="chip type-chip" data-type="石切台" aria-pressed="false">石切台 (13)</button><button class="chip type-chip" data-type="drying" aria-pressed="false">drying (13)</button><button class="chip type-chip" data-type="かまど精錬" aria-pressed="false">かまど精錬 (12)</button><button class="chip type-chip" data-type="溶鉱炉" aria-pressed="false">溶鉱炉 (5)</button><button class="chip type-chip" data-type="燻製器" aria-pressed="false">燻製器 (3)</button><button class="chip type-chip" data-type="焚き火調理" aria-pressed="false">焚き火調理 (2)</button></div>
         <div id="recipe-grid" class="recipe-grid">
     <article id="recipe-lead" class="recipe-card" data-type="作業台（定形）" data-search="リード minecraft:lead 作業台（定形） 糸 糸 糸 迷宮スライムボール 糸">
       <div class="recipe-head">
@@ -128,7 +129,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-maze_map" class="recipe-card" data-type="作業台（定形）" data-search="白紙の迷宮の地図 twilightforest:maze_map 作業台（定形） #paper #paper #paper #paper 迷宮の地図の核 #paper #paper #paper #paper">
+    <article id="recipe-maze_map" class="recipe-card" data-type="作業台（定形）" data-search="白紙の迷宮の地図 twilightforest:maze_map 作業台（定形） 紙 等 紙 等 紙 等 紙 等 迷宮の地図の核 紙 等 紙 等 紙 等 紙 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="twilightforest:maze_map">白紙の迷宮の地図</span>
         <span class="badge">作業台（定形）</span>
@@ -198,7 +199,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-magic_map" class="recipe-card" data-type="作業台（定形）" data-search="白紙の魔法の地図 twilightforest:magic_map 作業台（定形） #paper #paper #paper #paper 魔法の地図の核 #paper #paper #paper #paper">
+    <article id="recipe-magic_map" class="recipe-card" data-type="作業台（定形）" data-search="白紙の魔法の地図 twilightforest:magic_map 作業台（定形） 紙 等 紙 等 紙 等 紙 等 魔法の地図の核 紙 等 紙 等 紙 等 紙 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="twilightforest:magic_map">白紙の魔法の地図</span>
         <span class="badge">作業台（定形）</span>
@@ -987,13 +988,13 @@
         </div>
     </article></div>
     
-        <h2 class="section-title">同じカテゴリの関連MOD</h2>
-        <div class="filter-chips"><a class="chip" href="woodwevegot.html">All the Wood We&#x27;ve Got</a><a class="chip" href="biolith.html">Biolith</a><a class="chip" href="crystal_chronicles.html">CrystalChronicles</a><a class="chip" href="desert_oasis.html">Desert Oasis</a><a class="chip" href="eternal_starlight.html">Eternal Starlight</a><a class="chip" href="hopo.html">HopoBetterMineshaft</a><a class="chip" href="hoporp.html">HopoBetterRuinedPortals</a><a class="chip" href="hopour.html">HopoBetterUnderwaterRuins</a><a class="chip" href="jamd.html">Just Another Mining Dimension</a><a class="chip" href="javd.html">Just Another Void Dimension</a><a class="chip" href="lithostitched.html">Lithostitched</a><a class="chip" href="lootintegration_townsandtowers.html">lootintegration_townsandtowers mod</a></div>
+        <h2 id="sec-related" class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="mod-link-tag" href="woodwevegot.html">All the Wood We&#x27;ve Got →</a><a class="mod-link-tag" href="biolith.html">Biolith →</a><a class="mod-link-tag" href="crystal_chronicles.html">CrystalChronicles →</a><a class="mod-link-tag" href="desert_oasis.html">Desert Oasis →</a><a class="mod-link-tag" href="eternal_starlight.html">Eternal Starlight →</a><a class="mod-link-tag" href="hopo.html">HopoBetterMineshaft →</a><a class="mod-link-tag" href="hoporp.html">HopoBetterRuinedPortals →</a><a class="mod-link-tag" href="hopour.html">HopoBetterUnderwaterRuins →</a><a class="mod-link-tag" href="jamd.html">Just Another Mining Dimension →</a><a class="mod-link-tag" href="javd.html">Just Another Void Dimension →</a><a class="mod-link-tag" href="lithostitched.html">Lithostitched →</a><a class="mod-link-tag" href="lootintegration_townsandtowers.html">lootintegration_townsandtowers mod →</a></div>
 
     <footer>
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
-  <script src="../assets/app.js"></script>
+  <script src="../assets/app.js" defer></script>
 </body>
 </html>

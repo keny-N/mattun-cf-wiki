@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Farmer&#x27;s Delight | Craftoria MOD完全ガイド</title>
+  <script>(function(){try{var t=localStorage.getItem('craftoria-theme');if(t){document.documentElement.setAttribute('data-theme',t);}else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches){document.documentElement.setAttribute('data-theme','light');}}catch(e){}})();</script>
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -13,22 +14,21 @@
         <span class="brand-badge">Craftoria 1.21.1</span>
         <span>MOD完全攻略Wiki</span>
       </a>
-      <div class="topbar-actions">
-        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
-        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
-        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
-      </div>
+      <nav class="topbar-nav" aria-label="メインナビゲーション">
+        <a href="../index.html" aria-current="page" class="nav-link active">🏠 MOD一覧</a><a href="../useful.html" class="nav-link">✨ 便利機能・逆引き</a><a href="../party.html" class="nav-link">👥 マルチ＆職業診断</a><a href="../inventory.html" class="nav-link">📦 拠点在庫</a>
+        <button id="theme-toggle" class="btn" type="button" aria-label="表示テーマ切り替え">☀️ ライト</button>
+      </nav>
     </div>
   </header>
 
   <main class="container">
-    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 料理・農業・釣り / <strong>Farmer&#x27;s Delight</strong></nav>
+    <nav class="breadcrumb" aria-label="パンくずリスト"><a href="../index.html">トップ</a> / 料理・農業・釣り / <strong>Farmer&#x27;s Delight</strong></nav>
 
     <section class="mod-hero">
-      <span class="badge">料理・農業・釣り</span>
+      <span class="badge badge-green">料理・農業・釣り</span>
       <h1>Farmer&#x27;s Delight</h1>
-      <p style="margin:0.35rem 0 0;color:var(--text-muted);">まな板・ナイフ・調理鍋・フライパンで多彩な料理を作り、冒険を支える強力な食料バフを得る料理・農業MOD</p>
-      <div style="display:flex;flex-wrap:wrap;gap:0.55rem;margin-top:1rem;"><a class="btn" style="border-color:var(--accent);color:var(--accent);font-weight:600;" href="https://github.com/vectorwing/FarmersDelight" target="_blank" rel="noopener noreferrer">🔗 公式ページ / MOD元リンク ↗</a><a class="btn" href="https://github.com/vectorwing/FarmersDelight/issues" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=Farmer%27s+Delight" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=Farmer%27s+Delight" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
+      <p class="mod-hero-sub">まな板・ナイフ・調理鍋・フライパンで多彩な料理を作り、冒険を支える強力な食料バフを得る料理・農業MOD</p>
+      <div class="mod-external-links"><a class="btn btn-primary" href="https://github.com/vectorwing/FarmersDelight" target="_blank" rel="noopener noreferrer">🔗 公式ページ / MOD元リンク ↗</a><a class="btn" href="https://github.com/vectorwing/FarmersDelight/issues" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=Farmer%27s+Delight" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=Farmer%27s+Delight" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
       <div class="mod-meta-grid">
         <div class="meta-item"><span>MOD ID</span><code>farmersdelight</code></div>
         <div class="meta-item"><span>バージョン</span><code>1.3.4</code></div>
@@ -38,16 +38,17 @@
       </div>
     </section>
 
+    <nav class="toc-bar" aria-label="ページ内目次"><span class="toc-label">目次：</span><a class="toc-link" href="#sec-diagram">🗺️ 進行図解</a><a class="toc-link" href="#sec-steps">📖 進め方</a><a class="toc-link" href="#sec-recipes">🛠️ 実レシピ (80)</a><a class="toc-link" href="#sec-related">🔗 関連MOD</a></nav>
     
-        <h2 class="section-title">システム構成・進行フロー図解</h2>
+        <h2 id="sec-diagram" class="section-title">システム構成・進行フロー図解</h2>
         <div class="diagram-box">
-          <a href="../assets/diagrams/farmersdelight.png" target="_blank" title="クリックで原寸画像を開く">
+          <a href="../assets/diagrams/farmersdelight.png" target="_blank" rel="noopener noreferrer" title="クリックで原寸画像を開く">
             <img class="diagram-img" src="../assets/diagrams/farmersdelight.png" alt="Farmer&#x27;s Delight 進行・システム図解">
           </a>
           <p class="diagram-caption">画像をクリックすると原寸サイズで表示・保存できます（Discord等での共有にも便利です）</p>
         </div>
     
-        <h2 class="section-title">段階別の進め方ガイド</h2>
+        <h2 id="sec-steps" class="section-title">段階別の進め方ガイド</h2>
         <div class="steps-grid">
             <div class="step-card">
               <span class="step-num">STAGE 1</span>
@@ -67,18 +68,18 @@
             <div class="step-card">
               <span class="step-num">STAGE 4</span>
               <h3>STEP 4：周辺MODとの連携で極上のキッチンへ</h3>
-              <ul><li>`Cooking for Blockheads` の「料理本」やキッチン設備を組むと、手持ち・冷蔵庫の材料から作れる料理をワンクリック調理できる。</li><li>Craftoriaには `Spice of Life: Carrot Edition` が入っているため、色々な種類の料理を食べるほど最大体力（ハート）が増えていく。</li></ul>
+              <ul><li><code>Cooking for Blockheads</code> の「料理本」やキッチン設備を組むと、手持ち・冷蔵庫の材料から作れる料理をワンクリック調理できる。</li><li>Craftoriaには <code>Spice of Life: Carrot Edition</code> が入っているため、色々な種類の料理を食べるほど最大体力（ハート）が増えていく。</li></ul>
             </div></div>
-        <div class="notice-banner"><strong>Craftoriaでの攻略ヒント：</strong><ul><li>`Autochef&#x27;s Delight` を使えばCreateの動力で調理鍋を自動化できます。</li><li>`Serene Seasons` の季節によって育ちやすい作物が変わるため、温室ガラスの活用も有効です。</li></ul></div>
+        <div class="notice-banner"><strong>Craftoriaでの攻略ヒント：</strong><ul><li><code>Autochef&#x27;s Delight</code> を使えばCreateの動力で調理鍋を自動化できます。</li><li><code>Serene Seasons</code> の季節によって育ちやすい作物が変わるため、温室ガラスの活用も有効です。</li></ul></div>
     
     
-        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 80 / 530 件</span></h2>
-        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 530 件のうち、代表的な 80 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <h2 id="sec-recipes" class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 80 / 530 件</span></h2>
+        <p class="recipe-note">MOD本体から抽出した全 530 件のうち代表的な 80 件を掲載（未掲載レシピはゲーム内のEMIで確認できます）</p>
         <div class="controls">
-          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
-          <span class="stat-pill">表示中：<strong id="recipe-visible-count">80</strong> 件</span>
+          <input id="recipe-search" class="search-input" type="search" aria-label="抽出済みレシピを検索" placeholder="抽出済み 80 件から検索（スペース区切りAND検索可：例 鉄 インゴット）…">
+          <span class="stat-pill" aria-live="polite">表示中：<strong id="recipe-visible-count">80</strong> 件</span>
         </div>
-        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (13)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (13)</button><button class="chip type-chip" data-type="Farmer&#x27;s Delight: 調理鍋">Farmer&#x27;s Delight: 調理鍋 (13)</button><button class="chip type-chip" data-type="かまど精錬">かまど精錬 (10)</button><button class="chip type-chip" data-type="Create: 石臼">Create: 石臼 (8)</button><button class="chip type-chip" data-type="焚き火調理">焚き火調理 (7)</button><button class="chip type-chip" data-type="cloche">cloche (4)</button><button class="chip type-chip" data-type="燻製器">燻製器 (4)</button><button class="chip type-chip" data-type="Create: ミキサー">Create: ミキサー (3)</button><button class="chip type-chip" data-type="溶鉱炉">溶鉱炉 (2)</button><button class="chip type-chip" data-type="鍛冶台（強化）">鍛冶台（強化） (1)</button><button class="chip type-chip" data-type="Create: 注液機">Create: 注液機 (1)</button><button class="chip type-chip" data-type="metal press">metal press (1)</button></div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="作業台（定形）" aria-pressed="false">作業台（定形） (13)</button><button class="chip type-chip" data-type="作業台（不定形）" aria-pressed="false">作業台（不定形） (13)</button><button class="chip type-chip" data-type="Farmer&#x27;s Delight: 調理鍋" aria-pressed="false">Farmer&#x27;s Delight: 調理鍋 (13)</button><button class="chip type-chip" data-type="かまど精錬" aria-pressed="false">かまど精錬 (10)</button><button class="chip type-chip" data-type="Create: 石臼" aria-pressed="false">Create: 石臼 (8)</button><button class="chip type-chip" data-type="焚き火調理" aria-pressed="false">焚き火調理 (7)</button><button class="chip type-chip" data-type="cloche" aria-pressed="false">cloche (4)</button><button class="chip type-chip" data-type="燻製器" aria-pressed="false">燻製器 (4)</button><button class="chip type-chip" data-type="Create: ミキサー" aria-pressed="false">Create: ミキサー (3)</button><button class="chip type-chip" data-type="溶鉱炉" aria-pressed="false">溶鉱炉 (2)</button><button class="chip type-chip" data-type="鍛冶台（強化）" aria-pressed="false">鍛冶台（強化） (1)</button><button class="chip type-chip" data-type="Create: 注液機" aria-pressed="false">Create: 注液機 (1)</button><button class="chip type-chip" data-type="metal press" aria-pressed="false">metal press (1)</button></div>
         <div id="recipe-grid" class="recipe-grid">
     <article id="recipe-cooking_pot" class="recipe-card" data-type="作業台（定形）" data-search="鍋 farmersdelight:cooking_pot 作業台（定形） レンガ 木のシャベル レンガ 鉄インゴット #buckets/water 鉄インゴット 鉄インゴット 鉄インゴット 鉄インゴット">
       <div class="recipe-head">
@@ -108,7 +109,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-cake" class="recipe-card" data-type="作業台（定形）" data-search="cake minecraft:cake 作業台（定形） #drinks/milk #drinks/milk #drinks/milk 砂糖 卵 砂糖 小麦 小麦 小麦">
+    <article id="recipe-cake" class="recipe-card" data-type="作業台（定形）" data-search="cake minecraft:cake 作業台（定形） ミルク入りバケツ 等 ミルク入りバケツ 等 ミルク入りバケツ 等 砂糖 卵 砂糖 小麦 小麦 小麦">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:cake">Cake</span>
         <span class="badge">作業台（定形）</span>
@@ -1067,13 +1068,13 @@
         </div>
     </article></div>
     
-        <h2 class="section-title">同じカテゴリの関連MOD</h2>
-        <div class="filter-chips"><a class="chip" href="farmer_s_cutting_oh_the_biomes_we_ve_gone.html">Farmer&#x27;s Cutting: Oh The Biomes We&#x27;ve Gone</a><a class="chip" href="letsdocompat.html">[Let&#x27;s Do Addon] Compat</a><a class="chip" href="beachparty.html">[Let&#x27;s Do] Beachparty</a><a class="chip" href="brewery.html">[Let&#x27;s Do] Brewery</a><a class="chip" href="farm_and_charm.html">[Let&#x27;s Do] Farm &amp; Charm</a><a class="chip" href="herbalbrews.html">[Let&#x27;s Do] HerbalBrews</a><a class="chip" href="vinery.html">[Let&#x27;s Do] Vinery</a><a class="chip" href="animal_feeding_trough.html">Animal Feeding Trough</a><a class="chip" href="appleskin.html">AppleSkin</a><a class="chip" href="aquaculture.html">Aquaculture 2</a><a class="chip" href="arsdelight.html">Ars Nouveau&#x27;s Flavors &amp; Delight</a><a class="chip" href="autochefsdelight.html">Autochef&#x27;s Delight</a></div>
+        <h2 id="sec-related" class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="mod-link-tag" href="farmer_s_cutting_oh_the_biomes_we_ve_gone.html">Farmer&#x27;s Cutting: Oh The Biomes We&#x27;ve Gone →</a><a class="mod-link-tag" href="letsdocompat.html">[Let&#x27;s Do Addon] Compat →</a><a class="mod-link-tag" href="beachparty.html">[Let&#x27;s Do] Beachparty →</a><a class="mod-link-tag" href="brewery.html">[Let&#x27;s Do] Brewery →</a><a class="mod-link-tag" href="farm_and_charm.html">[Let&#x27;s Do] Farm &amp; Charm →</a><a class="mod-link-tag" href="herbalbrews.html">[Let&#x27;s Do] HerbalBrews →</a><a class="mod-link-tag" href="vinery.html">[Let&#x27;s Do] Vinery →</a><a class="mod-link-tag" href="animal_feeding_trough.html">Animal Feeding Trough →</a><a class="mod-link-tag" href="appleskin.html">AppleSkin →</a><a class="mod-link-tag" href="aquaculture.html">Aquaculture 2 →</a><a class="mod-link-tag" href="arsdelight.html">Ars Nouveau&#x27;s Flavors &amp; Delight →</a><a class="mod-link-tag" href="autochefsdelight.html">Autochef&#x27;s Delight →</a></div>
 
     <footer>
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
-  <script src="../assets/app.js"></script>
+  <script src="../assets/app.js" defer></script>
 </body>
 </html>

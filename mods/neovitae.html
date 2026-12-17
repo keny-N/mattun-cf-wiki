@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Neo Vitae | Craftoria MOD完全ガイド</title>
+  <script>(function(){try{var t=localStorage.getItem('craftoria-theme');if(t){document.documentElement.setAttribute('data-theme',t);}else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches){document.documentElement.setAttribute('data-theme','light');}}catch(e){}})();</script>
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -13,22 +14,21 @@
         <span class="brand-badge">Craftoria 1.21.1</span>
         <span>MOD完全攻略Wiki</span>
       </a>
-      <div class="topbar-actions">
-        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
-        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
-        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
-      </div>
+      <nav class="topbar-nav" aria-label="メインナビゲーション">
+        <a href="../index.html" aria-current="page" class="nav-link active">🏠 MOD一覧</a><a href="../useful.html" class="nav-link">✨ 便利機能・逆引き</a><a href="../party.html" class="nav-link">👥 マルチ＆職業診断</a><a href="../inventory.html" class="nav-link">📦 拠点在庫</a>
+        <button id="theme-toggle" class="btn" type="button" aria-label="表示テーマ切り替え">☀️ ライト</button>
+      </nav>
     </div>
   </header>
 
   <main class="container">
-    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 魔法 / <strong>Neo Vitae</strong></nav>
+    <nav class="breadcrumb" aria-label="パンくずリスト"><a href="../index.html">トップ</a> / 魔法 / <strong>Neo Vitae</strong></nav>
 
     <section class="mod-hero">
-      <span class="badge">魔法</span>
+      <span class="badge badge-purple">魔法</span>
       <h1>Neo Vitae</h1>
-      <p style="margin:0.35rem 0 0;color:var(--text-muted);">生命エネルギー（LP）を血の祭壇に捧げ、スレート・ルーン・儀式・生体防具を扱う血の魔法MOD</p>
-      <div style="display:flex;flex-wrap:wrap;gap:0.55rem;margin-top:1rem;"><a class="btn" style="border-color:var(--accent);color:var(--accent);font-weight:600;" href="https://github.com/breakinblocks/NeoVitae" target="_blank" rel="noopener noreferrer">🔗 公式ページ / MOD元リンク ↗</a><a class="btn" href="https://github.com/breakinblocks/NeoVitae/issues" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=Neo+Vitae" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=Neo+Vitae" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
+      <p class="mod-hero-sub">生命エネルギー（LP）を血の祭壇に捧げ、スレート・ルーン・儀式・生体防具を扱う血の魔法MOD</p>
+      <div class="mod-external-links"><a class="btn btn-primary" href="https://github.com/breakinblocks/NeoVitae" target="_blank" rel="noopener noreferrer">🔗 公式ページ / MOD元リンク ↗</a><a class="btn" href="https://github.com/breakinblocks/NeoVitae/issues" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=Neo+Vitae" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=Neo+Vitae" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
       <div class="mod-meta-grid">
         <div class="meta-item"><span>MOD ID</span><code>neovitae</code></div>
         <div class="meta-item"><span>バージョン</span><code>1.1.22</code></div>
@@ -38,16 +38,17 @@
       </div>
     </section>
 
+    <nav class="toc-bar" aria-label="ページ内目次"><span class="toc-label">目次：</span><a class="toc-link" href="#sec-diagram">🗺️ 進行図解</a><a class="toc-link" href="#sec-steps">📖 進め方</a><a class="toc-link" href="#sec-quests">📜 クエスト (12)</a><a class="toc-link" href="#sec-recipes">🛠️ 実レシピ (72)</a><a class="toc-link" href="#sec-related">🔗 関連MOD</a></nav>
     
-        <h2 class="section-title">システム構成・進行フロー図解</h2>
+        <h2 id="sec-diagram" class="section-title">システム構成・進行フロー図解</h2>
         <div class="diagram-box">
-          <a href="../assets/diagrams/neovitae.png" target="_blank" title="クリックで原寸画像を開く">
+          <a href="../assets/diagrams/neovitae.png" target="_blank" rel="noopener noreferrer" title="クリックで原寸画像を開く">
             <img class="diagram-img" src="../assets/diagrams/neovitae.png" alt="Neo Vitae 進行・システム図解">
           </a>
           <p class="diagram-caption">画像をクリックすると原寸サイズで表示・保存できます（Discord等での共有にも便利です）</p>
         </div>
     
-        <h2 class="section-title">段階別の進め方ガイド</h2>
+        <h2 id="sec-steps" class="section-title">段階別の進め方ガイド</h2>
         <div class="steps-grid">
             <div class="step-card">
               <span class="step-num">STAGE 1</span>
@@ -61,18 +62,18 @@
             </div></div>
         <div class="notice-banner"><strong>Craftoriaでの攻略ヒント：</strong><ul><li>生贄のルーンや速度のルーンを組み合わせることで、LPの供給効率と精製速度を大幅に上げられます。</li></ul></div>
     
-        <h2 class="section-title">FTB Quests 収録クエスト（一部抜粋）</h2>
+        <h2 id="sec-quests" class="section-title">FTB Quests 収録クエスト（一部抜粋）</h2>
         <div class="quest-list"><div class="quest-card"><h4>不思議な力</h4><p>Ara Vitaeを入手し、禁忌の術への旅を始めよ。</p></div><div class="quest-card"><h4>最初の生贄</h4><p>Ara Vitaeを使用して、最初のノヴィキウス・オーブ・オブ・ヴィータを作成してください。</p></div><div class="quest-card"><h4>血は力なり</h4><p>Scriptura Vitaeを入手し、Essentia Vitaeの生成を開始してください。</p></div><div class="quest-card"><h4>ブラッドネットワーク</h4><p>Novicius Orb of Vitaeを自分にバインドし、最初のAnimaネットワークを構築してください。 血の祭壇とそれに接続された構成要素の間でEssentia Vitaeを導く術を学び、その後に続くあらゆるものの礎を築きなさい。</p></div><div class="quest-card"><h4>第一の円環</h4><p>アラ・ヴィタエは、ささやかな始まりを超えて発展させることができる。 祭壇の1段下に、8 Runesで最初の円を構築してください。 四隅の位置にはSpecialized Runesを配置でき、対角線上の位置は今のところ未稼働のままです。 ルーンは慎重に選びましょう。一つひとつで、祭壇の性能が変わります。</p></div><div class="quest-card"><h4>ルーン文字</h4><p>最初のRunesセットをクラフトし、Ara Vitaeの速度、容量、効率の調整を始めましょう。</p></div><div class="quest-card"><h4>弟子</h4><p>Ara Vitaeをアップグレードし、Discipulus Orb of Vitaeを作成して、Animaを大幅に拡張しましょう。</p></div><div class="quest-card"><h4>ヘルファイア・フォージ</h4><p>Hellfire Forgeを建造し、Vitaeを動力へと変換する新たな手法を解放せよ。 Hellfire Forgeを使用して、より高度な装備や素材の作成を始めましょう。</p></div><div class="quest-card"><h4>血の彼方にあるもの</h4><p>Hellfire Forgeを使用して、初めてのSpiritus付与アイテムを作成してください。</p></div><div class="quest-card"><h4>ヴァス・マレフィクム</h4><p>Vas Maleficumをクラフトし、より高度な創作に必要なSpiritus Auraの生成を開始してください。</p></div><div class="quest-card"><h4>結晶化したエッセンス</h4><p>Crystallariumを作製し、Spiritus Auraを用いて濃縮霊気を生成せよ。</p></div><div class="quest-card"><h4>ヴェネフィクス</h4><p>Ara Vitaeを昇華させ、Veneficus Orb of Vitaeを創造し、Animaを新たな規模へと拡大せよ。 Tier 3の構造物にはブラッドストーン/ブラッドストーンレンガが使用され、魔界の縁を突破せよの儀式でタウフルーツが必要です。</p></div></div>
     
-        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 72 / 1155 件</span></h2>
-        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 1155 件のうち、代表的な 72 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <h2 id="sec-recipes" class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 72 / 1155 件</span></h2>
+        <p class="recipe-note">MOD本体から抽出した全 1155 件のうち代表的な 72 件を掲載（未掲載レシピはゲーム内のEMIで確認できます）</p>
         <div class="controls">
-          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
-          <span class="stat-pill">表示中：<strong id="recipe-visible-count">72</strong> 件</span>
+          <input id="recipe-search" class="search-input" type="search" aria-label="抽出済みレシピを検索" placeholder="抽出済み 72 件から検索（スペース区切りAND検索可：例 鉄 インゴット）…">
+          <span class="stat-pill" aria-live="polite">表示中：<strong id="recipe-visible-count">72</strong> 件</span>
         </div>
-        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (13)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (13)</button><button class="chip type-chip" data-type="石切台">石切台 (13)</button><button class="chip type-chip" data-type="alchemytable">alchemytable (13)</button><button class="chip type-chip" data-type="ara vitae recipe">ara vitae recipe (13)</button><button class="chip type-chip" data-type="かまど精錬">かまど精錬 (3)</button><button class="chip type-chip" data-type="溶鉱炉">溶鉱炉 (2)</button><button class="chip type-chip" data-type="flask item transform">flask item transform (2)</button></div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="作業台（定形）" aria-pressed="false">作業台（定形） (13)</button><button class="chip type-chip" data-type="作業台（不定形）" aria-pressed="false">作業台（不定形） (13)</button><button class="chip type-chip" data-type="石切台" aria-pressed="false">石切台 (13)</button><button class="chip type-chip" data-type="alchemytable" aria-pressed="false">alchemytable (13)</button><button class="chip type-chip" data-type="ara vitae recipe" aria-pressed="false">ara vitae recipe (13)</button><button class="chip type-chip" data-type="かまど精錬" aria-pressed="false">かまど精錬 (3)</button><button class="chip type-chip" data-type="溶鉱炉" aria-pressed="false">溶鉱炉 (2)</button><button class="chip type-chip" data-type="flask item transform" aria-pressed="false">flask item transform (2)</button></div>
         <div id="recipe-grid" class="recipe-grid">
-    <article id="recipe-athanor" class="recipe-card" data-type="作業台（定形）" data-search="アタノール neovitae:athanor 作業台（定形） #vitae stone #vitae stone #vitae stone タブラ・アニマタ タブラ・アニマタ 鉄ブロック かまど 鉄ブロック">
+    <article id="recipe-athanor" class="recipe-card" data-type="作業台（定形）" data-search="アタノール neovitae:athanor 作業台（定形） 深層岩 等 深層岩 等 深層岩 等 タブラ・アニマタ タブラ・アニマタ 鉄ブロック かまど 鉄ブロック">
       <div class="recipe-head">
         <span class="recipe-result-name" title="neovitae:athanor">アタノール</span>
         <span class="badge">作業台（定形）</span>
@@ -86,7 +87,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-rune_orb" class="recipe-card" data-type="作業台（定形）" data-search="オーブのルーン neovitae:rune_orb 作業台（定形） #vitae stone #vitae stone ブランクルーン ブランクルーン #vitae stone #vitae stone">
+    <article id="recipe-rune_orb" class="recipe-card" data-type="作業台（定形）" data-search="オーブのルーン neovitae:rune_orb 作業台（定形） 深層岩 等 深層岩 等 ブランクルーン ブランクルーン 深層岩 等 深層岩 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="neovitae:rune_orb">オーブのルーン</span>
         <span class="badge">作業台（定形）</span>
@@ -100,7 +101,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-ara_vitae" class="recipe-card" data-type="作業台（定形）" data-search="アラ・ヴィタエ neovitae:ara_vitae 作業台（定形） #vitae stone #vitae stone #vitae stone かまど #vitae stone 金インゴット 金インゴット 金インゴット">
+    <article id="recipe-ara_vitae" class="recipe-card" data-type="作業台（定形）" data-search="アラ・ヴィタエ neovitae:ara_vitae 作業台（定形） 深層岩 等 深層岩 等 深層岩 等 かまど 深層岩 等 金インゴット 金インゴット 金インゴット">
       <div class="recipe-head">
         <span class="recipe-result-name" title="neovitae:ara_vitae">アラ・ヴィタエ</span>
         <span class="badge">作業台（定形）</span>
@@ -170,7 +171,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-rune_blank" class="recipe-card" data-type="作業台（定形）" data-search="ブランクルーン neovitae:rune_blank 作業台（定形） #vitae stone タブラ・ラサ #vitae stone #vitae stone #vitae stone #vitae stone #vitae stone #vitae stone">
+    <article id="recipe-rune_blank" class="recipe-card" data-type="作業台（定形）" data-search="ブランクルーン neovitae:rune_blank 作業台（定形） 深層岩 等 タブラ・ラサ 深層岩 等 深層岩 等 深層岩 等 深層岩 等 深層岩 等 深層岩 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="neovitae:rune_blank">ブランクルーン</span>
         <span class="badge">作業台（定形）</span>
@@ -184,7 +185,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-rune_speed" class="recipe-card" data-type="作業台（定形）" data-search="スピードルーン neovitae:rune_speed 作業台（定形） #vitae stone タブラ・ラサ #vitae stone 砂糖 ブランクルーン 砂糖 #vitae stone タブラ・ラサ #vitae stone">
+    <article id="recipe-rune_speed" class="recipe-card" data-type="作業台（定形）" data-search="スピードルーン neovitae:rune_speed 作業台（定形） 深層岩 等 タブラ・ラサ 深層岩 等 砂糖 ブランクルーン 砂糖 深層岩 等 タブラ・ラサ 深層岩 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="neovitae:rune_speed">スピードルーン</span>
         <span class="badge">作業台（定形）</span>
@@ -212,7 +213,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-lava_crystal" class="recipe-card" data-type="作業台（定形）" data-search="溶岩クリスタル neovitae:lava_crystal 作業台（定形） ガラスブロック 溶岩バケツ ガラスブロック 溶岩バケツ 溶岩バケツ #obsidians ダイヤモンド #obsidians">
+    <article id="recipe-lava_crystal" class="recipe-card" data-type="作業台（定形）" data-search="溶岩クリスタル neovitae:lava_crystal 作業台（定形） ガラスブロック 溶岩バケツ ガラスブロック 溶岩バケツ 溶岩バケツ 黒曜石 等 ダイヤモンド 黒曜石 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="neovitae:lava_crystal">溶岩クリスタル</span>
         <span class="badge">作業台（定形）</span>
@@ -226,7 +227,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-ritual_stone" class="recipe-card" data-type="作業台（定形）" data-search="儀式の石 neovitae:ritual_stone 作業台（定形） #obsidians タブラ・ロブル #obsidians タブラ・ロブル タブラ・ロブル #obsidians タブラ・ロブル #obsidians">
+    <article id="recipe-ritual_stone" class="recipe-card" data-type="作業台（定形）" data-search="儀式の石 neovitae:ritual_stone 作業台（定形） 黒曜石 等 タブラ・ロブル 黒曜石 等 タブラ・ロブル タブラ・ロブル 黒曜石 等 タブラ・ロブル 黒曜石 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="neovitae:ritual_stone">儀式の石 ×4</span>
         <span class="badge">作業台（定形）</span>
@@ -963,13 +964,13 @@
         </div>
     </article></div>
     
-        <h2 class="section-title">同じカテゴリの関連MOD</h2>
-        <div class="filter-chips"><a class="chip" href="animusnv.html">Animus: NeoVitae</a><a class="chip" href="ars_additions.html">Ars Additions</a><a class="chip" href="ars_controle.html">Ars Controle</a><a class="chip" href="ars_creo.html">Ars Creo</a><a class="chip" href="ars_elemancy.html">Ars Elemancy</a><a class="chip" href="ars_elemental.html">Ars Elemental</a><a class="chip" href="ars_musique.html">Ars Musique</a><a class="chip" href="ars_nouveau.html">Ars Nouveau</a><a class="chip" href="ars_ocultas.html">Ars Ocultas</a><a class="chip" href="ars_technica.html">Ars Technica</a><a class="chip" href="ars_unification.html">Ars Unification</a><a class="chip" href="ars_zero.html">Ars Zero</a></div>
+        <h2 id="sec-related" class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="mod-link-tag" href="animusnv.html">Animus: NeoVitae →</a><a class="mod-link-tag" href="ars_additions.html">Ars Additions →</a><a class="mod-link-tag" href="ars_controle.html">Ars Controle →</a><a class="mod-link-tag" href="ars_creo.html">Ars Creo →</a><a class="mod-link-tag" href="ars_elemancy.html">Ars Elemancy →</a><a class="mod-link-tag" href="ars_elemental.html">Ars Elemental →</a><a class="mod-link-tag" href="ars_musique.html">Ars Musique →</a><a class="mod-link-tag" href="ars_nouveau.html">Ars Nouveau →</a><a class="mod-link-tag" href="ars_ocultas.html">Ars Ocultas →</a><a class="mod-link-tag" href="ars_technica.html">Ars Technica →</a><a class="mod-link-tag" href="ars_unification.html">Ars Unification →</a><a class="mod-link-tag" href="ars_zero.html">Ars Zero →</a></div>
 
     <footer>
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
-  <script src="../assets/app.js"></script>
+  <script src="../assets/app.js" defer></script>
 </body>
 </html>

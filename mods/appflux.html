@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>AppliedFlux | Craftoria MOD完全ガイド</title>
+  <script>(function(){try{var t=localStorage.getItem('craftoria-theme');if(t){document.documentElement.setAttribute('data-theme',t);}else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches){document.documentElement.setAttribute('data-theme','light');}}catch(e){}})();</script>
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -13,22 +14,21 @@
         <span class="brand-badge">Craftoria 1.21.1</span>
         <span>MOD完全攻略Wiki</span>
       </a>
-      <div class="topbar-actions">
-        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
-        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
-        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
-      </div>
+      <nav class="topbar-nav" aria-label="メインナビゲーション">
+        <a href="../index.html" aria-current="page" class="nav-link active">🏠 MOD一覧</a><a href="../useful.html" class="nav-link">✨ 便利機能・逆引き</a><a href="../party.html" class="nav-link">👥 マルチ＆職業診断</a><a href="../inventory.html" class="nav-link">📦 拠点在庫</a>
+        <button id="theme-toggle" class="btn" type="button" aria-label="表示テーマ切り替え">☀️ ライト</button>
+      </nav>
     </div>
   </header>
 
   <main class="container">
-    <nav class="breadcrumb"><a href="../index.html">トップ</a> / AE2（デジタル倉庫）関連 / <strong>AppliedFlux</strong></nav>
+    <nav class="breadcrumb" aria-label="パンくずリスト"><a href="../index.html">トップ</a> / AE2（デジタル倉庫）関連 / <strong>AppliedFlux</strong></nav>
 
     <section class="mod-hero">
       <span class="badge">AE2（デジタル倉庫）関連</span>
       <h1>AppliedFlux</h1>
-      <p style="margin:0.35rem 0 0;color:var(--text-muted);">FEエネルギー自体をAE2のストレージセルに大容量保存・供給できるアドオン</p>
-      <div style="display:flex;flex-wrap:wrap;gap:0.55rem;margin-top:1rem;"><a class="btn" style="border-color:var(--accent);color:var(--accent);font-weight:600;" href="https://github.com/GlodBlock/ExtendedAE" target="_blank" rel="noopener noreferrer">🔗 公式ページ / MOD元リンク ↗</a><a class="btn" href="https://github.com/GlodBlock/ExtendedAE/issues" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=AppliedFlux" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=AppliedFlux" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
+      <p class="mod-hero-sub">FEエネルギー自体をAE2のストレージセルに大容量保存・供給できるアドオン</p>
+      <div class="mod-external-links"><a class="btn btn-primary" href="https://github.com/GlodBlock/ExtendedAE" target="_blank" rel="noopener noreferrer">🔗 公式ページ / MOD元リンク ↗</a><a class="btn" href="https://github.com/GlodBlock/ExtendedAE/issues" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=AppliedFlux" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=AppliedFlux" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
       <div class="mod-meta-grid">
         <div class="meta-item"><span>MOD ID</span><code>appflux</code></div>
         <div class="meta-item"><span>バージョン</span><code>1.21-2.1.5-neoforge</code></div>
@@ -38,19 +38,20 @@
       </div>
     </section>
 
+    <nav class="toc-bar" aria-label="ページ内目次"><span class="toc-label">目次：</span><a class="toc-link" href="#sec-recipes">🛠️ 実レシピ (29)</a><a class="toc-link" href="#sec-related">🔗 関連MOD</a></nav>
     
     
     
     
-        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 29 / 189 件</span></h2>
-        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 189 件のうち、代表的な 29 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <h2 id="sec-recipes" class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 29 / 189 件</span></h2>
+        <p class="recipe-note">MOD本体から抽出した全 189 件のうち代表的な 29 件を掲載（未掲載レシピはゲーム内のEMIで確認できます）</p>
         <div class="controls">
-          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
-          <span class="stat-pill">表示中：<strong id="recipe-visible-count">29</strong> 件</span>
+          <input id="recipe-search" class="search-input" type="search" aria-label="抽出済みレシピを検索" placeholder="抽出済み 29 件から検索（スペース区切りAND検索可：例 鉄 インゴット）…">
+          <span class="stat-pill" aria-live="polite">表示中：<strong id="recipe-visible-count">29</strong> 件</span>
         </div>
-        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (12)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (12)</button><button class="chip type-chip" data-type="AE2: チャージャー">AE2: チャージャー (2)</button><button class="chip type-chip" data-type="AE2: 液体変換">AE2: 液体変換 (1)</button><button class="chip type-chip" data-type="溶鉱炉">溶鉱炉 (1)</button><button class="chip type-chip" data-type="かまど精錬">かまど精錬 (1)</button></div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="作業台（定形）" aria-pressed="false">作業台（定形） (12)</button><button class="chip type-chip" data-type="作業台（不定形）" aria-pressed="false">作業台（不定形） (12)</button><button class="chip type-chip" data-type="AE2: チャージャー" aria-pressed="false">AE2: チャージャー (2)</button><button class="chip type-chip" data-type="AE2: 液体変換" aria-pressed="false">AE2: 液体変換 (1)</button><button class="chip type-chip" data-type="溶鉱炉" aria-pressed="false">溶鉱炉 (1)</button><button class="chip type-chip" data-type="かまど精錬" aria-pressed="false">かまど精錬 (1)</button></div>
         <div id="recipe-grid" class="recipe-grid">
-    <article id="recipe-core_1k" class="recipe-card" data-type="作業台（定形）" data-search="1k meエネルギーストレージコンポーネント appflux:core_1k 作業台（定形） #dusts/certus quartz レッドストーンの水晶 #dusts/certus quartz レッドストーンの水晶 論理プロセッサ レッドストーンの水晶 #dusts/certus quartz レッドストーンの水晶 #dusts/certus quartz">
+    <article id="recipe-core_1k" class="recipe-card" data-type="作業台（定形）" data-search="1k meエネルギーストレージコンポーネント appflux:core_1k 作業台（定形） ケルタスクォーツダスト 等 レッドストーンの水晶 ケルタスクォーツダスト 等 レッドストーンの水晶 論理プロセッサ レッドストーンの水晶 ケルタスクォーツダスト 等 レッドストーンの水晶 ケルタスクォーツダスト 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="appflux:core_1k">1k MEエネルギーストレージコンポーネント</span>
         <span class="badge">作業台（定形）</span>
@@ -64,7 +65,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-core_1m" class="recipe-card" data-type="作業台（定形）" data-search="1m meエネルギーストレージコンポーネント appflux:core_1m 作業台（定形） #dusts/ender pearl 情報処理プロセッサ #dusts/ender pearl 256k meエネルギーストレージコンポーネント 彩光クォーツガラス 256k meエネルギーストレージコンポーネント #dusts/ender pearl 256k meエネルギーストレージコンポーネント #dusts/ender pearl">
+    <article id="recipe-core_1m" class="recipe-card" data-type="作業台（定形）" data-search="1m meエネルギーストレージコンポーネント appflux:core_1m 作業台（定形） エンダーダスト 等 情報処理プロセッサ エンダーダスト 等 256k meエネルギーストレージコンポーネント 彩光クォーツガラス 256k meエネルギーストレージコンポーネント エンダーダスト 等 256k meエネルギーストレージコンポーネント エンダーダスト 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="appflux:core_1m">1M MEエネルギーストレージコンポーネント</span>
         <span class="badge">作業台（定形）</span>
@@ -78,7 +79,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-core_4k" class="recipe-card" data-type="作業台（定形）" data-search="4k meエネルギーストレージコンポーネント appflux:core_4k 作業台（定形） #dusts/certus quartz エネルギープロセッサ #dusts/certus quartz 1k meエネルギーストレージコンポーネント 彩光クォーツガラス 1k meエネルギーストレージコンポーネント #dusts/certus quartz 1k meエネルギーストレージコンポーネント #dusts/certus quartz">
+    <article id="recipe-core_4k" class="recipe-card" data-type="作業台（定形）" data-search="4k meエネルギーストレージコンポーネント appflux:core_4k 作業台（定形） ケルタスクォーツダスト 等 エネルギープロセッサ ケルタスクォーツダスト 等 1k meエネルギーストレージコンポーネント 彩光クォーツガラス 1k meエネルギーストレージコンポーネント ケルタスクォーツダスト 等 1k meエネルギーストレージコンポーネント ケルタスクォーツダスト 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="appflux:core_4k">4k MEエネルギーストレージコンポーネント</span>
         <span class="badge">作業台（定形）</span>
@@ -92,7 +93,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-core_4m" class="recipe-card" data-type="作業台（定形）" data-search="4m meエネルギーストレージコンポーネント appflux:core_4m 作業台（定形） #dusts/diamond 情報処理プロセッサ #dusts/diamond 1m meエネルギーストレージコンポーネント 彩光クォーツガラス 1m meエネルギーストレージコンポーネント #dusts/diamond 1m meエネルギーストレージコンポーネント #dusts/diamond">
+    <article id="recipe-core_4m" class="recipe-card" data-type="作業台（定形）" data-search="4m meエネルギーストレージコンポーネント appflux:core_4m 作業台（定形） ダイヤモンドの粉 等 情報処理プロセッサ ダイヤモンドの粉 等 1m meエネルギーストレージコンポーネント 彩光クォーツガラス 1m meエネルギーストレージコンポーネント ダイヤモンドの粉 等 1m meエネルギーストレージコンポーネント ダイヤモンドの粉 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="appflux:core_4m">4M MEエネルギーストレージコンポーネント</span>
         <span class="badge">作業台（定形）</span>
@@ -106,7 +107,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-core_16k" class="recipe-card" data-type="作業台（定形）" data-search="16k meエネルギーストレージコンポーネント appflux:core_16k 作業台（定形） #dusts/fluix エネルギープロセッサ #dusts/fluix 4k meエネルギーストレージコンポーネント 彩光クォーツガラス 4k meエネルギーストレージコンポーネント #dusts/fluix 4k meエネルギーストレージコンポーネント #dusts/fluix">
+    <article id="recipe-core_16k" class="recipe-card" data-type="作業台（定形）" data-search="16k meエネルギーストレージコンポーネント appflux:core_16k 作業台（定形） フルーシュダスト 等 エネルギープロセッサ フルーシュダスト 等 4k meエネルギーストレージコンポーネント 彩光クォーツガラス 4k meエネルギーストレージコンポーネント フルーシュダスト 等 4k meエネルギーストレージコンポーネント フルーシュダスト 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="appflux:core_16k">16k MEエネルギーストレージコンポーネント</span>
         <span class="badge">作業台（定形）</span>
@@ -120,7 +121,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-core_16m" class="recipe-card" data-type="作業台（定形）" data-search="16m meエネルギーストレージコンポーネント appflux:core_16m 作業台（定形） #dusts/diamond 情報処理プロセッサ #dusts/diamond 4m meエネルギーストレージコンポーネント 彩光クォーツガラス 4m meエネルギーストレージコンポーネント #dusts/diamond 4m meエネルギーストレージコンポーネント #dusts/diamond">
+    <article id="recipe-core_16m" class="recipe-card" data-type="作業台（定形）" data-search="16m meエネルギーストレージコンポーネント appflux:core_16m 作業台（定形） ダイヤモンドの粉 等 情報処理プロセッサ ダイヤモンドの粉 等 4m meエネルギーストレージコンポーネント 彩光クォーツガラス 4m meエネルギーストレージコンポーネント ダイヤモンドの粉 等 4m meエネルギーストレージコンポーネント ダイヤモンドの粉 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="appflux:core_16m">16M MEエネルギーストレージコンポーネント</span>
         <span class="badge">作業台（定形）</span>
@@ -134,7 +135,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-core_64k" class="recipe-card" data-type="作業台（定形）" data-search="64k meエネルギーストレージコンポーネント appflux:core_64k 作業台（定形） #dusts/fluix エネルギープロセッサ #dusts/fluix 16k meエネルギーストレージコンポーネント 彩光クォーツガラス 16k meエネルギーストレージコンポーネント #dusts/fluix 16k meエネルギーストレージコンポーネント #dusts/fluix">
+    <article id="recipe-core_64k" class="recipe-card" data-type="作業台（定形）" data-search="64k meエネルギーストレージコンポーネント appflux:core_64k 作業台（定形） フルーシュダスト 等 エネルギープロセッサ フルーシュダスト 等 16k meエネルギーストレージコンポーネント 彩光クォーツガラス 16k meエネルギーストレージコンポーネント フルーシュダスト 等 16k meエネルギーストレージコンポーネント フルーシュダスト 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="appflux:core_64k">64k MEエネルギーストレージコンポーネント</span>
         <span class="badge">作業台（定形）</span>
@@ -148,7 +149,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-core_64m" class="recipe-card" data-type="作業台（定形）" data-search="64m meエネルギーストレージコンポーネント appflux:core_64m 作業台（定形） #dusts/emerald 情報処理プロセッサ #dusts/emerald 16m meエネルギーストレージコンポーネント 彩光クォーツガラス 16m meエネルギーストレージコンポーネント #dusts/emerald 16m meエネルギーストレージコンポーネント #dusts/emerald">
+    <article id="recipe-core_64m" class="recipe-card" data-type="作業台（定形）" data-search="64m meエネルギーストレージコンポーネント appflux:core_64m 作業台（定形） エメラルドの粉 等 情報処理プロセッサ エメラルドの粉 等 16m meエネルギーストレージコンポーネント 彩光クォーツガラス 16m meエネルギーストレージコンポーネント エメラルドの粉 等 16m meエネルギーストレージコンポーネント エメラルドの粉 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="appflux:core_64m">64M MEエネルギーストレージコンポーネント</span>
         <span class="badge">作業台（定形）</span>
@@ -162,7 +163,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-core_256k" class="recipe-card" data-type="作業台（定形）" data-search="256k meエネルギーストレージコンポーネント appflux:core_256k 作業台（定形） #dusts/ender pearl エネルギープロセッサ #dusts/ender pearl 64k meエネルギーストレージコンポーネント 彩光クォーツガラス 64k meエネルギーストレージコンポーネント #dusts/ender pearl 64k meエネルギーストレージコンポーネント #dusts/ender pearl">
+    <article id="recipe-core_256k" class="recipe-card" data-type="作業台（定形）" data-search="256k meエネルギーストレージコンポーネント appflux:core_256k 作業台（定形） エンダーダスト 等 エネルギープロセッサ エンダーダスト 等 64k meエネルギーストレージコンポーネント 彩光クォーツガラス 64k meエネルギーストレージコンポーネント エンダーダスト 等 64k meエネルギーストレージコンポーネント エンダーダスト 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="appflux:core_256k">256k MEエネルギーストレージコンポーネント</span>
         <span class="badge">作業台（定形）</span>
@@ -176,7 +177,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-core_256m" class="recipe-card" data-type="作業台（定形）" data-search="256m meエネルギーストレージコンポーネント appflux:core_256m 作業台（定形） #dusts/emerald 情報処理プロセッサ #dusts/emerald 64m meエネルギーストレージコンポーネント 彩光クォーツガラス 64m meエネルギーストレージコンポーネント #dusts/emerald 64m meエネルギーストレージコンポーネント #dusts/emerald">
+    <article id="recipe-core_256m" class="recipe-card" data-type="作業台（定形）" data-search="256m meエネルギーストレージコンポーネント appflux:core_256m 作業台（定形） エメラルドの粉 等 情報処理プロセッサ エメラルドの粉 等 64m meエネルギーストレージコンポーネント 彩光クォーツガラス 64m meエネルギーストレージコンポーネント エメラルドの粉 等 64m meエネルギーストレージコンポーネント エメラルドの粉 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="appflux:core_256m">256M MEエネルギーストレージコンポーネント</span>
         <span class="badge">作業台（定形）</span>
@@ -190,7 +191,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-fe_1k_cell" class="recipe-card" data-type="作業台（定形）" data-search="1k me feストレージセル appflux:fe_1k_cell 作業台（定形） クォーツガラス レッドストーン クォーツガラス レッドストーン 1k meエネルギーストレージコンポーネント レッドストーン #ingots/insulating resin #ingots/insulating resin #ingots/insulating resin">
+    <article id="recipe-fe_1k_cell" class="recipe-card" data-type="作業台（定形）" data-search="1k me feストレージセル appflux:fe_1k_cell 作業台（定形） クォーツガラス レッドストーン クォーツガラス レッドストーン 1k meエネルギーストレージコンポーネント レッドストーン 硬化絶縁樹脂 等 硬化絶縁樹脂 等 硬化絶縁樹脂 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="appflux:fe_1k_cell">1k ME FEストレージセル</span>
         <span class="badge">作業台（定形）</span>
@@ -204,7 +205,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-fe_1m_cell" class="recipe-card" data-type="作業台（定形）" data-search="1m me feストレージセル appflux:fe_1m_cell 作業台（定形） クォーツガラス レッドストーン クォーツガラス レッドストーン 1m meエネルギーストレージコンポーネント レッドストーン #ingots/insulating resin #ingots/insulating resin #ingots/insulating resin">
+    <article id="recipe-fe_1m_cell" class="recipe-card" data-type="作業台（定形）" data-search="1m me feストレージセル appflux:fe_1m_cell 作業台（定形） クォーツガラス レッドストーン クォーツガラス レッドストーン 1m meエネルギーストレージコンポーネント レッドストーン 硬化絶縁樹脂 等 硬化絶縁樹脂 等 硬化絶縁樹脂 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="appflux:fe_1m_cell">1M ME FEストレージセル</span>
         <span class="badge">作業台（定形）</span>
@@ -423,13 +424,13 @@
         </div>
     </article></div>
     
-        <h2 class="section-title">同じカテゴリの関連MOD</h2>
-        <div class="filter-chips"><a class="chip" href="advanced_ae.html">Advanced AE</a><a class="chip" href="ae2importexportcard.html">AE2 Import Export Card</a><a class="chip" href="ae2tb.html">AE2 Tangible Bookmarks</a><a class="chip" href="wcwt.html">AE2 WCWT</a><a class="chip" href="ae2ct.html">AE2:Crafting Tree</a><a class="chip" href="ae2netanalyser.html">AE2NetworkAnalyzer</a><a class="chip" href="ae2wtlib.html">AE2WTLib</a><a class="chip" href="appliedsticks.html">Applied Construction Sticks</a><a class="chip" href="ae2.html">Applied Energistics 2</a><a class="chip" href="appmek.html">Applied Mekanistics</a><a class="chip" href="appliedpneumatics.html">Applied Pneumatics</a><a class="chip" href="apprep.html">Applied Replicatics</a></div>
+        <h2 id="sec-related" class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="mod-link-tag" href="advanced_ae.html">Advanced AE →</a><a class="mod-link-tag" href="ae2importexportcard.html">AE2 Import Export Card →</a><a class="mod-link-tag" href="ae2tb.html">AE2 Tangible Bookmarks →</a><a class="mod-link-tag" href="wcwt.html">AE2 WCWT →</a><a class="mod-link-tag" href="ae2ct.html">AE2:Crafting Tree →</a><a class="mod-link-tag" href="ae2netanalyser.html">AE2NetworkAnalyzer →</a><a class="mod-link-tag" href="ae2wtlib.html">AE2WTLib →</a><a class="mod-link-tag" href="appliedsticks.html">Applied Construction Sticks →</a><a class="mod-link-tag" href="ae2.html">Applied Energistics 2 →</a><a class="mod-link-tag" href="appmek.html">Applied Mekanistics →</a><a class="mod-link-tag" href="appliedpneumatics.html">Applied Pneumatics →</a><a class="mod-link-tag" href="apprep.html">Applied Replicatics →</a></div>
 
     <footer>
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
-  <script src="../assets/app.js"></script>
+  <script src="../assets/app.js" defer></script>
 </body>
 </html>

@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Powah | Craftoria MOD完全ガイド</title>
+  <script>(function(){try{var t=localStorage.getItem('craftoria-theme');if(t){document.documentElement.setAttribute('data-theme',t);}else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches){document.documentElement.setAttribute('data-theme','light');}}catch(e){}})();</script>
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -13,22 +14,21 @@
         <span class="brand-badge">Craftoria 1.21.1</span>
         <span>MOD完全攻略Wiki</span>
       </a>
-      <div class="topbar-actions">
-        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
-        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
-        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
-      </div>
+      <nav class="topbar-nav" aria-label="メインナビゲーション">
+        <a href="../index.html" aria-current="page" class="nav-link active">🏠 MOD一覧</a><a href="../useful.html" class="nav-link">✨ 便利機能・逆引き</a><a href="../party.html" class="nav-link">👥 マルチ＆職業診断</a><a href="../inventory.html" class="nav-link">📦 拠点在庫</a>
+        <button id="theme-toggle" class="btn" type="button" aria-label="表示テーマ切り替え">☀️ ライト</button>
+      </nav>
     </div>
   </header>
 
   <main class="container">
-    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 技術・工業（機械・電力） / <strong>Powah</strong></nav>
+    <nav class="breadcrumb" aria-label="パンくずリスト"><a href="../index.html">トップ</a> / 技術・工業（機械・電力） / <strong>Powah</strong></nav>
 
     <section class="mod-hero">
       <span class="badge">技術・工業（機械・電力）</span>
       <h1>Powah</h1>
-      <p style="margin:0.35rem 0 0;color:var(--text-muted);">序盤の炉発電から終盤の原子炉・次元間エネルギー転送・プレイヤー無線充電までカバーする電力MOD</p>
-      <div style="display:flex;flex-wrap:wrap;gap:0.55rem;margin-top:1rem;"><a class="btn" style="border-color:var(--accent);color:var(--accent);font-weight:600;" href="https://www.curseforge.com/minecraft/mc-mods/powah-rearchitected" target="_blank" rel="noopener noreferrer">🔗 公式ページ / MOD元リンク ↗</a><a class="btn" href="https://github.com/Technici4n/Powah/issues" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=Powah" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=Powah" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
+      <p class="mod-hero-sub">序盤の炉発電から終盤の原子炉・次元間エネルギー転送・プレイヤー無線充電までカバーする電力MOD</p>
+      <div class="mod-external-links"><a class="btn btn-primary" href="https://www.curseforge.com/minecraft/mc-mods/powah-rearchitected" target="_blank" rel="noopener noreferrer">🔗 公式ページ / MOD元リンク ↗</a><a class="btn" href="https://github.com/Technici4n/Powah/issues" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=Powah" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=Powah" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
       <div class="mod-meta-grid">
         <div class="meta-item"><span>MOD ID</span><code>powah</code></div>
         <div class="meta-item"><span>バージョン</span><code>6.2.10</code></div>
@@ -38,16 +38,17 @@
       </div>
     </section>
 
+    <nav class="toc-bar" aria-label="ページ内目次"><span class="toc-label">目次：</span><a class="toc-link" href="#sec-diagram">🗺️ 進行図解</a><a class="toc-link" href="#sec-steps">📖 進め方</a><a class="toc-link" href="#sec-quests">📜 クエスト (12)</a><a class="toc-link" href="#sec-recipes">🛠️ 実レシピ (48)</a><a class="toc-link" href="#sec-related">🔗 関連MOD</a></nav>
     
-        <h2 class="section-title">システム構成・進行フロー図解</h2>
+        <h2 id="sec-diagram" class="section-title">システム構成・進行フロー図解</h2>
         <div class="diagram-box">
-          <a href="../assets/diagrams/powah.png" target="_blank" title="クリックで原寸画像を開く">
+          <a href="../assets/diagrams/powah.png" target="_blank" rel="noopener noreferrer" title="クリックで原寸画像を開く">
             <img class="diagram-img" src="../assets/diagrams/powah.png" alt="Powah 進行・システム図解">
           </a>
           <p class="diagram-caption">画像をクリックすると原寸サイズで表示・保存できます（Discord等での共有にも便利です）</p>
         </div>
     
-        <h2 class="section-title">段階別の進め方ガイド</h2>
+        <h2 id="sec-steps" class="section-title">段階別の進め方ガイド</h2>
         <div class="steps-grid">
             <div class="step-card">
               <span class="step-num">STAGE 1</span>
@@ -66,16 +67,16 @@
             </div></div>
         <div class="notice-banner"><strong>Craftoriaでの攻略ヒント：</strong><ul><li>ディメンションバインディングカードを使えば、ネザーや他ディメンションにいても持ち物を無線充電できます。</li></ul></div>
     
-        <h2 class="section-title">FTB Quests 収録クエスト（一部抜粋）</h2>
+        <h2 id="sec-quests" class="section-title">FTB Quests 収録クエスト（一部抜粋）</h2>
         <div class="quest-list"><div class="quest-card"><h4>ウラニナイト</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>バインドカード</h4><p>Cardsは、で自分自身を、プレイヤートランスミッターにリンクさせ、どこへ行ってもワイヤレスエネルギーがついてくるようにするために使用します。 * ブランクカード 以下の専用カードの作成に使用するシンプルなクラフト素材。 * バインドカード Bind this card to yourself and insert it into a Player Transmitter to wirelessly supply FE while yo</p></div><div class="quest-card"><h4>収納とケーブル</h4><p>発電は戦いの半分に過ぎない。それをstoreやmoveして、必要な場所へ運ぶ手段も必要だ。 - エナジーケーブルは、発電機、機械、ストレージブロック間でFEを転送します。 - バッテリーは携帯用エネルギーバッファとして機能し、後での使用や運搬に備えて電力を蓄えます。 - エネルギーセルは、大型の固定式ストレージブロックで、備蓄の蓄積や電力ネットワークのバランス調整に最適です。</p></div><div class="quest-card"><h4>ワイヤレス給電</h4><p>Cut the cords and take your FE anywhere with Powah&#x27;s wireless power solutions! - Ender Cells 共有エネルギーネットワークを構築し、電力を一箇所に蓄え、どこからでも――次元を越えてさえも――利用できるようにする。 - Ender Gatesは、ケーブル不要で対応機器にワイヤレスでエネルギーを伝送できるため、すっきりとコンパクトな構築に最適です。 -</p></div><div class="quest-card"><h4>発電</h4><p>あらゆる偉大な工場には、信頼できるFEの供給源が不可欠であり、Powahは電力を安定させるためのさまざまな手段を提供しています。 用途に最適な発電機をお選びください： - Furnatorsは、石炭や木炭などの可燃性燃料を消費して、安定した電力を生成します。 - Magmatorsは溶岩の熱を利用するため、再生可能な溶岩源を確保できれば最適な選択肢となります。 - 熱発電機は温度差からエネルギーを生成し、極めて高温のブロックの上に設置し</p></div><div class="quest-card"><h4>活力を与える</h4><p>エナジャイジング・オーブは、パワーにおいて最も象徴的なマシンの一つであり、FEを用いて、普通のアイテムを強力な新素材へと変換します。 使用するには、必要な素材をEnergizing Orbの上に置き、その周囲を少なくともone Energizing Rodで9×9の範囲で囲んでください。ロッドを多く追加するほど、またそれらのティアが高いほど、活性化処理は速くなります。 ほとんどの機械とは異なり、Orb自体は直接電力を消費しません。代わり</p></div><div class="quest-card"><h4>リアクター</h4><p>Ready to enter the endgame of Powah? It&#x27;s time to harness the power of the Reactor! 従来の発電機とは異なり、ReactorはUraniniteを消費して大量のFEを生成するため、利用可能なエネルギー源の中でも屈指の威力を誇ります。燃料を供給し、冷却状態を維持しさえすれば、極めて負荷の高い工場であっても稼働させ続けることが可能です。 Reactor Blo</p></div><div class="quest-card"><h4>冷却材</h4><p>Reactorを冷却しておくことは、燃料を補給しておくことと同じくらい重要です！ リアクターは、効率を向上させ出力を高めるため、さまざまな冷却材を使用できます。通常の水でも十分機能しますが、より低温の素材を使えばさらに高い性能を発揮します。 冷却材としては、fluidsとsolid blocksの両方が使用可能です。選択肢は、WaterやSnowから、冷却性能を最大限に引き出すためのPacked Ice、Blue Ice、そしてDry </p></div><div class="quest-card"><h4>ブレイジングクリスタル</h4><p>燃え盛るエネルギーの力を解き放て。 ブレイジングクリスタルは、より高度なPowahマシンやコンポーネントを実現するための重要なステップとなります。 ひとつクラフトして、より強力な形態のenergyへの旅を始めましょう。</p></div><div class="quest-card"><h4>ニオティッククリスタル</h4><p>Niotic Energyの力を解き放て。 ニオティッククリスタルは、より高度なPowahのコンポーネントやマシンの製作に使用されます。 さらなる力への旅を続けるため、ひとつクラフトしよう。</p></div><div class="quest-card"><h4>精霊の結晶</h4><p>の力を解き放て。スピリット・エナジー。 スピリットド・クリスタルには自然の力から引き出された強力なエネルギーが宿っており、これによりさらに高度なPowah技術が可能となる。 さらなる力に向けて、もう一歩踏み出すためのものを一つクラフトせよ。</p></div><div class="quest-card"><h4>ニトロクリスタル</h4><p>Powahクリスタル技術の結晶。 ニトロクリスタルは膨大なエネルギーを秘めており、Powah技術を限界まで押し上げる。 1つクラフトして、energyの最強ティアをアンロックしよう。</p></div></div>
     
-        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 48 / 328 件</span></h2>
-        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 328 件のうち、代表的な 48 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <h2 id="sec-recipes" class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 48 / 328 件</span></h2>
+        <p class="recipe-note">MOD本体から抽出した全 328 件のうち代表的な 48 件を掲載（未掲載レシピはゲーム内のEMIで確認できます）</p>
         <div class="controls">
-          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
-          <span class="stat-pill">表示中：<strong id="recipe-visible-count">48</strong> 件</span>
+          <input id="recipe-search" class="search-input" type="search" aria-label="抽出済みレシピを検索" placeholder="抽出済み 48 件から検索（スペース区切りAND検索可：例 鉄 インゴット）…">
+          <span class="stat-pill" aria-live="polite">表示中：<strong id="recipe-visible-count">48</strong> 件</span>
         </div>
-        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (16)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (16)</button><button class="chip type-chip" data-type="energizing">energizing (14)</button><button class="chip type-chip" data-type="溶鉱炉">溶鉱炉 (1)</button><button class="chip type-chip" data-type="かまど精錬">かまど精錬 (1)</button></div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="作業台（定形）" aria-pressed="false">作業台（定形） (16)</button><button class="chip type-chip" data-type="作業台（不定形）" aria-pressed="false">作業台（不定形） (16)</button><button class="chip type-chip" data-type="energizing" aria-pressed="false">energizing (14)</button><button class="chip type-chip" data-type="溶鉱炉" aria-pressed="false">溶鉱炉 (1)</button><button class="chip type-chip" data-type="かまど精錬" aria-pressed="false">かまど精錬 (1)</button></div>
         <div id="recipe-grid" class="recipe-grid">
     <article id="recipe-wrench" class="recipe-card" data-type="作業台（定形）" data-search="レンチ powah:wrench 作業台（定形） 鉄インゴット 誘電体ペースト 誘電体ペースト 鉄インゴット 誘電体ペースト">
       <div class="recipe-head">
@@ -686,13 +687,13 @@
         </div>
     </article></div>
     
-        <h2 class="section-title">同じカテゴリの関連MOD</h2>
-        <div class="filter-chips"><a class="chip" href="actuallyadditions.html">Actually Additions</a><a class="chip" href="advancedperipherals.html">Advanced Peripherals</a><a class="chip" href="computercraft.html">CC: Tweaked</a><a class="chip" href="cfm_wap.html">CFM Refurbished: Watt about Power?</a><a class="chip" href="cognition.html">Cognition</a><a class="chip" href="compactmachines.html">Compact Machines</a><a class="chip" href="create.html">Create</a><a class="chip" href="createaddition.html">Create Crafts &amp; Additions</a><a class="chip" href="createdeco.html">Create Deco</a><a class="chip" href="createcasing.html">Create Encased</a><a class="chip" href="createultimine.html">Create Ultimine</a><a class="chip" href="bellsandwhistles.html">Create: Bells &amp; Whistles</a></div>
+        <h2 id="sec-related" class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="mod-link-tag" href="actuallyadditions.html">Actually Additions →</a><a class="mod-link-tag" href="advancedperipherals.html">Advanced Peripherals →</a><a class="mod-link-tag" href="computercraft.html">CC: Tweaked →</a><a class="mod-link-tag" href="cfm_wap.html">CFM Refurbished: Watt about Power? →</a><a class="mod-link-tag" href="cognition.html">Cognition →</a><a class="mod-link-tag" href="compactmachines.html">Compact Machines →</a><a class="mod-link-tag" href="create.html">Create →</a><a class="mod-link-tag" href="createaddition.html">Create Crafts &amp; Additions →</a><a class="mod-link-tag" href="createdeco.html">Create Deco →</a><a class="mod-link-tag" href="createcasing.html">Create Encased →</a><a class="mod-link-tag" href="createultimine.html">Create Ultimine →</a><a class="mod-link-tag" href="bellsandwhistles.html">Create: Bells &amp; Whistles →</a></div>
 
     <footer>
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
-  <script src="../assets/app.js"></script>
+  <script src="../assets/app.js" defer></script>
 </body>
 </html>

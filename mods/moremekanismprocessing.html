@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>More Mekanism Processing | Craftoria MOD完全ガイド</title>
+  <script>(function(){try{var t=localStorage.getItem('craftoria-theme');if(t){document.documentElement.setAttribute('data-theme',t);}else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches){document.documentElement.setAttribute('data-theme','light');}}catch(e){}})();</script>
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -13,22 +14,21 @@
         <span class="brand-badge">Craftoria 1.21.1</span>
         <span>MOD完全攻略Wiki</span>
       </a>
-      <div class="topbar-actions">
-        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
-        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
-        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
-      </div>
+      <nav class="topbar-nav" aria-label="メインナビゲーション">
+        <a href="../index.html" aria-current="page" class="nav-link active">🏠 MOD一覧</a><a href="../useful.html" class="nav-link">✨ 便利機能・逆引き</a><a href="../party.html" class="nav-link">👥 マルチ＆職業診断</a><a href="../inventory.html" class="nav-link">📦 拠点在庫</a>
+        <button id="theme-toggle" class="btn" type="button" aria-label="表示テーマ切り替え">☀️ ライト</button>
+      </nav>
     </div>
   </header>
 
   <main class="container">
-    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 技術・工業（機械・電力） / <strong>More Mekanism Processing</strong></nav>
+    <nav class="breadcrumb" aria-label="パンくずリスト"><a href="../index.html">トップ</a> / 技術・工業（機械・電力） / <strong>More Mekanism Processing</strong></nav>
 
     <section class="mod-hero">
       <span class="badge">技術・工業（機械・電力）</span>
       <h1>More Mekanism Processing</h1>
-      <p style="margin:0.35rem 0 0;color:var(--text-muted);">他MODの鉱石にもMekanismの多段階鉱石倍化処理を対応させる</p>
-      <div style="display:flex;flex-wrap:wrap;gap:0.55rem;margin-top:1rem;"><a class="btn" style="border-color:var(--accent);color:var(--accent);font-weight:600;" href="https://www.curseforge.com/minecraft/mc-mods/more-mekanism-processing" target="_blank" rel="noopener noreferrer">🔗 公式ページ / MOD元リンク ↗</a><a class="btn" href="https://github.com/gisellevonbingen/Minecraft-MoreMekanismProcessing/issues" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=More+Mekanism+Processing" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=More+Mekanism+Processing" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
+      <p class="mod-hero-sub">他MODの鉱石にもMekanismの多段階鉱石倍化処理を対応させる</p>
+      <div class="mod-external-links"><a class="btn btn-primary" href="https://www.curseforge.com/minecraft/mc-mods/more-mekanism-processing" target="_blank" rel="noopener noreferrer">🔗 公式ページ / MOD元リンク ↗</a><a class="btn" href="https://github.com/gisellevonbingen/Minecraft-MoreMekanismProcessing/issues" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=More+Mekanism+Processing" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=More+Mekanism+Processing" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
       <div class="mod-meta-grid">
         <div class="meta-item"><span>MOD ID</span><code>moremekanismprocessing</code></div>
         <div class="meta-item"><span>バージョン</span><code>6.8</code></div>
@@ -38,19 +38,20 @@
       </div>
     </section>
 
+    <nav class="toc-bar" aria-label="ページ内目次"><span class="toc-label">目次：</span><a class="toc-link" href="#sec-recipes">🛠️ 実レシピ (40)</a><a class="toc-link" href="#sec-related">🔗 関連MOD</a></nav>
     
     
     
     
-        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 40 / 700 件</span></h2>
-        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 700 件のうち、代表的な 40 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <h2 id="sec-recipes" class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 40 / 700 件</span></h2>
+        <p class="recipe-note">MOD本体から抽出した全 700 件のうち代表的な 40 件を掲載（未掲載レシピはゲーム内のEMIで確認できます）</p>
         <div class="controls">
-          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
-          <span class="stat-pill">表示中：<strong id="recipe-visible-count">40</strong> 件</span>
+          <input id="recipe-search" class="search-input" type="search" aria-label="抽出済みレシピを検索" placeholder="抽出済み 40 件から検索（スペース区切りAND検索可：例 鉄 インゴット）…">
+          <span class="stat-pill" aria-live="polite">表示中：<strong id="recipe-visible-count">40</strong> 件</span>
         </div>
-        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (20)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (20)</button></div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="作業台（定形）" aria-pressed="false">作業台（定形） (20)</button><button class="chip type-chip" data-type="作業台（不定形）" aria-pressed="false">作業台（不定形） (20)</button></div>
         <div id="recipe-grid" class="recipe-grid">
-    <article id="recipe-desh_ingot" class="recipe-card" data-type="作業台（定形）" data-search="desh ingot moremekanismprocessing:desh_ingot 作業台（定形） #nuggets/desh #nuggets/desh #nuggets/desh #nuggets/desh desh nugget #nuggets/desh #nuggets/desh #nuggets/desh #nuggets/desh">
+    <article id="recipe-desh_ingot" class="recipe-card" data-type="作業台（定形）" data-search="desh ingot moremekanismprocessing:desh_ingot 作業台（定形） desh nugget 等 desh nugget 等 desh nugget 等 desh nugget 等 desh nugget desh nugget 等 desh nugget 等 desh nugget 等 desh nugget 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="moremekanismprocessing:desh_ingot">Desh Ingot</span>
         <span class="badge">作業台（定形）</span>
@@ -78,7 +79,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-boron_ingot" class="recipe-card" data-type="作業台（定形）" data-search="boron ingot moremekanismprocessing:boron_ingot 作業台（定形） #nuggets/boron #nuggets/boron #nuggets/boron #nuggets/boron boron nugget #nuggets/boron #nuggets/boron #nuggets/boron #nuggets/boron">
+    <article id="recipe-boron_ingot" class="recipe-card" data-type="作業台（定形）" data-search="boron ingot moremekanismprocessing:boron_ingot 作業台（定形） boron nugget 等 boron nugget 等 boron nugget 等 boron nugget 等 boron nugget boron nugget 等 boron nugget 等 boron nugget 等 boron nugget 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="moremekanismprocessing:boron_ingot">Boron Ingot</span>
         <span class="badge">作業台（定形）</span>
@@ -92,7 +93,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-cobalt_ingot" class="recipe-card" data-type="作業台（定形）" data-search="cobalt ingot moremekanismprocessing:cobalt_ingot 作業台（定形） #nuggets/cobalt #nuggets/cobalt #nuggets/cobalt #nuggets/cobalt cobalt nugget #nuggets/cobalt #nuggets/cobalt #nuggets/cobalt #nuggets/cobalt">
+    <article id="recipe-cobalt_ingot" class="recipe-card" data-type="作業台（定形）" data-search="cobalt ingot moremekanismprocessing:cobalt_ingot 作業台（定形） cobalt nugget 等 cobalt nugget 等 cobalt nugget 等 cobalt nugget 等 cobalt nugget cobalt nugget 等 cobalt nugget 等 cobalt nugget 等 cobalt nugget 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="moremekanismprocessing:cobalt_ingot">Cobalt Ingot</span>
         <span class="badge">作業台（定形）</span>
@@ -106,7 +107,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-nickel_ingot" class="recipe-card" data-type="作業台（定形）" data-search="nickel ingot moremekanismprocessing:nickel_ingot 作業台（定形） #nuggets/nickel #nuggets/nickel #nuggets/nickel #nuggets/nickel nickel nugget #nuggets/nickel #nuggets/nickel #nuggets/nickel #nuggets/nickel">
+    <article id="recipe-nickel_ingot" class="recipe-card" data-type="作業台（定形）" data-search="nickel ingot moremekanismprocessing:nickel_ingot 作業台（定形） ニッケル塊 等 ニッケル塊 等 ニッケル塊 等 ニッケル塊 等 nickel nugget ニッケル塊 等 ニッケル塊 等 ニッケル塊 等 ニッケル塊 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="moremekanismprocessing:nickel_ingot">Nickel Ingot</span>
         <span class="badge">作業台（定形）</span>
@@ -120,7 +121,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-ostrum_ingot" class="recipe-card" data-type="作業台（定形）" data-search="ostrum ingot moremekanismprocessing:ostrum_ingot 作業台（定形） #nuggets/ostrum #nuggets/ostrum #nuggets/ostrum #nuggets/ostrum ostrum nugget #nuggets/ostrum #nuggets/ostrum #nuggets/ostrum #nuggets/ostrum">
+    <article id="recipe-ostrum_ingot" class="recipe-card" data-type="作業台（定形）" data-search="ostrum ingot moremekanismprocessing:ostrum_ingot 作業台（定形） ostrum nugget 等 ostrum nugget 等 ostrum nugget 等 ostrum nugget 等 ostrum nugget ostrum nugget 等 ostrum nugget 等 ostrum nugget 等 ostrum nugget 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="moremekanismprocessing:ostrum_ingot">Ostrum Ingot</span>
         <span class="badge">作業台（定形）</span>
@@ -134,7 +135,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-silver_ingot" class="recipe-card" data-type="作業台（定形）" data-search="silver ingot moremekanismprocessing:silver_ingot 作業台（定形） #nuggets/silver #nuggets/silver #nuggets/silver #nuggets/silver silver nugget #nuggets/silver #nuggets/silver #nuggets/silver #nuggets/silver">
+    <article id="recipe-silver_ingot" class="recipe-card" data-type="作業台（定形）" data-search="silver ingot moremekanismprocessing:silver_ingot 作業台（定形） silver nugget 等 silver nugget 等 silver nugget 等 silver nugget 等 silver nugget silver nugget 等 silver nugget 等 silver nugget 等 silver nugget 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="moremekanismprocessing:silver_ingot">Silver Ingot</span>
         <span class="badge">作業台（定形）</span>
@@ -148,7 +149,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-bismuth_ingot" class="recipe-card" data-type="作業台（定形）" data-search="bismuth ingot moremekanismprocessing:bismuth_ingot 作業台（定形） #nuggets/bismuth #nuggets/bismuth #nuggets/bismuth #nuggets/bismuth bismuth nugget #nuggets/bismuth #nuggets/bismuth #nuggets/bismuth #nuggets/bismuth">
+    <article id="recipe-bismuth_ingot" class="recipe-card" data-type="作業台（定形）" data-search="bismuth ingot moremekanismprocessing:bismuth_ingot 作業台（定形） bismuth nugget 等 bismuth nugget 等 bismuth nugget 等 bismuth nugget 等 bismuth nugget bismuth nugget 等 bismuth nugget 等 bismuth nugget 等 bismuth nugget 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="moremekanismprocessing:bismuth_ingot">Bismuth Ingot</span>
         <span class="badge">作業台（定形）</span>
@@ -162,7 +163,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-iridium_ingot" class="recipe-card" data-type="作業台（定形）" data-search="iridium ingot moremekanismprocessing:iridium_ingot 作業台（定形） #nuggets/iridium #nuggets/iridium #nuggets/iridium #nuggets/iridium iridium nugget #nuggets/iridium #nuggets/iridium #nuggets/iridium #nuggets/iridium">
+    <article id="recipe-iridium_ingot" class="recipe-card" data-type="作業台（定形）" data-search="iridium ingot moremekanismprocessing:iridium_ingot 作業台（定形） イリジウム塊 等 イリジウム塊 等 イリジウム塊 等 イリジウム塊 等 iridium nugget イリジウム塊 等 イリジウム塊 等 イリジウム塊 等 イリジウム塊 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="moremekanismprocessing:iridium_ingot">Iridium Ingot</span>
         <span class="badge">作業台（定形）</span>
@@ -176,7 +177,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-lithium_ingot" class="recipe-card" data-type="作業台（定形）" data-search="lithium ingot moremekanismprocessing:lithium_ingot 作業台（定形） #nuggets/lithium #nuggets/lithium #nuggets/lithium #nuggets/lithium lithium nugget #nuggets/lithium #nuggets/lithium #nuggets/lithium #nuggets/lithium">
+    <article id="recipe-lithium_ingot" class="recipe-card" data-type="作業台（定形）" data-search="lithium ingot moremekanismprocessing:lithium_ingot 作業台（定形） lithium nugget 等 lithium nugget 等 lithium nugget 等 lithium nugget 等 lithium nugget lithium nugget 等 lithium nugget 等 lithium nugget 等 lithium nugget 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="moremekanismprocessing:lithium_ingot">Lithium Ingot</span>
         <span class="badge">作業台（定形）</span>
@@ -190,7 +191,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-thorium_ingot" class="recipe-card" data-type="作業台（定形）" data-search="thorium ingot moremekanismprocessing:thorium_ingot 作業台（定形） #nuggets/thorium #nuggets/thorium #nuggets/thorium #nuggets/thorium thorium nugget #nuggets/thorium #nuggets/thorium #nuggets/thorium #nuggets/thorium">
+    <article id="recipe-thorium_ingot" class="recipe-card" data-type="作業台（定形）" data-search="thorium ingot moremekanismprocessing:thorium_ingot 作業台（定形） thorium nugget 等 thorium nugget 等 thorium nugget 等 thorium nugget 等 thorium nugget thorium nugget 等 thorium nugget 等 thorium nugget 等 thorium nugget 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="moremekanismprocessing:thorium_ingot">Thorium Ingot</span>
         <span class="badge">作業台（定形）</span>
@@ -204,7 +205,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-aluminum_ingot" class="recipe-card" data-type="作業台（定形）" data-search="aluminum ingot moremekanismprocessing:aluminum_ingot 作業台（定形） #nuggets/aluminum #nuggets/aluminum #nuggets/aluminum #nuggets/aluminum aluminum nugget #nuggets/aluminum #nuggets/aluminum #nuggets/aluminum #nuggets/aluminum">
+    <article id="recipe-aluminum_ingot" class="recipe-card" data-type="作業台（定形）" data-search="aluminum ingot moremekanismprocessing:aluminum_ingot 作業台（定形） アルミニウム塊 等 アルミニウム塊 等 アルミニウム塊 等 アルミニウム塊 等 aluminum nugget アルミニウム塊 等 アルミニウム塊 等 アルミニウム塊 等 アルミニウム塊 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="moremekanismprocessing:aluminum_ingot">Aluminum Ingot</span>
         <span class="badge">作業台（定形）</span>
@@ -218,7 +219,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-antimony_ingot" class="recipe-card" data-type="作業台（定形）" data-search="antimony ingot moremekanismprocessing:antimony_ingot 作業台（定形） #nuggets/antimony #nuggets/antimony #nuggets/antimony #nuggets/antimony antimony nugget #nuggets/antimony #nuggets/antimony #nuggets/antimony #nuggets/antimony">
+    <article id="recipe-antimony_ingot" class="recipe-card" data-type="作業台（定形）" data-search="antimony ingot moremekanismprocessing:antimony_ingot 作業台（定形） アンチモン塊 等 アンチモン塊 等 アンチモン塊 等 アンチモン塊 等 antimony nugget アンチモン塊 等 アンチモン塊 等 アンチモン塊 等 アンチモン塊 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="moremekanismprocessing:antimony_ingot">Antimony Ingot</span>
         <span class="badge">作業台（定形）</span>
@@ -232,7 +233,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-calorite_ingot" class="recipe-card" data-type="作業台（定形）" data-search="calorite ingot moremekanismprocessing:calorite_ingot 作業台（定形） #nuggets/calorite #nuggets/calorite #nuggets/calorite #nuggets/calorite calorite nugget #nuggets/calorite #nuggets/calorite #nuggets/calorite #nuggets/calorite">
+    <article id="recipe-calorite_ingot" class="recipe-card" data-type="作業台（定形）" data-search="calorite ingot moremekanismprocessing:calorite_ingot 作業台（定形） calorite nugget 等 calorite nugget 等 calorite nugget 等 calorite nugget 等 calorite nugget calorite nugget 等 calorite nugget 等 calorite nugget 等 calorite nugget 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="moremekanismprocessing:calorite_ingot">Calorite Ingot</span>
         <span class="badge">作業台（定形）</span>
@@ -246,7 +247,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-platinum_ingot" class="recipe-card" data-type="作業台（定形）" data-search="platinum ingot moremekanismprocessing:platinum_ingot 作業台（定形） #nuggets/platinum #nuggets/platinum #nuggets/platinum #nuggets/platinum platinum nugget #nuggets/platinum #nuggets/platinum #nuggets/platinum #nuggets/platinum">
+    <article id="recipe-platinum_ingot" class="recipe-card" data-type="作業台（定形）" data-search="platinum ingot moremekanismprocessing:platinum_ingot 作業台（定形） プラチナ塊 等 プラチナ塊 等 プラチナ塊 等 プラチナ塊 等 platinum nugget プラチナ塊 等 プラチナ塊 等 プラチナ塊 等 プラチナ塊 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="moremekanismprocessing:platinum_ingot">Platinum Ingot</span>
         <span class="badge">作業台（定形）</span>
@@ -260,7 +261,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-titanium_ingot" class="recipe-card" data-type="作業台（定形）" data-search="titanium ingot moremekanismprocessing:titanium_ingot 作業台（定形） #nuggets/titanium #nuggets/titanium #nuggets/titanium #nuggets/titanium titanium nugget #nuggets/titanium #nuggets/titanium #nuggets/titanium #nuggets/titanium">
+    <article id="recipe-titanium_ingot" class="recipe-card" data-type="作業台（定形）" data-search="titanium ingot moremekanismprocessing:titanium_ingot 作業台（定形） チタン塊 等 チタン塊 等 チタン塊 等 チタン塊 等 titanium nugget チタン塊 等 チタン塊 等 チタン塊 等 チタン塊 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="moremekanismprocessing:titanium_ingot">Titanium Ingot</span>
         <span class="badge">作業台（定形）</span>
@@ -274,7 +275,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-tungsten_ingot" class="recipe-card" data-type="作業台（定形）" data-search="tungsten ingot moremekanismprocessing:tungsten_ingot 作業台（定形） #nuggets/tungsten #nuggets/tungsten #nuggets/tungsten #nuggets/tungsten tungsten nugget #nuggets/tungsten #nuggets/tungsten #nuggets/tungsten #nuggets/tungsten">
+    <article id="recipe-tungsten_ingot" class="recipe-card" data-type="作業台（定形）" data-search="tungsten ingot moremekanismprocessing:tungsten_ingot 作業台（定形） タングステン塊 等 タングステン塊 等 タングステン塊 等 タングステン塊 等 tungsten nugget タングステン塊 等 タングステン塊 等 タングステン塊 等 タングステン塊 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="moremekanismprocessing:tungsten_ingot">Tungsten Ingot</span>
         <span class="badge">作業台（定形）</span>
@@ -288,7 +289,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-draconium_ingot" class="recipe-card" data-type="作業台（定形）" data-search="draconium ingot moremekanismprocessing:draconium_ingot 作業台（定形） #nuggets/draconium #nuggets/draconium #nuggets/draconium #nuggets/draconium draconium nugget #nuggets/draconium #nuggets/draconium #nuggets/draconium #nuggets/draconium">
+    <article id="recipe-draconium_ingot" class="recipe-card" data-type="作業台（定形）" data-search="draconium ingot moremekanismprocessing:draconium_ingot 作業台（定形） draconium nugget 等 draconium nugget 等 draconium nugget 等 draconium nugget 等 draconium nugget draconium nugget 等 draconium nugget 等 draconium nugget 等 draconium nugget 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="moremekanismprocessing:draconium_ingot">Draconium Ingot</span>
         <span class="badge">作業台（定形）</span>
@@ -302,7 +303,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-magnesium_ingot" class="recipe-card" data-type="作業台（定形）" data-search="magnesium ingot moremekanismprocessing:magnesium_ingot 作業台（定形） #nuggets/magnesium #nuggets/magnesium #nuggets/magnesium #nuggets/magnesium magnesium nugget #nuggets/magnesium #nuggets/magnesium #nuggets/magnesium #nuggets/magnesium">
+    <article id="recipe-magnesium_ingot" class="recipe-card" data-type="作業台（定形）" data-search="magnesium ingot moremekanismprocessing:magnesium_ingot 作業台（定形） magnesium nugget 等 magnesium nugget 等 magnesium nugget 等 magnesium nugget 等 magnesium nugget magnesium nugget 等 magnesium nugget 等 magnesium nugget 等 magnesium nugget 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="moremekanismprocessing:magnesium_ingot">Magnesium Ingot</span>
         <span class="badge">作業台（定形）</span>
@@ -316,7 +317,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-palladium_ingot" class="recipe-card" data-type="作業台（定形）" data-search="palladium ingot moremekanismprocessing:palladium_ingot 作業台（定形） #nuggets/palladium #nuggets/palladium #nuggets/palladium #nuggets/palladium palladium nugget #nuggets/palladium #nuggets/palladium #nuggets/palladium #nuggets/palladium">
+    <article id="recipe-palladium_ingot" class="recipe-card" data-type="作業台（定形）" data-search="palladium ingot moremekanismprocessing:palladium_ingot 作業台（定形） palladium nugget 等 palladium nugget 等 palladium nugget 等 palladium nugget 等 palladium nugget palladium nugget 等 palladium nugget 等 palladium nugget 等 palladium nugget 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="moremekanismprocessing:palladium_ingot">Palladium Ingot</span>
         <span class="badge">作業台（定形）</span>
@@ -571,13 +572,13 @@
         </div>
     </article></div>
     
-        <h2 class="section-title">同じカテゴリの関連MOD</h2>
-        <div class="filter-chips"><a class="chip" href="actuallyadditions.html">Actually Additions</a><a class="chip" href="advancedperipherals.html">Advanced Peripherals</a><a class="chip" href="computercraft.html">CC: Tweaked</a><a class="chip" href="cfm_wap.html">CFM Refurbished: Watt about Power?</a><a class="chip" href="cognition.html">Cognition</a><a class="chip" href="compactmachines.html">Compact Machines</a><a class="chip" href="create.html">Create</a><a class="chip" href="createaddition.html">Create Crafts &amp; Additions</a><a class="chip" href="createdeco.html">Create Deco</a><a class="chip" href="createcasing.html">Create Encased</a><a class="chip" href="createultimine.html">Create Ultimine</a><a class="chip" href="bellsandwhistles.html">Create: Bells &amp; Whistles</a></div>
+        <h2 id="sec-related" class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="mod-link-tag" href="actuallyadditions.html">Actually Additions →</a><a class="mod-link-tag" href="advancedperipherals.html">Advanced Peripherals →</a><a class="mod-link-tag" href="computercraft.html">CC: Tweaked →</a><a class="mod-link-tag" href="cfm_wap.html">CFM Refurbished: Watt about Power? →</a><a class="mod-link-tag" href="cognition.html">Cognition →</a><a class="mod-link-tag" href="compactmachines.html">Compact Machines →</a><a class="mod-link-tag" href="create.html">Create →</a><a class="mod-link-tag" href="createaddition.html">Create Crafts &amp; Additions →</a><a class="mod-link-tag" href="createdeco.html">Create Deco →</a><a class="mod-link-tag" href="createcasing.html">Create Encased →</a><a class="mod-link-tag" href="createultimine.html">Create Ultimine →</a><a class="mod-link-tag" href="bellsandwhistles.html">Create: Bells &amp; Whistles →</a></div>
 
     <footer>
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
-  <script src="../assets/app.js"></script>
+  <script src="../assets/app.js" defer></script>
 </body>
 </html>

@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Hostile Neural Networks | Craftoria MOD完全ガイド</title>
+  <script>(function(){try{var t=localStorage.getItem('craftoria-theme');if(t){document.documentElement.setAttribute('data-theme',t);}else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches){document.documentElement.setAttribute('data-theme','light');}}catch(e){}})();</script>
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -13,22 +14,21 @@
         <span class="brand-badge">Craftoria 1.21.1</span>
         <span>MOD完全攻略Wiki</span>
       </a>
-      <div class="topbar-actions">
-        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
-        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
-        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
-      </div>
+      <nav class="topbar-nav" aria-label="メインナビゲーション">
+        <a href="../index.html" aria-current="page" class="nav-link active">🏠 MOD一覧</a><a href="../useful.html" class="nav-link">✨ 便利機能・逆引き</a><a href="../party.html" class="nav-link">👥 マルチ＆職業診断</a><a href="../inventory.html" class="nav-link">📦 拠点在庫</a>
+        <button id="theme-toggle" class="btn" type="button" aria-label="表示テーマ切り替え">☀️ ライト</button>
+      </nav>
     </div>
   </header>
 
   <main class="container">
-    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 技術・工業（機械・電力） / <strong>Hostile Neural Networks</strong></nav>
+    <nav class="breadcrumb" aria-label="パンくずリスト"><a href="../index.html">トップ</a> / 技術・工業（機械・電力） / <strong>Hostile Neural Networks</strong></nav>
 
     <section class="mod-hero">
       <span class="badge">技術・工業（機械・電力）</span>
       <h1>Hostile Neural Networks</h1>
-      <p style="margin:0.35rem 0 0;color:var(--text-muted);">敵モブのデータを学習させ、電力だけで安全にドロップ品（ボス素材含む）をシミュレーション生産するMOD</p>
-      <div style="display:flex;flex-wrap:wrap;gap:0.55rem;margin-top:1rem;"><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=Hostile+Neural+Networks" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=Hostile+Neural+Networks" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
+      <p class="mod-hero-sub">敵モブのデータを学習させ、電力だけで安全にドロップ品（ボス素材含む）をシミュレーション生産するMOD</p>
+      <div class="mod-external-links"><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=Hostile+Neural+Networks" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=Hostile+Neural+Networks" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
       <div class="mod-meta-grid">
         <div class="meta-item"><span>MOD ID</span><code>hostilenetworks</code></div>
         <div class="meta-item"><span>バージョン</span><code>6.5.1</code></div>
@@ -38,16 +38,17 @@
       </div>
     </section>
 
+    <nav class="toc-bar" aria-label="ページ内目次"><span class="toc-label">目次：</span><a class="toc-link" href="#sec-diagram">🗺️ 進行図解</a><a class="toc-link" href="#sec-steps">📖 進め方</a><a class="toc-link" href="#sec-quests">📜 クエスト (12)</a><a class="toc-link" href="#sec-recipes">🛠️ 実レシピ (37)</a><a class="toc-link" href="#sec-related">🔗 関連MOD</a></nav>
     
-        <h2 class="section-title">システム構成・進行フロー図解</h2>
+        <h2 id="sec-diagram" class="section-title">システム構成・進行フロー図解</h2>
         <div class="diagram-box">
-          <a href="../assets/diagrams/hostilenetworks.png" target="_blank" title="クリックで原寸画像を開く">
+          <a href="../assets/diagrams/hostilenetworks.png" target="_blank" rel="noopener noreferrer" title="クリックで原寸画像を開く">
             <img class="diagram-img" src="../assets/diagrams/hostilenetworks.png" alt="Hostile Neural Networks 進行・システム図解">
           </a>
           <p class="diagram-caption">画像をクリックすると原寸サイズで表示・保存できます（Discord等での共有にも便利です）</p>
         </div>
     
-        <h2 class="section-title">段階別の進め方ガイド</h2>
+        <h2 id="sec-steps" class="section-title">段階別の進め方ガイド</h2>
         <div class="steps-grid">
             <div class="step-card">
               <span class="step-num">STAGE 1</span>
@@ -66,18 +67,18 @@
             </div></div>
         <div class="notice-banner"><strong>Craftoriaでの攻略ヒント：</strong><ul><li>ウィザーやエンダードラゴンなど危険なボスの素材も、一度モデルを育てれば拠点で安全に無限生産できます。</li></ul></div>
     
-        <h2 class="section-title">FTB Quests 収録クエスト（一部抜粋）</h2>
+        <h2 id="sec-quests" class="section-title">FTB Quests 収録クエスト（一部抜粋）</h2>
         <div class="quest-list"><div class="quest-card"><h4>スポナー</h4><p>Spawnerは、モブの自動スポーンの基盤です。 スポナーを入手して、その挙動を変更できるようにします。</p></div><div class="quest-card"><h4>フロンティアスポナー強化ルーン</h4><p>Frontier スポナー強化ルーンは、スポナーの基本スポーン統計値を向上させます。 これを使って、スポナーをバニラの制限を超えて拡張しましょう。</p></div><div class="quest-card"><h4>上昇スポーン装置強化ルーン</h4><p>Ascentスポーンナー強化ルーンは、より強力なティアのスポーンナー強化ルーンです。 上位のルーンは、スポナーにより強力な強化をもたらします。</p></div><div class="quest-card"><h4>山頂スポナー強化ルーン</h4><p>Summitスポーンラー強化ルーンは、スポーンラーの基本ステータスをさらに向上させます。 本格的にモブを量産しようとすると、ここからとんでもないことになる。</p></div><div class="quest-card"><h4>ピナクルスポナー強化ルーン</h4><p>Pinnacle スポナー強化ルーンは、標準的なスポナー強化ルートにおける最高ティアです。 最大パワー。最大モブ数。最大カオス。</p></div><div class="quest-card"><h4>若々しいスポナーのルーン</h4><p>Youthful Spawner Runeは、スポーンしたモブが若々しいままになるよう、スポナーを改変します。 信頼できるモブの赤ちゃんの供給源が必要な時に便利です。</p></div><div class="quest-card"><h4>スポーン範囲スポナールーン</h4><p>Spawn Range Spawner Runeは、スポーン装置の周囲にモブが出現できる範囲を変更します。 射程が長ければ、スポーン配置に余裕が生まれます。</p></div><div class="quest-card"><h4>サイレントスポナーのルーン</h4><p>サイレントスポナールーンは、スポナーを通常の音なしで動作させます。 だって、たまにはモブファームも黙ってほしい時があるから。</p></div><div class="quest-card"><h4>レッドストーン制御スポナールーン</h4><p>レッドストーン制御スポナールーンを使用すると、レッドストーンでスポナーを制御できるようになります。 スイッチやタイマー、自動ファーム制御に最適です。</p></div><div class="quest-card"><h4>AIスポーンラールーンなし</h4><p>No AIスポーンラールーンは、スポーンラーによって生成されるモブの人工知能を無効化します。 モブが思考を必要としない効率的な農場に便利。</p></div><div class="quest-card"><h4>初期体力スポーンルーン</h4><p>初期体力スポナールーンは、スポナーからスポーンするモブの初期体力を変更します。 モブファームを簡単に、あるいはより高度に作るのに便利です。</p></div><div class="quest-card"><h4>プレイヤースポーンラールーン</h4><p>Ignore Players Spawner Runeは、プレイヤー関連のスポーン条件を変更します。 スポナーが周囲のプレイヤーをあまり気にしないようにしたい時に使用してください。</p></div></div>
     
-        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 37 / 37 件</span></h2>
-        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 37 件のうち、代表的な 37 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <h2 id="sec-recipes" class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 37 / 37 件</span></h2>
+        <p class="recipe-note">MOD本体から抽出した全 37 件のうち代表的な 37 件を掲載（未掲載レシピはゲーム内のEMIで確認できます）</p>
         <div class="controls">
-          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
-          <span class="stat-pill">表示中：<strong id="recipe-visible-count">37</strong> 件</span>
+          <input id="recipe-search" class="search-input" type="search" aria-label="抽出済みレシピを検索" placeholder="抽出済み 37 件から検索（スペース区切りAND検索可：例 鉄 インゴット）…">
+          <span class="stat-pill" aria-live="polite">表示中：<strong id="recipe-visible-count">37</strong> 件</span>
         </div>
-        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (27)</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (10)</button></div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="作業台（不定形）" aria-pressed="false">作業台（不定形） (27)</button><button class="chip type-chip" data-type="作業台（定形）" aria-pressed="false">作業台（定形） (10)</button></div>
         <div id="recipe-grid" class="recipe-grid">
-    <article id="recipe-data_center" class="recipe-card" data-type="作業台（定形）" data-search="データセンター hostilenetworks:data_center 作業台（定形） 残響の欠片 ネザースター 残響の欠片 模擬演算室 #obsidians 戦利品製造室 #obsidians #obsidians #obsidians">
+    <article id="recipe-data_center" class="recipe-card" data-type="作業台（定形）" data-search="データセンター hostilenetworks:data_center 作業台（定形） 残響の欠片 ネザースター 残響の欠片 模擬演算室 黒曜石 等 戦利品製造室 黒曜石 等 黒曜石 等 黒曜石 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="hostilenetworks:data_center">データセンター</span>
         <span class="badge">作業台（定形）</span>
@@ -91,7 +92,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-sim_chamber" class="recipe-card" data-type="作業台（定形）" data-search="模擬演算室 hostilenetworks:sim_chamber 作業台（定形） #glass panes エンダーパール #obsidians エンダーパール ラピスラズリ コンパレーター ラピスラズリ">
+    <article id="recipe-sim_chamber" class="recipe-card" data-type="作業台（定形）" data-search="模擬演算室 hostilenetworks:sim_chamber 作業台（定形） タイルガラス板 等 エンダーパール 黒曜石 等 エンダーパール ラピスラズリ コンパレーター ラピスラズリ">
       <div class="recipe-head">
         <span class="recipe-result-name" title="hostilenetworks:sim_chamber">模擬演算室</span>
         <span class="badge">作業台（定形）</span>
@@ -105,7 +106,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-deep_learner" class="recipe-card" data-type="作業台（定形）" data-search="深層学習機 hostilenetworks:deep_learner 作業台（定形） #obsidians リピーター #obsidians リピーター #glass panes リピーター #obsidians レッドストーン #obsidians">
+    <article id="recipe-deep_learner" class="recipe-card" data-type="作業台（定形）" data-search="深層学習機 hostilenetworks:deep_learner 作業台（定形） 黒曜石 等 リピーター 黒曜石 等 リピーター タイルガラス板 等 リピーター 黒曜石 等 レッドストーン 黒曜石 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="hostilenetworks:deep_learner">深層学習機</span>
         <span class="badge">作業台（定形）</span>
@@ -119,7 +120,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-fab_directive" class="recipe-card" data-type="作業台（定形）" data-search="製造指定書 hostilenetworks:fab_directive 作業台（定形） #generalized predictions 紙 予測マトリックス 紙 紙">
+    <article id="recipe-fab_directive" class="recipe-card" data-type="作業台（定形）" data-search="製造指定書 hostilenetworks:fab_directive 作業台（定形） 汎用オーバーワールド予測 等 紙 予測マトリックス 紙 紙">
       <div class="recipe-head">
         <span class="recipe-result-name" title="hostilenetworks:fab_directive">製造指定書</span>
         <span class="badge">作業台（定形）</span>
@@ -147,7 +148,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-loot_fabricator" class="recipe-card" data-type="作業台（定形）" data-search="戦利品製造室 hostilenetworks:loot_fabricator 作業台（定形） #ingots/netherite ダイヤモンド #obsidians ダイヤモンド 金インゴット コンパレーター 金インゴット">
+    <article id="recipe-loot_fabricator" class="recipe-card" data-type="作業台（定形）" data-search="戦利品製造室 hostilenetworks:loot_fabricator 作業台（定形） ネザライトインゴット 等 ダイヤモンド 黒曜石 等 ダイヤモンド 金インゴット コンパレーター 金インゴット">
       <div class="recipe-head">
         <span class="recipe-result-name" title="hostilenetworks:loot_fabricator">戦利品製造室</span>
         <span class="badge">作業台（定形）</span>
@@ -189,7 +190,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-prediction_matrix" class="recipe-card" data-type="作業台（定形）" data-search="予測マトリックス hostilenetworks:prediction_matrix 作業台（定形） 鉄インゴット #glass panes #glass panes 粘土玉 #glass panes #glass panes 金インゴット">
+    <article id="recipe-prediction_matrix" class="recipe-card" data-type="作業台（定形）" data-search="予測マトリックス hostilenetworks:prediction_matrix 作業台（定形） 鉄インゴット タイルガラス板 等 タイルガラス板 等 粘土玉 タイルガラス板 等 タイルガラス板 等 金インゴット">
       <div class="recipe-head">
         <span class="recipe-result-name" title="hostilenetworks:prediction_matrix">予測マトリックス ×16</span>
         <span class="badge">作業台（定形）</span>
@@ -542,13 +543,13 @@
         </div>
     </article></div>
     
-        <h2 class="section-title">同じカテゴリの関連MOD</h2>
-        <div class="filter-chips"><a class="chip" href="actuallyadditions.html">Actually Additions</a><a class="chip" href="advancedperipherals.html">Advanced Peripherals</a><a class="chip" href="computercraft.html">CC: Tweaked</a><a class="chip" href="cfm_wap.html">CFM Refurbished: Watt about Power?</a><a class="chip" href="cognition.html">Cognition</a><a class="chip" href="compactmachines.html">Compact Machines</a><a class="chip" href="create.html">Create</a><a class="chip" href="createaddition.html">Create Crafts &amp; Additions</a><a class="chip" href="createdeco.html">Create Deco</a><a class="chip" href="createcasing.html">Create Encased</a><a class="chip" href="createultimine.html">Create Ultimine</a><a class="chip" href="bellsandwhistles.html">Create: Bells &amp; Whistles</a></div>
+        <h2 id="sec-related" class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="mod-link-tag" href="actuallyadditions.html">Actually Additions →</a><a class="mod-link-tag" href="advancedperipherals.html">Advanced Peripherals →</a><a class="mod-link-tag" href="computercraft.html">CC: Tweaked →</a><a class="mod-link-tag" href="cfm_wap.html">CFM Refurbished: Watt about Power? →</a><a class="mod-link-tag" href="cognition.html">Cognition →</a><a class="mod-link-tag" href="compactmachines.html">Compact Machines →</a><a class="mod-link-tag" href="create.html">Create →</a><a class="mod-link-tag" href="createaddition.html">Create Crafts &amp; Additions →</a><a class="mod-link-tag" href="createdeco.html">Create Deco →</a><a class="mod-link-tag" href="createcasing.html">Create Encased →</a><a class="mod-link-tag" href="createultimine.html">Create Ultimine →</a><a class="mod-link-tag" href="bellsandwhistles.html">Create: Bells &amp; Whistles →</a></div>
 
     <footer>
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
-  <script src="../assets/app.js"></script>
+  <script src="../assets/app.js" defer></script>
 </body>
 </html>

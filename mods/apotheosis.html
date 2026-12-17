@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Apotheosis | Craftoria MOD完全ガイド</title>
+  <script>(function(){try{var t=localStorage.getItem('craftoria-theme');if(t){document.documentElement.setAttribute('data-theme',t);}else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches){document.documentElement.setAttribute('data-theme','light');}}catch(e){}})();</script>
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -13,22 +14,21 @@
         <span class="brand-badge">Craftoria 1.21.1</span>
         <span>MOD完全攻略Wiki</span>
       </a>
-      <div class="topbar-actions">
-        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
-        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
-        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
-      </div>
+      <nav class="topbar-nav" aria-label="メインナビゲーション">
+        <a href="../index.html" aria-current="page" class="nav-link active">🏠 MOD一覧</a><a href="../useful.html" class="nav-link">✨ 便利機能・逆引き</a><a href="../party.html" class="nav-link">👥 マルチ＆職業診断</a><a href="../inventory.html" class="nav-link">📦 拠点在庫</a>
+        <button id="theme-toggle" class="btn" type="button" aria-label="表示テーマ切り替え">☀️ ライト</button>
+      </nav>
     </div>
   </header>
 
   <main class="container">
-    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 冒険・戦闘・装備 / <strong>Apotheosis</strong></nav>
+    <nav class="breadcrumb" aria-label="パンくずリスト"><a href="../index.html">トップ</a> / 冒険・戦闘・装備 / <strong>Apotheosis</strong></nav>
 
     <section class="mod-hero">
-      <span class="badge">冒険・戦闘・装備</span>
+      <span class="badge badge-orange">冒険・戦闘・装備</span>
       <h1>Apotheosis</h1>
-      <p style="margin:0.35rem 0 0;color:var(--text-muted);">アフィックス装備・宝石ソケット・上限突破エンチャント・スポナー改造で戦闘と装備を極限まで強化するMOD</p>
-      <div style="display:flex;flex-wrap:wrap;gap:0.55rem;margin-top:1rem;"><a class="btn" style="border-color:var(--accent);color:var(--accent);font-weight:600;" href="https://www.curseforge.com/minecraft/mc-mods/apotheosis" target="_blank" rel="noopener noreferrer">🔗 公式ページ / MOD元リンク ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=Apotheosis" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=Apotheosis" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
+      <p class="mod-hero-sub">アフィックス装備・宝石ソケット・上限突破エンチャント・スポナー改造で戦闘と装備を極限まで強化するMOD</p>
+      <div class="mod-external-links"><a class="btn btn-primary" href="https://www.curseforge.com/minecraft/mc-mods/apotheosis" target="_blank" rel="noopener noreferrer">🔗 公式ページ / MOD元リンク ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=Apotheosis" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=Apotheosis" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
       <div class="mod-meta-grid">
         <div class="meta-item"><span>MOD ID</span><code>apotheosis</code></div>
         <div class="meta-item"><span>バージョン</span><code>8.8.0</code></div>
@@ -38,21 +38,22 @@
       </div>
     </section>
 
+    <nav class="toc-bar" aria-label="ページ内目次"><span class="toc-label">目次：</span><a class="toc-link" href="#sec-diagram">🗺️ 進行図解</a><a class="toc-link" href="#sec-steps">📖 進め方</a><a class="toc-link" href="#sec-quests">📜 クエスト (12)</a><a class="toc-link" href="#sec-recipes">🛠️ 実レシピ (43)</a><a class="toc-link" href="#sec-related">🔗 関連MOD</a></nav>
     
-        <h2 class="section-title">システム構成・進行フロー図解</h2>
+        <h2 id="sec-diagram" class="section-title">システム構成・進行フロー図解</h2>
         <div class="diagram-box">
-          <a href="../assets/diagrams/apotheosis.png" target="_blank" title="クリックで原寸画像を開く">
+          <a href="../assets/diagrams/apotheosis.png" target="_blank" rel="noopener noreferrer" title="クリックで原寸画像を開く">
             <img class="diagram-img" src="../assets/diagrams/apotheosis.png" alt="Apotheosis 進行・システム図解">
           </a>
           <p class="diagram-caption">画像をクリックすると原寸サイズで表示・保存できます（Discord等での共有にも便利です）</p>
         </div>
     
-        <h2 class="section-title">段階別の進め方ガイド</h2>
+        <h2 id="sec-steps" class="section-title">段階別の進め方ガイド</h2>
         <div class="steps-grid">
             <div class="step-card">
               <span class="step-num">STAGE 1</span>
               <h3>STEP 1：宝石とアフィックス装備の収集</h3>
-              <ul><li>探索やモブ討伐で、色付き名前（緑・青・紫・橙など）のアフィックス装備や「宝石（ジェム）」を集める。</li><li>ゲーム内で **Ctrl+T**（ワールドティア画面）を開き、条件を達成してティアを上げると上位レア度の装備・宝石が出現するようになる。</li></ul>
+              <ul><li>探索やモブ討伐で、色付き名前（緑・青・紫・橙など）のアフィックス装備や「宝石（ジェム）」を集める。</li><li>ゲーム内で <strong>Ctrl+T</strong>（ワールドティア画面）を開き、条件を達成してティアを上げると上位レア度の装備・宝石が出現するようになる。</li></ul>
             </div>
             <div class="step-card">
               <span class="step-num">STAGE 2</span>
@@ -71,16 +72,16 @@
             </div></div>
         <div class="notice-banner"><strong>Craftoriaでの攻略ヒント：</strong><ul><li>ソケット付与の印章は作業台で「宝石の粉×4・宝石融合板×3・火薬×1・アメジストの欠片×1」から3個作れます。</li><li>外したい宝石は専用アイテム（撤退の印章など）と鍛冶台で安全に取り外せます。</li></ul></div>
     
-        <h2 class="section-title">FTB Quests 収録クエスト（一部抜粋）</h2>
+        <h2 id="sec-quests" class="section-title">FTB Quests 収録クエスト（一部抜粋）</h2>
         <div class="quest-list"><div class="quest-card"><h4>新たな力</h4><p>装備はどれも同じというわけではない。 一部の武器や防具は、～で入手できる。 強力なAffixesがそれらに付与されている。 これらのアフィックスは、あらゆるものを付与できます。 ダメージと耐久力を全面的に向上 新しい能力。 最初のAffix Gearを見つけて、そして アポテオーシスへの旅を始めましょう。</p></div><div class="quest-card"><h4>フロンティア</h4><p>アフィックスギアには5つのレアリティがあります： Common — 特殊ステータスの少ない基本装備。 Uncommon — 追加アフィックスと時折出現するジェムソケット。 Rare — ソケット付きアフィックスの普及。 Epic — 強力な効果付与と複数のジェムソケット。 Mythic — 最大アフィックスと最強ステータス。 Frontierに到達するには、Commonアフィックス装備を一式揃えてください： コモンヘルメット コモンチェ</p></div><div class="quest-card"><h4>サルベージ</h4><p>すべてのアフィックスアイテムが保持する価値があるわけではない。 サルベージテーブルを使えば、不要なアフィックス装備をレア素材に分解できます。 これらの素材は、装備の強化や神格化を進めるのに役立ちます。 Salvaging Tableをクラフトして、不要な戦利品を有効活用しましょう。</p></div><div class="quest-card"><h4>簡易再鍛造</h4><p>すべてのアフィックスアイテムに、欲しいアフィックスが付いているとは限りません。 Simple Reforging Tableを使えば、装備を精錬し、現在のアフィックスを新しい組み合わせに置き換えることができます。 本格的な再鍛造環境を用意しなくても、有望な装備を強化できる手軽な方法です。 Simple Reforging Tableをクラフトして、運を試してみましょう。</p></div><div class="quest-card"><h4>サイズに合わせてカット</h4><p>ジェム切断台を使えば、ジェムを改良できます。 Gem DustおよびRarity Materialsを使用して、ジェムの威力を高めます。 ジェム切断台をクラフトして、ジェムの精錬を始めましょう。</p></div><div class="quest-card"><h4>もっと広い部屋</h4><p>最高のアフィックスギアを見つけたんだけど、Socketsが足りない？ ソケット付与の印章を使用すると、互換性のあるアフィックスギアにさらにソケットを追加できます。 1つ使って、もう1つのジェムのためのスペースを空けてください。</p></div><div class="quest-card"><h4>装備をリフォージしよう</h4><p>Reforging Tableを使えば、アフィックスギアをより強力に再成形できます。 アフィックスアイテムを中に置くと、現在のアフィックスが新しい組み合わせに置き換えられます。 再鍛造には、Rarity Materialsおよび再鍛造リソースを使用します。 アイテムのレア度とポテンシャルは保持する価値があるが、アフィックスには価値がない場合に使用してください。</p></div><div class="quest-card"><h4>アセント</h4><p>Ascentは、より強力な装備とより手強い相手を要求する。 Uncommonアフィックスギアを一式装備せよ： アンコモンヘルメット アンコモン・チェストプレート アンコモン・レギンス アンコモンブーツ アンコモン武器 次に、Apothic Invaderを倒してください。 両方の条件を満たすと、Ascentに到達します。</p></div><div class="quest-card"><h4>山頂</h4><p>Summitでは、さらに優れた装備が求められる。 Rareアフィックスギアを一式装備せよ： レアヘルメット レアチェストプレート レアレギンス レアブーツ レア武器 次にWitherを倒してください。 両方の条件を満たすと、Summitに到達できます。</p></div><div class="quest-card"><h4>アフィックスを完成せよ</h4><p>拡張テーブルを使えば、個別のアフィックスを強化できます。 強化の印を使用して、アフィックスをアップグレードまたはリロールしてください。 再鍛造とは異なり、セット全体を入れ替えることなく、特定のアフィックスを加工できます。 オーグメンテーションを使って、最高の装備を微調整しよう。</p></div><div class="quest-card"><h4>完璧</h4><p>アポシックジェムには、Purityの異なるレベルがあります。 Cracked Chipped Flawed Normal Flawless &amp;zPerfect ジェム切断台は、ジェムの純度を高めることができます。 Flawless Gemを作成して、ジェムを通常の最高純度まで高めましょう。</p></div><div class="quest-card"><h4>エンチャントの極意</h4><p>Apothicエンチャントテーブルをクラフトし、Eterna、Quanta、Arcanaを使用して、エンチャントをバニラの限界を超えて強化しましょう。進行度はレベル100まで到達可能です。</p></div></div>
     
-        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 43 / 176 件</span></h2>
-        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 176 件のうち、代表的な 43 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <h2 id="sec-recipes" class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 43 / 176 件</span></h2>
+        <p class="recipe-note">MOD本体から抽出した全 176 件のうち代表的な 43 件を掲載（未掲載レシピはゲーム内のEMIで確認できます）</p>
         <div class="controls">
-          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
-          <span class="stat-pill">表示中：<strong id="recipe-visible-count">43</strong> 件</span>
+          <input id="recipe-search" class="search-input" type="search" aria-label="抽出済みレシピを検索" placeholder="抽出済み 43 件から検索（スペース区切りAND検索可：例 鉄 インゴット）…">
+          <span class="stat-pill" aria-live="polite">表示中：<strong id="recipe-visible-count">43</strong> 件</span>
         </div>
-        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (13)</button><button class="chip type-chip" data-type="Apotheosis: 分解台">Apotheosis: 分解台 (13)</button><button class="chip type-chip" data-type="sized upgrade recipe">sized upgrade recipe (13)</button><button class="chip type-chip" data-type="infusion">infusion (2)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (1)</button><button class="chip type-chip" data-type="keep nbt infusion">keep nbt infusion (1)</button></div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="作業台（定形）" aria-pressed="false">作業台（定形） (13)</button><button class="chip type-chip" data-type="Apotheosis: 分解台" aria-pressed="false">Apotheosis: 分解台 (13)</button><button class="chip type-chip" data-type="sized upgrade recipe" aria-pressed="false">sized upgrade recipe (13)</button><button class="chip type-chip" data-type="infusion" aria-pressed="false">infusion (2)</button><button class="chip type-chip" data-type="作業台（不定形）" aria-pressed="false">作業台（不定形） (1)</button><button class="chip type-chip" data-type="keep nbt infusion" aria-pressed="false">keep nbt infusion (1)</button></div>
         <div id="recipe-grid" class="recipe-grid">
     <article id="recipe-sigil_of_socketing" class="recipe-card" data-type="作業台（定形）" data-search="ソケットの紋章 apotheosis:sigil_of_socketing 作業台（定形） ジェムの粉 火薬 ジェムの粉 ジェムが溶けた石版 ジェムが溶けた石版 ジェムが溶けた石版 ジェムの粉 アメジストの欠片 ジェムの粉">
       <div class="recipe-head">
@@ -138,7 +139,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-gate_pearl-3" class="recipe-card" data-type="作業台（定形）" data-search="ゲートパール gateways:gate_pearl 作業台（定形） spider eye 鉄インゴット spider eye #bones エンダーパール #bones rotten flesh rotten flesh rotten flesh">
+    <article id="recipe-gate_pearl-3" class="recipe-card" data-type="作業台（定形）" data-search="ゲートパール gateways:gate_pearl 作業台（定形） spider eye 鉄インゴット spider eye 生い茂った骨 等 エンダーパール 生い茂った骨 等 rotten flesh rotten flesh rotten flesh">
       <div class="recipe-head">
         <span class="recipe-result-name" title="gateways:gate_pearl">ゲートパール</span>
         <span class="badge">作業台（定形）</span>
@@ -208,7 +209,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-reforging_table" class="recipe-card" data-type="作業台（定形）" data-search="リフォージ台 apotheosis:reforging_table 作業台（定形） #ingots/netherite 不思議な砂 簡易リフォージ台 不思議な砂 nether bricks nether bricks nether bricks">
+    <article id="recipe-reforging_table" class="recipe-card" data-type="作業台（定形）" data-search="リフォージ台 apotheosis:reforging_table 作業台（定形） ネザライトインゴット 等 不思議な砂 簡易リフォージ台 不思議な砂 nether bricks nether bricks nether bricks">
       <div class="recipe-head">
         <span class="recipe-result-name" title="apotheosis:reforging_table">リフォージ台</span>
         <span class="badge">作業台（定形）</span>
@@ -625,13 +626,13 @@
         </div>
     </article></div>
     
-        <h2 class="section-title">同じカテゴリの関連MOD</h2>
-        <div class="filter-chips"><a class="chip" href="adventurer_skills.html">Adventurer Skills</a><a class="chip" href="apothic_enchanting.html">Apothic Enchanting</a><a class="chip" href="apothic_spawners.html">Apothic Spawners</a><a class="chip" href="artifacts.html">Artifacts</a><a class="chip" href="beer.html">BEER</a><a class="chip" href="boss_checklist.html">Boss Checklist</a><a class="chip" href="bosses_of_mass_destruction.html">Bosses of Mass Destruction</a><a class="chip" href="cant_sleep_clowns_will_eat_me.html">Can&#x27;t Sleep Clowns Will Eat Me</a><a class="chip" href="charmofundying.html">Charm of Undying</a><a class="chip" href="creeperoverhaul.html">Creeper Overhaul</a><a class="chip" href="curious_armor_stands.html">Curious Armor Stands</a><a class="chip" href="cust_nerf_apotheosis.html">CustomNerfApotheosis</a></div>
+        <h2 id="sec-related" class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="mod-link-tag" href="adventurer_skills.html">Adventurer Skills →</a><a class="mod-link-tag" href="apothic_enchanting.html">Apothic Enchanting →</a><a class="mod-link-tag" href="apothic_spawners.html">Apothic Spawners →</a><a class="mod-link-tag" href="artifacts.html">Artifacts →</a><a class="mod-link-tag" href="beer.html">BEER →</a><a class="mod-link-tag" href="boss_checklist.html">Boss Checklist →</a><a class="mod-link-tag" href="bosses_of_mass_destruction.html">Bosses of Mass Destruction →</a><a class="mod-link-tag" href="cant_sleep_clowns_will_eat_me.html">Can&#x27;t Sleep Clowns Will Eat Me →</a><a class="mod-link-tag" href="charmofundying.html">Charm of Undying →</a><a class="mod-link-tag" href="creeperoverhaul.html">Creeper Overhaul →</a><a class="mod-link-tag" href="curious_armor_stands.html">Curious Armor Stands →</a><a class="mod-link-tag" href="cust_nerf_apotheosis.html">CustomNerfApotheosis →</a></div>
 
     <footer>
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
-  <script src="../assets/app.js"></script>
+  <script src="../assets/app.js" defer></script>
 </body>
 </html>

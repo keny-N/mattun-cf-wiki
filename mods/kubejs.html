@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>KubeJS | Craftoria MOD完全ガイド</title>
+  <script>(function(){try{var t=localStorage.getItem('craftoria-theme');if(t){document.documentElement.setAttribute('data-theme',t);}else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches){document.documentElement.setAttribute('data-theme','light');}}catch(e){}})();</script>
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -13,22 +14,21 @@
         <span class="brand-badge">Craftoria 1.21.1</span>
         <span>MOD完全攻略Wiki</span>
       </a>
-      <div class="topbar-actions">
-        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
-        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
-        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
-      </div>
+      <nav class="topbar-nav" aria-label="メインナビゲーション">
+        <a href="../index.html" aria-current="page" class="nav-link active">🏠 MOD一覧</a><a href="../useful.html" class="nav-link">✨ 便利機能・逆引き</a><a href="../party.html" class="nav-link">👥 マルチ＆職業診断</a><a href="../inventory.html" class="nav-link">📦 拠点在庫</a>
+        <button id="theme-toggle" class="btn" type="button" aria-label="表示テーマ切り替え">☀️ ライト</button>
+      </nav>
     </div>
   </header>
 
   <main class="container">
-    <nav class="breadcrumb"><a href="../index.html">トップ</a> / マルチプレイ・サーバー・管理 / <strong>KubeJS</strong></nav>
+    <nav class="breadcrumb" aria-label="パンくずリスト"><a href="../index.html">トップ</a> / マルチプレイ・サーバー・管理 / <strong>KubeJS</strong></nav>
 
     <section class="mod-hero">
       <span class="badge">マルチプレイ・サーバー・管理</span>
       <h1>KubeJS</h1>
-      <p style="margin:0.35rem 0 0;color:var(--text-muted);">JavaScriptでレシピ・アイテム・イベントなどMODパック全体を柔軟にカスタマイズ</p>
-      <div style="display:flex;flex-wrap:wrap;gap:0.55rem;margin-top:1rem;"><a class="btn" style="border-color:var(--accent);color:var(--accent);font-weight:600;" href="https://kubejs.com" target="_blank" rel="noopener noreferrer">🔗 公式ページ / MOD元リンク ↗</a><a class="btn" href="https://kubejs.com/support?source=kubejs&amp;mc=2101&amp;loader=neoforge" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=KubeJS" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=KubeJS" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
+      <p class="mod-hero-sub">JavaScriptでレシピ・アイテム・イベントなどMODパック全体を柔軟にカスタマイズ</p>
+      <div class="mod-external-links"><a class="btn btn-primary" href="https://kubejs.com" target="_blank" rel="noopener noreferrer">🔗 公式ページ / MOD元リンク ↗</a><a class="btn" href="https://kubejs.com/support?source=kubejs&amp;mc=2101&amp;loader=neoforge" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=KubeJS" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=KubeJS" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
       <div class="mod-meta-grid">
         <div class="meta-item"><span>MOD ID</span><code>kubejs</code></div>
         <div class="meta-item"><span>バージョン</span><code>2101.7.2-build.377</code></div>
@@ -38,20 +38,21 @@
       </div>
     </section>
 
+    <nav class="toc-bar" aria-label="ページ内目次"><span class="toc-label">目次：</span><a class="toc-link" href="#sec-recipes">🛠️ 実レシピ (0)</a><a class="toc-link" href="#sec-related">🔗 関連MOD</a></nav>
     
     
     
     
-        <h2 class="section-title">実レシピ一覧</h2>
+        <h2 id="sec-recipes" class="section-title">実レシピ一覧</h2>
         <div class="empty-state">このMOD本体（JAR）には標準JSON形式のクラフトレシピが含まれていません（システム変更・UI・ライブラリ・ワールド生成系MODなど）。</div>
     
-        <h2 class="section-title">同じカテゴリの関連MOD</h2>
-        <div class="filter-chips"><a class="chip" href="almostunified.html">AlmostUnified</a><a class="chip" href="bcc.html">Better Compatibility Checker</a><a class="chip" href="bhmenu.html">BHMenu</a><a class="chip" href="capejs.html">CapeJS</a><a class="chip" href="chattoggle.html">Chat Toggle</a><a class="chip" href="craftoria_core.html">Craftoria Core</a><a class="chip" href="crash_assistant.html">Crash Assistant</a><a class="chip" href="crashutilities.html">Crash Utilities</a><a class="chip" href="desiredservers.html">Desired Servers</a><a class="chip" href="ftbchunks.html">FTB Chunks</a><a class="chip" href="ftbessentials.html">FTB Essentials</a><a class="chip" href="ftbquests.html">FTB Quests</a></div>
+        <h2 id="sec-related" class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="mod-link-tag" href="almostunified.html">AlmostUnified →</a><a class="mod-link-tag" href="bcc.html">Better Compatibility Checker →</a><a class="mod-link-tag" href="bhmenu.html">BHMenu →</a><a class="mod-link-tag" href="capejs.html">CapeJS →</a><a class="mod-link-tag" href="chattoggle.html">Chat Toggle →</a><a class="mod-link-tag" href="craftoria_core.html">Craftoria Core →</a><a class="mod-link-tag" href="crash_assistant.html">Crash Assistant →</a><a class="mod-link-tag" href="crashutilities.html">Crash Utilities →</a><a class="mod-link-tag" href="desiredservers.html">Desired Servers →</a><a class="mod-link-tag" href="ftbchunks.html">FTB Chunks →</a><a class="mod-link-tag" href="ftbessentials.html">FTB Essentials →</a><a class="mod-link-tag" href="ftbquests.html">FTB Quests →</a></div>
 
     <footer>
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
-  <script src="../assets/app.js"></script>
+  <script src="../assets/app.js" defer></script>
 </body>
 </html>

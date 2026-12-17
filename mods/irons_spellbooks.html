@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Iron&#x27;s Spells &#x27;n Spellbooks | Craftoria MOD完全ガイド</title>
+  <script>(function(){try{var t=localStorage.getItem('craftoria-theme');if(t){document.documentElement.setAttribute('data-theme',t);}else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches){document.documentElement.setAttribute('data-theme','light');}}catch(e){}})();</script>
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -13,22 +14,21 @@
         <span class="brand-badge">Craftoria 1.21.1</span>
         <span>MOD完全攻略Wiki</span>
       </a>
-      <div class="topbar-actions">
-        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
-        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
-        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
-      </div>
+      <nav class="topbar-nav" aria-label="メインナビゲーション">
+        <a href="../index.html" aria-current="page" class="nav-link active">🏠 MOD一覧</a><a href="../useful.html" class="nav-link">✨ 便利機能・逆引き</a><a href="../party.html" class="nav-link">👥 マルチ＆職業診断</a><a href="../inventory.html" class="nav-link">📦 拠点在庫</a>
+        <button id="theme-toggle" class="btn" type="button" aria-label="表示テーマ切り替え">☀️ ライト</button>
+      </nav>
     </div>
   </header>
 
   <main class="container">
-    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 魔法 / <strong>Iron&#x27;s Spells &#x27;n Spellbooks</strong></nav>
+    <nav class="breadcrumb" aria-label="パンくずリスト"><a href="../index.html">トップ</a> / 魔法 / <strong>Iron&#x27;s Spells &#x27;n Spellbooks</strong></nav>
 
     <section class="mod-hero">
-      <span class="badge">魔法</span>
+      <span class="badge badge-purple">魔法</span>
       <h1>Iron&#x27;s Spells &#x27;n Spellbooks</h1>
-      <p style="margin:0.35rem 0 0;color:var(--text-muted);">探索で巻物・インク・ルーンを集め、魔導書にセットして多彩な属性魔法を唱える王道RPG系魔法MOD</p>
-      <div style="display:flex;flex-wrap:wrap;gap:0.55rem;margin-top:1rem;"><a class="btn" style="border-color:var(--accent);color:var(--accent);font-weight:600;" href="https://www.curseforge.com/minecraft/mc-mods/irons-spells-n-spellbooks" target="_blank" rel="noopener noreferrer">🔗 公式ページ / MOD元リンク ↗</a><a class="btn" href="https://github.com/iron431/Irons-Spells-n-Spellbooks/issues" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=Iron%27s+Spells+%27n+Spellbooks" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=Iron%27s+Spells+%27n+Spellbooks" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
+      <p class="mod-hero-sub">探索で巻物・インク・ルーンを集め、魔導書にセットして多彩な属性魔法を唱える王道RPG系魔法MOD</p>
+      <div class="mod-external-links"><a class="btn btn-primary" href="https://www.curseforge.com/minecraft/mc-mods/irons-spells-n-spellbooks" target="_blank" rel="noopener noreferrer">🔗 公式ページ / MOD元リンク ↗</a><a class="btn" href="https://github.com/iron431/Irons-Spells-n-Spellbooks/issues" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=Iron%27s+Spells+%27n+Spellbooks" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=Iron%27s+Spells+%27n+Spellbooks" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
       <div class="mod-meta-grid">
         <div class="meta-item"><span>MOD ID</span><code>irons_spellbooks</code></div>
         <div class="meta-item"><span>バージョン</span><code>1.21.1-3.16.3</code></div>
@@ -38,16 +38,17 @@
       </div>
     </section>
 
+    <nav class="toc-bar" aria-label="ページ内目次"><span class="toc-label">目次：</span><a class="toc-link" href="#sec-diagram">🗺️ 進行図解</a><a class="toc-link" href="#sec-steps">📖 進め方</a><a class="toc-link" href="#sec-quests">📜 クエスト (8)</a><a class="toc-link" href="#sec-recipes">🛠️ 実レシピ (80)</a><a class="toc-link" href="#sec-related">🔗 関連MOD</a></nav>
     
-        <h2 class="section-title">システム構成・進行フロー図解</h2>
+        <h2 id="sec-diagram" class="section-title">システム構成・進行フロー図解</h2>
         <div class="diagram-box">
-          <a href="../assets/diagrams/irons_spellbooks.png" target="_blank" title="クリックで原寸画像を開く">
+          <a href="../assets/diagrams/irons_spellbooks.png" target="_blank" rel="noopener noreferrer" title="クリックで原寸画像を開く">
             <img class="diagram-img" src="../assets/diagrams/irons_spellbooks.png" alt="Iron&#x27;s Spells &#x27;n Spellbooks 進行・システム図解">
           </a>
           <p class="diagram-caption">画像をクリックすると原寸サイズで表示・保存できます（Discord等での共有にも便利です）</p>
         </div>
     
-        <h2 class="section-title">段階別の進め方ガイド</h2>
+        <h2 id="sec-steps" class="section-title">段階別の進め方ガイド</h2>
         <div class="steps-grid">
             <div class="step-card">
               <span class="step-num">STAGE 1</span>
@@ -62,20 +63,20 @@
             <div class="step-card">
               <span class="step-num">STAGE 3</span>
               <h3>STEP 3：魔法装備とスキルツリーで極める</h3>
-              <ul><li>属性特化ローブや杖を装備し、Pufferfish&#x27;s Skills の魔法スキルツリーや `Cataclysm: Spellbooks` の深淵魔法へ発展させる。</li></ul>
+              <ul><li>属性特化ローブや杖を装備し、Pufferfish&#x27;s Skills の魔法スキルツリーや <code>Cataclysm: Spellbooks</code> の深淵魔法へ発展させる。</li></ul>
             </div></div>
         <div class="notice-banner"><strong>Craftoriaでの攻略ヒント：</strong><ul><li>呪文ホイールキーで装備中の魔導書の呪文を素早く切り替えられます。</li></ul></div>
     
-        <h2 class="section-title">FTB Quests 収録クエスト（一部抜粋）</h2>
+        <h2 id="sec-quests" class="section-title">FTB Quests 収録クエスト（一部抜粋）</h2>
         <div class="quest-list"><div class="quest-card"><h4>インク</h4><p>インクにはさまざまなレアリティがあり、上位のスクロールにはより高ランクのインクが必要です。</p></div><div class="quest-card"><h4>スクロール</h4><p>探索中に見つかるスクロールは世界各地に点在しているが、不注意に使ってしまうと、一度しか使えなくなってしまう。</p></div><div class="quest-card"><h4>クライオマンサー</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>レギンス</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>ブーツ</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>魔導書系呪文書</h4><p>これらは、熟練の魔術師が入手できる最高レベルの魔導書です。</p></div><div class="quest-card"><h4>教皇と交易する</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>ウォーキング・デッド</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div></div>
     
-        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 80 / 317 件</span></h2>
-        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 317 件のうち、代表的な 80 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <h2 id="sec-recipes" class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 80 / 317 件</span></h2>
+        <p class="recipe-note">MOD本体から抽出した全 317 件のうち代表的な 80 件を掲載（未掲載レシピはゲーム内のEMIで確認できます）</p>
         <div class="controls">
-          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
-          <span class="stat-pill">表示中：<strong id="recipe-visible-count">80</strong> 件</span>
+          <input id="recipe-search" class="search-input" type="search" aria-label="抽出済みレシピを検索" placeholder="抽出済み 80 件から検索（スペース区切りAND検索可：例 鉄 インゴット）…">
+          <span class="stat-pill" aria-live="polite">表示中：<strong id="recipe-visible-count">80</strong> 件</span>
         </div>
-        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (13)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (13)</button><button class="chip type-chip" data-type="鍛冶台（強化）">鍛冶台（強化） (13)</button><button class="chip type-chip" data-type="Create: 排液">Create: 排液 (13)</button><button class="chip type-chip" data-type="Create: 注液機">Create: 注液機 (13)</button><button class="chip type-chip" data-type="alchemist cauldron brew">alchemist cauldron brew (13)</button><button class="chip type-chip" data-type="alchemist cauldron empty">alchemist cauldron empty (2)</button></div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="作業台（定形）" aria-pressed="false">作業台（定形） (13)</button><button class="chip type-chip" data-type="作業台（不定形）" aria-pressed="false">作業台（不定形） (13)</button><button class="chip type-chip" data-type="鍛冶台（強化）" aria-pressed="false">鍛冶台（強化） (13)</button><button class="chip type-chip" data-type="Create: 排液" aria-pressed="false">Create: 排液 (13)</button><button class="chip type-chip" data-type="Create: 注液機" aria-pressed="false">Create: 注液機 (13)</button><button class="chip type-chip" data-type="alchemist cauldron brew" aria-pressed="false">alchemist cauldron brew (13)</button><button class="chip type-chip" data-type="alchemist cauldron empty" aria-pressed="false">alchemist cauldron empty (2)</button></div>
         <div id="recipe-grid" class="recipe-grid">
     <article id="recipe-brazier" class="recipe-card" data-type="作業台（定形）" data-search="かがり火 irons_spellbooks:brazier 作業台（定形） 鉄塊 焚き火 鉄塊 鉄塊">
       <div class="recipe-head">
@@ -91,7 +92,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-ice_rune" class="recipe-card" data-type="作業台（定形）" data-search="氷のルーン irons_spellbooks:ice_rune 作業台（定形） #ice focus #ice focus #ice focus #ice focus 空白のルーンストーン #ice focus #ice focus #ice focus #ice focus">
+    <article id="recipe-ice_rune" class="recipe-card" data-type="作業台（定形）" data-search="氷のルーン irons_spellbooks:ice_rune 作業台（定形） 凍った骨 等 凍った骨 等 凍った骨 等 凍った骨 等 空白のルーンストーン 凍った骨 等 凍った骨 等 凍った骨 等 凍った骨 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="irons_spellbooks:ice_rune">氷のルーン</span>
         <span class="badge">作業台（定形）</span>
@@ -105,7 +106,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-fire_rune" class="recipe-card" data-type="作業台（定形）" data-search="炎のルーン irons_spellbooks:fire_rune 作業台（定形） #fire focus #fire focus #fire focus #fire focus 空白のルーンストーン #fire focus #fire focus #fire focus #fire focus">
+    <article id="recipe-fire_rune" class="recipe-card" data-type="作業台（定形）" data-search="炎のルーン irons_spellbooks:fire_rune 作業台（定形） 焦げた骨 等 焦げた骨 等 焦げた骨 等 焦げた骨 等 空白のルーンストーン 焦げた骨 等 焦げた骨 等 焦げた骨 等 焦げた骨 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="irons_spellbooks:fire_rune">炎のルーン</span>
         <span class="badge">作業台（定形）</span>
@@ -119,7 +120,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-holy_rune" class="recipe-card" data-type="作業台（定形）" data-search="聖なるルーン irons_spellbooks:holy_rune 作業台（定形） #holy focus #holy focus #holy focus #holy focus 空白のルーンストーン #holy focus #holy focus #holy focus #holy focus">
+    <article id="recipe-holy_rune" class="recipe-card" data-type="作業台（定形）" data-search="聖なるルーン irons_spellbooks:holy_rune 作業台（定形） ディバインパール 等 ディバインパール 等 ディバインパール 等 ディバインパール 等 空白のルーンストーン ディバインパール 等 ディバインパール 等 ディバインパール 等 ディバインパール 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="irons_spellbooks:holy_rune">聖なるルーン</span>
         <span class="badge">作業台（定形）</span>
@@ -161,7 +162,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-blood_rune" class="recipe-card" data-type="作業台（定形）" data-search="血のルーン irons_spellbooks:blood_rune 作業台（定形） #blood focus #blood focus #blood focus #blood focus 空白のルーンストーン #blood focus #blood focus #blood focus #blood focus">
+    <article id="recipe-blood_rune" class="recipe-card" data-type="作業台（定形）" data-search="血のルーン irons_spellbooks:blood_rune 作業台（定形） 血液瓶 等 血液瓶 等 血液瓶 等 血液瓶 等 空白のルーンストーン 血液瓶 等 血液瓶 等 血液瓶 等 血液瓶 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="irons_spellbooks:blood_rune">血のルーン</span>
         <span class="badge">作業台（定形）</span>
@@ -189,7 +190,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-ender_rune" class="recipe-card" data-type="作業台（定形）" data-search="エンダールーン irons_spellbooks:ender_rune 作業台（定形） #ender focus #ender focus #ender focus #ender focus 空白のルーンストーン #ender focus #ender focus #ender focus #ender focus">
+    <article id="recipe-ender_rune" class="recipe-card" data-type="作業台（定形）" data-search="エンダールーン irons_spellbooks:ender_rune 作業台（定形） エンダーパール 等 エンダーパール 等 エンダーパール 等 エンダーパール 等 空白のルーンストーン エンダーパール 等 エンダーパール 等 エンダーパール 等 エンダーパール 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="irons_spellbooks:ender_rune">エンダールーン</span>
         <span class="badge">作業台（定形）</span>
@@ -1064,13 +1065,13 @@
         </div>
     </article></div>
     
-        <h2 class="section-title">同じカテゴリの関連MOD</h2>
-        <div class="filter-chips"><a class="chip" href="animusnv.html">Animus: NeoVitae</a><a class="chip" href="ars_additions.html">Ars Additions</a><a class="chip" href="ars_controle.html">Ars Controle</a><a class="chip" href="ars_creo.html">Ars Creo</a><a class="chip" href="ars_elemancy.html">Ars Elemancy</a><a class="chip" href="ars_elemental.html">Ars Elemental</a><a class="chip" href="ars_musique.html">Ars Musique</a><a class="chip" href="ars_nouveau.html">Ars Nouveau</a><a class="chip" href="ars_ocultas.html">Ars Ocultas</a><a class="chip" href="ars_technica.html">Ars Technica</a><a class="chip" href="ars_unification.html">Ars Unification</a><a class="chip" href="ars_zero.html">Ars Zero</a></div>
+        <h2 id="sec-related" class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="mod-link-tag" href="animusnv.html">Animus: NeoVitae →</a><a class="mod-link-tag" href="ars_additions.html">Ars Additions →</a><a class="mod-link-tag" href="ars_controle.html">Ars Controle →</a><a class="mod-link-tag" href="ars_creo.html">Ars Creo →</a><a class="mod-link-tag" href="ars_elemancy.html">Ars Elemancy →</a><a class="mod-link-tag" href="ars_elemental.html">Ars Elemental →</a><a class="mod-link-tag" href="ars_musique.html">Ars Musique →</a><a class="mod-link-tag" href="ars_nouveau.html">Ars Nouveau →</a><a class="mod-link-tag" href="ars_ocultas.html">Ars Ocultas →</a><a class="mod-link-tag" href="ars_technica.html">Ars Technica →</a><a class="mod-link-tag" href="ars_unification.html">Ars Unification →</a><a class="mod-link-tag" href="ars_zero.html">Ars Zero →</a></div>
 
     <footer>
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
-  <script src="../assets/app.js"></script>
+  <script src="../assets/app.js" defer></script>
 </body>
 </html>

@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>拠点チェスト・倉庫在庫一覧 | Craftoria MOD完全攻略Wiki</title>
+  <script>(function(){try{var t=localStorage.getItem('craftoria-theme');if(t){document.documentElement.setAttribute('data-theme',t);}else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches){document.documentElement.setAttribute('data-theme','light');}}catch(e){}})();</script>
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -13,16 +14,15 @@
         <span class="brand-badge">Craftoria 1.21.1</span>
         <span>MOD完全攻略Wiki</span>
       </a>
-      <div class="topbar-actions">
-        <a class="btn" href="useful.html">✨ 便利機能・アイテム逆引き</a>
-        <a class="btn" href="index.html">← 全523MOD一覧へ</a>
-        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
-      </div>
+      <nav class="topbar-nav" aria-label="メインナビゲーション">
+        <a href="index.html" class="nav-link">🏠 MOD一覧</a><a href="useful.html" class="nav-link">✨ 便利機能・逆引き</a><a href="party.html" class="nav-link">👥 マルチ＆職業診断</a><a href="inventory.html" aria-current="page" class="nav-link active">📦 拠点在庫</a>
+        <button id="theme-toggle" class="btn" type="button" aria-label="表示テーマ切り替え">☀️ ライト</button>
+      </nav>
     </div>
   </header>
 
   <main class="container">
-    <nav class="breadcrumb"><a href="index.html">トップ</a> / <strong>拠点在庫一覧</strong></nav>
+    <nav class="breadcrumb" aria-label="パンくずリスト"><a href="index.html">トップ</a> / <strong>拠点在庫一覧</strong></nav>
     <section class="hero">
       <h1>📦 拠点チェスト・倉庫 在庫一覧</h1>
       <p>サーバーの拠点倉庫（チェスト・樽・ドロワー・AE2倉庫）に現在どれくらいアイテムがあるかを一覧・検索できるページです。データは <code>assets/inventory.json</code> を差し替えて <code>git push</code> するだけで誰でも更新できます。</p>
@@ -34,41 +34,47 @@
       </div>
     </section>
 
-    <details style="background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:0.95rem 1.2rem;margin-bottom:1.35rem;">
-      <summary style="cursor:pointer;font-weight:700;font-size:0.98rem;color:var(--accent);">🔄 この在庫一覧を更新する方法（誰でも Git Push で更新できます）</summary>
-      <div style="margin-top:0.9rem;font-size:0.88rem;color:var(--text-muted);line-height:1.7;">
-
-        <h3 style="margin:0.4rem 0 0.35rem;font-size:0.96rem;color:var(--text);">STEP 1：ゲーム内で拠点の在庫をスキャンしてURLを発行</h3>
-        <p style="margin:0 0 0.4rem;">拠点のストレージコントローラー横にある <strong>CC: Tweaked コンピュータ</strong> を開き、次の2行を実行します：</p>
-        <pre style="background:var(--slot-bg);border:1px solid var(--slot-border);border-radius:8px;padding:0.65rem 0.9rem;overflow-x:auto;color:var(--text);font-size:0.84rem;margin:0.35rem 0 0.5rem;"><code>scan
+    <details class="accordion-box">
+      <summary>🔄 この在庫一覧を更新する方法（誰でも Git Push で更新できます）</summary>
+      <div class="accordion-body">
+        <h3>STEP 1：ゲーム内で拠点の在庫をスキャンしてURLを発行</h3>
+        <p>拠点のストレージコントローラー横にある <strong>CC: Tweaked コンピュータ</strong> を開き、次の2行を実行します：</p>
+        <pre class="code-block"><code>scan
 pastebin put inventory.json</code></pre>
-        <p style="margin:0 0 0.75rem;font-size:0.82rem;">※画面に <code>Uploaded as https://pastebin.com/XXXXXXXX</code> と出るので、末尾の8文字コード（例：<code>VB5nYEBi</code>）を控えます。<br>※新しいコンピュータで初回のみ <code>wget https://keny-n.github.io/mattun-cf-wiki/inventory_tools/scan.lua scan.lua</code> を先に実行してください。</p>
+        <p>※画面に <code>Uploaded as https://pastebin.com/XXXXXXXX</code> と出るので、末尾の8文字コード（例：<code>VB5nYEBi</code>）を控えます。<br>※新しいコンピュータで初回のみ <code>wget https://keny-n.github.io/mattun-cf-wiki/inventory_tools/scan.lua scan.lua</code> を先に実行してください。</p>
 
-        <h3 style="margin:0.8rem 0 0.35rem;font-size:0.96rem;color:var(--text);">STEP 2-A：Git Push で更新する（PCのターミナル / PowerShell）</h3>
-        <p style="margin:0 0 0.35rem;"><strong>【初回のみ】</strong>リポジトリを自分のPCに取得します（リポジトリへの書き込み権限が必要です）：</p>
-        <pre style="background:var(--slot-bg);border:1px solid var(--slot-border);border-radius:8px;padding:0.65rem 0.9rem;overflow-x:auto;color:var(--text);font-size:0.84rem;margin:0.3rem 0 0.65rem;"><code>git clone https://github.com/keny-N/mattun-cf-wiki.git
+        <h3>STEP 2-A：Git Push で更新する（PCのターミナル / PowerShell）</h3>
+        <p><strong>【初回のみ】</strong>リポジトリを自分のPCに取得します（リポジトリへの書き込み権限が必要です）：</p>
+        <pre class="code-block"><code>git clone https://github.com/keny-N/mattun-cf-wiki.git
 cd mattun-cf-wiki</code></pre>
-        <p style="margin:0 0 0.35rem;"><strong>【毎回の更新】</strong><code>XXXXXXXX</code> をSTEP 1の8文字コードに置き換えて実行します：</p>
-        <pre style="background:var(--slot-bg);border:1px solid var(--slot-border);border-radius:8px;padding:0.65rem 0.9rem;overflow-x:auto;color:var(--text);font-size:0.84rem;margin:0.3rem 0 0.65rem;"><code>git pull
+        <p><strong>【毎回の更新】</strong><code>XXXXXXXX</code> をSTEP 1の8文字コードに置き換えて実行します：</p>
+        <pre class="code-block"><code>git pull
 curl -L https://pastebin.com/raw/XXXXXXXX -o assets/inventory.json
 git add assets/inventory.json
 git commit -m "Update base inventory"
 git push</code></pre>
-        <p style="margin:0 0 0.75rem;font-size:0.82rem;">※push後、1〜2分でGitHub Pagesに自動反映されます。ブラウザを <code>Ctrl + F5</code> で再読み込みして確認してください。</p>
+        <p>※push後、1〜2分でGitHub Pagesに自動反映されます。ブラウザを <code>Ctrl + F5</code> で再読み込みして確認してください。</p>
 
-        <h3 style="margin:0.8rem 0 0.35rem;font-size:0.96rem;color:var(--text);">STEP 2-B：Gitを入れずにブラウザだけで更新する（超お手軽）</h3>
-        <ol style="margin:0;padding-left:1.3rem;">
+        <h3>STEP 2-B：Gitを入れずにブラウザだけで更新する（超お手軽）</h3>
+        <ol>
           <li>ブラウザで <code>https://pastebin.com/raw/XXXXXXXX</code> を開き、中身を全選択してコピー（<code>Ctrl+A</code> → <code>Ctrl+C</code>）</li>
           <li>GitHubの <a href="https://github.com/keny-N/mattun-cf-wiki/blob/main/assets/inventory.json" target="_blank" rel="noopener noreferrer">assets/inventory.json ↗</a> を開き、右上の鉛筆アイコン（Edit）を押す</li>
           <li>中身を全削除して貼り付け（<code>Ctrl+A</code> → <code>Ctrl+V</code>）し、右上の <strong>Commit changes</strong> を押せば1〜2分で反映完了！</li>
         </ol>
-
       </div>
     </details>
 
     <div class="controls">
-      <input id="inv-search" class="search-input" type="search" placeholder="在庫アイテムを検索（例：鉄、ダイヤ、安山岩、トマト、create）…">
-      <span class="stat-pill">該当：<strong id="inv-visible-count">0</strong> 種</span>
+      <input id="inv-search" class="search-input" type="search" aria-label="在庫アイテムを検索" placeholder="在庫アイテムを検索（スペース区切りAND検索可：例 鉄 インゴット）…">
+      <select id="inv-mod-filter" class="select-input" aria-label="MODで絞り込み">
+        <option value="ALL">すべてのMOD</option>
+      </select>
+      <select id="inv-sort" class="select-input" aria-label="並び替え">
+        <option value="count_desc">個数が多い順</option>
+        <option value="count_asc">個数が少ない順（枯渇確認）</option>
+        <option value="name_asc">名前順</option>
+      </select>
+      <span class="stat-pill" aria-live="polite">該当：<strong id="inv-visible-count">0</strong> 種</span>
     </div>
 
     <section id="inv-grid" class="mod-grid">
@@ -80,81 +86,116 @@ git push</code></pre>
     </footer>
   </main>
 
-  <script src="assets/inventory-meta.js"></script>
-  <script src="assets/app.js"></script>
+  <script src="assets/inventory-meta.js" defer></script>
+  <script src="assets/app.js" defer></script>
   <script>
-  (function () {
-    const esc = (s) => String(s || '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-    const metaRoot = window.CRAFTORIA_ITEM_META || { items: {}, modPages: [] };
+  window.addEventListener('DOMContentLoaded', function () {
+    const U = window.CraftoriaUtils || {
+      esc: (s) => String(s || '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),
+      debounce: (fn) => fn,
+      matchAndTerms: (h, q) => !q || h.includes(q.toLowerCase()),
+    };
+    const metaRoot = window.CRAFTORIA_ITEM_META || { items: {}, modPages: [], modNames: {} };
     const itemMeta = metaRoot.items || {};
     const modSet = new Set(metaRoot.modPages || []);
+    const modNames = metaRoot.modNames || {};
 
     const grid = document.getElementById('inv-grid');
     const search = document.getElementById('inv-search');
+    const modSelect = document.getElementById('inv-mod-filter');
+    const sortSelect = document.getElementById('inv-sort');
     const visCount = document.getElementById('inv-visible-count');
+
+    let allItems = [];
+
+    const renderList = () => {
+      const q = search.value || '';
+      const selMod = modSelect.value || 'ALL';
+      const sortMode = sortSelect.value || 'count_desc';
+
+      const filtered = allItems.filter((it) => {
+        const okMod = selMod === 'ALL' || it.ns === selMod;
+        return okMod && U.matchAndTerms(it.searchTxt, q);
+      });
+
+      if (sortMode === 'count_desc') filtered.sort((a, b) => b.cnt - a.cnt);
+      else if (sortMode === 'count_asc') filtered.sort((a, b) => a.cnt - b.cnt);
+      else filtered.sort((a, b) => a.name.localeCompare(b.name, 'ja'));
+
+      visCount.textContent = filtered.length;
+
+      if (!filtered.length) {
+        grid.innerHTML = '<div class="empty-state"><p style="margin:0 0 0.7rem;">条件に一致する在庫アイテムがありません。</p><button type="button" class="btn" id="inv-reset-btn">検索・絞り込みをリセット</button></div>';
+        const rb = document.getElementById('inv-reset-btn');
+        if (rb) rb.addEventListener('click', () => { search.value = ''; modSelect.value = 'ALL'; renderList(); });
+        return;
+      }
+
+      grid.innerHTML = filtered.map((it) => {
+        const img = it.icon ? `<img class="mc-icon" src="${U.esc(it.icon)}" alt="" loading="lazy">` : '';
+        const modLink = modSet.has(it.ns)
+          ? `<a class="mod-link-tag" href="mods/${U.esc(it.ns)}.html">${U.esc(it.modLabel)} →</a>`
+          : `<span class="mod-link-tag mod-link-tag--static">${U.esc(it.modLabel)}</span>`;
+        return `
+          <article class="mod-card">
+            <div class="inv-card-top">
+              <div class="inv-card-item">
+                ${img}
+                <div class="inv-card-names">
+                  <div class="inv-card-title" title="${U.esc(it.id)}">${U.esc(it.name)}</div>
+                  <div class="inv-card-id">${U.esc(it.id)}</div>
+                </div>
+              </div>
+              <div class="inv-card-count">${it.cnt.toLocaleString()}</div>
+            </div>
+            <div class="mod-card-foot">
+              <span>所属MOD</span>
+              ${modLink}
+            </div>
+          </article>`;
+      }).join('');
+    };
 
     fetch('assets/inventory.json?t=' + Date.now())
       .then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then((data) => {
-        const items = (data.items || []).slice().sort((a, b) => (b.count || 0) - (a.count || 0));
-        const total = items.reduce((acc, x) => acc + (Number(x.count) || 0), 0);
+        const raw = data.items || [];
+        const total = raw.reduce((acc, x) => acc + (Number(x.count) || 0), 0);
 
         document.getElementById('inv-updated').textContent = data.updated_at || '不明';
         document.getElementById('inv-containers').textContent = String(data.containers_scanned ?? '-');
-        document.getElementById('inv-unique').textContent = items.length.toLocaleString() + ' 種';
+        document.getElementById('inv-unique').textContent = raw.length.toLocaleString() + ' 種';
         document.getElementById('inv-total').textContent = total.toLocaleString() + ' 個';
 
-        const cards = items.map((it) => {
+        const nsCounts = {};
+        allItems = raw.map((it) => {
           const id = it.id || '';
           const cnt = Number(it.count) || 0;
           const ns = id.includes(':') ? id.split(':', 1)[0] : 'minecraft';
+          nsCounts[ns] = (nsCounts[ns] || 0) + 1;
           const info = itemMeta[id];
           const name = (info && info[0]) ? info[0] : id.split(':').pop().replace(/_/g, ' ');
           const icon = (info && info[1]) ? info[1] : '';
-          const img = icon ? `<img class="mc-icon" src="${esc(icon)}" alt="" loading="lazy">` : '';
-          const modLink = modSet.has(ns)
-            ? `<a href="mods/${esc(ns)}.html">${esc(ns)} →</a>`
-            : `<code>${esc(ns)}</code>`;
-          const searchTxt = `${name} ${id} ${ns}`.toLowerCase();
-          return `
-            <article class="mod-card has-page" data-search="${esc(searchTxt)}">
-              <div style="display:flex;align-items:center;justify-content:space-between;gap:0.75rem;">
-                <div style="display:flex;align-items:center;gap:0.7rem;min-width:0;">
-                  ${img}
-                  <div style="min-width:0;">
-                    <div class="mod-card-title" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" title="${esc(id)}">${esc(name)}</div>
-                    <div style="font-size:0.74rem;color:var(--text-muted);">${esc(id)}</div>
-                  </div>
-                </div>
-                <div style="font-size:1.25rem;font-weight:800;color:var(--green);white-space:nowrap;">${cnt.toLocaleString()}</div>
-              </div>
-              <div class="mod-card-foot">
-                <span>所属：${esc(ns)}</span>
-                ${modLink}
-              </div>
-            </article>`;
+          const modLabel = modNames[ns] || ns;
+          return { id, cnt, ns, name, icon, modLabel, searchTxt: `${name} ${id} ${ns} ${modLabel}`.toLowerCase() };
         });
 
-        grid.innerHTML = cards.join('') || '<div class="empty-state">在庫アイテムがありません</div>';
+        Object.entries(nsCounts).sort((a, b) => b[1] - a[1]).forEach(([ns, c]) => {
+          const opt = document.createElement('option');
+          opt.value = ns;
+          opt.textContent = `${modNames[ns] || ns} (${c}種)`;
+          modSelect.appendChild(opt);
+        });
 
-        const cardEls = Array.from(grid.querySelectorAll('.mod-card'));
-        const apply = () => {
-          const q = (search.value || '').trim().toLowerCase();
-          let n = 0;
-          for (const el of cardEls) {
-            const ok = !q || (el.dataset.search || '').includes(q);
-            el.style.display = ok ? '' : 'none';
-            if (ok) n++;
-          }
-          visCount.textContent = n;
-        };
-        search.addEventListener('input', apply);
-        apply();
+        search.addEventListener('input', U.debounce(renderList, 100));
+        modSelect.addEventListener('change', renderList);
+        sortSelect.addEventListener('change', renderList);
+        renderList();
       })
       .catch((err) => {
-        grid.innerHTML = `<div class="empty-state">在庫データ（assets/inventory.json）の読み込みに失敗しました：${esc(err.message)}</div>`;
+        grid.innerHTML = `<div class="empty-state">在庫データ（assets/inventory.json）の読み込みに失敗しました：${U.esc(err.message)}</div>`;
       });
-  })();
+  });
   </script>
 </body>
 </html>

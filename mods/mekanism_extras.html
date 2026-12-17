@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>MekanismExtras | Craftoria MOD完全ガイド</title>
+  <script>(function(){try{var t=localStorage.getItem('craftoria-theme');if(t){document.documentElement.setAttribute('data-theme',t);}else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches){document.documentElement.setAttribute('data-theme','light');}}catch(e){}})();</script>
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -13,22 +14,21 @@
         <span class="brand-badge">Craftoria 1.21.1</span>
         <span>MOD完全攻略Wiki</span>
       </a>
-      <div class="topbar-actions">
-        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
-        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
-        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
-      </div>
+      <nav class="topbar-nav" aria-label="メインナビゲーション">
+        <a href="../index.html" aria-current="page" class="nav-link active">🏠 MOD一覧</a><a href="../useful.html" class="nav-link">✨ 便利機能・逆引き</a><a href="../party.html" class="nav-link">👥 マルチ＆職業診断</a><a href="../inventory.html" class="nav-link">📦 拠点在庫</a>
+        <button id="theme-toggle" class="btn" type="button" aria-label="表示テーマ切り替え">☀️ ライト</button>
+      </nav>
     </div>
   </header>
 
   <main class="container">
-    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 技術・工業（機械・電力） / <strong>MekanismExtras</strong></nav>
+    <nav class="breadcrumb" aria-label="パンくずリスト"><a href="../index.html">トップ</a> / 技術・工業（機械・電力） / <strong>MekanismExtras</strong></nav>
 
     <section class="mod-hero">
       <span class="badge">技術・工業（機械・電力）</span>
       <h1>MekanismExtras</h1>
-      <p style="margin:0.35rem 0 0;color:var(--text-muted);">Mekanismにさらなる上位ティアのケーブル・貯蔵・機械などを拡張</p>
-      <div style="display:flex;flex-wrap:wrap;gap:0.55rem;margin-top:1rem;"><a class="btn" style="border-color:var(--accent);color:var(--accent);font-weight:600;" href="https://github.com/lostmyself8/Mekanism-Extras" target="_blank" rel="noopener noreferrer">🔗 公式ページ / MOD元リンク ↗</a><a class="btn" href="https://github.com/lostmyself8/Mekanism-Extras/issues" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=MekanismExtras" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=MekanismExtras" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
+      <p class="mod-hero-sub">Mekanismにさらなる上位ティアのケーブル・貯蔵・機械などを拡張</p>
+      <div class="mod-external-links"><a class="btn btn-primary" href="https://github.com/lostmyself8/Mekanism-Extras" target="_blank" rel="noopener noreferrer">🔗 公式ページ / MOD元リンク ↗</a><a class="btn" href="https://github.com/lostmyself8/Mekanism-Extras/issues" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=MekanismExtras" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=MekanismExtras" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
       <div class="mod-meta-grid">
         <div class="meta-item"><span>MOD ID</span><code>mekanism_extras</code></div>
         <div class="meta-item"><span>バージョン</span><code>1.4.1</code></div>
@@ -38,19 +38,20 @@
       </div>
     </section>
 
+    <nav class="toc-bar" aria-label="ページ内目次"><span class="toc-label">目次：</span><a class="toc-link" href="#sec-recipes">🛠️ 実レシピ (40)</a><a class="toc-link" href="#sec-related">🔗 関連MOD</a></nav>
     
     
     
     
-        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 40 / 249 件</span></h2>
-        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 249 件のうち、代表的な 40 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <h2 id="sec-recipes" class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 40 / 249 件</span></h2>
+        <p class="recipe-note">MOD本体から抽出した全 249 件のうち代表的な 40 件を掲載（未掲載レシピはゲーム内のEMIで確認できます）</p>
         <div class="controls">
-          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
-          <span class="stat-pill">表示中：<strong id="recipe-visible-count">40</strong> 件</span>
+          <input id="recipe-search" class="search-input" type="search" aria-label="抽出済みレシピを検索" placeholder="抽出済み 40 件から検索（スペース区切りAND検索可：例 鉄 インゴット）…">
+          <span class="stat-pill" aria-live="polite">表示中：<strong id="recipe-visible-count">40</strong> 件</span>
         </div>
-        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (12)</button><button class="chip type-chip" data-type="chemical conversion">chemical conversion (8)</button><button class="chip type-chip" data-type="enriching">enriching (7)</button><button class="chip type-chip" data-type="oxidizing">oxidizing (7)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (3)</button><button class="chip type-chip" data-type="crushing">crushing (2)</button><button class="chip type-chip" data-type="evaporating">evaporating (1)</button></div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="作業台（定形）" aria-pressed="false">作業台（定形） (12)</button><button class="chip type-chip" data-type="chemical conversion" aria-pressed="false">chemical conversion (8)</button><button class="chip type-chip" data-type="enriching" aria-pressed="false">enriching (7)</button><button class="chip type-chip" data-type="oxidizing" aria-pressed="false">oxidizing (7)</button><button class="chip type-chip" data-type="作業台（不定形）" aria-pressed="false">作業台（不定形） (3)</button><button class="chip type-chip" data-type="crushing" aria-pressed="false">crushing (2)</button><button class="chip type-chip" data-type="evaporating" aria-pressed="false">evaporating (1)</button></div>
         <div id="recipe-grid" class="recipe-grid">
-    <article id="recipe-naquadah_reactor_controller" class="recipe-card" data-type="作業台（定形）" data-search="ナクアダリアクター制御装置 mekanism_extras:naquadah_reactor_controller 作業台（定形） #circuits/cosmic #glass panes #circuits/cosmic ナクアダリアクター筐体 絶対化学タンク ナクアダリアクター筐体 ナクアダリアクター筐体 ナクアダリアクター筐体 ナクアダリアクター筐体">
+    <article id="recipe-naquadah_reactor_controller" class="recipe-card" data-type="作業台（定形）" data-search="ナクアダリアクター制御装置 mekanism_extras:naquadah_reactor_controller 作業台（定形） 宇宙制御回路 等 タイルガラス板 等 宇宙制御回路 等 ナクアダリアクター筐体 絶対化学タンク ナクアダリアクター筐体 ナクアダリアクター筐体 ナクアダリアクター筐体 ナクアダリアクター筐体">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekanism_extras:naquadah_reactor_controller">ナクアダリアクター制御装置</span>
         <span class="badge">作業台（定形）</span>
@@ -64,7 +65,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-upgrade_stack" class="recipe-card" data-type="作業台（定形）" data-search="stack upgrade mekanism_extras:upgrade_stack 作業台（定形） #glass blocks/cheap #alloys/thermonuclear #chests #alloys/thermonuclear #glass blocks/cheap">
+    <article id="recipe-upgrade_stack" class="recipe-card" data-type="作業台（定形）" data-search="stack upgrade mekanism_extras:upgrade_stack 作業台（定形） ガラスビューアー 等 熱核合金 等 スカイストーンチェスト 等 熱核合金 等 ガラスビューアー 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekanism_extras:upgrade_stack">Stack Upgrade</span>
         <span class="badge">作業台（定形）</span>
@@ -78,7 +79,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-block_naquadah" class="recipe-card" data-type="作業台（定形）" data-search="ナクアダのブロック mekanism_extras:block_naquadah 作業台（定形） #ingots/naquadah #ingots/naquadah #ingots/naquadah #ingots/naquadah ナクアダインゴット #ingots/naquadah #ingots/naquadah #ingots/naquadah #ingots/naquadah">
+    <article id="recipe-block_naquadah" class="recipe-card" data-type="作業台（定形）" data-search="ナクアダのブロック mekanism_extras:block_naquadah 作業台（定形） ナクアダインゴット 等 ナクアダインゴット 等 ナクアダインゴット 等 ナクアダインゴット 等 ナクアダインゴット ナクアダインゴット 等 ナクアダインゴット 等 ナクアダインゴット 等 ナクアダインゴット 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekanism_extras:block_naquadah">ナクアダのブロック</span>
         <span class="badge">作業台（定形）</span>
@@ -92,7 +93,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-ingot_naquadah" class="recipe-card" data-type="作業台（定形）" data-search="ナクアダインゴット mekanism_extras:ingot_naquadah 作業台（定形） #nuggets/naquadah #nuggets/naquadah #nuggets/naquadah #nuggets/naquadah nugget naquadah #nuggets/naquadah #nuggets/naquadah #nuggets/naquadah #nuggets/naquadah">
+    <article id="recipe-ingot_naquadah" class="recipe-card" data-type="作業台（定形）" data-search="ナクアダインゴット mekanism_extras:ingot_naquadah 作業台（定形） nugget naquadah 等 nugget naquadah 等 nugget naquadah 等 nugget naquadah 等 nugget naquadah nugget naquadah 等 nugget naquadah 等 nugget naquadah 等 nugget naquadah 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekanism_extras:ingot_naquadah">ナクアダインゴット</span>
         <span class="badge">作業台（定形）</span>
@@ -106,7 +107,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-block_raw_naquadah" class="recipe-card" data-type="作業台（定形）" data-search="ナクアダの原石ブロック mekanism_extras:block_raw_naquadah 作業台（定形） #raw materials/naquadah #raw materials/naquadah #raw materials/naquadah #raw materials/naquadah ナクアダの原石 #raw materials/naquadah #raw materials/naquadah #raw materials/naquadah #raw materials/naquadah">
+    <article id="recipe-block_raw_naquadah" class="recipe-card" data-type="作業台（定形）" data-search="ナクアダの原石ブロック mekanism_extras:block_raw_naquadah 作業台（定形） ナクアダの原石 等 ナクアダの原石 等 ナクアダの原石 等 ナクアダの原石 等 ナクアダの原石 ナクアダの原石 等 ナクアダの原石 等 ナクアダの原石 等 ナクアダの原石 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekanism_extras:block_raw_naquadah">ナクアダの原石ブロック</span>
         <span class="badge">作業台（定形）</span>
@@ -120,7 +121,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-cosmic_tier_installer" class="recipe-card" data-type="作業台（定形）" data-search="宇宙ティアインストーラー mekanism_extras:cosmic_tier_installer 作業台（定形） #alloys/shining #circuits/cosmic #alloys/shining #ingots/refined obsidian 任意の板材 #ingots/refined obsidian #alloys/shining #circuits/cosmic #alloys/shining">
+    <article id="recipe-cosmic_tier_installer" class="recipe-card" data-type="作業台（定形）" data-search="宇宙ティアインストーラー mekanism_extras:cosmic_tier_installer 作業台（定形） 光輝合金 等 宇宙制御回路 等 光輝合金 等 精製黒曜石インゴット 等 任意の板材 精製黒曜石インゴット 等 光輝合金 等 宇宙制御回路 等 光輝合金 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekanism_extras:cosmic_tier_installer">宇宙ティアインストーラー</span>
         <span class="badge">作業台（定形）</span>
@@ -134,7 +135,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-naquadah_reactor_port" class="recipe-card" data-type="作業台（定形）" data-search="ナクアダリアクターポート mekanism_extras:naquadah_reactor_port 作業台（定形） ナクアダリアクター筐体 ナクアダリアクター筐体 #circuits/cosmic ナクアダリアクター筐体 ナクアダリアクター筐体">
+    <article id="recipe-naquadah_reactor_port" class="recipe-card" data-type="作業台（定形）" data-search="ナクアダリアクターポート mekanism_extras:naquadah_reactor_port 作業台（定形） ナクアダリアクター筐体 ナクアダリアクター筐体 宇宙制御回路 等 ナクアダリアクター筐体 ナクアダリアクター筐体">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekanism_extras:naquadah_reactor_port">ナクアダリアクターポート ×4</span>
         <span class="badge">作業台（定形）</span>
@@ -148,7 +149,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-cosmic_control_circuit" class="recipe-card" data-type="作業台（定形）" data-search="宇宙制御回路 mekanism_extras:cosmic_control_circuit 作業台（定形） #alloys/shining #circuits/supreme #alloys/shining">
+    <article id="recipe-cosmic_control_circuit" class="recipe-card" data-type="作業台（定形）" data-search="宇宙制御回路 mekanism_extras:cosmic_control_circuit 作業台（定形） 光輝合金 等 至高制御回路 等 光輝合金 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekanism_extras:cosmic_control_circuit">宇宙制御回路</span>
         <span class="badge">作業台（定形）</span>
@@ -190,7 +191,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-supreme_tier_installer" class="recipe-card" data-type="作業台（定形）" data-search="至高ティアインストーラー mekanism_extras:supreme_tier_installer 作業台（定形） #alloys/thermonuclear #circuits/supreme #alloys/thermonuclear #ingots/netherite 任意の板材 #ingots/netherite #alloys/thermonuclear #circuits/supreme #alloys/thermonuclear">
+    <article id="recipe-supreme_tier_installer" class="recipe-card" data-type="作業台（定形）" data-search="至高ティアインストーラー mekanism_extras:supreme_tier_installer 作業台（定形） 熱核合金 等 至高制御回路 等 熱核合金 等 ネザライトインゴット 等 任意の板材 ネザライトインゴット 等 熱核合金 等 至高制御回路 等 熱核合金 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekanism_extras:supreme_tier_installer">至高ティアインストーラー</span>
         <span class="badge">作業台（定形）</span>
@@ -204,7 +205,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-upgrade_ionic_membrane" class="recipe-card" data-type="作業台（定形）" data-search="ionic membrane upgrade mekanism_extras:upgrade_ionic_membrane 作業台（定形） #glass blocks/cheap #alloys/shining hdpeシート #alloys/shining #glass blocks/cheap">
+    <article id="recipe-upgrade_ionic_membrane" class="recipe-card" data-type="作業台（定形）" data-search="ionic membrane upgrade mekanism_extras:upgrade_ionic_membrane 作業台（定形） ガラスビューアー 等 光輝合金 等 hdpeシート 光輝合金 等 ガラスビューアー 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekanism_extras:upgrade_ionic_membrane">Ionic Membrane Upgrade</span>
         <span class="badge">作業台（定形）</span>
@@ -555,13 +556,13 @@
         </div>
     </article></div>
     
-        <h2 class="section-title">同じカテゴリの関連MOD</h2>
-        <div class="filter-chips"><a class="chip" href="actuallyadditions.html">Actually Additions</a><a class="chip" href="advancedperipherals.html">Advanced Peripherals</a><a class="chip" href="computercraft.html">CC: Tweaked</a><a class="chip" href="cfm_wap.html">CFM Refurbished: Watt about Power?</a><a class="chip" href="cognition.html">Cognition</a><a class="chip" href="compactmachines.html">Compact Machines</a><a class="chip" href="create.html">Create</a><a class="chip" href="createaddition.html">Create Crafts &amp; Additions</a><a class="chip" href="createdeco.html">Create Deco</a><a class="chip" href="createcasing.html">Create Encased</a><a class="chip" href="createultimine.html">Create Ultimine</a><a class="chip" href="bellsandwhistles.html">Create: Bells &amp; Whistles</a></div>
+        <h2 id="sec-related" class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="mod-link-tag" href="actuallyadditions.html">Actually Additions →</a><a class="mod-link-tag" href="advancedperipherals.html">Advanced Peripherals →</a><a class="mod-link-tag" href="computercraft.html">CC: Tweaked →</a><a class="mod-link-tag" href="cfm_wap.html">CFM Refurbished: Watt about Power? →</a><a class="mod-link-tag" href="cognition.html">Cognition →</a><a class="mod-link-tag" href="compactmachines.html">Compact Machines →</a><a class="mod-link-tag" href="create.html">Create →</a><a class="mod-link-tag" href="createaddition.html">Create Crafts &amp; Additions →</a><a class="mod-link-tag" href="createdeco.html">Create Deco →</a><a class="mod-link-tag" href="createcasing.html">Create Encased →</a><a class="mod-link-tag" href="createultimine.html">Create Ultimine →</a><a class="mod-link-tag" href="bellsandwhistles.html">Create: Bells &amp; Whistles →</a></div>
 
     <footer>
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
-  <script src="../assets/app.js"></script>
+  <script src="../assets/app.js" defer></script>
 </body>
 </html>

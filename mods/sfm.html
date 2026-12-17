@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Super Factory Manager (SFM) | Craftoria MOD完全ガイド</title>
+  <script>(function(){try{var t=localStorage.getItem('craftoria-theme');if(t){document.documentElement.setAttribute('data-theme',t);}else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches){document.documentElement.setAttribute('data-theme','light');}}catch(e){}})();</script>
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -13,22 +14,21 @@
         <span class="brand-badge">Craftoria 1.21.1</span>
         <span>MOD完全攻略Wiki</span>
       </a>
-      <div class="topbar-actions">
-        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
-        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
-        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
-      </div>
+      <nav class="topbar-nav" aria-label="メインナビゲーション">
+        <a href="../index.html" aria-current="page" class="nav-link active">🏠 MOD一覧</a><a href="../useful.html" class="nav-link">✨ 便利機能・逆引き</a><a href="../party.html" class="nav-link">👥 マルチ＆職業診断</a><a href="../inventory.html" class="nav-link">📦 拠点在庫</a>
+        <button id="theme-toggle" class="btn" type="button" aria-label="表示テーマ切り替え">☀️ ライト</button>
+      </nav>
     </div>
   </header>
 
   <main class="container">
-    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 物流・パイプ・エネルギー転送 / <strong>Super Factory Manager (SFM)</strong></nav>
+    <nav class="breadcrumb" aria-label="パンくずリスト"><a href="../index.html">トップ</a> / 物流・パイプ・エネルギー転送 / <strong>Super Factory Manager (SFM)</strong></nav>
 
     <section class="mod-hero">
       <span class="badge">物流・パイプ・エネルギー転送</span>
       <h1>Super Factory Manager (SFM)</h1>
-      <p style="margin:0.35rem 0 0;color:var(--text-muted);">専用スクリプトで大量の機械・倉庫間の搬入出を低負荷かつ精密に一括制御</p>
-      <div style="display:flex;flex-wrap:wrap;gap:0.55rem;margin-top:1rem;"><a class="btn" href="https://github.com/TeamDman/SuperFactoryManager/issues" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=Super+Factory+Manager+%28SFM%29" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=Super+Factory+Manager+%28SFM%29" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
+      <p class="mod-hero-sub">専用スクリプトで大量の機械・倉庫間の搬入出を低負荷かつ精密に一括制御</p>
+      <div class="mod-external-links"><a class="btn" href="https://github.com/TeamDman/SuperFactoryManager/issues" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=Super+Factory+Manager+%28SFM%29" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=Super+Factory+Manager+%28SFM%29" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
       <div class="mod-meta-grid">
         <div class="meta-item"><span>MOD ID</span><code>sfm</code></div>
         <div class="meta-item"><span>バージョン</span><code>4.34.0</code></div>
@@ -38,19 +38,20 @@
       </div>
     </section>
 
+    <nav class="toc-bar" aria-label="ページ内目次"><span class="toc-label">目次：</span><a class="toc-link" href="#sec-recipes">🛠️ 実レシピ (23)</a><a class="toc-link" href="#sec-related">🔗 関連MOD</a></nav>
     
     
     
     
-        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 23 / 52 件</span></h2>
-        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 52 件のうち、代表的な 23 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <h2 id="sec-recipes" class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 23 / 52 件</span></h2>
+        <p class="recipe-note">MOD本体から抽出した全 52 件のうち代表的な 23 件を掲載（未掲載レシピはゲーム内のEMIで確認できます）</p>
         <div class="controls">
-          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
-          <span class="stat-pill">表示中：<strong id="recipe-visible-count">23</strong> 件</span>
+          <input id="recipe-search" class="search-input" type="search" aria-label="抽出済みレシピを検索" placeholder="抽出済み 23 件から検索（スペース区切りAND検索可：例 鉄 インゴット）…">
+          <span class="stat-pill" aria-live="polite">表示中：<strong id="recipe-visible-count">23</strong> 件</span>
         </div>
-        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (17)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (6)</button></div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="作業台（定形）" aria-pressed="false">作業台（定形） (17)</button><button class="chip type-chip" data-type="作業台（不定形）" aria-pressed="false">作業台（不定形） (6)</button></div>
         <div id="recipe-grid" class="recipe-grid">
-    <article id="recipe-disk" class="recipe-card" data-type="作業台（定形）" data-search="ファクトリーマネージャー・プログラムディスク sfm:disk 作業台（定形） 紙 #dyes/green 紙 #dyes/red redstone block #dyes/blue レッドストーンダスト リピーター レッドストーンダスト">
+    <article id="recipe-disk" class="recipe-card" data-type="作業台（定形）" data-search="ファクトリーマネージャー・プログラムディスク sfm:disk 作業台（定形） 紙 flowing green dye 等 紙 flowing red dye 等 redstone block flowing blue dye 等 レッドストーンダスト リピーター レッドストーンダスト">
       <div class="recipe-head">
         <span class="recipe-result-name" title="sfm:disk">ファクトリーマネージャー・プログラムディスク</span>
         <span class="badge">作業台（定形）</span>
@@ -64,7 +65,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-cable" class="recipe-card" data-type="作業台（定形）" data-search="インベントリケーブル sfm:cable 作業台（定形） #dyes/black light weighted pressure plate #dyes/black 鉄格子 #chests 鉄格子 #dyes/black light weighted pressure plate #dyes/black">
+    <article id="recipe-cable" class="recipe-card" data-type="作業台（定形）" data-search="インベントリケーブル sfm:cable 作業台（定形） flowing black dye 等 light weighted pressure plate flowing black dye 等 鉄格子 スカイストーンチェスト 等 鉄格子 flowing black dye 等 light weighted pressure plate flowing black dye 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="sfm:cable">インベントリケーブル ×16</span>
         <span class="badge">作業台（定形）</span>
@@ -78,7 +79,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-manager" class="recipe-card" data-type="作業台（定形）" data-search="ファクトリーマネージャー sfm:manager 作業台（定形） #chests インベントリケーブル #chests インベントリケーブル リピーター インベントリケーブル #chests インベントリケーブル #chests">
+    <article id="recipe-manager" class="recipe-card" data-type="作業台（定形）" data-search="ファクトリーマネージャー sfm:manager 作業台（定形） スカイストーンチェスト 等 インベントリケーブル スカイストーンチェスト 等 インベントリケーブル リピーター インベントリケーブル スカイストーンチェスト 等 インベントリケーブル スカイストーンチェスト 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="sfm:manager">ファクトリーマネージャー</span>
         <span class="badge">作業台（定形）</span>
@@ -92,7 +93,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-labelgun" class="recipe-card" data-type="作業台（定形）" data-search="ラベルガン sfm:labelgun 作業台（定形） #dyes/blue #signs 棒 #dyes/black 棒">
+    <article id="recipe-labelgun" class="recipe-card" data-type="作業台（定形）" data-search="ラベルガン sfm:labelgun 作業台（定形） flowing blue dye 等 oak sign 等 棒 flowing black dye 等 棒">
       <div class="recipe-head">
         <span class="recipe-result-name" title="sfm:labelgun">ラベルガン</span>
         <span class="badge">作業台（定形）</span>
@@ -148,7 +149,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-network_tool" class="recipe-card" data-type="作業台（定形）" data-search="ネットワークツール sfm:network_tool 作業台（定形） redstone lamp #signs 鉄インゴット heavy weighted pressure plate 鉄インゴット">
+    <article id="recipe-network_tool" class="recipe-card" data-type="作業台（定形）" data-search="ネットワークツール sfm:network_tool 作業台（定形） redstone lamp oak sign 等 鉄インゴット heavy weighted pressure plate 鉄インゴット">
       <div class="recipe-head">
         <span class="recipe-result-name" title="sfm:network_tool">ネットワークツール</span>
         <span class="badge">作業台（定形）</span>
@@ -162,7 +163,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-printing_press" class="recipe-card" data-type="作業台（定形）" data-search="印刷機 sfm:printing_press 作業台（定形） light weighted pressure plate #dyes/black light weighted pressure plate 石 金床 石 鉄格子 ピストン 鉄格子">
+    <article id="recipe-printing_press" class="recipe-card" data-type="作業台（定形）" data-search="印刷機 sfm:printing_press 作業台（定形） light weighted pressure plate flowing black dye 等 light weighted pressure plate 石 金床 石 鉄格子 ピストン 鉄格子">
       <div class="recipe-head">
         <span class="recipe-result-name" title="sfm:printing_press">印刷機</span>
         <span class="badge">作業台（定形）</span>
@@ -176,7 +177,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-tunnelled_cable" class="recipe-card" data-type="作業台（定形）" data-search="トンネル型インベントリケーブル sfm:tunnelled_cable 作業台（定形） #fences #fences #fences インベントリケーブル #fences #fences #fences">
+    <article id="recipe-tunnelled_cable" class="recipe-card" data-type="作業台（定形）" data-search="トンネル型インベントリケーブル sfm:tunnelled_cable 作業台（定形） アークウッドのフェンス 等 アークウッドのフェンス 等 アークウッドのフェンス 等 インベントリケーブル アークウッドのフェンス 等 アークウッドのフェンス 等 アークウッドのフェンス 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="sfm:tunnelled_cable">トンネル型インベントリケーブル</span>
         <span class="badge">作業台（定形）</span>
@@ -190,7 +191,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-tunnelled_cable-2" class="recipe-card" data-type="作業台（定形）" data-search="トンネル型インベントリケーブル sfm:tunnelled_cable 作業台（定形） #fences #fences #fences インベントリケーブル #fences #fences #fences">
+    <article id="recipe-tunnelled_cable-2" class="recipe-card" data-type="作業台（定形）" data-search="トンネル型インベントリケーブル sfm:tunnelled_cable 作業台（定形） アークウッドのフェンス 等 アークウッドのフェンス 等 アークウッドのフェンス 等 インベントリケーブル アークウッドのフェンス 等 アークウッドのフェンス 等 アークウッドのフェンス 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="sfm:tunnelled_cable">トンネル型インベントリケーブル</span>
         <span class="badge">作業台（定形）</span>
@@ -232,7 +233,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-tunnelled_manager" class="recipe-card" data-type="作業台（定形）" data-search="トンネル工場マネージャー sfm:tunnelled_manager 作業台（定形） #fences #fences #fences ファクトリーマネージャー #fences #fences #fences">
+    <article id="recipe-tunnelled_manager" class="recipe-card" data-type="作業台（定形）" data-search="トンネル工場マネージャー sfm:tunnelled_manager 作業台（定形） アークウッドのフェンス 等 アークウッドのフェンス 等 アークウッドのフェンス 等 ファクトリーマネージャー アークウッドのフェンス 等 アークウッドのフェンス 等 アークウッドのフェンス 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="sfm:tunnelled_manager">トンネル工場マネージャー</span>
         <span class="badge">作業台（定形）</span>
@@ -246,7 +247,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-tunnelled_manager-2" class="recipe-card" data-type="作業台（定形）" data-search="トンネル工場マネージャー sfm:tunnelled_manager 作業台（定形） #fences #fences #fences ファクトリーマネージャー #fences #fences #fences">
+    <article id="recipe-tunnelled_manager-2" class="recipe-card" data-type="作業台（定形）" data-search="トンネル工場マネージャー sfm:tunnelled_manager 作業台（定形） アークウッドのフェンス 等 アークウッドのフェンス 等 アークウッドのフェンス 等 ファクトリーマネージャー アークウッドのフェンス 等 アークウッドのフェンス 等 アークウッドのフェンス 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="sfm:tunnelled_manager">トンネル工場マネージャー</span>
         <span class="badge">作業台（定形）</span>
@@ -260,7 +261,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-tunnelled_fancy_cable" class="recipe-card" data-type="作業台（定形）" data-search="トンネル付きファンシーインベントリケーブル sfm:tunnelled_fancy_cable 作業台（定形） #fences #fences #fences ファンシーインベントリケーブル #fences #fences #fences">
+    <article id="recipe-tunnelled_fancy_cable" class="recipe-card" data-type="作業台（定形）" data-search="トンネル付きファンシーインベントリケーブル sfm:tunnelled_fancy_cable 作業台（定形） アークウッドのフェンス 等 アークウッドのフェンス 等 アークウッドのフェンス 等 ファンシーインベントリケーブル アークウッドのフェンス 等 アークウッドのフェンス 等 アークウッドのフェンス 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="sfm:tunnelled_fancy_cable">トンネル付きファンシーインベントリケーブル</span>
         <span class="badge">作業台（定形）</span>
@@ -274,7 +275,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-tunnelled_fancy_cable-2" class="recipe-card" data-type="作業台（定形）" data-search="トンネル付きファンシーインベントリケーブル sfm:tunnelled_fancy_cable 作業台（定形） #fences #fences #fences ファンシーインベントリケーブル #fences #fences #fences">
+    <article id="recipe-tunnelled_fancy_cable-2" class="recipe-card" data-type="作業台（定形）" data-search="トンネル付きファンシーインベントリケーブル sfm:tunnelled_fancy_cable 作業台（定形） アークウッドのフェンス 等 アークウッドのフェンス 等 アークウッドのフェンス 等 ファンシーインベントリケーブル アークウッドのフェンス 等 アークウッドのフェンス 等 アークウッドのフェンス 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="sfm:tunnelled_fancy_cable">トンネル付きファンシーインベントリケーブル</span>
         <span class="badge">作業台（定形）</span>
@@ -361,13 +362,13 @@
         </div>
     </article></div>
     
-        <h2 class="section-title">同じカテゴリの関連MOD</h2>
-        <div class="filter-chips"><a class="chip" href="enderstorage.html">EnderStorage</a><a class="chip" href="entangled.html">Entangled</a><a class="chip" href="fluxnetworks.html">Flux Networks</a><a class="chip" href="ftbfiltersystem.html">FTB Filter System</a><a class="chip" href="laserio.html">LaserIO</a><a class="chip" href="logisticsnetworks.html">LogisticsNetworks</a><a class="chip" href="moderndynamics.html">Modern Dynamics</a><a class="chip" href="modernindustrialrouters.html">Modern Industrial Routers</a><a class="chip" href="modularrouters.html">Modular Routers</a><a class="chip" href="pipe_connector.html">Pipe Connector</a><a class="chip" href="pipez.html">Pipez</a><a class="chip" href="tesseract.html">Tesseract</a></div>
+        <h2 id="sec-related" class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="mod-link-tag" href="enderstorage.html">EnderStorage →</a><a class="mod-link-tag" href="entangled.html">Entangled →</a><a class="mod-link-tag" href="fluxnetworks.html">Flux Networks →</a><a class="mod-link-tag" href="ftbfiltersystem.html">FTB Filter System →</a><a class="mod-link-tag" href="laserio.html">LaserIO →</a><a class="mod-link-tag" href="logisticsnetworks.html">LogisticsNetworks →</a><a class="mod-link-tag" href="moderndynamics.html">Modern Dynamics →</a><a class="mod-link-tag" href="modernindustrialrouters.html">Modern Industrial Routers →</a><a class="mod-link-tag" href="modularrouters.html">Modular Routers →</a><a class="mod-link-tag" href="pipe_connector.html">Pipe Connector →</a><a class="mod-link-tag" href="pipez.html">Pipez →</a><a class="mod-link-tag" href="tesseract.html">Tesseract →</a></div>
 
     <footer>
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
-  <script src="../assets/app.js"></script>
+  <script src="../assets/app.js" defer></script>
 </body>
 </html>

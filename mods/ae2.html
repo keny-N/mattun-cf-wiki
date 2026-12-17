@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Applied Energistics 2 | Craftoria MOD完全ガイド</title>
+  <script>(function(){try{var t=localStorage.getItem('craftoria-theme');if(t){document.documentElement.setAttribute('data-theme',t);}else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches){document.documentElement.setAttribute('data-theme','light');}}catch(e){}})();</script>
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -13,22 +14,21 @@
         <span class="brand-badge">Craftoria 1.21.1</span>
         <span>MOD完全攻略Wiki</span>
       </a>
-      <div class="topbar-actions">
-        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
-        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
-        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
-      </div>
+      <nav class="topbar-nav" aria-label="メインナビゲーション">
+        <a href="../index.html" aria-current="page" class="nav-link active">🏠 MOD一覧</a><a href="../useful.html" class="nav-link">✨ 便利機能・逆引き</a><a href="../party.html" class="nav-link">👥 マルチ＆職業診断</a><a href="../inventory.html" class="nav-link">📦 拠点在庫</a>
+        <button id="theme-toggle" class="btn" type="button" aria-label="表示テーマ切り替え">☀️ ライト</button>
+      </nav>
     </div>
   </header>
 
   <main class="container">
-    <nav class="breadcrumb"><a href="../index.html">トップ</a> / AE2（デジタル倉庫）関連 / <strong>Applied Energistics 2</strong></nav>
+    <nav class="breadcrumb" aria-label="パンくずリスト"><a href="../index.html">トップ</a> / AE2（デジタル倉庫）関連 / <strong>Applied Energistics 2</strong></nav>
 
     <section class="mod-hero">
       <span class="badge">AE2（デジタル倉庫）関連</span>
       <h1>Applied Energistics 2</h1>
-      <p style="margin:0.35rem 0 0;color:var(--text-muted);">あらゆるアイテム・液体・エネルギー・魔力をデータ化して管理し、高速検索と自動クラフトを実現するデジタル倉庫MOD</p>
-      <div style="display:flex;flex-wrap:wrap;gap:0.55rem;margin-top:1rem;"><a class="btn" style="border-color:var(--accent);color:var(--accent);font-weight:600;" href="https://appliedenergistics.org" target="_blank" rel="noopener noreferrer">🔗 公式ページ / MOD元リンク ↗</a><a class="btn" href="https://github.com/AppliedEnergistics/Applied-Energistics-2/issues" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=Applied+Energistics+2" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=Applied+Energistics+2" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
+      <p class="mod-hero-sub">あらゆるアイテム・液体・エネルギー・魔力をデータ化して管理し、高速検索と自動クラフトを実現するデジタル倉庫MOD</p>
+      <div class="mod-external-links"><a class="btn btn-primary" href="https://appliedenergistics.org" target="_blank" rel="noopener noreferrer">🔗 公式ページ / MOD元リンク ↗</a><a class="btn" href="https://github.com/AppliedEnergistics/Applied-Energistics-2/issues" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=Applied+Energistics+2" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=Applied+Energistics+2" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
       <div class="mod-meta-grid">
         <div class="meta-item"><span>MOD ID</span><code>ae2</code></div>
         <div class="meta-item"><span>バージョン</span><code>19.2.17</code></div>
@@ -38,16 +38,17 @@
       </div>
     </section>
 
+    <nav class="toc-bar" aria-label="ページ内目次"><span class="toc-label">目次：</span><a class="toc-link" href="#sec-diagram">🗺️ 進行図解</a><a class="toc-link" href="#sec-steps">📖 進め方</a><a class="toc-link" href="#sec-quests">📜 クエスト (12)</a><a class="toc-link" href="#sec-recipes">🛠️ 実レシピ (0)</a><a class="toc-link" href="#sec-related">🔗 関連MOD</a></nav>
     
-        <h2 class="section-title">システム構成・進行フロー図解</h2>
+        <h2 id="sec-diagram" class="section-title">システム構成・進行フロー図解</h2>
         <div class="diagram-box">
-          <a href="../assets/diagrams/ae2.png" target="_blank" title="クリックで原寸画像を開く">
+          <a href="../assets/diagrams/ae2.png" target="_blank" rel="noopener noreferrer" title="クリックで原寸画像を開く">
             <img class="diagram-img" src="../assets/diagrams/ae2.png" alt="Applied Energistics 2 進行・システム図解">
           </a>
           <p class="diagram-caption">画像をクリックすると原寸サイズで表示・保存できます（Discord等での共有にも便利です）</p>
         </div>
     
-        <h2 class="section-title">段階別の進め方ガイド</h2>
+        <h2 id="sec-steps" class="section-title">段階別の進め方ガイド</h2>
         <div class="steps-grid">
             <div class="step-card">
               <span class="step-num">STAGE 1</span>
@@ -67,23 +68,23 @@
             <div class="step-card">
               <span class="step-num">STAGE 4</span>
               <h3>STEP 4：MEコントローラーと自動クラフト</h3>
-              <ul><li>機器が8台を超えたら「MEコントローラー」を設置し、高密度ケーブル（32チャンネル）で分岐配線する。</li><li>「クラフトストレージ＋コプロセッサ」でCPUを組み、「パターンプロバイダー＋分子組立室」にレシピを登録するとワンクリック自動クラフトが完成。</li><li>`AE2WTLib` や `ExtendedAE` を使うと、どこからでもアクセスできる無限無線ターミナルや超高速自動クラフトへ発展可能。</li></ul>
+              <ul><li>機器が8台を超えたら「MEコントローラー」を設置し、高密度ケーブル（32チャンネル）で分岐配線する。</li><li>「クラフトストレージ＋コプロセッサ」でCPUを組み、「パターンプロバイダー＋分子組立室」にレシピを登録するとワンクリック自動クラフトが完成。</li><li><code>AE2WTLib</code> や <code>ExtendedAE</code> を使うと、どこからでもアクセスできる無限無線ターミナルや超高速自動クラフトへ発展可能。</li></ul>
             </div></div>
-        <div class="notice-banner"><strong>Craftoriaでの攻略ヒント：</strong><ul><li>1種類の大量アイテム（丸石・原木等）は `Functional Storage` のドロワーに保管し、AE2の「ストレージバス」で繋ぐとセル容量を節約できます。</li><li>チャンネル管理が分かりにくいときは `AE2NetworkAnalyzer` ツールで可視化できます。</li></ul></div>
+        <div class="notice-banner"><strong>Craftoriaでの攻略ヒント：</strong><ul><li>1種類の大量アイテム（丸石・原木等）は <code>Functional Storage</code> のドロワーに保管し、AE2の「ストレージバス」で繋ぐとセル容量を節約できます。</li><li>チャンネル管理が分かりにくいときは <code>AE2NetworkAnalyzer</code> ツールで可視化できます。</li></ul></div>
     
-        <h2 class="section-title">FTB Quests 収録クエスト（一部抜粋）</h2>
+        <h2 id="sec-quests" class="section-title">FTB Quests 収録クエスト（一部抜粋）</h2>
         <div class="quest-list"><div class="quest-card"><h4>1kストレージコンポーネント</h4><p>ロジックプロセッサ、、いくらかのレッドストーン、、およびいくらかのクォーツガラス、で製作されました。 MEストレージコンポーネントは、すべてのアイテムを保管するための第一歩です。</p></div><div class="quest-card"><h4>4kストレージコンポーネント</h4><p>そのストレージ容量を4倍にするってこと？</p></div><div class="quest-card"><h4>16kストレージコンポーネント</h4><p>また4倍！ノリに乗ってるな！</p></div><div class="quest-card"><h4>64kストレージコンポーネント</h4><p>近いうちにQuarryを持つ予定はある？</p></div><div class="quest-card"><h4>256kストレージコンポーネント</h4><p>あのバイオーム丸ごと、お前のMEストレージに消えちまいそうだな……</p></div><div class="quest-card"><h4>MEプレーンズ</h4><p>The 消滅平面は、ブロックを破壊し、およびの目の前にあるアイテムを拾い上げます。</p></div><div class="quest-card"><h4>基本カード</h4><p>ベーシックカード は、アップグレード をクラフトするための素材です。</p></div><div class="quest-card"><h4>基本アップグレード</h4><p>Capacity Card は、Busesのフィルタースロット数を増加させます。</p></div><div class="quest-card"><h4>サータスクォーツ</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>チャージド・サータス</h4><p>パワード充電器を使用して、サータスクォーツクリスタルを充電してください。</p></div><div class="quest-card"><h4>充電器</h4><p>Chargerを製作し、Vibration Chamberや他MODの発電機で電力を供給しましょう。</p></div><div class="quest-card"><h4>芽生えブロック</h4><p>Budding Certusは隕石の中から見つかるほか、自作することも可能です。budding blockを作製する際には、Damaged、Chipped、Flawed、Flawlessというティアが存在します。これらを破壊すると、1段階ダウングレードされます。 -Harvestingの際、Budding Block にSilktouch Enchantment を使用すると、それをdowngradingすることなくブロックを入手できま</p></div></div>
     
-        <h2 class="section-title">実レシピ一覧</h2>
+        <h2 id="sec-recipes" class="section-title">実レシピ一覧</h2>
         <div class="empty-state">このMOD本体（JAR）には標準JSON形式のクラフトレシピが含まれていません（システム変更・UI・ライブラリ・ワールド生成系MODなど）。</div>
     
-        <h2 class="section-title">同じカテゴリの関連MOD</h2>
-        <div class="filter-chips"><a class="chip" href="advanced_ae.html">Advanced AE</a><a class="chip" href="ae2importexportcard.html">AE2 Import Export Card</a><a class="chip" href="ae2tb.html">AE2 Tangible Bookmarks</a><a class="chip" href="wcwt.html">AE2 WCWT</a><a class="chip" href="ae2ct.html">AE2:Crafting Tree</a><a class="chip" href="ae2netanalyser.html">AE2NetworkAnalyzer</a><a class="chip" href="ae2wtlib.html">AE2WTLib</a><a class="chip" href="appliedsticks.html">Applied Construction Sticks</a><a class="chip" href="appmek.html">Applied Mekanistics</a><a class="chip" href="appliedpneumatics.html">Applied Pneumatics</a><a class="chip" href="apprep.html">Applied Replicatics</a><a class="chip" href="appflux.html">AppliedFlux</a></div>
+        <h2 id="sec-related" class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="mod-link-tag" href="advanced_ae.html">Advanced AE →</a><a class="mod-link-tag" href="ae2importexportcard.html">AE2 Import Export Card →</a><a class="mod-link-tag" href="ae2tb.html">AE2 Tangible Bookmarks →</a><a class="mod-link-tag" href="wcwt.html">AE2 WCWT →</a><a class="mod-link-tag" href="ae2ct.html">AE2:Crafting Tree →</a><a class="mod-link-tag" href="ae2netanalyser.html">AE2NetworkAnalyzer →</a><a class="mod-link-tag" href="ae2wtlib.html">AE2WTLib →</a><a class="mod-link-tag" href="appliedsticks.html">Applied Construction Sticks →</a><a class="mod-link-tag" href="appmek.html">Applied Mekanistics →</a><a class="mod-link-tag" href="appliedpneumatics.html">Applied Pneumatics →</a><a class="mod-link-tag" href="apprep.html">Applied Replicatics →</a><a class="mod-link-tag" href="appflux.html">AppliedFlux →</a></div>
 
     <footer>
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
-  <script src="../assets/app.js"></script>
+  <script src="../assets/app.js" defer></script>
 </body>
 </html>

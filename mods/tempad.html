@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Tempad | Craftoria MOD完全ガイド</title>
+  <script>(function(){try{var t=localStorage.getItem('craftoria-theme');if(t){document.documentElement.setAttribute('data-theme',t);}else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches){document.documentElement.setAttribute('data-theme','light');}}catch(e){}})();</script>
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -13,22 +14,21 @@
         <span class="brand-badge">Craftoria 1.21.1</span>
         <span>MOD完全攻略Wiki</span>
       </a>
-      <div class="topbar-actions">
-        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
-        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
-        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
-      </div>
+      <nav class="topbar-nav" aria-label="メインナビゲーション">
+        <a href="../index.html" aria-current="page" class="nav-link active">🏠 MOD一覧</a><a href="../useful.html" class="nav-link">✨ 便利機能・逆引き</a><a href="../party.html" class="nav-link">👥 マルチ＆職業診断</a><a href="../inventory.html" class="nav-link">📦 拠点在庫</a>
+        <button id="theme-toggle" class="btn" type="button" aria-label="表示テーマ切り替え">☀️ ライト</button>
+      </nav>
     </div>
   </header>
 
   <main class="container">
-    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 移動・テレポート / <strong>Tempad</strong></nav>
+    <nav class="breadcrumb" aria-label="パンくずリスト"><a href="../index.html">トップ</a> / 移動・テレポート / <strong>Tempad</strong></nav>
 
     <section class="mod-hero">
-      <span class="badge">移動・テレポート</span>
+      <span class="badge badge-amber">移動・テレポート</span>
       <h1>Tempad</h1>
-      <p style="margin:0.35rem 0 0;color:var(--text-muted);">任意の座標を登録し、どこからでも次元を超えてポータルを開ける転送デバイス</p>
-      <div style="display:flex;flex-wrap:wrap;gap:0.55rem;margin-top:1rem;"><a class="btn" style="border-color:var(--accent);color:var(--accent);font-weight:600;" href="https://modrinth.com/mod/tempad" target="_blank" rel="noopener noreferrer">🔗 公式ページ / MOD元リンク ↗</a><a class="btn" href="https://github.com/terrarium-earth/Tempad/issues" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=Tempad" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=Tempad" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
+      <p class="mod-hero-sub">任意の座標を登録し、どこからでも次元を超えてポータルを開ける転送デバイス</p>
+      <div class="mod-external-links"><a class="btn btn-primary" href="https://modrinth.com/mod/tempad" target="_blank" rel="noopener noreferrer">🔗 公式ページ / MOD元リンク ↗</a><a class="btn" href="https://github.com/terrarium-earth/Tempad/issues" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=Tempad" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=Tempad" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
       <div class="mod-meta-grid">
         <div class="meta-item"><span>MOD ID</span><code>tempad</code></div>
         <div class="meta-item"><span>バージョン</span><code>3.0.4</code></div>
@@ -38,19 +38,20 @@
       </div>
     </section>
 
+    <nav class="toc-bar" aria-label="ページ内目次"><span class="toc-label">目次：</span><a class="toc-link" href="#sec-recipes">🛠️ 実レシピ (20)</a><a class="toc-link" href="#sec-related">🔗 関連MOD</a></nav>
     
     
     
     
-        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 20 / 57 件</span></h2>
-        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 57 件のうち、代表的な 20 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <h2 id="sec-recipes" class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 20 / 57 件</span></h2>
+        <p class="recipe-note">MOD本体から抽出した全 57 件のうち代表的な 20 件を掲載（未掲載レシピはゲーム内のEMIで確認できます）</p>
         <div class="controls">
-          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
-          <span class="stat-pill">表示中：<strong id="recipe-visible-count">20</strong> 件</span>
+          <input id="recipe-search" class="search-input" type="search" aria-label="抽出済みレシピを検索" placeholder="抽出済み 20 件から検索（スペース区切りAND検索可：例 鉄 インゴット）…">
+          <span class="stat-pill" aria-live="polite">表示中：<strong id="recipe-visible-count">20</strong> 件</span>
         </div>
-        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (13)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (6)</button><button class="chip type-chip" data-type="Create: ミキサー">Create: ミキサー (1)</button></div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="作業台（定形）" aria-pressed="false">作業台（定形） (13)</button><button class="chip type-chip" data-type="作業台（不定形）" aria-pressed="false">作業台（不定形） (6)</button><button class="chip type-chip" data-type="Create: ミキサー" aria-pressed="false">Create: ミキサー (1)</button></div>
         <div id="recipe-grid" class="recipe-grid">
-    <article id="recipe-tempad" class="recipe-card" data-type="作業台（定形）" data-search="テンパド tempad:tempad 作業台（定形） #glass blocks/tinted #glass blocks/tinted #glass blocks/tinted クォーツ エンダーパール redstone lamp タイムスチール クロノンバッテリー タイムスチール">
+    <article id="recipe-tempad" class="recipe-card" data-type="作業台（定形）" data-search="テンパド tempad:tempad 作業台（定形） ダークガラスビューアー 等 ダークガラスビューアー 等 ダークガラスビューアー 等 クォーツ エンダーパール redstone lamp タイムスチール クロノンバッテリー タイムスチール">
       <div class="recipe-head">
         <span class="recipe-result-name" title="tempad:tempad">テンパド</span>
         <span class="badge">作業台（定形）</span>
@@ -78,7 +79,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-chronomark" class="recipe-card" data-type="作業台（定形）" data-search="クロノマーク tempad:chronomark 作業台（定形） 鉄インゴット #glass blocks/tinted 鉄インゴット タイムスチール エンダーパール タイムスチール 鉄インゴット #storage blocks/iron 鉄インゴット">
+    <article id="recipe-chronomark" class="recipe-card" data-type="作業台（定形）" data-search="クロノマーク tempad:chronomark 作業台（定形） 鉄インゴット ダークガラスビューアー 等 鉄インゴット タイムスチール エンダーパール タイムスチール 鉄インゴット 鉄ブロック 等 鉄インゴット">
       <div class="recipe-head">
         <span class="recipe-result-name" title="tempad:chronomark">クロノマーク</span>
         <span class="badge">作業台（定形）</span>
@@ -106,7 +107,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-chronometer" class="recipe-card" data-type="作業台（定形）" data-search="クロノメーター tempad:chronometer 作業台（定形） #glass blocks/tinted タイムスチール 時計 タイムスチール クロノンバッテリー">
+    <article id="recipe-chronometer" class="recipe-card" data-type="作業台（定形）" data-search="クロノメーター tempad:chronometer 作業台（定形） ダークガラスビューアー 等 タイムスチール 時計 タイムスチール クロノンバッテリー">
       <div class="recipe-head">
         <span class="recipe-result-name" title="tempad:chronometer">クロノメーター</span>
         <span class="badge">作業台（定形）</span>
@@ -120,7 +121,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-workstation" class="recipe-card" data-type="作業台（定形）" data-search="ワークステーション tempad:workstation 作業台（定形） #glass blocks/tinted #glass blocks/tinted 銅インゴット 銅インゴット 銅インゴット タイムスチール クォーツ タイムスチール">
+    <article id="recipe-workstation" class="recipe-card" data-type="作業台（定形）" data-search="ワークステーション tempad:workstation 作業台（定形） ダークガラスビューアー 等 ダークガラスビューアー 等 銅インゴット 銅インゴット 銅インゴット タイムスチール クォーツ タイムスチール">
       <div class="recipe-head">
         <span class="recipe-result-name" title="tempad:workstation">ワークステーション</span>
         <span class="badge">作業台（定形）</span>
@@ -148,7 +149,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-time_twister" class="recipe-card" data-type="作業台（定形）" data-search="タイムツイスター tempad:time_twister 作業台（定形） タイムスチール #glass blocks/tinted クロノンバッテリー エンダーパール #glass blocks/tinted タイムスチール #glass blocks/tinted">
+    <article id="recipe-time_twister" class="recipe-card" data-type="作業台（定形）" data-search="タイムツイスター tempad:time_twister 作業台（定形） タイムスチール ダークガラスビューアー 等 クロノンバッテリー エンダーパール ダークガラスビューアー 等 タイムスチール ダークガラスビューアー 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="tempad:time_twister">タイムツイスター</span>
         <span class="badge">作業台（定形）</span>
@@ -176,7 +177,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-timedoor_marker" class="recipe-card" data-type="作業台（定形）" data-search="タイムドアマーカー tempad:timedoor_marker 作業台（定形） 鉄インゴット 透明ガラス 鉄インゴット 鉄インゴット エンダーパール 鉄インゴット 鉄インゴット #storage blocks/iron 鉄インゴット">
+    <article id="recipe-timedoor_marker" class="recipe-card" data-type="作業台（定形）" data-search="タイムドアマーカー tempad:timedoor_marker 作業台（定形） 鉄インゴット 透明ガラス 鉄インゴット 鉄インゴット エンダーパール 鉄インゴット 鉄インゴット 鉄ブロック 等 鉄インゴット">
       <div class="recipe-head">
         <span class="recipe-result-name" title="tempad:timedoor_marker">タイムドアマーカー</span>
         <span class="badge">作業台（定形）</span>
@@ -190,7 +191,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-screening_device" class="recipe-card" data-type="作業台（定形）" data-search="選別装置 tempad:screening_device 作業台（定形） #glass blocks/tinted エメラルド コンパス レッドストーン タイムスチール">
+    <article id="recipe-screening_device" class="recipe-card" data-type="作業台（定形）" data-search="選別装置 tempad:screening_device 作業台（定形） ダークガラスビューアー 等 エメラルド コンパス レッドストーン タイムスチール">
       <div class="recipe-head">
         <span class="recipe-result-name" title="tempad:screening_device">選別装置</span>
         <span class="badge">作業台（定形）</span>
@@ -218,7 +219,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-timedoor_projector" class="recipe-card" data-type="作業台（定形）" data-search="タイムドア・プロジェクター tempad:timedoor_projector 作業台（定形） 銅インゴット 銅インゴット 透明ガラス エンダーパール クロノンセル #storage blocks/iron #storage blocks/iron #storage blocks/iron">
+    <article id="recipe-timedoor_projector" class="recipe-card" data-type="作業台（定形）" data-search="タイムドア・プロジェクター tempad:timedoor_projector 作業台（定形） 銅インゴット 銅インゴット 透明ガラス エンダーパール クロノンセル 鉄ブロック 等 鉄ブロック 等 鉄ブロック 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="tempad:timedoor_projector">タイムドア・プロジェクター</span>
         <span class="badge">作業台（定形）</span>
@@ -317,13 +318,13 @@
         </div>
     </article></div>
     
-        <h2 class="section-title">同じカテゴリの関連MOD</h2>
-        <div class="filter-chips"><a class="chip" href="bridgingmod.html">Bridging Mod</a><a class="chip" href="create_hypertube.html">Create Hypertube</a><a class="chip" href="immersive_aircraft.html">Immersive Aircraft</a><a class="chip" href="jumpoverfences.html">Jump Over Fences</a><a class="chip" href="jumpboat.html">Jumpy Boats</a><a class="chip" href="naturescompass.html">Nature&#x27;s Compass</a><a class="chip" href="netherportalfix.html">NetherPortalFix</a><a class="chip" href="waystones.html">Waystones</a></div>
+        <h2 id="sec-related" class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="mod-link-tag" href="bridgingmod.html">Bridging Mod →</a><a class="mod-link-tag" href="create_hypertube.html">Create Hypertube →</a><a class="mod-link-tag" href="immersive_aircraft.html">Immersive Aircraft →</a><a class="mod-link-tag" href="jumpoverfences.html">Jump Over Fences →</a><a class="mod-link-tag" href="jumpboat.html">Jumpy Boats →</a><a class="mod-link-tag" href="naturescompass.html">Nature&#x27;s Compass →</a><a class="mod-link-tag" href="netherportalfix.html">NetherPortalFix →</a><a class="mod-link-tag" href="waystones.html">Waystones →</a></div>
 
     <footer>
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
-  <script src="../assets/app.js"></script>
+  <script src="../assets/app.js" defer></script>
 </body>
 </html>

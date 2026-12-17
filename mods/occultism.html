@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Occultism | Craftoria MOD完全ガイド</title>
+  <script>(function(){try{var t=localStorage.getItem('craftoria-theme');if(t){document.documentElement.setAttribute('data-theme',t);}else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches){document.documentElement.setAttribute('data-theme','light');}}catch(e){}})();</script>
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -13,22 +14,21 @@
         <span class="brand-badge">Craftoria 1.21.1</span>
         <span>MOD完全攻略Wiki</span>
       </a>
-      <div class="topbar-actions">
-        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
-        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
-        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
-      </div>
+      <nav class="topbar-nav" aria-label="メインナビゲーション">
+        <a href="../index.html" aria-current="page" class="nav-link active">🏠 MOD一覧</a><a href="../useful.html" class="nav-link">✨ 便利機能・逆引き</a><a href="../party.html" class="nav-link">👥 マルチ＆職業診断</a><a href="../inventory.html" class="nav-link">📦 拠点在庫</a>
+        <button id="theme-toggle" class="btn" type="button" aria-label="表示テーマ切り替え">☀️ ライト</button>
+      </nav>
     </div>
   </header>
 
   <main class="container">
-    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 魔法 / <strong>Occultism</strong></nav>
+    <nav class="breadcrumb" aria-label="パンくずリスト"><a href="../index.html">トップ</a> / 魔法 / <strong>Occultism</strong></nav>
 
     <section class="mod-hero">
-      <span class="badge">魔法</span>
+      <span class="badge badge-purple">魔法</span>
       <h1>Occultism</h1>
-      <p style="margin:0.35rem 0 0;color:var(--text-muted);">ガイドブックとチョークの魔法陣で精霊・悪魔を召喚し、鉱石倍化・異次元倉庫・自動採掘を行うオカルトMOD</p>
-      <div style="display:flex;flex-wrap:wrap;gap:0.55rem;margin-top:1rem;"><a class="btn" style="border-color:var(--accent);color:var(--accent);font-weight:600;" href="https://www.curseforge.com/minecraft/mc-mods/occultism" target="_blank" rel="noopener noreferrer">🔗 公式ページ / MOD元リンク ↗</a><a class="btn" href="https://github.com/klikli-dev/occultism/issues" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=Occultism" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=Occultism" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
+      <p class="mod-hero-sub">ガイドブックとチョークの魔法陣で精霊・悪魔を召喚し、鉱石倍化・異次元倉庫・自動採掘を行うオカルトMOD</p>
+      <div class="mod-external-links"><a class="btn btn-primary" href="https://www.curseforge.com/minecraft/mc-mods/occultism" target="_blank" rel="noopener noreferrer">🔗 公式ページ / MOD元リンク ↗</a><a class="btn" href="https://github.com/klikli-dev/occultism/issues" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=Occultism" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=Occultism" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
       <div class="mod-meta-grid">
         <div class="meta-item"><span>MOD ID</span><code>occultism</code></div>
         <div class="meta-item"><span>バージョン</span><code>1.224.4</code></div>
@@ -38,16 +38,17 @@
       </div>
     </section>
 
+    <nav class="toc-bar" aria-label="ページ内目次"><span class="toc-label">目次：</span><a class="toc-link" href="#sec-diagram">🗺️ 進行図解</a><a class="toc-link" href="#sec-steps">📖 進め方</a><a class="toc-link" href="#sec-quests">📜 クエスト (12)</a><a class="toc-link" href="#sec-recipes">🛠️ 実レシピ (80)</a><a class="toc-link" href="#sec-related">🔗 関連MOD</a></nav>
     
-        <h2 class="section-title">システム構成・進行フロー図解</h2>
+        <h2 id="sec-diagram" class="section-title">システム構成・進行フロー図解</h2>
         <div class="diagram-box">
-          <a href="../assets/diagrams/occultism.png" target="_blank" title="クリックで原寸画像を開く">
+          <a href="../assets/diagrams/occultism.png" target="_blank" rel="noopener noreferrer" title="クリックで原寸画像を開く">
             <img class="diagram-img" src="../assets/diagrams/occultism.png" alt="Occultism 進行・システム図解">
           </a>
           <p class="diagram-caption">画像をクリックすると原寸サイズで表示・保存できます（Discord等での共有にも便利です）</p>
         </div>
     
-        <h2 class="section-title">段階別の進め方ガイド</h2>
+        <h2 id="sec-steps" class="section-title">段階別の進め方ガイド</h2>
         <div class="steps-grid">
             <div class="step-card">
               <span class="step-num">STAGE 1</span>
@@ -66,16 +67,16 @@
             </div></div>
         <div class="notice-banner"><strong>Craftoriaでの攻略ヒント：</strong><ul><li>ガイドブックの「ペンタクル（魔法陣）」ページからプレビュー表示を使うと、チョークの描き間違いを防げます。</li></ul></div>
     
-        <h2 class="section-title">FTB Quests 収録クエスト（一部抜粋）</h2>
+        <h2 id="sec-quests" class="section-title">FTB Quests 収録クエスト（一部抜粋）</h2>
         <div class="quest-list"><div class="quest-card"><h4>スピリットファイア</h4><p>Spiritfireは、一部のオブジェクトを別のものに変換できる特殊な炎です。 You can make some by throwing a Demon&#x27;s Dream fruit on the ground, and lighting it on fire. そこにthrow Andesiteを投げ入れるとOtherstoneが、Oak Saplingsを投げ入れるとOtherworld Saplingsが手に入ります。</p></div><div class="quest-card"><h4>ナイフ</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>アヴィアールの円環</h4><p>Aviar&#x27;s Circleは、最初に作成するペンタクルです。これはフォリオットを召喚するためのものです。配置方法については、『精霊辞典』を参照してください。</p></div><div class="quest-card"><h4>儀式：異界の苗木商人を召喚する</h4><p>Otherwoodの苗木の採取は手間がかかることがあります。不安定なので、サードアイを装備している間しか視認・採取できないためです。 This trade spirit fixes that little problem, by exchanging your unstable saplings with ones that need no Third Eye to interact with.</p></div><div class="quest-card"><h4>儀式：フォリオット・トランスポーターの召喚</h4><p>トランスポーター・スピリットは、予想通り、コンテナ間でアイテムを転送できます。これには次元ストレージや、その他のスピリットも含まれます。</p></div><div class="quest-card"><h4>儀式：アザーストーン商人の召喚</h4><p>Otherstoneトレーダーを使えば、Otherstoneの入手が格段に便利に、そして効率的になります。</p></div><div class="quest-card"><h4>儀式：フォリオット・きこりの召喚</h4><p>この精霊は、あなたに代わってfarming treesの世話をしてくれます。なんと、植え直しまで試みてくれるんですよ！</p></div><div class="quest-card"><h4>儀式：フォリオット・クラッシャー召喚</h4><p>クラッシャースピリッツ… crush もの。 主な用途はOreを粉砕することであり、これによりが（あるいは精霊のティアに応じてそれ以上）に倍増します。 しかし、クラッシャーは他にもいくつかのuniqueレシピを持っており、これらはより強力な精霊と接触するために必要なChalksを入手する上で不可欠です。</p></div><div class="quest-card"><h4>儀式：フォリオット・ジャニターの召喚</h4><p>清掃員の精霊は、アイテムを拾い上げ、それらをコンテナに収納することができます。。 他の精霊の産物を集めるのに特に重宝します。</p></div><div class="quest-card"><h4>悪魔のパートナーを召喚する</h4><p>デーモン・パートナーはあなたに仕え、寄り添ってくれる存在です。2つの形態があるので、両方召喚してみてはいかがでしょうか？</p></div><div class="quest-card"><h4>ストレージアクセス</h4><p>安定型ワームホールは、ストレージアクチュエータへの設置可能なアクセスポイントとして機能します。アイテムの出し入れはパイプで行えますが、ラグ対策のため、取り出しの際はトランスポータースピリットの使用が推奨されます。 The Storage Accessor is a simple device that lets you interface with your storage from far away. It has no range </p></div><div class="quest-card"><h4>オカルト用筆記具</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div></div>
     
-        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 80 / 1858 件</span></h2>
-        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 1858 件のうち、代表的な 80 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <h2 id="sec-recipes" class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 80 / 1858 件</span></h2>
+        <p class="recipe-note">MOD本体から抽出した全 1858 件のうち代表的な 80 件を掲載（未掲載レシピはゲーム内のEMIで確認できます）</p>
         <div class="controls">
-          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
-          <span class="stat-pill">表示中：<strong id="recipe-visible-count">80</strong> 件</span>
+          <input id="recipe-search" class="search-input" type="search" aria-label="抽出済みレシピを検索" placeholder="抽出済み 80 件から検索（スペース区切りAND検索可：例 鉄 インゴット）…">
+          <span class="stat-pill" aria-live="polite">表示中：<strong id="recipe-visible-count">80</strong> 件</span>
         </div>
-        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (13)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (13)</button><button class="chip type-chip" data-type="かまど精錬">かまど精錬 (13)</button><button class="chip type-chip" data-type="石切台">石切台 (13)</button><button class="chip type-chip" data-type="溶鉱炉">溶鉱炉 (11)</button><button class="chip type-chip" data-type="crystallize">crystallize (11)</button><button class="chip type-chip" data-type="crushing">crushing (4)</button><button class="chip type-chip" data-type="sawmill">sawmill (2)</button></div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="作業台（定形）" aria-pressed="false">作業台（定形） (13)</button><button class="chip type-chip" data-type="作業台（不定形）" aria-pressed="false">作業台（不定形） (13)</button><button class="chip type-chip" data-type="かまど精錬" aria-pressed="false">かまど精錬 (13)</button><button class="chip type-chip" data-type="石切台" aria-pressed="false">石切台 (13)</button><button class="chip type-chip" data-type="溶鉱炉" aria-pressed="false">溶鉱炉 (11)</button><button class="chip type-chip" data-type="crystallize" aria-pressed="false">crystallize (11)</button><button class="chip type-chip" data-type="crushing" aria-pressed="false">crushing (4)</button><button class="chip type-chip" data-type="sawmill" aria-pressed="false">sawmill (2)</button></div>
         <div id="recipe-grid" class="recipe-grid">
     <article id="recipe-storage_controller" class="recipe-card" data-type="作業台（定形）" data-search="異次元ストレージ駆動装置 occultism:storage_controller 作業台（定形） 異次元クリスタルマトリックス ストレージ駆動装置の台座">
       <div class="recipe-head">
@@ -119,7 +120,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-lenses" class="recipe-card" data-type="作業台（定形）" data-search="ガラスレンズ occultism:lenses 作業台（定形） #glass panes #glass panes #glass panes #glass panes 妖霊同調ジェム #glass panes #glass panes #glass panes #glass panes">
+    <article id="recipe-lenses" class="recipe-card" data-type="作業台（定形）" data-search="ガラスレンズ occultism:lenses 作業台（定形） タイルガラス板 等 タイルガラス板 等 タイルガラス板 等 タイルガラス板 等 妖霊同調ジェム タイルガラス板 等 タイルガラス板 等 タイルガラス板 等 タイルガラス板 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="occultism:lenses">ガラスレンズ</span>
         <span class="badge">作業台（定形）</span>
@@ -133,7 +134,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-lens_frame" class="recipe-card" data-type="作業台（定形）" data-search="レンズフレーム occultism:lens_frame 作業台（定形） 異界岩 異界岩 異界岩 #ingots/silver #dyes/white #ingots/silver 異界岩 異界岩 異界岩">
+    <article id="recipe-lens_frame" class="recipe-card" data-type="作業台（定形）" data-search="レンズフレーム occultism:lens_frame 作業台（定形） 異界岩 異界岩 異界岩 silver ingot 等 flowing white dye 等 silver ingot 等 異界岩 異界岩 異界岩">
       <div class="recipe-head">
         <span class="recipe-result-name" title="occultism:lens_frame">レンズフレーム</span>
         <span class="badge">作業台（定形）</span>
@@ -147,7 +148,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-lens_frame-2" class="recipe-card" data-type="作業台（定形）" data-search="レンズフレーム occultism:lens_frame 作業台（定形） 異界石 異界石 異界石 #ingots/silver #ingots/silver 異界石 異界石 異界石">
+    <article id="recipe-lens_frame-2" class="recipe-card" data-type="作業台（定形）" data-search="レンズフレーム occultism:lens_frame 作業台（定形） 異界石 異界石 異界石 silver ingot 等 silver ingot 等 異界石 異界石 異界石">
       <div class="recipe-head">
         <span class="recipe-result-name" title="occultism:lens_frame">レンズフレーム</span>
         <span class="badge">作業台（定形）</span>
@@ -161,7 +162,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-large_candle" class="recipe-card" data-type="作業台（定形）" data-search="大きなろうそく occultism:large_candle 作業台（定形） 糸 #tallow">
+    <article id="recipe-large_candle" class="recipe-card" data-type="作業台（定形）" data-search="大きなろうそく occultism:large_candle 作業台（定形） 糸 獣脂 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="occultism:large_candle">大きなろうそく</span>
         <span class="badge">作業台（定形）</span>
@@ -175,7 +176,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-silver_block" class="recipe-card" data-type="作業台（定形）" data-search="銀ブロック occultism:silver_block 作業台（定形） #ingots/silver #ingots/silver #ingots/silver #ingots/silver #ingots/silver #ingots/silver #ingots/silver #ingots/silver #ingots/silver">
+    <article id="recipe-silver_block" class="recipe-card" data-type="作業台（定形）" data-search="銀ブロック occultism:silver_block 作業台（定形） silver ingot 等 silver ingot 等 silver ingot 等 silver ingot 等 silver ingot 等 silver ingot 等 silver ingot 等 silver ingot 等 silver ingot 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="occultism:silver_block">銀ブロック</span>
         <span class="badge">作業台（定形）</span>
@@ -189,7 +190,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-silver_ingot" class="recipe-card" data-type="作業台（定形）" data-search="銀インゴット occultism:silver_ingot 作業台（定形） #nuggets/silver #nuggets/silver #nuggets/silver #nuggets/silver #nuggets/silver #nuggets/silver #nuggets/silver #nuggets/silver #nuggets/silver">
+    <article id="recipe-silver_ingot" class="recipe-card" data-type="作業台（定形）" data-search="銀インゴット occultism:silver_ingot 作業台（定形） silver nugget 等 silver nugget 等 silver nugget 等 silver nugget 等 silver nugget 等 silver nugget 等 silver nugget 等 silver nugget 等 silver nugget 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="occultism:silver_ingot">銀インゴット</span>
         <span class="badge">作業台（定形）</span>
@@ -203,7 +204,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-spirit_torch" class="recipe-card" data-type="作業台（定形）" data-search="妖霊の松明 occultism:spirit_torch 作業台（定形） 石炭 / 木炭 #crops/datura 棒">
+    <article id="recipe-spirit_torch" class="recipe-card" data-type="作業台（定形）" data-search="妖霊の松明 occultism:spirit_torch 作業台（定形） 石炭 / 木炭 デーモンズドリームフルーツ 等 棒">
       <div class="recipe-head">
         <span class="recipe-result-name" title="occultism:spirit_torch">妖霊の松明</span>
         <span class="badge">作業台（定形）</span>
@@ -231,7 +232,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-iesnium_block" class="recipe-card" data-type="作業台（定形）" data-search="イエスニウムブロック occultism:iesnium_block 作業台（定形） #ingots/iesnium #ingots/iesnium #ingots/iesnium #ingots/iesnium #ingots/iesnium #ingots/iesnium #ingots/iesnium #ingots/iesnium #ingots/iesnium">
+    <article id="recipe-iesnium_block" class="recipe-card" data-type="作業台（定形）" data-search="イエスニウムブロック occultism:iesnium_block 作業台（定形） イエスニウムインゴット 等 イエスニウムインゴット 等 イエスニウムインゴット 等 イエスニウムインゴット 等 イエスニウムインゴット 等 イエスニウムインゴット 等 イエスニウムインゴット 等 イエスニウムインゴット 等 イエスニウムインゴット 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="occultism:iesnium_block">イエスニウムブロック</span>
         <span class="badge">作業台（定形）</span>
@@ -245,7 +246,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-iesnium_ingot" class="recipe-card" data-type="作業台（定形）" data-search="イエスニウムインゴット occultism:iesnium_ingot 作業台（定形） #nuggets/iesnium #nuggets/iesnium #nuggets/iesnium #nuggets/iesnium #nuggets/iesnium #nuggets/iesnium #nuggets/iesnium #nuggets/iesnium #nuggets/iesnium">
+    <article id="recipe-iesnium_ingot" class="recipe-card" data-type="作業台（定形）" data-search="イエスニウムインゴット occultism:iesnium_ingot 作業台（定形） イエスニウム塊 等 イエスニウム塊 等 イエスニウム塊 等 イエスニウム塊 等 イエスニウム塊 等 イエスニウム塊 等 イエスニウム塊 等 イエスニウム塊 等 イエスニウム塊 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="occultism:iesnium_ingot">イエスニウムインゴット</span>
         <span class="badge">作業台（定形）</span>
@@ -1064,13 +1065,13 @@
         </div>
     </article></div>
     
-        <h2 class="section-title">同じカテゴリの関連MOD</h2>
-        <div class="filter-chips"><a class="chip" href="animusnv.html">Animus: NeoVitae</a><a class="chip" href="ars_additions.html">Ars Additions</a><a class="chip" href="ars_controle.html">Ars Controle</a><a class="chip" href="ars_creo.html">Ars Creo</a><a class="chip" href="ars_elemancy.html">Ars Elemancy</a><a class="chip" href="ars_elemental.html">Ars Elemental</a><a class="chip" href="ars_musique.html">Ars Musique</a><a class="chip" href="ars_nouveau.html">Ars Nouveau</a><a class="chip" href="ars_ocultas.html">Ars Ocultas</a><a class="chip" href="ars_technica.html">Ars Technica</a><a class="chip" href="ars_unification.html">Ars Unification</a><a class="chip" href="ars_zero.html">Ars Zero</a></div>
+        <h2 id="sec-related" class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="mod-link-tag" href="animusnv.html">Animus: NeoVitae →</a><a class="mod-link-tag" href="ars_additions.html">Ars Additions →</a><a class="mod-link-tag" href="ars_controle.html">Ars Controle →</a><a class="mod-link-tag" href="ars_creo.html">Ars Creo →</a><a class="mod-link-tag" href="ars_elemancy.html">Ars Elemancy →</a><a class="mod-link-tag" href="ars_elemental.html">Ars Elemental →</a><a class="mod-link-tag" href="ars_musique.html">Ars Musique →</a><a class="mod-link-tag" href="ars_nouveau.html">Ars Nouveau →</a><a class="mod-link-tag" href="ars_ocultas.html">Ars Ocultas →</a><a class="mod-link-tag" href="ars_technica.html">Ars Technica →</a><a class="mod-link-tag" href="ars_unification.html">Ars Unification →</a><a class="mod-link-tag" href="ars_zero.html">Ars Zero →</a></div>
 
     <footer>
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
-  <script src="../assets/app.js"></script>
+  <script src="../assets/app.js" defer></script>
 </body>
 </html>

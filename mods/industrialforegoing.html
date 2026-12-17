@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Industrial Foregoing | Craftoria MOD完全ガイド</title>
+  <script>(function(){try{var t=localStorage.getItem('craftoria-theme');if(t){document.documentElement.setAttribute('data-theme',t);}else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches){document.documentElement.setAttribute('data-theme','light');}}catch(e){}})();</script>
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -13,22 +14,21 @@
         <span class="brand-badge">Craftoria 1.21.1</span>
         <span>MOD完全攻略Wiki</span>
       </a>
-      <div class="topbar-actions">
-        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
-        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
-        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
-      </div>
+      <nav class="topbar-nav" aria-label="メインナビゲーション">
+        <a href="../index.html" aria-current="page" class="nav-link active">🏠 MOD一覧</a><a href="../useful.html" class="nav-link">✨ 便利機能・逆引き</a><a href="../party.html" class="nav-link">👥 マルチ＆職業診断</a><a href="../inventory.html" class="nav-link">📦 拠点在庫</a>
+        <button id="theme-toggle" class="btn" type="button" aria-label="表示テーマ切り替え">☀️ ライト</button>
+      </nav>
     </div>
   </header>
 
   <main class="container">
-    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 技術・工業（機械・電力） / <strong>Industrial Foregoing</strong></nav>
+    <nav class="breadcrumb" aria-label="パンくずリスト"><a href="../index.html">トップ</a> / 技術・工業（機械・電力） / <strong>Industrial Foregoing</strong></nav>
 
     <section class="mod-hero">
       <span class="badge">技術・工業（機械・電力）</span>
       <h1>Industrial Foregoing</h1>
-      <p style="margin:0.35rem 0 0;color:var(--text-muted);">ラテックスとプラスチックを軸に、農業・牧畜・モブ処理・レーザー採掘まで幅広く自動化する工業MOD</p>
-      <div style="display:flex;flex-wrap:wrap;gap:0.55rem;margin-top:1rem;"><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=Industrial+Foregoing" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=Industrial+Foregoing" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
+      <p class="mod-hero-sub">ラテックスとプラスチックを軸に、農業・牧畜・モブ処理・レーザー採掘まで幅広く自動化する工業MOD</p>
+      <div class="mod-external-links"><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=Industrial+Foregoing" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=Industrial+Foregoing" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
       <div class="mod-meta-grid">
         <div class="meta-item"><span>MOD ID</span><code>industrialforegoing</code></div>
         <div class="meta-item"><span>バージョン</span><code>1.21-3.6.39</code></div>
@@ -38,16 +38,17 @@
       </div>
     </section>
 
+    <nav class="toc-bar" aria-label="ページ内目次"><span class="toc-label">目次：</span><a class="toc-link" href="#sec-diagram">🗺️ 進行図解</a><a class="toc-link" href="#sec-steps">📖 進め方</a><a class="toc-link" href="#sec-recipes">🛠️ 実レシピ (51)</a><a class="toc-link" href="#sec-related">🔗 関連MOD</a></nav>
     
-        <h2 class="section-title">システム構成・進行フロー図解</h2>
+        <h2 id="sec-diagram" class="section-title">システム構成・進行フロー図解</h2>
         <div class="diagram-box">
-          <a href="../assets/diagrams/industrialforegoing.png" target="_blank" title="クリックで原寸画像を開く">
+          <a href="../assets/diagrams/industrialforegoing.png" target="_blank" rel="noopener noreferrer" title="クリックで原寸画像を開く">
             <img class="diagram-img" src="../assets/diagrams/industrialforegoing.png" alt="Industrial Foregoing 進行・システム図解">
           </a>
           <p class="diagram-caption">画像をクリックすると原寸サイズで表示・保存できます（Discord等での共有にも便利です）</p>
         </div>
     
-        <h2 class="section-title">段階別の進め方ガイド</h2>
+        <h2 id="sec-steps" class="section-title">段階別の進め方ガイド</h2>
         <div class="steps-grid">
             <div class="step-card">
               <span class="step-num">STAGE 1</span>
@@ -64,18 +65,18 @@
               <h3>STEP 3：農業・モブ処理・レーザー採掘</h3>
               <ul><li>「モブ解体機」で安全にモブ素材と液状経験値を回収し、「レーザーベース＋ドリル」で虚空から鉱石を無限採掘できる。</li></ul>
             </div></div>
-        <div class="notice-banner"><strong>Craftoriaでの攻略ヒント：</strong><ul><li>`More Industrial Foregoing Addons` が入っているため、さらに高速な速度・効率アドオンが利用できます。</li></ul></div>
+        <div class="notice-banner"><strong>Craftoriaでの攻略ヒント：</strong><ul><li><code>More Industrial Foregoing Addons</code> が入っているため、さらに高速な速度・効率アドオンが利用できます。</li></ul></div>
     
     
-        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 51 / 315 件</span></h2>
-        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 315 件のうち、代表的な 51 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <h2 id="sec-recipes" class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 51 / 315 件</span></h2>
+        <p class="recipe-note">MOD本体から抽出した全 315 件のうち代表的な 51 件を掲載（未掲載レシピはゲーム内のEMIで確認できます）</p>
         <div class="controls">
-          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
-          <span class="stat-pill">表示中：<strong id="recipe-visible-count">51</strong> 件</span>
+          <input id="recipe-search" class="search-input" type="search" aria-label="抽出済みレシピを検索" placeholder="抽出済み 51 件から検索（スペース区切りAND検索可：例 鉄 インゴット）…">
+          <span class="stat-pill" aria-live="polite">表示中：<strong id="recipe-visible-count">51</strong> 件</span>
         </div>
-        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (16)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (16)</button><button class="chip type-chip" data-type="dissolution chamber">dissolution chamber (16)</button><button class="chip type-chip" data-type="crusher">crusher (2)</button><button class="chip type-chip" data-type="かまど精錬">かまど精錬 (1)</button></div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="作業台（定形）" aria-pressed="false">作業台（定形） (16)</button><button class="chip type-chip" data-type="作業台（不定形）" aria-pressed="false">作業台（不定形） (16)</button><button class="chip type-chip" data-type="dissolution chamber" aria-pressed="false">dissolution chamber (16)</button><button class="chip type-chip" data-type="crusher" aria-pressed="false">crusher (2)</button><button class="chip type-chip" data-type="かまど精錬" aria-pressed="false">かまど精錬 (1)</button></div>
         <div id="recipe-grid" class="recipe-grid">
-    <article id="recipe-infinity_backpack" class="recipe-card" data-type="作業台（定形）" data-search="無限バックパック industrialforegoing:infinity_backpack 作業台（定形） 木のチェスト #gears/diamond 木のチェスト バケツ エンダーパール バケツ #gears/gold #gears/gold #gears/gold">
+    <article id="recipe-infinity_backpack" class="recipe-card" data-type="作業台（定形）" data-search="無限バックパック industrialforegoing:infinity_backpack 作業台（定形） 木のチェスト ダイヤモンドの歯車 等 木のチェスト バケツ エンダーパール バケツ 金の歯車 等 金の歯車 等 金の歯車 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="industrialforegoing:infinity_backpack">無限バックパック</span>
         <span class="badge">作業台（定形）</span>
@@ -89,7 +90,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-sewer" class="recipe-card" data-type="作業台（定形）" data-search="汚水取集機 industrialforegoing:sewer 作業台（定形） #plastics バケツ #plastics レンガ #machine frame/pity レンガ レンガ #gears/iron レンガ">
+    <article id="recipe-sewer" class="recipe-card" data-type="作業台（定形）" data-search="汚水取集機 industrialforegoing:sewer 作業台（定形） プラスチック 等 バケツ プラスチック 等 レンガ 簡素なマシンフレーム 等 レンガ レンガ 鉄の歯車 等 レンガ">
       <div class="recipe-head">
         <span class="recipe-result-name" title="industrialforegoing:sewer">汚水取集機</span>
         <span class="badge">作業台（定形）</span>
@@ -103,7 +104,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-straw" class="recipe-card" data-type="作業台（定形）" data-search="ストロー industrialforegoing:straw 作業台（定形） #plastics #plastics #plastics #plastics">
+    <article id="recipe-straw" class="recipe-card" data-type="作業台（定形）" data-search="ストロー industrialforegoing:straw 作業台（定形） プラスチック 等 プラスチック 等 プラスチック 等 プラスチック 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="industrialforegoing:straw">ストロー</span>
         <span class="badge">作業台（定形）</span>
@@ -117,7 +118,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-conveyor" class="recipe-card" data-type="作業台（定形）" data-search="ベルトコンベア industrialforegoing:conveyor 作業台（定形） #plastics #plastics #plastics 鉄インゴット レッドストーンダスト 鉄インゴット #plastics #plastics #plastics">
+    <article id="recipe-conveyor" class="recipe-card" data-type="作業台（定形）" data-search="ベルトコンベア industrialforegoing:conveyor 作業台（定形） プラスチック 等 プラスチック 等 プラスチック 等 鉄インゴット レッドストーンダスト 鉄インゴット プラスチック 等 プラスチック 等 プラスチック 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="industrialforegoing:conveyor">ベルトコンベア ×6</span>
         <span class="badge">作業台（定形）</span>
@@ -131,7 +132,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-dye_mixer" class="recipe-card" data-type="作業台（定形）" data-search="染料ミキサー industrialforegoing:dye_mixer 作業台（定形） #plastics 任意の染料 #plastics 任意の染料 #machine frame/pity 任意の染料 #plastics #gears/gold #plastics">
+    <article id="recipe-dye_mixer" class="recipe-card" data-type="作業台（定形）" data-search="染料ミキサー industrialforegoing:dye_mixer 作業台（定形） プラスチック 等 任意の染料 プラスチック 等 任意の染料 簡素なマシンフレーム 等 任意の染料 プラスチック 等 金の歯車 等 プラスチック 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="industrialforegoing:dye_mixer">染料ミキサー</span>
         <span class="badge">作業台（定形）</span>
@@ -173,7 +174,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-bioreactor" class="recipe-card" data-type="作業台（定形）" data-search="バイオリアクター industrialforegoing:bioreactor 作業台（定形） #plastics #gears/diamond #plastics #slimeballs #machine frame/pity #slimeballs レンガ 砂糖 レンガ">
+    <article id="recipe-bioreactor" class="recipe-card" data-type="作業台（定形）" data-search="バイオリアクター industrialforegoing:bioreactor 作業台（定形） プラスチック 等 ダイヤモンドの歯車 等 プラスチック 等 ピンクスライム 等 簡素なマシンフレーム 等 ピンクスライム 等 レンガ 砂糖 レンガ">
       <div class="recipe-head">
         <span class="recipe-result-name" title="industrialforegoing:bioreactor">バイオリアクター</span>
         <span class="badge">作業台（定形）</span>
@@ -187,7 +188,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-laser_drill" class="recipe-card" data-type="作業台（定形）" data-search="レーザードリル industrialforegoing:laser_drill 作業台（定形） #plastics #gears/diamond #plastics ピストン #machine frame/simple ピストン #gears/gold レッドストーンダスト #gears/gold">
+    <article id="recipe-laser_drill" class="recipe-card" data-type="作業台（定形）" data-search="レーザードリル industrialforegoing:laser_drill 作業台（定形） プラスチック 等 ダイヤモンドの歯車 等 プラスチック 等 ピストン 単純なマシンフレーム 等 ピストン 金の歯車 等 レッドストーンダスト 金の歯車 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="industrialforegoing:laser_drill">レーザードリル</span>
         <span class="badge">作業台（定形）</span>
@@ -215,7 +216,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-mob_crusher" class="recipe-card" data-type="作業台（定形）" data-search="mob粉砕機 industrialforegoing:mob_crusher 作業台（定形） #plastics 鉄の剣 #plastics 本 #machine frame/advanced 本 #gears/gold レッドストーンダスト #gears/gold">
+    <article id="recipe-mob_crusher" class="recipe-card" data-type="作業台（定形）" data-search="mob粉砕機 industrialforegoing:mob_crusher 作業台（定形） プラスチック 等 鉄の剣 プラスチック 等 本 高度なマシンフレーム 等 本 金の歯車 等 レッドストーンダスト 金の歯車 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="industrialforegoing:mob_crusher">Mob粉砕機</span>
         <span class="badge">作業台（定形）</span>
@@ -229,7 +230,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-plant_sower" class="recipe-card" data-type="作業台（定形）" data-search="植物播種機 industrialforegoing:plant_sower 作業台（定形） #plastics flower pot #plastics ピストン #machine frame/pity ピストン #gears/iron レッドストーンダスト #gears/iron">
+    <article id="recipe-plant_sower" class="recipe-card" data-type="作業台（定形）" data-search="植物播種機 industrialforegoing:plant_sower 作業台（定形） プラスチック 等 flower pot プラスチック 等 ピストン 簡素なマシンフレーム 等 ピストン 鉄の歯車 等 レッドストーンダスト 鉄の歯車 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="industrialforegoing:plant_sower">植物播種機</span>
         <span class="badge">作業台（定形）</span>
@@ -243,7 +244,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-block_placer" class="recipe-card" data-type="作業台（定形）" data-search="ブロック配置機 industrialforegoing:block_placer 作業台（定形） #plastics ドロッパー #plastics ドロッパー #machine frame/pity ドロッパー #plastics レッドストーンダスト #plastics">
+    <article id="recipe-block_placer" class="recipe-card" data-type="作業台（定形）" data-search="ブロック配置機 industrialforegoing:block_placer 作業台（定形） プラスチック 等 ドロッパー プラスチック 等 ドロッパー 簡素なマシンフレーム 等 ドロッパー プラスチック 等 レッドストーンダスト プラスチック 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="industrialforegoing:block_placer">ブロック配置機</span>
         <span class="badge">作業台（定形）</span>
@@ -271,7 +272,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-fluid_placer" class="recipe-card" data-type="作業台（定形）" data-search="流体配置機 industrialforegoing:fluid_placer 作業台（定形） #plastics 水入りバケツ #plastics 水入りバケツ #machine frame/pity 水入りバケツ #gears/iron レッドストーンダスト #gears/iron">
+    <article id="recipe-fluid_placer" class="recipe-card" data-type="作業台（定形）" data-search="流体配置機 industrialforegoing:fluid_placer 作業台（定形） プラスチック 等 水入りバケツ プラスチック 等 水入りバケツ 簡素なマシンフレーム 等 水入りバケツ 鉄の歯車 等 レッドストーンダスト 鉄の歯車 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="industrialforegoing:fluid_placer">流体配置機</span>
         <span class="badge">作業台（定形）</span>
@@ -285,7 +286,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-mob_detector" class="recipe-card" data-type="作業台（定形）" data-search="mob検出機 industrialforegoing:mob_detector 作業台（定形） #plastics #plastics #plastics リピーター コンパレーター リピーター オブザーバー #machine frame/simple オブザーバー">
+    <article id="recipe-mob_detector" class="recipe-card" data-type="作業台（定形）" data-search="mob検出機 industrialforegoing:mob_detector 作業台（定形） プラスチック 等 プラスチック 等 プラスチック 等 リピーター コンパレーター リピーター オブザーバー 単純なマシンフレーム 等 オブザーバー">
       <div class="recipe-head">
         <span class="recipe-result-name" title="industrialforegoing:mob_detector">Mob検出機</span>
         <span class="badge">作業台（定形）</span>
@@ -720,13 +721,13 @@
         </div>
     </article></div>
     
-        <h2 class="section-title">同じカテゴリの関連MOD</h2>
-        <div class="filter-chips"><a class="chip" href="actuallyadditions.html">Actually Additions</a><a class="chip" href="advancedperipherals.html">Advanced Peripherals</a><a class="chip" href="computercraft.html">CC: Tweaked</a><a class="chip" href="cfm_wap.html">CFM Refurbished: Watt about Power?</a><a class="chip" href="cognition.html">Cognition</a><a class="chip" href="compactmachines.html">Compact Machines</a><a class="chip" href="create.html">Create</a><a class="chip" href="createaddition.html">Create Crafts &amp; Additions</a><a class="chip" href="createdeco.html">Create Deco</a><a class="chip" href="createcasing.html">Create Encased</a><a class="chip" href="createultimine.html">Create Ultimine</a><a class="chip" href="bellsandwhistles.html">Create: Bells &amp; Whistles</a></div>
+        <h2 id="sec-related" class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="mod-link-tag" href="actuallyadditions.html">Actually Additions →</a><a class="mod-link-tag" href="advancedperipherals.html">Advanced Peripherals →</a><a class="mod-link-tag" href="computercraft.html">CC: Tweaked →</a><a class="mod-link-tag" href="cfm_wap.html">CFM Refurbished: Watt about Power? →</a><a class="mod-link-tag" href="cognition.html">Cognition →</a><a class="mod-link-tag" href="compactmachines.html">Compact Machines →</a><a class="mod-link-tag" href="create.html">Create →</a><a class="mod-link-tag" href="createaddition.html">Create Crafts &amp; Additions →</a><a class="mod-link-tag" href="createdeco.html">Create Deco →</a><a class="mod-link-tag" href="createcasing.html">Create Encased →</a><a class="mod-link-tag" href="createultimine.html">Create Ultimine →</a><a class="mod-link-tag" href="bellsandwhistles.html">Create: Bells &amp; Whistles →</a></div>
 
     <footer>
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
-  <script src="../assets/app.js"></script>
+  <script src="../assets/app.js" defer></script>
 </body>
 </html>

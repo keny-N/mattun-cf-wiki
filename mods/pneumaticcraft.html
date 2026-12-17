@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>PneumaticCraft: Repressurized | Craftoria MOD完全ガイド</title>
+  <script>(function(){try{var t=localStorage.getItem('craftoria-theme');if(t){document.documentElement.setAttribute('data-theme',t);}else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches){document.documentElement.setAttribute('data-theme','light');}}catch(e){}})();</script>
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -13,22 +14,21 @@
         <span class="brand-badge">Craftoria 1.21.1</span>
         <span>MOD完全攻略Wiki</span>
       </a>
-      <div class="topbar-actions">
-        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
-        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
-        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
-      </div>
+      <nav class="topbar-nav" aria-label="メインナビゲーション">
+        <a href="../index.html" aria-current="page" class="nav-link active">🏠 MOD一覧</a><a href="../useful.html" class="nav-link">✨ 便利機能・逆引き</a><a href="../party.html" class="nav-link">👥 マルチ＆職業診断</a><a href="../inventory.html" class="nav-link">📦 拠点在庫</a>
+        <button id="theme-toggle" class="btn" type="button" aria-label="表示テーマ切り替え">☀️ ライト</button>
+      </nav>
     </div>
   </header>
 
   <main class="container">
-    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 技術・工業（機械・電力） / <strong>PneumaticCraft: Repressurized</strong></nav>
+    <nav class="breadcrumb" aria-label="パンくずリスト"><a href="../index.html">トップ</a> / 技術・工業（機械・電力） / <strong>PneumaticCraft: Repressurized</strong></nav>
 
     <section class="mod-hero">
       <span class="badge">技術・工業（機械・電力）</span>
       <h1>PneumaticCraft: Repressurized</h1>
-      <p style="margin:0.35rem 0 0;color:var(--text-muted);">圧縮空気（圧力：bar）と温度制御を操り、プラスチック・PCB・自律ドローン・空気圧アーマーを作る工業MOD</p>
-      <div style="display:flex;flex-wrap:wrap;gap:0.55rem;margin-top:1rem;"><a class="btn" style="border-color:var(--accent);color:var(--accent);font-weight:600;" href="https://minecraft.curseforge.com/projects/pneumaticcraft-repressurized" target="_blank" rel="noopener noreferrer">🔗 公式ページ / MOD元リンク ↗</a><a class="btn" href="https://github.com/TeamPneumatic/pnc-repressurized/issues" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=PneumaticCraft%3A+Repressurized" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=PneumaticCraft%3A+Repressurized" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
+      <p class="mod-hero-sub">圧縮空気（圧力：bar）と温度制御を操り、プラスチック・PCB・自律ドローン・空気圧アーマーを作る工業MOD</p>
+      <div class="mod-external-links"><a class="btn btn-primary" href="https://minecraft.curseforge.com/projects/pneumaticcraft-repressurized" target="_blank" rel="noopener noreferrer">🔗 公式ページ / MOD元リンク ↗</a><a class="btn" href="https://github.com/TeamPneumatic/pnc-repressurized/issues" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=PneumaticCraft%3A+Repressurized" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=PneumaticCraft%3A+Repressurized" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
       <div class="mod-meta-grid">
         <div class="meta-item"><span>MOD ID</span><code>pneumaticcraft</code></div>
         <div class="meta-item"><span>バージョン</span><code>8.2.23</code></div>
@@ -38,16 +38,17 @@
       </div>
     </section>
 
+    <nav class="toc-bar" aria-label="ページ内目次"><span class="toc-label">目次：</span><a class="toc-link" href="#sec-diagram">🗺️ 進行図解</a><a class="toc-link" href="#sec-steps">📖 進め方</a><a class="toc-link" href="#sec-quests">📜 クエスト (12)</a><a class="toc-link" href="#sec-recipes">🛠️ 実レシピ (0)</a><a class="toc-link" href="#sec-related">🔗 関連MOD</a></nav>
     
-        <h2 class="section-title">システム構成・進行フロー図解</h2>
+        <h2 id="sec-diagram" class="section-title">システム構成・進行フロー図解</h2>
         <div class="diagram-box">
-          <a href="../assets/diagrams/pneumaticcraft.png" target="_blank" title="クリックで原寸画像を開く">
+          <a href="../assets/diagrams/pneumaticcraft.png" target="_blank" rel="noopener noreferrer" title="クリックで原寸画像を開く">
             <img class="diagram-img" src="../assets/diagrams/pneumaticcraft.png" alt="PneumaticCraft: Repressurized 進行・システム図解">
           </a>
           <p class="diagram-caption">画像をクリックすると原寸サイズで表示・保存できます（Discord等での共有にも便利です）</p>
         </div>
     
-        <h2 class="section-title">段階別の進め方ガイド</h2>
+        <h2 id="sec-steps" class="section-title">段階別の進め方ガイド</h2>
         <div class="steps-grid">
             <div class="step-card">
               <span class="step-num">STAGE 1</span>
@@ -66,19 +67,19 @@
             </div></div>
         <div class="notice-banner"><strong>Craftoriaでの攻略ヒント：</strong><ul><li>圧力が上限を超えると機械やチューブが爆発するため、必ず「安全チューブモジュール」を付けてください。</li></ul></div>
     
-        <h2 class="section-title">FTB Quests 収録クエスト（一部抜粋）</h2>
+        <h2 id="sec-quests" class="section-title">FTB Quests 収録クエスト（一部抜粋）</h2>
         <div class="quest-list"><div class="quest-card"><h4>ようこそ to PNC</h4><p>圧縮鋼 は、鉄インゴット を地面に投げつけ、onで爆破し、TNTで TNTを用いてクラフトしますが、必ずしも元が取れるとは限りません。 Expected loss is 25% of your Iron thrown. - ケーブルティアの変換には Casing が必要です（デフォルトは LV）。 注：SHIFTを任意のPNCアイテムにかざすと、そのアイテムの説明が表示されます。</p></div><div class="quest-card"><h4>初めての圧力室</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>精製所</h4><p>The Refinery is a multiblock in which you place the Refinery Controller on the bottom and and Refineries on top of it, two to begin with. You can place up to 4 but this will not increase the speed of the Refinery, but al</p></div><div class="quest-card"><h4>ディーゼル</h4><p>This substance can be processed in a Thermopneumatic Processing Plant to produce Kerosene or, by adding Redstone, Lubricant. これは妥当な 液体燃料として機能し、また配置 炉に入れることもできます。</p></div><div class="quest-card"><h4>灯油</h4><p>This substance can be processed in a Thermopneumatic Processing Plant to produce Gasoline, which is a high-quality liquid fuel. また、placedをFurnaceに入れることもできます。</p></div><div class="quest-card"><h4>ガソリン</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>溶融プラスチック</h4><p>Pour the liquid into the world or chill it in an inventory with a Heat Frame to solidify it into Plastic Sheets. Heat Frameを使用すると、より良い結果が得られる場合があります。</p></div><div class="quest-card"><h4>潤滑剤</h4><p>RedstoneおよびDieselで作成され、Speed Upgradeに使用される。</p></div><div class="quest-card"><h4>エッチング酸</h4><p>Add Etching Acid to an Etching Tank to convert: 空のPCB -&gt; 未組み立てのPCB.</p></div><div class="quest-card"><h4>圧力 ゲージ</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>エレベーター</h4><p>The Elevator uses pressure to move you up and down to different floors using the Controller, by placing one Elevator you can go up a total of six blocks, if you stack the Elevator Bases on top of each above the max heigh</p></div><div class="quest-card"><h4>物流フレーム</h4><p>ロジスティクスフレームは、ドローンや少なくとも3barまで加圧されたパイプを用いることで、ネットワーク内の物流作業を簡素化します。すべてのロジスティクスフレームを扱うには、logistics wrenchが必要です。 フレームはネットワーク内で、優先順位の高い順に以下のように動作します。 - アクティブなプロバイダーフレームは、アイテムをリクエスト元、ストレージ、およびデフォルトストレージフレームにプッシュします。 - デフォルトのスト</p></div></div>
     
-        <h2 class="section-title">実レシピ一覧</h2>
+        <h2 id="sec-recipes" class="section-title">実レシピ一覧</h2>
         <div class="empty-state">このMOD本体（JAR）には標準JSON形式のクラフトレシピが含まれていません（システム変更・UI・ライブラリ・ワールド生成系MODなど）。</div>
     
-        <h2 class="section-title">同じカテゴリの関連MOD</h2>
-        <div class="filter-chips"><a class="chip" href="actuallyadditions.html">Actually Additions</a><a class="chip" href="advancedperipherals.html">Advanced Peripherals</a><a class="chip" href="computercraft.html">CC: Tweaked</a><a class="chip" href="cfm_wap.html">CFM Refurbished: Watt about Power?</a><a class="chip" href="cognition.html">Cognition</a><a class="chip" href="compactmachines.html">Compact Machines</a><a class="chip" href="create.html">Create</a><a class="chip" href="createaddition.html">Create Crafts &amp; Additions</a><a class="chip" href="createdeco.html">Create Deco</a><a class="chip" href="createcasing.html">Create Encased</a><a class="chip" href="createultimine.html">Create Ultimine</a><a class="chip" href="bellsandwhistles.html">Create: Bells &amp; Whistles</a></div>
+        <h2 id="sec-related" class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="mod-link-tag" href="actuallyadditions.html">Actually Additions →</a><a class="mod-link-tag" href="advancedperipherals.html">Advanced Peripherals →</a><a class="mod-link-tag" href="computercraft.html">CC: Tweaked →</a><a class="mod-link-tag" href="cfm_wap.html">CFM Refurbished: Watt about Power? →</a><a class="mod-link-tag" href="cognition.html">Cognition →</a><a class="mod-link-tag" href="compactmachines.html">Compact Machines →</a><a class="mod-link-tag" href="create.html">Create →</a><a class="mod-link-tag" href="createaddition.html">Create Crafts &amp; Additions →</a><a class="mod-link-tag" href="createdeco.html">Create Deco →</a><a class="mod-link-tag" href="createcasing.html">Create Encased →</a><a class="mod-link-tag" href="createultimine.html">Create Ultimine →</a><a class="mod-link-tag" href="bellsandwhistles.html">Create: Bells &amp; Whistles →</a></div>
 
     <footer>
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
-  <script src="../assets/app.js"></script>
+  <script src="../assets/app.js" defer></script>
 </body>
 </html>

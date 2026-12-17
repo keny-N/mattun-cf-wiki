@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>More Functional Storage | Craftoria MOD完全ガイド</title>
+  <script>(function(){try{var t=localStorage.getItem('craftoria-theme');if(t){document.documentElement.setAttribute('data-theme',t);}else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches){document.documentElement.setAttribute('data-theme','light');}}catch(e){}})();</script>
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -13,22 +14,21 @@
         <span class="brand-badge">Craftoria 1.21.1</span>
         <span>MOD完全攻略Wiki</span>
       </a>
-      <div class="topbar-actions">
-        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
-        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
-        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
-      </div>
+      <nav class="topbar-nav" aria-label="メインナビゲーション">
+        <a href="../index.html" aria-current="page" class="nav-link active">🏠 MOD一覧</a><a href="../useful.html" class="nav-link">✨ 便利機能・逆引き</a><a href="../party.html" class="nav-link">👥 マルチ＆職業診断</a><a href="../inventory.html" class="nav-link">📦 拠点在庫</a>
+        <button id="theme-toggle" class="btn" type="button" aria-label="表示テーマ切り替え">☀️ ライト</button>
+      </nav>
     </div>
   </header>
 
   <main class="container">
-    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 収納・インベントリ / <strong>More Functional Storage</strong></nav>
+    <nav class="breadcrumb" aria-label="パンくずリスト"><a href="../index.html">トップ</a> / 収納・インベントリ / <strong>More Functional Storage</strong></nav>
 
     <section class="mod-hero">
-      <span class="badge">収納・インベントリ</span>
+      <span class="badge badge-green">収納・インベントリ</span>
       <h1>More Functional Storage</h1>
-      <p style="margin:0.35rem 0 0;color:var(--text-muted);">Functional Storage向けにさらに便利な追加アップグレードを導入</p>
-      <div style="display:flex;flex-wrap:wrap;gap:0.55rem;margin-top:1rem;"><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=More+Functional+Storage" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=More+Functional+Storage" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
+      <p class="mod-hero-sub">Functional Storage向けにさらに便利な追加アップグレードを導入</p>
+      <div class="mod-external-links"><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=More+Functional+Storage" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=More+Functional+Storage" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
       <div class="mod-meta-grid">
         <div class="meta-item"><span>MOD ID</span><code>morefunctionalstorage</code></div>
         <div class="meta-item"><span>バージョン</span><code>1.2.3</code></div>
@@ -38,19 +38,20 @@
       </div>
     </section>
 
+    <nav class="toc-bar" aria-label="ページ内目次"><span class="toc-label">目次：</span><a class="toc-link" href="#sec-recipes">🛠️ 実レシピ (6)</a><a class="toc-link" href="#sec-related">🔗 関連MOD</a></nav>
     
     
     
     
-        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 6 / 12 件</span></h2>
-        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 12 件のうち、代表的な 6 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <h2 id="sec-recipes" class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 6 / 12 件</span></h2>
+        <p class="recipe-note">MOD本体から抽出した全 12 件のうち代表的な 6 件を掲載（未掲載レシピはゲーム内のEMIで確認できます）</p>
         <div class="controls">
-          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
-          <span class="stat-pill">表示中：<strong id="recipe-visible-count">6</strong> 件</span>
+          <input id="recipe-search" class="search-input" type="search" aria-label="抽出済みレシピを検索" placeholder="抽出済み 6 件から検索（スペース区切りAND検索可：例 鉄 インゴット）…">
+          <span class="stat-pill" aria-live="polite">表示中：<strong id="recipe-visible-count">6</strong> 件</span>
         </div>
-        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (6)</button></div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="作業台（定形）" aria-pressed="false">作業台（定形） (6)</button></div>
         <div id="recipe-grid" class="recipe-grid">
-    <article id="recipe-placer_upgrade" class="recipe-card" data-type="作業台（定形）" data-search="プラサー・アップグレード morefunctionalstorage:placer_upgrade 作業台（定形） レッドストーン ディスペンサー レッドストーン ディスペンサー #drawer ディスペンサー レッドストーン #dirt レッドストーン">
+    <article id="recipe-placer_upgrade" class="recipe-card" data-type="作業台（定形）" data-search="プラサー・アップグレード morefunctionalstorage:placer_upgrade 作業台（定形） レッドストーン ディスペンサー レッドストーン ディスペンサー オークのドロワー (2x2) 等 ディスペンサー レッドストーン dirt 等 レッドストーン">
       <div class="recipe-head">
         <span class="recipe-result-name" title="morefunctionalstorage:placer_upgrade">プラサー・アップグレード</span>
         <span class="badge">作業台（定形）</span>
@@ -64,7 +65,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-refill_upgrade" class="recipe-card" data-type="作業台（定形）" data-search="リフィル・アップグレード morefunctionalstorage:refill_upgrade 作業台（定形） レッドストーン エンダーパール レッドストーン エンダーパール #drawer エンダーパール レッドストーン #chests レッドストーン">
+    <article id="recipe-refill_upgrade" class="recipe-card" data-type="作業台（定形）" data-search="リフィル・アップグレード morefunctionalstorage:refill_upgrade 作業台（定形） レッドストーン エンダーパール レッドストーン エンダーパール オークのドロワー (2x2) 等 エンダーパール レッドストーン スカイストーンチェスト 等 レッドストーン">
       <div class="recipe-head">
         <span class="recipe-result-name" title="morefunctionalstorage:refill_upgrade">リフィル・アップグレード</span>
         <span class="badge">作業台（定形）</span>
@@ -78,7 +79,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-breaker_upgrade" class="recipe-card" data-type="作業台（定形）" data-search="ブレーカー・アップグレード morefunctionalstorage:breaker_upgrade 作業台（定形） レッドストーン #stone bricks レッドストーン #stone bricks #drawer #stone bricks レッドストーン 鉄のツルハシ レッドストーン">
+    <article id="recipe-breaker_upgrade" class="recipe-card" data-type="作業台（定形）" data-search="ブレーカー・アップグレード morefunctionalstorage:breaker_upgrade 作業台（定形） レッドストーン stone bricks 等 レッドストーン stone bricks 等 オークのドロワー (2x2) 等 stone bricks 等 レッドストーン 鉄のツルハシ レッドストーン">
       <div class="recipe-head">
         <span class="recipe-result-name" title="morefunctionalstorage:breaker_upgrade">ブレーカー・アップグレード</span>
         <span class="badge">作業台（定形）</span>
@@ -92,7 +93,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-stonecutting_upgrade" class="recipe-card" data-type="作業台（定形）" data-search="石材切断のアップグレード morefunctionalstorage:stonecutting_upgrade 作業台（定形） レッドストーン レッドストーン #drawer レッドストーン stonecutter">
+    <article id="recipe-stonecutting_upgrade" class="recipe-card" data-type="作業台（定形）" data-search="石材切断のアップグレード morefunctionalstorage:stonecutting_upgrade 作業台（定形） レッドストーン レッドストーン オークのドロワー (2x2) 等 レッドストーン stonecutter">
       <div class="recipe-head">
         <span class="recipe-result-name" title="morefunctionalstorage:stonecutting_upgrade">石材切断のアップグレード</span>
         <span class="badge">作業台（定形）</span>
@@ -106,7 +107,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-speed_upgrade_augment" class="recipe-card" data-type="作業台（定形）" data-search="スピードアップグレード・オーグメント morefunctionalstorage:speed_upgrade_augment 作業台（定形） レッドストーン ブレイズパウダー レッドストーン ブレイズパウダー #drawer ブレイズパウダー レッドストーン ブレイズパウダー レッドストーン">
+    <article id="recipe-speed_upgrade_augment" class="recipe-card" data-type="作業台（定形）" data-search="スピードアップグレード・オーグメント morefunctionalstorage:speed_upgrade_augment 作業台（定形） レッドストーン ブレイズパウダー レッドストーン ブレイズパウダー オークのドロワー (2x2) 等 ブレイズパウダー レッドストーン ブレイズパウダー レッドストーン">
       <div class="recipe-head">
         <span class="recipe-result-name" title="morefunctionalstorage:speed_upgrade_augment">スピードアップグレード・オーグメント ×2</span>
         <span class="badge">作業台（定形）</span>
@@ -135,13 +136,13 @@
         </div>
     </article></div>
     
-        <h2 class="section-title">同じカテゴリの関連MOD</h2>
-        <div class="filter-chips"><a class="chip" href="akashictome.html">Akashic Tome</a><a class="chip" href="bankstorage.html">Bank Storage</a><a class="chip" href="craftingtweaks.html">Crafting Tweaks</a><a class="chip" href="craftingstation.html">CraftingStation</a><a class="chip" href="findme.html">FindMe</a><a class="chip" href="functionalstorage.html">Functional Storage</a><a class="chip" href="inventoryessentials.html">Inventory Essentials</a><a class="chip" href="inventoryprofilesnext.html">Inventory Profiles Next</a><a class="chip" href="moremousetweaks.html">MoreMouseTweaks</a><a class="chip" href="mousetweaks.html">Mouse Tweaks</a><a class="chip" href="sophisticatedbackpacks.html">Sophisticated Backpacks</a><a class="chip" href="sophisticatedstorage.html">Sophisticated Storage</a></div>
+        <h2 id="sec-related" class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="mod-link-tag" href="akashictome.html">Akashic Tome →</a><a class="mod-link-tag" href="bankstorage.html">Bank Storage →</a><a class="mod-link-tag" href="craftingtweaks.html">Crafting Tweaks →</a><a class="mod-link-tag" href="craftingstation.html">CraftingStation →</a><a class="mod-link-tag" href="findme.html">FindMe →</a><a class="mod-link-tag" href="functionalstorage.html">Functional Storage →</a><a class="mod-link-tag" href="inventoryessentials.html">Inventory Essentials →</a><a class="mod-link-tag" href="inventoryprofilesnext.html">Inventory Profiles Next →</a><a class="mod-link-tag" href="moremousetweaks.html">MoreMouseTweaks →</a><a class="mod-link-tag" href="mousetweaks.html">Mouse Tweaks →</a><a class="mod-link-tag" href="sophisticatedbackpacks.html">Sophisticated Backpacks →</a><a class="mod-link-tag" href="sophisticatedstorage.html">Sophisticated Storage →</a></div>
 
     <footer>
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
-  <script src="../assets/app.js"></script>
+  <script src="../assets/app.js" defer></script>
 </body>
 </html>

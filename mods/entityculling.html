@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>EntityCulling | Craftoria MOD完全ガイド</title>
+  <script>(function(){try{var t=localStorage.getItem('craftoria-theme');if(t){document.documentElement.setAttribute('data-theme',t);}else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches){document.documentElement.setAttribute('data-theme','light');}}catch(e){}})();</script>
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -13,22 +14,21 @@
         <span class="brand-badge">Craftoria 1.21.1</span>
         <span>MOD完全攻略Wiki</span>
       </a>
-      <div class="topbar-actions">
-        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
-        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
-        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
-      </div>
+      <nav class="topbar-nav" aria-label="メインナビゲーション">
+        <a href="../index.html" aria-current="page" class="nav-link active">🏠 MOD一覧</a><a href="../useful.html" class="nav-link">✨ 便利機能・逆引き</a><a href="../party.html" class="nav-link">👥 マルチ＆職業診断</a><a href="../inventory.html" class="nav-link">📦 拠点在庫</a>
+        <button id="theme-toggle" class="btn" type="button" aria-label="表示テーマ切り替え">☀️ ライト</button>
+      </nav>
     </div>
   </header>
 
   <main class="container">
-    <nav class="breadcrumb"><a href="../index.html">トップ</a> / パフォーマンス・最適化 / <strong>EntityCulling</strong></nav>
+    <nav class="breadcrumb" aria-label="パンくずリスト"><a href="../index.html">トップ</a> / パフォーマンス・最適化 / <strong>EntityCulling</strong></nav>
 
     <section class="mod-hero">
       <span class="badge">パフォーマンス・最適化</span>
       <h1>EntityCulling</h1>
-      <p style="margin:0.35rem 0 0;color:var(--text-muted);">視界に入っていないブロックエンティティやモブの描画を非同期計算で省略</p>
-      <div style="display:flex;flex-wrap:wrap;gap:0.55rem;margin-top:1rem;"><a class="btn" style="border-color:var(--accent);color:var(--accent);font-weight:600;" href="https://modrinth.com/mod/entityculling" target="_blank" rel="noopener noreferrer">🔗 公式ページ / MOD元リンク ↗</a><a class="btn" href="https://github.com/tr7zw/EntityCulling/issues" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=EntityCulling" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=EntityCulling" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
+      <p class="mod-hero-sub">視界に入っていないブロックエンティティやモブの描画を非同期計算で省略</p>
+      <div class="mod-external-links"><a class="btn btn-primary" href="https://modrinth.com/mod/entityculling" target="_blank" rel="noopener noreferrer">🔗 公式ページ / MOD元リンク ↗</a><a class="btn" href="https://github.com/tr7zw/EntityCulling/issues" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=EntityCulling" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=EntityCulling" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
       <div class="mod-meta-grid">
         <div class="meta-item"><span>MOD ID</span><code>entityculling</code></div>
         <div class="meta-item"><span>バージョン</span><code>1.10.5</code></div>
@@ -38,20 +38,21 @@
       </div>
     </section>
 
+    <nav class="toc-bar" aria-label="ページ内目次"><span class="toc-label">目次：</span><a class="toc-link" href="#sec-recipes">🛠️ 実レシピ (0)</a><a class="toc-link" href="#sec-related">🔗 関連MOD</a></nav>
     
     
     
     
-        <h2 class="section-title">実レシピ一覧</h2>
+        <h2 id="sec-recipes" class="section-title">実レシピ一覧</h2>
         <div class="empty-state">このMOD本体（JAR）には標準JSON形式のクラフトレシピが含まれていません（システム変更・UI・ライブラリ・ワールド生成系MODなど）。</div>
     
-        <h2 class="section-title">同じカテゴリの関連MOD</h2>
-        <div class="filter-chips"><a class="chip" href="accelerateddecay.html">Accelerated Decay</a><a class="chip" href="aiimprovements.html">AI-Improvements</a><a class="chip" href="alltheleaks.html">All The Leaks</a><a class="chip" href="alternate_current.html">Alternate Current</a><a class="chip" href="animal_pen.html">Animal Pen</a><a class="chip" href="asynclogger.html">Async Logger</a><a class="chip" href="clumps.html">Clumps</a><a class="chip" href="c2me.html">Concurrent Chunk Management Engine</a><a class="chip" href="fastpaintings.html">Fast Paintings</a><a class="chip" href="fastsuite.html">Fast Suite</a><a class="chip" href="fastbench.html">Fast Workbench</a><a class="chip" href="fastfurnace.html">FastFurnace</a></div>
+        <h2 id="sec-related" class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="mod-link-tag" href="accelerateddecay.html">Accelerated Decay →</a><a class="mod-link-tag" href="aiimprovements.html">AI-Improvements →</a><a class="mod-link-tag" href="alltheleaks.html">All The Leaks →</a><a class="mod-link-tag" href="alternate_current.html">Alternate Current →</a><a class="mod-link-tag" href="animal_pen.html">Animal Pen →</a><a class="mod-link-tag" href="asynclogger.html">Async Logger →</a><a class="mod-link-tag" href="clumps.html">Clumps →</a><a class="mod-link-tag" href="c2me.html">Concurrent Chunk Management Engine →</a><a class="mod-link-tag" href="fastpaintings.html">Fast Paintings →</a><a class="mod-link-tag" href="fastsuite.html">Fast Suite →</a><a class="mod-link-tag" href="fastbench.html">Fast Workbench →</a><a class="mod-link-tag" href="fastfurnace.html">FastFurnace →</a></div>
 
     <footer>
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
-  <script src="../assets/app.js"></script>
+  <script src="../assets/app.js" defer></script>
 </body>
 </html>

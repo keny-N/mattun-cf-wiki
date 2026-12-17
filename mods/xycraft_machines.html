@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>XyCraft Machines | Craftoria MOD完全ガイド</title>
+  <script>(function(){try{var t=localStorage.getItem('craftoria-theme');if(t){document.documentElement.setAttribute('data-theme',t);}else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches){document.documentElement.setAttribute('data-theme','light');}}catch(e){}})();</script>
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -13,22 +14,21 @@
         <span class="brand-badge">Craftoria 1.21.1</span>
         <span>MOD完全攻略Wiki</span>
       </a>
-      <div class="topbar-actions">
-        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
-        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
-        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
-      </div>
+      <nav class="topbar-nav" aria-label="メインナビゲーション">
+        <a href="../index.html" aria-current="page" class="nav-link active">🏠 MOD一覧</a><a href="../useful.html" class="nav-link">✨ 便利機能・逆引き</a><a href="../party.html" class="nav-link">👥 マルチ＆職業診断</a><a href="../inventory.html" class="nav-link">📦 拠点在庫</a>
+        <button id="theme-toggle" class="btn" type="button" aria-label="表示テーマ切り替え">☀️ ライト</button>
+      </nav>
     </div>
   </header>
 
   <main class="container">
-    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 技術・工業（機械・電力） / <strong>XyCraft Machines</strong></nav>
+    <nav class="breadcrumb" aria-label="パンくずリスト"><a href="../index.html">トップ</a> / 技術・工業（機械・電力） / <strong>XyCraft Machines</strong></nav>
 
     <section class="mod-hero">
       <span class="badge">技術・工業（機械・電力）</span>
       <h1>XyCraft Machines</h1>
-      <p style="margin:0.35rem 0 0;color:var(--text-muted);">独自電力網・任意ブロックで作れるマルチブロックタンク・自動製造機などを追加</p>
-      <div style="display:flex;flex-wrap:wrap;gap:0.55rem;margin-top:1rem;"><a class="btn" href="https://github.com/Soaryn/XyCraftTracker/issues" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=XyCraft+Machines" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=XyCraft+Machines" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
+      <p class="mod-hero-sub">独自電力網・任意ブロックで作れるマルチブロックタンク・自動製造機などを追加</p>
+      <div class="mod-external-links"><a class="btn" href="https://github.com/Soaryn/XyCraftTracker/issues" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=XyCraft+Machines" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=XyCraft+Machines" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
       <div class="mod-meta-grid">
         <div class="meta-item"><span>MOD ID</span><code>xycraft_machines</code></div>
         <div class="meta-item"><span>バージョン</span><code>0.7.53</code></div>
@@ -38,19 +38,20 @@
       </div>
     </section>
 
+    <nav class="toc-bar" aria-label="ページ内目次"><span class="toc-label">目次：</span><a class="toc-link" href="#sec-recipes">🛠️ 実レシピ (37)</a><a class="toc-link" href="#sec-related">🔗 関連MOD</a></nav>
     
     
     
     
-        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 37 / 271 件</span></h2>
-        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 271 件のうち、代表的な 37 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <h2 id="sec-recipes" class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 37 / 271 件</span></h2>
+        <p class="recipe-note">MOD本体から抽出した全 271 件のうち代表的な 37 件を掲載（未掲載レシピはゲーム内のEMIで確認できます）</p>
         <div class="controls">
-          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
-          <span class="stat-pill">表示中：<strong id="recipe-visible-count">37</strong> 件</span>
+          <input id="recipe-search" class="search-input" type="search" aria-label="抽出済みレシピを検索" placeholder="抽出済み 37 件から検索（スペース区切りAND検索可：例 鉄 インゴット）…">
+          <span class="stat-pill" aria-live="polite">表示中：<strong id="recipe-visible-count">37</strong> 件</span>
         </div>
-        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (12)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (10)</button><button class="chip type-chip" data-type="enriching">enriching (4)</button><button class="chip type-chip" data-type="ark melter">ark melter (4)</button><button class="chip type-chip" data-type="crushing">crushing (2)</button><button class="chip type-chip" data-type="鍛冶台（強化）">鍛冶台（強化） (1)</button><button class="chip type-chip" data-type="溶鉱炉">溶鉱炉 (1)</button><button class="chip type-chip" data-type="かまど精錬">かまど精錬 (1)</button><button class="chip type-chip" data-type="cry chamber">cry chamber (1)</button><button class="chip type-chip" data-type="squasher">squasher (1)</button></div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="作業台（定形）" aria-pressed="false">作業台（定形） (12)</button><button class="chip type-chip" data-type="作業台（不定形）" aria-pressed="false">作業台（不定形） (10)</button><button class="chip type-chip" data-type="enriching" aria-pressed="false">enriching (4)</button><button class="chip type-chip" data-type="ark melter" aria-pressed="false">ark melter (4)</button><button class="chip type-chip" data-type="crushing" aria-pressed="false">crushing (2)</button><button class="chip type-chip" data-type="鍛冶台（強化）" aria-pressed="false">鍛冶台（強化） (1)</button><button class="chip type-chip" data-type="溶鉱炉" aria-pressed="false">溶鉱炉 (1)</button><button class="chip type-chip" data-type="かまど精錬" aria-pressed="false">かまど精錬 (1)</button><button class="chip type-chip" data-type="cry chamber" aria-pressed="false">cry chamber (1)</button><button class="chip type-chip" data-type="squasher" aria-pressed="false">squasher (1)</button></div>
         <div id="recipe-grid" class="recipe-grid">
-    <article id="recipe-lead" class="recipe-card" data-type="作業台（定形）" data-search="リード minecraft:lead 作業台（定形） 糸 糸 糸 #slimeballs 糸">
+    <article id="recipe-lead" class="recipe-card" data-type="作業台（定形）" data-search="リード minecraft:lead 作業台（定形） 糸 糸 糸 ピンクスライム 等 糸">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:lead">リード ×2</span>
         <span class="badge">作業台（定形）</span>
@@ -64,7 +65,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-foil" class="recipe-card" data-type="作業台（定形）" data-search="箔 xycraft_machines:foil 作業台（定形） #ingots/aluminum #nuggets/aluminum #ingots/aluminum #ingots/aluminum #glass blocks/cheap #ingots/aluminum #ingots/aluminum #nuggets/aluminum #ingots/aluminum">
+    <article id="recipe-foil" class="recipe-card" data-type="作業台（定形）" data-search="箔 xycraft_machines:foil 作業台（定形） アルミニウムインゴット 等 アルミニウム塊 等 アルミニウムインゴット 等 アルミニウムインゴット 等 ガラスビューアー 等 アルミニウムインゴット 等 アルミニウムインゴット 等 アルミニウム塊 等 アルミニウムインゴット 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_machines:foil">箔 ×4</span>
         <span class="badge">作業台（定形）</span>
@@ -78,7 +79,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-copper_ingot" class="recipe-card" data-type="作業台（定形）" data-search="銅インゴット minecraft:copper_ingot 作業台（定形） #nuggets/copper #nuggets/copper #nuggets/copper #nuggets/copper 銅塊 #nuggets/copper #nuggets/copper #nuggets/copper #nuggets/copper">
+    <article id="recipe-copper_ingot" class="recipe-card" data-type="作業台（定形）" data-search="銅インゴット minecraft:copper_ingot 作業台（定形） 銅塊 等 銅塊 等 銅塊 等 銅塊 等 銅塊 銅塊 等 銅塊 等 銅塊 等 銅塊 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:copper_ingot">銅インゴット</span>
         <span class="badge">作業台（定形）</span>
@@ -92,7 +93,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-valve" class="recipe-card" data-type="作業台（定形）" data-search="バルブ xycraft_machines:valve 作業台（定形） #kivi 流体ポート #kivi #gems/xychorium マシンベース #gems/xychorium #kivi 流体ポート #kivi">
+    <article id="recipe-valve" class="recipe-card" data-type="作業台（定形）" data-search="バルブ xycraft_machines:valve 作業台（定形） キヴィ 等 流体ポート キヴィ 等 ブルーキシコリウムジェム 等 マシンベース ブルーキシコリウムジェム 等 キヴィ 等 流体ポート キヴィ 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_machines:valve">バルブ</span>
         <span class="badge">作業台（定形）</span>
@@ -106,7 +107,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-sticky_piston" class="recipe-card" data-type="作業台（定形）" data-search="粘着ピストン minecraft:sticky_piston 作業台（定形） #slimeballs ピストン">
+    <article id="recipe-sticky_piston" class="recipe-card" data-type="作業台（定形）" data-search="粘着ピストン minecraft:sticky_piston 作業台（定形） ピンクスライム 等 ピストン">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:sticky_piston">粘着ピストン</span>
         <span class="badge">作業台（定形）</span>
@@ -134,7 +135,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-charger" class="recipe-card" data-type="作業台（定形）" data-search="充電器 xycraft_machines:charger 作業台（定形） #gems/xychorium #kivi #gems/xychorium エネルギーポート エネルギーポート #gems/xychorium #kivi #gems/xychorium">
+    <article id="recipe-charger" class="recipe-card" data-type="作業台（定形）" data-search="充電器 xycraft_machines:charger 作業台（定形） ブルーキシコリウムジェム 等 キヴィ 等 ブルーキシコリウムジェム 等 エネルギーポート エネルギーポート ブルーキシコリウムジェム 等 キヴィ 等 ブルーキシコリウムジェム 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_machines:charger">充電器</span>
         <span class="badge">作業台（定形）</span>
@@ -148,7 +149,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-item_io" class="recipe-card" data-type="作業台（定形）" data-search="アイテムio xycraft_machines:item_io 作業台（定形） #kivi アイテムポート #kivi #gems/xychorium マシンベース #gems/xychorium #kivi アイテムポート #kivi">
+    <article id="recipe-item_io" class="recipe-card" data-type="作業台（定形）" data-search="アイテムio xycraft_machines:item_io 作業台（定形） キヴィ 等 アイテムポート キヴィ 等 ブルーキシコリウムジェム 等 マシンベース ブルーキシコリウムジェム 等 キヴィ 等 アイテムポート キヴィ 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_machines:item_io">アイテムIO</span>
         <span class="badge">作業台（定形）</span>
@@ -162,7 +163,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-planter" class="recipe-card" data-type="作業台（定形）" data-search="加速プランター xycraft_machines:planter 作業台（定形） #dirt #kivi 水入りバケツ #kivi マシンベース">
+    <article id="recipe-planter" class="recipe-card" data-type="作業台（定形）" data-search="加速プランター xycraft_machines:planter 作業台（定形） dirt 等 キヴィ 等 水入りバケツ キヴィ 等 マシンベース">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_machines:planter">加速プランター</span>
         <span class="badge">作業台（定形）</span>
@@ -176,7 +177,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-isolator" class="recipe-card" data-type="作業台（定形）" data-search="アイソレーター xycraft_machines:isolator 作業台（定形） 鉄板 鉄板 鉄板 エネルギーポート 鉄板 #kivi #gems/xychorium #kivi">
+    <article id="recipe-isolator" class="recipe-card" data-type="作業台（定形）" data-search="アイソレーター xycraft_machines:isolator 作業台（定形） 鉄板 鉄板 鉄板 エネルギーポート 鉄板 キヴィ 等 ブルーキシコリウムジェム 等 キヴィ 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_machines:isolator">アイソレーター</span>
         <span class="badge">作業台（定形）</span>
@@ -190,7 +191,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-collector" class="recipe-card" data-type="作業台（定形）" data-search="コレクター xycraft_machines:collector 作業台（定形） エンダーパール レッドストーン #kivi アイテムポート #kivi">
+    <article id="recipe-collector" class="recipe-card" data-type="作業台（定形）" data-search="コレクター xycraft_machines:collector 作業台（定形） エンダーパール レッドストーン キヴィ 等 アイテムポート キヴィ 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_machines:collector">コレクター</span>
         <span class="badge">作業台（定形）</span>
@@ -204,7 +205,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-extractor" class="recipe-card" data-type="作業台（定形）" data-search="抽出機 xycraft_machines:extractor 作業台（定形） #kivi #ports #kivi #ingots/aluminum ピストン #ingots/aluminum #ingots/aluminum pointed dripstone #ingots/aluminum">
+    <article id="recipe-extractor" class="recipe-card" data-type="作業台（定形）" data-search="抽出機 xycraft_machines:extractor 作業台（定形） キヴィ 等 アイテムポート 等 キヴィ 等 アルミニウムインゴット 等 ピストン アルミニウムインゴット 等 アルミニウムインゴット 等 pointed dripstone アルミニウムインゴット 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="xycraft_machines:extractor">抽出機</span>
         <span class="badge">作業台（定形）</span>
@@ -519,13 +520,13 @@
         </div>
     </article></div>
     
-        <h2 class="section-title">同じカテゴリの関連MOD</h2>
-        <div class="filter-chips"><a class="chip" href="actuallyadditions.html">Actually Additions</a><a class="chip" href="advancedperipherals.html">Advanced Peripherals</a><a class="chip" href="computercraft.html">CC: Tweaked</a><a class="chip" href="cfm_wap.html">CFM Refurbished: Watt about Power?</a><a class="chip" href="cognition.html">Cognition</a><a class="chip" href="compactmachines.html">Compact Machines</a><a class="chip" href="create.html">Create</a><a class="chip" href="createaddition.html">Create Crafts &amp; Additions</a><a class="chip" href="createdeco.html">Create Deco</a><a class="chip" href="createcasing.html">Create Encased</a><a class="chip" href="createultimine.html">Create Ultimine</a><a class="chip" href="bellsandwhistles.html">Create: Bells &amp; Whistles</a></div>
+        <h2 id="sec-related" class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="mod-link-tag" href="actuallyadditions.html">Actually Additions →</a><a class="mod-link-tag" href="advancedperipherals.html">Advanced Peripherals →</a><a class="mod-link-tag" href="computercraft.html">CC: Tweaked →</a><a class="mod-link-tag" href="cfm_wap.html">CFM Refurbished: Watt about Power? →</a><a class="mod-link-tag" href="cognition.html">Cognition →</a><a class="mod-link-tag" href="compactmachines.html">Compact Machines →</a><a class="mod-link-tag" href="create.html">Create →</a><a class="mod-link-tag" href="createaddition.html">Create Crafts &amp; Additions →</a><a class="mod-link-tag" href="createdeco.html">Create Deco →</a><a class="mod-link-tag" href="createcasing.html">Create Encased →</a><a class="mod-link-tag" href="createultimine.html">Create Ultimine →</a><a class="mod-link-tag" href="bellsandwhistles.html">Create: Bells &amp; Whistles →</a></div>
 
     <footer>
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
-  <script src="../assets/app.js"></script>
+  <script src="../assets/app.js" defer></script>
 </body>
 </html>

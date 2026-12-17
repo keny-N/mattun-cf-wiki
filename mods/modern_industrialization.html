@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Modern Industrialization | Craftoria MOD完全ガイド</title>
+  <script>(function(){try{var t=localStorage.getItem('craftoria-theme');if(t){document.documentElement.setAttribute('data-theme',t);}else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches){document.documentElement.setAttribute('data-theme','light');}}catch(e){}})();</script>
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -13,22 +14,21 @@
         <span class="brand-badge">Craftoria 1.21.1</span>
         <span>MOD完全攻略Wiki</span>
       </a>
-      <div class="topbar-actions">
-        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
-        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
-        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
-      </div>
+      <nav class="topbar-nav" aria-label="メインナビゲーション">
+        <a href="../index.html" aria-current="page" class="nav-link active">🏠 MOD一覧</a><a href="../useful.html" class="nav-link">✨ 便利機能・逆引き</a><a href="../party.html" class="nav-link">👥 マルチ＆職業診断</a><a href="../inventory.html" class="nav-link">📦 拠点在庫</a>
+        <button id="theme-toggle" class="btn" type="button" aria-label="表示テーマ切り替え">☀️ ライト</button>
+      </nav>
     </div>
   </header>
 
   <main class="container">
-    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 技術・工業（機械・電力） / <strong>Modern Industrialization</strong></nav>
+    <nav class="breadcrumb" aria-label="パンくずリスト"><a href="../index.html">トップ</a> / 技術・工業（機械・電力） / <strong>Modern Industrialization</strong></nav>
 
     <section class="mod-hero">
       <span class="badge">技術・工業（機械・電力）</span>
       <h1>Modern Industrialization</h1>
-      <p style="margin:0.35rem 0 0;color:var(--text-muted);">蒸気時代→電気時代→原子力→量子時代へと段階的に大規模自動化ラインを築く本格工業MOD</p>
-      <div style="display:flex;flex-wrap:wrap;gap:0.55rem;margin-top:1rem;"><a class="btn" style="border-color:var(--accent);color:var(--accent);font-weight:600;" href="https://github.com/AztechMC/Modern-Industrialization" target="_blank" rel="noopener noreferrer">🔗 公式ページ / MOD元リンク ↗</a><a class="btn" href="https://github.com/AztechMC/Modern-Industrialization/issues" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=Modern+Industrialization" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=Modern+Industrialization" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
+      <p class="mod-hero-sub">蒸気時代→電気時代→原子力→量子時代へと段階的に大規模自動化ラインを築く本格工業MOD</p>
+      <div class="mod-external-links"><a class="btn btn-primary" href="https://github.com/AztechMC/Modern-Industrialization" target="_blank" rel="noopener noreferrer">🔗 公式ページ / MOD元リンク ↗</a><a class="btn" href="https://github.com/AztechMC/Modern-Industrialization/issues" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=Modern+Industrialization" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=Modern+Industrialization" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
       <div class="mod-meta-grid">
         <div class="meta-item"><span>MOD ID</span><code>modern_industrialization</code></div>
         <div class="meta-item"><span>バージョン</span><code>2.5.8</code></div>
@@ -38,16 +38,17 @@
       </div>
     </section>
 
+    <nav class="toc-bar" aria-label="ページ内目次"><span class="toc-label">目次：</span><a class="toc-link" href="#sec-diagram">🗺️ 進行図解</a><a class="toc-link" href="#sec-steps">📖 進め方</a><a class="toc-link" href="#sec-quests">📜 クエスト (12)</a><a class="toc-link" href="#sec-recipes">🛠️ 実レシピ (66)</a><a class="toc-link" href="#sec-related">🔗 関連MOD</a></nav>
     
-        <h2 class="section-title">システム構成・進行フロー図解</h2>
+        <h2 id="sec-diagram" class="section-title">システム構成・進行フロー図解</h2>
         <div class="diagram-box">
-          <a href="../assets/diagrams/modern_industrialization.png" target="_blank" title="クリックで原寸画像を開く">
+          <a href="../assets/diagrams/modern_industrialization.png" target="_blank" rel="noopener noreferrer" title="クリックで原寸画像を開く">
             <img class="diagram-img" src="../assets/diagrams/modern_industrialization.png" alt="Modern Industrialization 進行・システム図解">
           </a>
           <p class="diagram-caption">画像をクリックすると原寸サイズで表示・保存できます（Discord等での共有にも便利です）</p>
         </div>
     
-        <h2 class="section-title">段階別の進め方ガイド</h2>
+        <h2 id="sec-steps" class="section-title">段階別の進め方ガイド</h2>
         <div class="steps-grid">
             <div class="step-card">
               <span class="step-num">STAGE 1</span>
@@ -66,16 +67,16 @@
             </div></div>
         <div class="notice-banner"><strong>Craftoriaでの攻略ヒント：</strong><ul><li>MIのアイテム・液体・電力パイプは同じ1ブロック空間内に複数本まとめて敷設できます。</li><li>手作業クラフトは非常に手間がかかるため、早い段階で各中間素材を専用機械で自動化するのがコツです。</li></ul></div>
     
-        <h2 class="section-title">FTB Quests 収録クエスト（一部抜粋）</h2>
+        <h2 id="sec-quests" class="section-title">FTB Quests 収録クエスト（一部抜粋）</h2>
         <div class="quest-list"><div class="quest-card"><h4>近代工業化</h4><p>Bookは読んだ？まあ、とりあえずこの技術的な旅の概要を話してあげるよ。きっと感謝してくれるから。 {image:modern_industrialization:item/guidebook width:32 height:32 align:center} 実際に行うのは、実質的に現代工業化であり、物流から蒸留に至るまで、多種多様なメカニクスを駆使して、完全自動化を実現します。いくつか例を挙げます： You&#x27;ll have acces</p></div><div class="quest-card"><h4>青銅の釜</h4><p>Steam machines need, well, Steam! The way to get it is to make a Steam Boiler! The Steam Boiler will gradually consume almost any fuel you give it to heat up. When it&#x27;s at a high enough temperature, it will begin to prod</p></div><div class="quest-card"><h4>ブロンズコンプレッサー</h4><p>{image:modern_industrialization:block/machines/compressor/overlay_front_active width:32 height:32 align:center} これはCompressorで、おそらく最初に作りたいマシンでしょう。インゴットをプレートに1:1の比率で変換できるのは、スチーム時代において非常に重宝します。 資源を節約でき、最初のプロジェクトに必要なプレートを集め</p></div><div class="quest-card"><h4>ブロンズ切断機</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>ブロンズドリル</h4><p>こちらはブロンズドリルです。これを使えば、さらなる拡張に必要な主要鉱石を入手できます。 EMIの出力を確認して、ドリルが壊れる可能性があることを把握しておいてください。適当に1個だけ作らないように。</p></div><div class="quest-card"><h4>青銅の炉</h4><p>これはBronze Furnaceで、通常のFurnaceと同じくらい遅いものの、違うのは、このは20分少ない燃料で済むという点です！ Steamさん、手際よく対応してくれてありがとう！</p></div><div class="quest-card"><h4>ブロンズ・マセレーター</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>ブロンズミキサー</h4><p>{image:modern_industrialization:block/machines/mixer/overlay_top_active width:32 height:32 align:center} 光沢のある金属製ボウルを備えた洗練されたブロンズ製ケーシング。ここにミキシングブレードを差し込むことで、mix多種多様なものを調合できます！もうこぼすことがないので、より効率的にmix dustsを調合できます。 ダストだけでなく</p></div><div class="quest-card"><h4>ブロンズの水ポンプ</h4><p>{image:modern_industrialization:block/machines/water_pump/overlay_front_active width:32 height:32 align:center} Waterの自動ポンプをお探しですか？幸いなことに、ほぼ何でも思い通りに実現できます！Water Pumpは、Waterとを自動的に回収し、隣接するブロックへと転送します。ポンプの周囲に水源を水平に配置し、Steam</p></div><div class="quest-card"><h4>コーラ</h4><p>このSuper Powered Coalを十分に蓄えたら、ブロンズ製の機械から手を引き始めてもいい。動きは遅いし、鮮やかなオレンジ色で目がくらむほどだ。 Coal Cokeの製造は、単にCoalを酸素のない状態で加熱することです。これにより燃焼を防ぎ、破壊蒸留プロセスを行います。一度入手すれば、Steelや鉄鋼機械の製作に着手できるようになり、蒸気消費量が増える代わりに処理時間を短縮できます。 You&#x27;ll be aiming for </p></div><div class="quest-card"><h4>コークオーブン</h4><p>Coke Ovenは、わずか1ブロック分よりも大きな大型構造物です。このマルチブロック構造物は、石炭または石炭粉を、空気のない場所で加熱し、コークスや、時にはクレオソート油を生成するために使用されます。クレオソート油は潤滑剤の製造に、コークスは鋼インゴットの製造に、あるいは単に持続時間が4倍長い強力な燃料として利用できます！ ここにあるCoke Ovenブロックは、中央コントローラーの役割を担っています。その周囲に他のブロックを、最終的</p></div><div class="quest-card"><h4>銅のドリル</h4><p>これはCopper Drillです。これを使うと、主に建築資材として使われる石や土が手に入ります。 EMIの出力を確認して、ドリルには壊れる確率があることをしっかり把握しておいてください。むやみに作らないように。</p></div></div>
     
-        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 66 / 2990 件</span></h2>
-        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 2990 件のうち、代表的な 66 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <h2 id="sec-recipes" class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 66 / 2990 件</span></h2>
+        <p class="recipe-note">MOD本体から抽出した全 2990 件のうち代表的な 66 件を掲載（未掲載レシピはゲーム内のEMIで確認できます）</p>
         <div class="controls">
-          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
-          <span class="stat-pill">表示中：<strong id="recipe-visible-count">66</strong> 件</span>
+          <input id="recipe-search" class="search-input" type="search" aria-label="抽出済みレシピを検索" placeholder="抽出済み 66 件から検索（スペース区切りAND検索可：例 鉄 インゴット）…">
+          <span class="stat-pill" aria-live="polite">表示中：<strong id="recipe-visible-count">66</strong> 件</span>
         </div>
-        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (13)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (13)</button><button class="chip type-chip" data-type="溶鉱炉">溶鉱炉 (13)</button><button class="chip type-chip" data-type="かまど精錬">かまど精錬 (13)</button><button class="chip type-chip" data-type="forge hammer">forge hammer (13)</button><button class="chip type-chip" data-type="鍛冶台（強化）">鍛冶台（強化） (1)</button></div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="作業台（定形）" aria-pressed="false">作業台（定形） (13)</button><button class="chip type-chip" data-type="作業台（不定形）" aria-pressed="false">作業台（不定形） (13)</button><button class="chip type-chip" data-type="溶鉱炉" aria-pressed="false">溶鉱炉 (13)</button><button class="chip type-chip" data-type="かまど精錬" aria-pressed="false">かまど精錬 (13)</button><button class="chip type-chip" data-type="forge hammer" aria-pressed="false">forge hammer (13)</button><button class="chip type-chip" data-type="鍛冶台（強化）" aria-pressed="false">鍛冶台（強化） (1)</button></div>
         <div id="recipe-grid" class="recipe-grid">
     <article id="recipe-anvil" class="recipe-card" data-type="作業台（定形）" data-search="金床 minecraft:anvil 作業台（定形） 鋼鉄ブロック 鋼鉄ブロック 鋼鉄ブロック 鋼鉄インゴット 鋼鉄インゴット 鋼鉄インゴット 鋼鉄インゴット">
       <div class="recipe-head">
@@ -147,7 +148,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-hopper" class="recipe-card" data-type="作業台（定形）" data-search="ホッパー minecraft:hopper 作業台（定形） #plates/steel #plates/steel #plates/steel チェスト #plates/steel #plates/steel">
+    <article id="recipe-hopper" class="recipe-card" data-type="作業台（定形）" data-search="ホッパー minecraft:hopper 作業台（定形） 鋼鉄の板 等 鋼鉄の板 等 鋼鉄の板 等 チェスト 鋼鉄の板 等 鋼鉄の板 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:hopper">ホッパー ×2</span>
         <span class="badge">作業台（定形）</span>
@@ -161,7 +162,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-redstone" class="recipe-card" data-type="作業台（定形）" data-search="レッドストーンダスト minecraft:redstone 作業台（定形） #tiny dusts/redstone #tiny dusts/redstone #tiny dusts/redstone #tiny dusts/redstone レッドストーンの小さな粉 #tiny dusts/redstone #tiny dusts/redstone #tiny dusts/redstone #tiny dusts/redstone">
+    <article id="recipe-redstone" class="recipe-card" data-type="作業台（定形）" data-search="レッドストーンダスト minecraft:redstone 作業台（定形） レッドストーンの小さな粉 等 レッドストーンの小さな粉 等 レッドストーンの小さな粉 等 レッドストーンの小さな粉 等 レッドストーンの小さな粉 レッドストーンの小さな粉 等 レッドストーンの小さな粉 等 レッドストーンの小さな粉 等 レッドストーンの小さな粉 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:redstone">レッドストーンダスト</span>
         <span class="badge">作業台（定形）</span>
@@ -189,7 +190,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-copper_ingot" class="recipe-card" data-type="作業台（定形）" data-search="銅インゴット minecraft:copper_ingot 作業台（定形） #nuggets/copper #nuggets/copper #nuggets/copper #nuggets/copper 銅塊 #nuggets/copper #nuggets/copper #nuggets/copper #nuggets/copper">
+    <article id="recipe-copper_ingot" class="recipe-card" data-type="作業台（定形）" data-search="銅インゴット minecraft:copper_ingot 作業台（定形） 銅塊 等 銅塊 等 銅塊 等 銅塊 等 銅塊 銅塊 等 銅塊 等 銅塊 等 銅塊 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:copper_ingot">銅インゴット</span>
         <span class="badge">作業台（定形）</span>
@@ -203,7 +204,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-blast_furnace" class="recipe-card" data-type="作業台（定形）" data-search="blast furnace minecraft:blast_furnace 作業台（定形） #plates/steel #plates/steel #plates/steel #plates/steel かまど #plates/steel smooth stone smooth stone smooth stone">
+    <article id="recipe-blast_furnace" class="recipe-card" data-type="作業台（定形）" data-search="blast furnace minecraft:blast_furnace 作業台（定形） 鋼鉄の板 等 鋼鉄の板 等 鋼鉄の板 等 鋼鉄の板 等 かまど 鋼鉄の板 等 smooth stone smooth stone smooth stone">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:blast_furnace">Blast Furnace ×2</span>
         <span class="badge">作業台（定形）</span>
@@ -896,13 +897,13 @@
         </div>
     </article></div>
     
-        <h2 class="section-title">同じカテゴリの関連MOD</h2>
-        <div class="filter-chips"><a class="chip" href="actuallyadditions.html">Actually Additions</a><a class="chip" href="advancedperipherals.html">Advanced Peripherals</a><a class="chip" href="computercraft.html">CC: Tweaked</a><a class="chip" href="cfm_wap.html">CFM Refurbished: Watt about Power?</a><a class="chip" href="cognition.html">Cognition</a><a class="chip" href="compactmachines.html">Compact Machines</a><a class="chip" href="create.html">Create</a><a class="chip" href="createaddition.html">Create Crafts &amp; Additions</a><a class="chip" href="createdeco.html">Create Deco</a><a class="chip" href="createcasing.html">Create Encased</a><a class="chip" href="createultimine.html">Create Ultimine</a><a class="chip" href="bellsandwhistles.html">Create: Bells &amp; Whistles</a></div>
+        <h2 id="sec-related" class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="mod-link-tag" href="actuallyadditions.html">Actually Additions →</a><a class="mod-link-tag" href="advancedperipherals.html">Advanced Peripherals →</a><a class="mod-link-tag" href="computercraft.html">CC: Tweaked →</a><a class="mod-link-tag" href="cfm_wap.html">CFM Refurbished: Watt about Power? →</a><a class="mod-link-tag" href="cognition.html">Cognition →</a><a class="mod-link-tag" href="compactmachines.html">Compact Machines →</a><a class="mod-link-tag" href="create.html">Create →</a><a class="mod-link-tag" href="createaddition.html">Create Crafts &amp; Additions →</a><a class="mod-link-tag" href="createdeco.html">Create Deco →</a><a class="mod-link-tag" href="createcasing.html">Create Encased →</a><a class="mod-link-tag" href="createultimine.html">Create Ultimine →</a><a class="mod-link-tag" href="bellsandwhistles.html">Create: Bells &amp; Whistles →</a></div>
 
     <footer>
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
-  <script src="../assets/app.js"></script>
+  <script src="../assets/app.js" defer></script>
 </body>
 </html>

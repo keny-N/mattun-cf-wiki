@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Eternal Starlight | Craftoria MOD完全ガイド</title>
+  <script>(function(){try{var t=localStorage.getItem('craftoria-theme');if(t){document.documentElement.setAttribute('data-theme',t);}else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches){document.documentElement.setAttribute('data-theme','light');}}catch(e){}})();</script>
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -13,22 +14,21 @@
         <span class="brand-badge">Craftoria 1.21.1</span>
         <span>MOD完全攻略Wiki</span>
       </a>
-      <div class="topbar-actions">
-        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
-        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
-        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
-      </div>
+      <nav class="topbar-nav" aria-label="メインナビゲーション">
+        <a href="../index.html" aria-current="page" class="nav-link active">🏠 MOD一覧</a><a href="../useful.html" class="nav-link">✨ 便利機能・逆引き</a><a href="../party.html" class="nav-link">👥 マルチ＆職業診断</a><a href="../inventory.html" class="nav-link">📦 拠点在庫</a>
+        <button id="theme-toggle" class="btn" type="button" aria-label="表示テーマ切り替え">☀️ ライト</button>
+      </nav>
     </div>
   </header>
 
   <main class="container">
-    <nav class="breadcrumb"><a href="../index.html">トップ</a> / ワールド生成・構造物・ディメンション / <strong>Eternal Starlight</strong></nav>
+    <nav class="breadcrumb" aria-label="パンくずリスト"><a href="../index.html">トップ</a> / ワールド生成・構造物・ディメンション / <strong>Eternal Starlight</strong></nav>
 
     <section class="mod-hero">
-      <span class="badge">ワールド生成・構造物・ディメンション</span>
+      <span class="badge badge-orange">ワールド生成・構造物・ディメンション</span>
       <h1>Eternal Starlight</h1>
-      <p style="margin:0.35rem 0 0;color:var(--text-muted);">星明かりに包まれた神秘的な新ディメンションと、独自のボス・魔法・素材を楽しめる大型冒険MOD</p>
-      <div style="display:flex;flex-wrap:wrap;gap:0.55rem;margin-top:1rem;"><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=Eternal+Starlight" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=Eternal+Starlight" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
+      <p class="mod-hero-sub">星明かりに包まれた神秘的な新ディメンションと、独自のボス・魔法・素材を楽しめる大型冒険MOD</p>
+      <div class="mod-external-links"><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=Eternal+Starlight" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=Eternal+Starlight" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
       <div class="mod-meta-grid">
         <div class="meta-item"><span>MOD ID</span><code>eternal_starlight</code></div>
         <div class="meta-item"><span>バージョン</span><code>0.9.0+1.21.1+neoforge</code></div>
@@ -38,16 +38,17 @@
       </div>
     </section>
 
+    <nav class="toc-bar" aria-label="ページ内目次"><span class="toc-label">目次：</span><a class="toc-link" href="#sec-diagram">🗺️ 進行図解</a><a class="toc-link" href="#sec-steps">📖 進め方</a><a class="toc-link" href="#sec-quests">📜 クエスト (12)</a><a class="toc-link" href="#sec-recipes">🛠️ 実レシピ (0)</a><a class="toc-link" href="#sec-related">🔗 関連MOD</a></nav>
     
-        <h2 class="section-title">システム構成・進行フロー図解</h2>
+        <h2 id="sec-diagram" class="section-title">システム構成・進行フロー図解</h2>
         <div class="diagram-box">
-          <a href="../assets/diagrams/eternal_starlight.png" target="_blank" title="クリックで原寸画像を開く">
+          <a href="../assets/diagrams/eternal_starlight.png" target="_blank" rel="noopener noreferrer" title="クリックで原寸画像を開く">
             <img class="diagram-img" src="../assets/diagrams/eternal_starlight.png" alt="Eternal Starlight 進行・システム図解">
           </a>
           <p class="diagram-caption">画像をクリックすると原寸サイズで表示・保存できます（Discord等での共有にも便利です）</p>
         </div>
     
-        <h2 class="section-title">段階別の進め方ガイド</h2>
+        <h2 id="sec-steps" class="section-title">段階別の進め方ガイド</h2>
         <div class="steps-grid">
             <div class="step-card">
               <span class="step-num">STAGE 1</span>
@@ -59,21 +60,21 @@
               <h3>STEP 2：星明かりの探索とボス戦</h3>
               <ul><li>専用鉱石や武器を集めながら、ディメンション内の構造物やボスに挑戦する。</li></ul>
             </div></div>
-        <div class="notice-banner"><strong>Craftoriaでの攻略ヒント：</strong><ul><li>ボスの位置や討伐進捗は `Boss Checklist` と `FTB Quests` で確認できます。</li></ul></div>
+        <div class="notice-banner"><strong>Craftoriaでの攻略ヒント：</strong><ul><li>ボスの位置や討伐進捗は <code>Boss Checklist</code> と <code>FTB Quests</code> で確認できます。</li></ul></div>
     
-        <h2 class="section-title">FTB Quests 収録クエスト（一部抜粋）</h2>
+        <h2 id="sec-quests" class="section-title">FTB Quests 収録クエスト（一部抜粋）</h2>
         <div class="quest-list"><div class="quest-card"><h4>イグニス</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>古代の遺物</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>リヴァイアサン</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>ハービンジャー</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>エンダーガーディアン</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>ネザライトの怪物</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>ヴォイドブロッサム</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>ナイトリッチ</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>オブシディリス</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>ネザーガントレット</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>ナガ</h4><p>Courtyardには障害物がほとんどなく、Nagaはそれらを容易に破壊できる。 Nagaを倒し、その魔法の鱗に触れると、次のエリアに進むことができます。</p></div><div class="quest-card"><h4>リッチ</h4><p>Towerは、ブロックの破壊や敵への攻撃を防ぐ呪文によって保護されています。 入る唯一の方法は、Nagaを倒すことだ。 Lichを倒し、その魔法の笏のいずれかを入手すると、次に探索できる3つのエリアが解放されます： * 沼地 * 雪の森 * 闇の森</p></div></div>
     
-        <h2 class="section-title">実レシピ一覧</h2>
+        <h2 id="sec-recipes" class="section-title">実レシピ一覧</h2>
         <div class="empty-state">このMOD本体（JAR）には標準JSON形式のクラフトレシピが含まれていません（システム変更・UI・ライブラリ・ワールド生成系MODなど）。</div>
     
-        <h2 class="section-title">同じカテゴリの関連MOD</h2>
-        <div class="filter-chips"><a class="chip" href="woodwevegot.html">All the Wood We&#x27;ve Got</a><a class="chip" href="biolith.html">Biolith</a><a class="chip" href="crystal_chronicles.html">CrystalChronicles</a><a class="chip" href="desert_oasis.html">Desert Oasis</a><a class="chip" href="hopo.html">HopoBetterMineshaft</a><a class="chip" href="hoporp.html">HopoBetterRuinedPortals</a><a class="chip" href="hopour.html">HopoBetterUnderwaterRuins</a><a class="chip" href="jamd.html">Just Another Mining Dimension</a><a class="chip" href="javd.html">Just Another Void Dimension</a><a class="chip" href="lithostitched.html">Lithostitched</a><a class="chip" href="lootintegration_townsandtowers.html">lootintegration_townsandtowers mod</a><a class="chip" href="lootintegration_wda.html">lootintegration_wda mod</a></div>
+        <h2 id="sec-related" class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="mod-link-tag" href="woodwevegot.html">All the Wood We&#x27;ve Got →</a><a class="mod-link-tag" href="biolith.html">Biolith →</a><a class="mod-link-tag" href="crystal_chronicles.html">CrystalChronicles →</a><a class="mod-link-tag" href="desert_oasis.html">Desert Oasis →</a><a class="mod-link-tag" href="hopo.html">HopoBetterMineshaft →</a><a class="mod-link-tag" href="hoporp.html">HopoBetterRuinedPortals →</a><a class="mod-link-tag" href="hopour.html">HopoBetterUnderwaterRuins →</a><a class="mod-link-tag" href="jamd.html">Just Another Mining Dimension →</a><a class="mod-link-tag" href="javd.html">Just Another Void Dimension →</a><a class="mod-link-tag" href="lithostitched.html">Lithostitched →</a><a class="mod-link-tag" href="lootintegration_townsandtowers.html">lootintegration_townsandtowers mod →</a><a class="mod-link-tag" href="lootintegration_wda.html">lootintegration_wda mod →</a></div>
 
     <footer>
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
-  <script src="../assets/app.js"></script>
+  <script src="../assets/app.js" defer></script>
 </body>
 </html>

@@ -1,25 +1,83 @@
 (function () {
-  // Theme toggle
+  // 共通ユーティリティ公開
+  const esc = (s) =>
+    String(s || '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+  const debounce = (fn, ms) => {
+    let timer;
+    return (...args) => {
+      clearTimeout(timer);
+      timer = setTimeout(() => fn(...args), ms);
+    };
+  };
+
+  const matchAndTerms = (haystack, query) => {
+    const terms = (query || '').trim().toLowerCase().split(/\s+/).filter(Boolean);
+    if (!terms.length) return true;
+    return terms.every((t) => haystack.includes(t));
+  };
+
+  window.CraftoriaUtils = { esc, debounce, matchAndTerms };
+
+  // 安全な localStorage アクセス & テーマ切替
   const root = document.documentElement;
-  const saved = localStorage.getItem('craftoria-theme');
-  if (saved) root.setAttribute('data-theme', saved);
+  const safeGet = (k) => { try { return localStorage.getItem(k); } catch { return null; } };
+  const safeSet = (k, v) => { try { localStorage.setItem(k, v); } catch {} };
+
+  const saved = safeGet('craftoria-theme');
+  if (saved) {
+    root.setAttribute('data-theme', saved);
+  } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
+    root.setAttribute('data-theme', 'light');
+  }
 
   const themeBtn = document.getElementById('theme-toggle');
   if (themeBtn) {
     const syncLabel = () => {
       const isLight = root.getAttribute('data-theme') === 'light';
-      themeBtn.textContent = isLight ? '🌙 ダーク表示' : '☀️ ライト表示';
+      themeBtn.textContent = isLight ? '🌙 ダーク' : '☀️ ライト';
+      themeBtn.setAttribute('aria-pressed', String(isLight));
+      themeBtn.setAttribute('aria-label', isLight ? 'ダーク表示に切り替え' : 'ライト表示に切り替え');
     };
     syncLabel();
     themeBtn.addEventListener('click', () => {
       const next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
       root.setAttribute('data-theme', next);
-      localStorage.setItem('craftoria-theme', next);
+      safeSet('craftoria-theme', next);
       syncLabel();
     });
   }
 
-  // Index page: mod search & category filter
+  // 全ページ共通「↑ トップへ戻る」フローティングボタン
+  const topBtn = document.createElement('button');
+  topBtn.type = 'button';
+  topBtn.className = 'back-to-top';
+  topBtn.setAttribute('aria-label', 'ページの先頭へ戻る');
+  topBtn.textContent = '↑ トップへ';
+  document.body.appendChild(topBtn);
+
+  const toggleTopBtn = () => {
+    topBtn.classList.toggle('visible', window.scrollY > 360);
+  };
+  window.addEventListener('scroll', toggleTopBtn, { passive: true });
+  topBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  toggleTopBtn();
+
+  // 0件時メッセージ＋リセット生成ヘルパー
+  const ensureEmptyEl = (grid, onReset) => {
+    let el = grid.querySelector('.js-empty-filter');
+    if (!el) {
+      el = document.createElement('div');
+      el.className = 'empty-state js-empty-filter';
+      el.hidden = true;
+      el.innerHTML = '<p style="margin:0 0 0.7rem;">条件に一致する項目が見つかりませんでした。</p><button type="button" class="btn">検索・フィルタをリセット</button>';
+      el.querySelector('button').addEventListener('click', onReset);
+      grid.appendChild(el);
+    }
+    return el;
+  };
+
+  // Index / Useful ページ：MOD検索＆カテゴリフィルタ（AND検索＋デバウンス＋0件リセット）
   const modSearch = document.getElementById('mod-search');
   const modGrid = document.getElementById('mod-grid');
   const catChips = document.querySelectorAll('.cat-chip');
@@ -29,26 +87,46 @@
     let activeCat = 'ALL';
     const cards = Array.from(modGrid.querySelectorAll('.mod-card'));
 
+    const resetModFilter = () => {
+      activeCat = 'ALL';
+      if (modSearch) modSearch.value = '';
+      catChips.forEach((x) => {
+        const isAll = x.dataset.cat === 'ALL';
+        x.classList.toggle('active', isAll);
+        x.setAttribute('aria-pressed', String(isAll));
+      });
+      applyModFilter();
+    };
+    const emptyEl = ensureEmptyEl(modGrid, resetModFilter);
+
     const applyModFilter = () => {
-      const q = (modSearch ? modSearch.value : '').trim().toLowerCase();
+      const q = modSearch ? modSearch.value : '';
       let visible = 0;
       for (const c of cards) {
         const cat = c.dataset.cat || '';
         const text = c.dataset.search || '';
-        const okCat = activeCat === 'ALL' || (activeCat === 'HAS_PAGE' ? c.classList.contains('has-page') : cat === activeCat);
-        const okQ = !q || text.includes(q);
+        let okCat = activeCat === 'ALL' || cat === activeCat;
+        if (activeCat === 'HAS_GUIDE') okCat = c.dataset.guide === '1';
+        if (activeCat === 'HAS_RECIPES') okCat = Number(c.dataset.recipes || '0') > 0;
+        const okQ = matchAndTerms(text, q);
         const show = okCat && okQ;
         c.style.display = show ? '' : 'none';
         if (show) visible++;
       }
       if (modCountEl) modCountEl.textContent = visible;
+      emptyEl.hidden = visible > 0;
     };
 
-    if (modSearch) modSearch.addEventListener('input', applyModFilter);
+    if (modSearch) modSearch.addEventListener('input', debounce(applyModFilter, 100));
     catChips.forEach((chip) => {
+      chip.setAttribute('aria-pressed', String(chip.classList.contains('active')));
       chip.addEventListener('click', () => {
-        catChips.forEach((x) => x.classList.remove('active'));
+        catChips.forEach((x) => {
+          x.classList.remove('active');
+          x.setAttribute('aria-pressed', 'false');
+        });
         chip.classList.add('active');
+        chip.setAttribute('aria-pressed', 'true');
         activeCat = chip.dataset.cat;
         applyModFilter();
       });
@@ -56,99 +134,132 @@
     applyModFilter();
   }
 
-  // Mod detail page: recipe search & type filter
+  // MOD詳細ページ：レシピ検索＆種別フィルタ（AND検索＋デバウンス＋0件リセット）
   const recipeSearch = document.getElementById('recipe-search');
   const recipeGrid = document.getElementById('recipe-grid');
   const typeChips = document.querySelectorAll('.type-chip');
   const recipeCountEl = document.getElementById('recipe-visible-count');
+  let resetRecipeFilterFn = null;
 
   if (recipeGrid) {
     let activeType = 'ALL';
     const rcards = Array.from(recipeGrid.querySelectorAll('.recipe-card'));
 
+    const resetRecipeFilter = () => {
+      activeType = 'ALL';
+      if (recipeSearch) recipeSearch.value = '';
+      typeChips.forEach((x) => {
+        const isAll = x.dataset.type === 'ALL';
+        x.classList.toggle('active', isAll);
+        x.setAttribute('aria-pressed', String(isAll));
+      });
+      applyRecipeFilter();
+    };
+    resetRecipeFilterFn = resetRecipeFilter;
+    const emptyEl = ensureEmptyEl(recipeGrid, resetRecipeFilter);
+
     const applyRecipeFilter = () => {
-      const q = (recipeSearch ? recipeSearch.value : '').trim().toLowerCase();
+      const q = recipeSearch ? recipeSearch.value : '';
       let visible = 0;
       for (const c of rcards) {
         const t = c.dataset.type || '';
         const text = c.dataset.search || '';
         const okT = activeType === 'ALL' || t === activeType;
-        const okQ = !q || text.includes(q);
+        const okQ = matchAndTerms(text, q);
         const show = okT && okQ;
         c.style.display = show ? '' : 'none';
         if (show) visible++;
       }
       if (recipeCountEl) recipeCountEl.textContent = visible;
+      emptyEl.hidden = visible > 0;
     };
 
-    if (recipeSearch) recipeSearch.addEventListener('input', applyRecipeFilter);
+    if (recipeSearch) recipeSearch.addEventListener('input', debounce(applyRecipeFilter, 100));
     typeChips.forEach((chip) => {
+      chip.setAttribute('aria-pressed', String(chip.classList.contains('active')));
       chip.addEventListener('click', () => {
-        typeChips.forEach((x) => x.classList.remove('active'));
+        typeChips.forEach((x) => {
+          x.classList.remove('active');
+          x.setAttribute('aria-pressed', 'false');
+        });
         chip.classList.add('active');
+        chip.setAttribute('aria-pressed', 'true');
         activeType = chip.dataset.type;
         applyRecipeFilter();
       });
     });
     applyRecipeFilter();
   }
-})();
 
-// Global Unified Search (MODs + Items) & Recipe Anchor Highlight
-(function () {
-  const esc = (s) =>
-    String(s || '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  // TOPページ：統合グローバル検索（↑↓Enterキーボード操作・Ctrl+K / '/'・総ヒット数表示）
+  const gInput = document.getElementById('global-search');
+  const gPanel = document.getElementById('global-search-results');
 
-  const input = document.getElementById('global-search');
-  const panel = document.getElementById('global-search-results');
+  if (gInput && gPanel) {
+    let activeIdx = -1;
 
-  if (input && panel) {
+    const getLinks = () => Array.from(gPanel.querySelectorAll('.gs-item'));
+    const syncActive = () => {
+      const links = getLinks();
+      links.forEach((el, i) => el.classList.toggle('kb-active', i === activeIdx));
+      if (activeIdx >= 0 && links[activeIdx]) {
+        links[activeIdx].scrollIntoView({ block: 'nearest' });
+      }
+    };
+
+    const closePanel = () => {
+      gPanel.hidden = true;
+      gInput.setAttribute('aria-expanded', 'false');
+      activeIdx = -1;
+    };
+
     const renderResults = () => {
-      const q = input.value.trim().toLowerCase();
+      const q = gInput.value.trim().toLowerCase();
       if (!q) {
-        panel.hidden = true;
-        panel.innerHTML = '';
+        gPanel.innerHTML = '';
+        closePanel();
         return;
       }
       const data = window.CRAFTORIA_SEARCH_INDEX;
       if (!data) {
-        panel.hidden = false;
-        panel.innerHTML = '<div class="gs-empty">検索インデックスを読み込み中です…</div>';
+        gPanel.hidden = false;
+        gInput.setAttribute('aria-expanded', 'true');
+        gPanel.innerHTML = '<div class="gs-empty">検索インデックスを読み込み中です…</div>';
         return;
       }
 
-      const terms = q.split(/\s+/).filter(Boolean);
-      const matchAll = (hay) => terms.every((t) => hay.includes(t));
-
-      // MOD検索（最大8件）
       const modHits = [];
+      let totalModHits = 0;
       for (const m of data.mods) {
         const hay = `${m[0]} ${m[1]} ${m[2]} ${m[3]}`.toLowerCase();
-        if (matchAll(hay)) {
-          modHits.push(m);
-          if (modHits.length >= 8) break;
+        if (matchAndTerms(hay, q)) {
+          totalModHits++;
+          if (modHits.length < 8) modHits.push(m);
         }
       }
 
-      // アイテム・レシピ検索（最大18件）
       const itemHits = [];
+      let totalItemHits = 0;
       for (const it of data.items) {
         const hay = `${it[0]} ${it[1]} ${it[2]} ${it[5]}`.toLowerCase();
-        if (matchAll(hay)) {
-          itemHits.push(it);
-          if (itemHits.length >= 18) break;
+        if (matchAndTerms(hay, q)) {
+          totalItemHits++;
+          if (itemHits.length < 18) itemHits.push(it);
         }
       }
 
-      if (!modHits.length && !itemHits.length) {
-        panel.hidden = false;
-        panel.innerHTML = `<div class="gs-empty">「${esc(input.value)}」に一致するMOD・アイテムが見つかりませんでした</div>`;
+      activeIdx = -1;
+      gPanel.hidden = false;
+      gInput.setAttribute('aria-expanded', 'true');
+
+      if (!totalModHits && !totalItemHits) {
+        gPanel.innerHTML = `<div class="gs-empty">「${esc(gInput.value)}」に一致するMOD・アイテムが見つかりませんでした</div>`;
         return;
       }
 
       let html = '';
       if (modHits.length) {
-        html += `<div class="gs-group-title">📦 MOD (${modHits.length}件表示)</div>`;
+        html += `<div class="gs-group-title">📦 MOD（全 ${totalModHits} 件中 ${modHits.length} 件表示）</div>`;
         for (const m of modHits) {
           html += `
             <a class="gs-item" href="${esc(m[4])}">
@@ -163,7 +274,7 @@
       }
 
       if (itemHits.length) {
-        html += `<div class="gs-group-title">🛠️ アイテム・レシピ (${itemHits.length}件表示 — クリックで該当レシピへ移動)</div>`;
+        html += `<div class="gs-group-title">🛠️ アイテム・レシピ（全 ${totalItemHits} 件中 ${itemHits.length} 件表示 — クリックで該当レシピへ）</div>`;
         for (const it of itemHits) {
           const iconHtml = it[4]
             ? `<img class="mc-icon-sm" src="${esc(it[4])}" alt="" loading="lazy">`
@@ -180,34 +291,58 @@
         }
       }
 
-      panel.innerHTML = html;
-      panel.hidden = false;
+      gPanel.innerHTML = html;
     };
 
-    input.addEventListener('input', renderResults);
-    input.addEventListener('focus', () => {
-      if (input.value.trim()) renderResults();
-    });
-    document.addEventListener('click', (e) => {
-      if (!panel.contains(e.target) && e.target !== input) {
-        panel.hidden = true;
+    gInput.addEventListener('input', debounce(renderResults, 100));
+    gInput.addEventListener('focus', () => { if (gInput.value.trim()) renderResults(); });
+    gInput.addEventListener('keydown', (e) => {
+      const links = getLinks();
+      if (e.key === 'Escape') {
+        closePanel();
+        gInput.blur();
+      } else if (e.key === 'ArrowDown' && links.length) {
+        e.preventDefault();
+        activeIdx = (activeIdx + 1) % links.length;
+        syncActive();
+      } else if (e.key === 'ArrowUp' && links.length) {
+        e.preventDefault();
+        activeIdx = (activeIdx - 1 + links.length) % links.length;
+        syncActive();
+      } else if (e.key === 'Enter' && activeIdx >= 0 && links[activeIdx]) {
+        e.preventDefault();
+        window.location.href = links[activeIdx].getAttribute('href');
       }
     });
-    input.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') {
-        panel.hidden = true;
-        input.blur();
+
+    document.addEventListener('click', (e) => {
+      if (!gPanel.contains(e.target) && e.target !== gInput) closePanel();
+    });
+
+    // Ctrl+K または '/' で統合検索に即フォーカス
+    document.addEventListener('keydown', (e) => {
+      const tag = (document.activeElement && document.activeElement.tagName) || '';
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        gInput.focus();
+        gInput.select();
+      } else if (e.key === '/' && tag !== 'INPUT' && tag !== 'TEXTAREA' && tag !== 'SELECT') {
+        e.preventDefault();
+        gInput.focus();
       }
     });
   }
 
-  // MODページ：URLハッシュ（#recipe-...）で遷移した該当レシピをハイライト＆スクロール
+  // URLハッシュ遷移時のハイライト＆スクロール（#recipe-... と #role-... 両対応、フィルタ非表示も自動解除）
   const highlightTarget = () => {
     const hash = window.location.hash;
-    if (!hash || !hash.startsWith('#recipe-')) return;
+    if (!hash || (!hash.startsWith('#recipe-') && !hash.startsWith('#role-'))) return;
     const el = document.getElementById(hash.slice(1));
     if (!el) return;
-    document.querySelectorAll('.recipe-card.target-highlight').forEach((x) => x.classList.remove('target-highlight'));
+    if (hash.startsWith('#recipe-') && el.style.display === 'none' && resetRecipeFilterFn) {
+      resetRecipeFilterFn();
+    }
+    document.querySelectorAll('.target-highlight').forEach((x) => x.classList.remove('target-highlight'));
     el.classList.add('target-highlight');
     el.scrollIntoView({ behavior: 'smooth', block: 'center' });
   };

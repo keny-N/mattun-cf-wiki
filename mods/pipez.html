@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Pipez | Craftoria MOD完全ガイド</title>
+  <script>(function(){try{var t=localStorage.getItem('craftoria-theme');if(t){document.documentElement.setAttribute('data-theme',t);}else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches){document.documentElement.setAttribute('data-theme','light');}}catch(e){}})();</script>
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -13,22 +14,21 @@
         <span class="brand-badge">Craftoria 1.21.1</span>
         <span>MOD完全攻略Wiki</span>
       </a>
-      <div class="topbar-actions">
-        <a class="btn" href="../useful.html">✨ 便利機能・アイテム逆引き</a>
-        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
-        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
-      </div>
+      <nav class="topbar-nav" aria-label="メインナビゲーション">
+        <a href="../index.html" aria-current="page" class="nav-link active">🏠 MOD一覧</a><a href="../useful.html" class="nav-link">✨ 便利機能・逆引き</a><a href="../party.html" class="nav-link">👥 マルチ＆職業診断</a><a href="../inventory.html" class="nav-link">📦 拠点在庫</a>
+        <button id="theme-toggle" class="btn" type="button" aria-label="表示テーマ切り替え">☀️ ライト</button>
+      </nav>
     </div>
   </header>
 
   <main class="container">
-    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 物流・パイプ・エネルギー転送 / <strong>Pipez</strong></nav>
+    <nav class="breadcrumb" aria-label="パンくずリスト"><a href="../index.html">トップ</a> / 物流・パイプ・エネルギー転送 / <strong>Pipez</strong></nav>
 
     <section class="mod-hero">
       <span class="badge">物流・パイプ・エネルギー転送</span>
       <h1>Pipez</h1>
-      <p style="margin:0.35rem 0 0;color:var(--text-muted);">シンプルで軽量、アップグレードで高速化できるアイテム・液体・電力・ガス用パイプ</p>
-      <div style="display:flex;flex-wrap:wrap;gap:0.55rem;margin-top:1rem;"><a class="btn" style="border-color:var(--accent);color:var(--accent);font-weight:600;" href="https://www.curseforge.com/minecraft/mc-mods/pipez" target="_blank" rel="noopener noreferrer">🔗 公式ページ / MOD元リンク ↗</a><a class="btn" href="https://github.com/henkelmax/pipez/issues" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=Pipez" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=Pipez" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
+      <p class="mod-hero-sub">シンプルで軽量、アップグレードで高速化できるアイテム・液体・電力・ガス用パイプ</p>
+      <div class="mod-external-links"><a class="btn btn-primary" href="https://www.curseforge.com/minecraft/mc-mods/pipez" target="_blank" rel="noopener noreferrer">🔗 公式ページ / MOD元リンク ↗</a><a class="btn" href="https://github.com/henkelmax/pipez/issues" target="_blank" rel="noopener noreferrer">🛠️ Issue / GitHub ↗</a><a class="btn" href="https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortBy=relevancy&class=mc-mods&search=Pipez" target="_blank" rel="noopener noreferrer">📦 CurseForgeで仕様を見る ↗</a><a class="btn" href="https://modrinth.com/mods?q=Pipez" target="_blank" rel="noopener noreferrer">🟢 Modrinthで仕様を見る ↗</a></div>
       <div class="mod-meta-grid">
         <div class="meta-item"><span>MOD ID</span><code>pipez</code></div>
         <div class="meta-item"><span>バージョン</span><code>1.21.1-1.2.31</code></div>
@@ -38,19 +38,20 @@
       </div>
     </section>
 
+    <nav class="toc-bar" aria-label="ページ内目次"><span class="toc-label">目次：</span><a class="toc-link" href="#sec-recipes">🛠️ 実レシピ (11)</a><a class="toc-link" href="#sec-related">🔗 関連MOD</a></nav>
     
     
     
     
-        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 11 / 17 件</span></h2>
-        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 17 件のうち、代表的な 11 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <h2 id="sec-recipes" class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 11 / 17 件</span></h2>
+        <p class="recipe-note">MOD本体から抽出した全 17 件のうち代表的な 11 件を掲載（未掲載レシピはゲーム内のEMIで確認できます）</p>
         <div class="controls">
-          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
-          <span class="stat-pill">表示中：<strong id="recipe-visible-count">11</strong> 件</span>
+          <input id="recipe-search" class="search-input" type="search" aria-label="抽出済みレシピを検索" placeholder="抽出済み 11 件から検索（スペース区切りAND検索可：例 鉄 インゴット）…">
+          <span class="stat-pill" aria-live="polite">表示中：<strong id="recipe-visible-count">11</strong> 件</span>
         </div>
-        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (11)</button></div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="作業台（定形）" aria-pressed="false">作業台（定形） (11)</button></div>
         <div id="recipe-grid" class="recipe-grid">
-    <article id="recipe-wrench" class="recipe-card" data-type="作業台（定形）" data-search="パイプレンチ pipez:wrench 作業台（定形） 火打石 #rods 火打石 #rods">
+    <article id="recipe-wrench" class="recipe-card" data-type="作業台（定形）" data-search="パイプレンチ pipez:wrench 作業台（定形） 火打石 金の棒 等 火打石 金の棒 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="pipez:wrench">パイプレンチ</span>
         <span class="badge">作業台（定形）</span>
@@ -106,7 +107,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-energy_pipe" class="recipe-card" data-type="作業台（定形）" data-search="エネルギーパイプ pipez:energy_pipe 作業台（定形） 鉄インゴット 鉄インゴット 鉄インゴット #storage blocks/redstone レッドストーン #storage blocks/redstone 鉄インゴット 鉄インゴット 鉄インゴット">
+    <article id="recipe-energy_pipe" class="recipe-card" data-type="作業台（定形）" data-search="エネルギーパイプ pipez:energy_pipe 作業台（定形） 鉄インゴット 鉄インゴット 鉄インゴット redstone block 等 レッドストーン redstone block 等 鉄インゴット 鉄インゴット 鉄インゴット">
       <div class="recipe-head">
         <span class="recipe-result-name" title="pipez:energy_pipe">エネルギーパイプ ×16</span>
         <span class="badge">作業台（定形）</span>
@@ -134,7 +135,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-universal_pipe" class="recipe-card" data-type="作業台（定形）" data-search="ユニバーサルパイプ pipez:universal_pipe 作業台（定形） アイテムパイプ エネルギーパイプ 流体パイプ 鉄インゴット #storage blocks/redstone 鉄インゴット アイテムパイプ エネルギーパイプ 流体パイプ">
+    <article id="recipe-universal_pipe" class="recipe-card" data-type="作業台（定形）" data-search="ユニバーサルパイプ pipez:universal_pipe 作業台（定形） アイテムパイプ エネルギーパイプ 流体パイプ 鉄インゴット redstone block 等 鉄インゴット アイテムパイプ エネルギーパイプ 流体パイプ">
       <div class="recipe-head">
         <span class="recipe-result-name" title="pipez:universal_pipe">ユニバーサルパイプ ×6</span>
         <span class="badge">作業台（定形）</span>
@@ -148,7 +149,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-advanced_upgrade" class="recipe-card" data-type="作業台（定形）" data-search="発展パイプアップグレード pipez:advanced_upgrade 作業台（定形） ダイヤモンド #storage blocks/redstone ダイヤモンド #storage blocks/redstone 改良パイプアップグレード #storage blocks/redstone ダイヤモンド #storage blocks/redstone ダイヤモンド">
+    <article id="recipe-advanced_upgrade" class="recipe-card" data-type="作業台（定形）" data-search="発展パイプアップグレード pipez:advanced_upgrade 作業台（定形） ダイヤモンド redstone block 等 ダイヤモンド redstone block 等 改良パイプアップグレード redstone block 等 ダイヤモンド redstone block 等 ダイヤモンド">
       <div class="recipe-head">
         <span class="recipe-result-name" title="pipez:advanced_upgrade">発展パイプアップグレード</span>
         <span class="badge">作業台（定形）</span>
@@ -176,7 +177,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-ultimate_upgrade" class="recipe-card" data-type="作業台（定形）" data-search="究極パイプアップグレード pipez:ultimate_upgrade 作業台（定形） #ingots/netherite #storage blocks/redstone #ingots/netherite #storage blocks/redstone 発展パイプアップグレード #storage blocks/redstone #ingots/netherite #storage blocks/redstone #ingots/netherite">
+    <article id="recipe-ultimate_upgrade" class="recipe-card" data-type="作業台（定形）" data-search="究極パイプアップグレード pipez:ultimate_upgrade 作業台（定形） ネザライトインゴット 等 redstone block 等 ネザライトインゴット 等 redstone block 等 発展パイプアップグレード redstone block 等 ネザライトインゴット 等 redstone block 等 ネザライトインゴット 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="pipez:ultimate_upgrade">究極パイプアップグレード</span>
         <span class="badge">作業台（定形）</span>
@@ -190,7 +191,7 @@
           </div>
         </div>
     </article>
-    <article id="recipe-filter_destination_tool" class="recipe-card" data-type="作業台（定形）" data-search="目的地フィルターツール pipez:filter_destination_tool 作業台（定形） 鉄インゴット 鉄インゴット 鉄インゴット レッドストーン #glass panes レッドストーン 鉄インゴット #buttons 鉄インゴット">
+    <article id="recipe-filter_destination_tool" class="recipe-card" data-type="作業台（定形）" data-search="目的地フィルターツール pipez:filter_destination_tool 作業台（定形） 鉄インゴット 鉄インゴット 鉄インゴット レッドストーン タイルガラス板 等 レッドストーン 鉄インゴット アークウッドのボタン 等 鉄インゴット">
       <div class="recipe-head">
         <span class="recipe-result-name" title="pipez:filter_destination_tool">目的地フィルターツール</span>
         <span class="badge">作業台（定形）</span>
@@ -205,13 +206,13 @@
         </div>
     </article></div>
     
-        <h2 class="section-title">同じカテゴリの関連MOD</h2>
-        <div class="filter-chips"><a class="chip" href="enderstorage.html">EnderStorage</a><a class="chip" href="entangled.html">Entangled</a><a class="chip" href="fluxnetworks.html">Flux Networks</a><a class="chip" href="ftbfiltersystem.html">FTB Filter System</a><a class="chip" href="laserio.html">LaserIO</a><a class="chip" href="logisticsnetworks.html">LogisticsNetworks</a><a class="chip" href="moderndynamics.html">Modern Dynamics</a><a class="chip" href="modernindustrialrouters.html">Modern Industrial Routers</a><a class="chip" href="modularrouters.html">Modular Routers</a><a class="chip" href="pipe_connector.html">Pipe Connector</a><a class="chip" href="sfm.html">Super Factory Manager (SFM)</a><a class="chip" href="tesseract.html">Tesseract</a></div>
+        <h2 id="sec-related" class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><a class="mod-link-tag" href="enderstorage.html">EnderStorage →</a><a class="mod-link-tag" href="entangled.html">Entangled →</a><a class="mod-link-tag" href="fluxnetworks.html">Flux Networks →</a><a class="mod-link-tag" href="ftbfiltersystem.html">FTB Filter System →</a><a class="mod-link-tag" href="laserio.html">LaserIO →</a><a class="mod-link-tag" href="logisticsnetworks.html">LogisticsNetworks →</a><a class="mod-link-tag" href="moderndynamics.html">Modern Dynamics →</a><a class="mod-link-tag" href="modernindustrialrouters.html">Modern Industrial Routers →</a><a class="mod-link-tag" href="modularrouters.html">Modular Routers →</a><a class="mod-link-tag" href="pipe_connector.html">Pipe Connector →</a><a class="mod-link-tag" href="sfm.html">Super Factory Manager (SFM) →</a><a class="mod-link-tag" href="tesseract.html">Tesseract →</a></div>
 
     <footer>
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
-  <script src="../assets/app.js"></script>
+  <script src="../assets/app.js" defer></script>
 </body>
 </html>
