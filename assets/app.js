@@ -354,37 +354,133 @@
   }
 })();
 
-// レシピ内のアイテムクリックでそのアイテムのレシピへジャンプ（同MOD内はスクロール＆ハイライト、別MODは遷移）
+// レシピ内のアイテムクリックで入手方法ポップアップ＆レシピジャンプ
 (function () {
+  const esc = (window.CraftoriaUtils && window.CraftoriaUtils.esc) || ((s) => String(s || ''));
+
+  const createModal = () => {
+    const backdrop = document.createElement('div');
+    backdrop.className = 'obtain-backdrop';
+    backdrop.hidden = true;
+    backdrop.setAttribute('role', 'dialog');
+    backdrop.setAttribute('aria-modal', 'true');
+    backdrop.innerHTML = '<div class="obtain-modal"></div>';
+    document.body.appendChild(backdrop);
+
+    const close = () => { backdrop.hidden = true; };
+    backdrop.addEventListener('click', (e) => { if (e.target === backdrop) close(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !backdrop.hidden) close(); });
+
+    return { backdrop, modal: backdrop.querySelector('.obtain-modal'), close };
+  };
+
   const initRecipeLinks = () => {
-    const map = window.CRAFTORIA_RECIPE_LINKS;
-    if (!map) return;
+    const recipeMap = window.CRAFTORIA_RECIPE_LINKS || {};
+    const obtainMap = window.CRAFTORIA_ITEM_OBTAIN || {};
+    if (!Object.keys(recipeMap).length && !Object.keys(obtainMap).length) return;
+
     const isInModsDir = window.location.pathname.includes('/mods/');
     const prefix = isInModsDir ? '../' : '';
     const currentFile = window.location.pathname.split('/').pop();
+    const ui = createModal();
+
+    const openObtainModal = (itemId, label, iconSrc, recipeTarget) => {
+      const info = obtainMap[itemId] || {};
+      const imgHtml = iconSrc ? `<img class="mc-icon" src="${esc(iconSrc)}" alt="">` : '';
+      let bodyHtml = '';
+
+      if (info.tip) {
+        bodyHtml += `<div class="obtain-section"><div class="obtain-section-title">📍 入手方法・集め方</div><div>${esc(info.tip)}</div></div>`;
+      }
+      if (info.blocks && info.blocks.length) {
+        bodyHtml += `<div class="obtain-section"><div class="obtain-section-title">⛏️ 採掘・ブロック破壊</div><div class="obtain-tags">${info.blocks.map((b) => `<span class="badge">${esc(b)}</span>`).join('')}</div></div>`;
+      }
+      if (info.mobs && info.mobs.length) {
+        bodyHtml += `<div class="obtain-section"><div class="obtain-section-title">⚔️ モブドロップ</div><div class="obtain-tags">${info.mobs.map((m) => `<span class="badge badge-orange">${esc(m)}</span>`).join('')}</div></div>`;
+      }
+      if (info.chests && info.chests.length) {
+        bodyHtml += `<div class="obtain-section"><div class="obtain-section-title">🧰 ダンジョン・宝箱</div><div class="obtain-tags">${info.chests.map((c) => `<span class="badge badge-amber">${esc(c)}</span>`).join('')}</div></div>`;
+      }
+      if (!bodyHtml) {
+        bodyHtml = '<div class="obtain-section">クラフト・加工レシピから入手できます。下のボタンからレシピを確認してください。</div>';
+      }
+
+      let recipeBtnHtml = '';
+      if (recipeTarget) {
+        recipeBtnHtml = `<button type="button" class="btn btn-primary" id="obtain-go-recipe">🛠️ クラフトレシピを見る →</button>`;
+      }
+
+      ui.modal.innerHTML = `
+        <div class="obtain-head">
+          <div class="obtain-head-left">
+            ${imgHtml}
+            <div style="min-width:0;">
+              <h3 class="obtain-title">${esc(label)}</h3>
+              <div class="obtain-id">${esc(itemId)}</div>
+            </div>
+          </div>
+          <button type="button" class="btn" id="obtain-close-btn" aria-label="閉じる">✕</button>
+        </div>
+        ${bodyHtml}
+        <div class="obtain-actions">
+          ${recipeBtnHtml}
+          <button type="button" class="btn" id="obtain-close-btn2">閉じる</button>
+        </div>`;
+
+      ui.modal.querySelector('#obtain-close-btn').addEventListener('click', ui.close);
+      ui.modal.querySelector('#obtain-close-btn2').addEventListener('click', ui.close);
+      const goBtn = ui.modal.querySelector('#obtain-go-recipe');
+      if (goBtn && recipeTarget) {
+        goBtn.addEventListener('click', () => {
+          ui.close();
+          const [pathPart, hashPart] = recipeTarget.split('#');
+          const targetFile = pathPart.split('/').pop();
+          if (targetFile === currentFile && hashPart) {
+            window.location.hash = '#' + hashPart;
+          } else {
+            window.location.href = prefix + recipeTarget;
+          }
+        });
+      }
+      ui.backdrop.hidden = false;
+    };
 
     document.querySelectorAll('.slot[data-item-id], .item-pill[data-item-id]').forEach((el) => {
       const id = el.dataset.itemId;
-      if (!id || !map[id]) return;
-      const targetRel = map[id]; // "mods/xxx.html#recipe-yyy"
-      const [pathPart, hashPart] = targetRel.split('#');
-      const targetFile = pathPart.split('/').pop();
+      if (!id) return;
+      const targetRel = recipeMap[id] || '';
+      const hasObtain = Boolean(obtainMap[id]);
 
-      // 自分自身のレシピ出力スロットにはリンクを張らない
+      // 自分自身の出力スロットは、入手方法がある場合だけクリック可能
       const parentCard = el.closest('.recipe-card');
-      if (parentCard && parentCard.id === hashPart && targetFile === currentFile) return;
+      const [pathPart, hashPart] = targetRel ? targetRel.split('#') : ['', ''];
+      const targetFile = pathPart ? pathPart.split('/').pop() : '';
+      const isSelfRecipe = Boolean(parentCard && hashPart && parentCard.id === hashPart && targetFile === currentFile);
+      const effectiveRecipe = isSelfRecipe ? '' : targetRel;
+
+      if (!effectiveRecipe && !hasObtain) return;
 
       el.classList.add('is-clickable');
-      el.setAttribute('role', 'link');
+      if (!effectiveRecipe && hasObtain) el.classList.add('is-obtain');
+      el.setAttribute('role', 'button');
       el.setAttribute('tabindex', '0');
       const prevTitle = el.getAttribute('title') || '';
-      el.setAttribute('title', `${prevTitle} — クリックでレシピを表示`);
+      const hint = hasObtain && effectiveRecipe ? 'クリックで入手方法・レシピを表示' : (hasObtain ? 'クリックで入手方法を表示' : 'クリックでレシピへ移動');
+      el.setAttribute('title', `${prevTitle} — ${hint}`);
 
       const go = () => {
-        if (targetFile === currentFile && hashPart) {
-          window.location.hash = '#' + hashPart;
-        } else {
-          window.location.href = prefix + targetRel;
+        if (hasObtain) {
+          const lblEl = el.querySelector('.slot-label') || el.querySelector('span:last-child');
+          const label = lblEl ? lblEl.textContent.trim() : id;
+          const imgEl = el.querySelector('img');
+          const iconSrc = imgEl ? imgEl.getAttribute('src') : '';
+          openObtainModal(id, label, iconSrc, effectiveRecipe);
+        } else if (effectiveRecipe) {
+          if (targetFile === currentFile && hashPart) {
+            window.location.hash = '#' + hashPart;
+          } else {
+            window.location.href = prefix + effectiveRecipe;
+          }
         }
       };
       el.addEventListener('click', go);

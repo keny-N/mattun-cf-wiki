@@ -1118,3 +1118,86 @@ footer {
   background: var(--accent-soft);
   box-shadow: 0 0 0 2px var(--accent-soft);
 }
+
+.slot.is-obtain::after {
+  content: "ℹ";
+  position: absolute;
+  top: 2px;
+  right: 4px;
+  font-size: 0.66rem;
+  color: var(--amber);
+  opacity: 0.85;
+}
+
+/* Item Obtain & Recipe Modal */
+.obtain-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: rgba(8, 11, 17, 0.65);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+.obtain-backdrop[hidden] { display: none; }
+.obtain-modal {
+  width: 100%;
+  max-width: 480px;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: var(--shadow-lg);
+  padding: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+.obtain-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.75rem;
+}
+.obtain-head-left {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  min-width: 0;
+}
+.obtain-title {
+  margin: 0;
+  font-size: 1.08rem;
+}
+.obtain-id {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+.obtain-section {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.75rem 0.9rem;
+  font-size: 0.86rem;
+}
+.obtain-section-title {
+  font-weight: 700;
+  font-size: 0.8rem;
+  color: var(--accent);
+  margin-bottom: 0.35rem;
+}
+.obtain-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+.obtain-actions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding-top: 0.25rem;
+}
