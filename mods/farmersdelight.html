@@ -1,0 +1,1370 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farmer&#x27;s Delight | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 料理・農業・釣り / <strong>Farmer&#x27;s Delight</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">料理・農業・釣り</span>
+      <h1>Farmer&#x27;s Delight</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">まな板・ナイフ・調理鍋・フライパンで多彩な料理を作り、冒険を支える強力な食料バフを得る料理・農業MOD</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>farmersdelight</code></div>
+        <div class="meta-item"><span>バージョン</span><code>1.3.4</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>530 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>crafttweaker</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>FarmersDelight-1.21.1-1.3.4.jar</code></div>
+      </div>
+    </section>
+
+    
+        <h2 class="section-title">システム構成・進行フロー図</h2>
+        <div class="diagram-box">
+          <div class="mermaid">
+flowchart LR
+    Crop["1. 農作物・野生植物の採集 (トマト/キャベツ/タマネギ/米)"] --> Board["2. まな板 + ナイフで下ごしらえ"]
+    Board --> Pot["3. コンロ/焚き火 + 調理鍋でシチュー・パスタ・スープ調理"]
+    Board --> Skillet["4. フライパンで手軽に焼き料理"]
+    Pot --> Buff["5. 栄養・快適バフ + Spice of Lifeで最大体力増加"]
+          </div>
+        </div>
+    
+        <h2 class="section-title">段階別の進め方ガイド</h2>
+        <div class="steps-grid">
+            <div class="step-card">
+              <span class="step-num">STAGE 1</span>
+              <h3>STEP 1：ナイフとまな板で基本環境づくり</h3>
+              <ul><li>まずは「火打石のナイフ」または「鉄のナイフ」と「まな板」を作成。</li><li>ナイフで草を刈ると「わら（Straw）」が手に入り、ロープやキャンバス・豊かな土の材料になる。</li><li>まな板に食材を置いてナイフで右クリックすると、薄切り肉や刻み野菜に下ごしらえできる。</li></ul>
+            </div>
+            <div class="step-card">
+              <span class="step-num">STAGE 2</span>
+              <h3>STEP 2：野生作物の採集と肥沃な畑づくり</h3>
+              <ul><li>各地のバイオームで野生のトマト・キャベツ・タマネギ・米を見つけて種や苗を確保する。</li><li>「有機堆肥」を地面に置いて熟成させると「肥沃な土（Rich Soil）」になり、作物の成長が速く踏み荒らしも起きない畑が作れる。</li></ul>
+            </div>
+            <div class="step-card">
+              <span class="step-num">STAGE 3</span>
+              <h3>STEP 3：コンロ・調理鍋・フライパンで本格調理</h3>
+              <ul><li>「コンロ（Stove）」または焚き火の上に「調理鍋（Cooking Pot）」を設置する。</li><li>鍋に食材と必要な器（ボウル・ガラス瓶など）を入れると、満腹度と回復力の高い本格料理が完成する。</li></ul>
+            </div>
+            <div class="step-card">
+              <span class="step-num">STAGE 4</span>
+              <h3>STEP 4：周辺MODとの連携で極上のキッチンへ</h3>
+              <ul><li>`Cooking for Blockheads` の「料理本」やキッチン設備を組むと、手持ち・冷蔵庫の材料から作れる料理をワンクリック調理できる。</li><li>Craftoriaには `Spice of Life: Carrot Edition` が入っているため、色々な種類の料理を食べるほど最大体力（ハート）が増えていく。</li></ul>
+            </div></div>
+        <div class="notice-banner"><strong>Craftoriaでの攻略ヒント：</strong><ul><li>`Autochef&#x27;s Delight` を使えばCreateの動力で調理鍋を自動化できます。</li><li>`Serene Seasons` の季節によって育ちやすい作物が変わるため、温室ガラスの活用も有効です。</li></ul></div>
+    
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 106 / 530 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 530 件のうち、代表的な 106 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">106</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (20)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (20)</button><button class="chip type-chip" data-type="Farmer&#x27;s Delight: 調理鍋">Farmer&#x27;s Delight: 調理鍋 (20)</button><button class="chip type-chip" data-type="かまど精錬">かまど精錬 (10)</button><button class="chip type-chip" data-type="燻製器">燻製器 (9)</button><button class="chip type-chip" data-type="Create: 石臼">Create: 石臼 (8)</button><button class="chip type-chip" data-type="焚き火調理">焚き火調理 (7)</button><button class="chip type-chip" data-type="cloche">cloche (4)</button><button class="chip type-chip" data-type="Create: ミキサー">Create: ミキサー (3)</button><button class="chip type-chip" data-type="溶鉱炉">溶鉱炉 (2)</button><button class="chip type-chip" data-type="鍛冶台（強化）">鍛冶台（強化） (1)</button><button class="chip type-chip" data-type="Create: 注液機">Create: 注液機 (1)</button><button class="chip type-chip" data-type="metal press">metal press (1)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="cake minecraft:cake 作業台（定形） #drinks/milk #drinks/milk #drinks/milk 砂糖 卵 砂糖 小麦 小麦 小麦">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:cake">Cake</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#drinks/milk">#drinks/milk</div><div class="slot" title="#drinks/milk">#drinks/milk</div><div class="slot" title="#drinks/milk">#drinks/milk</div><div class="slot" title="砂糖">砂糖</div><div class="slot" title="卵">卵</div><div class="slot" title="砂糖">砂糖</div><div class="slot" title="小麦">小麦</div><div class="slot" title="小麦">小麦</div><div class="slot" title="小麦">小麦</div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="minecraft:cake">Cake</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="リード minecraft:lead 作業台（定形） 藁 藁  藁 藁    藁">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:lead">リード</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="藁">藁</div><div class="slot" title="藁">藁</div><div class="slot empty"></div><div class="slot" title="藁">藁</div><div class="slot" title="藁">藁</div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="藁">藁</div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="minecraft:lead">リード</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="カボチャ minecraft:pumpkin 作業台（定形） カボチャの薄切り カボチャの薄切り  カボチャの薄切り カボチャの薄切り    ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:pumpkin">カボチャ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="カボチャの薄切り">カボチャの薄切り</div><div class="slot" title="カボチャの薄切り">カボチャの薄切り</div><div class="slot empty"></div><div class="slot" title="カボチャの薄切り">カボチャの薄切り</div><div class="slot" title="カボチャの薄切り">カボチャの薄切り</div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="minecraft:pumpkin">カボチャ</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="painting minecraft:painting 作業台（定形） 棒 棒 棒 棒 キャンバス 棒 棒 棒 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:painting">Painting</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="棒">棒</div><div class="slot" title="棒">棒</div><div class="slot" title="棒">棒</div><div class="slot" title="棒">棒</div><div class="slot" title="キャンバス">キャンバス</div><div class="slot" title="棒">棒</div><div class="slot" title="棒">棒</div><div class="slot" title="棒">棒</div><div class="slot" title="棒">棒</div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="minecraft:painting">Painting</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ロープ farmersdelight:rope 作業台（定形） 藁   藁     ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:rope">ロープ ×4</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="藁">藁</div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="藁">藁</div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="farmersdelight:rope">ロープ ×4</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="コンロ farmersdelight:stove 作業台（定形） 鉄インゴット 鉄インゴット 鉄インゴット レンガブロック  レンガブロック レンガブロック 焚き火 レンガブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:stove">コンロ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄インゴット">鉄インゴット</div><div class="slot" title="鉄インゴット">鉄インゴット</div><div class="slot" title="鉄インゴット">鉄インゴット</div><div class="slot" title="レンガブロック">レンガブロック</div><div class="slot empty"></div><div class="slot" title="レンガブロック">レンガブロック</div><div class="slot" title="レンガブロック">レンガブロック</div><div class="slot" title="焚き火">焚き火</div><div class="slot" title="レンガブロック">レンガブロック</div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="farmersdelight:stove">コンロ</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="キャンバス farmersdelight:canvas 作業台（定形） 藁 藁  藁 藁    ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:canvas">キャンバス</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="藁">藁</div><div class="slot" title="藁">藁</div><div class="slot empty"></div><div class="slot" title="藁">藁</div><div class="slot" title="藁">藁</div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="farmersdelight:canvas">キャンバス</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="畳ブロック farmersdelight:tatami 作業台（定形） キャンバス 藁  藁 キャンバス    ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:tatami">畳ブロック ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="キャンバス">キャンバス</div><div class="slot" title="藁">藁</div><div class="slot empty"></div><div class="slot" title="藁">藁</div><div class="slot" title="キャンバス">キャンバス</div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="farmersdelight:tatami">畳ブロック ×2</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="pumpkin pie minecraft:pumpkin_pie 作業台（定形） カボチャの薄切り 卵 カボチャの薄切り カボチャの薄切り 砂糖 カボチャの薄切り  パイ生地 ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:pumpkin_pie">Pumpkin Pie ×2</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="カボチャの薄切り">カボチャの薄切り</div><div class="slot" title="卵">卵</div><div class="slot" title="カボチャの薄切り">カボチャの薄切り</div><div class="slot" title="カボチャの薄切り">カボチャの薄切り</div><div class="slot" title="砂糖">砂糖</div><div class="slot" title="カボチャの薄切り">カボチャの薄切り</div><div class="slot empty"></div><div class="slot" title="パイ生地">パイ生地</div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="minecraft:pumpkin_pie">Pumpkin Pie ×2</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="pumpkin pie minecraft:pumpkin_pie 作業台（定形） パンプキンパイの一切れ パンプキンパイの一切れ  パンプキンパイの一切れ パンプキンパイの一切れ    ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:pumpkin_pie">Pumpkin Pie</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="パンプキンパイの一切れ">パンプキンパイの一切れ</div><div class="slot" title="パンプキンパイの一切れ">パンプキンパイの一切れ</div><div class="slot empty"></div><div class="slot" title="パンプキンパイの一切れ">パンプキンパイの一切れ</div><div class="slot" title="パンプキンパイの一切れ">パンプキンパイの一切れ</div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="minecraft:pumpkin_pie">Pumpkin Pie</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="scaffolding minecraft:scaffolding 作業台（定形） bamboo キャンバス bamboo bamboo  bamboo bamboo  bamboo">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:scaffolding">Scaffolding ×6</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Bamboo">Bamboo</div><div class="slot" title="キャンバス">キャンバス</div><div class="slot" title="Bamboo">Bamboo</div><div class="slot" title="Bamboo">Bamboo</div><div class="slot empty"></div><div class="slot" title="Bamboo">Bamboo</div><div class="slot" title="Bamboo">Bamboo</div><div class="slot empty"></div><div class="slot" title="Bamboo">Bamboo</div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="minecraft:scaffolding">Scaffolding ×6</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="フライパン farmersdelight:skillet 作業台（定形）  鉄インゴット 鉄インゴット  鉄インゴット 鉄インゴット レンガ  ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:skillet">フライパン</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="鉄インゴット">鉄インゴット</div><div class="slot" title="鉄インゴット">鉄インゴット</div><div class="slot empty"></div><div class="slot" title="鉄インゴット">鉄インゴット</div><div class="slot" title="鉄インゴット">鉄インゴット</div><div class="slot" title="レンガ">レンガ</div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="farmersdelight:skillet">フライパン</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="米袋 farmersdelight:rice_bag 作業台（定形） 米 米 米 米 米 米 米 米 米">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:rice_bag">米袋</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="米">米</div><div class="slot" title="米">米</div><div class="slot" title="米">米</div><div class="slot" title="米">米</div><div class="slot" title="米">米</div><div class="slot" title="米">米</div><div class="slot" title="米">米</div><div class="slot" title="米">米</div><div class="slot" title="米">米</div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="farmersdelight:rice_bag">米袋</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="アップルパイ farmersdelight:apple_pie 作業台（定形） 小麦 小麦 小麦 リンゴ リンゴ リンゴ 砂糖 パイ生地 砂糖">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:apple_pie">アップルパイ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="小麦">小麦</div><div class="slot" title="小麦">小麦</div><div class="slot" title="小麦">小麦</div><div class="slot" title="リンゴ">リンゴ</div><div class="slot" title="リンゴ">リンゴ</div><div class="slot" title="リンゴ">リンゴ</div><div class="slot" title="砂糖">砂糖</div><div class="slot" title="パイ生地">パイ生地</div><div class="slot" title="砂糖">砂糖</div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="farmersdelight:apple_pie">アップルパイ</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="アップルパイ farmersdelight:apple_pie 作業台（定形） アップルパイの一切れ アップルパイの一切れ  アップルパイの一切れ アップルパイの一切れ    ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:apple_pie">アップルパイ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="アップルパイの一切れ">アップルパイの一切れ</div><div class="slot" title="アップルパイの一切れ">アップルパイの一切れ</div><div class="slot empty"></div><div class="slot" title="アップルパイの一切れ">アップルパイの一切れ</div><div class="slot" title="アップルパイの一切れ">アップルパイの一切れ</div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="farmersdelight:apple_pie">アップルパイ</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="巻き寿司 farmersdelight:kelp_roll 作業台（定形） ご飯 #foods/vegetable ご飯 乾燥したコンブ 乾燥したコンブ 乾燥したコンブ   ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:kelp_roll">巻き寿司</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ご飯">ご飯</div><div class="slot" title="#foods/vegetable">#foods/vegetable</div><div class="slot" title="ご飯">ご飯</div><div class="slot" title="乾燥したコンブ">乾燥したコンブ</div><div class="slot" title="乾燥したコンブ">乾燥したコンブ</div><div class="slot" title="乾燥したコンブ">乾燥したコンブ</div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="farmersdelight:kelp_roll">巻き寿司</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="パイ生地 farmersdelight:pie_crust 作業台（定形） 小麦 #drinks/milk 小麦  小麦    ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:pie_crust">パイ生地</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="小麦">小麦</div><div class="slot" title="#drinks/milk">#drinks/milk</div><div class="slot" title="小麦">小麦</div><div class="slot empty"></div><div class="slot" title="小麦">小麦</div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="farmersdelight:pie_crust">パイ生地</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="稲の俵 farmersdelight:rice_bale 作業台（定形） 稲 稲 稲 稲 稲 稲 稲 稲 稲">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:rice_bale">稲の俵</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="稲">稲</div><div class="slot" title="稲">稲</div><div class="slot" title="稲">稲</div><div class="slot" title="稲">稲</div><div class="slot" title="稲">稲</div><div class="slot" title="稲">稲</div><div class="slot" title="稲">稲</div><div class="slot" title="稲">稲</div><div class="slot" title="稲">稲</div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="farmersdelight:rice_bale">稲の俵</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="鉄のナイフ farmersdelight:iron_knife 作業台（定形） 鉄インゴット   棒     ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:iron_knife">鉄のナイフ</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="鉄インゴット">鉄インゴット</div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="棒">棒</div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="farmersdelight:iron_knife">鉄のナイフ</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="安全ネット farmersdelight:safety_net 作業台（定形） ロープ ロープ  ロープ ロープ    ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:safety_net">安全ネット</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="ロープ">ロープ</div><div class="slot" title="ロープ">ロープ</div><div class="slot empty"></div><div class="slot" title="ロープ">ロープ</div><div class="slot" title="ロープ">ロープ</div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="farmersdelight:safety_net">安全ネット</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="本 minecraft:book 作業台（不定形） 紙 ×3 キャンバス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:book">本</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">紙 ×3</span><span class="item-pill">キャンバス</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:book">本</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="cake minecraft:cake 作業台（不定形） ケーキの一切れ ×7">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:cake">Cake</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ケーキの一切れ ×7</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:cake">Cake</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="紙 minecraft:paper 作業台（不定形） 樹皮 ×3">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:paper">紙</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">樹皮 ×3</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:paper">紙</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ニンジン minecraft:carrot 作業台（不定形） ニンジン入り木箱">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:carrot">ニンジン ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ニンジン入り木箱</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:carrot">ニンジン ×9</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ジャガイモ minecraft:potato 作業台（不定形） ジャガイモ入り木箱">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:potato">ジャガイモ ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ジャガイモ入り木箱</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:potato">ジャガイモ ×9</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ビートルート minecraft:beetroot 作業台（不定形） ビートルート入り木箱">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:beetroot">ビートルート ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ビートルート入り木箱</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:beetroot">ビートルート ×9</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="米 farmersdelight:rice 作業台（不定形） 稲">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:rice">米</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">稲</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:rice">米</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="米 farmersdelight:rice 作業台（不定形） 米袋">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:rice">米 ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">米袋</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:rice">米 ×9</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ロープ farmersdelight:rope 作業台（不定形） 安全ネット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:rope">ロープ ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">安全ネット</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:rope">ロープ ×4</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="タマネギ farmersdelight:onion 作業台（不定形） タマネギ入り木箱">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:onion">タマネギ ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">タマネギ入り木箱</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:onion">タマネギ ×9</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="藁 farmersdelight:straw 作業台（不定形） 藁の俵">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:straw">藁 ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">藁の俵</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:straw">藁 ×9</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="packed mud minecraft:packed_mud 作業台（不定形） 藁 mud ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:packed_mud">Packed Mud ×2</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">藁</span><span class="item-pill">Mud ×2</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:packed_mud">Packed Mud ×2</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="キャンバス farmersdelight:canvas 作業台（不定形） キャンバスのカーペット ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:canvas">キャンバス</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">キャンバスのカーペット ×2</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:canvas">キャンバス</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="畳ブロック farmersdelight:tatami 作業台（不定形） 畳 ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:tatami">畳ブロック</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">畳 ×2</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:tatami">畳ブロック</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="トマト farmersdelight:tomato 作業台（不定形） トマト入り木箱">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:tomato">トマト ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">トマト入り木箱</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:tomato">トマト ×9</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ミルク入りバケツ minecraft:milk_bucket 作業台（不定形） バケツ ミルク入りの瓶 ×4">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:milk_bucket">ミルク入りバケツ</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">バケツ</span><span class="item-pill">ミルク入りの瓶 ×4</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:milk_bucket">ミルク入りバケツ</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="キャベツ farmersdelight:cabbage 作業台（不定形） キャベツ入り木箱">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:cabbage">キャベツ ×9</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">キャベツ入り木箱</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:cabbage">キャベツ ×9</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="キャベツ farmersdelight:cabbage 作業台（不定形） キャベツの葉 ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:cabbage">キャベツ</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">キャベツの葉 ×2</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:cabbage">キャベツ</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="タラの握り寿司 farmersdelight:cod_roll 作業台（不定形） 鱈の切り身 ×2 ご飯">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:cod_roll">タラの握り寿司 ×2</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">鱈の切り身 ×2</span><span class="item-pill">ご飯</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:cod_roll">タラの握り寿司 ×2</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="pumpkin seeds minecraft:pumpkin_seeds 作業台（不定形） カボチャの薄切り">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:pumpkin_seeds">Pumpkin Seeds</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">カボチャの薄切り</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:pumpkin_seeds">Pumpkin Seeds</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="鍛冶台（強化）" data-search="ネザライトのナイフ farmersdelight:netherite_knife 鍛冶台（強化） ダイヤモンドのナイフ ネザライトインゴット netherite upgrade smithing template">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:netherite_knife">ネザライトのナイフ</span>
+        <span class="badge">鍛冶台（強化）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ダイヤモンドのナイフ</span><span class="item-pill">ネザライトインゴット</span><span class="item-pill">Netherite Upgrade Smithing Template</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:netherite_knife">ネザライトのナイフ</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Farmer&#x27;s Delight: 調理鍋" data-search="rabbit stew minecraft:rabbit_stew farmer&#x27;s delight: 調理鍋 #crops/potato rabbit #crops/carrot 器: ボウル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:rabbit_stew">Rabbit Stew</span>
+        <span class="badge">Farmer&#x27;s Delight: 調理鍋</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">#crops/potato</span><span class="item-pill">Rabbit</span><span class="item-pill">#crops/carrot</span><span class="item-pill">器: ボウル</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:rabbit_stew">Rabbit Stew</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Farmer&#x27;s Delight: 調理鍋" data-search="ドッグフード farmersdelight:dog_food farmer&#x27;s delight: 調理鍋 rotten flesh 骨粉 #foods/raw meat 米">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:dog_food">ドッグフード</span>
+        <span class="badge">Farmer&#x27;s Delight: 調理鍋</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">Rotten Flesh</span><span class="item-pill">骨粉</span><span class="item-pill">#foods/raw meat</span><span class="item-pill">米</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:dog_food">ドッグフード</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Farmer&#x27;s Delight: 調理鍋" data-search="beetroot soup minecraft:beetroot_soup farmer&#x27;s delight: 調理鍋 #crops/beetroot ×3 器: ボウル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:beetroot_soup">Beetroot Soup</span>
+        <span class="badge">Farmer&#x27;s Delight: 調理鍋</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">#crops/beetroot ×3</span><span class="item-pill">器: ボウル</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:beetroot_soup">Beetroot Soup</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Farmer&#x27;s Delight: 調理鍋" data-search="mushroom stew minecraft:mushroom_stew farmer&#x27;s delight: 調理鍋 茶色のキノコ 赤色のキノコ 器: ボウル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:mushroom_stew">Mushroom Stew</span>
+        <span class="badge">Farmer&#x27;s Delight: 調理鍋</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">茶色のキノコ</span><span class="item-pill">赤色のキノコ</span><span class="item-pill">器: ボウル</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:mushroom_stew">Mushroom Stew</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Farmer&#x27;s Delight: 調理鍋" data-search="ビーフシチュー farmersdelight:beef_stew farmer&#x27;s delight: 調理鍋 生の牛肉 #crops/carrot #crops/potato">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:beef_stew">ビーフシチュー</span>
+        <span class="badge">Farmer&#x27;s Delight: 調理鍋</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">生の牛肉</span><span class="item-pill">#crops/carrot</span><span class="item-pill">#crops/potato</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:beef_stew">ビーフシチュー</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Farmer&#x27;s Delight: 調理鍋" data-search="ダンプリング farmersdelight:dumplings farmer&#x27;s delight: 調理鍋 #foods/dough キャベツ タマネギ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:dumplings">ダンプリング ×2</span>
+        <span class="badge">Farmer&#x27;s Delight: 調理鍋</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">#foods/dough</span><span class="item-pill">キャベツ</span><span class="item-pill">タマネギ</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:dumplings">ダンプリング ×2</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Farmer&#x27;s Delight: 調理鍋" data-search="魚のシチュー farmersdelight:fish_stew farmer&#x27;s delight: 調理鍋 #foods/safe raw fish トマトソース タマネギ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:fish_stew">魚のシチュー</span>
+        <span class="badge">Farmer&#x27;s Delight: 調理鍋</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">#foods/safe raw fish</span><span class="item-pill">トマトソース</span><span class="item-pill">タマネギ</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:fish_stew">魚のシチュー</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Farmer&#x27;s Delight: 調理鍋" data-search="ホットココア farmersdelight:hot_cocoa farmer&#x27;s delight: 調理鍋 #drinks/milk 砂糖 cocoa beans ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:hot_cocoa">ホットココア</span>
+        <span class="badge">Farmer&#x27;s Delight: 調理鍋</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">#drinks/milk</span><span class="item-pill">砂糖</span><span class="item-pill">Cocoa Beans ×2</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:hot_cocoa">ホットココア</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Farmer&#x27;s Delight: 調理鍋" data-search="骨の煮汁 farmersdelight:bone_broth farmer&#x27;s delight: 調理鍋 #bones">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:bone_broth">骨の煮汁</span>
+        <span class="badge">Farmer&#x27;s Delight: 調理鍋</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">#bones</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:bone_broth">骨の煮汁</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Farmer&#x27;s Delight: 調理鍋" data-search="チャーハン farmersdelight:fried_rice farmer&#x27;s delight: 調理鍋 米 卵 #crops/carrot タマネギ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:fried_rice">チャーハン</span>
+        <span class="badge">Farmer&#x27;s Delight: 調理鍋</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">米</span><span class="item-pill">卵</span><span class="item-pill">#crops/carrot</span><span class="item-pill">タマネギ</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:fried_rice">チャーハン</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Farmer&#x27;s Delight: 調理鍋" data-search="オニオンスープ farmersdelight:onion_soup farmer&#x27;s delight: 調理鍋 タマネギ ×2 #foods/bread #drinks/milk">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:onion_soup">オニオンスープ</span>
+        <span class="badge">Farmer&#x27;s Delight: 調理鍋</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">タマネギ ×2</span><span class="item-pill">#foods/bread</span><span class="item-pill">#drinks/milk</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:onion_soup">オニオンスープ</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Farmer&#x27;s Delight: 調理鍋" data-search="リンゴサイダー farmersdelight:apple_cider farmer&#x27;s delight: 調理鍋 リンゴ ×2 砂糖">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:apple_cider">リンゴサイダー</span>
+        <span class="badge">Farmer&#x27;s Delight: 調理鍋</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">リンゴ ×2</span><span class="item-pill">砂糖</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:apple_cider">リンゴサイダー</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Farmer&#x27;s Delight: 調理鍋" data-search="ご飯 farmersdelight:cooked_rice farmer&#x27;s delight: 調理鍋 米">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:cooked_rice">ご飯</span>
+        <span class="badge">Farmer&#x27;s Delight: 調理鍋</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">米</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:cooked_rice">ご飯</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Farmer&#x27;s Delight: 調理鍋" data-search="ラーメン farmersdelight:noodle_soup farmer&#x27;s delight: 調理鍋 #foods/pasta 卵 乾燥したコンブ 生の豚肉">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:noodle_soup">ラーメン</span>
+        <span class="badge">Farmer&#x27;s Delight: 調理鍋</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">#foods/pasta</span><span class="item-pill">卵</span><span class="item-pill">乾燥したコンブ</span><span class="item-pill">生の豚肉</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:noodle_soup">ラーメン</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Farmer&#x27;s Delight: 調理鍋" data-search="ラタトゥイユ farmersdelight:ratatouille farmer&#x27;s delight: 調理鍋 トマト タマネギ #crops/beetroot #foods/vegetable">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:ratatouille">ラタトゥイユ</span>
+        <span class="badge">Farmer&#x27;s Delight: 調理鍋</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">トマト</span><span class="item-pill">タマネギ</span><span class="item-pill">#crops/beetroot</span><span class="item-pill">#foods/vegetable</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:ratatouille">ラタトゥイユ</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Farmer&#x27;s Delight: 調理鍋" data-search="チキンスープ farmersdelight:chicken_soup farmer&#x27;s delight: 調理鍋 生の鶏肉 #crops/carrot #foods/leafy green #foods/vegetable">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:chicken_soup">チキンスープ</span>
+        <span class="badge">Farmer&#x27;s Delight: 調理鍋</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">生の鶏肉</span><span class="item-pill">#crops/carrot</span><span class="item-pill">#foods/leafy green</span><span class="item-pill">#foods/vegetable</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:chicken_soup">チキンスープ</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Farmer&#x27;s Delight: 調理鍋" data-search="カボチャスープ farmersdelight:pumpkin_soup farmer&#x27;s delight: 調理鍋 カボチャの薄切り #foods/leafy green 生の豚肉 #drinks/milk">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:pumpkin_soup">カボチャスープ</span>
+        <span class="badge">Farmer&#x27;s Delight: 調理鍋</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">カボチャの薄切り</span><span class="item-pill">#foods/leafy green</span><span class="item-pill">生の豚肉</span><span class="item-pill">#drinks/milk</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:pumpkin_soup">カボチャスープ</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Farmer&#x27;s Delight: 調理鍋" data-search="トマトソース farmersdelight:tomato_sauce farmer&#x27;s delight: 調理鍋 トマト ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:tomato_sauce">トマトソース</span>
+        <span class="badge">Farmer&#x27;s Delight: 調理鍋</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">トマト ×2</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:tomato_sauce">トマトソース</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Farmer&#x27;s Delight: 調理鍋" data-search="ロールキャベツ farmersdelight:cabbage_rolls farmer&#x27;s delight: 調理鍋 キャベツ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:cabbage_rolls">ロールキャベツ</span>
+        <span class="badge">Farmer&#x27;s Delight: 調理鍋</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">キャベツ</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:cabbage_rolls">ロールキャベツ</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Farmer&#x27;s Delight: 調理鍋" data-search="キノコの炊き込みご飯 farmersdelight:mushroom_rice farmer&#x27;s delight: 調理鍋 茶色のキノコ 赤色のキノコ 米">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:mushroom_rice">キノコの炊き込みご飯</span>
+        <span class="badge">Farmer&#x27;s Delight: 調理鍋</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">茶色のキノコ</span><span class="item-pill">赤色のキノコ</span><span class="item-pill">米</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:mushroom_rice">キノコの炊き込みご飯</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: ミキサー" data-search="パイ生地 farmersdelight:pie_crust create: ミキサー 小麦粉 ×3 #milk">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:pie_crust">パイ生地</span>
+        <span class="badge">Create: ミキサー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">小麦粉 ×3</span><span class="item-pill">#milk</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:pie_crust">パイ生地</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: ミキサー" data-search="キャベツの葉 farmersdelight:cabbage_leaf create: ミキサー キャベツ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:cabbage_leaf">キャベツの葉 ×2</span>
+        <span class="badge">Create: ミキサー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">キャベツ</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:cabbage_leaf">キャベツの葉 ×2</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: ミキサー" data-search="トマトソース farmersdelight:tomato_sauce create: ミキサー トマト ×2 ボウル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:tomato_sauce">トマトソース</span>
+        <span class="badge">Create: ミキサー</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">トマト ×2</span><span class="item-pill">ボウル</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:tomato_sauce">トマトソース</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 注液機" data-search="チョコレートパイ farmersdelight:chocolate_pie create: 注液機 パイ生地 #chocolate">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:chocolate_pie">チョコレートパイ</span>
+        <span class="badge">Create: 注液機</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">パイ生地</span><span class="item-pill">#chocolate</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:chocolate_pie">チョコレートパイ</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 石臼" data-search="米 farmersdelight:rice create: 石臼 稲">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:rice">米</span>
+        <span class="badge">Create: 石臼</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">稲</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:rice">米</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 石臼" data-search="米 farmersdelight:rice create: 石臼 野生の稲">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:rice">米</span>
+        <span class="badge">Create: 石臼</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">野生の稲</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:rice">米</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 石臼" data-search="purple dye minecraft:purple_dye create: 石臼 野生のジャガイモ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:purple_dye">Purple Dye ×2</span>
+        <span class="badge">Create: 石臼</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">野生のジャガイモ</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:purple_dye">Purple Dye ×2</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 石臼" data-search="magenta dye minecraft:magenta_dye create: 石臼 野生のタマネギ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:magenta_dye">Magenta Dye</span>
+        <span class="badge">Create: 石臼</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">野生のタマネギ</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:magenta_dye">Magenta Dye</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 石臼" data-search="beetroot seeds minecraft:beetroot_seeds create: 石臼 シービート">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:beetroot_seeds">Beetroot Seeds</span>
+        <span class="badge">Create: 石臼</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">シービート</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:beetroot_seeds">Beetroot Seeds</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 石臼" data-search="light gray dye minecraft:light_gray_dye create: 石臼 野生のニンジン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:light_gray_dye">Light Gray Dye ×2</span>
+        <span class="badge">Create: 石臼</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">野生のニンジン</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:light_gray_dye">Light Gray Dye ×2</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 石臼" data-search="トマトの種 farmersdelight:tomato_seeds create: 石臼 トマトの低木">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:tomato_seeds">トマトの種</span>
+        <span class="badge">Create: 石臼</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">トマトの低木</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:tomato_seeds">トマトの種</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Create: 石臼" data-search="キャベツの種 farmersdelight:cabbage_seeds create: 石臼 野生のキャベツ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:cabbage_seeds">キャベツの種</span>
+        <span class="badge">Create: 石臼</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">野生のキャベツ</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:cabbage_seeds">キャベツの種</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="cloche" data-search="タマネギ farmersdelight:onion cloche タマネギ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:onion">タマネギ ×2</span>
+        <span class="badge">cloche</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">タマネギ</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:onion">タマネギ ×2</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="cloche" data-search="トマト farmersdelight:tomato cloche トマトの種">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:tomato">トマト ×2</span>
+        <span class="badge">cloche</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">トマトの種</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:tomato">トマト ×2</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="cloche" data-search="キャベツ farmersdelight:cabbage cloche キャベツの種">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:cabbage">キャベツ ×2</span>
+        <span class="badge">cloche</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">キャベツの種</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:cabbage">キャベツ ×2</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="cloche" data-search="稲 farmersdelight:rice_panicle cloche 米">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:rice_panicle">稲 ×2</span>
+        <span class="badge">cloche</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">米</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:rice_panicle">稲 ×2</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="metal press" data-search="カボチャの薄切り farmersdelight:pumpkin_slice metal press カボチャ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:pumpkin_slice">カボチャの薄切り ×4</span>
+        <span class="badge">metal press</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">カボチャ</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:pumpkin_slice">カボチャの薄切り ×4</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="金塊 minecraft:gold_nugget 溶鉱炉 金のナイフ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:gold_nugget">金塊</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">金のナイフ</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:gold_nugget">金塊</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="溶鉱炉" data-search="鉄塊 minecraft:iron_nugget 溶鉱炉 鉄のナイフ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:iron_nugget">鉄塊</span>
+        <span class="badge">溶鉱炉</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">鉄のナイフ</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:iron_nugget">鉄塊</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="焚き火調理" data-search="目玉焼き farmersdelight:fried_egg 焚き火調理 卵">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:fried_egg">目玉焼き</span>
+        <span class="badge">焚き火調理</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">卵</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:fried_egg">目玉焼き</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="焚き火調理" data-search="ビーフパティ farmersdelight:beef_patty 焚き火調理 牛ひき肉">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:beef_patty">ビーフパティ</span>
+        <span class="badge">焚き火調理</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">牛ひき肉</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:beef_patty">ビーフパティ</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="焚き火調理" data-search="焼きベーコン farmersdelight:cooked_bacon 焚き火調理 生のベーコン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:cooked_bacon">焼きベーコン</span>
+        <span class="badge">焚き火調理</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">生のベーコン</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:cooked_bacon">焼きベーコン</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="焚き火調理" data-search="焼き鱈の切り身 farmersdelight:cooked_cod_slice 焚き火調理 鱈の切り身">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:cooked_cod_slice">焼き鱈の切り身</span>
+        <span class="badge">焚き火調理</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">鱈の切り身</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:cooked_cod_slice">焼き鱈の切り身</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="焚き火調理" data-search="カットした焼き鳥 farmersdelight:cooked_chicken_cuts 焚き火調理 カットした鶏肉">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:cooked_chicken_cuts">カットした焼き鳥</span>
+        <span class="badge">焚き火調理</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">カットした鶏肉</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:cooked_chicken_cuts">カットした焼き鳥</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="焚き火調理" data-search="焼きラムチョップ farmersdelight:cooked_mutton_chops 焚き火調理 生のラムチョップ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:cooked_mutton_chops">焼きラムチョップ</span>
+        <span class="badge">焚き火調理</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">生のラムチョップ</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:cooked_mutton_chops">焼きラムチョップ</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="焚き火調理" data-search="焼き鮭の切り身 farmersdelight:cooked_salmon_slice 焚き火調理 鮭の切り身">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:cooked_salmon_slice">焼き鮭の切り身</span>
+        <span class="badge">焚き火調理</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">鮭の切り身</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:cooked_salmon_slice">焼き鮭の切り身</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="bread minecraft:bread かまど精錬 パン生地">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:bread">Bread</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">パン生地</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:bread">Bread</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="金塊 minecraft:gold_nugget かまど精錬 金のナイフ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:gold_nugget">金塊</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">金のナイフ</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:gold_nugget">金塊</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="鉄塊 minecraft:iron_nugget かまど精錬 鉄のナイフ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:iron_nugget">鉄塊</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">鉄のナイフ</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:iron_nugget">鉄塊</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="目玉焼き farmersdelight:fried_egg かまど精錬 卵">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:fried_egg">目玉焼き</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">卵</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:fried_egg">目玉焼き</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="ビーフパティ farmersdelight:beef_patty かまど精錬 牛ひき肉">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:beef_patty">ビーフパティ</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">牛ひき肉</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:beef_patty">ビーフパティ</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="焼きベーコン farmersdelight:cooked_bacon かまど精錬 生のベーコン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:cooked_bacon">焼きベーコン</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">生のベーコン</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:cooked_bacon">焼きベーコン</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="焼き鱈の切り身 farmersdelight:cooked_cod_slice かまど精錬 鱈の切り身">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:cooked_cod_slice">焼き鱈の切り身</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">鱈の切り身</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:cooked_cod_slice">焼き鱈の切り身</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="カットした焼き鳥 farmersdelight:cooked_chicken_cuts かまど精錬 カットした鶏肉">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:cooked_chicken_cuts">カットした焼き鳥</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">カットした鶏肉</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:cooked_chicken_cuts">カットした焼き鳥</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="焼きラムチョップ farmersdelight:cooked_mutton_chops かまど精錬 生のラムチョップ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:cooked_mutton_chops">焼きラムチョップ</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">生のラムチョップ</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:cooked_mutton_chops">焼きラムチョップ</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="かまど精錬" data-search="焼き鮭の切り身 farmersdelight:cooked_salmon_slice かまど精錬 鮭の切り身">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:cooked_salmon_slice">焼き鮭の切り身</span>
+        <span class="badge">かまど精錬</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">鮭の切り身</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:cooked_salmon_slice">焼き鮭の切り身</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="燻製器" data-search="bread minecraft:bread 燻製器 パン生地">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:bread">Bread</span>
+        <span class="badge">燻製器</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">パン生地</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:bread">Bread</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="燻製器" data-search="目玉焼き farmersdelight:fried_egg 燻製器 卵">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:fried_egg">目玉焼き</span>
+        <span class="badge">燻製器</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">卵</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:fried_egg">目玉焼き</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="燻製器" data-search="ビーフパティ farmersdelight:beef_patty 燻製器 牛ひき肉">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:beef_patty">ビーフパティ</span>
+        <span class="badge">燻製器</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">牛ひき肉</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:beef_patty">ビーフパティ</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="燻製器" data-search="ハムの燻製 farmersdelight:smoked_ham 燻製器 ハム">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:smoked_ham">ハムの燻製</span>
+        <span class="badge">燻製器</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ハム</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:smoked_ham">ハムの燻製</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="燻製器" data-search="焼きベーコン farmersdelight:cooked_bacon 燻製器 生のベーコン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:cooked_bacon">焼きベーコン</span>
+        <span class="badge">燻製器</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">生のベーコン</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:cooked_bacon">焼きベーコン</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="燻製器" data-search="焼き鱈の切り身 farmersdelight:cooked_cod_slice 燻製器 鱈の切り身">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:cooked_cod_slice">焼き鱈の切り身</span>
+        <span class="badge">燻製器</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">鱈の切り身</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:cooked_cod_slice">焼き鱈の切り身</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="燻製器" data-search="カットした焼き鳥 farmersdelight:cooked_chicken_cuts 燻製器 カットした鶏肉">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:cooked_chicken_cuts">カットした焼き鳥</span>
+        <span class="badge">燻製器</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">カットした鶏肉</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:cooked_chicken_cuts">カットした焼き鳥</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="燻製器" data-search="焼きラムチョップ farmersdelight:cooked_mutton_chops 燻製器 生のラムチョップ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:cooked_mutton_chops">焼きラムチョップ</span>
+        <span class="badge">燻製器</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">生のラムチョップ</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:cooked_mutton_chops">焼きラムチョップ</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="燻製器" data-search="焼き鮭の切り身 farmersdelight:cooked_salmon_slice 燻製器 鮭の切り身">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="farmersdelight:cooked_salmon_slice">焼き鮭の切り身</span>
+        <span class="badge">燻製器</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">鮭の切り身</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="farmersdelight:cooked_salmon_slice">焼き鮭の切り身</span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><span class="chip" style="cursor:default;opacity:0.75;">Farmer&#x27;s Cutting: Oh The Biomes We&#x27;ve Gone</span><span class="chip" style="cursor:default;opacity:0.75;">[Let&#x27;s Do Addon] Compat</span><span class="chip" style="cursor:default;opacity:0.75;">[Let&#x27;s Do] Beachparty</span><span class="chip" style="cursor:default;opacity:0.75;">[Let&#x27;s Do] Brewery</span><span class="chip" style="cursor:default;opacity:0.75;">[Let&#x27;s Do] Farm &amp; Charm</span><span class="chip" style="cursor:default;opacity:0.75;">[Let&#x27;s Do] HerbalBrews</span><span class="chip" style="cursor:default;opacity:0.75;">[Let&#x27;s Do] Vinery</span><span class="chip" style="cursor:default;opacity:0.75;">Animal Feeding Trough</span><span class="chip" style="cursor:default;opacity:0.75;">AppleSkin</span><span class="chip" style="cursor:default;opacity:0.75;">Aquaculture 2</span><span class="chip" style="cursor:default;opacity:0.75;">Ars Nouveau&#x27;s Flavors &amp; Delight</span><span class="chip" style="cursor:default;opacity:0.75;">Autochef&#x27;s Delight</span></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

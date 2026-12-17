@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Applied Energistics 2 | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / AE2（デジタル倉庫）関連 / <strong>Applied Energistics 2</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">AE2（デジタル倉庫）関連</span>
+      <h1>Applied Energistics 2</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">あらゆるアイテム・液体・エネルギー・魔力をデータ化して管理し、高速検索と自動クラフトを実現するデジタル倉庫MOD</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>ae2</code></div>
+        <div class="meta-item"><span>バージョン</span><code>19.2.17</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>937 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>guideme, emi, theoneprobe, jade, vanillafix</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>appliedenergistics2-19.2.17.jar</code></div>
+      </div>
+    </section>
+
+    
+        <h2 class="section-title">システム構成・進行フロー図</h2>
+        <div class="diagram-box">
+          <div class="mermaid">
+flowchart TD
+    Meteor["1. 隕石探索: 刻印用金型4種 + 芽吹いたケルタスクォーツ"] --> Inscribe["2. 刻印機: 論理/演算/工学プロセッサを製造"]
+    Inscribe --> Net["3. MEネットワーク: エネルギーアクセプター + MEドライブ + ターミナル"]
+    Net --> Ctrl["4. 拡張: MEコントローラー + 高密度ケーブル (32ch)"]
+    Ctrl --> Auto["5. 自動クラフト: パターンプロバイダー + 分子組立室 + CPU"]
+          </div>
+        </div>
+    
+        <h2 class="section-title">段階別の進め方ガイド</h2>
+        <div class="steps-grid">
+            <div class="step-card">
+              <span class="step-num">STAGE 1</span>
+              <h3>STEP 1：隕石（メテオライト）探しと金型回収</h3>
+              <ul><li>「隕石コンパス」を作り、地上または地下にあるスカイストーンの隕石を探す。</li><li>隕石の中心にある「神秘のキューブ」を壊して、4種類の刻印プレス（論理・演算・工学・シリコン）を入手。</li><li>周囲の「芽吹いたケルタスクォーツ」からケルタスクォーツの結晶を採取（可能ならシルクタッチ等で拠点へ）。</li></ul>
+            </div>
+            <div class="step-card">
+              <span class="step-num">STAGE 2</span>
+              <h3>STEP 2：フルーシュ結晶とプロセッサ製造</h3>
+              <ul><li>「チャージャー」でケルタスクォーツを「チャージドケルタスクォーツ」に変換。</li><li>チャージドケルタスクォーツ＋ネザークォーツ＋レッドストーンを水たまりに投げ入れて「フルーシュクリスタル」を作成。</li><li>「刻印機（Inscriber）」に金型をセットし、3種のプロセッサを量産する。</li></ul>
+            </div>
+            <div class="step-card">
+              <span class="step-num">STAGE 3</span>
+              <h3>STEP 3：最小ME倉庫の立ち上げ</h3>
+              <ul><li>「エネルギーアクセプター」にFE電力を供給し、MEガラスケーブルで「MEドライブ」と「MEクラフトターミナル」を接続。</li><li>「1k〜64k MEアイテムストレージセル」を作ってドライブに入れると、デジタル倉庫が稼働開始。</li><li>最初はコントローラー無しでも最大8チャンネル（機器8台）まで動作する。</li></ul>
+            </div>
+            <div class="step-card">
+              <span class="step-num">STAGE 4</span>
+              <h3>STEP 4：MEコントローラーと自動クラフト</h3>
+              <ul><li>機器が8台を超えたら「MEコントローラー」を設置し、高密度ケーブル（32チャンネル）で分岐配線する。</li><li>「クラフトストレージ＋コプロセッサ」でCPUを組み、「パターンプロバイダー＋分子組立室」にレシピを登録するとワンクリック自動クラフトが完成。</li><li>`AE2WTLib` や `ExtendedAE` を使うと、どこからでもアクセスできる無限無線ターミナルや超高速自動クラフトへ発展可能。</li></ul>
+            </div></div>
+        <div class="notice-banner"><strong>Craftoriaでの攻略ヒント：</strong><ul><li>1種類の大量アイテム（丸石・原木等）は `Functional Storage` のドロワーに保管し、AE2の「ストレージバス」で繋ぐとセル容量を節約できます。</li><li>チャンネル管理が分かりにくいときは `AE2NetworkAnalyzer` ツールで可視化できます。</li></ul></div>
+    
+        <h2 class="section-title">FTB Quests 収録クエスト（一部抜粋）</h2>
+        <div class="quest-list"><div class="quest-card"><h4>1kストレージコンポーネント</h4><p>ロジックプロセッサ、、いくらかのレッドストーン、、およびいくらかのクォーツガラス、で製作されました。 MEストレージコンポーネントは、すべてのアイテムを保管するための第一歩です。</p></div><div class="quest-card"><h4>4kストレージコンポーネント</h4><p>そのストレージ容量を4倍にするってこと？</p></div><div class="quest-card"><h4>16kストレージコンポーネント</h4><p>また4倍！ノリに乗ってるな！</p></div><div class="quest-card"><h4>64kストレージコンポーネント</h4><p>近いうちにQuarryを持つ予定はある？</p></div><div class="quest-card"><h4>256kストレージコンポーネント</h4><p>あのバイオーム丸ごと、お前のMEストレージに消えちまいそうだな……</p></div><div class="quest-card"><h4>MEプレーンズ</h4><p>The 消滅平面は、ブロックを破壊し、およびの目の前にあるアイテムを拾い上げます。</p></div><div class="quest-card"><h4>基本カード</h4><p>ベーシックカード は、アップグレード をクラフトするための素材です。</p></div><div class="quest-card"><h4>基本アップグレード</h4><p>Capacity Card は、Busesのフィルタースロット数を増加させます。</p></div><div class="quest-card"><h4>サータスクォーツ</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>チャージド・サータス</h4><p>パワード充電器を使用して、サータスクォーツクリスタルを充電してください。</p></div><div class="quest-card"><h4>充電器</h4><p>Chargerを製作し、Vibration Chamberや他MODの発電機で電力を供給しましょう。</p></div><div class="quest-card"><h4>芽生えブロック</h4><p>Budding Certusは隕石の中から見つかるほか、自作することも可能です。budding blockを作製する際には、Damaged、Chipped、Flawed、Flawlessというティアが存在します。これらを破壊すると、1段階ダウングレードされます。 -Harvestingの際、Budding Block にSilktouch Enchantment を使用すると、それをdowngradingすることなくブロックを入手できま</p></div></div>
+    
+        <h2 class="section-title">実レシピ一覧</h2>
+        <div class="empty-state">このMOD本体（JAR）には標準JSON形式のクラフトレシピが含まれていません（システム変更・UI・ライブラリ・ワールド生成系MODなど）。</div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><span class="chip" style="cursor:default;opacity:0.75;">Advanced AE</span><span class="chip" style="cursor:default;opacity:0.75;">AE2 Import Export Card</span><span class="chip" style="cursor:default;opacity:0.75;">AE2 Tangible Bookmarks</span><span class="chip" style="cursor:default;opacity:0.75;">AE2 WCWT</span><span class="chip" style="cursor:default;opacity:0.75;">AE2:Crafting Tree</span><span class="chip" style="cursor:default;opacity:0.75;">AE2NetworkAnalyzer</span><span class="chip" style="cursor:default;opacity:0.75;">AE2WTLib</span><span class="chip" style="cursor:default;opacity:0.75;">Applied Construction Sticks</span><span class="chip" style="cursor:default;opacity:0.75;">Applied Mekanistics</span><span class="chip" style="cursor:default;opacity:0.75;">Applied Pneumatics</span><span class="chip" style="cursor:default;opacity:0.75;">Applied Replicatics</span><span class="chip" style="cursor:default;opacity:0.75;">AppliedFlux</span></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

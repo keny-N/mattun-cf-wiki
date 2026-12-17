@@ -1,0 +1,1528 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ars Nouveau | Craftoria MOD完全ガイド</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark' });
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../index.html">← MOD一覧へ戻る</a>
+        <button id="theme-toggle" class="btn" type="button">☀️ ライト表示</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb"><a href="../index.html">トップ</a> / 魔法 / <strong>Ars Nouveau</strong></nav>
+
+    <section class="mod-hero">
+      <span class="badge">魔法</span>
+      <h1>Ars Nouveau</h1>
+      <p style="margin:0.35rem 0 0;color:var(--text-muted);">グリフを自由に組み合わせて自作魔法を唱え、魔力（ソース）と使い魔で探索・戦闘・自動化を行う魔法MOD</p>
+      <div class="mod-meta-grid">
+        <div class="meta-item"><span>MOD ID</span><code>ars_nouveau</code></div>
+        <div class="meta-item"><span>バージョン</span><code>5.13.1</code></div>
+        <div class="meta-item"><span>収録レシピ数（JAR内）</span><code>1013 件</code></div>
+        <div class="meta-item"><span>依存・連携MOD</span><code>curios, geckolib</code></div>
+        <div class="meta-item"><span>ファイル名</span><code>ars_nouveau-1.21.1-5.13.1.jar</code></div>
+      </div>
+    </section>
+
+    
+        <h2 class="section-title">システム構成・進行フロー図</h2>
+        <div class="diagram-box">
+          <div class="mermaid">
+flowchart LR
+    Book["1. 初心者の魔導書を作成"] --> Glyph["2. 筆記台でグリフ解放 (発射物/破壊/回復など)"]
+    Source["3. ソースリンク + ソースジャーで魔力生産"] --> Imbue["4. 注入室でソースジェム作成"]
+    Imbue --> App["5. エンチャント装置: 装備・指輪・上位魔導書"]
+    Source --> Familiar["6. 使い魔召喚: スターバンクル運搬 / ウィールスプリグ収穫"]
+          </div>
+        </div>
+    
+        <h2 class="section-title">段階別の進め方ガイド</h2>
+        <div class="steps-grid">
+            <div class="step-card">
+              <span class="step-num">STAGE 1</span>
+              <h3>STEP 1：魔導書と最初の自作魔法</h3>
+              <ul><li>本と鉄ツール類から「初心者の魔導書（Novice Spell Book）」を作成。</li><li>魔導書を持って **Cキー**（デフォルト）で呪文作成画面を開き、`発射物 → 破壊` や `自身 → 跳躍` などの魔法を登録する。</li><li>ガイドブック「Worn Notebook」もあわせて作成すると全機能が確認できる。</li></ul>
+            </div>
+            <div class="step-card">
+              <span class="step-num">STAGE 2</span>
+              <h3>STEP 2：ソースジェムと魔力（ソース）の確保</h3>
+              <ul><li>「注入室（Imbuement Chamber）」を作り、ラピスラズリやアメジストを入れて「ソースジェム」を精製。</li><li>「農業ソースリンク」や「火山ソースリンク」と「ソースジャー」を並べて魔力を自動生産・貯蔵する。</li><li>ソースジャーを注入室の近くに置くと変換速度が大幅に上がる。</li></ul>
+            </div>
+            <div class="step-card">
+              <span class="step-num">STAGE 3</span>
+              <h3>STEP 3：筆記台とエンチャント装置で強化</h3>
+              <ul><li>「筆記台（Scribe&#x27;s Table）」で新しいグリフを解放し、魔導書に右クリックで習得していく。</li><li>「アルケインコア」の上に「エンチャント装置」を置き、周囲に台座を並べて魔導書の上位化（見習い→大魔導士）や専用防具・指輪を作成。</li></ul>
+            </div>
+            <div class="step-card">
+              <span class="step-num">STAGE 4</span>
+              <h3>STEP 4：使い魔自動化＆ワープネクサス</h3>
+              <ul><li>森にいるスターバンクルに金塊を渡してチャーム化し、アイテム運搬を自動化。</li><li>`Ars Additions` の「ワープネクサス」を使えば、ワープスクロールを最大9枚登録して別次元にも瞬間移動できる。</li></ul>
+            </div></div>
+        <div class="notice-banner"><strong>Craftoriaでの攻略ヒント：</strong><ul><li>Craftoriaでは `Ars Énergistique` により魔力（ソース）をAE2倉庫にデジタル保存できます。</li><li>`Ars Elemental` や `Not Enough Glyphs` で強力な属性特化装備や応用グリフが使えます。</li></ul></div>
+    
+        <h2 class="section-title">FTB Quests 収録クエスト（一部抜粋）</h2>
+        <div class="quest-list"><div class="quest-card"><h4>アルス・オートフォーカス</h4><p>このクエストは、quest章のopenに焦点を当てた用です。 任意なので、チャプタークリアに支障はないはずです。 (非表示ですが Invisible Quest option)</p></div><div class="quest-card"><h4>アルス・ヌーヴォーへようこそ</h4><p>Ars Nouveau は、magicをベースとし、magic と呼ばれるsourceを利用するModです。 で、このMODで何が手に入るの？ - 攻撃を受けた際にInstant Health する防具（スペルの設定が必要）。 - 1発で数千個のブロックを採掘できるクロスボウ。 - 良い弓。 - 木農場 / モブ農場 / 作物農場。 - ポーションの自動調合；効果持続時間の延長（最大2.175倍）。 - 序盤のより速い移動方法（Leap</p></div><div class="quest-card"><h4>初心者の魔導書 (T1)</h4><p>最初のSpell Bookがあれば、の収集や呪文の使用を開始できるようになります。 この魔導書ではティア1グリフしか使用できません。 NOTE: スペルブックを使用して、MOD ガイド本にアクセスすることも可能です。 注 2: 防具・道具・装飾品については Armory chapter を参照してください。</p></div><div class="quest-card"><h4>魔導士の呪文書 (T2)</h4><p>わずかに性能が向上した魔導書。呪文にティア2グリフの使用を許可する。 ネザーに入って入手：Nether Quartz \\&amp; ブレイズロッド。</p></div><div class="quest-card"><h4>大魔導師の呪文書 (T3)</h4><p>この魔導書は最も強力で、あらゆるグリフany を使用できる。 Pillagers \\&amp; Wilden Chimera \\&amp; The Witherとの戦闘で入手。</p></div><div class="quest-card"><h4>アーチウッドの丸太</h4><p>アーチウッドの木はどのバイオームでも見つかりますが、最も一般的なのはアーチウッドの森バイオームです。 ヒント：メインMODには4 archwoodタイプ)が含まれています。</p></div><div class="quest-card"><h4>アーケイン・ペデスタル</h4><p>- 単体では、displayingアイテムの表示に使用されます。 - Imbuement Chamber / エンチャント装置：台座を材料とする inputs。 - Wixie Cauldron：台座をレシピ output フィルターとして。（何をクラフトするか）</p></div><div class="quest-card"><h4>すべてのソースリンク</h4><p>- Agronomic Sourcelinkは、growingの作物/苗木からソースを生成します。 Mana Crops/Trees からさらに入手できます。 - Alchemical Sourcelinkは、ポーションからソースを生成します（Potion Jar内）。 効果数 ; 増幅器（レベル） ; 持続時間 - The Mycelial Sourcelink produces source from foods in Pedest</p></div><div class="quest-card"><h4>ティア1グリフ</h4><p>クラフトせずに見つける方法は？ 回答: ルート構造物。 - バニラ版Minecraftの構造物。 - Arsの追加要素による構造物: + 廃墟のワープポータル（T1コーデックス数冊） + 秘術図書館（大量のT1コーデックス） - 他のMODの構造物。 ヒント：T1 Codex （Codexエントリー）を使用すると、ランダムなT1 Glyph onがアンロックされます。</p></div><div class="quest-card"><h4>ティア2グリフ</h4><p>一部のquestsには、T2 Codex (失われたコーデックスの記述)の報酬があります。 ヒント：T2コーデックス は自然にスポーンしません。はスポーンします。</p></div><div class="quest-card"><h4>ティア3グリフ</h4><p>一部のquestsには、T3 Codex (古代の写本エントリー)の報酬が用意されています。 ヒント：T3コーデックス は自然にスポーンしません。はスポーンします。</p></div><div class="quest-card"><h4>緑のタブレット</h4><p>注目のrituals： - 覚醒の石板 + アメジストゴーレムはいい。 + 収納用書見台のブックワイアーム。 + ウィールドウォーカーはそれほど強くない。 - 召喚の島の石板：平原 + 周囲の radius  を別のバイオーム  に変換する（どのバイオームか？タブレットの説明を確認） + 水/空気ブロックはに置き換えられます。 + source が動作している必要あり。（完了後は不要）</p></div></div>
+    
+        <h2 class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 119 / 1013 件</span></h2>
+        <p style="color:var(--text-muted);font-size:0.86rem;margin-top:-0.5rem;">MOD本体から抽出した全 1013 件のうち、代表的な 119 件を表示中（アイテム名はCraftoria日本語訳を反映）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" placeholder="アイテム名・素材名でレシピを絞り込み（例：歯車、インゴット、鍋）…">
+          <span class="stat-pill">表示中：<strong id="recipe-visible-count">119</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL">すべて</button><button class="chip type-chip" data-type="作業台（定形）">作業台（定形） (20)</button><button class="chip type-chip" data-type="作業台（不定形）">作業台（不定形） (20)</button><button class="chip type-chip" data-type="Ars: エンチャント装置">Ars: エンチャント装置 (20)</button><button class="chip type-chip" data-type="dye">dye (20)</button><button class="chip type-chip" data-type="石切台">石切台 (20)</button><button class="chip type-chip" data-type="Ars: 注入室（Imbuement）">Ars: 注入室（Imbuement） (13)</button><button class="chip type-chip" data-type="potion flask">potion flask (3)</button><button class="chip type-chip" data-type="book upgrade">book upgrade (2)</button><button class="chip type-chip" data-type="budding conversion">budding conversion (1)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article class="recipe-card" data-type="作業台（定形）" data-search="tuff minecraft:tuff 作業台（定形） 深層岩 深層岩 深層岩 深層岩 支配のエッセンス 深層岩 深層岩 深層岩 深層岩">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:tuff">Tuff ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="深層岩">深層岩</div><div class="slot" title="深層岩">深層岩</div><div class="slot" title="深層岩">深層岩</div><div class="slot" title="深層岩">深層岩</div><div class="slot" title="支配のエッセンス">支配のエッセンス</div><div class="slot" title="深層岩">深層岩</div><div class="slot" title="深層岩">深層岩</div><div class="slot" title="深層岩">深層岩</div><div class="slot" title="深層岩">深層岩</div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="minecraft:tuff">Tuff ×8</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="arrow minecraft:arrow 作業台（定形）  ウィルデン スパイク   棒   羽根 ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:arrow">Arrow ×32</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="ウィルデン スパイク">ウィルデン スパイク</div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="棒">棒</div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="羽根">羽根</div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="minecraft:arrow">Arrow ×32</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ソースリレー ars_nouveau:relay 作業台（定形） 金インゴット  金インゴット 金インゴット #storage blocks/source 金インゴット 金インゴット  金インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:relay">ソースリレー</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="金インゴット">金インゴット</div><div class="slot empty"></div><div class="slot" title="金インゴット">金インゴット</div><div class="slot" title="金インゴット">金インゴット</div><div class="slot" title="#storage blocks/source">#storage blocks/source</div><div class="slot" title="金インゴット">金インゴット</div><div class="slot" title="金インゴット">金インゴット</div><div class="slot empty"></div><div class="slot" title="金インゴット">金インゴット</div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ars_nouveau:relay">ソースリレー</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="calcite minecraft:calcite 作業台（定形） tuff tuff tuff tuff 支配のエッセンス tuff tuff tuff tuff">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:calcite">Calcite ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Tuff">Tuff</div><div class="slot" title="Tuff">Tuff</div><div class="slot" title="Tuff">Tuff</div><div class="slot" title="Tuff">Tuff</div><div class="slot" title="支配のエッセンス">支配のエッセンス</div><div class="slot" title="Tuff">Tuff</div><div class="slot" title="Tuff">Tuff</div><div class="slot" title="Tuff">Tuff</div><div class="slot" title="Tuff">Tuff</div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="minecraft:calcite">Calcite ×8</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="閃緑岩 minecraft:diorite 作業台（定形） 安山岩 安山岩 安山岩 安山岩 支配のエッセンス 安山岩 安山岩 安山岩 安山岩">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:diorite">閃緑岩 ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="安山岩">安山岩</div><div class="slot" title="安山岩">安山岩</div><div class="slot" title="安山岩">安山岩</div><div class="slot" title="安山岩">安山岩</div><div class="slot" title="支配のエッセンス">支配のエッセンス</div><div class="slot" title="安山岩">安山岩</div><div class="slot" title="安山岩">安山岩</div><div class="slot" title="安山岩">安山岩</div><div class="slot" title="安山岩">安山岩</div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="minecraft:diorite">閃緑岩 ×8</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="花崗岩 minecraft:granite 作業台（定形） 閃緑岩 閃緑岩 閃緑岩 閃緑岩 支配のエッセンス 閃緑岩 閃緑岩 閃緑岩 閃緑岩">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:granite">花崗岩 ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="閃緑岩">閃緑岩</div><div class="slot" title="閃緑岩">閃緑岩</div><div class="slot" title="閃緑岩">閃緑岩</div><div class="slot" title="閃緑岩">閃緑岩</div><div class="slot" title="支配のエッセンス">支配のエッセンス</div><div class="slot" title="閃緑岩">閃緑岩</div><div class="slot" title="閃緑岩">閃緑岩</div><div class="slot" title="閃緑岩">閃緑岩</div><div class="slot" title="閃緑岩">閃緑岩</div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="minecraft:granite">花崗岩 ×8</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="安山岩 minecraft:andesite 作業台（定形） 花崗岩 花崗岩 花崗岩 花崗岩 支配のエッセンス 花崗岩 花崗岩 花崗岩 花崗岩">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:andesite">安山岩 ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="花崗岩">花崗岩</div><div class="slot" title="花崗岩">花崗岩</div><div class="slot" title="花崗岩">花崗岩</div><div class="slot" title="花崗岩">花崗岩</div><div class="slot" title="支配のエッセンス">支配のエッセンス</div><div class="slot" title="花崗岩">花崗岩</div><div class="slot" title="花崗岩">花崗岩</div><div class="slot" title="花崗岩">花崗岩</div><div class="slot" title="花崗岩">花崗岩</div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="minecraft:andesite">安山岩 ×8</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="mycelium minecraft:mycelium 作業台（定形） grass block grass block grass block grass block 支配のエッセンス grass block grass block grass block grass block">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:mycelium">Mycelium ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Grass Block">Grass Block</div><div class="slot" title="Grass Block">Grass Block</div><div class="slot" title="Grass Block">Grass Block</div><div class="slot" title="Grass Block">Grass Block</div><div class="slot" title="支配のエッセンス">支配のエッセンス</div><div class="slot" title="Grass Block">Grass Block</div><div class="slot" title="Grass Block">Grass Block</div><div class="slot" title="Grass Block">Grass Block</div><div class="slot" title="Grass Block">Grass Block</div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="minecraft:mycelium">Mycelium ×8</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="封じ込めの瓶 ars_nouveau:mob_jar 作業台（定形） アークウッドのハーフブロック アークウッドのハーフブロック アークウッドのハーフブロック ガラスブロック  ガラスブロック ガラスブロック ガラスブロック ガラスブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:mob_jar">封じ込めの瓶</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="アークウッドのハーフブロック">アークウッドのハーフブロック</div><div class="slot" title="アークウッドのハーフブロック">アークウッドのハーフブロック</div><div class="slot" title="アークウッドのハーフブロック">アークウッドのハーフブロック</div><div class="slot" title="ガラスブロック">ガラスブロック</div><div class="slot empty"></div><div class="slot" title="ガラスブロック">ガラスブロック</div><div class="slot" title="ガラスブロック">ガラスブロック</div><div class="slot" title="ガラスブロック">ガラスブロック</div><div class="slot" title="ガラスブロック">ガラスブロック</div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ars_nouveau:mob_jar">封じ込めの瓶</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="深層岩 minecraft:deepslate 作業台（定形） calcite calcite calcite calcite 支配のエッセンス calcite calcite calcite calcite">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:deepslate">深層岩 ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Calcite">Calcite</div><div class="slot" title="Calcite">Calcite</div><div class="slot" title="Calcite">Calcite</div><div class="slot" title="Calcite">Calcite</div><div class="slot" title="支配のエッセンス">支配のエッセンス</div><div class="slot" title="Calcite">Calcite</div><div class="slot" title="Calcite">Calcite</div><div class="slot" title="Calcite">Calcite</div><div class="slot" title="Calcite">Calcite</div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="minecraft:deepslate">深層岩 ×8</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="end stone minecraft:end_stone 作業台（定形） 石 石 石 石 魔術のエッセンス 石 石 石 石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:end_stone">End Stone ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="石">石</div><div class="slot" title="石">石</div><div class="slot" title="石">石</div><div class="slot" title="石">石</div><div class="slot" title="魔術のエッセンス">魔術のエッセンス</div><div class="slot" title="石">石</div><div class="slot" title="石">石</div><div class="slot" title="石">石</div><div class="slot" title="石">石</div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="minecraft:end_stone">End Stone ×8</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="soul sand minecraft:soul_sand 作業台（定形） #sands #sands #sands #sands 魔術のエッセンス #sands #sands #sands #sands">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:soul_sand">Soul Sand ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="#sands">#sands</div><div class="slot" title="#sands">#sands</div><div class="slot" title="#sands">#sands</div><div class="slot" title="#sands">#sands</div><div class="slot" title="魔術のエッセンス">魔術のエッセンス</div><div class="slot" title="#sands">#sands</div><div class="slot" title="#sands">#sands</div><div class="slot" title="#sands">#sands</div><div class="slot" title="#sands">#sands</div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="minecraft:soul_sand">Soul Sand ×8</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="moss block minecraft:moss_block 作業台（定形） mycelium mycelium mycelium mycelium 支配のエッセンス mycelium mycelium mycelium mycelium">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:moss_block">Moss Block ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Mycelium">Mycelium</div><div class="slot" title="Mycelium">Mycelium</div><div class="slot" title="Mycelium">Mycelium</div><div class="slot" title="Mycelium">Mycelium</div><div class="slot" title="支配のエッセンス">支配のエッセンス</div><div class="slot" title="Mycelium">Mycelium</div><div class="slot" title="Mycelium">Mycelium</div><div class="slot" title="Mycelium">Mycelium</div><div class="slot" title="Mycelium">Mycelium</div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="minecraft:moss_block">Moss Block ×8</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="天織 ars_nouveau:sky_block 作業台（定形） メイジブルームブロック メイジブルームブロック メイジブルームブロック メイジブルームブロック 支配のエッセンス メイジブルームブロック メイジブルームブロック メイジブルームブロック メイジブルームブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:sky_block">天織 ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="メイジブルームブロック">メイジブルームブロック</div><div class="slot" title="メイジブルームブロック">メイジブルームブロック</div><div class="slot" title="メイジブルームブロック">メイジブルームブロック</div><div class="slot" title="メイジブルームブロック">メイジブルームブロック</div><div class="slot" title="支配のエッセンス">支配のエッセンス</div><div class="slot" title="メイジブルームブロック">メイジブルームブロック</div><div class="slot" title="メイジブルームブロック">メイジブルームブロック</div><div class="slot" title="メイジブルームブロック">メイジブルームブロック</div><div class="slot" title="メイジブルームブロック">メイジブルームブロック</div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ars_nouveau:sky_block">天織 ×8</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="ウィクシーの帽子 ars_nouveau:wixie_hat 作業台（定形） メイジブルームの繊維 メイジブルームの繊維 メイジブルームの繊維 メイジブルームの繊維 金インゴット メイジブルームの繊維 メイジブルームの繊維 メイジブルームの繊維 メイジブルームの繊維">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:wixie_hat">ウィクシーの帽子</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="メイジブルームの繊維">メイジブルームの繊維</div><div class="slot" title="メイジブルームの繊維">メイジブルームの繊維</div><div class="slot" title="メイジブルームの繊維">メイジブルームの繊維</div><div class="slot" title="メイジブルームの繊維">メイジブルームの繊維</div><div class="slot" title="金インゴット">金インゴット</div><div class="slot" title="メイジブルームの繊維">メイジブルームの繊維</div><div class="slot" title="メイジブルームの繊維">メイジブルームの繊維</div><div class="slot" title="メイジブルームの繊維">メイジブルームの繊維</div><div class="slot" title="メイジブルームの繊維">メイジブルームの繊維</div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ars_nouveau:wixie_hat">ウィクシーの帽子</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="grass block minecraft:grass_block 作業台（定形） moss block moss block moss block moss block 支配のエッセンス moss block moss block moss block moss block">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:grass_block">Grass Block ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="Moss Block">Moss Block</div><div class="slot" title="Moss Block">Moss Block</div><div class="slot" title="Moss Block">Moss Block</div><div class="slot" title="Moss Block">Moss Block</div><div class="slot" title="支配のエッセンス">支配のエッセンス</div><div class="slot" title="Moss Block">Moss Block</div><div class="slot" title="Moss Block">Moss Block</div><div class="slot" title="Moss Block">Moss Block</div><div class="slot" title="Moss Block">Moss Block</div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="minecraft:grass_block">Grass Block ×8</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="magma block minecraft:magma_block 作業台（定形） 石 石 石 石 火のエッセンス 石 石 石 石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:magma_block">Magma Block ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="石">石</div><div class="slot" title="石">石</div><div class="slot" title="石">石</div><div class="slot" title="石">石</div><div class="slot" title="火のエッセンス">火のエッセンス</div><div class="slot" title="石">石</div><div class="slot" title="石">石</div><div class="slot" title="石">石</div><div class="slot" title="石">石</div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="minecraft:magma_block">Magma Block ×8</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="幻織 ars_nouveau:falseweave 作業台（定形） メイジブルームブロック メイジブルームブロック メイジブルームブロック メイジブルームブロック 風のエッセンス メイジブルームブロック メイジブルームブロック メイジブルームブロック メイジブルームブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:falseweave">幻織 ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="メイジブルームブロック">メイジブルームブロック</div><div class="slot" title="メイジブルームブロック">メイジブルームブロック</div><div class="slot" title="メイジブルームブロック">メイジブルームブロック</div><div class="slot" title="メイジブルームブロック">メイジブルームブロック</div><div class="slot" title="風のエッセンス">風のエッセンス</div><div class="slot" title="メイジブルームブロック">メイジブルームブロック</div><div class="slot" title="メイジブルームブロック">メイジブルームブロック</div><div class="slot" title="メイジブルームブロック">メイジブルームブロック</div><div class="slot" title="メイジブルームブロック">メイジブルームブロック</div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ars_nouveau:falseweave">幻織 ×8</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="幽織 ars_nouveau:ghostweave 作業台（定形） メイジブルームブロック メイジブルームブロック メイジブルームブロック メイジブルームブロック 禁断のエッセンス メイジブルームブロック メイジブルームブロック メイジブルームブロック メイジブルームブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:ghostweave">幽織 ×8</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" title="メイジブルームブロック">メイジブルームブロック</div><div class="slot" title="メイジブルームブロック">メイジブルームブロック</div><div class="slot" title="メイジブルームブロック">メイジブルームブロック</div><div class="slot" title="メイジブルームブロック">メイジブルームブロック</div><div class="slot" title="禁断のエッセンス">禁断のエッセンス</div><div class="slot" title="メイジブルームブロック">メイジブルームブロック</div><div class="slot" title="メイジブルームブロック">メイジブルームブロック</div><div class="slot" title="メイジブルームブロック">メイジブルームブロック</div><div class="slot" title="メイジブルームブロック">メイジブルームブロック</div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ars_nouveau:ghostweave">幽織 ×8</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（定形）" data-search="金格子 ars_nouveau:gold_grate 作業台（定形）  鉄格子  鉄格子 金インゴット 鉄格子  鉄格子 ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:gold_grate">金格子</span>
+        <span class="badge">作業台（定形）</span>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="鉄格子">鉄格子</div><div class="slot empty"></div><div class="slot" title="鉄格子">鉄格子</div><div class="slot" title="金インゴット">金インゴット</div><div class="slot" title="鉄格子">鉄格子</div><div class="slot empty"></div><div class="slot" title="鉄格子">鉄格子</div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" title="ars_nouveau:gold_grate">金格子</div>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="チェスト minecraft:chest 作業台（不定形） アークウッドのチェスト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:chest">チェスト</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">アークウッドのチェスト</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:chest">チェスト</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="革 minecraft:leather 作業台（不定形） ウィルデン ウィング">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:leather">革</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ウィルデン ウィング</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:leather">革</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="魔法の燭台 ars_nouveau:sconce 作業台（不定形） #gems/source 金塊 ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:sconce">魔法の燭台</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">#gems/source</span><span class="item-pill">金塊 ×2</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:sconce">魔法の燭台</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="lime dye minecraft:lime_dye 作業台（不定形） メンドステイン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:lime_dye">Lime Dye</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">メンドステイン</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:lime_dye">Lime Dye</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="黒曜石 minecraft:obsidian 作業台（不定形） 溶岩バケツ 水のエッセンス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:obsidian">黒曜石</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">溶岩バケツ</span><span class="item-pill">水のエッセンス</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:obsidian">黒曜石</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="pink dye minecraft:pink_dye 作業台（不定形） メイジブルーム ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:pink_dye">Pink Dye ×2</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">メイジブルーム ×2</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:pink_dye">Pink Dye ×2</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="骨粉 minecraft:bone_meal 作業台（不定形） ウィルデン ホーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:bone_meal">骨粉 ×3</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ウィルデン ホーン</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:bone_meal">骨粉 ×3</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="赤色のメイジブルームのベッド ars_nouveau:red_sbed 作業台（不定形） #summon bed #dyes/red">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:red_sbed">赤色のメイジブルームのベッド</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">#summon bed</span><span class="item-pill">#dyes/red</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:red_sbed">赤色のメイジブルームのベッド</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="orange dye minecraft:orange_dye 作業台（不定形） ボンベグラナーテ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:orange_dye">Orange Dye</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ボンベグラナーテ</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:orange_dye">Orange Dye</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="orange dye minecraft:orange_dye 作業台（不定形） ウィルデン スパイク">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:orange_dye">Orange Dye ×5</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ウィルデン スパイク</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:orange_dye">Orange Dye ×5</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="purple dye minecraft:purple_dye 作業台（不定形） ソースベリー">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:purple_dye">Purple Dye</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ソースベリー</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:purple_dye">Purple Dye</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="purple dye minecraft:purple_dye 作業台（不定形） バスティオンの実">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:purple_dye">Purple Dye</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">バスティオンの実</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:purple_dye">Purple Dye</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="青色のメイジブルームのベッド ars_nouveau:blue_sbed 作業台（不定形） #summon bed #dyes/blue">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:blue_sbed">青色のメイジブルームのベッド</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">#summon bed</span><span class="item-pill">#dyes/blue</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:blue_sbed">青色のメイジブルームのベッド</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="fire charge minecraft:fire_charge 作業台（不定形） 火のエッセンス 火薬 石炭">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:fire_charge">Fire Charge ×3</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">火のエッセンス</span><span class="item-pill">火薬</span><span class="item-pill">石炭</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:fire_charge">Fire Charge ×3</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="緑色のメイジブルームのベッド ars_nouveau:green_sbed 作業台（不定形） #summon bed #dyes/green">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:green_sbed">緑色のメイジブルームのベッド</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">#summon bed</span><span class="item-pill">#dyes/green</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:green_sbed">緑色のメイジブルームのベッド</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ポーション瓶 ars_nouveau:potion_jar 作業台（不定形） ソース瓶 禁断のエッセンス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:potion_jar">ポーション瓶</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ソース瓶</span><span class="item-pill">禁断のエッセンス</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:potion_jar">ポーション瓶</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ポーション瓶 ars_nouveau:potion_jar 作業台（不定形） ポーション瓶">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:potion_jar">ポーション瓶</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ポーション瓶</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:potion_jar">ポーション瓶</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="ソースジェム ars_nouveau:source_gem 作業台（不定形） ソースジェムブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:source_gem">ソースジェム ×4</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ソースジェムブロック</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:source_gem">ソースジェム ×4</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="水入りバケツ minecraft:water_bucket 作業台（不定形） 水のエッセンス バケツ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:water_bucket">水入りバケツ</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">水のエッセンス</span><span class="item-pill">バケツ</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:water_bucket">水入りバケツ</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="作業台（不定形）" data-search="バナーの模様 ars_nouveau:ars_stencil 作業台（不定形） 紙 禁断のエッセンス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:ars_stencil">バナーの模様</span>
+        <span class="badge">作業台（不定形）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">紙</span><span class="item-pill">禁断のエッセンス</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:ars_stencil">バナーの模様</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="魔法使いの杖 ars_nouveau:wand ars: エンチャント装置 #gems/source ×4 金インゴット ×2 風のエッセンス 支配のエッセンス #logs/archwood">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:wand">魔法使いの杖</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">#gems/source ×4</span><span class="item-pill">金インゴット ×2</span><span class="item-pill">風のエッセンス</span><span class="item-pill">支配のエッセンス</span><span class="item-pill">#logs/archwood</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:wand">魔法使いの杖</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="painting minecraft:painting ars: エンチャント装置 スターバンクルの結晶 painting">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:painting">Painting</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">スターバンクルの結晶</span><span class="item-pill">Painting</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:painting">Painting</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="painting minecraft:painting ars: エンチャント装置 ドライグミーの結晶 painting">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:painting">Painting</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ドライグミーの結晶</span><span class="item-pill">Painting</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:painting">Painting</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="虚空の瓶 ars_nouveau:void_jar ars: エンチャント装置 溶岩バケツ バケツ アイテムスクロール：許可 エンダーパール ガラス瓶">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:void_jar">虚空の瓶</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">溶岩バケツ</span><span class="item-pill">バケツ</span><span class="item-pill">アイテムスクロール：許可</span><span class="item-pill">エンダーパール</span><span class="item-pill">ガラス瓶</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:void_jar">虚空の瓶</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="ring of jumping ars_nouveau:jump_ring ars: エンチャント装置 ウィルデン ウィング ×3 風のエッセンス 潜在の指輪">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:jump_ring">Ring of Jumping</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ウィルデン ウィング ×3</span><span class="item-pill">風のエッセンス</span><span class="item-pill">潜在の指輪</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:jump_ring">Ring of Jumping</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="プラネタリウム ars_nouveau:planarium ars: エンチャント装置 安定化された転移の巻物 魔術のエッセンス ダイヤモンド 封じ込めの瓶">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:planarium">プラネタリウム</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">安定化された転移の巻物</span><span class="item-pill">魔術のエッセンス</span><span class="item-pill">ダイヤモンド</span><span class="item-pill">封じ込めの瓶</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:planarium">プラネタリウム</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="魔法使いの弓 ars_nouveau:spell_bow ars: エンチャント装置 #storage blocks/source #storage blocks/gold 支配のエッセンス bow">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:spell_bow">魔法使いの弓</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">#storage blocks/source</span><span class="item-pill">#storage blocks/gold</span><span class="item-pill">支配のエッセンス</span><span class="item-pill">Bow</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:spell_bow">魔法使いの弓</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="ソースリレー：転移 ars_nouveau:relay_warp ars: エンチャント装置 エンダーパール ×4 popped chorus fruit ×4 ソースリレー">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:relay_warp">ソースリレー：転移</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">エンダーパール ×4</span><span class="item-pill">Popped Chorus Fruit ×4</span><span class="item-pill">ソースリレー</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:relay_warp">ソースリレー：転移</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="転移の巻物 ars_nouveau:warp_scroll ars: エンチャント装置 転移の巻物 ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:warp_scroll">転移の巻物 ×2</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">転移の巻物 ×2</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:warp_scroll">転移の巻物 ×2</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="ウィクシーのお守り ars_nouveau:wixie_charm ars: エンチャント装置 #saplings エメラルド 作業台 醸造台 ウィクシーの結晶">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:wixie_charm">ウィクシーのお守り</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">#saplings</span><span class="item-pill">エメラルド</span><span class="item-pill">作業台</span><span class="item-pill">醸造台</span><span class="item-pill">ウィクシーの結晶</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:wixie_charm">ウィクシーのお守り</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="ドライグミーのお守り ars_nouveau:drygmy_charm ars: エンチャント装置 任意の魚 小麦 リンゴ ニンジン #seeds #gems/source ×3 ドライグミーの結晶">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:drygmy_charm">ドライグミーのお守り</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">任意の魚</span><span class="item-pill">小麦</span><span class="item-pill">リンゴ</span><span class="item-pill">ニンジン</span><span class="item-pill">#seeds</span><span class="item-pill">#gems/source ×3</span><span class="item-pill">ドライグミーの結晶</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:drygmy_charm">ドライグミーのお守り</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="光の瓶 ars_nouveau:jar_of_light ars: エンチャント装置 glowstone ×4 redstone lamp ×2 ガラスブロック ×2 ガラス瓶">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:jar_of_light">光の瓶</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">Glowstone ×4</span><span class="item-pill">Redstone Lamp ×2</span><span class="item-pill">ガラスブロック ×2</span><span class="item-pill">ガラス瓶</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:jar_of_light">光の瓶</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="ポーションフラスコ ars_nouveau:potion_flask ars: エンチャント装置 禁断のエッセンス ×2 #storage blocks/source #storage blocks/gold ガラス瓶">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:potion_flask">ポーションフラスコ</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">禁断のエッセンス ×2</span><span class="item-pill">#storage blocks/source</span><span class="item-pill">#storage blocks/gold</span><span class="item-pill">ガラス瓶</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:potion_flask">ポーションフラスコ</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="spell sensor ars_nouveau:spell_sensor ars: エンチャント装置 sculk sensor">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:spell_sensor">Spell Sensor</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">Sculk Sensor</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:spell_sensor">Spell Sensor</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="エンチャントされたスペルタレット ars_nouveau:spell_turret ars: エンチャント装置 #storage blocks/source ブレイズロッド ×2 基本スペルタレット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:spell_turret">エンチャントされたスペルタレット</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">#storage blocks/source</span><span class="item-pill">ブレイズロッド ×2</span><span class="item-pill">基本スペルタレット</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:spell_turret">エンチャントされたスペルタレット</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="召喚のフォーカス ars_nouveau:summon_focus ars: エンチャント装置 ウィルデン ホーン ウィルデン スパイク ウィルデン ウィング ウィルデンの供物 金インゴット #storage blocks/source">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:summon_focus">召喚のフォーカス</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ウィルデン ホーン</span><span class="item-pill">ウィルデン スパイク</span><span class="item-pill">ウィルデン ウィング</span><span class="item-pill">ウィルデンの供物</span><span class="item-pill">金インゴット</span><span class="item-pill">#storage blocks/source</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:summon_focus">召喚のフォーカス</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="ウィクシー ars_nouveau:thread_wixie ars: エンチャント装置 ウィクシーの結晶 ×3 禁断のエッセンス ×2 #crops/nether wart ×2 ブレイズロッド 空のスレッド">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:thread_wixie">ウィクシー</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ウィクシーの結晶 ×3</span><span class="item-pill">禁断のエッセンス ×2</span><span class="item-pill">#crops/nether wart ×2</span><span class="item-pill">ブレイズロッド</span><span class="item-pill">空のスレッド</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:thread_wixie">ウィクシー</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="アルカニストの帽子 ars_nouveau:arcanist_hood ars: エンチャント装置 メイジブルームの繊維 ×4 iron helmet">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:arcanist_hood">アルカニストの帽子</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">メイジブルームの繊維 ×4</span><span class="item-pill">Iron Helmet</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:arcanist_hood">アルカニストの帽子</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="儀式の火鉢リレー ars_nouveau:brazier_relay ars: エンチャント装置 支配のエッセンス ×3 儀式用火鉢">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:brazier_relay">儀式の火鉢リレー</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">支配のエッセンス ×3</span><span class="item-pill">儀式用火鉢</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:brazier_relay">儀式の火鉢リレー</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: エンチャント装置" data-search="装飾用ブロッサム ars_nouveau:decor_blossom ars: エンチャント装置 魔術のエッセンス spore blossom">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:decor_blossom">装飾用ブロッサム</span>
+        <span class="badge">Ars: エンチャント装置</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">魔術のエッセンス</span><span class="item-pill">Spore Blossom</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:decor_blossom">装飾用ブロッサム</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: 注入室（Imbuement）" data-search="ソースジェム ars_nouveau:source_gem ars: 注入室（imbuement） ラピスラズリ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:source_gem">ソースジェム</span>
+        <span class="badge">Ars: 注入室（Imbuement）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ラピスラズリ</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:source_gem">ソースジェム</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: 注入室（Imbuement）" data-search="ソースジェム ars_nouveau:source_gem ars: 注入室（imbuement） アメジストの欠片">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:source_gem">ソースジェム</span>
+        <span class="badge">Ars: 注入室（Imbuement）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">アメジストの欠片</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:source_gem">ソースジェム</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: 注入室（Imbuement）" data-search="風のエッセンス ars_nouveau:air_essence ars: 注入室（imbuement） 羽根 ウィルデン ウィング #arrows #gems/source">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:air_essence">風のエッセンス</span>
+        <span class="badge">Ars: 注入室（Imbuement）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">羽根</span><span class="item-pill">ウィルデン ウィング</span><span class="item-pill">#arrows</span><span class="item-pill">#gems/source</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:air_essence">風のエッセンス</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: 注入室（Imbuement）" data-search="改良矢：分裂 ars_nouveau:split_arrow ars: 注入室（imbuement） ソースジェム 風のエッセンス ウィルデン ホーン #arrows">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:split_arrow">改良矢：分裂</span>
+        <span class="badge">Ars: 注入室（Imbuement）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ソースジェム</span><span class="item-pill">風のエッセンス</span><span class="item-pill">ウィルデン ホーン</span><span class="item-pill">#arrows</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:split_arrow">改良矢：分裂</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: 注入室（Imbuement）" data-search="火のエッセンス ars_nouveau:fire_essence ars: 注入室（imbuement） flint and steel 松明 火薬 #gems/source">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:fire_essence">火のエッセンス</span>
+        <span class="badge">Ars: 注入室（Imbuement）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">Flint And Steel</span><span class="item-pill">松明</span><span class="item-pill">火薬</span><span class="item-pill">#gems/source</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:fire_essence">火のエッセンス</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: 注入室（Imbuement）" data-search="改良矢：貫通 ars_nouveau:pierce_arrow ars: 注入室（imbuement） ソースジェム 風のエッセンス ウィルデン スパイク #arrows">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:pierce_arrow">改良矢：貫通</span>
+        <span class="badge">Ars: 注入室（Imbuement）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ソースジェム</span><span class="item-pill">風のエッセンス</span><span class="item-pill">ウィルデン スパイク</span><span class="item-pill">#arrows</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:pierce_arrow">改良矢：貫通</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: 注入室（Imbuement）" data-search="改良矢：増加 ars_nouveau:amplify_arrow ars: 注入室（imbuement） ソースジェム 風のエッセンス ダイヤモンド #arrows">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:amplify_arrow">改良矢：増加</span>
+        <span class="badge">Ars: 注入室（Imbuement）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ソースジェム</span><span class="item-pill">風のエッセンス</span><span class="item-pill">ダイヤモンド</span><span class="item-pill">#arrows</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:amplify_arrow">改良矢：増加</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: 注入室（Imbuement）" data-search="土のエッセンス ars_nouveau:earth_essence ars: 注入室（imbuement） 鉄インゴット #seeds #dirt #gems/source">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:earth_essence">土のエッセンス</span>
+        <span class="badge">Ars: 注入室（Imbuement）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">鉄インゴット</span><span class="item-pill">#seeds</span><span class="item-pill">#dirt</span><span class="item-pill">#gems/source</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:earth_essence">土のエッセンス</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: 注入室（Imbuement）" data-search="水のエッセンス ars_nouveau:water_essence ars: 注入室（imbuement） 水入りバケツ snow block コンブ #gems/source">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:water_essence">水のエッセンス</span>
+        <span class="badge">Ars: 注入室（Imbuement）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">水入りバケツ</span><span class="item-pill">Snow Block</span><span class="item-pill">コンブ</span><span class="item-pill">#gems/source</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:water_essence">水のエッセンス</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: 注入室（Imbuement）" data-search="ソースジェムブロック ars_nouveau:source_gem_block ars: 注入室（imbuement） amethyst block">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:source_gem_block">ソースジェムブロック</span>
+        <span class="badge">Ars: 注入室（Imbuement）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">Amethyst Block</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:source_gem_block">ソースジェムブロック</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: 注入室（Imbuement）" data-search="禁断のエッセンス ars_nouveau:abjuration_essence ars: 注入室（imbuement） fermented spider eye 砂糖 ミルク入りバケツ #gems/source">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:abjuration_essence">禁断のエッセンス</span>
+        <span class="badge">Ars: 注入室（Imbuement）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">Fermented Spider Eye</span><span class="item-pill">砂糖</span><span class="item-pill">ミルク入りバケツ</span><span class="item-pill">#gems/source</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:abjuration_essence">禁断のエッセンス</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: 注入室（Imbuement）" data-search="魔術のエッセンス ars_nouveau:conjuration_essence ars: 注入室（imbuement） ウィルデン ホーン スターバンクルの結晶 本 #gems/source">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:conjuration_essence">魔術のエッセンス</span>
+        <span class="badge">Ars: 注入室（Imbuement）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ウィルデン ホーン</span><span class="item-pill">スターバンクルの結晶</span><span class="item-pill">本</span><span class="item-pill">#gems/source</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:conjuration_essence">魔術のエッセンス</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="Ars: 注入室（Imbuement）" data-search="支配のエッセンス ars_nouveau:manipulation_essence ars: 注入室（imbuement） stone button レッドストーンダスト 時計 #gems/source">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:manipulation_essence">支配のエッセンス</span>
+        <span class="badge">Ars: 注入室（Imbuement）</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">Stone Button</span><span class="item-pill">レッドストーンダスト</span><span class="item-pill">時計</span><span class="item-pill">#gems/source</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:manipulation_essence">支配のエッセンス</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="book upgrade" data-search="大魔導士のスペルブック ars_nouveau:archmage_spell_book book upgrade 魔道士のスペルブック エンダーパール ×3 エメラルド ×2 totem of undying ネザースター ウィルデンの供物">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:archmage_spell_book">大魔導士のスペルブック</span>
+        <span class="badge">book upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">魔道士のスペルブック</span><span class="item-pill">エンダーパール ×3</span><span class="item-pill">エメラルド ×2</span><span class="item-pill">Totem Of Undying</span><span class="item-pill">ネザースター</span><span class="item-pill">ウィルデンの供物</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:archmage_spell_book">大魔導士のスペルブック</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="book upgrade" data-search="魔道士のスペルブック ars_nouveau:apprentice_spell_book book upgrade 初心者のスペルブック #obsidians ダイヤモンド ×3 quartz block ×2 ブレイズロッド ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:apprentice_spell_book">魔道士のスペルブック</span>
+        <span class="badge">book upgrade</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">初心者のスペルブック</span><span class="item-pill">#obsidians</span><span class="item-pill">ダイヤモンド ×3</span><span class="item-pill">Quartz Block ×2</span><span class="item-pill">ブレイズロッド ×2</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:apprentice_spell_book">魔道士のスペルブック</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="budding conversion" data-search="budding amethyst minecraft:budding_amethyst budding conversion amethyst block">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:budding_amethyst">Budding Amethyst</span>
+        <span class="badge">budding conversion</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">Amethyst Block</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="minecraft:budding_amethyst">Budding Amethyst</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dye" data-search="魔法使いの杖 ars_nouveau:wand dye 任意の染料 魔法使いの杖">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:wand">魔法使いの杖</span>
+        <span class="badge">dye</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">任意の染料</span><span class="item-pill">魔法使いの杖</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:wand">魔法使いの杖</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dye" data-search="魔法使いの弓 ars_nouveau:spell_bow dye 任意の染料 魔法使いの弓">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:spell_bow">魔法使いの弓</span>
+        <span class="badge">dye</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">任意の染料</span><span class="item-pill">魔法使いの弓</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:spell_bow">魔法使いの弓</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dye" data-search="アルカニストの帽子 ars_nouveau:arcanist_hood dye 任意の染料 アルカニストの帽子">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:arcanist_hood">アルカニストの帽子</span>
+        <span class="badge">dye</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">任意の染料</span><span class="item-pill">アルカニストの帽子</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:arcanist_hood">アルカニストの帽子</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dye" data-search="ソーサラーの首輪 ars_nouveau:sorcerer_hood dye 任意の染料 ソーサラーの首輪">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:sorcerer_hood">ソーサラーの首輪</span>
+        <span class="badge">dye</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">任意の染料</span><span class="item-pill">ソーサラーの首輪</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:sorcerer_hood">ソーサラーの首輪</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dye" data-search="アルカニストのブーツ ars_nouveau:arcanist_boots dye 任意の染料 アルカニストのブーツ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:arcanist_boots">アルカニストのブーツ</span>
+        <span class="badge">dye</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">任意の染料</span><span class="item-pill">アルカニストのブーツ</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:arcanist_boots">アルカニストのブーツ</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dye" data-search="アルカニストのローブ ars_nouveau:arcanist_robes dye 任意の染料 アルカニストのローブ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:arcanist_robes">アルカニストのローブ</span>
+        <span class="badge">dye</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">任意の染料</span><span class="item-pill">アルカニストのローブ</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:arcanist_robes">アルカニストのローブ</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dye" data-search="魔法使いの瞳 ars_nouveau:enchanters_eye dye 任意の染料 魔法使いの瞳">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:enchanters_eye">魔法使いの瞳</span>
+        <span class="badge">dye</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">任意の染料</span><span class="item-pill">魔法使いの瞳</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:enchanters_eye">魔法使いの瞳</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dye" data-search="ソーサラーのフットパッド ars_nouveau:sorcerer_boots dye 任意の染料 ソーサラーのフットパッド">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:sorcerer_boots">ソーサラーのフットパッド</span>
+        <span class="badge">dye</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">任意の染料</span><span class="item-pill">ソーサラーのフットパッド</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:sorcerer_boots">ソーサラーのフットパッド</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dye" data-search="ソーサラーのラップ ars_nouveau:sorcerer_robes dye 任意の染料 ソーサラーのラップ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:sorcerer_robes">ソーサラーのラップ</span>
+        <span class="badge">dye</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">任意の染料</span><span class="item-pill">ソーサラーのラップ</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:sorcerer_robes">ソーサラーのラップ</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dye" data-search="魔法使いのクロスボウ ars_nouveau:spell_crossbow dye 任意の染料 魔法使いのクロスボウ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:spell_crossbow">魔法使いのクロスボウ</span>
+        <span class="badge">dye</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">任意の染料</span><span class="item-pill">魔法使いのクロスボウ</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:spell_crossbow">魔法使いのクロスボウ</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dye" data-search="バトルメイジのフード ars_nouveau:battlemage_hood dye 任意の染料 バトルメイジのフード">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:battlemage_hood">バトルメイジのフード</span>
+        <span class="badge">dye</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">任意の染料</span><span class="item-pill">バトルメイジのフード</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:battlemage_hood">バトルメイジのフード</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dye" data-search="スペルの羊皮紙 ars_nouveau:spell_parchment dye 任意の染料 スペルの羊皮紙">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:spell_parchment">スペルの羊皮紙</span>
+        <span class="badge">dye</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">任意の染料</span><span class="item-pill">スペルの羊皮紙</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:spell_parchment">スペルの羊皮紙</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dye" data-search="バトルメイジのブーツ ars_nouveau:battlemage_boots dye 任意の染料 バトルメイジのブーツ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:battlemage_boots">バトルメイジのブーツ</span>
+        <span class="badge">dye</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">任意の染料</span><span class="item-pill">バトルメイジのブーツ</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:battlemage_boots">バトルメイジのブーツ</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dye" data-search="バトルメイジのギャンベゾン ars_nouveau:battlemage_robes dye 任意の染料 バトルメイジのギャンベゾン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:battlemage_robes">バトルメイジのギャンベゾン</span>
+        <span class="badge">dye</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">任意の染料</span><span class="item-pill">バトルメイジのギャンベゾン</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:battlemage_robes">バトルメイジのギャンベゾン</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dye" data-search="魔法使いの剣 ars_nouveau:enchanters_sword dye 任意の染料 魔法使いの剣">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:enchanters_sword">魔法使いの剣</span>
+        <span class="badge">dye</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">任意の染料</span><span class="item-pill">魔法使いの剣</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:enchanters_sword">魔法使いの剣</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dye" data-search="アルカニストのパンツ ars_nouveau:arcanist_leggings dye 任意の染料 アルカニストのパンツ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:arcanist_leggings">アルカニストのパンツ</span>
+        <span class="badge">dye</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">任意の染料</span><span class="item-pill">アルカニストのパンツ</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:arcanist_leggings">アルカニストのパンツ</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dye" data-search="初心者のスペルブック ars_nouveau:novice_spell_book dye 任意の染料 初心者のスペルブック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:novice_spell_book">初心者のスペルブック</span>
+        <span class="badge">dye</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">任意の染料</span><span class="item-pill">初心者のスペルブック</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:novice_spell_book">初心者のスペルブック</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dye" data-search="ソーサラーのレギンス ars_nouveau:sorcerer_leggings dye 任意の染料 ソーサラーのレギンス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:sorcerer_leggings">ソーサラーのレギンス</span>
+        <span class="badge">dye</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">任意の染料</span><span class="item-pill">ソーサラーのレギンス</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:sorcerer_leggings">ソーサラーのレギンス</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dye" data-search="大魔導士のスペルブック ars_nouveau:archmage_spell_book dye 任意の染料 大魔導士のスペルブック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:archmage_spell_book">大魔導士のスペルブック</span>
+        <span class="badge">dye</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">任意の染料</span><span class="item-pill">大魔導士のスペルブック</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:archmage_spell_book">大魔導士のスペルブック</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="dye" data-search="バトルメイジの脚当て ars_nouveau:battlemage_leggings dye 任意の染料 バトルメイジの脚当て">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:battlemage_leggings">バトルメイジの脚当て</span>
+        <span class="badge">dye</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">任意の染料</span><span class="item-pill">バトルメイジの脚当て</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:battlemage_leggings">バトルメイジの脚当て</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="potion flask" data-search="ポーションフラスコ ars_nouveau:potion_flask potion flask ポーションフラスコ potion">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:potion_flask">ポーションフラスコ</span>
+        <span class="badge">potion flask</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ポーションフラスコ</span><span class="item-pill">Potion</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:potion_flask">ポーションフラスコ</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="potion flask" data-search="エンチャントフラスコ：増加 ars_nouveau:potion_flask_amplify potion flask エンチャントフラスコ：増加 potion">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:potion_flask_amplify">エンチャントフラスコ：増加</span>
+        <span class="badge">potion flask</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">エンチャントフラスコ：増加</span><span class="item-pill">Potion</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:potion_flask_amplify">エンチャントフラスコ：増加</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="potion flask" data-search="エンチャントフラスコ：効果時間延長 ars_nouveau:potion_flask_extend_time potion flask エンチャントフラスコ：効果時間延長 potion">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:potion_flask_extend_time">エンチャントフラスコ：効果時間延長</span>
+        <span class="badge">potion flask</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">エンチャントフラスコ：効果時間延長</span><span class="item-pill">Potion</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:potion_flask_extend_time">エンチャントフラスコ：効果時間延長</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="滑らかなソースストーン ars_nouveau:smooth_sourcestone 石切台 ソースストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:smooth_sourcestone">滑らかなソースストーン</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ソースストーン</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:smooth_sourcestone">滑らかなソースストーン</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="ソースストーン: モザイク ars_nouveau:sourcestone_mosaic 石切台 ソースストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:sourcestone_mosaic">ソースストーン: モザイク</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ソースストーン</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:sourcestone_mosaic">ソースストーン: モザイク</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="ソースストーン: 交互 ars_nouveau:sourcestone_alternating 石切台 ソースストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:sourcestone_alternating">ソースストーン: 交互</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ソースストーン</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:sourcestone_alternating">ソースストーン: 交互</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="ソースストーン: 斜子織り ars_nouveau:sourcestone_basketweave 石切台 ソースストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:sourcestone_basketweave">ソースストーン: 斜子織り</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ソースストーン</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:sourcestone_basketweave">ソースストーン: 斜子織り</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="ソースストーン: 大きなレンガ ars_nouveau:sourcestone_large_bricks 石切台 ソースストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:sourcestone_large_bricks">ソースストーン: 大きなレンガ</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ソースストーン</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:sourcestone_large_bricks">ソースストーン: 大きなレンガ</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="ソースストーン: 小さなレンガ ars_nouveau:sourcestone_small_bricks 石切台 ソースストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:sourcestone_small_bricks">ソースストーン: 小さなレンガ</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ソースストーン</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:sourcestone_small_bricks">ソースストーン: 小さなレンガ</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="金箔付きソースストーン: モザイク ars_nouveau:gilded_sourcestone_mosaic 石切台 ソースストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:gilded_sourcestone_mosaic">金箔付きソースストーン: モザイク</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ソースストーン</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:gilded_sourcestone_mosaic">金箔付きソースストーン: モザイク</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="滑らかなソースストーン: モザイク ars_nouveau:smooth_sourcestone_mosaic 石切台 ソースストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:smooth_sourcestone_mosaic">滑らかなソースストーン: モザイク</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ソースストーン</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:smooth_sourcestone_mosaic">滑らかなソースストーン: モザイク</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="金箔付きソースストーン: 交互 ars_nouveau:gilded_sourcestone_alternating 石切台 ソースストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:gilded_sourcestone_alternating">金箔付きソースストーン: 交互</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ソースストーン</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:gilded_sourcestone_alternating">金箔付きソースストーン: 交互</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="金箔付きソースストーン: 斜子織り ars_nouveau:gilded_sourcestone_basketweave 石切台 ソースストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:gilded_sourcestone_basketweave">金箔付きソースストーン: 斜子織り</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ソースストーン</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:gilded_sourcestone_basketweave">金箔付きソースストーン: 斜子織り</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="滑らかなソースストーン: 交互 ars_nouveau:smooth_sourcestone_alternating 石切台 ソースストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:smooth_sourcestone_alternating">滑らかなソースストーン: 交互</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ソースストーン</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:smooth_sourcestone_alternating">滑らかなソースストーン: 交互</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="滑らかなソースストーン: 斜子織り ars_nouveau:smooth_sourcestone_basketweave 石切台 ソースストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:smooth_sourcestone_basketweave">滑らかなソースストーン: 斜子織り</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ソースストーン</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:smooth_sourcestone_basketweave">滑らかなソースストーン: 斜子織り</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="金箔付きソースストーン: 大きなレンガ ars_nouveau:gilded_sourcestone_large_bricks 石切台 ソースストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:gilded_sourcestone_large_bricks">金箔付きソースストーン: 大きなレンガ</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ソースストーン</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:gilded_sourcestone_large_bricks">金箔付きソースストーン: 大きなレンガ</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="金箔付きソースストーン: 小さなレンガ ars_nouveau:gilded_sourcestone_small_bricks 石切台 ソースストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:gilded_sourcestone_small_bricks">金箔付きソースストーン: 小さなレンガ</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ソースストーン</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:gilded_sourcestone_small_bricks">金箔付きソースストーン: 小さなレンガ</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="滑らかなソースストーン: 大きなレンガ ars_nouveau:smooth_sourcestone_large_bricks 石切台 ソースストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:smooth_sourcestone_large_bricks">滑らかなソースストーン: 大きなレンガ</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ソースストーン</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:smooth_sourcestone_large_bricks">滑らかなソースストーン: 大きなレンガ</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="滑らかなソースストーン: 小さなレンガ ars_nouveau:smooth_sourcestone_small_bricks 石切台 ソースストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:smooth_sourcestone_small_bricks">滑らかなソースストーン: 小さなレンガ</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ソースストーン</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:smooth_sourcestone_small_bricks">滑らかなソースストーン: 小さなレンガ</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="滑らかな金箔付きソースストーン: モザイク ars_nouveau:smooth_gilded_sourcestone_mosaic 石切台 ソースストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:smooth_gilded_sourcestone_mosaic">滑らかな金箔付きソースストーン: モザイク</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ソースストーン</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:smooth_gilded_sourcestone_mosaic">滑らかな金箔付きソースストーン: モザイク</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="滑らかな金箔付きソースストーン: 交互 ars_nouveau:smooth_gilded_sourcestone_alternating 石切台 ソースストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:smooth_gilded_sourcestone_alternating">滑らかな金箔付きソースストーン: 交互</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ソースストーン</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:smooth_gilded_sourcestone_alternating">滑らかな金箔付きソースストーン: 交互</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="滑らかな金箔付きソースストーン: 斜子織り ars_nouveau:smooth_gilded_sourcestone_basketweave 石切台 ソースストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:smooth_gilded_sourcestone_basketweave">滑らかな金箔付きソースストーン: 斜子織り</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ソースストーン</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:smooth_gilded_sourcestone_basketweave">滑らかな金箔付きソースストーン: 斜子織り</span>
+        </div>
+    </article>
+    <article class="recipe-card" data-type="石切台" data-search="滑らかな金箔付きソースストーン: 大きなレンガ ars_nouveau:smooth_gilded_sourcestone_large_bricks 石切台 ソースストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ars_nouveau:smooth_gilded_sourcestone_large_bricks">滑らかな金箔付きソースストーン: 大きなレンガ</span>
+        <span class="badge">石切台</span>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill">ソースストーン</span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" title="ars_nouveau:smooth_gilded_sourcestone_large_bricks">滑らかな金箔付きソースストーン: 大きなレンガ</span>
+        </div>
+    </article></div>
+    
+        <h2 class="section-title">同じカテゴリの関連MOD</h2>
+        <div class="filter-chips"><span class="chip" style="cursor:default;opacity:0.75;">Animus: NeoVitae</span><span class="chip" style="cursor:default;opacity:0.75;">Ars Additions</span><span class="chip" style="cursor:default;opacity:0.75;">Ars Controle</span><span class="chip" style="cursor:default;opacity:0.75;">Ars Creo</span><span class="chip" style="cursor:default;opacity:0.75;">Ars Elemancy</span><span class="chip" style="cursor:default;opacity:0.75;">Ars Elemental</span><span class="chip" style="cursor:default;opacity:0.75;">Ars Musique</span><span class="chip" style="cursor:default;opacity:0.75;">Ars Ocultas</span><span class="chip" style="cursor:default;opacity:0.75;">Ars Technica</span><span class="chip" style="cursor:default;opacity:0.75;">Ars Unification</span><span class="chip" style="cursor:default;opacity:0.75;">Ars Zero</span><span class="chip" style="cursor:default;opacity:0.75;">Cataclysm: Spellbooks</span></div>
+
+    <footer>
+      Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
+    </footer>
+  </main>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
