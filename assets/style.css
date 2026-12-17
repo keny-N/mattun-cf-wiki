@@ -1212,3 +1212,75 @@ footer {
   line-height: 1.5;
   color: var(--text-muted);
 }
+
+/* Artifacts & Relics Detailed Ability Cards */
+.relic-details {
+  margin-top: 0.55rem;
+  border-top: 1px dashed var(--border);
+  padding-top: 0.5rem;
+}
+.relic-details > summary {
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--accent);
+  user-select: none;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+.relic-details > summary::-webkit-details-marker {
+  display: none;
+}
+.relic-details > summary::before {
+  content: "▸";
+  font-size: 0.72rem;
+  transition: transform 0.15s ease;
+}
+.relic-details[open] > summary::before {
+  transform: rotate(90deg);
+}
+.relic-ab-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin-top: 0.55rem;
+}
+.relic-ab-box {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.6rem 0.75rem;
+  font-size: 0.8rem;
+  line-height: 1.52;
+}
+.relic-ab-name {
+  font-weight: 700;
+  font-size: 0.84rem;
+  color: var(--text);
+  margin-bottom: 0.25rem;
+}
+.relic-ab-desc {
+  color: var(--text-muted);
+  margin-bottom: 0.35rem;
+}
+.relic-ab-desc:last-child {
+  margin-bottom: 0;
+}
+.relic-sub-title {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--amber);
+  margin-top: 0.4rem;
+  margin-bottom: 0.2rem;
+}
+.relic-sub-list {
+  margin: 0;
+  padding-left: 1.1rem;
+  color: var(--text-muted);
+  font-size: 0.77rem;
+}
+.relic-sub-list li {
+  margin-bottom: 0.2rem;
+}
