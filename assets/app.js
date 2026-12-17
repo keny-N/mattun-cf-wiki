@@ -353,3 +353,53 @@
     highlightTarget();
   }
 })();
+
+// レシピ内のアイテムクリックでそのアイテムのレシピへジャンプ（同MOD内はスクロール＆ハイライト、別MODは遷移）
+(function () {
+  const initRecipeLinks = () => {
+    const map = window.CRAFTORIA_RECIPE_LINKS;
+    if (!map) return;
+    const isInModsDir = window.location.pathname.includes('/mods/');
+    const prefix = isInModsDir ? '../' : '';
+    const currentFile = window.location.pathname.split('/').pop();
+
+    document.querySelectorAll('.slot[data-item-id], .item-pill[data-item-id]').forEach((el) => {
+      const id = el.dataset.itemId;
+      if (!id || !map[id]) return;
+      const targetRel = map[id]; // "mods/xxx.html#recipe-yyy"
+      const [pathPart, hashPart] = targetRel.split('#');
+      const targetFile = pathPart.split('/').pop();
+
+      // 自分自身のレシピ出力スロットにはリンクを張らない
+      const parentCard = el.closest('.recipe-card');
+      if (parentCard && parentCard.id === hashPart && targetFile === currentFile) return;
+
+      el.classList.add('is-clickable');
+      el.setAttribute('role', 'link');
+      el.setAttribute('tabindex', '0');
+      const prevTitle = el.getAttribute('title') || '';
+      el.setAttribute('title', `${prevTitle} — クリックでレシピを表示`);
+
+      const go = () => {
+        if (targetFile === currentFile && hashPart) {
+          window.location.hash = '#' + hashPart;
+        } else {
+          window.location.href = prefix + targetRel;
+        }
+      };
+      el.addEventListener('click', go);
+      el.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          go();
+        }
+      });
+    });
+  };
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initRecipeLinks);
+  } else {
+    initRecipeLinks();
+  }
+})();

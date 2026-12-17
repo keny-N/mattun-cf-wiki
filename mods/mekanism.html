@@ -81,18 +81,46 @@
           <input id="recipe-search" class="search-input" type="search" aria-label="抽出済みレシピを検索" placeholder="抽出済み 80 件から検索（スペース区切りAND検索可：例 鉄 インゴット）…">
           <span class="stat-pill" aria-live="polite">表示中：<strong id="recipe-visible-count">80</strong> 件</span>
         </div>
-        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="作業台（定形）" aria-pressed="false">作業台（定形） (13)</button><button class="chip type-chip" data-type="作業台（不定形）" aria-pressed="false">作業台（不定形） (13)</button><button class="chip type-chip" data-type="chemical conversion" aria-pressed="false">chemical conversion (13)</button><button class="chip type-chip" data-type="crushing" aria-pressed="false">crushing (13)</button><button class="chip type-chip" data-type="enriching" aria-pressed="false">enriching (13)</button><button class="chip type-chip" data-type="oxidizing" aria-pressed="false">oxidizing (13)</button><button class="chip type-chip" data-type="evaporating" aria-pressed="false">evaporating (2)</button></div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="作業台（定形）" aria-pressed="false">作業台（定形） (16)</button><button class="chip type-chip" data-type="作業台（不定形）" aria-pressed="false">作業台（不定形） (16)</button><button class="chip type-chip" data-type="metallurgic infusing" aria-pressed="false">metallurgic infusing (16)</button><button class="chip type-chip" data-type="enriching" aria-pressed="false">enriching (16)</button><button class="chip type-chip" data-type="crushing" aria-pressed="false">crushing (16)</button></div>
         <div id="recipe-grid" class="recipe-grid">
-    <article id="recipe-thermal_evaporation_controller" class="recipe-card" data-type="作業台（定形）" data-search="加温蒸発濃縮コントローラー mekanism:thermal_evaporation_controller 作業台（定形） 発展制御回路 等 タイルガラス板 等 発展制御回路 等 加温蒸発濃縮ブロック バケツ 加温蒸発濃縮ブロック 加温蒸発濃縮ブロック 加温蒸発濃縮ブロック 加温蒸発濃縮ブロック">
+    <article id="recipe-enrichment_chamber" class="recipe-card" data-type="作業台（定形）" data-search="濃縮室 mekanism:enrichment_chamber 作業台（定形） レッドストーンダスト 等 基本制御回路 等 レッドストーンダスト 等 鉄インゴット 鋼鉄ケーシング 鉄インゴット レッドストーンダスト 等 基本制御回路 等 レッドストーンダスト 等">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="mekanism:thermal_evaporation_controller">加温蒸発濃縮コントローラー</span>
-        <span class="badge">作業台（定形）</span>
+        <span class="recipe-result-name" title="mekanism:enrichment_chamber">濃縮室</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="発展制御回路 等 (#c:circuits/advanced)"><img class="mc-icon" src="../assets/icons/mekanism/advanced_control_circuit.png" alt="" loading="lazy"><span class="slot-label">発展制御回路 等</span></div><div class="slot" title="タイルガラス板 等 (#c:glass_panes)"><img class="mc-icon" src="../assets/icons/create/tiled_glass_pane.png" alt="" loading="lazy"><span class="slot-label">タイルガラス板 等</span></div><div class="slot" title="発展制御回路 等 (#c:circuits/advanced)"><img class="mc-icon" src="../assets/icons/mekanism/advanced_control_circuit.png" alt="" loading="lazy"><span class="slot-label">発展制御回路 等</span></div><div class="slot" title="加温蒸発濃縮ブロック (mekanism:thermal_evaporation_block)"><img class="mc-icon" src="../assets/icons/mekanism/thermal_evaporation_block.png" alt="" loading="lazy"><span class="slot-label">加温蒸発濃縮ブロック</span></div><div class="slot" title="バケツ (minecraft:bucket)"><img class="mc-icon" src="../assets/icons/minecraft/bucket.png" alt="" loading="lazy"><span class="slot-label">バケツ</span></div><div class="slot" title="加温蒸発濃縮ブロック (mekanism:thermal_evaporation_block)"><img class="mc-icon" src="../assets/icons/mekanism/thermal_evaporation_block.png" alt="" loading="lazy"><span class="slot-label">加温蒸発濃縮ブロック</span></div><div class="slot" title="加温蒸発濃縮ブロック (mekanism:thermal_evaporation_block)"><img class="mc-icon" src="../assets/icons/mekanism/thermal_evaporation_block.png" alt="" loading="lazy"><span class="slot-label">加温蒸発濃縮ブロック</span></div><div class="slot" title="加温蒸発濃縮ブロック (mekanism:thermal_evaporation_block)"><img class="mc-icon" src="../assets/icons/mekanism/thermal_evaporation_block.png" alt="" loading="lazy"><span class="slot-label">加温蒸発濃縮ブロック</span></div><div class="slot" title="加温蒸発濃縮ブロック (mekanism:thermal_evaporation_block)"><img class="mc-icon" src="../assets/icons/mekanism/thermal_evaporation_block.png" alt="" loading="lazy"><span class="slot-label">加温蒸発濃縮ブロック</span></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:redstone" title="レッドストーンダスト 等 (#mekanism:alloys/basic)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト 等</span></div><div class="slot" data-item-id="mekanism:basic_control_circuit" title="基本制御回路 等 (#c:circuits/basic)"><img class="mc-icon" src="../assets/icons/mekanism/basic_control_circuit.png" alt="" loading="lazy"><span class="slot-label">基本制御回路 等</span></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーンダスト 等 (#mekanism:alloys/basic)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト 等</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="mekanism:steel_casing" title="鋼鉄ケーシング (mekanism:steel_casing)"><img class="mc-icon" src="../assets/icons/mekanism/steel_casing.png" alt="" loading="lazy"><span class="slot-label">鋼鉄ケーシング</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーンダスト 等 (#mekanism:alloys/basic)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト 等</span></div><div class="slot" data-item-id="mekanism:basic_control_circuit" title="基本制御回路 等 (#c:circuits/basic)"><img class="mc-icon" src="../assets/icons/mekanism/basic_control_circuit.png" alt="" loading="lazy"><span class="slot-label">基本制御回路 等</span></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーンダスト 等 (#mekanism:alloys/basic)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト 等</span></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="加温蒸発濃縮コントローラー (mekanism:thermal_evaporation_controller)">
+          <div class="slot output" data-item-id="mekanism:enrichment_chamber" title="濃縮室 (mekanism:enrichment_chamber)">
+            <img class="mc-icon" src="../assets/icons/mekanism/enrichment_chamber.png" alt="" loading="lazy"><span class="slot-label">濃縮室</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-metallurgic_infuser" class="recipe-card" data-type="作業台（定形）" data-search="冶金吹込機 mekanism:metallurgic_infuser 作業台（定形） 鉄インゴット かまど 鉄インゴット レッドストーン オスミウムインゴット 等 レッドストーン 鉄インゴット かまど 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanism:metallurgic_infuser">冶金吹込機</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="minecraft:furnace" title="かまど (minecraft:furnace)"><img class="mc-icon" src="../assets/icons/minecraft/furnace.png" alt="" loading="lazy"><span class="slot-label">かまど</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" data-item-id="mekanism:ingot_osmium" title="オスミウムインゴット 等 (#c:ingots/osmium)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_osmium.png" alt="" loading="lazy"><span class="slot-label">オスミウムインゴット 等</span></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="minecraft:furnace" title="かまど (minecraft:furnace)"><img class="mc-icon" src="../assets/icons/minecraft/furnace.png" alt="" loading="lazy"><span class="slot-label">かまど</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="mekanism:metallurgic_infuser" title="冶金吹込機 (mekanism:metallurgic_infuser)">
+            <img class="mc-icon" src="../assets/icons/mekanism/metallurgic_infuser.png" alt="" loading="lazy"><span class="slot-label">冶金吹込機</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-thermal_evaporation_controller" class="recipe-card" data-type="作業台（定形）" data-search="加温蒸発濃縮コントローラー mekanism:thermal_evaporation_controller 作業台（定形） 発展制御回路 等 タイルガラス板 等 発展制御回路 等 加温蒸発濃縮ブロック バケツ 加温蒸発濃縮ブロック 加温蒸発濃縮ブロック 加温蒸発濃縮ブロック 加温蒸発濃縮ブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanism:thermal_evaporation_controller">加温蒸発濃縮コントローラー</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="mekanism:advanced_control_circuit" title="発展制御回路 等 (#c:circuits/advanced)"><img class="mc-icon" src="../assets/icons/mekanism/advanced_control_circuit.png" alt="" loading="lazy"><span class="slot-label">発展制御回路 等</span></div><div class="slot" data-item-id="create:tiled_glass_pane" title="タイルガラス板 等 (#c:glass_panes)"><img class="mc-icon" src="../assets/icons/create/tiled_glass_pane.png" alt="" loading="lazy"><span class="slot-label">タイルガラス板 等</span></div><div class="slot" data-item-id="mekanism:advanced_control_circuit" title="発展制御回路 等 (#c:circuits/advanced)"><img class="mc-icon" src="../assets/icons/mekanism/advanced_control_circuit.png" alt="" loading="lazy"><span class="slot-label">発展制御回路 等</span></div><div class="slot" data-item-id="mekanism:thermal_evaporation_block" title="加温蒸発濃縮ブロック (mekanism:thermal_evaporation_block)"><img class="mc-icon" src="../assets/icons/mekanism/thermal_evaporation_block.png" alt="" loading="lazy"><span class="slot-label">加温蒸発濃縮ブロック</span></div><div class="slot" data-item-id="minecraft:bucket" title="バケツ (minecraft:bucket)"><img class="mc-icon" src="../assets/icons/minecraft/bucket.png" alt="" loading="lazy"><span class="slot-label">バケツ</span></div><div class="slot" data-item-id="mekanism:thermal_evaporation_block" title="加温蒸発濃縮ブロック (mekanism:thermal_evaporation_block)"><img class="mc-icon" src="../assets/icons/mekanism/thermal_evaporation_block.png" alt="" loading="lazy"><span class="slot-label">加温蒸発濃縮ブロック</span></div><div class="slot" data-item-id="mekanism:thermal_evaporation_block" title="加温蒸発濃縮ブロック (mekanism:thermal_evaporation_block)"><img class="mc-icon" src="../assets/icons/mekanism/thermal_evaporation_block.png" alt="" loading="lazy"><span class="slot-label">加温蒸発濃縮ブロック</span></div><div class="slot" data-item-id="mekanism:thermal_evaporation_block" title="加温蒸発濃縮ブロック (mekanism:thermal_evaporation_block)"><img class="mc-icon" src="../assets/icons/mekanism/thermal_evaporation_block.png" alt="" loading="lazy"><span class="slot-label">加温蒸発濃縮ブロック</span></div><div class="slot" data-item-id="mekanism:thermal_evaporation_block" title="加温蒸発濃縮ブロック (mekanism:thermal_evaporation_block)"><img class="mc-icon" src="../assets/icons/mekanism/thermal_evaporation_block.png" alt="" loading="lazy"><span class="slot-label">加温蒸発濃縮ブロック</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="mekanism:thermal_evaporation_controller" title="加温蒸発濃縮コントローラー (mekanism:thermal_evaporation_controller)">
             <img class="mc-icon" src="../assets/icons/mekanism/thermal_evaporation_controller.png" alt="" loading="lazy"><span class="slot-label">加温蒸発濃縮コントローラー</span>
           </div>
         </div>
@@ -100,13 +128,13 @@
     <article id="recipe-rail" class="recipe-card" data-type="作業台（定形）" data-search="rail minecraft:rail 作業台（定形） オスミウムインゴット 等 オスミウムインゴット 等 オスミウムインゴット 等 棒 オスミウムインゴット 等 オスミウムインゴット 等 オスミウムインゴット 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:rail">Rail ×24</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="オスミウムインゴット 等 (#c:ingots/osmium)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_osmium.png" alt="" loading="lazy"><span class="slot-label">オスミウムインゴット 等</span></div><div class="slot empty"></div><div class="slot" title="オスミウムインゴット 等 (#c:ingots/osmium)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_osmium.png" alt="" loading="lazy"><span class="slot-label">オスミウムインゴット 等</span></div><div class="slot" title="オスミウムインゴット 等 (#c:ingots/osmium)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_osmium.png" alt="" loading="lazy"><span class="slot-label">オスミウムインゴット 等</span></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" title="オスミウムインゴット 等 (#c:ingots/osmium)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_osmium.png" alt="" loading="lazy"><span class="slot-label">オスミウムインゴット 等</span></div><div class="slot" title="オスミウムインゴット 等 (#c:ingots/osmium)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_osmium.png" alt="" loading="lazy"><span class="slot-label">オスミウムインゴット 等</span></div><div class="slot empty"></div><div class="slot" title="オスミウムインゴット 等 (#c:ingots/osmium)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_osmium.png" alt="" loading="lazy"><span class="slot-label">オスミウムインゴット 等</span></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="mekanism:ingot_osmium" title="オスミウムインゴット 等 (#c:ingots/osmium)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_osmium.png" alt="" loading="lazy"><span class="slot-label">オスミウムインゴット 等</span></div><div class="slot empty"></div><div class="slot" data-item-id="mekanism:ingot_osmium" title="オスミウムインゴット 等 (#c:ingots/osmium)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_osmium.png" alt="" loading="lazy"><span class="slot-label">オスミウムインゴット 等</span></div><div class="slot" data-item-id="mekanism:ingot_osmium" title="オスミウムインゴット 等 (#c:ingots/osmium)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_osmium.png" alt="" loading="lazy"><span class="slot-label">オスミウムインゴット 等</span></div><div class="slot" data-item-id="minecraft:stick" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" data-item-id="mekanism:ingot_osmium" title="オスミウムインゴット 等 (#c:ingots/osmium)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_osmium.png" alt="" loading="lazy"><span class="slot-label">オスミウムインゴット 等</span></div><div class="slot" data-item-id="mekanism:ingot_osmium" title="オスミウムインゴット 等 (#c:ingots/osmium)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_osmium.png" alt="" loading="lazy"><span class="slot-label">オスミウムインゴット 等</span></div><div class="slot empty"></div><div class="slot" data-item-id="mekanism:ingot_osmium" title="オスミウムインゴット 等 (#c:ingots/osmium)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_osmium.png" alt="" loading="lazy"><span class="slot-label">オスミウムインゴット 等</span></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="Rail ×24 (minecraft:rail)">
+          <div class="slot output" data-item-id="minecraft:rail" title="Rail ×24 (minecraft:rail)">
             <img class="mc-icon" src="../assets/icons/minecraft/rail.png" alt="" loading="lazy"><span class="slot-label">Rail ×24</span>
           </div>
         </div>
@@ -114,13 +142,13 @@
     <article id="recipe-paper" class="recipe-card" data-type="作業台（定形）" data-search="紙 minecraft:paper 作業台（定形） おがくず 等 おがくず 等 おがくず 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:paper">紙 ×6</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="おがくず 等 (#c:dusts/wood)"><img class="mc-icon" src="../assets/icons/mekanism/sawdust.png" alt="" loading="lazy"><span class="slot-label">おがくず 等</span></div><div class="slot" title="おがくず 等 (#c:dusts/wood)"><img class="mc-icon" src="../assets/icons/mekanism/sawdust.png" alt="" loading="lazy"><span class="slot-label">おがくず 等</span></div><div class="slot" title="おがくず 等 (#c:dusts/wood)"><img class="mc-icon" src="../assets/icons/mekanism/sawdust.png" alt="" loading="lazy"><span class="slot-label">おがくず 等</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="mekanism:sawdust" title="おがくず 等 (#c:dusts/wood)"><img class="mc-icon" src="../assets/icons/mekanism/sawdust.png" alt="" loading="lazy"><span class="slot-label">おがくず 等</span></div><div class="slot" data-item-id="mekanism:sawdust" title="おがくず 等 (#c:dusts/wood)"><img class="mc-icon" src="../assets/icons/mekanism/sawdust.png" alt="" loading="lazy"><span class="slot-label">おがくず 等</span></div><div class="slot" data-item-id="mekanism:sawdust" title="おがくず 等 (#c:dusts/wood)"><img class="mc-icon" src="../assets/icons/mekanism/sawdust.png" alt="" loading="lazy"><span class="slot-label">おがくず 等</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="紙 ×6 (minecraft:paper)">
+          <div class="slot output" data-item-id="minecraft:paper" title="紙 ×6 (minecraft:paper)">
             <img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙 ×6</span>
           </div>
         </div>
@@ -128,13 +156,13 @@
     <article id="recipe-canteen" class="recipe-card" data-type="作業台（定形）" data-search="キャンティーン mekanism:canteen 作業台（定形） 錫インゴット 等 錫インゴット 等 ボウル 錫インゴット 等 錫インゴット 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekanism:canteen">キャンティーン</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="錫インゴット 等 (#c:ingots/tin)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_tin.png" alt="" loading="lazy"><span class="slot-label">錫インゴット 等</span></div><div class="slot empty"></div><div class="slot" title="錫インゴット 等 (#c:ingots/tin)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_tin.png" alt="" loading="lazy"><span class="slot-label">錫インゴット 等</span></div><div class="slot" title="ボウル (minecraft:bowl)"><img class="mc-icon" src="../assets/icons/minecraft/bowl.png" alt="" loading="lazy"><span class="slot-label">ボウル</span></div><div class="slot" title="錫インゴット 等 (#c:ingots/tin)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_tin.png" alt="" loading="lazy"><span class="slot-label">錫インゴット 等</span></div><div class="slot empty"></div><div class="slot" title="錫インゴット 等 (#c:ingots/tin)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_tin.png" alt="" loading="lazy"><span class="slot-label">錫インゴット 等</span></div><div class="slot empty"></div></div>
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" data-item-id="mekanism:ingot_tin" title="錫インゴット 等 (#c:ingots/tin)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_tin.png" alt="" loading="lazy"><span class="slot-label">錫インゴット 等</span></div><div class="slot empty"></div><div class="slot" data-item-id="mekanism:ingot_tin" title="錫インゴット 等 (#c:ingots/tin)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_tin.png" alt="" loading="lazy"><span class="slot-label">錫インゴット 等</span></div><div class="slot" data-item-id="minecraft:bowl" title="ボウル (minecraft:bowl)"><img class="mc-icon" src="../assets/icons/minecraft/bowl.png" alt="" loading="lazy"><span class="slot-label">ボウル</span></div><div class="slot" data-item-id="mekanism:ingot_tin" title="錫インゴット 等 (#c:ingots/tin)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_tin.png" alt="" loading="lazy"><span class="slot-label">錫インゴット 等</span></div><div class="slot empty"></div><div class="slot" data-item-id="mekanism:ingot_tin" title="錫インゴット 等 (#c:ingots/tin)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_tin.png" alt="" loading="lazy"><span class="slot-label">錫インゴット 等</span></div><div class="slot empty"></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="キャンティーン (mekanism:canteen)">
+          <div class="slot output" data-item-id="mekanism:canteen" title="キャンティーン (mekanism:canteen)">
             <img class="mc-icon" src="../assets/icons/mekanism/canteen.png" alt="" loading="lazy"><span class="slot-label">キャンティーン</span>
           </div>
         </div>
@@ -142,13 +170,13 @@
     <article id="recipe-crusher" class="recipe-card" data-type="作業台（定形）" data-search="粉砕機 mekanism:crusher 作業台（定形） レッドストーン 基本制御回路 等 レッドストーン #buckets/lava 鋼鉄ケーシング #buckets/lava レッドストーン 基本制御回路 等 レッドストーン">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekanism:crusher">粉砕機</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="基本制御回路 等 (#c:circuits/basic)"><img class="mc-icon" src="../assets/icons/mekanism/basic_control_circuit.png" alt="" loading="lazy"><span class="slot-label">基本制御回路 等</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="#buckets/lava (#c:buckets/lava)"><span class="slot-label">#buckets/lava</span></div><div class="slot" title="鋼鉄ケーシング (mekanism:steel_casing)"><img class="mc-icon" src="../assets/icons/mekanism/steel_casing.png" alt="" loading="lazy"><span class="slot-label">鋼鉄ケーシング</span></div><div class="slot" title="#buckets/lava (#c:buckets/lava)"><span class="slot-label">#buckets/lava</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="基本制御回路 等 (#c:circuits/basic)"><img class="mc-icon" src="../assets/icons/mekanism/basic_control_circuit.png" alt="" loading="lazy"><span class="slot-label">基本制御回路 等</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:redstone" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" data-item-id="mekanism:basic_control_circuit" title="基本制御回路 等 (#c:circuits/basic)"><img class="mc-icon" src="../assets/icons/mekanism/basic_control_circuit.png" alt="" loading="lazy"><span class="slot-label">基本制御回路 等</span></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" data-item-id="#c:buckets/lava" title="#buckets/lava (#c:buckets/lava)"><span class="slot-label">#buckets/lava</span></div><div class="slot" data-item-id="mekanism:steel_casing" title="鋼鉄ケーシング (mekanism:steel_casing)"><img class="mc-icon" src="../assets/icons/mekanism/steel_casing.png" alt="" loading="lazy"><span class="slot-label">鋼鉄ケーシング</span></div><div class="slot" data-item-id="#c:buckets/lava" title="#buckets/lava (#c:buckets/lava)"><span class="slot-label">#buckets/lava</span></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" data-item-id="mekanism:basic_control_circuit" title="基本制御回路 等 (#c:circuits/basic)"><img class="mc-icon" src="../assets/icons/mekanism/basic_control_circuit.png" alt="" loading="lazy"><span class="slot-label">基本制御回路 等</span></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="粉砕機 (mekanism:crusher)">
+          <div class="slot output" data-item-id="mekanism:crusher" title="粉砕機 (mekanism:crusher)">
             <img class="mc-icon" src="../assets/icons/mekanism/crusher.png" alt="" loading="lazy"><span class="slot-label">粉砕機</span>
           </div>
         </div>
@@ -156,13 +184,13 @@
     <article id="recipe-combiner" class="recipe-card" data-type="作業台（定形）" data-search="結合機 mekanism:combiner 作業台（定形） 強化合金 等 精鋭制御回路 等 強化合金 等 丸石 等 鋼鉄ケーシング 丸石 等 強化合金 等 精鋭制御回路 等 強化合金 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekanism:combiner">結合機</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="強化合金 等 (#mekanism:alloys/reinforced)"><img class="mc-icon" src="../assets/icons/mekanism/alloy_reinforced.png" alt="" loading="lazy"><span class="slot-label">強化合金 等</span></div><div class="slot" title="精鋭制御回路 等 (#c:circuits/elite)"><img class="mc-icon" src="../assets/icons/mekanism/elite_control_circuit.png" alt="" loading="lazy"><span class="slot-label">精鋭制御回路 等</span></div><div class="slot" title="強化合金 等 (#mekanism:alloys/reinforced)"><img class="mc-icon" src="../assets/icons/mekanism/alloy_reinforced.png" alt="" loading="lazy"><span class="slot-label">強化合金 等</span></div><div class="slot" title="丸石 等 (#mekanism:stone_crafting_materials)"><img class="mc-icon" src="../assets/icons/minecraft/cobblestone.png" alt="" loading="lazy"><span class="slot-label">丸石 等</span></div><div class="slot" title="鋼鉄ケーシング (mekanism:steel_casing)"><img class="mc-icon" src="../assets/icons/mekanism/steel_casing.png" alt="" loading="lazy"><span class="slot-label">鋼鉄ケーシング</span></div><div class="slot" title="丸石 等 (#mekanism:stone_crafting_materials)"><img class="mc-icon" src="../assets/icons/minecraft/cobblestone.png" alt="" loading="lazy"><span class="slot-label">丸石 等</span></div><div class="slot" title="強化合金 等 (#mekanism:alloys/reinforced)"><img class="mc-icon" src="../assets/icons/mekanism/alloy_reinforced.png" alt="" loading="lazy"><span class="slot-label">強化合金 等</span></div><div class="slot" title="精鋭制御回路 等 (#c:circuits/elite)"><img class="mc-icon" src="../assets/icons/mekanism/elite_control_circuit.png" alt="" loading="lazy"><span class="slot-label">精鋭制御回路 等</span></div><div class="slot" title="強化合金 等 (#mekanism:alloys/reinforced)"><img class="mc-icon" src="../assets/icons/mekanism/alloy_reinforced.png" alt="" loading="lazy"><span class="slot-label">強化合金 等</span></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="mekanism:alloy_reinforced" title="強化合金 等 (#mekanism:alloys/reinforced)"><img class="mc-icon" src="../assets/icons/mekanism/alloy_reinforced.png" alt="" loading="lazy"><span class="slot-label">強化合金 等</span></div><div class="slot" data-item-id="mekanism:elite_control_circuit" title="精鋭制御回路 等 (#c:circuits/elite)"><img class="mc-icon" src="../assets/icons/mekanism/elite_control_circuit.png" alt="" loading="lazy"><span class="slot-label">精鋭制御回路 等</span></div><div class="slot" data-item-id="mekanism:alloy_reinforced" title="強化合金 等 (#mekanism:alloys/reinforced)"><img class="mc-icon" src="../assets/icons/mekanism/alloy_reinforced.png" alt="" loading="lazy"><span class="slot-label">強化合金 等</span></div><div class="slot" data-item-id="minecraft:cobblestone" title="丸石 等 (#mekanism:stone_crafting_materials)"><img class="mc-icon" src="../assets/icons/minecraft/cobblestone.png" alt="" loading="lazy"><span class="slot-label">丸石 等</span></div><div class="slot" data-item-id="mekanism:steel_casing" title="鋼鉄ケーシング (mekanism:steel_casing)"><img class="mc-icon" src="../assets/icons/mekanism/steel_casing.png" alt="" loading="lazy"><span class="slot-label">鋼鉄ケーシング</span></div><div class="slot" data-item-id="minecraft:cobblestone" title="丸石 等 (#mekanism:stone_crafting_materials)"><img class="mc-icon" src="../assets/icons/minecraft/cobblestone.png" alt="" loading="lazy"><span class="slot-label">丸石 等</span></div><div class="slot" data-item-id="mekanism:alloy_reinforced" title="強化合金 等 (#mekanism:alloys/reinforced)"><img class="mc-icon" src="../assets/icons/mekanism/alloy_reinforced.png" alt="" loading="lazy"><span class="slot-label">強化合金 等</span></div><div class="slot" data-item-id="mekanism:elite_control_circuit" title="精鋭制御回路 等 (#c:circuits/elite)"><img class="mc-icon" src="../assets/icons/mekanism/elite_control_circuit.png" alt="" loading="lazy"><span class="slot-label">精鋭制御回路 等</span></div><div class="slot" data-item-id="mekanism:alloy_reinforced" title="強化合金 等 (#mekanism:alloys/reinforced)"><img class="mc-icon" src="../assets/icons/mekanism/alloy_reinforced.png" alt="" loading="lazy"><span class="slot-label">強化合金 等</span></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="結合機 (mekanism:combiner)">
+          <div class="slot output" data-item-id="mekanism:combiner" title="結合機 (mekanism:combiner)">
             <img class="mc-icon" src="../assets/icons/mekanism/combiner.png" alt="" loading="lazy"><span class="slot-label">結合機</span>
           </div>
         </div>
@@ -170,13 +198,13 @@
     <article id="recipe-hdpe_rod" class="recipe-card" data-type="作業台（定形）" data-search="hdpeの棒 mekanism:hdpe_rod 作業台（定形） hdpeペレット hdpeペレット hdpeペレット hdpeペレット">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekanism:hdpe_rod">HDPEの棒</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="HDPEペレット (mekanism:hdpe_pellet)"><img class="mc-icon" src="../assets/icons/mekanism/hdpe_pellet.png" alt="" loading="lazy"><span class="slot-label">HDPEペレット</span></div><div class="slot" title="HDPEペレット (mekanism:hdpe_pellet)"><img class="mc-icon" src="../assets/icons/mekanism/hdpe_pellet.png" alt="" loading="lazy"><span class="slot-label">HDPEペレット</span></div><div class="slot empty"></div><div class="slot" title="HDPEペレット (mekanism:hdpe_pellet)"><img class="mc-icon" src="../assets/icons/mekanism/hdpe_pellet.png" alt="" loading="lazy"><span class="slot-label">HDPEペレット</span></div><div class="slot" title="HDPEペレット (mekanism:hdpe_pellet)"><img class="mc-icon" src="../assets/icons/mekanism/hdpe_pellet.png" alt="" loading="lazy"><span class="slot-label">HDPEペレット</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="mekanism:hdpe_pellet" title="HDPEペレット (mekanism:hdpe_pellet)"><img class="mc-icon" src="../assets/icons/mekanism/hdpe_pellet.png" alt="" loading="lazy"><span class="slot-label">HDPEペレット</span></div><div class="slot" data-item-id="mekanism:hdpe_pellet" title="HDPEペレット (mekanism:hdpe_pellet)"><img class="mc-icon" src="../assets/icons/mekanism/hdpe_pellet.png" alt="" loading="lazy"><span class="slot-label">HDPEペレット</span></div><div class="slot empty"></div><div class="slot" data-item-id="mekanism:hdpe_pellet" title="HDPEペレット (mekanism:hdpe_pellet)"><img class="mc-icon" src="../assets/icons/mekanism/hdpe_pellet.png" alt="" loading="lazy"><span class="slot-label">HDPEペレット</span></div><div class="slot" data-item-id="mekanism:hdpe_pellet" title="HDPEペレット (mekanism:hdpe_pellet)"><img class="mc-icon" src="../assets/icons/mekanism/hdpe_pellet.png" alt="" loading="lazy"><span class="slot-label">HDPEペレット</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="HDPEの棒 (mekanism:hdpe_rod)">
+          <div class="slot output" data-item-id="mekanism:hdpe_rod" title="HDPEの棒 (mekanism:hdpe_rod)">
             <img class="mc-icon" src="../assets/icons/mekanism/hdpe_rod.png" alt="" loading="lazy"><span class="slot-label">HDPEの棒</span>
           </div>
         </div>
@@ -184,13 +212,13 @@
     <article id="recipe-sps_port" class="recipe-card" data-type="作業台（定形）" data-search="spsポート mekanism:sps_port 作業台（定形） sps筐体 sps筐体 究極制御回路 等 sps筐体 sps筐体">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekanism:sps_port">SPSポート</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="SPS筐体 (mekanism:sps_casing)"><img class="mc-icon" src="../assets/icons/mekanism/sps_casing.png" alt="" loading="lazy"><span class="slot-label">SPS筐体</span></div><div class="slot empty"></div><div class="slot" title="SPS筐体 (mekanism:sps_casing)"><img class="mc-icon" src="../assets/icons/mekanism/sps_casing.png" alt="" loading="lazy"><span class="slot-label">SPS筐体</span></div><div class="slot" title="究極制御回路 等 (#c:circuits/ultimate)"><img class="mc-icon" src="../assets/icons/mekanism/ultimate_control_circuit.png" alt="" loading="lazy"><span class="slot-label">究極制御回路 等</span></div><div class="slot" title="SPS筐体 (mekanism:sps_casing)"><img class="mc-icon" src="../assets/icons/mekanism/sps_casing.png" alt="" loading="lazy"><span class="slot-label">SPS筐体</span></div><div class="slot empty"></div><div class="slot" title="SPS筐体 (mekanism:sps_casing)"><img class="mc-icon" src="../assets/icons/mekanism/sps_casing.png" alt="" loading="lazy"><span class="slot-label">SPS筐体</span></div><div class="slot empty"></div></div>
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" data-item-id="mekanism:sps_casing" title="SPS筐体 (mekanism:sps_casing)"><img class="mc-icon" src="../assets/icons/mekanism/sps_casing.png" alt="" loading="lazy"><span class="slot-label">SPS筐体</span></div><div class="slot empty"></div><div class="slot" data-item-id="mekanism:sps_casing" title="SPS筐体 (mekanism:sps_casing)"><img class="mc-icon" src="../assets/icons/mekanism/sps_casing.png" alt="" loading="lazy"><span class="slot-label">SPS筐体</span></div><div class="slot" data-item-id="mekanism:ultimate_control_circuit" title="究極制御回路 等 (#c:circuits/ultimate)"><img class="mc-icon" src="../assets/icons/mekanism/ultimate_control_circuit.png" alt="" loading="lazy"><span class="slot-label">究極制御回路 等</span></div><div class="slot" data-item-id="mekanism:sps_casing" title="SPS筐体 (mekanism:sps_casing)"><img class="mc-icon" src="../assets/icons/mekanism/sps_casing.png" alt="" loading="lazy"><span class="slot-label">SPS筐体</span></div><div class="slot empty"></div><div class="slot" data-item-id="mekanism:sps_casing" title="SPS筐体 (mekanism:sps_casing)"><img class="mc-icon" src="../assets/icons/mekanism/sps_casing.png" alt="" loading="lazy"><span class="slot-label">SPS筐体</span></div><div class="slot empty"></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="SPSポート (mekanism:sps_port)">
+          <div class="slot output" data-item-id="mekanism:sps_port" title="SPSポート (mekanism:sps_port)">
             <img class="mc-icon" src="../assets/icons/mekanism/sps_port.png" alt="" loading="lazy"><span class="slot-label">SPSポート</span>
           </div>
         </div>
@@ -198,13 +226,13 @@
     <article id="recipe-basic_bin" class="recipe-card" data-type="作業台（定形）" data-search="基本ビン mekanism:basic_bin 作業台（定形） 丸石 等 基本制御回路 等 丸石 等 レッドストーンダスト 等 レッドストーンダスト 等 丸石 等 丸石 等 丸石 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekanism:basic_bin">基本ビン</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="丸石 等 (#mekanism:stone_crafting_materials)"><img class="mc-icon" src="../assets/icons/minecraft/cobblestone.png" alt="" loading="lazy"><span class="slot-label">丸石 等</span></div><div class="slot" title="基本制御回路 等 (#c:circuits/basic)"><img class="mc-icon" src="../assets/icons/mekanism/basic_control_circuit.png" alt="" loading="lazy"><span class="slot-label">基本制御回路 等</span></div><div class="slot" title="丸石 等 (#mekanism:stone_crafting_materials)"><img class="mc-icon" src="../assets/icons/minecraft/cobblestone.png" alt="" loading="lazy"><span class="slot-label">丸石 等</span></div><div class="slot" title="レッドストーンダスト 等 (#mekanism:alloys/basic)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト 等</span></div><div class="slot empty"></div><div class="slot" title="レッドストーンダスト 等 (#mekanism:alloys/basic)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト 等</span></div><div class="slot" title="丸石 等 (#mekanism:stone_crafting_materials)"><img class="mc-icon" src="../assets/icons/minecraft/cobblestone.png" alt="" loading="lazy"><span class="slot-label">丸石 等</span></div><div class="slot" title="丸石 等 (#mekanism:stone_crafting_materials)"><img class="mc-icon" src="../assets/icons/minecraft/cobblestone.png" alt="" loading="lazy"><span class="slot-label">丸石 等</span></div><div class="slot" title="丸石 等 (#mekanism:stone_crafting_materials)"><img class="mc-icon" src="../assets/icons/minecraft/cobblestone.png" alt="" loading="lazy"><span class="slot-label">丸石 等</span></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:cobblestone" title="丸石 等 (#mekanism:stone_crafting_materials)"><img class="mc-icon" src="../assets/icons/minecraft/cobblestone.png" alt="" loading="lazy"><span class="slot-label">丸石 等</span></div><div class="slot" data-item-id="mekanism:basic_control_circuit" title="基本制御回路 等 (#c:circuits/basic)"><img class="mc-icon" src="../assets/icons/mekanism/basic_control_circuit.png" alt="" loading="lazy"><span class="slot-label">基本制御回路 等</span></div><div class="slot" data-item-id="minecraft:cobblestone" title="丸石 等 (#mekanism:stone_crafting_materials)"><img class="mc-icon" src="../assets/icons/minecraft/cobblestone.png" alt="" loading="lazy"><span class="slot-label">丸石 等</span></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーンダスト 等 (#mekanism:alloys/basic)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト 等</span></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーンダスト 等 (#mekanism:alloys/basic)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト 等</span></div><div class="slot" data-item-id="minecraft:cobblestone" title="丸石 等 (#mekanism:stone_crafting_materials)"><img class="mc-icon" src="../assets/icons/minecraft/cobblestone.png" alt="" loading="lazy"><span class="slot-label">丸石 等</span></div><div class="slot" data-item-id="minecraft:cobblestone" title="丸石 等 (#mekanism:stone_crafting_materials)"><img class="mc-icon" src="../assets/icons/minecraft/cobblestone.png" alt="" loading="lazy"><span class="slot-label">丸石 等</span></div><div class="slot" data-item-id="minecraft:cobblestone" title="丸石 等 (#mekanism:stone_crafting_materials)"><img class="mc-icon" src="../assets/icons/minecraft/cobblestone.png" alt="" loading="lazy"><span class="slot-label">丸石 等</span></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="基本ビン (mekanism:basic_bin)">
+          <div class="slot output" data-item-id="mekanism:basic_bin" title="基本ビン (mekanism:basic_bin)">
             <img class="mc-icon" src="../assets/icons/mekanism/basic_bin.png" alt="" loading="lazy"><span class="slot-label">基本ビン</span>
           </div>
         </div>
@@ -212,13 +240,13 @@
     <article id="recipe-block_tin" class="recipe-card" data-type="作業台（定形）" data-search="錫ブロック mekanism:block_tin 作業台（定形） 錫インゴット 等 錫インゴット 等 錫インゴット 等 錫インゴット 等 錫インゴット 錫インゴット 等 錫インゴット 等 錫インゴット 等 錫インゴット 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekanism:block_tin">錫ブロック</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="錫インゴット 等 (#c:ingots/tin)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_tin.png" alt="" loading="lazy"><span class="slot-label">錫インゴット 等</span></div><div class="slot" title="錫インゴット 等 (#c:ingots/tin)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_tin.png" alt="" loading="lazy"><span class="slot-label">錫インゴット 等</span></div><div class="slot" title="錫インゴット 等 (#c:ingots/tin)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_tin.png" alt="" loading="lazy"><span class="slot-label">錫インゴット 等</span></div><div class="slot" title="錫インゴット 等 (#c:ingots/tin)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_tin.png" alt="" loading="lazy"><span class="slot-label">錫インゴット 等</span></div><div class="slot" title="錫インゴット (mekanism:ingot_tin)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_tin.png" alt="" loading="lazy"><span class="slot-label">錫インゴット</span></div><div class="slot" title="錫インゴット 等 (#c:ingots/tin)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_tin.png" alt="" loading="lazy"><span class="slot-label">錫インゴット 等</span></div><div class="slot" title="錫インゴット 等 (#c:ingots/tin)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_tin.png" alt="" loading="lazy"><span class="slot-label">錫インゴット 等</span></div><div class="slot" title="錫インゴット 等 (#c:ingots/tin)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_tin.png" alt="" loading="lazy"><span class="slot-label">錫インゴット 等</span></div><div class="slot" title="錫インゴット 等 (#c:ingots/tin)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_tin.png" alt="" loading="lazy"><span class="slot-label">錫インゴット 等</span></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="mekanism:ingot_tin" title="錫インゴット 等 (#c:ingots/tin)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_tin.png" alt="" loading="lazy"><span class="slot-label">錫インゴット 等</span></div><div class="slot" data-item-id="mekanism:ingot_tin" title="錫インゴット 等 (#c:ingots/tin)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_tin.png" alt="" loading="lazy"><span class="slot-label">錫インゴット 等</span></div><div class="slot" data-item-id="mekanism:ingot_tin" title="錫インゴット 等 (#c:ingots/tin)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_tin.png" alt="" loading="lazy"><span class="slot-label">錫インゴット 等</span></div><div class="slot" data-item-id="mekanism:ingot_tin" title="錫インゴット 等 (#c:ingots/tin)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_tin.png" alt="" loading="lazy"><span class="slot-label">錫インゴット 等</span></div><div class="slot" data-item-id="mekanism:ingot_tin" title="錫インゴット (mekanism:ingot_tin)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_tin.png" alt="" loading="lazy"><span class="slot-label">錫インゴット</span></div><div class="slot" data-item-id="mekanism:ingot_tin" title="錫インゴット 等 (#c:ingots/tin)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_tin.png" alt="" loading="lazy"><span class="slot-label">錫インゴット 等</span></div><div class="slot" data-item-id="mekanism:ingot_tin" title="錫インゴット 等 (#c:ingots/tin)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_tin.png" alt="" loading="lazy"><span class="slot-label">錫インゴット 等</span></div><div class="slot" data-item-id="mekanism:ingot_tin" title="錫インゴット 等 (#c:ingots/tin)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_tin.png" alt="" loading="lazy"><span class="slot-label">錫インゴット 等</span></div><div class="slot" data-item-id="mekanism:ingot_tin" title="錫インゴット 等 (#c:ingots/tin)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_tin.png" alt="" loading="lazy"><span class="slot-label">錫インゴット 等</span></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="錫ブロック (mekanism:block_tin)">
+          <div class="slot output" data-item-id="mekanism:block_tin" title="錫ブロック (mekanism:block_tin)">
             <img class="mc-icon" src="../assets/icons/mekanism/block_tin.png" alt="" loading="lazy"><span class="slot-label">錫ブロック</span>
           </div>
         </div>
@@ -226,13 +254,13 @@
     <article id="recipe-dosimeter" class="recipe-card" data-type="作業台（定形）" data-search="線量計 mekanism:dosimeter 作業台（定形） 鉛インゴット 等 鉛インゴット 等 レッドストーン 鉛インゴット 等 鉛インゴット 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekanism:dosimeter">線量計</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="鉛インゴット 等 (#c:ingots/lead)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_lead.png" alt="" loading="lazy"><span class="slot-label">鉛インゴット 等</span></div><div class="slot empty"></div><div class="slot" title="鉛インゴット 等 (#c:ingots/lead)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_lead.png" alt="" loading="lazy"><span class="slot-label">鉛インゴット 等</span></div><div class="slot" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" title="鉛インゴット 等 (#c:ingots/lead)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_lead.png" alt="" loading="lazy"><span class="slot-label">鉛インゴット 等</span></div><div class="slot empty"></div><div class="slot" title="鉛インゴット 等 (#c:ingots/lead)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_lead.png" alt="" loading="lazy"><span class="slot-label">鉛インゴット 等</span></div><div class="slot empty"></div></div>
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" data-item-id="mekanism:ingot_lead" title="鉛インゴット 等 (#c:ingots/lead)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_lead.png" alt="" loading="lazy"><span class="slot-label">鉛インゴット 等</span></div><div class="slot empty"></div><div class="slot" data-item-id="mekanism:ingot_lead" title="鉛インゴット 等 (#c:ingots/lead)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_lead.png" alt="" loading="lazy"><span class="slot-label">鉛インゴット 等</span></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" data-item-id="mekanism:ingot_lead" title="鉛インゴット 等 (#c:ingots/lead)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_lead.png" alt="" loading="lazy"><span class="slot-label">鉛インゴット 等</span></div><div class="slot empty"></div><div class="slot" data-item-id="mekanism:ingot_lead" title="鉛インゴット 等 (#c:ingots/lead)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_lead.png" alt="" loading="lazy"><span class="slot-label">鉛インゴット 等</span></div><div class="slot empty"></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="線量計 (mekanism:dosimeter)">
+          <div class="slot output" data-item-id="mekanism:dosimeter" title="線量計 (mekanism:dosimeter)">
             <img class="mc-icon" src="../assets/icons/mekanism/dosimeter.png" alt="" loading="lazy"><span class="slot-label">線量計</span>
           </div>
         </div>
@@ -240,13 +268,13 @@
     <article id="recipe-ingot_tin" class="recipe-card" data-type="作業台（定形）" data-search="錫インゴット mekanism:ingot_tin 作業台（定形） 錫塊 等 錫塊 等 錫塊 等 錫塊 等 錫塊 錫塊 等 錫塊 等 錫塊 等 錫塊 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekanism:ingot_tin">錫インゴット</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="錫塊 等 (#c:nuggets/tin)"><img class="mc-icon" src="../assets/icons/mekanism/nugget_tin.png" alt="" loading="lazy"><span class="slot-label">錫塊 等</span></div><div class="slot" title="錫塊 等 (#c:nuggets/tin)"><img class="mc-icon" src="../assets/icons/mekanism/nugget_tin.png" alt="" loading="lazy"><span class="slot-label">錫塊 等</span></div><div class="slot" title="錫塊 等 (#c:nuggets/tin)"><img class="mc-icon" src="../assets/icons/mekanism/nugget_tin.png" alt="" loading="lazy"><span class="slot-label">錫塊 等</span></div><div class="slot" title="錫塊 等 (#c:nuggets/tin)"><img class="mc-icon" src="../assets/icons/mekanism/nugget_tin.png" alt="" loading="lazy"><span class="slot-label">錫塊 等</span></div><div class="slot" title="錫塊 (mekanism:nugget_tin)"><img class="mc-icon" src="../assets/icons/mekanism/nugget_tin.png" alt="" loading="lazy"><span class="slot-label">錫塊</span></div><div class="slot" title="錫塊 等 (#c:nuggets/tin)"><img class="mc-icon" src="../assets/icons/mekanism/nugget_tin.png" alt="" loading="lazy"><span class="slot-label">錫塊 等</span></div><div class="slot" title="錫塊 等 (#c:nuggets/tin)"><img class="mc-icon" src="../assets/icons/mekanism/nugget_tin.png" alt="" loading="lazy"><span class="slot-label">錫塊 等</span></div><div class="slot" title="錫塊 等 (#c:nuggets/tin)"><img class="mc-icon" src="../assets/icons/mekanism/nugget_tin.png" alt="" loading="lazy"><span class="slot-label">錫塊 等</span></div><div class="slot" title="錫塊 等 (#c:nuggets/tin)"><img class="mc-icon" src="../assets/icons/mekanism/nugget_tin.png" alt="" loading="lazy"><span class="slot-label">錫塊 等</span></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="mekanism:nugget_tin" title="錫塊 等 (#c:nuggets/tin)"><img class="mc-icon" src="../assets/icons/mekanism/nugget_tin.png" alt="" loading="lazy"><span class="slot-label">錫塊 等</span></div><div class="slot" data-item-id="mekanism:nugget_tin" title="錫塊 等 (#c:nuggets/tin)"><img class="mc-icon" src="../assets/icons/mekanism/nugget_tin.png" alt="" loading="lazy"><span class="slot-label">錫塊 等</span></div><div class="slot" data-item-id="mekanism:nugget_tin" title="錫塊 等 (#c:nuggets/tin)"><img class="mc-icon" src="../assets/icons/mekanism/nugget_tin.png" alt="" loading="lazy"><span class="slot-label">錫塊 等</span></div><div class="slot" data-item-id="mekanism:nugget_tin" title="錫塊 等 (#c:nuggets/tin)"><img class="mc-icon" src="../assets/icons/mekanism/nugget_tin.png" alt="" loading="lazy"><span class="slot-label">錫塊 等</span></div><div class="slot" data-item-id="mekanism:nugget_tin" title="錫塊 (mekanism:nugget_tin)"><img class="mc-icon" src="../assets/icons/mekanism/nugget_tin.png" alt="" loading="lazy"><span class="slot-label">錫塊</span></div><div class="slot" data-item-id="mekanism:nugget_tin" title="錫塊 等 (#c:nuggets/tin)"><img class="mc-icon" src="../assets/icons/mekanism/nugget_tin.png" alt="" loading="lazy"><span class="slot-label">錫塊 等</span></div><div class="slot" data-item-id="mekanism:nugget_tin" title="錫塊 等 (#c:nuggets/tin)"><img class="mc-icon" src="../assets/icons/mekanism/nugget_tin.png" alt="" loading="lazy"><span class="slot-label">錫塊 等</span></div><div class="slot" data-item-id="mekanism:nugget_tin" title="錫塊 等 (#c:nuggets/tin)"><img class="mc-icon" src="../assets/icons/mekanism/nugget_tin.png" alt="" loading="lazy"><span class="slot-label">錫塊 等</span></div><div class="slot" data-item-id="mekanism:nugget_tin" title="錫塊 等 (#c:nuggets/tin)"><img class="mc-icon" src="../assets/icons/mekanism/nugget_tin.png" alt="" loading="lazy"><span class="slot-label">錫塊 等</span></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="錫インゴット (mekanism:ingot_tin)">
+          <div class="slot output" data-item-id="mekanism:ingot_tin" title="錫インゴット (mekanism:ingot_tin)">
             <img class="mc-icon" src="../assets/icons/mekanism/ingot_tin.png" alt="" loading="lazy"><span class="slot-label">錫インゴット</span>
           </div>
         </div>
@@ -254,819 +282,797 @@
     <article id="recipe-meka_tool" class="recipe-card" data-type="作業台（定形）" data-search="meka-tool mekanism:meka_tool 作業台（定形） 究極制御回路 等 コンフィギュレーター 究極制御回路 等 hdpeシート 原子分解機 hdpeシート ポロニウムペレット 等 基本インダクションセル ポロニウムペレット 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekanism:meka_tool">Meka-Tool</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="究極制御回路 等 (#c:circuits/ultimate)"><img class="mc-icon" src="../assets/icons/mekanism/ultimate_control_circuit.png" alt="" loading="lazy"><span class="slot-label">究極制御回路 等</span></div><div class="slot" title="コンフィギュレーター (mekanism:configurator)"><img class="mc-icon" src="../assets/icons/mekanism/configurator.png" alt="" loading="lazy"><span class="slot-label">コンフィギュレーター</span></div><div class="slot" title="究極制御回路 等 (#c:circuits/ultimate)"><img class="mc-icon" src="../assets/icons/mekanism/ultimate_control_circuit.png" alt="" loading="lazy"><span class="slot-label">究極制御回路 等</span></div><div class="slot" title="HDPEシート (mekanism:hdpe_sheet)"><img class="mc-icon" src="../assets/icons/mekanism/hdpe_sheet.png" alt="" loading="lazy"><span class="slot-label">HDPEシート</span></div><div class="slot" title="原子分解機 (mekanism:atomic_disassembler)"><span class="slot-label">原子分解機</span></div><div class="slot" title="HDPEシート (mekanism:hdpe_sheet)"><img class="mc-icon" src="../assets/icons/mekanism/hdpe_sheet.png" alt="" loading="lazy"><span class="slot-label">HDPEシート</span></div><div class="slot" title="ポロニウムペレット 等 (#c:pellets/polonium)"><img class="mc-icon" src="../assets/icons/mekanism/pellet_polonium.png" alt="" loading="lazy"><span class="slot-label">ポロニウムペレット 等</span></div><div class="slot" title="基本インダクションセル (mekanism:basic_induction_cell)"><img class="mc-icon" src="../assets/icons/mekanism/basic_induction_cell.png" alt="" loading="lazy"><span class="slot-label">基本インダクションセル</span></div><div class="slot" title="ポロニウムペレット 等 (#c:pellets/polonium)"><img class="mc-icon" src="../assets/icons/mekanism/pellet_polonium.png" alt="" loading="lazy"><span class="slot-label">ポロニウムペレット 等</span></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="mekanism:ultimate_control_circuit" title="究極制御回路 等 (#c:circuits/ultimate)"><img class="mc-icon" src="../assets/icons/mekanism/ultimate_control_circuit.png" alt="" loading="lazy"><span class="slot-label">究極制御回路 等</span></div><div class="slot" data-item-id="mekanism:configurator" title="コンフィギュレーター (mekanism:configurator)"><img class="mc-icon" src="../assets/icons/mekanism/configurator.png" alt="" loading="lazy"><span class="slot-label">コンフィギュレーター</span></div><div class="slot" data-item-id="mekanism:ultimate_control_circuit" title="究極制御回路 等 (#c:circuits/ultimate)"><img class="mc-icon" src="../assets/icons/mekanism/ultimate_control_circuit.png" alt="" loading="lazy"><span class="slot-label">究極制御回路 等</span></div><div class="slot" data-item-id="mekanism:hdpe_sheet" title="HDPEシート (mekanism:hdpe_sheet)"><img class="mc-icon" src="../assets/icons/mekanism/hdpe_sheet.png" alt="" loading="lazy"><span class="slot-label">HDPEシート</span></div><div class="slot" data-item-id="mekanism:atomic_disassembler" title="原子分解機 (mekanism:atomic_disassembler)"><span class="slot-label">原子分解機</span></div><div class="slot" data-item-id="mekanism:hdpe_sheet" title="HDPEシート (mekanism:hdpe_sheet)"><img class="mc-icon" src="../assets/icons/mekanism/hdpe_sheet.png" alt="" loading="lazy"><span class="slot-label">HDPEシート</span></div><div class="slot" data-item-id="mekanism:pellet_polonium" title="ポロニウムペレット 等 (#c:pellets/polonium)"><img class="mc-icon" src="../assets/icons/mekanism/pellet_polonium.png" alt="" loading="lazy"><span class="slot-label">ポロニウムペレット 等</span></div><div class="slot" data-item-id="mekanism:basic_induction_cell" title="基本インダクションセル (mekanism:basic_induction_cell)"><img class="mc-icon" src="../assets/icons/mekanism/basic_induction_cell.png" alt="" loading="lazy"><span class="slot-label">基本インダクションセル</span></div><div class="slot" data-item-id="mekanism:pellet_polonium" title="ポロニウムペレット 等 (#c:pellets/polonium)"><img class="mc-icon" src="../assets/icons/mekanism/pellet_polonium.png" alt="" loading="lazy"><span class="slot-label">ポロニウムペレット 等</span></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="Meka-Tool (mekanism:meka_tool)">
+          <div class="slot output" data-item-id="mekanism:meka_tool" title="Meka-Tool (mekanism:meka_tool)">
             <span class="slot-label">Meka-Tool</span>
           </div>
         </div>
     </article>
-    <article id="recipe-raw_tin" class="recipe-card" data-type="作業台（不定形）" data-search="錫の原石 mekanism:raw_tin 作業台（不定形） 錫の原石ブロック">
+    <article id="recipe-block_lead" class="recipe-card" data-type="作業台（定形）" data-search="鉛ブロック mekanism:block_lead 作業台（定形） 鉛インゴット 等 鉛インゴット 等 鉛インゴット 等 鉛インゴット 等 鉛インゴット 鉛インゴット 等 鉛インゴット 等 鉛インゴット 等 鉛インゴット 等">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanism:block_lead">鉛ブロック</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="mekanism:ingot_lead" title="鉛インゴット 等 (#c:ingots/lead)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_lead.png" alt="" loading="lazy"><span class="slot-label">鉛インゴット 等</span></div><div class="slot" data-item-id="mekanism:ingot_lead" title="鉛インゴット 等 (#c:ingots/lead)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_lead.png" alt="" loading="lazy"><span class="slot-label">鉛インゴット 等</span></div><div class="slot" data-item-id="mekanism:ingot_lead" title="鉛インゴット 等 (#c:ingots/lead)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_lead.png" alt="" loading="lazy"><span class="slot-label">鉛インゴット 等</span></div><div class="slot" data-item-id="mekanism:ingot_lead" title="鉛インゴット 等 (#c:ingots/lead)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_lead.png" alt="" loading="lazy"><span class="slot-label">鉛インゴット 等</span></div><div class="slot" data-item-id="mekanism:ingot_lead" title="鉛インゴット (mekanism:ingot_lead)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_lead.png" alt="" loading="lazy"><span class="slot-label">鉛インゴット</span></div><div class="slot" data-item-id="mekanism:ingot_lead" title="鉛インゴット 等 (#c:ingots/lead)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_lead.png" alt="" loading="lazy"><span class="slot-label">鉛インゴット 等</span></div><div class="slot" data-item-id="mekanism:ingot_lead" title="鉛インゴット 等 (#c:ingots/lead)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_lead.png" alt="" loading="lazy"><span class="slot-label">鉛インゴット 等</span></div><div class="slot" data-item-id="mekanism:ingot_lead" title="鉛インゴット 等 (#c:ingots/lead)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_lead.png" alt="" loading="lazy"><span class="slot-label">鉛インゴット 等</span></div><div class="slot" data-item-id="mekanism:ingot_lead" title="鉛インゴット 等 (#c:ingots/lead)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_lead.png" alt="" loading="lazy"><span class="slot-label">鉛インゴット 等</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="mekanism:block_lead" title="鉛ブロック (mekanism:block_lead)">
+            <img class="mc-icon" src="../assets/icons/mekanism/block_lead.png" alt="" loading="lazy"><span class="slot-label">鉛ブロック</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-raw_tin" class="recipe-card" data-type="作業台（不定形）" data-search="錫の原石 mekanism:raw_tin 作業台（不定形） 錫の原石ブロック 錫の原石 ×9">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekanism:raw_tin">錫の原石 ×9</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="mekanism:block_raw_tin"><img class="mc-icon-sm" src="../assets/icons/mekanism/block_raw_tin.png" alt="" loading="lazy"><span>錫の原石ブロック</span></span>
+          <span class="item-pill" data-item-id="mekanism:block_raw_tin" title="錫の原石ブロック (mekanism:block_raw_tin)"><img class="mc-icon-sm" src="../assets/icons/mekanism/block_raw_tin.png" alt="" loading="lazy"><span>錫の原石ブロック</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:raw_tin"><img class="mc-icon-sm" src="../assets/icons/mekanism/raw_tin.png" alt="" loading="lazy"><span>錫の原石 ×9</span></span>
+          <span class="item-pill out" data-item-id="mekanism:raw_tin" title="錫の原石 ×9 (mekanism:raw_tin)"><img class="mc-icon-sm" src="../assets/icons/mekanism/raw_tin.png" alt="" loading="lazy"><span>錫の原石 ×9</span></span>
         </div>
     </article>
-    <article id="recipe-bio_fuel" class="recipe-card" data-type="作業台（不定形）" data-search="バイオ燃料 mekanism:bio_fuel 作業台（不定形） バイオ燃料ブロック">
+    <article id="recipe-bio_fuel" class="recipe-card" data-type="作業台（不定形）" data-search="バイオ燃料 mekanism:bio_fuel 作業台（不定形） バイオ燃料ブロック バイオ燃料 ×9">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekanism:bio_fuel">バイオ燃料 ×9</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="mekanism:block_bio_fuel"><img class="mc-icon-sm" src="../assets/icons/mekanism/block_bio_fuel.png" alt="" loading="lazy"><span>バイオ燃料ブロック</span></span>
+          <span class="item-pill" data-item-id="mekanism:block_bio_fuel" title="バイオ燃料ブロック (mekanism:block_bio_fuel)"><img class="mc-icon-sm" src="../assets/icons/mekanism/block_bio_fuel.png" alt="" loading="lazy"><span>バイオ燃料ブロック</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:bio_fuel"><img class="mc-icon-sm" src="../assets/icons/mekanism/bio_fuel.png" alt="" loading="lazy"><span>バイオ燃料 ×9</span></span>
+          <span class="item-pill out" data-item-id="mekanism:bio_fuel" title="バイオ燃料 ×9 (mekanism:bio_fuel)"><img class="mc-icon-sm" src="../assets/icons/mekanism/bio_fuel.png" alt="" loading="lazy"><span>バイオ燃料 ×9</span></span>
         </div>
     </article>
-    <article id="recipe-dye_base" class="recipe-card" data-type="作業台（不定形）" data-search="染料ベース mekanism:dye_base 作業台（不定形） #dusts/wood ×2 粘土玉">
+    <article id="recipe-dye_base" class="recipe-card" data-type="作業台（不定形）" data-search="染料ベース mekanism:dye_base 作業台（不定形） おがくず 等 粘土玉 染料ベース ×3">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekanism:dye_base">染料ベース ×3</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:dusts/wood"><img class="mc-icon-sm" src="../assets/icons/mekanism/sawdust.png" alt="" loading="lazy"><span>#dusts/wood ×2</span></span><span class="item-pill" title="minecraft:clay_ball"><img class="mc-icon-sm" src="../assets/icons/minecraft/clay_ball.png" alt="" loading="lazy"><span>粘土玉</span></span>
+          <span class="item-pill" data-item-id="mekanism:sawdust" title="おがくず 等 (#c:dusts/wood)"><img class="mc-icon-sm" src="../assets/icons/mekanism/sawdust.png" alt="" loading="lazy"><span>おがくず 等</span></span><span class="item-pill" data-item-id="minecraft:clay_ball" title="粘土玉 (minecraft:clay_ball)"><img class="mc-icon-sm" src="../assets/icons/minecraft/clay_ball.png" alt="" loading="lazy"><span>粘土玉</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:dye_base"><img class="mc-icon-sm" src="../assets/icons/mekanism/dye_base.png" alt="" loading="lazy"><span>染料ベース ×3</span></span>
+          <span class="item-pill out" data-item-id="mekanism:dye_base" title="染料ベース ×3 (mekanism:dye_base)"><img class="mc-icon-sm" src="../assets/icons/mekanism/dye_base.png" alt="" loading="lazy"><span>染料ベース ×3</span></span>
         </div>
     </article>
-    <article id="recipe-raw_lead" class="recipe-card" data-type="作業台（不定形）" data-search="鉛の原石 mekanism:raw_lead 作業台（不定形） 鉛の原石ブロック">
+    <article id="recipe-raw_lead" class="recipe-card" data-type="作業台（不定形）" data-search="鉛の原石 mekanism:raw_lead 作業台（不定形） 鉛の原石ブロック 鉛の原石 ×9">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekanism:raw_lead">鉛の原石 ×9</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="mekanism:block_raw_lead"><img class="mc-icon-sm" src="../assets/icons/mekanism/block_raw_lead.png" alt="" loading="lazy"><span>鉛の原石ブロック</span></span>
+          <span class="item-pill" data-item-id="mekanism:block_raw_lead" title="鉛の原石ブロック (mekanism:block_raw_lead)"><img class="mc-icon-sm" src="../assets/icons/mekanism/block_raw_lead.png" alt="" loading="lazy"><span>鉛の原石ブロック</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:raw_lead"><img class="mc-icon-sm" src="../assets/icons/mekanism/raw_lead.png" alt="" loading="lazy"><span>鉛の原石 ×9</span></span>
+          <span class="item-pill out" data-item-id="mekanism:raw_lead" title="鉛の原石 ×9 (mekanism:raw_lead)"><img class="mc-icon-sm" src="../assets/icons/mekanism/raw_lead.png" alt="" loading="lazy"><span>鉛の原石 ×9</span></span>
         </div>
     </article>
-    <article id="recipe-ingot_tin-2" class="recipe-card" data-type="作業台（不定形）" data-search="錫インゴット mekanism:ingot_tin 作業台（不定形） 錫ブロック">
+    <article id="recipe-ingot_tin-2" class="recipe-card" data-type="作業台（不定形）" data-search="錫インゴット mekanism:ingot_tin 作業台（不定形） 錫ブロック 錫インゴット ×9">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekanism:ingot_tin">錫インゴット ×9</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="mekanism:block_tin"><img class="mc-icon-sm" src="../assets/icons/mekanism/block_tin.png" alt="" loading="lazy"><span>錫ブロック</span></span>
+          <span class="item-pill" data-item-id="mekanism:block_tin" title="錫ブロック (mekanism:block_tin)"><img class="mc-icon-sm" src="../assets/icons/mekanism/block_tin.png" alt="" loading="lazy"><span>錫ブロック</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:ingot_tin"><img class="mc-icon-sm" src="../assets/icons/mekanism/ingot_tin.png" alt="" loading="lazy"><span>錫インゴット ×9</span></span>
+          <span class="item-pill out" data-item-id="mekanism:ingot_tin" title="錫インゴット ×9 (mekanism:ingot_tin)"><img class="mc-icon-sm" src="../assets/icons/mekanism/ingot_tin.png" alt="" loading="lazy"><span>錫インゴット ×9</span></span>
         </div>
     </article>
-    <article id="recipe-charcoal" class="recipe-card" data-type="作業台（不定形）" data-search="木炭 minecraft:charcoal 作業台（不定形） 木炭ブロック">
+    <article id="recipe-charcoal" class="recipe-card" data-type="作業台（不定形）" data-search="木炭 minecraft:charcoal 作業台（不定形） 木炭ブロック 木炭 ×9">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:charcoal">木炭 ×9</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="mekanism:block_charcoal"><img class="mc-icon-sm" src="../assets/icons/mekanism/block_charcoal.png" alt="" loading="lazy"><span>木炭ブロック</span></span>
+          <span class="item-pill" data-item-id="mekanism:block_charcoal" title="木炭ブロック (mekanism:block_charcoal)"><img class="mc-icon-sm" src="../assets/icons/mekanism/block_charcoal.png" alt="" loading="lazy"><span>木炭ブロック</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:charcoal"><img class="mc-icon-sm" src="../assets/icons/minecraft/charcoal.png" alt="" loading="lazy"><span>木炭 ×9</span></span>
+          <span class="item-pill out" data-item-id="minecraft:charcoal" title="木炭 ×9 (minecraft:charcoal)"><img class="mc-icon-sm" src="../assets/icons/minecraft/charcoal.png" alt="" loading="lazy"><span>木炭 ×9</span></span>
         </div>
     </article>
-    <article id="recipe-ingot_lead" class="recipe-card" data-type="作業台（不定形）" data-search="鉛インゴット mekanism:ingot_lead 作業台（不定形） 鉛ブロック">
+    <article id="recipe-ingot_lead" class="recipe-card" data-type="作業台（不定形）" data-search="鉛インゴット mekanism:ingot_lead 作業台（不定形） 鉛ブロック 鉛インゴット ×9">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekanism:ingot_lead">鉛インゴット ×9</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="mekanism:block_lead"><img class="mc-icon-sm" src="../assets/icons/mekanism/block_lead.png" alt="" loading="lazy"><span>鉛ブロック</span></span>
+          <span class="item-pill" data-item-id="mekanism:block_lead" title="鉛ブロック (mekanism:block_lead)"><img class="mc-icon-sm" src="../assets/icons/mekanism/block_lead.png" alt="" loading="lazy"><span>鉛ブロック</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:ingot_lead"><img class="mc-icon-sm" src="../assets/icons/mekanism/ingot_lead.png" alt="" loading="lazy"><span>鉛インゴット ×9</span></span>
+          <span class="item-pill out" data-item-id="mekanism:ingot_lead" title="鉛インゴット ×9 (mekanism:ingot_lead)"><img class="mc-icon-sm" src="../assets/icons/mekanism/ingot_lead.png" alt="" loading="lazy"><span>鉛インゴット ×9</span></span>
         </div>
     </article>
-    <article id="recipe-nugget_tin" class="recipe-card" data-type="作業台（不定形）" data-search="錫塊 mekanism:nugget_tin 作業台（不定形） 錫インゴット">
+    <article id="recipe-nugget_tin" class="recipe-card" data-type="作業台（不定形）" data-search="錫塊 mekanism:nugget_tin 作業台（不定形） 錫インゴット 錫塊 ×9">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekanism:nugget_tin">錫塊 ×9</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="mekanism:ingot_tin"><img class="mc-icon-sm" src="../assets/icons/mekanism/ingot_tin.png" alt="" loading="lazy"><span>錫インゴット</span></span>
+          <span class="item-pill" data-item-id="mekanism:ingot_tin" title="錫インゴット (mekanism:ingot_tin)"><img class="mc-icon-sm" src="../assets/icons/mekanism/ingot_tin.png" alt="" loading="lazy"><span>錫インゴット</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:nugget_tin"><img class="mc-icon-sm" src="../assets/icons/mekanism/nugget_tin.png" alt="" loading="lazy"><span>錫塊 ×9</span></span>
+          <span class="item-pill out" data-item-id="mekanism:nugget_tin" title="錫塊 ×9 (mekanism:nugget_tin)"><img class="mc-icon-sm" src="../assets/icons/mekanism/nugget_tin.png" alt="" loading="lazy"><span>錫塊 ×9</span></span>
         </div>
     </article>
-    <article id="recipe-raw_osmium" class="recipe-card" data-type="作業台（不定形）" data-search="オスミウムの原石 mekanism:raw_osmium 作業台（不定形） オスミウムの原石ブロック">
+    <article id="recipe-raw_osmium" class="recipe-card" data-type="作業台（不定形）" data-search="オスミウムの原石 mekanism:raw_osmium 作業台（不定形） オスミウムの原石ブロック オスミウムの原石 ×9">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekanism:raw_osmium">オスミウムの原石 ×9</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="mekanism:block_raw_osmium"><img class="mc-icon-sm" src="../assets/icons/mekanism/block_raw_osmium.png" alt="" loading="lazy"><span>オスミウムの原石ブロック</span></span>
+          <span class="item-pill" data-item-id="mekanism:block_raw_osmium" title="オスミウムの原石ブロック (mekanism:block_raw_osmium)"><img class="mc-icon-sm" src="../assets/icons/mekanism/block_raw_osmium.png" alt="" loading="lazy"><span>オスミウムの原石ブロック</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:raw_osmium"><img class="mc-icon-sm" src="../assets/icons/mekanism/raw_osmium.png" alt="" loading="lazy"><span>オスミウムの原石 ×9</span></span>
+          <span class="item-pill out" data-item-id="mekanism:raw_osmium" title="オスミウムの原石 ×9 (mekanism:raw_osmium)"><img class="mc-icon-sm" src="../assets/icons/mekanism/raw_osmium.png" alt="" loading="lazy"><span>オスミウムの原石 ×9</span></span>
         </div>
     </article>
-    <article id="recipe-ingot_steel" class="recipe-card" data-type="作業台（不定形）" data-search="鋼鉄インゴット mekanism:ingot_steel 作業台（不定形） 鋼鉄ブロック">
+    <article id="recipe-ingot_steel" class="recipe-card" data-type="作業台（不定形）" data-search="鋼鉄インゴット mekanism:ingot_steel 作業台（不定形） 鋼鉄ブロック 鋼鉄インゴット ×9">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekanism:ingot_steel">鋼鉄インゴット ×9</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="mekanism:block_steel"><img class="mc-icon-sm" src="../assets/icons/mekanism/block_steel.png" alt="" loading="lazy"><span>鋼鉄ブロック</span></span>
+          <span class="item-pill" data-item-id="mekanism:block_steel" title="鋼鉄ブロック (mekanism:block_steel)"><img class="mc-icon-sm" src="../assets/icons/mekanism/block_steel.png" alt="" loading="lazy"><span>鋼鉄ブロック</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:ingot_steel"><img class="mc-icon-sm" src="../assets/icons/mekanism/ingot_steel.png" alt="" loading="lazy"><span>鋼鉄インゴット ×9</span></span>
+          <span class="item-pill out" data-item-id="mekanism:ingot_steel" title="鋼鉄インゴット ×9 (mekanism:ingot_steel)"><img class="mc-icon-sm" src="../assets/icons/mekanism/ingot_steel.png" alt="" loading="lazy"><span>鋼鉄インゴット ×9</span></span>
         </div>
     </article>
-    <article id="recipe-nugget_lead" class="recipe-card" data-type="作業台（不定形）" data-search="鉛塊 mekanism:nugget_lead 作業台（不定形） 鉛インゴット">
+    <article id="recipe-nugget_lead" class="recipe-card" data-type="作業台（不定形）" data-search="鉛塊 mekanism:nugget_lead 作業台（不定形） 鉛インゴット 鉛塊 ×9">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekanism:nugget_lead">鉛塊 ×9</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="mekanism:ingot_lead"><img class="mc-icon-sm" src="../assets/icons/mekanism/ingot_lead.png" alt="" loading="lazy"><span>鉛インゴット</span></span>
+          <span class="item-pill" data-item-id="mekanism:ingot_lead" title="鉛インゴット (mekanism:ingot_lead)"><img class="mc-icon-sm" src="../assets/icons/mekanism/ingot_lead.png" alt="" loading="lazy"><span>鉛インゴット</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:nugget_lead"><img class="mc-icon-sm" src="../assets/icons/mekanism/nugget_lead.png" alt="" loading="lazy"><span>鉛塊 ×9</span></span>
+          <span class="item-pill out" data-item-id="mekanism:nugget_lead" title="鉛塊 ×9 (mekanism:nugget_lead)"><img class="mc-icon-sm" src="../assets/icons/mekanism/nugget_lead.png" alt="" loading="lazy"><span>鉛塊 ×9</span></span>
         </div>
     </article>
-    <article id="recipe-raw_uranium" class="recipe-card" data-type="作業台（不定形）" data-search="ウランの原石 mekanism:raw_uranium 作業台（不定形） ウランの原石ブロック">
+    <article id="recipe-raw_uranium" class="recipe-card" data-type="作業台（不定形）" data-search="ウランの原石 mekanism:raw_uranium 作業台（不定形） ウランの原石ブロック ウランの原石 ×9">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekanism:raw_uranium">ウランの原石 ×9</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="mekanism:block_raw_uranium"><img class="mc-icon-sm" src="../assets/icons/mekanism/block_raw_uranium.png" alt="" loading="lazy"><span>ウランの原石ブロック</span></span>
+          <span class="item-pill" data-item-id="mekanism:block_raw_uranium" title="ウランの原石ブロック (mekanism:block_raw_uranium)"><img class="mc-icon-sm" src="../assets/icons/mekanism/block_raw_uranium.png" alt="" loading="lazy"><span>ウランの原石ブロック</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:raw_uranium"><img class="mc-icon-sm" src="../assets/icons/mekanism/raw_uranium.png" alt="" loading="lazy"><span>ウランの原石 ×9</span></span>
+          <span class="item-pill out" data-item-id="mekanism:raw_uranium" title="ウランの原石 ×9 (mekanism:raw_uranium)"><img class="mc-icon-sm" src="../assets/icons/mekanism/raw_uranium.png" alt="" loading="lazy"><span>ウランの原石 ×9</span></span>
         </div>
     </article>
-    <article id="recipe-yellow_dye" class="recipe-card" data-type="作業台（不定形）" data-search="yellow dye minecraft:yellow_dye 作業台（不定形） 硫黄の粉">
+    <article id="recipe-yellow_dye" class="recipe-card" data-type="作業台（不定形）" data-search="yellow dye minecraft:yellow_dye 作業台（不定形） 硫黄の粉 yellow dye">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:yellow_dye">Yellow Dye</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="mekanism:dust_sulfur"><img class="mc-icon-sm" src="../assets/icons/mekanism/dust_sulfur.png" alt="" loading="lazy"><span>硫黄の粉</span></span>
+          <span class="item-pill" data-item-id="mekanism:dust_sulfur" title="硫黄の粉 (mekanism:dust_sulfur)"><img class="mc-icon-sm" src="../assets/icons/mekanism/dust_sulfur.png" alt="" loading="lazy"><span>硫黄の粉</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:yellow_dye"><img class="mc-icon-sm" src="../assets/icons/minecraft/yellow_dye.png" alt="" loading="lazy"><span>Yellow Dye</span></span>
+          <span class="item-pill out" data-item-id="minecraft:yellow_dye" title="Yellow Dye (minecraft:yellow_dye)"><img class="mc-icon-sm" src="../assets/icons/minecraft/yellow_dye.png" alt="" loading="lazy"><span>Yellow Dye</span></span>
         </div>
     </article>
-    <article id="recipe-bio" class="recipe-card" data-type="chemical conversion" data-search="bio mekanism:bio chemical conversion #fuels/bio">
+    <article id="recipe-fluorite_gem" class="recipe-card" data-type="作業台（不定形）" data-search="蛍石 mekanism:fluorite_gem 作業台（不定形） 蛍石ブロック 蛍石 ×9">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="mekanism:bio">Bio ×5</span>
-        <span class="badge">chemical conversion</span>
+        <span class="recipe-result-name" title="mekanism:fluorite_gem">蛍石 ×9</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:fuels/bio"><img class="mc-icon-sm" src="../assets/icons/createaddition/biomass.png" alt="" loading="lazy"><span>#fuels/bio</span></span>
+          <span class="item-pill" data-item-id="mekanism:block_fluorite" title="蛍石ブロック (mekanism:block_fluorite)"><img class="mc-icon-sm" src="../assets/icons/mekanism/block_fluorite.png" alt="" loading="lazy"><span>蛍石ブロック</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:bio"><img class="mc-icon-sm" src="../assets/icons/mekanism/bio.png" alt="" loading="lazy"><span>Bio ×5</span></span>
+          <span class="item-pill out" data-item-id="mekanism:fluorite_gem" title="蛍石 ×9 (mekanism:fluorite_gem)"><img class="mc-icon-sm" src="../assets/icons/mekanism/fluorite_gem.png" alt="" loading="lazy"><span>蛍石 ×9</span></span>
         </div>
     </article>
-    <article id="recipe-bio-2" class="recipe-card" data-type="chemical conversion" data-search="bio mekanism:bio chemical conversion #fuels/block/bio">
+    <article id="recipe-ingot_bronze" class="recipe-card" data-type="作業台（不定形）" data-search="青銅インゴット mekanism:ingot_bronze 作業台（不定形） 青銅ブロック 青銅インゴット ×9">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="mekanism:bio">Bio ×45</span>
-        <span class="badge">chemical conversion</span>
+        <span class="recipe-result-name" title="mekanism:ingot_bronze">青銅インゴット ×9</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:fuels/block/bio"><img class="mc-icon-sm" src="../assets/icons/mekanism/block_bio_fuel.png" alt="" loading="lazy"><span>#fuels/block/bio</span></span>
+          <span class="item-pill" data-item-id="mekanism:block_bronze" title="青銅ブロック (mekanism:block_bronze)"><img class="mc-icon-sm" src="../assets/icons/mekanism/block_bronze.png" alt="" loading="lazy"><span>青銅ブロック</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:bio"><img class="mc-icon-sm" src="../assets/icons/mekanism/bio.png" alt="" loading="lazy"><span>Bio ×45</span></span>
+          <span class="item-pill out" data-item-id="mekanism:ingot_bronze" title="青銅インゴット ×9 (mekanism:ingot_bronze)"><img class="mc-icon-sm" src="../assets/icons/mekanism/ingot_bronze.png" alt="" loading="lazy"><span>青銅インゴット ×9</span></span>
         </div>
     </article>
-    <article id="recipe-tin" class="recipe-card" data-type="chemical conversion" data-search="tin mekanism:tin chemical conversion #dusts/tin">
+    <article id="recipe-ingot_osmium" class="recipe-card" data-type="作業台（不定形）" data-search="オスミウムインゴット mekanism:ingot_osmium 作業台（不定形） オスミウムブロック オスミウムインゴット ×9">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="mekanism:tin">Tin ×10</span>
-        <span class="badge">chemical conversion</span>
+        <span class="recipe-result-name" title="mekanism:ingot_osmium">オスミウムインゴット ×9</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:dusts/tin"><img class="mc-icon-sm" src="../assets/icons/mekanism/dust_tin.png" alt="" loading="lazy"><span>#dusts/tin</span></span>
+          <span class="item-pill" data-item-id="mekanism:block_osmium" title="オスミウムブロック (mekanism:block_osmium)"><img class="mc-icon-sm" src="../assets/icons/mekanism/block_osmium.png" alt="" loading="lazy"><span>オスミウムブロック</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:tin"><span>Tin ×10</span></span>
+          <span class="item-pill out" data-item-id="mekanism:ingot_osmium" title="オスミウムインゴット ×9 (mekanism:ingot_osmium)"><img class="mc-icon-sm" src="../assets/icons/mekanism/ingot_osmium.png" alt="" loading="lazy"><span>オスミウムインゴット ×9</span></span>
         </div>
     </article>
-    <article id="recipe-tin-2" class="recipe-card" data-type="chemical conversion" data-search="tin mekanism:tin chemical conversion #enriched/tin">
+    <article id="recipe-dirt" class="recipe-card" data-type="metallurgic infusing" data-search="dirt minecraft:dirt metallurgic infusing レッドストーンの砂 等 #bio 10mb dirt">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="mekanism:tin">Tin ×80</span>
-        <span class="badge">chemical conversion</span>
+        <span class="recipe-result-name" title="minecraft:dirt">Dirt</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">metallurgic infusing</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#mekanism:enriched/tin"><img class="mc-icon-sm" src="../assets/icons/mekanism/enriched_tin.png" alt="" loading="lazy"><span>#enriched/tin</span></span>
+          <span class="item-pill" data-item-id="spectrum:redstone_sand" title="レッドストーンの砂 等 (#c:sands)"><img class="mc-icon-sm" src="../assets/icons/spectrum/redstone_sand.png" alt="" loading="lazy"><span>レッドストーンの砂 等</span></span><span class="item-pill" data-item-id="#mekanism:bio" title="#bio 10mB (#mekanism:bio)"><span>#bio 10mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:tin"><span>Tin ×80</span></span>
+          <span class="item-pill out" data-item-id="minecraft:dirt" title="Dirt (minecraft:dirt)"><img class="mc-icon-sm" src="../assets/icons/minecraft/dirt.png" alt="" loading="lazy"><span>Dirt</span></span>
         </div>
     </article>
-    <article id="recipe-gold" class="recipe-card" data-type="chemical conversion" data-search="gold mekanism:gold chemical conversion #dusts/gold">
+    <article id="recipe-podzol" class="recipe-card" data-type="metallurgic infusing" data-search="podzol minecraft:podzol metallurgic infusing dirt #bio 10mb podzol">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="mekanism:gold">Gold ×10</span>
-        <span class="badge">chemical conversion</span>
+        <span class="recipe-result-name" title="minecraft:podzol">Podzol</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">metallurgic infusing</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:dusts/gold"><img class="mc-icon-sm" src="../assets/icons/mekanism/dust_gold.png" alt="" loading="lazy"><span>#dusts/gold</span></span>
+          <span class="item-pill" data-item-id="minecraft:dirt" title="Dirt (minecraft:dirt)"><img class="mc-icon-sm" src="../assets/icons/minecraft/dirt.png" alt="" loading="lazy"><span>Dirt</span></span><span class="item-pill" data-item-id="#mekanism:bio" title="#bio 10mB (#mekanism:bio)"><span>#bio 10mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:gold"><span>Gold ×10</span></span>
+          <span class="item-pill out" data-item-id="minecraft:podzol" title="Podzol (minecraft:podzol)"><img class="mc-icon-sm" src="../assets/icons/minecraft/podzol.png" alt="" loading="lazy"><span>Podzol</span></span>
         </div>
     </article>
-    <article id="recipe-gold-2" class="recipe-card" data-type="chemical conversion" data-search="gold mekanism:gold chemical conversion #enriched/gold">
+    <article id="recipe-mycelium" class="recipe-card" data-type="metallurgic infusing" data-search="mycelium minecraft:mycelium metallurgic infusing dirt #fungi 10mb mycelium">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="mekanism:gold">Gold ×80</span>
-        <span class="badge">chemical conversion</span>
+        <span class="recipe-result-name" title="minecraft:mycelium">Mycelium</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">metallurgic infusing</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#mekanism:enriched/gold"><img class="mc-icon-sm" src="../assets/icons/mekanism/enriched_gold.png" alt="" loading="lazy"><span>#enriched/gold</span></span>
+          <span class="item-pill" data-item-id="minecraft:dirt" title="Dirt (minecraft:dirt)"><img class="mc-icon-sm" src="../assets/icons/minecraft/dirt.png" alt="" loading="lazy"><span>Dirt</span></span><span class="item-pill" data-item-id="#mekanism:fungi" title="#fungi 10mB (#mekanism:fungi)"><span>#fungi 10mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:gold"><span>Gold ×80</span></span>
+          <span class="item-pill out" data-item-id="minecraft:mycelium" title="Mycelium (minecraft:mycelium)"><img class="mc-icon-sm" src="../assets/icons/minecraft/mycelium.png" alt="" loading="lazy"><span>Mycelium</span></span>
         </div>
     </article>
-    <article id="recipe-carbon" class="recipe-card" data-type="chemical conversion" data-search="carbon mekanism:carbon chemical conversion #storage blocks/charcoal">
+    <article id="recipe-dust_steel" class="recipe-card" data-type="metallurgic infusing" data-search="鋼鉄の粉 mekanism:dust_steel metallurgic infusing 濃縮鉄 #carbon 10mb 鋼鉄の粉">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="mekanism:carbon">Carbon ×180</span>
-        <span class="badge">chemical conversion</span>
+        <span class="recipe-result-name" title="mekanism:dust_steel">鋼鉄の粉</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">metallurgic infusing</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:storage_blocks/charcoal"><img class="mc-icon-sm" src="../assets/icons/justdirethings/charcoal.png" alt="" loading="lazy"><span>#storage blocks/charcoal</span></span>
+          <span class="item-pill" data-item-id="mekanism:enriched_iron" title="濃縮鉄 (mekanism:enriched_iron)"><img class="mc-icon-sm" src="../assets/icons/mekanism/enriched_iron.png" alt="" loading="lazy"><span>濃縮鉄</span></span><span class="item-pill" data-item-id="#mekanism:carbon" title="#carbon 10mB (#mekanism:carbon)"><span>#carbon 10mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:carbon"><span>Carbon ×180</span></span>
+          <span class="item-pill out" data-item-id="mekanism:dust_steel" title="鋼鉄の粉 (mekanism:dust_steel)"><img class="mc-icon-sm" src="../assets/icons/mekanism/dust_steel.png" alt="" loading="lazy"><span>鋼鉄の粉</span></span>
         </div>
     </article>
-    <article id="recipe-carbon-2" class="recipe-card" data-type="chemical conversion" data-search="carbon mekanism:carbon chemical conversion #storage blocks/coal">
+    <article id="recipe-dust_bronze" class="recipe-card" data-type="metallurgic infusing" data-search="青銅の粉 mekanism:dust_bronze metallurgic infusing 銅の粉 等 #tin 10mb 青銅の粉 ×4">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="mekanism:carbon">Carbon ×90</span>
-        <span class="badge">chemical conversion</span>
+        <span class="recipe-result-name" title="mekanism:dust_bronze">青銅の粉 ×4</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">metallurgic infusing</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:storage_blocks/coal"><img class="mc-icon-sm" src="../assets/icons/minecraft/coal_block.png" alt="" loading="lazy"><span>#storage blocks/coal</span></span>
+          <span class="item-pill" data-item-id="mekanism:dust_copper" title="銅の粉 等 (#c:dusts/copper)"><img class="mc-icon-sm" src="../assets/icons/mekanism/dust_copper.png" alt="" loading="lazy"><span>銅の粉 等</span></span><span class="item-pill" data-item-id="#mekanism:tin" title="#tin 10mB (#mekanism:tin)"><span>#tin 10mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:carbon"><span>Carbon ×90</span></span>
+          <span class="item-pill out" data-item-id="mekanism:dust_bronze" title="青銅の粉 ×4 (mekanism:dust_bronze)"><img class="mc-icon-sm" src="../assets/icons/mekanism/dust_bronze.png" alt="" loading="lazy"><span>青銅の粉 ×4</span></span>
         </div>
     </article>
-    <article id="recipe-carbon-3" class="recipe-card" data-type="chemical conversion" data-search="carbon mekanism:carbon chemical conversion #enriched/carbon">
+    <article id="recipe-slime_ball" class="recipe-card" data-type="metallurgic infusing" data-search="スライムボール minecraft:slime_ball metallurgic infusing 粘土玉 #bio 10mb スライムボール">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="mekanism:carbon">Carbon ×80</span>
-        <span class="badge">chemical conversion</span>
+        <span class="recipe-result-name" title="minecraft:slime_ball">スライムボール</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">metallurgic infusing</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#mekanism:enriched/carbon"><img class="mc-icon-sm" src="../assets/icons/mekanism/enriched_carbon.png" alt="" loading="lazy"><span>#enriched/carbon</span></span>
+          <span class="item-pill" data-item-id="minecraft:clay_ball" title="粘土玉 (minecraft:clay_ball)"><img class="mc-icon-sm" src="../assets/icons/minecraft/clay_ball.png" alt="" loading="lazy"><span>粘土玉</span></span><span class="item-pill" data-item-id="#mekanism:bio" title="#bio 10mB (#mekanism:bio)"><span>#bio 10mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:carbon"><span>Carbon ×80</span></span>
+          <span class="item-pill out" data-item-id="minecraft:slime_ball" title="スライムボール (minecraft:slime_ball)"><img class="mc-icon-sm" src="../assets/icons/minecraft/slime_ball.png" alt="" loading="lazy"><span>スライムボール</span></span>
         </div>
     </article>
-    <article id="recipe-osmium" class="recipe-card" data-type="chemical conversion" data-search="osmium mekanism:osmium chemical conversion #storage blocks/osmium">
+    <article id="recipe-slime_ball-2" class="recipe-card" data-type="metallurgic infusing" data-search="スライムボール minecraft:slime_ball metallurgic infusing clay #bio 40mb スライムボール ×4">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="mekanism:osmium">Osmium ×1800</span>
-        <span class="badge">chemical conversion</span>
+        <span class="recipe-result-name" title="minecraft:slime_ball">スライムボール ×4</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">metallurgic infusing</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:storage_blocks/osmium"><img class="mc-icon-sm" src="../assets/icons/mekanism/block_osmium.png" alt="" loading="lazy"><span>#storage blocks/osmium</span></span>
+          <span class="item-pill" data-item-id="minecraft:clay" title="Clay (minecraft:clay)"><img class="mc-icon-sm" src="../assets/icons/minecraft/clay.png" alt="" loading="lazy"><span>Clay</span></span><span class="item-pill" data-item-id="#mekanism:bio" title="#bio 40mB (#mekanism:bio)"><span>#bio 40mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:osmium"><span>Osmium ×1800</span></span>
+          <span class="item-pill out" data-item-id="minecraft:slime_ball" title="スライムボール ×4 (minecraft:slime_ball)"><img class="mc-icon-sm" src="../assets/icons/minecraft/slime_ball.png" alt="" loading="lazy"><span>スライムボール ×4</span></span>
         </div>
     </article>
-    <article id="recipe-osmium-2" class="recipe-card" data-type="chemical conversion" data-search="osmium mekanism:osmium chemical conversion #ingots/osmium">
+    <article id="recipe-alloy_atomic" class="recipe-card" data-type="metallurgic infusing" data-search="原子合金 mekanism:alloy_atomic metallurgic infusing 強化合金 等 #refined obsidian 40mb 原子合金">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="mekanism:osmium">Osmium ×200</span>
-        <span class="badge">chemical conversion</span>
+        <span class="recipe-result-name" title="mekanism:alloy_atomic">原子合金</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">metallurgic infusing</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:ingots/osmium"><img class="mc-icon-sm" src="../assets/icons/mekanism/ingot_osmium.png" alt="" loading="lazy"><span>#ingots/osmium</span></span>
+          <span class="item-pill" data-item-id="mekanism:alloy_reinforced" title="強化合金 等 (#mekanism:alloys/reinforced)"><img class="mc-icon-sm" src="../assets/icons/mekanism/alloy_reinforced.png" alt="" loading="lazy"><span>強化合金 等</span></span><span class="item-pill" data-item-id="#mekanism:refined_obsidian" title="#refined obsidian 40mB (#mekanism:refined_obsidian)"><span>#refined obsidian 40mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:osmium"><span>Osmium ×200</span></span>
+          <span class="item-pill out" data-item-id="mekanism:alloy_atomic" title="原子合金 (mekanism:alloy_atomic)"><img class="mc-icon-sm" src="../assets/icons/mekanism/alloy_atomic.png" alt="" loading="lazy"><span>原子合金</span></span>
         </div>
     </article>
-    <article id="recipe-oxygen" class="recipe-card" data-type="chemical conversion" data-search="液体酸素 mekanism:oxygen chemical conversion 火打石">
+    <article id="recipe-ingot_bronze-2" class="recipe-card" data-type="metallurgic infusing" data-search="青銅インゴット mekanism:ingot_bronze metallurgic infusing 銅インゴット ×3 #tin 10mb 青銅インゴット ×4">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="mekanism:oxygen">液体酸素 ×10</span>
-        <span class="badge">chemical conversion</span>
+        <span class="recipe-result-name" title="mekanism:ingot_bronze">青銅インゴット ×4</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">metallurgic infusing</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:flint"><img class="mc-icon-sm" src="../assets/icons/minecraft/flint.png" alt="" loading="lazy"><span>火打石</span></span>
+          <span class="item-pill" data-item-id="minecraft:copper_ingot" title="銅インゴット ×3 (#c:ingots/copper)"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span>銅インゴット ×3</span></span><span class="item-pill" data-item-id="#mekanism:tin" title="#tin 10mB (#mekanism:tin)"><span>#tin 10mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:oxygen"><img class="mc-icon-sm" src="../assets/icons/mekanism/oxygen.png" alt="" loading="lazy"><span>液体酸素 ×10</span></span>
+          <span class="item-pill out" data-item-id="mekanism:ingot_bronze" title="青銅インゴット ×4 (mekanism:ingot_bronze)"><img class="mc-icon-sm" src="../assets/icons/mekanism/ingot_bronze.png" alt="" loading="lazy"><span>青銅インゴット ×4</span></span>
         </div>
     </article>
-    <article id="recipe-diamond" class="recipe-card" data-type="chemical conversion" data-search="diamond mekanism:diamond chemical conversion #dusts/diamond">
+    <article id="recipe-alloy_infused" class="recipe-card" data-type="metallurgic infusing" data-search="吹込合金 mekanism:alloy_infused metallurgic infusing 銅インゴット #redstone 10mb 吹込合金">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="mekanism:diamond">Diamond ×10</span>
-        <span class="badge">chemical conversion</span>
+        <span class="recipe-result-name" title="mekanism:alloy_infused">吹込合金</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">metallurgic infusing</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:dusts/diamond"><img class="mc-icon-sm" src="../assets/icons/createaddition/diamond_grit.png" alt="" loading="lazy"><span>#dusts/diamond</span></span>
+          <span class="item-pill" data-item-id="minecraft:copper_ingot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span>銅インゴット</span></span><span class="item-pill" data-item-id="#mekanism:redstone" title="#redstone 10mB (#mekanism:redstone)"><span>#redstone 10mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:diamond"><span>Diamond ×10</span></span>
+          <span class="item-pill out" data-item-id="mekanism:alloy_infused" title="吹込合金 (mekanism:alloy_infused)"><img class="mc-icon-sm" src="../assets/icons/mekanism/alloy_infused.png" alt="" loading="lazy"><span>吹込合金</span></span>
         </div>
     </article>
-    <article id="recipe-silicon" class="recipe-card" data-type="crushing" data-search="シリコン ae2:silicon crushing #sands">
+    <article id="recipe-enriched_iron" class="recipe-card" data-type="metallurgic infusing" data-search="濃縮鉄 mekanism:enriched_iron metallurgic infusing 鉄インゴット #carbon 10mb 濃縮鉄">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="ae2:silicon">シリコン</span>
-        <span class="badge">crushing</span>
+        <span class="recipe-result-name" title="mekanism:enriched_iron">濃縮鉄</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">metallurgic infusing</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:sands"><img class="mc-icon-sm" src="../assets/icons/spectrum/redstone_sand.png" alt="" loading="lazy"><span>#sands</span></span>
+          <span class="item-pill" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット</span></span><span class="item-pill" data-item-id="#mekanism:carbon" title="#carbon 10mB (#mekanism:carbon)"><span>#carbon 10mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="ae2:silicon"><img class="mc-icon-sm" src="../assets/icons/ae2/silicon.png" alt="" loading="lazy"><span>シリコン</span></span>
+          <span class="item-pill out" data-item-id="mekanism:enriched_iron" title="濃縮鉄 (mekanism:enriched_iron)"><img class="mc-icon-sm" src="../assets/icons/mekanism/enriched_iron.png" alt="" loading="lazy"><span>濃縮鉄</span></span>
         </div>
     </article>
-    <article id="recipe-sky_dust" class="recipe-card" data-type="crushing" data-search="スカイストーンダスト ae2:sky_dust crushing スカイストーン">
+    <article id="recipe-enriched_iron-2" class="recipe-card" data-type="metallurgic infusing" data-search="濃縮鉄 mekanism:enriched_iron metallurgic infusing 鉄の粉 等 #carbon 10mb 濃縮鉄">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="ae2:sky_dust">スカイストーンダスト</span>
-        <span class="badge">crushing</span>
+        <span class="recipe-result-name" title="mekanism:enriched_iron">濃縮鉄</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">metallurgic infusing</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="ae2:sky_stone_block"><img class="mc-icon-sm" src="../assets/icons/ae2/sky_stone_block.png" alt="" loading="lazy"><span>スカイストーン</span></span>
+          <span class="item-pill" data-item-id="mekanism:dust_iron" title="鉄の粉 等 (#c:dusts/iron)"><img class="mc-icon-sm" src="../assets/icons/mekanism/dust_iron.png" alt="" loading="lazy"><span>鉄の粉 等</span></span><span class="item-pill" data-item-id="#mekanism:carbon" title="#carbon 10mB (#mekanism:carbon)"><span>#carbon 10mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="ae2:sky_dust"><img class="mc-icon-sm" src="../assets/icons/ae2/sky_dust.png" alt="" loading="lazy"><span>スカイストーンダスト</span></span>
+          <span class="item-pill out" data-item-id="mekanism:enriched_iron" title="濃縮鉄 (mekanism:enriched_iron)"><img class="mc-icon-sm" src="../assets/icons/mekanism/enriched_iron.png" alt="" loading="lazy"><span>濃縮鉄</span></span>
         </div>
     </article>
-    <article id="recipe-ender_dust" class="recipe-card" data-type="crushing" data-search="エンダーダスト ae2:ender_dust crushing エンダーパール">
+    <article id="recipe-dust_netherite" class="recipe-card" data-type="metallurgic infusing" data-search="ネザライトの粉 mekanism:dust_netherite metallurgic infusing netherite scrap ×4 #gold 40mb ネザライトの粉">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="ae2:ender_dust">エンダーダスト</span>
-        <span class="badge">crushing</span>
+        <span class="recipe-result-name" title="mekanism:dust_netherite">ネザライトの粉</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">metallurgic infusing</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:ender_pearl"><img class="mc-icon-sm" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span>エンダーパール</span></span>
+          <span class="item-pill" data-item-id="minecraft:netherite_scrap" title="Netherite Scrap ×4 (minecraft:netherite_scrap)"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_scrap.png" alt="" loading="lazy"><span>Netherite Scrap ×4</span></span><span class="item-pill" data-item-id="#mekanism:gold" title="#gold 40mB (#mekanism:gold)"><span>#gold 40mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="ae2:ender_dust"><img class="mc-icon-sm" src="../assets/icons/ae2/ender_dust.png" alt="" loading="lazy"><span>エンダーダスト</span></span>
+          <span class="item-pill out" data-item-id="mekanism:dust_netherite" title="ネザライトの粉 (mekanism:dust_netherite)"><img class="mc-icon-sm" src="../assets/icons/mekanism/dust_netherite.png" alt="" loading="lazy"><span>ネザライトの粉</span></span>
         </div>
     </article>
-    <article id="recipe-fluix_dust" class="recipe-card" data-type="crushing" data-search="フルーシュダスト ae2:fluix_dust crushing フルーシュの水晶">
+    <article id="recipe-warped_nylium" class="recipe-card" data-type="metallurgic infusing" data-search="warped nylium minecraft:warped_nylium metallurgic infusing crimson nylium #fungi 10mb warped nylium">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="ae2:fluix_dust">フルーシュダスト</span>
-        <span class="badge">crushing</span>
+        <span class="recipe-result-name" title="minecraft:warped_nylium">Warped Nylium</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">metallurgic infusing</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="ae2:fluix_crystal"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_crystal.png" alt="" loading="lazy"><span>フルーシュの水晶</span></span>
+          <span class="item-pill" data-item-id="minecraft:crimson_nylium" title="Crimson Nylium (minecraft:crimson_nylium)"><img class="mc-icon-sm" src="../assets/icons/minecraft/crimson_nylium.png" alt="" loading="lazy"><span>Crimson Nylium</span></span><span class="item-pill" data-item-id="#mekanism:fungi" title="#fungi 10mB (#mekanism:fungi)"><span>#fungi 10mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="ae2:fluix_dust"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_dust.png" alt="" loading="lazy"><span>フルーシュダスト</span></span>
+          <span class="item-pill out" data-item-id="minecraft:warped_nylium" title="Warped Nylium (minecraft:warped_nylium)"><img class="mc-icon-sm" src="../assets/icons/minecraft/warped_nylium.png" alt="" loading="lazy"><span>Warped Nylium</span></span>
         </div>
     </article>
-    <article id="recipe-sand" class="recipe-card" data-type="crushing" data-search="砂 minecraft:sand crushing #gravels">
+    <article id="recipe-crimson_nylium" class="recipe-card" data-type="metallurgic infusing" data-search="crimson nylium minecraft:crimson_nylium metallurgic infusing netherrack #fungi 10mb crimson nylium">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="minecraft:sand">砂</span>
-        <span class="badge">crushing</span>
+        <span class="recipe-result-name" title="minecraft:crimson_nylium">Crimson Nylium</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">metallurgic infusing</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:gravels"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/dusted_gravel.png" alt="" loading="lazy"><span>#gravels</span></span>
+          <span class="item-pill" data-item-id="minecraft:netherrack" title="Netherrack (minecraft:netherrack)"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherrack.png" alt="" loading="lazy"><span>Netherrack</span></span><span class="item-pill" data-item-id="#mekanism:fungi" title="#fungi 10mB (#mekanism:fungi)"><span>#fungi 10mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:sand"><img class="mc-icon-sm" src="../assets/icons/minecraft/sand.png" alt="" loading="lazy"><span>砂</span></span>
+          <span class="item-pill out" data-item-id="minecraft:crimson_nylium" title="Crimson Nylium (minecraft:crimson_nylium)"><img class="mc-icon-sm" src="../assets/icons/minecraft/crimson_nylium.png" alt="" loading="lazy"><span>Crimson Nylium</span></span>
         </div>
     </article>
-    <article id="recipe-sand-2" class="recipe-card" data-type="crushing" data-search="砂 minecraft:sand crushing #sandstone/uncolored blocks">
+    <article id="recipe-alloy_reinforced" class="recipe-card" data-type="metallurgic infusing" data-search="強化合金 mekanism:alloy_reinforced metallurgic infusing 吹込合金 等 #diamond 20mb 強化合金">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="minecraft:sand">砂 ×2</span>
-        <span class="badge">crushing</span>
+        <span class="recipe-result-name" title="mekanism:alloy_reinforced">強化合金</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">metallurgic infusing</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:sandstone/uncolored_blocks"><img class="mc-icon-sm" src="../assets/icons/yungscavebiomes/brittle_sandstone.png" alt="" loading="lazy"><span>#sandstone/uncolored blocks</span></span>
+          <span class="item-pill" data-item-id="mekanism:alloy_infused" title="吹込合金 等 (#mekanism:alloys/infused)"><img class="mc-icon-sm" src="../assets/icons/mekanism/alloy_infused.png" alt="" loading="lazy"><span>吹込合金 等</span></span><span class="item-pill" data-item-id="#mekanism:diamond" title="#diamond 20mB (#mekanism:diamond)"><span>#diamond 20mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:sand"><img class="mc-icon-sm" src="../assets/icons/minecraft/sand.png" alt="" loading="lazy"><span>砂 ×2</span></span>
+          <span class="item-pill out" data-item-id="mekanism:alloy_reinforced" title="強化合金 (mekanism:alloy_reinforced)"><img class="mc-icon-sm" src="../assets/icons/mekanism/alloy_reinforced.png" alt="" loading="lazy"><span>強化合金</span></span>
         </div>
     </article>
-    <article id="recipe-tuff" class="recipe-card" data-type="crushing" data-search="tuff minecraft:tuff crushing polished tuff">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="minecraft:tuff">Tuff</span>
-        <span class="badge">crushing</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="minecraft:polished_tuff"><img class="mc-icon-sm" src="../assets/icons/minecraft/polished_tuff.png" alt="" loading="lazy"><span>Polished Tuff</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:tuff"><img class="mc-icon-sm" src="../assets/icons/minecraft/tuff.png" alt="" loading="lazy"><span>Tuff</span></span>
-        </div>
-    </article>
-    <article id="recipe-stone" class="recipe-card" data-type="crushing" data-search="石 minecraft:stone crushing cracked stone bricks">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="minecraft:stone">石</span>
-        <span class="badge">crushing</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="minecraft:cracked_stone_bricks"><img class="mc-icon-sm" src="../assets/icons/minecraft/cracked_stone_bricks.png" alt="" loading="lazy"><span>Cracked Stone Bricks</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:stone"><img class="mc-icon-sm" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span>石</span></span>
-        </div>
-    </article>
-    <article id="recipe-quartz_block" class="recipe-card" data-type="crushing" data-search="ケルタスクォーツブロック ae2:quartz_block crushing ケルタスクォーツの柱ブロック">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="ae2:quartz_block">ケルタスクォーツブロック</span>
-        <span class="badge">crushing</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="ae2:quartz_pillar"><img class="mc-icon-sm" src="../assets/icons/ae2/quartz_pillar.png" alt="" loading="lazy"><span>ケルタスクォーツの柱ブロック</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="ae2:quartz_block"><img class="mc-icon-sm" src="../assets/icons/ae2/quartz_block.png" alt="" loading="lazy"><span>ケルタスクォーツブロック</span></span>
-        </div>
-    </article>
-    <article id="recipe-gravel" class="recipe-card" data-type="crushing" data-search="gravel minecraft:gravel crushing #cobblestones/normal">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="minecraft:gravel">Gravel</span>
-        <span class="badge">crushing</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="#c:cobblestones/normal"><img class="mc-icon-sm" src="../assets/icons/the_bumblezone/sugar_infused_cobblestone.png" alt="" loading="lazy"><span>#cobblestones/normal</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:gravel"><img class="mc-icon-sm" src="../assets/icons/minecraft/gravel.png" alt="" loading="lazy"><span>Gravel</span></span>
-        </div>
-    </article>
-    <article id="recipe-string" class="recipe-card" data-type="crushing" data-search="糸 minecraft:string crushing 任意の羊毛">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="minecraft:string">糸 ×4</span>
-        <span class="badge">crushing</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="#minecraft:wool"><img class="mc-icon-sm" src="../assets/icons/minecraft/white_wool.png" alt="" loading="lazy"><span>任意の羊毛</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:string"><img class="mc-icon-sm" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span>糸 ×4</span></span>
-        </div>
-    </article>
-    <article id="recipe-bio_fuel-2" class="recipe-card" data-type="crushing" data-search="バイオ燃料 mekanism:bio_fuel crushing リンゴ">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="mekanism:bio_fuel">バイオ燃料 ×2</span>
-        <span class="badge">crushing</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="minecraft:apple"><img class="mc-icon-sm" src="../assets/icons/minecraft/apple.png" alt="" loading="lazy"><span>リンゴ</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:bio_fuel"><img class="mc-icon-sm" src="../assets/icons/mekanism/bio_fuel.png" alt="" loading="lazy"><span>バイオ燃料 ×2</span></span>
-        </div>
-    </article>
-    <article id="recipe-bio_fuel-3" class="recipe-card" data-type="crushing" data-search="バイオ燃料 mekanism:bio_fuel crushing baked potato">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="mekanism:bio_fuel">バイオ燃料 ×2</span>
-        <span class="badge">crushing</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="minecraft:baked_potato"><img class="mc-icon-sm" src="../assets/icons/minecraft/baked_potato.png" alt="" loading="lazy"><span>Baked Potato</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:bio_fuel"><img class="mc-icon-sm" src="../assets/icons/mekanism/bio_fuel.png" alt="" loading="lazy"><span>バイオ燃料 ×2</span></span>
-        </div>
-    </article>
-    <article id="recipe-silicon-2" class="recipe-card" data-type="enriching" data-search="シリコン ae2:silicon enriching ケルタスクォーツダスト">
+    <article id="recipe-silicon" class="recipe-card" data-type="enriching" data-search="シリコン ae2:silicon enriching ケルタスクォーツダスト シリコン ×2">
       <div class="recipe-head">
         <span class="recipe-result-name" title="ae2:silicon">シリコン ×2</span>
-        <span class="badge">enriching</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">enriching</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="ae2:certus_quartz_dust"><img class="mc-icon-sm" src="../assets/icons/ae2/certus_quartz_dust.png" alt="" loading="lazy"><span>ケルタスクォーツダスト</span></span>
+          <span class="item-pill" data-item-id="ae2:certus_quartz_dust" title="ケルタスクォーツダスト (ae2:certus_quartz_dust)"><img class="mc-icon-sm" src="../assets/icons/ae2/certus_quartz_dust.png" alt="" loading="lazy"><span>ケルタスクォーツダスト</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="ae2:silicon"><img class="mc-icon-sm" src="../assets/icons/ae2/silicon.png" alt="" loading="lazy"><span>シリコン ×2</span></span>
+          <span class="item-pill out" data-item-id="ae2:silicon" title="シリコン ×2 (ae2:silicon)"><img class="mc-icon-sm" src="../assets/icons/ae2/silicon.png" alt="" loading="lazy"><span>シリコン ×2</span></span>
         </div>
     </article>
-    <article id="recipe-salt" class="recipe-card" data-type="enriching" data-search="塩 mekanism:salt enriching 塩ブロック">
+    <article id="recipe-salt" class="recipe-card" data-type="enriching" data-search="塩 mekanism:salt enriching 塩ブロック 塩 ×4">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekanism:salt">塩 ×4</span>
-        <span class="badge">enriching</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">enriching</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="mekanism:block_salt"><img class="mc-icon-sm" src="../assets/icons/mekanism/block_salt.png" alt="" loading="lazy"><span>塩ブロック</span></span>
+          <span class="item-pill" data-item-id="mekanism:block_salt" title="塩ブロック (mekanism:block_salt)"><img class="mc-icon-sm" src="../assets/icons/mekanism/block_salt.png" alt="" loading="lazy"><span>塩ブロック</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:salt"><img class="mc-icon-sm" src="../assets/icons/mekanism/salt.png" alt="" loading="lazy"><span>塩 ×4</span></span>
+          <span class="item-pill out" data-item-id="mekanism:salt" title="塩 ×4 (mekanism:salt)"><img class="mc-icon-sm" src="../assets/icons/mekanism/salt.png" alt="" loading="lazy"><span>塩 ×4</span></span>
         </div>
     </article>
-    <article id="recipe-clay" class="recipe-card" data-type="enriching" data-search="clay minecraft:clay enriching mud">
+    <article id="recipe-clay" class="recipe-card" data-type="enriching" data-search="clay minecraft:clay enriching mud clay">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:clay">Clay</span>
-        <span class="badge">enriching</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">enriching</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:mud"><img class="mc-icon-sm" src="../assets/icons/minecraft/mud.png" alt="" loading="lazy"><span>Mud</span></span>
+          <span class="item-pill" data-item-id="minecraft:mud" title="Mud (minecraft:mud)"><img class="mc-icon-sm" src="../assets/icons/minecraft/mud.png" alt="" loading="lazy"><span>Mud</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:clay"><img class="mc-icon-sm" src="../assets/icons/minecraft/clay.png" alt="" loading="lazy"><span>Clay</span></span>
+          <span class="item-pill out" data-item-id="minecraft:clay" title="Clay (minecraft:clay)"><img class="mc-icon-sm" src="../assets/icons/minecraft/clay.png" alt="" loading="lazy"><span>Clay</span></span>
         </div>
     </article>
-    <article id="recipe-coal" class="recipe-card" data-type="enriching" data-search="石炭 minecraft:coal enriching #dusts/coal">
+    <article id="recipe-coal" class="recipe-card" data-type="enriching" data-search="石炭 minecraft:coal enriching 石炭の粉 等 石炭">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:coal">石炭</span>
-        <span class="badge">enriching</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">enriching</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:dusts/coal"><img class="mc-icon-sm" src="../assets/icons/mekanism/dust_coal.png" alt="" loading="lazy"><span>#dusts/coal</span></span>
+          <span class="item-pill" data-item-id="mekanism:dust_coal" title="石炭の粉 等 (#c:dusts/coal)"><img class="mc-icon-sm" src="../assets/icons/mekanism/dust_coal.png" alt="" loading="lazy"><span>石炭の粉 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:coal"><img class="mc-icon-sm" src="../assets/icons/minecraft/coal.png" alt="" loading="lazy"><span>石炭</span></span>
+          <span class="item-pill out" data-item-id="minecraft:coal" title="石炭 (minecraft:coal)"><img class="mc-icon-sm" src="../assets/icons/minecraft/coal.png" alt="" loading="lazy"><span>石炭</span></span>
         </div>
     </article>
-    <article id="recipe-coal-2" class="recipe-card" data-type="enriching" data-search="石炭 minecraft:coal enriching #ores/coal">
+    <article id="recipe-coal-2" class="recipe-card" data-type="enriching" data-search="石炭 minecraft:coal enriching #ores/coal 石炭 ×2">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:coal">石炭 ×2</span>
-        <span class="badge">enriching</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">enriching</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:ores/coal"><span>#ores/coal</span></span>
+          <span class="item-pill" data-item-id="#c:ores/coal" title="#ores/coal (#c:ores/coal)"><span>#ores/coal</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:coal"><img class="mc-icon-sm" src="../assets/icons/minecraft/coal.png" alt="" loading="lazy"><span>石炭 ×2</span></span>
+          <span class="item-pill out" data-item-id="minecraft:coal" title="石炭 ×2 (minecraft:coal)"><img class="mc-icon-sm" src="../assets/icons/minecraft/coal.png" alt="" loading="lazy"><span>石炭 ×2</span></span>
         </div>
     </article>
-    <article id="recipe-tuff-2" class="recipe-card" data-type="enriching" data-search="tuff minecraft:tuff enriching chiseled tuff">
+    <article id="recipe-tuff" class="recipe-card" data-type="enriching" data-search="tuff minecraft:tuff enriching chiseled tuff tuff">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:tuff">Tuff</span>
-        <span class="badge">enriching</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">enriching</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:chiseled_tuff"><img class="mc-icon-sm" src="../assets/icons/minecraft/chiseled_tuff.png" alt="" loading="lazy"><span>Chiseled Tuff</span></span>
+          <span class="item-pill" data-item-id="minecraft:chiseled_tuff" title="Chiseled Tuff (minecraft:chiseled_tuff)"><img class="mc-icon-sm" src="../assets/icons/minecraft/chiseled_tuff.png" alt="" loading="lazy"><span>Chiseled Tuff</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:tuff"><img class="mc-icon-sm" src="../assets/icons/minecraft/tuff.png" alt="" loading="lazy"><span>Tuff</span></span>
+          <span class="item-pill out" data-item-id="minecraft:tuff" title="Tuff (minecraft:tuff)"><img class="mc-icon-sm" src="../assets/icons/minecraft/tuff.png" alt="" loading="lazy"><span>Tuff</span></span>
         </div>
     </article>
-    <article id="recipe-flint" class="recipe-card" data-type="enriching" data-search="火打石 minecraft:flint enriching #gravels">
+    <article id="recipe-flint" class="recipe-card" data-type="enriching" data-search="火打石 minecraft:flint enriching 塵の砂利 等 火打石">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:flint">火打石</span>
-        <span class="badge">enriching</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">enriching</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:gravels"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/dusted_gravel.png" alt="" loading="lazy"><span>#gravels</span></span>
+          <span class="item-pill" data-item-id="eternal_starlight:dusted_gravel" title="塵の砂利 等 (#c:gravels)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/dusted_gravel.png" alt="" loading="lazy"><span>塵の砂利 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:flint"><img class="mc-icon-sm" src="../assets/icons/minecraft/flint.png" alt="" loading="lazy"><span>火打石</span></span>
+          <span class="item-pill out" data-item-id="minecraft:flint" title="火打石 (minecraft:flint)"><img class="mc-icon-sm" src="../assets/icons/minecraft/flint.png" alt="" loading="lazy"><span>火打石</span></span>
         </div>
     </article>
-    <article id="recipe-flint-2" class="recipe-card" data-type="enriching" data-search="火打石 minecraft:flint enriching #gunpowders">
+    <article id="recipe-flint-2" class="recipe-card" data-type="enriching" data-search="火打石 minecraft:flint enriching #gunpowders 火打石">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:flint">火打石</span>
-        <span class="badge">enriching</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">enriching</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:gunpowders"><span>#gunpowders</span></span>
+          <span class="item-pill" data-item-id="#c:gunpowders" title="#gunpowders (#c:gunpowders)"><span>#gunpowders</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:flint"><img class="mc-icon-sm" src="../assets/icons/minecraft/flint.png" alt="" loading="lazy"><span>火打石</span></span>
+          <span class="item-pill out" data-item-id="minecraft:flint" title="火打石 (minecraft:flint)"><img class="mc-icon-sm" src="../assets/icons/minecraft/flint.png" alt="" loading="lazy"><span>火打石</span></span>
         </div>
     </article>
-    <article id="recipe-stone-2" class="recipe-card" data-type="enriching" data-search="石 minecraft:stone enriching 苔むした石">
+    <article id="recipe-stone" class="recipe-card" data-type="enriching" data-search="石 minecraft:stone enriching 苔むした石 石">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:stone">石</span>
-        <span class="badge">enriching</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">enriching</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="biomeswevegone:mossy_stone"><img class="mc-icon-sm" src="../assets/icons/biomeswevegone/mossy_stone.png" alt="" loading="lazy"><span>苔むした石</span></span>
+          <span class="item-pill" data-item-id="biomeswevegone:mossy_stone" title="苔むした石 (biomeswevegone:mossy_stone)"><img class="mc-icon-sm" src="../assets/icons/biomeswevegone/mossy_stone.png" alt="" loading="lazy"><span>苔むした石</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:stone"><img class="mc-icon-sm" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span>石</span></span>
+          <span class="item-pill out" data-item-id="minecraft:stone" title="石 (minecraft:stone)"><img class="mc-icon-sm" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span>石</span></span>
         </div>
     </article>
-    <article id="recipe-quartz_block-2" class="recipe-card" data-type="enriching" data-search="ケルタスクォーツブロック ae2:quartz_block enriching 模様入りのケルタスクォーツブロック">
+    <article id="recipe-quartz_block" class="recipe-card" data-type="enriching" data-search="ケルタスクォーツブロック ae2:quartz_block enriching 模様入りのケルタスクォーツブロック ケルタスクォーツブロック">
       <div class="recipe-head">
         <span class="recipe-result-name" title="ae2:quartz_block">ケルタスクォーツブロック</span>
-        <span class="badge">enriching</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">enriching</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="ae2:chiseled_quartz_block"><img class="mc-icon-sm" src="../assets/icons/ae2/chiseled_quartz_block.png" alt="" loading="lazy"><span>模様入りのケルタスクォーツブロック</span></span>
+          <span class="item-pill" data-item-id="ae2:chiseled_quartz_block" title="模様入りのケルタスクォーツブロック (ae2:chiseled_quartz_block)"><img class="mc-icon-sm" src="../assets/icons/ae2/chiseled_quartz_block.png" alt="" loading="lazy"><span>模様入りのケルタスクォーツブロック</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="ae2:quartz_block"><img class="mc-icon-sm" src="../assets/icons/ae2/quartz_block.png" alt="" loading="lazy"><span>ケルタスクォーツブロック</span></span>
+          <span class="item-pill out" data-item-id="ae2:quartz_block" title="ケルタスクォーツブロック (ae2:quartz_block)"><img class="mc-icon-sm" src="../assets/icons/ae2/quartz_block.png" alt="" loading="lazy"><span>ケルタスクォーツブロック</span></span>
         </div>
     </article>
-    <article id="recipe-gravel-2" class="recipe-card" data-type="enriching" data-search="gravel minecraft:gravel enriching #sands">
+    <article id="recipe-gravel" class="recipe-card" data-type="enriching" data-search="gravel minecraft:gravel enriching レッドストーンの砂 等 gravel">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:gravel">Gravel</span>
-        <span class="badge">enriching</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">enriching</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:sands"><img class="mc-icon-sm" src="../assets/icons/spectrum/redstone_sand.png" alt="" loading="lazy"><span>#sands</span></span>
+          <span class="item-pill" data-item-id="spectrum:redstone_sand" title="レッドストーンの砂 等 (#c:sands)"><img class="mc-icon-sm" src="../assets/icons/spectrum/redstone_sand.png" alt="" loading="lazy"><span>レッドストーンの砂 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:gravel"><img class="mc-icon-sm" src="../assets/icons/minecraft/gravel.png" alt="" loading="lazy"><span>Gravel</span></span>
+          <span class="item-pill out" data-item-id="minecraft:gravel" title="Gravel (minecraft:gravel)"><img class="mc-icon-sm" src="../assets/icons/minecraft/gravel.png" alt="" loading="lazy"><span>Gravel</span></span>
         </div>
     </article>
-    <article id="recipe-quartz" class="recipe-card" data-type="enriching" data-search="ネザークォーツ minecraft:quartz enriching #dusts/quartz">
+    <article id="recipe-quartz" class="recipe-card" data-type="enriching" data-search="ネザークォーツ minecraft:quartz enriching quartz block ネザークォーツ ×4">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:quartz">ネザークォーツ ×4</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">enriching</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:quartz_block" title="Quartz Block (minecraft:quartz_block)"><img class="mc-icon-sm" src="../assets/icons/minecraft/quartz_block.png" alt="" loading="lazy"><span>Quartz Block</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:quartz" title="ネザークォーツ ×4 (minecraft:quartz)"><img class="mc-icon-sm" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span>ネザークォーツ ×4</span></span>
+        </div>
+    </article>
+    <article id="recipe-quartz-2" class="recipe-card" data-type="enriching" data-search="ネザークォーツ minecraft:quartz enriching ネザークォーツの粉 等 ネザークォーツ">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:quartz">ネザークォーツ</span>
-        <span class="badge">enriching</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">enriching</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:dusts/quartz"><img class="mc-icon-sm" src="../assets/icons/mekanism/dust_quartz.png" alt="" loading="lazy"><span>#dusts/quartz</span></span>
+          <span class="item-pill" data-item-id="mekanism:dust_quartz" title="ネザークォーツの粉 等 (#c:dusts/quartz)"><img class="mc-icon-sm" src="../assets/icons/mekanism/dust_quartz.png" alt="" loading="lazy"><span>ネザークォーツの粉 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:quartz"><img class="mc-icon-sm" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span>ネザークォーツ</span></span>
+          <span class="item-pill out" data-item-id="minecraft:quartz" title="ネザークォーツ (minecraft:quartz)"><img class="mc-icon-sm" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span>ネザークォーツ</span></span>
         </div>
     </article>
-    <article id="recipe-quartz-2" class="recipe-card" data-type="enriching" data-search="ネザークォーツ minecraft:quartz enriching #ores/quartz">
+    <article id="recipe-string" class="recipe-card" data-type="enriching" data-search="糸 minecraft:string enriching cobweb 糸 ×9">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="minecraft:quartz">ネザークォーツ ×2</span>
-        <span class="badge">enriching</span>
+        <span class="recipe-result-name" title="minecraft:string">糸 ×9</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">enriching</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:ores/quartz"><img class="mc-icon-sm" src="../assets/icons/minecraft/nether_quartz_ore.png" alt="" loading="lazy"><span>#ores/quartz</span></span>
+          <span class="item-pill" data-item-id="minecraft:cobweb" title="Cobweb (minecraft:cobweb)"><img class="mc-icon-sm" src="../assets/icons/minecraft/cobweb.png" alt="" loading="lazy"><span>Cobweb</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:quartz"><img class="mc-icon-sm" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span>ネザークォーツ ×2</span></span>
+          <span class="item-pill out" data-item-id="minecraft:string" title="糸 ×9 (minecraft:string)"><img class="mc-icon-sm" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span>糸 ×9</span></span>
         </div>
     </article>
-    <article id="recipe-brine" class="recipe-card" data-type="evaporating" data-search="塩水 mekanism:brine evaporating #water">
+    <article id="recipe-dust_tin" class="recipe-card" data-type="enriching" data-search="錫の粉 mekanism:dust_tin enriching 汚れた錫の粉 等 錫の粉">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="mekanism:brine">塩水</span>
-        <span class="badge">evaporating</span>
+        <span class="recipe-result-name" title="mekanism:dust_tin">錫の粉</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">enriching</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#minecraft:water"><img class="mc-icon-sm" src="../assets/icons/minecraft/water.png" alt="" loading="lazy"><span>#water</span></span>
+          <span class="item-pill" data-item-id="mekanism:dirty_dust_tin" title="汚れた錫の粉 等 (#c:dirty_dusts/tin)"><img class="mc-icon-sm" src="../assets/icons/mekanism/dirty_dust_tin.png" alt="" loading="lazy"><span>汚れた錫の粉 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:brine"><img class="mc-icon-sm" src="../assets/icons/mekanism/brine.png" alt="" loading="lazy"><span>塩水</span></span>
+          <span class="item-pill out" data-item-id="mekanism:dust_tin" title="錫の粉 (mekanism:dust_tin)"><img class="mc-icon-sm" src="../assets/icons/mekanism/dust_tin.png" alt="" loading="lazy"><span>錫の粉</span></span>
         </div>
     </article>
-    <article id="recipe-lithium" class="recipe-card" data-type="evaporating" data-search="液体リチウム mekanism:lithium evaporating #brine">
+    <article id="recipe-dust_tin-2" class="recipe-card" data-type="enriching" data-search="錫の粉 mekanism:dust_tin enriching 錫鉱石 等 錫の粉 ×2">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="mekanism:lithium">液体リチウム</span>
-        <span class="badge">evaporating</span>
+        <span class="recipe-result-name" title="mekanism:dust_tin">錫の粉 ×2</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">enriching</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:brine"><img class="mc-icon-sm" src="../assets/icons/mekanism/brine.png" alt="" loading="lazy"><span>#brine</span></span>
+          <span class="item-pill" data-item-id="mekanism:tin_ore" title="錫鉱石 等 (#c:ores/tin)"><img class="mc-icon-sm" src="../assets/icons/mekanism/tin_ore.png" alt="" loading="lazy"><span>錫鉱石 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:lithium"><img class="mc-icon-sm" src="../assets/icons/mekanism/lithium.png" alt="" loading="lazy"><span>液体リチウム</span></span>
+          <span class="item-pill out" data-item-id="mekanism:dust_tin" title="錫の粉 ×2 (mekanism:dust_tin)"><img class="mc-icon-sm" src="../assets/icons/mekanism/dust_tin.png" alt="" loading="lazy"><span>錫の粉 ×2</span></span>
         </div>
     </article>
-    <article id="recipe-bio-3" class="recipe-card" data-type="oxidizing" data-search="bio mekanism:bio oxidizing #fuels/bio">
+    <article id="recipe-silicon-2" class="recipe-card" data-type="crushing" data-search="シリコン ae2:silicon crushing レッドストーンの砂 等 シリコン">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="mekanism:bio">Bio ×5</span>
-        <span class="badge">oxidizing</span>
+        <span class="recipe-result-name" title="ae2:silicon">シリコン</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">crushing</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:fuels/bio"><img class="mc-icon-sm" src="../assets/icons/createaddition/biomass.png" alt="" loading="lazy"><span>#fuels/bio</span></span>
+          <span class="item-pill" data-item-id="spectrum:redstone_sand" title="レッドストーンの砂 等 (#c:sands)"><img class="mc-icon-sm" src="../assets/icons/spectrum/redstone_sand.png" alt="" loading="lazy"><span>レッドストーンの砂 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:bio"><img class="mc-icon-sm" src="../assets/icons/mekanism/bio.png" alt="" loading="lazy"><span>Bio ×5</span></span>
+          <span class="item-pill out" data-item-id="ae2:silicon" title="シリコン (ae2:silicon)"><img class="mc-icon-sm" src="../assets/icons/ae2/silicon.png" alt="" loading="lazy"><span>シリコン</span></span>
         </div>
     </article>
-    <article id="recipe-bio-4" class="recipe-card" data-type="oxidizing" data-search="bio mekanism:bio oxidizing #fuels/block/bio">
+    <article id="recipe-sky_dust" class="recipe-card" data-type="crushing" data-search="スカイストーンダスト ae2:sky_dust crushing スカイストーン スカイストーンダスト">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="mekanism:bio">Bio ×45</span>
-        <span class="badge">oxidizing</span>
+        <span class="recipe-result-name" title="ae2:sky_dust">スカイストーンダスト</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">crushing</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:fuels/block/bio"><img class="mc-icon-sm" src="../assets/icons/mekanism/block_bio_fuel.png" alt="" loading="lazy"><span>#fuels/block/bio</span></span>
+          <span class="item-pill" data-item-id="ae2:sky_stone_block" title="スカイストーン (ae2:sky_stone_block)"><img class="mc-icon-sm" src="../assets/icons/ae2/sky_stone_block.png" alt="" loading="lazy"><span>スカイストーン</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:bio"><img class="mc-icon-sm" src="../assets/icons/mekanism/bio.png" alt="" loading="lazy"><span>Bio ×45</span></span>
+          <span class="item-pill out" data-item-id="ae2:sky_dust" title="スカイストーンダスト (ae2:sky_dust)"><img class="mc-icon-sm" src="../assets/icons/ae2/sky_dust.png" alt="" loading="lazy"><span>スカイストーンダスト</span></span>
         </div>
     </article>
-    <article id="recipe-tin-3" class="recipe-card" data-type="oxidizing" data-search="tin mekanism:tin oxidizing #dusts/tin">
+    <article id="recipe-ender_dust" class="recipe-card" data-type="crushing" data-search="エンダーダスト ae2:ender_dust crushing エンダーパール エンダーダスト">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="mekanism:tin">Tin ×10</span>
-        <span class="badge">oxidizing</span>
+        <span class="recipe-result-name" title="ae2:ender_dust">エンダーダスト</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">crushing</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:dusts/tin"><img class="mc-icon-sm" src="../assets/icons/mekanism/dust_tin.png" alt="" loading="lazy"><span>#dusts/tin</span></span>
+          <span class="item-pill" data-item-id="minecraft:ender_pearl" title="エンダーパール (minecraft:ender_pearl)"><img class="mc-icon-sm" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span>エンダーパール</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:tin"><span>Tin ×10</span></span>
+          <span class="item-pill out" data-item-id="ae2:ender_dust" title="エンダーダスト (ae2:ender_dust)"><img class="mc-icon-sm" src="../assets/icons/ae2/ender_dust.png" alt="" loading="lazy"><span>エンダーダスト</span></span>
         </div>
     </article>
-    <article id="recipe-tin-4" class="recipe-card" data-type="oxidizing" data-search="tin mekanism:tin oxidizing #enriched/tin">
+    <article id="recipe-fluix_dust" class="recipe-card" data-type="crushing" data-search="フルーシュダスト ae2:fluix_dust crushing フルーシュの水晶 フルーシュダスト">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="mekanism:tin">Tin ×80</span>
-        <span class="badge">oxidizing</span>
+        <span class="recipe-result-name" title="ae2:fluix_dust">フルーシュダスト</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">crushing</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#mekanism:enriched/tin"><img class="mc-icon-sm" src="../assets/icons/mekanism/enriched_tin.png" alt="" loading="lazy"><span>#enriched/tin</span></span>
+          <span class="item-pill" data-item-id="ae2:fluix_crystal" title="フルーシュの水晶 (ae2:fluix_crystal)"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_crystal.png" alt="" loading="lazy"><span>フルーシュの水晶</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:tin"><span>Tin ×80</span></span>
+          <span class="item-pill out" data-item-id="ae2:fluix_dust" title="フルーシュダスト (ae2:fluix_dust)"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_dust.png" alt="" loading="lazy"><span>フルーシュダスト</span></span>
         </div>
     </article>
-    <article id="recipe-gold-3" class="recipe-card" data-type="oxidizing" data-search="gold mekanism:gold oxidizing #dusts/gold">
+    <article id="recipe-sand" class="recipe-card" data-type="crushing" data-search="砂 minecraft:sand crushing 塵の砂利 等 砂">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="mekanism:gold">Gold ×10</span>
-        <span class="badge">oxidizing</span>
+        <span class="recipe-result-name" title="minecraft:sand">砂</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">crushing</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:dusts/gold"><img class="mc-icon-sm" src="../assets/icons/mekanism/dust_gold.png" alt="" loading="lazy"><span>#dusts/gold</span></span>
+          <span class="item-pill" data-item-id="eternal_starlight:dusted_gravel" title="塵の砂利 等 (#c:gravels)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/dusted_gravel.png" alt="" loading="lazy"><span>塵の砂利 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:gold"><span>Gold ×10</span></span>
+          <span class="item-pill out" data-item-id="minecraft:sand" title="砂 (minecraft:sand)"><img class="mc-icon-sm" src="../assets/icons/minecraft/sand.png" alt="" loading="lazy"><span>砂</span></span>
         </div>
     </article>
-    <article id="recipe-gold-4" class="recipe-card" data-type="oxidizing" data-search="gold mekanism:gold oxidizing #enriched/gold">
+    <article id="recipe-sand-2" class="recipe-card" data-type="crushing" data-search="砂 minecraft:sand crushing 脆い砂岩 等 砂 ×2">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="mekanism:gold">Gold ×80</span>
-        <span class="badge">oxidizing</span>
+        <span class="recipe-result-name" title="minecraft:sand">砂 ×2</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">crushing</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#mekanism:enriched/gold"><img class="mc-icon-sm" src="../assets/icons/mekanism/enriched_gold.png" alt="" loading="lazy"><span>#enriched/gold</span></span>
+          <span class="item-pill" data-item-id="yungscavebiomes:brittle_sandstone" title="脆い砂岩 等 (#c:sandstone/uncolored_blocks)"><img class="mc-icon-sm" src="../assets/icons/yungscavebiomes/brittle_sandstone.png" alt="" loading="lazy"><span>脆い砂岩 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:gold"><span>Gold ×80</span></span>
+          <span class="item-pill out" data-item-id="minecraft:sand" title="砂 ×2 (minecraft:sand)"><img class="mc-icon-sm" src="../assets/icons/minecraft/sand.png" alt="" loading="lazy"><span>砂 ×2</span></span>
         </div>
     </article>
-    <article id="recipe-brine-2" class="recipe-card" data-type="oxidizing" data-search="塩水 mekanism:brine oxidizing #dusts/salt">
+    <article id="recipe-tuff-2" class="recipe-card" data-type="crushing" data-search="tuff minecraft:tuff crushing polished tuff tuff">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="mekanism:brine">塩水 ×15</span>
-        <span class="badge">oxidizing</span>
+        <span class="recipe-result-name" title="minecraft:tuff">Tuff</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">crushing</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:dusts/salt"><img class="mc-icon-sm" src="../assets/icons/mekanism/salt.png" alt="" loading="lazy"><span>#dusts/salt</span></span>
+          <span class="item-pill" data-item-id="minecraft:polished_tuff" title="Polished Tuff (minecraft:polished_tuff)"><img class="mc-icon-sm" src="../assets/icons/minecraft/polished_tuff.png" alt="" loading="lazy"><span>Polished Tuff</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:brine"><img class="mc-icon-sm" src="../assets/icons/mekanism/brine.png" alt="" loading="lazy"><span>塩水 ×15</span></span>
+          <span class="item-pill out" data-item-id="minecraft:tuff" title="Tuff (minecraft:tuff)"><img class="mc-icon-sm" src="../assets/icons/minecraft/tuff.png" alt="" loading="lazy"><span>Tuff</span></span>
         </div>
     </article>
-    <article id="recipe-carbon-4" class="recipe-card" data-type="oxidizing" data-search="carbon mekanism:carbon oxidizing #storage blocks/charcoal">
+    <article id="recipe-stone-2" class="recipe-card" data-type="crushing" data-search="石 minecraft:stone crushing cracked stone bricks 石">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="mekanism:carbon">Carbon ×180</span>
-        <span class="badge">oxidizing</span>
+        <span class="recipe-result-name" title="minecraft:stone">石</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">crushing</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:storage_blocks/charcoal"><img class="mc-icon-sm" src="../assets/icons/justdirethings/charcoal.png" alt="" loading="lazy"><span>#storage blocks/charcoal</span></span>
+          <span class="item-pill" data-item-id="minecraft:cracked_stone_bricks" title="Cracked Stone Bricks (minecraft:cracked_stone_bricks)"><img class="mc-icon-sm" src="../assets/icons/minecraft/cracked_stone_bricks.png" alt="" loading="lazy"><span>Cracked Stone Bricks</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:carbon"><span>Carbon ×180</span></span>
+          <span class="item-pill out" data-item-id="minecraft:stone" title="石 (minecraft:stone)"><img class="mc-icon-sm" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span>石</span></span>
         </div>
     </article>
-    <article id="recipe-carbon-5" class="recipe-card" data-type="oxidizing" data-search="carbon mekanism:carbon oxidizing #storage blocks/coal">
+    <article id="recipe-quartz_block-2" class="recipe-card" data-type="crushing" data-search="ケルタスクォーツブロック ae2:quartz_block crushing ケルタスクォーツの柱ブロック ケルタスクォーツブロック">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="mekanism:carbon">Carbon ×90</span>
-        <span class="badge">oxidizing</span>
+        <span class="recipe-result-name" title="ae2:quartz_block">ケルタスクォーツブロック</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">crushing</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:storage_blocks/coal"><img class="mc-icon-sm" src="../assets/icons/minecraft/coal_block.png" alt="" loading="lazy"><span>#storage blocks/coal</span></span>
+          <span class="item-pill" data-item-id="ae2:quartz_pillar" title="ケルタスクォーツの柱ブロック (ae2:quartz_pillar)"><img class="mc-icon-sm" src="../assets/icons/ae2/quartz_pillar.png" alt="" loading="lazy"><span>ケルタスクォーツの柱ブロック</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:carbon"><span>Carbon ×90</span></span>
+          <span class="item-pill out" data-item-id="ae2:quartz_block" title="ケルタスクォーツブロック (ae2:quartz_block)"><img class="mc-icon-sm" src="../assets/icons/ae2/quartz_block.png" alt="" loading="lazy"><span>ケルタスクォーツブロック</span></span>
         </div>
     </article>
-    <article id="recipe-carbon-6" class="recipe-card" data-type="oxidizing" data-search="carbon mekanism:carbon oxidizing #enriched/carbon">
+    <article id="recipe-basalt" class="recipe-card" data-type="crushing" data-search="basalt minecraft:basalt crushing 玄武岩の柱 basalt">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="mekanism:carbon">Carbon ×80</span>
-        <span class="badge">oxidizing</span>
+        <span class="recipe-result-name" title="minecraft:basalt">Basalt</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">crushing</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#mekanism:enriched/carbon"><img class="mc-icon-sm" src="../assets/icons/mekanism/enriched_carbon.png" alt="" loading="lazy"><span>#enriched/carbon</span></span>
+          <span class="item-pill" data-item-id="minecraft:polished_basalt" title="玄武岩の柱 (minecraft:polished_basalt)"><img class="mc-icon-sm" src="../assets/icons/minecraft/polished_basalt.png" alt="" loading="lazy"><span>玄武岩の柱</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:carbon"><span>Carbon ×80</span></span>
+          <span class="item-pill out" data-item-id="minecraft:basalt" title="Basalt (minecraft:basalt)"><img class="mc-icon-sm" src="../assets/icons/minecraft/basalt.png" alt="" loading="lazy"><span>Basalt</span></span>
         </div>
     </article>
-    <article id="recipe-diamond-2" class="recipe-card" data-type="oxidizing" data-search="diamond mekanism:diamond oxidizing #dusts/diamond">
+    <article id="recipe-gravel-2" class="recipe-card" data-type="crushing" data-search="gravel minecraft:gravel crushing 糖の染み込んだ丸石 等 gravel">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="mekanism:diamond">Diamond ×10</span>
-        <span class="badge">oxidizing</span>
+        <span class="recipe-result-name" title="minecraft:gravel">Gravel</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">crushing</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:dusts/diamond"><img class="mc-icon-sm" src="../assets/icons/createaddition/diamond_grit.png" alt="" loading="lazy"><span>#dusts/diamond</span></span>
+          <span class="item-pill" data-item-id="the_bumblezone:sugar_infused_cobblestone" title="糖の染み込んだ丸石 等 (#c:cobblestones/normal)"><img class="mc-icon-sm" src="../assets/icons/the_bumblezone/sugar_infused_cobblestone.png" alt="" loading="lazy"><span>糖の染み込んだ丸石 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:diamond"><span>Diamond ×10</span></span>
+          <span class="item-pill out" data-item-id="minecraft:gravel" title="Gravel (minecraft:gravel)"><img class="mc-icon-sm" src="../assets/icons/minecraft/gravel.png" alt="" loading="lazy"><span>Gravel</span></span>
         </div>
     </article>
-    <article id="recipe-diamond-3" class="recipe-card" data-type="oxidizing" data-search="diamond mekanism:diamond oxidizing #enriched/diamond">
+    <article id="recipe-string-2" class="recipe-card" data-type="crushing" data-search="糸 minecraft:string crushing 任意の羊毛 糸 ×4">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="mekanism:diamond">Diamond ×80</span>
-        <span class="badge">oxidizing</span>
+        <span class="recipe-result-name" title="minecraft:string">糸 ×4</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">crushing</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#mekanism:enriched/diamond"><img class="mc-icon-sm" src="../assets/icons/mekanism/enriched_diamond.png" alt="" loading="lazy"><span>#enriched/diamond</span></span>
+          <span class="item-pill" data-item-id="minecraft:white_wool" title="任意の羊毛 (#minecraft:wool)"><img class="mc-icon-sm" src="../assets/icons/minecraft/white_wool.png" alt="" loading="lazy"><span>任意の羊毛</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:diamond"><span>Diamond ×80</span></span>
+          <span class="item-pill out" data-item-id="minecraft:string" title="糸 ×4 (minecraft:string)"><img class="mc-icon-sm" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span>糸 ×4</span></span>
         </div>
     </article>
-    <article id="recipe-lithium-2" class="recipe-card" data-type="oxidizing" data-search="液体リチウム mekanism:lithium oxidizing #dusts/lithium">
+    <article id="recipe-bio_fuel-2" class="recipe-card" data-type="crushing" data-search="バイオ燃料 mekanism:bio_fuel crushing リンゴ バイオ燃料 ×2">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="mekanism:lithium">液体リチウム ×100</span>
-        <span class="badge">oxidizing</span>
+        <span class="recipe-result-name" title="mekanism:bio_fuel">バイオ燃料 ×2</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">crushing</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:dusts/lithium"><img class="mc-icon-sm" src="../assets/icons/mekanism/dust_lithium.png" alt="" loading="lazy"><span>#dusts/lithium</span></span>
+          <span class="item-pill" data-item-id="minecraft:apple" title="リンゴ (minecraft:apple)"><img class="mc-icon-sm" src="../assets/icons/minecraft/apple.png" alt="" loading="lazy"><span>リンゴ</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekanism:lithium"><img class="mc-icon-sm" src="../assets/icons/mekanism/lithium.png" alt="" loading="lazy"><span>液体リチウム ×100</span></span>
+          <span class="item-pill out" data-item-id="mekanism:bio_fuel" title="バイオ燃料 ×2 (mekanism:bio_fuel)"><img class="mc-icon-sm" src="../assets/icons/mekanism/bio_fuel.png" alt="" loading="lazy"><span>バイオ燃料 ×2</span></span>
+        </div>
+    </article>
+    <article id="recipe-bio_fuel-3" class="recipe-card" data-type="crushing" data-search="バイオ燃料 mekanism:bio_fuel crushing baked potato バイオ燃料 ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanism:bio_fuel">バイオ燃料 ×2</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">crushing</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:baked_potato" title="Baked Potato (minecraft:baked_potato)"><img class="mc-icon-sm" src="../assets/icons/minecraft/baked_potato.png" alt="" loading="lazy"><span>Baked Potato</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="mekanism:bio_fuel" title="バイオ燃料 ×2 (mekanism:bio_fuel)"><img class="mc-icon-sm" src="../assets/icons/mekanism/bio_fuel.png" alt="" loading="lazy"><span>バイオ燃料 ×2</span></span>
+        </div>
+    </article>
+    <article id="recipe-dust_tin-3" class="recipe-card" data-type="crushing" data-search="錫の粉 mekanism:dust_tin crushing 錫インゴット 等 錫の粉">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekanism:dust_tin">錫の粉</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">crushing</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="mekanism:ingot_tin" title="錫インゴット 等 (#c:ingots/tin)"><img class="mc-icon-sm" src="../assets/icons/mekanism/ingot_tin.png" alt="" loading="lazy"><span>錫インゴット 等</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="mekanism:dust_tin" title="錫の粉 (mekanism:dust_tin)"><img class="mc-icon-sm" src="../assets/icons/mekanism/dust_tin.png" alt="" loading="lazy"><span>錫の粉</span></span>
+        </div>
+    </article>
+    <article id="recipe-diorite" class="recipe-card" data-type="crushing" data-search="閃緑岩 minecraft:diorite crushing polished diorite 閃緑岩">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:diorite">閃緑岩</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">crushing</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:polished_diorite" title="Polished Diorite (minecraft:polished_diorite)"><img class="mc-icon-sm" src="../assets/icons/minecraft/polished_diorite.png" alt="" loading="lazy"><span>Polished Diorite</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:diorite" title="閃緑岩 (minecraft:diorite)"><img class="mc-icon-sm" src="../assets/icons/minecraft/diorite.png" alt="" loading="lazy"><span>閃緑岩</span></span>
         </div>
     </article></div>
     
@@ -1077,6 +1083,7 @@
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
+  <script src="../assets/recipe-links.js" defer></script>
   <script src="../assets/app.js" defer></script>
 </body>
 </html>

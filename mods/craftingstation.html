@@ -51,28 +51,28 @@
         </div>
         <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="作業台（不定形）" aria-pressed="false">作業台（不定形） (2)</button></div>
         <div id="recipe-grid" class="recipe-grid">
-    <article id="recipe-crafting_station" class="recipe-card" data-type="作業台（不定形）" data-search="クラフトステーション craftingstation:crafting_station 作業台（不定形） 作業台">
+    <article id="recipe-crafting_station" class="recipe-card" data-type="作業台（不定形）" data-search="クラフトステーション craftingstation:crafting_station 作業台（不定形） 作業台 クラフトステーション">
       <div class="recipe-head">
         <span class="recipe-result-name" title="craftingstation:crafting_station">クラフトステーション</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:crafting_table"><img class="mc-icon-sm" src="../assets/icons/minecraft/crafting_table.png" alt="" loading="lazy"><span>作業台</span></span>
+          <span class="item-pill" data-item-id="minecraft:crafting_table" title="作業台 (minecraft:crafting_table)"><img class="mc-icon-sm" src="../assets/icons/minecraft/crafting_table.png" alt="" loading="lazy"><span>作業台</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="craftingstation:crafting_station"><img class="mc-icon-sm" src="../assets/icons/craftingstation/crafting_station.png" alt="" loading="lazy"><span>クラフトステーション</span></span>
+          <span class="item-pill out" data-item-id="craftingstation:crafting_station" title="クラフトステーション (craftingstation:crafting_station)"><img class="mc-icon-sm" src="../assets/icons/craftingstation/crafting_station.png" alt="" loading="lazy"><span>クラフトステーション</span></span>
         </div>
     </article>
-    <article id="recipe-crafting_station_slab" class="recipe-card" data-type="作業台（不定形）" data-search="クラフトステーション・スラブ craftingstation:crafting_station_slab 作業台（不定形） クラフトステーション">
+    <article id="recipe-crafting_station_slab" class="recipe-card" data-type="作業台（不定形）" data-search="クラフトステーション・スラブ craftingstation:crafting_station_slab 作業台（不定形） クラフトステーション クラフトステーション・スラブ ×2">
       <div class="recipe-head">
         <span class="recipe-result-name" title="craftingstation:crafting_station_slab">クラフトステーション・スラブ ×2</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="craftingstation:crafting_station"><img class="mc-icon-sm" src="../assets/icons/craftingstation/crafting_station.png" alt="" loading="lazy"><span>クラフトステーション</span></span>
+          <span class="item-pill" data-item-id="craftingstation:crafting_station" title="クラフトステーション (craftingstation:crafting_station)"><img class="mc-icon-sm" src="../assets/icons/craftingstation/crafting_station.png" alt="" loading="lazy"><span>クラフトステーション</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="craftingstation:crafting_station_slab"><img class="mc-icon-sm" src="../assets/icons/craftingstation/crafting_station_slab.png" alt="" loading="lazy"><span>クラフトステーション・スラブ ×2</span></span>
+          <span class="item-pill out" data-item-id="craftingstation:crafting_station_slab" title="クラフトステーション・スラブ ×2 (craftingstation:crafting_station_slab)"><img class="mc-icon-sm" src="../assets/icons/craftingstation/crafting_station_slab.png" alt="" loading="lazy"><span>クラフトステーション・スラブ ×2</span></span>
         </div>
     </article></div>
     
@@ -83,6 +83,7 @@
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
+  <script src="../assets/recipe-links.js" defer></script>
   <script src="../assets/app.js" defer></script>
 </body>
 </html>

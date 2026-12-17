@@ -1096,3 +1096,25 @@ footer {
     padding: 0.48rem 0.8rem;
   }
 }
+
+/* Clickable recipe item slots & pills (jump to item's recipe) */
+.slot.is-clickable,
+.item-pill.is-clickable {
+  cursor: pointer;
+  position: relative;
+}
+.slot.is-clickable::after {
+  content: "↗";
+  position: absolute;
+  top: 2px;
+  right: 4px;
+  font-size: 0.62rem;
+  color: var(--accent);
+  opacity: 0.75;
+}
+.slot.is-clickable:hover,
+.item-pill.is-clickable:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  box-shadow: 0 0 0 2px var(--accent-soft);
+}

@@ -38,13 +38,499 @@
       </div>
     </section>
 
-    <nav class="toc-bar" aria-label="ページ内目次"><span class="toc-label">目次：</span><a class="toc-link" href="#sec-recipes">🛠️ 実レシピ (0)</a><a class="toc-link" href="#sec-related">🔗 関連MOD</a></nav>
+    <nav class="toc-bar" aria-label="ページ内目次"><span class="toc-label">目次：</span><a class="toc-link" href="#sec-recipes">🛠️ 実レシピ (40)</a><a class="toc-link" href="#sec-related">🔗 関連MOD</a></nav>
     
     
     
     
-        <h2 id="sec-recipes" class="section-title">実レシピ一覧</h2>
-        <div class="empty-state">このMOD本体（JAR）には標準JSON形式のクラフトレシピが含まれていません（システム変更・UI・ライブラリ・ワールド生成系MODなど）。</div>
+        <h2 id="sec-recipes" class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 40 / 1052 件</span></h2>
+        <p class="recipe-note">MOD本体から抽出した全 1052 件のうち代表的な 40 件を掲載（未掲載レシピはゲーム内のEMIで確認できます）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" aria-label="抽出済みレシピを検索" placeholder="抽出済み 40 件から検索（スペース区切りAND検索可：例 鉄 インゴット）…">
+          <span class="stat-pill" aria-live="polite">表示中：<strong id="recipe-visible-count">40</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="breeding" aria-pressed="false">breeding (40)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article id="recipe-egg" class="recipe-card" data-type="breeding" data-search="卵 minecraft:egg breeding #chicken food 卵">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:egg">卵</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="#tfc:chicken_food" title="#chicken food (#tfc:chicken_food)"><span>#chicken food</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:egg" title="卵 (minecraft:egg)"><img class="mc-icon-sm" src="../assets/icons/minecraft/egg.png" alt="" loading="lazy"><span>卵</span></span>
+        </div>
+    </article>
+    <article id="recipe-egg-2" class="recipe-card" data-type="breeding" data-search="卵 minecraft:egg breeding #duck food 卵">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:egg">卵</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="#tfc:duck_food" title="#duck food (#tfc:duck_food)"><span>#duck food</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:egg" title="卵 (minecraft:egg)"><img class="mc-icon-sm" src="../assets/icons/minecraft/egg.png" alt="" loading="lazy"><span>卵</span></span>
+        </div>
+    </article>
+    <article id="recipe-lizard_egg" class="recipe-card" data-type="breeding" data-search="lizard egg cnb:lizard_egg breeding apple slice lizard egg">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="cnb:lizard_egg">Lizard Egg</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="cnb:apple_slice" title="Apple Slice (cnb:apple_slice)"><span>Apple Slice</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="cnb:lizard_egg" title="Lizard Egg (cnb:lizard_egg)"><span>Lizard Egg</span></span>
+        </div>
+    </article>
+    <article id="recipe-goober_egg" class="recipe-card" data-type="breeding" data-search="goober egg species:goober_egg breeding #goober breed items goober egg">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="species:goober_egg">Goober Egg</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="#species:goober_breed_items" title="#goober breed items (#species:goober_breed_items)"><span>#goober breed items</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="species:goober_egg" title="Goober Egg (species:goober_egg)"><span>Goober Egg</span></span>
+        </div>
+    </article>
+    <article id="recipe-frogspawn" class="recipe-card" data-type="breeding" data-search="frogspawn minecraft:frogspawn breeding スライムボール 等 frogspawn">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:frogspawn">Frogspawn</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:slime_ball" title="スライムボール 等 (#minecraft:frog_food)"><img class="mc-icon-sm" src="../assets/icons/minecraft/slime_ball.png" alt="" loading="lazy"><span>スライムボール 等</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:frogspawn" title="Frogspawn (minecraft:frogspawn)"><img class="mc-icon-sm" src="../assets/icons/minecraft/frogspawn.png" alt="" loading="lazy"><span>Frogspawn</span></span>
+        </div>
+    </article>
+    <article id="recipe-frogspawn-2" class="recipe-card" data-type="breeding" data-search="frogspawn minecraft:frogspawn breeding #frog food frogspawn">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:frogspawn">Frogspawn</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="#tfc:frog_food" title="#frog food (#tfc:frog_food)"><span>#frog food</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:frogspawn" title="Frogspawn (minecraft:frogspawn)"><img class="mc-icon-sm" src="../assets/icons/minecraft/frogspawn.png" alt="" loading="lazy"><span>Frogspawn</span></span>
+        </div>
+    </article>
+    <article id="recipe-ostrich_egg" class="recipe-card" data-type="breeding" data-search="ostrich egg ostrich:ostrich_egg breeding リンゴ ostrich egg">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ostrich:ostrich_egg">Ostrich Egg</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:apple" title="リンゴ (minecraft:apple)"><img class="mc-icon-sm" src="../assets/icons/minecraft/apple.png" alt="" loading="lazy"><span>リンゴ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ostrich:ostrich_egg" title="Ostrich Egg (ostrich:ostrich_egg)"><span>Ostrich Egg</span></span>
+        </div>
+    </article>
+    <article id="recipe-caiman_egg" class="recipe-card" data-type="breeding" data-search="caiman egg alexsmobs:caiman_egg breeding #caiman breedables caiman egg">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="alexsmobs:caiman_egg">Caiman Egg</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="#alexsmobs:caiman_breedables" title="#caiman breedables (#alexsmobs:caiman_breedables)"><span>#caiman breedables</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="alexsmobs:caiman_egg" title="Caiman Egg (alexsmobs:caiman_egg)"><span>Caiman Egg</span></span>
+        </div>
+    </article>
+    <article id="recipe-triops_egg" class="recipe-card" data-type="breeding" data-search="triops egg alexsmobs:triops_egg breeding #triops breedables triops egg">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="alexsmobs:triops_egg">Triops Egg</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="#alexsmobs:triops_breedables" title="#triops breedables (#alexsmobs:triops_breedables)"><span>#triops breedables</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="alexsmobs:triops_egg" title="Triops Egg (alexsmobs:triops_egg)"><span>Triops Egg</span></span>
+        </div>
+    </article>
+    <article id="recipe-turtle_egg" class="recipe-card" data-type="breeding" data-search="turtle egg minecraft:turtle_egg breeding seagrass 等 turtle egg">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:turtle_egg">Turtle Egg</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:seagrass" title="Seagrass 等 (#minecraft:turtle_food)"><img class="mc-icon-sm" src="../assets/icons/minecraft/seagrass.png" alt="" loading="lazy"><span>Seagrass 等</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:turtle_egg" title="Turtle Egg (minecraft:turtle_egg)"><img class="mc-icon-sm" src="../assets/icons/minecraft/turtle_egg.png" alt="" loading="lazy"><span>Turtle Egg</span></span>
+        </div>
+    </article>
+    <article id="recipe-cruncher_egg" class="recipe-card" data-type="breeding" data-search="cruncher egg species:cruncher_egg breeding #cruncher eats cruncher egg">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="species:cruncher_egg">Cruncher Egg</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="#species:cruncher_eats" title="#cruncher eats (#species:cruncher_eats)"><span>#cruncher eats</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="species:cruncher_egg" title="Cruncher Egg (species:cruncher_egg)"><span>Cruncher Egg</span></span>
+        </div>
+    </article>
+    <article id="recipe-sniffer_egg" class="recipe-card" data-type="breeding" data-search="sniffer egg minecraft:sniffer_egg breeding torchflower seeds 等 sniffer egg">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:sniffer_egg">Sniffer Egg</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:torchflower_seeds" title="Torchflower Seeds 等 (#minecraft:sniffer_food)"><img class="mc-icon-sm" src="../assets/icons/minecraft/torchflower_seeds.png" alt="" loading="lazy"><span>Torchflower Seeds 等</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:sniffer_egg" title="Sniffer Egg (minecraft:sniffer_egg)"><img class="mc-icon-sm" src="../assets/icons/minecraft/sniffer_egg.png" alt="" loading="lazy"><span>Sniffer Egg</span></span>
+        </div>
+    </article>
+    <article id="recipe-snail_eggs" class="recipe-card" data-type="breeding" data-search="snail eggs naturalist:snail_eggs breeding ビートルート snail eggs">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="naturalist:snail_eggs">Snail Eggs</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:beetroot" title="ビートルート (minecraft:beetroot)"><img class="mc-icon-sm" src="../assets/icons/minecraft/beetroot.png" alt="" loading="lazy"><span>ビートルート</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="naturalist:snail_eggs" title="Snail Eggs (naturalist:snail_eggs)"><span>Snail Eggs</span></span>
+        </div>
+    </article>
+    <article id="recipe-tuna_egg_bucket" class="recipe-card" data-type="breeding" data-search="tuna egg bucket spawn:tuna_egg_bucket breeding #tuna feeds tuna egg bucket">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="spawn:tuna_egg_bucket">Tuna Egg Bucket</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="#spawn:tuna_feeds" title="#tuna feeds (#spawn:tuna_feeds)"><span>#tuna feeds</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="spawn:tuna_egg_bucket" title="Tuna Egg Bucket (spawn:tuna_egg_bucket)"><span>Tuna Egg Bucket</span></span>
+        </div>
+    </article>
+    <article id="recipe-platypus_egg" class="recipe-card" data-type="breeding" data-search="platypus egg alexsmobs:platypus_egg breeding #platypus breedables platypus egg">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="alexsmobs:platypus_egg">Platypus Egg</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="#alexsmobs:platypus_breedables" title="#platypus breedables (#alexsmobs:platypus_breedables)"><span>#platypus breedables</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="alexsmobs:platypus_egg" title="Platypus Egg (alexsmobs:platypus_egg)"><span>Platypus Egg</span></span>
+        </div>
+    </article>
+    <article id="recipe-terrapin_egg" class="recipe-card" data-type="breeding" data-search="terrapin egg alexsmobs:terrapin_egg breeding #terrapin breedables terrapin egg">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="alexsmobs:terrapin_egg">Terrapin Egg</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="#alexsmobs:terrapin_breedables" title="#terrapin breedables (#alexsmobs:terrapin_breedables)"><span>#terrapin breedables</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="alexsmobs:terrapin_egg" title="Terrapin Egg (alexsmobs:terrapin_egg)"><span>Terrapin Egg</span></span>
+        </div>
+    </article>
+    <article id="recipe-ostrich_egg-2" class="recipe-card" data-type="breeding" data-search="ostrich egg naturalist:ostrich_egg breeding #ostrich food items ostrich egg">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="naturalist:ostrich_egg">Ostrich Egg</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="#naturalist:ostrich_food_items" title="#ostrich food items (#naturalist:ostrich_food_items)"><span>#ostrich food items</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="naturalist:ostrich_egg" title="Ostrich Egg (naturalist:ostrich_egg)"><span>Ostrich Egg</span></span>
+        </div>
+    </article>
+    <article id="recipe-springling_egg" class="recipe-card" data-type="breeding" data-search="springling egg species:springling_egg breeding #springling breed items springling egg">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="species:springling_egg">Springling Egg</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="#species:springling_breed_items" title="#springling breed items (#species:springling_breed_items)"><span>#springling breed items</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="species:springling_egg" title="Springling Egg (species:springling_egg)"><span>Springling Egg</span></span>
+        </div>
+    </article>
+    <article id="recipe-tortoise_egg" class="recipe-card" data-type="breeding" data-search="tortoise egg sullysmod:tortoise_egg breeding #tortoise food tortoise egg">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="sullysmod:tortoise_egg">Tortoise Egg</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="#sullysmod:tortoise_food" title="#tortoise food (#sullysmod:tortoise_food)"><span>#tortoise food</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="sullysmod:tortoise_egg" title="Tortoise Egg (sullysmod:tortoise_egg)"><span>Tortoise Egg</span></span>
+        </div>
+    </article>
+    <article id="recipe-crocodile_egg" class="recipe-card" data-type="breeding" data-search="crocodile egg alexsmobs:crocodile_egg breeding #crocodile breedables crocodile egg">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="alexsmobs:crocodile_egg">Crocodile Egg</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="#alexsmobs:crocodile_breedables" title="#crocodile breedables (#alexsmobs:crocodile_breedables)"><span>#crocodile breedables</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="alexsmobs:crocodile_egg" title="Crocodile Egg (alexsmobs:crocodile_egg)"><span>Crocodile Egg</span></span>
+        </div>
+    </article>
+    <article id="recipe-kol_egg" class="recipe-card" data-type="breeding" data-search="kol egg prehistoricfauna:kol_egg breeding dead beetle kol egg">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="prehistoricfauna:kol_egg">Kol Egg</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="prehistoricfauna:dead_beetle" title="Dead Beetle (prehistoricfauna:dead_beetle)"><span>Dead Beetle</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="prehistoricfauna:kol_egg" title="Kol Egg (prehistoricfauna:kol_egg)"><span>Kol Egg</span></span>
+        </div>
+    </article>
+    <article id="recipe-ostrich_egg-3" class="recipe-card" data-type="breeding" data-search="ostrich egg biome_backlog:ostrich_egg breeding 小麦 ostrich egg">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="biome_backlog:ostrich_egg">Ostrich Egg</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:wheat" title="小麦 (minecraft:wheat)"><img class="mc-icon-sm" src="../assets/icons/minecraft/wheat.png" alt="" loading="lazy"><span>小麦</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="biome_backlog:ostrich_egg" title="Ostrich Egg (biome_backlog:ostrich_egg)"><span>Ostrich Egg</span></span>
+        </div>
+    </article>
+    <article id="recipe-hippogryph_egg" class="recipe-card" data-type="breeding" data-search="hippogryph egg iceandfire:hippogryph_egg breeding rabbit stew hippogryph egg">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="iceandfire:hippogryph_egg">Hippogryph Egg</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:rabbit_stew" title="Rabbit Stew (minecraft:rabbit_stew)"><img class="mc-icon-sm" src="../assets/icons/minecraft/rabbit_stew.png" alt="" loading="lazy"><span>Rabbit Stew</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="iceandfire:hippogryph_egg" title="Hippogryph Egg (iceandfire:hippogryph_egg)"><span>Hippogryph Egg</span></span>
+        </div>
+    </article>
+    <article id="recipe-anzu_egg" class="recipe-card" data-type="breeding" data-search="anzu egg prehistoricfauna:anzu_egg breeding bisonia anzu egg">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="prehistoricfauna:anzu_egg">Anzu Egg</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="prehistoricfauna:bisonia" title="Bisonia (prehistoricfauna:bisonia)"><span>Bisonia</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="prehistoricfauna:anzu_egg" title="Anzu Egg (prehistoricfauna:anzu_egg)"><span>Anzu Egg</span></span>
+        </div>
+    </article>
+    <article id="recipe-egg_parrot_red_blue" class="recipe-card" data-type="breeding" data-search="egg parrot red blue quark:egg_parrot_red_blue breeding beetroot seeds egg parrot red blue egg parrot blue egg parrot green egg parrot yellow blue">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="quark:egg_parrot_red_blue">Egg Parrot Red Blue</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:beetroot_seeds" title="Beetroot Seeds (minecraft:beetroot_seeds)"><img class="mc-icon-sm" src="../assets/icons/minecraft/beetroot_seeds.png" alt="" loading="lazy"><span>Beetroot Seeds</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="quark:egg_parrot_red_blue" title="Egg Parrot Red Blue (quark:egg_parrot_red_blue)"><span>Egg Parrot Red Blue</span></span><span class="item-pill out" data-item-id="quark:egg_parrot_blue" title="Egg Parrot Blue (quark:egg_parrot_blue)"><span>Egg Parrot Blue</span></span><span class="item-pill out" data-item-id="quark:egg_parrot_green" title="Egg Parrot Green (quark:egg_parrot_green)"><span>Egg Parrot Green</span></span><span class="item-pill out" data-item-id="quark:egg_parrot_yellow_blue" title="Egg Parrot Yellow Blue (quark:egg_parrot_yellow_blue)"><span>Egg Parrot Yellow Blue</span></span>
+        </div>
+    </article>
+    <article id="recipe-beetle_egg" class="recipe-card" data-type="breeding" data-search="beetle egg tameablebeasts:beetle_egg breeding #shiny beetle tame food beetle egg">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="tameablebeasts:beetle_egg">Beetle Egg</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="#tameablebeasts:shiny_beetle_tame_food" title="#shiny beetle tame food (#tameablebeasts:shiny_beetle_tame_food)"><span>#shiny beetle tame food</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="tameablebeasts:beetle_egg" title="Beetle Egg (tameablebeasts:beetle_egg)"><span>Beetle Egg</span></span>
+        </div>
+    </article>
+    <article id="recipe-relicheirus_egg" class="recipe-card" data-type="breeding" data-search="relicheirus egg alexscaves:relicheirus_egg breeding tree star relicheirus egg">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="alexscaves:relicheirus_egg">Relicheirus Egg</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="alexscaves:tree_star" title="Tree Star (alexscaves:tree_star)"><span>Tree Star</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="alexscaves:relicheirus_egg" title="Relicheirus Egg (alexscaves:relicheirus_egg)"><span>Relicheirus Egg</span></span>
+        </div>
+    </article>
+    <article id="recipe-dragonegg_green" class="recipe-card" data-type="breeding" data-search="dragonegg green iceandfire:dragonegg_green breeding fire stew dragonegg green dragonegg red dragonegg bronze dragonegg gray">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="iceandfire:dragonegg_green">Dragonegg Green</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="iceandfire:fire_stew" title="Fire Stew (iceandfire:fire_stew)"><span>Fire Stew</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="iceandfire:dragonegg_green" title="Dragonegg Green (iceandfire:dragonegg_green)"><span>Dragonegg Green</span></span><span class="item-pill out" data-item-id="iceandfire:dragonegg_red" title="Dragonegg Red (iceandfire:dragonegg_red)"><span>Dragonegg Red</span></span><span class="item-pill out" data-item-id="iceandfire:dragonegg_bronze" title="Dragonegg Bronze (iceandfire:dragonegg_bronze)"><span>Dragonegg Bronze</span></span><span class="item-pill out" data-item-id="iceandfire:dragonegg_gray" title="Dragonegg Gray (iceandfire:dragonegg_gray)"><span>Dragonegg Gray</span></span>
+        </div>
+    </article>
+    <article id="recipe-chikote_egg" class="recipe-card" data-type="breeding" data-search="chikote egg tameablebeasts:chikote_egg breeding #chikote food chikote egg">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="tameablebeasts:chikote_egg">Chikote Egg</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="#tameablebeasts:chikote_food" title="#chikote food (#tameablebeasts:chikote_food)"><span>#chikote food</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="tameablebeasts:chikote_egg" title="Chikote Egg (tameablebeasts:chikote_egg)"><span>Chikote Egg</span></span>
+        </div>
+    </article>
+    <article id="recipe-penguin_egg" class="recipe-card" data-type="breeding" data-search="penguin egg tameablebeasts:penguin_egg breeding #penguin food penguin egg">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="tameablebeasts:penguin_egg">Penguin Egg</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="#tameablebeasts:penguin_food" title="#penguin food (#tameablebeasts:penguin_food)"><span>#penguin food</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="tameablebeasts:penguin_egg" title="Penguin Egg (tameablebeasts:penguin_egg)"><span>Penguin Egg</span></span>
+        </div>
+    </article>
+    <article id="recipe-tremorsaurus_egg" class="recipe-card" data-type="breeding" data-search="tremorsaurus egg alexscaves:tremorsaurus_egg breeding cooked dinosaur chop dinosaur chop tremorsaurus egg">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="alexscaves:tremorsaurus_egg">Tremorsaurus Egg</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="alexscaves:cooked_dinosaur_chop" title="Cooked Dinosaur Chop (alexscaves:cooked_dinosaur_chop)"><span>Cooked Dinosaur Chop</span></span><span class="item-pill" data-item-id="alexscaves:dinosaur_chop" title="Dinosaur Chop (alexscaves:dinosaur_chop)"><span>Dinosaur Chop</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="alexscaves:tremorsaurus_egg" title="Tremorsaurus Egg (alexscaves:tremorsaurus_egg)"><span>Tremorsaurus Egg</span></span>
+        </div>
+    </article>
+    <article id="recipe-vallumraptor_egg" class="recipe-card" data-type="breeding" data-search="vallumraptor egg alexscaves:vallumraptor_egg breeding dinosaur nugget vallumraptor egg">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="alexscaves:vallumraptor_egg">Vallumraptor Egg</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="alexscaves:dinosaur_nugget" title="Dinosaur Nugget (alexscaves:dinosaur_nugget)"><span>Dinosaur Nugget</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="alexscaves:vallumraptor_egg" title="Vallumraptor Egg (alexscaves:vallumraptor_egg)"><span>Vallumraptor Egg</span></span>
+        </div>
+    </article>
+    <article id="recipe-snowdo_egg" class="recipe-card" data-type="breeding" data-search="snowdo egg blastfromthepast:snowdo_egg breeding melon ice cream snowdo egg">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="blastfromthepast:snowdo_egg">Snowdo Egg</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="blastfromthepast:melon_ice_cream" title="Melon Ice Cream (blastfromthepast:melon_ice_cream)"><span>Melon Ice Cream</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="blastfromthepast:snowdo_egg" title="Snowdo Egg (blastfromthepast:snowdo_egg)"><span>Snowdo Egg</span></span>
+        </div>
+    </article>
+    <article id="recipe-dilong_egg" class="recipe-card" data-type="breeding" data-search="dilong egg prehistoricfauna:dilong_egg breeding raw small theropod meat dilong egg">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="prehistoricfauna:dilong_egg">Dilong Egg</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="prehistoricfauna:raw_small_theropod_meat" title="Raw Small Theropod Meat (prehistoricfauna:raw_small_theropod_meat)"><span>Raw Small Theropod Meat</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="prehistoricfauna:dilong_egg" title="Dilong Egg (prehistoricfauna:dilong_egg)"><span>Dilong Egg</span></span>
+        </div>
+    </article>
+    <article id="recipe-owl_egg" class="recipe-card" data-type="breeding" data-search="owl egg recrafted_creatures:owl_egg breeding rabbit owl egg">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="recrafted_creatures:owl_egg">Owl Egg</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:rabbit" title="Rabbit (minecraft:rabbit)"><img class="mc-icon-sm" src="../assets/icons/minecraft/rabbit.png" alt="" loading="lazy"><span>Rabbit</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="recrafted_creatures:owl_egg" title="Owl Egg (recrafted_creatures:owl_egg)"><span>Owl Egg</span></span>
+        </div>
+    </article>
+    <article id="recipe-subterranodon_egg" class="recipe-card" data-type="breeding" data-search="subterranodon egg alexscaves:subterranodon_egg breeding 生鱈 cooked cod subterranodon egg">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="alexscaves:subterranodon_egg">Subterranodon Egg</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:cod" title="生鱈 (minecraft:cod)"><img class="mc-icon-sm" src="../assets/icons/minecraft/cod.png" alt="" loading="lazy"><span>生鱈</span></span><span class="item-pill" data-item-id="minecraft:cooked_cod" title="Cooked Cod (minecraft:cooked_cod)"><img class="mc-icon-sm" src="../assets/icons/minecraft/cooked_cod.png" alt="" loading="lazy"><span>Cooked Cod</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="alexscaves:subterranodon_egg" title="Subterranodon Egg (alexscaves:subterranodon_egg)"><span>Subterranodon Egg</span></span>
+        </div>
+    </article>
+    <article id="recipe-tegu_egg" class="recipe-card" data-type="breeding" data-search="tegu egg brazilian_expansion:tegu_egg breeding #food tegu tegu egg">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="brazilian_expansion:tegu_egg">Tegu Egg</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="#brazilian_expansion:food_tegu" title="#food tegu (#brazilian_expansion:food_tegu)"><span>#food tegu</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="brazilian_expansion:tegu_egg" title="Tegu Egg (brazilian_expansion:tegu_egg)"><span>Tegu Egg</span></span>
+        </div>
+    </article>
+    <article id="recipe-roly_poly_egg" class="recipe-card" data-type="breeding" data-search="roly poly egg tameablebeasts:roly_poly_egg breeding #roly poly food roly poly egg">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="tameablebeasts:roly_poly_egg">Roly Poly Egg</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="#tameablebeasts:roly_poly_food" title="#roly poly food (#tameablebeasts:roly_poly_food)"><span>#roly poly food</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="tameablebeasts:roly_poly_egg" title="Roly Poly Egg (tameablebeasts:roly_poly_egg)"><span>Roly Poly Egg</span></span>
+        </div>
+    </article>
+    <article id="recipe-eater_egg" class="recipe-card" data-type="breeding" data-search="eater egg wan_ancient_beasts:eater_egg breeding #eater food eater egg">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="wan_ancient_beasts:eater_egg">Eater Egg</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="#wan_ancient_beasts:eater_food" title="#eater food (#wan_ancient_beasts:eater_food)"><span>#eater food</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="wan_ancient_beasts:eater_egg" title="Eater Egg (wan_ancient_beasts:eater_egg)"><span>Eater Egg</span></span>
+        </div>
+    </article>
+    <article id="recipe-grottoceratops_egg" class="recipe-card" data-type="breeding" data-search="grottoceratops egg alexscaves:grottoceratops_egg breeding tree star grottoceratops egg">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="alexscaves:grottoceratops_egg">Grottoceratops Egg</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">breeding</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="alexscaves:tree_star" title="Tree Star (alexscaves:tree_star)"><span>Tree Star</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="alexscaves:grottoceratops_egg" title="Grottoceratops Egg (alexscaves:grottoceratops_egg)"><span>Grottoceratops Egg</span></span>
+        </div>
+    </article></div>
     
         <h2 id="sec-related" class="section-title">同じカテゴリの関連MOD</h2>
         <div class="filter-chips"><a class="mod-link-tag" href="mod_menu.html">Better ModList →</a><a class="mod-link-tag" href="chat_heads.html">Chat Heads →</a><a class="mod-link-tag" href="chatimpressiveanimation.html">Chat Impressive Animation →</a><a class="mod-link-tag" href="cherishedworlds.html">Cherished Worlds →</a><a class="mod-link-tag" href="cleanswing.html">Clean Swing →</a><a class="mod-link-tag" href="clienttweaks.html">Client Tweaks →</a><a class="mod-link-tag" href="colorfulhearts.html">Colorful Hearts →</a><a class="mod-link-tag" href="controlling.html">Controlling →</a><a class="mod-link-tag" href="emi_create_schematics.html">Create: EMI Schematics →</a><a class="mod-link-tag" href="darkmodeeverywhere.html">Dark Mode Everywhere →</a><a class="mod-link-tag" href="emi.html">EMI →</a><a class="mod-link-tag" href="emi_enchanting.html">EMI Enchanting →</a></div>
@@ -53,6 +539,7 @@
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
+  <script src="../assets/recipe-links.js" defer></script>
   <script src="../assets/app.js" defer></script>
 </body>
 </html>

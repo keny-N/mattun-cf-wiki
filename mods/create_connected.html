@@ -49,18 +49,18 @@
           <input id="recipe-search" class="search-input" type="search" aria-label="抽出済みレシピを検索" placeholder="抽出済み 40 件から検索（スペース区切りAND検索可：例 鉄 インゴット）…">
           <span class="stat-pill" aria-live="polite">表示中：<strong id="recipe-visible-count">40</strong> 件</span>
         </div>
-        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="作業台（定形）" aria-pressed="false">作業台（定形） (12)</button><button class="chip type-chip" data-type="作業台（不定形）" aria-pressed="false">作業台（不定形） (12)</button><button class="chip type-chip" data-type="Create: 注液機" aria-pressed="false">Create: 注液機 (12)</button><button class="chip type-chip" data-type="Create: 手持ち適用" aria-pressed="false">Create: 手持ち適用 (3)</button><button class="chip type-chip" data-type="Create: メカニカルソー" aria-pressed="false">Create: メカニカルソー (1)</button></div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="作業台（定形）" aria-pressed="false">作業台（定形） (14)</button><button class="chip type-chip" data-type="作業台（不定形）" aria-pressed="false">作業台（不定形） (14)</button><button class="chip type-chip" data-type="Create: 注液機" aria-pressed="false">Create: 注液機 (11)</button><button class="chip type-chip" data-type="Create: メカニカルソー" aria-pressed="false">Create: メカニカルソー (1)</button></div>
         <div id="recipe-grid" class="recipe-grid">
     <article id="recipe-dashboard" class="recipe-card" data-type="作業台（定形）" data-search="ダッシュボード create_connected:dashboard 作業台（定形） ディスプレイボード 真鍮ケーシング">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create_connected:dashboard">ダッシュボード</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="ディスプレイボード (create:display_board)"><img class="mc-icon" src="../assets/icons/create/display_board.png" alt="" loading="lazy"><span class="slot-label">ディスプレイボード</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="真鍮ケーシング (create:brass_casing)"><img class="mc-icon" src="../assets/icons/create/brass_casing.png" alt="" loading="lazy"><span class="slot-label">真鍮ケーシング</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="create:display_board" title="ディスプレイボード (create:display_board)"><img class="mc-icon" src="../assets/icons/create/display_board.png" alt="" loading="lazy"><span class="slot-label">ディスプレイボード</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="create:brass_casing" title="真鍮ケーシング (create:brass_casing)"><img class="mc-icon" src="../assets/icons/create/brass_casing.png" alt="" loading="lazy"><span class="slot-label">真鍮ケーシング</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="ダッシュボード (create_connected:dashboard)">
+          <div class="slot output" data-item-id="create_connected:dashboard" title="ダッシュボード (create_connected:dashboard)">
             <img class="mc-icon" src="../assets/icons/create_connected/dashboard.png" alt="" loading="lazy"><span class="slot-label">ダッシュボード</span>
           </div>
         </div>
@@ -68,13 +68,13 @@
     <article id="recipe-item_silo" class="recipe-card" data-type="作業台（定形）" data-search="アイテム貯蔵庫 create_connected:item_silo 作業台（定形） 鉄の板 %s樽 等 鉄の板">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create_connected:item_silo">アイテム貯蔵庫</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="鉄の板 (create:iron_sheet)"><img class="mc-icon" src="../assets/icons/create/iron_sheet.png" alt="" loading="lazy"><span class="slot-label">鉄の板</span></div><div class="slot" title="%s樽 等 (#c:barrels/wooden)"><span class="slot-label">%s樽 等</span></div><div class="slot" title="鉄の板 (create:iron_sheet)"><img class="mc-icon" src="../assets/icons/create/iron_sheet.png" alt="" loading="lazy"><span class="slot-label">鉄の板</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="create:iron_sheet" title="鉄の板 (create:iron_sheet)"><img class="mc-icon" src="../assets/icons/create/iron_sheet.png" alt="" loading="lazy"><span class="slot-label">鉄の板</span></div><div class="slot" data-item-id="sophisticatedstorage:barrel" title="%s樽 等 (#c:barrels/wooden)"><span class="slot-label">%s樽 等</span></div><div class="slot" data-item-id="create:iron_sheet" title="鉄の板 (create:iron_sheet)"><img class="mc-icon" src="../assets/icons/create/iron_sheet.png" alt="" loading="lazy"><span class="slot-label">鉄の板</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="アイテム貯蔵庫 (create_connected:item_silo)">
+          <div class="slot output" data-item-id="create_connected:item_silo" title="アイテム貯蔵庫 (create_connected:item_silo)">
             <img class="mc-icon" src="../assets/icons/create_connected/item_silo.png" alt="" loading="lazy"><span class="slot-label">アイテム貯蔵庫</span>
           </div>
         </div>
@@ -82,13 +82,13 @@
     <article id="recipe-brass_chute" class="recipe-card" data-type="作業台（定形）" data-search="真鍮のシュート create_connected:brass_chute 作業台（定形） 真鍮の板 真鍮インゴット 真鍮の板">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create_connected:brass_chute">真鍮のシュート ×4</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="真鍮の板 (create:brass_sheet)"><img class="mc-icon" src="../assets/icons/create/brass_sheet.png" alt="" loading="lazy"><span class="slot-label">真鍮の板</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="真鍮インゴット (create:brass_ingot)"><img class="mc-icon" src="../assets/icons/create/brass_ingot.png" alt="" loading="lazy"><span class="slot-label">真鍮インゴット</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="真鍮の板 (create:brass_sheet)"><img class="mc-icon" src="../assets/icons/create/brass_sheet.png" alt="" loading="lazy"><span class="slot-label">真鍮の板</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="create:brass_sheet" title="真鍮の板 (create:brass_sheet)"><img class="mc-icon" src="../assets/icons/create/brass_sheet.png" alt="" loading="lazy"><span class="slot-label">真鍮の板</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="create:brass_ingot" title="真鍮インゴット (create:brass_ingot)"><img class="mc-icon" src="../assets/icons/create/brass_ingot.png" alt="" loading="lazy"><span class="slot-label">真鍮インゴット</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="create:brass_sheet" title="真鍮の板 (create:brass_sheet)"><img class="mc-icon" src="../assets/icons/create/brass_sheet.png" alt="" loading="lazy"><span class="slot-label">真鍮の板</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="真鍮のシュート ×4 (create_connected:brass_chute)">
+          <div class="slot output" data-item-id="create_connected:brass_chute" title="真鍮のシュート ×4 (create_connected:brass_chute)">
             <img class="mc-icon" src="../assets/icons/create_connected/brass_chute.png" alt="" loading="lazy"><span class="slot-label">真鍮のシュート ×4</span>
           </div>
         </div>
@@ -96,13 +96,13 @@
     <article id="recipe-copycat_box" class="recipe-card" data-type="作業台（定形）" data-search="コピーボックス create_connected:copycat_box 作業台（定形） コピーボード コピーボード コピーボード コピーボード コピーボード コピーボード">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create_connected:copycat_box">コピーボックス</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="コピーボード (create_connected:copycat_board)"><img class="mc-icon" src="../assets/icons/create_connected/copycat_board.png" alt="" loading="lazy"><span class="slot-label">コピーボード</span></div><div class="slot" title="コピーボード (create_connected:copycat_board)"><img class="mc-icon" src="../assets/icons/create_connected/copycat_board.png" alt="" loading="lazy"><span class="slot-label">コピーボード</span></div><div class="slot empty"></div><div class="slot" title="コピーボード (create_connected:copycat_board)"><img class="mc-icon" src="../assets/icons/create_connected/copycat_board.png" alt="" loading="lazy"><span class="slot-label">コピーボード</span></div><div class="slot empty"></div><div class="slot" title="コピーボード (create_connected:copycat_board)"><img class="mc-icon" src="../assets/icons/create_connected/copycat_board.png" alt="" loading="lazy"><span class="slot-label">コピーボード</span></div><div class="slot empty"></div><div class="slot" title="コピーボード (create_connected:copycat_board)"><img class="mc-icon" src="../assets/icons/create_connected/copycat_board.png" alt="" loading="lazy"><span class="slot-label">コピーボード</span></div><div class="slot" title="コピーボード (create_connected:copycat_board)"><img class="mc-icon" src="../assets/icons/create_connected/copycat_board.png" alt="" loading="lazy"><span class="slot-label">コピーボード</span></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="create_connected:copycat_board" title="コピーボード (create_connected:copycat_board)"><img class="mc-icon" src="../assets/icons/create_connected/copycat_board.png" alt="" loading="lazy"><span class="slot-label">コピーボード</span></div><div class="slot" data-item-id="create_connected:copycat_board" title="コピーボード (create_connected:copycat_board)"><img class="mc-icon" src="../assets/icons/create_connected/copycat_board.png" alt="" loading="lazy"><span class="slot-label">コピーボード</span></div><div class="slot empty"></div><div class="slot" data-item-id="create_connected:copycat_board" title="コピーボード (create_connected:copycat_board)"><img class="mc-icon" src="../assets/icons/create_connected/copycat_board.png" alt="" loading="lazy"><span class="slot-label">コピーボード</span></div><div class="slot empty"></div><div class="slot" data-item-id="create_connected:copycat_board" title="コピーボード (create_connected:copycat_board)"><img class="mc-icon" src="../assets/icons/create_connected/copycat_board.png" alt="" loading="lazy"><span class="slot-label">コピーボード</span></div><div class="slot empty"></div><div class="slot" data-item-id="create_connected:copycat_board" title="コピーボード (create_connected:copycat_board)"><img class="mc-icon" src="../assets/icons/create_connected/copycat_board.png" alt="" loading="lazy"><span class="slot-label">コピーボード</span></div><div class="slot" data-item-id="create_connected:copycat_board" title="コピーボード (create_connected:copycat_board)"><img class="mc-icon" src="../assets/icons/create_connected/copycat_board.png" alt="" loading="lazy"><span class="slot-label">コピーボード</span></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="コピーボックス (create_connected:copycat_box)">
+          <div class="slot output" data-item-id="create_connected:copycat_box" title="コピーボックス (create_connected:copycat_box)">
             <img class="mc-icon" src="../assets/icons/create_connected/copycat_box.png" alt="" loading="lazy"><span class="slot-label">コピーボックス</span>
           </div>
         </div>
@@ -110,13 +110,13 @@
     <article id="recipe-fluid_vessel" class="recipe-card" data-type="作業台（定形）" data-search="液体ベッセル create_connected:fluid_vessel 作業台（定形） 銅の板 %s樽 等 銅の板">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create_connected:fluid_vessel">液体ベッセル</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="銅の板 (create:copper_sheet)"><img class="mc-icon" src="../assets/icons/create/copper_sheet.png" alt="" loading="lazy"><span class="slot-label">銅の板</span></div><div class="slot" title="%s樽 等 (#c:barrels/wooden)"><span class="slot-label">%s樽 等</span></div><div class="slot" title="銅の板 (create:copper_sheet)"><img class="mc-icon" src="../assets/icons/create/copper_sheet.png" alt="" loading="lazy"><span class="slot-label">銅の板</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="create:copper_sheet" title="銅の板 (create:copper_sheet)"><img class="mc-icon" src="../assets/icons/create/copper_sheet.png" alt="" loading="lazy"><span class="slot-label">銅の板</span></div><div class="slot" data-item-id="sophisticatedstorage:barrel" title="%s樽 等 (#c:barrels/wooden)"><span class="slot-label">%s樽 等</span></div><div class="slot" data-item-id="create:copper_sheet" title="銅の板 (create:copper_sheet)"><img class="mc-icon" src="../assets/icons/create/copper_sheet.png" alt="" loading="lazy"><span class="slot-label">銅の板</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="液体ベッセル (create_connected:fluid_vessel)">
+          <div class="slot output" data-item-id="create_connected:fluid_vessel" title="液体ベッセル (create_connected:fluid_vessel)">
             <img class="mc-icon" src="../assets/icons/create_connected/fluid_vessel.png" alt="" loading="lazy"><span class="slot-label">液体ベッセル</span>
           </div>
         </div>
@@ -124,13 +124,13 @@
     <article id="recipe-brass_gearbox" class="recipe-card" data-type="作業台（定形）" data-search="真鍮ギアボックス create_connected:brass_gearbox 作業台（定形） 歯車 歯車 回転速度コントローラー 歯車 歯車">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create_connected:brass_gearbox">真鍮ギアボックス</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="歯車 (create:cogwheel)"><img class="mc-icon" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span class="slot-label">歯車</span></div><div class="slot empty"></div><div class="slot" title="歯車 (create:cogwheel)"><img class="mc-icon" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span class="slot-label">歯車</span></div><div class="slot" title="回転速度コントローラー (create:rotation_speed_controller)"><img class="mc-icon" src="../assets/icons/create/rotation_speed_controller.png" alt="" loading="lazy"><span class="slot-label">回転速度コントローラー</span></div><div class="slot" title="歯車 (create:cogwheel)"><img class="mc-icon" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span class="slot-label">歯車</span></div><div class="slot empty"></div><div class="slot" title="歯車 (create:cogwheel)"><img class="mc-icon" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span class="slot-label">歯車</span></div><div class="slot empty"></div></div>
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" data-item-id="create:cogwheel" title="歯車 (create:cogwheel)"><img class="mc-icon" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span class="slot-label">歯車</span></div><div class="slot empty"></div><div class="slot" data-item-id="create:cogwheel" title="歯車 (create:cogwheel)"><img class="mc-icon" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span class="slot-label">歯車</span></div><div class="slot" data-item-id="create:rotation_speed_controller" title="回転速度コントローラー (create:rotation_speed_controller)"><img class="mc-icon" src="../assets/icons/create/rotation_speed_controller.png" alt="" loading="lazy"><span class="slot-label">回転速度コントローラー</span></div><div class="slot" data-item-id="create:cogwheel" title="歯車 (create:cogwheel)"><img class="mc-icon" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span class="slot-label">歯車</span></div><div class="slot empty"></div><div class="slot" data-item-id="create:cogwheel" title="歯車 (create:cogwheel)"><img class="mc-icon" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span class="slot-label">歯車</span></div><div class="slot empty"></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="真鍮ギアボックス (create_connected:brass_gearbox)">
+          <div class="slot output" data-item-id="create_connected:brass_gearbox" title="真鍮ギアボックス (create_connected:brass_gearbox)">
             <img class="mc-icon" src="../assets/icons/create_connected/brass_gearbox.png" alt="" loading="lazy"><span class="slot-label">真鍮ギアボックス</span>
           </div>
         </div>
@@ -138,13 +138,13 @@
     <article id="recipe-copycat_block" class="recipe-card" data-type="作業台（定形）" data-search="コピーブロック create_connected:copycat_block 作業台（定形） コピーハーフブロック コピーハーフブロック">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create_connected:copycat_block">コピーブロック</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="コピーハーフブロック (create_connected:copycat_slab)"><img class="mc-icon" src="../assets/icons/create_connected/copycat_slab.png" alt="" loading="lazy"><span class="slot-label">コピーハーフブロック</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="コピーハーフブロック (create_connected:copycat_slab)"><img class="mc-icon" src="../assets/icons/create_connected/copycat_slab.png" alt="" loading="lazy"><span class="slot-label">コピーハーフブロック</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="create_connected:copycat_slab" title="コピーハーフブロック (create_connected:copycat_slab)"><img class="mc-icon" src="../assets/icons/create_connected/copycat_slab.png" alt="" loading="lazy"><span class="slot-label">コピーハーフブロック</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="create_connected:copycat_slab" title="コピーハーフブロック (create_connected:copycat_slab)"><img class="mc-icon" src="../assets/icons/create_connected/copycat_slab.png" alt="" loading="lazy"><span class="slot-label">コピーハーフブロック</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="コピーブロック (create_connected:copycat_block)">
+          <div class="slot output" data-item-id="create_connected:copycat_block" title="コピーブロック (create_connected:copycat_block)">
             <img class="mc-icon" src="../assets/icons/create_connected/copycat_block.png" alt="" loading="lazy"><span class="slot-label">コピーブロック</span>
           </div>
         </div>
@@ -152,13 +152,13 @@
     <article id="recipe-kinetic_bridge" class="recipe-card" data-type="作業台（定形）" data-search="動力橋 create_connected:kinetic_bridge 作業台（定形） 真鍮ケーシング シャフト クラッチ シャフト 真鍮ケーシング">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create_connected:kinetic_bridge">動力橋</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="真鍮ケーシング (create:brass_casing)"><img class="mc-icon" src="../assets/icons/create/brass_casing.png" alt="" loading="lazy"><span class="slot-label">真鍮ケーシング</span></div><div class="slot empty"></div><div class="slot" title="シャフト (create:shaft)"><img class="mc-icon" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span class="slot-label">シャフト</span></div><div class="slot" title="クラッチ (create:clutch)"><img class="mc-icon" src="../assets/icons/create/clutch.png" alt="" loading="lazy"><span class="slot-label">クラッチ</span></div><div class="slot" title="シャフト (create:shaft)"><img class="mc-icon" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span class="slot-label">シャフト</span></div><div class="slot empty"></div><div class="slot" title="真鍮ケーシング (create:brass_casing)"><img class="mc-icon" src="../assets/icons/create/brass_casing.png" alt="" loading="lazy"><span class="slot-label">真鍮ケーシング</span></div><div class="slot empty"></div></div>
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" data-item-id="create:brass_casing" title="真鍮ケーシング (create:brass_casing)"><img class="mc-icon" src="../assets/icons/create/brass_casing.png" alt="" loading="lazy"><span class="slot-label">真鍮ケーシング</span></div><div class="slot empty"></div><div class="slot" data-item-id="create:shaft" title="シャフト (create:shaft)"><img class="mc-icon" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span class="slot-label">シャフト</span></div><div class="slot" data-item-id="create:clutch" title="クラッチ (create:clutch)"><img class="mc-icon" src="../assets/icons/create/clutch.png" alt="" loading="lazy"><span class="slot-label">クラッチ</span></div><div class="slot" data-item-id="create:shaft" title="シャフト (create:shaft)"><img class="mc-icon" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span class="slot-label">シャフト</span></div><div class="slot empty"></div><div class="slot" data-item-id="create:brass_casing" title="真鍮ケーシング (create:brass_casing)"><img class="mc-icon" src="../assets/icons/create/brass_casing.png" alt="" loading="lazy"><span class="slot-label">真鍮ケーシング</span></div><div class="slot empty"></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="動力橋 (create_connected:kinetic_bridge)">
+          <div class="slot output" data-item-id="create_connected:kinetic_bridge" title="動力橋 (create_connected:kinetic_bridge)">
             <img class="mc-icon" src="../assets/icons/create_connected/kinetic_bridge.png" alt="" loading="lazy"><span class="slot-label">動力橋</span>
           </div>
         </div>
@@ -166,13 +166,13 @@
     <article id="recipe-copycat_catwalk" class="recipe-card" data-type="作業台（定形）" data-search="コピーキャットウォーク create_connected:copycat_catwalk 作業台（定形） コピーボード コピーボード コピーボード">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create_connected:copycat_catwalk">コピーキャットウォーク</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="コピーボード (create_connected:copycat_board)"><img class="mc-icon" src="../assets/icons/create_connected/copycat_board.png" alt="" loading="lazy"><span class="slot-label">コピーボード</span></div><div class="slot empty"></div><div class="slot" title="コピーボード (create_connected:copycat_board)"><img class="mc-icon" src="../assets/icons/create_connected/copycat_board.png" alt="" loading="lazy"><span class="slot-label">コピーボード</span></div><div class="slot empty"></div><div class="slot" title="コピーボード (create_connected:copycat_board)"><img class="mc-icon" src="../assets/icons/create_connected/copycat_board.png" alt="" loading="lazy"><span class="slot-label">コピーボード</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="create_connected:copycat_board" title="コピーボード (create_connected:copycat_board)"><img class="mc-icon" src="../assets/icons/create_connected/copycat_board.png" alt="" loading="lazy"><span class="slot-label">コピーボード</span></div><div class="slot empty"></div><div class="slot" data-item-id="create_connected:copycat_board" title="コピーボード (create_connected:copycat_board)"><img class="mc-icon" src="../assets/icons/create_connected/copycat_board.png" alt="" loading="lazy"><span class="slot-label">コピーボード</span></div><div class="slot empty"></div><div class="slot" data-item-id="create_connected:copycat_board" title="コピーボード (create_connected:copycat_board)"><img class="mc-icon" src="../assets/icons/create_connected/copycat_board.png" alt="" loading="lazy"><span class="slot-label">コピーボード</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="コピーキャットウォーク (create_connected:copycat_catwalk)">
+          <div class="slot output" data-item-id="create_connected:copycat_catwalk" title="コピーキャットウォーク (create_connected:copycat_catwalk)">
             <img class="mc-icon" src="../assets/icons/create_connected/copycat_catwalk.png" alt="" loading="lazy"><span class="slot-label">コピーキャットウォーク</span>
           </div>
         </div>
@@ -180,13 +180,13 @@
     <article id="recipe-cross_connector" class="recipe-card" data-type="作業台（定形）" data-search="クロスコネクタ create_connected:cross_connector 作業台（定形） シャフト シャフト ギアボックス シャフト シャフト">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create_connected:cross_connector">クロスコネクタ</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="シャフト (create:shaft)"><img class="mc-icon" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span class="slot-label">シャフト</span></div><div class="slot empty"></div><div class="slot" title="シャフト (create:shaft)"><img class="mc-icon" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span class="slot-label">シャフト</span></div><div class="slot" title="ギアボックス (create:gearbox)"><img class="mc-icon" src="../assets/icons/create/gearbox.png" alt="" loading="lazy"><span class="slot-label">ギアボックス</span></div><div class="slot" title="シャフト (create:shaft)"><img class="mc-icon" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span class="slot-label">シャフト</span></div><div class="slot empty"></div><div class="slot" title="シャフト (create:shaft)"><img class="mc-icon" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span class="slot-label">シャフト</span></div><div class="slot empty"></div></div>
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" data-item-id="create:shaft" title="シャフト (create:shaft)"><img class="mc-icon" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span class="slot-label">シャフト</span></div><div class="slot empty"></div><div class="slot" data-item-id="create:shaft" title="シャフト (create:shaft)"><img class="mc-icon" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span class="slot-label">シャフト</span></div><div class="slot" data-item-id="create:gearbox" title="ギアボックス (create:gearbox)"><img class="mc-icon" src="../assets/icons/create/gearbox.png" alt="" loading="lazy"><span class="slot-label">ギアボックス</span></div><div class="slot" data-item-id="create:shaft" title="シャフト (create:shaft)"><img class="mc-icon" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span class="slot-label">シャフト</span></div><div class="slot empty"></div><div class="slot" data-item-id="create:shaft" title="シャフト (create:shaft)"><img class="mc-icon" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span class="slot-label">シャフト</span></div><div class="slot empty"></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="クロスコネクタ (create_connected:cross_connector)">
+          <div class="slot output" data-item-id="create_connected:cross_connector" title="クロスコネクタ (create_connected:cross_connector)">
             <img class="mc-icon" src="../assets/icons/create_connected/cross_connector.png" alt="" loading="lazy"><span class="slot-label">クロスコネクタ</span>
           </div>
         </div>
@@ -194,13 +194,13 @@
     <article id="recipe-kinetic_battery" class="recipe-card" data-type="作業台（定形）" data-search="キネティックバッテリー create_connected:kinetic_battery 作業台（定形） 精密機構 真鍮ケーシング 鉄の板 レッドストーンダスト 鉄の板">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create_connected:kinetic_battery">キネティックバッテリー ×8</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="精密機構 (create:precision_mechanism)"><img class="mc-icon" src="../assets/icons/create/precision_mechanism.png" alt="" loading="lazy"><span class="slot-label">精密機構</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="真鍮ケーシング (create:brass_casing)"><img class="mc-icon" src="../assets/icons/create/brass_casing.png" alt="" loading="lazy"><span class="slot-label">真鍮ケーシング</span></div><div class="slot empty"></div><div class="slot" title="鉄の板 (create:iron_sheet)"><img class="mc-icon" src="../assets/icons/create/iron_sheet.png" alt="" loading="lazy"><span class="slot-label">鉄の板</span></div><div class="slot" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト</span></div><div class="slot" title="鉄の板 (create:iron_sheet)"><img class="mc-icon" src="../assets/icons/create/iron_sheet.png" alt="" loading="lazy"><span class="slot-label">鉄の板</span></div></div>
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" data-item-id="create:precision_mechanism" title="精密機構 (create:precision_mechanism)"><img class="mc-icon" src="../assets/icons/create/precision_mechanism.png" alt="" loading="lazy"><span class="slot-label">精密機構</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="create:brass_casing" title="真鍮ケーシング (create:brass_casing)"><img class="mc-icon" src="../assets/icons/create/brass_casing.png" alt="" loading="lazy"><span class="slot-label">真鍮ケーシング</span></div><div class="slot empty"></div><div class="slot" data-item-id="create:iron_sheet" title="鉄の板 (create:iron_sheet)"><img class="mc-icon" src="../assets/icons/create/iron_sheet.png" alt="" loading="lazy"><span class="slot-label">鉄の板</span></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト</span></div><div class="slot" data-item-id="create:iron_sheet" title="鉄の板 (create:iron_sheet)"><img class="mc-icon" src="../assets/icons/create/iron_sheet.png" alt="" loading="lazy"><span class="slot-label">鉄の板</span></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="キネティックバッテリー ×8 (create_connected:kinetic_battery)">
+          <div class="slot output" data-item-id="create_connected:kinetic_battery" title="キネティックバッテリー ×8 (create_connected:kinetic_battery)">
             <img class="mc-icon" src="../assets/icons/create_connected/kinetic_battery.png" alt="" loading="lazy"><span class="slot-label">キネティックバッテリー ×8</span>
           </div>
         </div>
@@ -208,351 +208,355 @@
     <article id="recipe-six_way_gearbox" class="recipe-card" data-type="作業台（定形）" data-search="6方向ギアボックス create_connected:six_way_gearbox 作業台（定形） 大きな歯車 歯車 歯車 安山岩ケーシング 歯車 歯車 大きな歯車">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create_connected:six_way_gearbox">6方向ギアボックス</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="大きな歯車 (create:large_cogwheel)"><img class="mc-icon" src="../assets/icons/create/large_cogwheel.png" alt="" loading="lazy"><span class="slot-label">大きな歯車</span></div><div class="slot" title="歯車 (create:cogwheel)"><img class="mc-icon" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span class="slot-label">歯車</span></div><div class="slot empty"></div><div class="slot" title="歯車 (create:cogwheel)"><img class="mc-icon" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span class="slot-label">歯車</span></div><div class="slot" title="安山岩ケーシング (create:andesite_casing)"><img class="mc-icon" src="../assets/icons/create/andesite_casing.png" alt="" loading="lazy"><span class="slot-label">安山岩ケーシング</span></div><div class="slot" title="歯車 (create:cogwheel)"><img class="mc-icon" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span class="slot-label">歯車</span></div><div class="slot empty"></div><div class="slot" title="歯車 (create:cogwheel)"><img class="mc-icon" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span class="slot-label">歯車</span></div><div class="slot" title="大きな歯車 (create:large_cogwheel)"><img class="mc-icon" src="../assets/icons/create/large_cogwheel.png" alt="" loading="lazy"><span class="slot-label">大きな歯車</span></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="create:large_cogwheel" title="大きな歯車 (create:large_cogwheel)"><img class="mc-icon" src="../assets/icons/create/large_cogwheel.png" alt="" loading="lazy"><span class="slot-label">大きな歯車</span></div><div class="slot" data-item-id="create:cogwheel" title="歯車 (create:cogwheel)"><img class="mc-icon" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span class="slot-label">歯車</span></div><div class="slot empty"></div><div class="slot" data-item-id="create:cogwheel" title="歯車 (create:cogwheel)"><img class="mc-icon" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span class="slot-label">歯車</span></div><div class="slot" data-item-id="create:andesite_casing" title="安山岩ケーシング (create:andesite_casing)"><img class="mc-icon" src="../assets/icons/create/andesite_casing.png" alt="" loading="lazy"><span class="slot-label">安山岩ケーシング</span></div><div class="slot" data-item-id="create:cogwheel" title="歯車 (create:cogwheel)"><img class="mc-icon" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span class="slot-label">歯車</span></div><div class="slot empty"></div><div class="slot" data-item-id="create:cogwheel" title="歯車 (create:cogwheel)"><img class="mc-icon" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span class="slot-label">歯車</span></div><div class="slot" data-item-id="create:large_cogwheel" title="大きな歯車 (create:large_cogwheel)"><img class="mc-icon" src="../assets/icons/create/large_cogwheel.png" alt="" loading="lazy"><span class="slot-label">大きな歯車</span></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="6方向ギアボックス (create_connected:six_way_gearbox)">
+          <div class="slot output" data-item-id="create_connected:six_way_gearbox" title="6方向ギアボックス (create_connected:six_way_gearbox)">
             <img class="mc-icon" src="../assets/icons/create_connected/six_way_gearbox.png" alt="" loading="lazy"><span class="slot-label">6方向ギアボックス</span>
           </div>
         </div>
     </article>
-    <article id="recipe-clutch" class="recipe-card" data-type="作業台（不定形）" data-search="クラッチ create:clutch 作業台（不定形） 反転クラッチ">
+    <article id="recipe-empty_fan_catalyst" class="recipe-card" data-type="作業台（定形）" data-search="空のファンの触媒 create_connected:empty_fan_catalyst 作業台（定形） 真鍮インゴット 鉄格子 真鍮インゴット 鉄格子 鉄格子 真鍮インゴット 鉄格子 真鍮インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="create_connected:empty_fan_catalyst">空のファンの触媒</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="create:brass_ingot" title="真鍮インゴット (create:brass_ingot)"><img class="mc-icon" src="../assets/icons/create/brass_ingot.png" alt="" loading="lazy"><span class="slot-label">真鍮インゴット</span></div><div class="slot" data-item-id="minecraft:iron_bars" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" data-item-id="create:brass_ingot" title="真鍮インゴット (create:brass_ingot)"><img class="mc-icon" src="../assets/icons/create/brass_ingot.png" alt="" loading="lazy"><span class="slot-label">真鍮インゴット</span></div><div class="slot" data-item-id="minecraft:iron_bars" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:iron_bars" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" data-item-id="create:brass_ingot" title="真鍮インゴット (create:brass_ingot)"><img class="mc-icon" src="../assets/icons/create/brass_ingot.png" alt="" loading="lazy"><span class="slot-label">真鍮インゴット</span></div><div class="slot" data-item-id="minecraft:iron_bars" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" data-item-id="create:brass_ingot" title="真鍮インゴット (create:brass_ingot)"><img class="mc-icon" src="../assets/icons/create/brass_ingot.png" alt="" loading="lazy"><span class="slot-label">真鍮インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="create_connected:empty_fan_catalyst" title="空のファンの触媒 (create_connected:empty_fan_catalyst)">
+            <img class="mc-icon" src="../assets/icons/create_connected/empty_fan_catalyst.png" alt="" loading="lazy"><span class="slot-label">空のファンの触媒</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-inventory_access_port" class="recipe-card" data-type="作業台（定形）" data-search="インベントリアクセスポート create_connected:inventory_access_port 作業台（定形） 真鍮ケーシング シュート 電子管">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="create_connected:inventory_access_port">インベントリアクセスポート ×2</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="create:brass_casing" title="真鍮ケーシング (create:brass_casing)"><img class="mc-icon" src="../assets/icons/create/brass_casing.png" alt="" loading="lazy"><span class="slot-label">真鍮ケーシング</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="create:chute" title="シュート (create:chute)"><img class="mc-icon" src="../assets/icons/create/chute.png" alt="" loading="lazy"><span class="slot-label">シュート</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="create:electron_tube" title="電子管 (create:electron_tube)"><img class="mc-icon" src="../assets/icons/create/electron_tube.png" alt="" loading="lazy"><span class="slot-label">電子管</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="create_connected:inventory_access_port" title="インベントリアクセスポート ×2 (create_connected:inventory_access_port)">
+            <img class="mc-icon" src="../assets/icons/create_connected/inventory_access_port.png" alt="" loading="lazy"><span class="slot-label">インベントリアクセスポート ×2</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-clutch" class="recipe-card" data-type="作業台（不定形）" data-search="クラッチ create:clutch 作業台（不定形） 反転クラッチ クラッチ">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:clutch">クラッチ</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create_connected:inverted_clutch"><img class="mc-icon-sm" src="../assets/icons/create_connected/inverted_clutch.png" alt="" loading="lazy"><span>反転クラッチ</span></span>
+          <span class="item-pill" data-item-id="create_connected:inverted_clutch" title="反転クラッチ (create_connected:inverted_clutch)"><img class="mc-icon-sm" src="../assets/icons/create_connected/inverted_clutch.png" alt="" loading="lazy"><span>反転クラッチ</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:clutch"><img class="mc-icon-sm" src="../assets/icons/create/clutch.png" alt="" loading="lazy"><span>クラッチ</span></span>
+          <span class="item-pill out" data-item-id="create:clutch" title="クラッチ (create:clutch)"><img class="mc-icon-sm" src="../assets/icons/create/clutch.png" alt="" loading="lazy"><span>クラッチ</span></span>
         </div>
     </article>
-    <article id="recipe-gearshift" class="recipe-card" data-type="作業台（不定形）" data-search="ギアシフト create:gearshift 作業台（不定形） 反転ギアシフト">
+    <article id="recipe-gearshift" class="recipe-card" data-type="作業台（不定形）" data-search="ギアシフト create:gearshift 作業台（不定形） 反転ギアシフト ギアシフト">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:gearshift">ギアシフト</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create_connected:inverted_gearshift"><img class="mc-icon-sm" src="../assets/icons/create_connected/inverted_gearshift.png" alt="" loading="lazy"><span>反転ギアシフト</span></span>
+          <span class="item-pill" data-item-id="create_connected:inverted_gearshift" title="反転ギアシフト (create_connected:inverted_gearshift)"><img class="mc-icon-sm" src="../assets/icons/create_connected/inverted_gearshift.png" alt="" loading="lazy"><span>反転ギアシフト</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:gearshift"><img class="mc-icon-sm" src="../assets/icons/create/gearshift.png" alt="" loading="lazy"><span>ギアシフト</span></span>
+          <span class="item-pill out" data-item-id="create:gearshift" title="ギアシフト (create:gearshift)"><img class="mc-icon-sm" src="../assets/icons/create/gearshift.png" alt="" loading="lazy"><span>ギアシフト</span></span>
         </div>
     </article>
-    <article id="recipe-fluid_tank" class="recipe-card" data-type="作業台（不定形）" data-search="液体タンク create:fluid_tank 作業台（不定形） 液体ベッセル">
+    <article id="recipe-fluid_tank" class="recipe-card" data-type="作業台（不定形）" data-search="液体タンク create:fluid_tank 作業台（不定形） 液体ベッセル 液体タンク">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:fluid_tank">液体タンク</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create_connected:fluid_vessel"><img class="mc-icon-sm" src="../assets/icons/create_connected/fluid_vessel.png" alt="" loading="lazy"><span>液体ベッセル</span></span>
+          <span class="item-pill" data-item-id="create_connected:fluid_vessel" title="液体ベッセル (create_connected:fluid_vessel)"><img class="mc-icon-sm" src="../assets/icons/create_connected/fluid_vessel.png" alt="" loading="lazy"><span>液体ベッセル</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:fluid_tank"><img class="mc-icon-sm" src="../assets/icons/create/fluid_tank.png" alt="" loading="lazy"><span>液体タンク</span></span>
+          <span class="item-pill out" data-item-id="create:fluid_tank" title="液体タンク (create:fluid_tank)"><img class="mc-icon-sm" src="../assets/icons/create/fluid_tank.png" alt="" loading="lazy"><span>液体タンク</span></span>
         </div>
     </article>
-    <article id="recipe-item_vault" class="recipe-card" data-type="作業台（不定形）" data-search="アイテム保管庫 create:item_vault 作業台（不定形） アイテム貯蔵庫">
+    <article id="recipe-item_vault" class="recipe-card" data-type="作業台（不定形）" data-search="アイテム保管庫 create:item_vault 作業台（不定形） アイテム貯蔵庫 アイテム保管庫">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:item_vault">アイテム保管庫</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create_connected:item_silo"><img class="mc-icon-sm" src="../assets/icons/create_connected/item_silo.png" alt="" loading="lazy"><span>アイテム貯蔵庫</span></span>
+          <span class="item-pill" data-item-id="create_connected:item_silo" title="アイテム貯蔵庫 (create_connected:item_silo)"><img class="mc-icon-sm" src="../assets/icons/create_connected/item_silo.png" alt="" loading="lazy"><span>アイテム貯蔵庫</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:item_vault"><img class="mc-icon-sm" src="../assets/icons/create/item_vault.png" alt="" loading="lazy"><span>アイテム保管庫</span></span>
+          <span class="item-pill out" data-item-id="create:item_vault" title="アイテム保管庫 (create:item_vault)"><img class="mc-icon-sm" src="../assets/icons/create/item_vault.png" alt="" loading="lazy"><span>アイテム保管庫</span></span>
         </div>
     </article>
-    <article id="recipe-copycat_step" class="recipe-card" data-type="作業台（不定形）" data-search="コピーステップ create:copycat_step 作業台（不定形） コピー垂直ステップ">
+    <article id="recipe-copycat_step" class="recipe-card" data-type="作業台（不定形）" data-search="コピーステップ create:copycat_step 作業台（不定形） コピー垂直ステップ コピーステップ">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:copycat_step">コピーステップ</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create_connected:copycat_vertical_step"><img class="mc-icon-sm" src="../assets/icons/create_connected/copycat_vertical_step.png" alt="" loading="lazy"><span>コピー垂直ステップ</span></span>
+          <span class="item-pill" data-item-id="create_connected:copycat_vertical_step" title="コピー垂直ステップ (create_connected:copycat_vertical_step)"><img class="mc-icon-sm" src="../assets/icons/create_connected/copycat_vertical_step.png" alt="" loading="lazy"><span>コピー垂直ステップ</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:copycat_step"><img class="mc-icon-sm" src="../assets/icons/create/copycat_step.png" alt="" loading="lazy"><span>コピーステップ</span></span>
+          <span class="item-pill out" data-item-id="create:copycat_step" title="コピーステップ (create:copycat_step)"><img class="mc-icon-sm" src="../assets/icons/create/copycat_step.png" alt="" loading="lazy"><span>コピーステップ</span></span>
         </div>
     </article>
-    <article id="recipe-redstone_link" class="recipe-card" data-type="作業台（不定形）" data-search="レッドストーンリンク create:redstone_link 作業台（不定形） リンク送信機">
+    <article id="recipe-redstone_link" class="recipe-card" data-type="作業台（不定形）" data-search="レッドストーンリンク create:redstone_link 作業台（不定形） リンク送信機 レッドストーンリンク">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:redstone_link">レッドストーンリンク</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create_connected:linked_transmitter"><img class="mc-icon-sm" src="../assets/icons/create_connected/linked_transmitter.png" alt="" loading="lazy"><span>リンク送信機</span></span>
+          <span class="item-pill" data-item-id="create_connected:linked_transmitter" title="リンク送信機 (create_connected:linked_transmitter)"><img class="mc-icon-sm" src="../assets/icons/create_connected/linked_transmitter.png" alt="" loading="lazy"><span>リンク送信機</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:redstone_link"><img class="mc-icon-sm" src="../assets/icons/create/redstone_link.png" alt="" loading="lazy"><span>レッドストーンリンク</span></span>
+          <span class="item-pill out" data-item-id="create:redstone_link" title="レッドストーンリンク (create:redstone_link)"><img class="mc-icon-sm" src="../assets/icons/create/redstone_link.png" alt="" loading="lazy"><span>レッドストーンリンク</span></span>
         </div>
     </article>
-    <article id="recipe-copycat_beam" class="recipe-card" data-type="作業台（不定形）" data-search="コピー梁 copycats:copycat_beam 作業台（不定形） コピー梁">
+    <article id="recipe-copycat_beam" class="recipe-card" data-type="作業台（不定形）" data-search="コピー梁 copycats:copycat_beam 作業台（不定形） コピー梁 コピー梁">
       <div class="recipe-head">
         <span class="recipe-result-name" title="copycats:copycat_beam">コピー梁</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create_connected:copycat_beam"><img class="mc-icon-sm" src="../assets/icons/create_connected/copycat_beam.png" alt="" loading="lazy"><span>コピー梁</span></span>
+          <span class="item-pill" data-item-id="create_connected:copycat_beam" title="コピー梁 (create_connected:copycat_beam)"><img class="mc-icon-sm" src="../assets/icons/create_connected/copycat_beam.png" alt="" loading="lazy"><span>コピー梁</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="copycats:copycat_beam"><img class="mc-icon-sm" src="../assets/icons/copycats/copycat_beam.png" alt="" loading="lazy"><span>コピー梁</span></span>
+          <span class="item-pill out" data-item-id="copycats:copycat_beam" title="コピー梁 (copycats:copycat_beam)"><img class="mc-icon-sm" src="../assets/icons/copycats/copycat_beam.png" alt="" loading="lazy"><span>コピー梁</span></span>
         </div>
     </article>
-    <article id="recipe-copycat_block-2" class="recipe-card" data-type="作業台（不定形）" data-search="コピーブロック copycats:copycat_block 作業台（不定形） コピーブロック">
+    <article id="recipe-copycat_block-2" class="recipe-card" data-type="作業台（不定形）" data-search="コピーブロック copycats:copycat_block 作業台（不定形） コピーブロック コピーブロック">
       <div class="recipe-head">
         <span class="recipe-result-name" title="copycats:copycat_block">コピーブロック</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create_connected:copycat_block"><img class="mc-icon-sm" src="../assets/icons/create_connected/copycat_block.png" alt="" loading="lazy"><span>コピーブロック</span></span>
+          <span class="item-pill" data-item-id="create_connected:copycat_block" title="コピーブロック (create_connected:copycat_block)"><img class="mc-icon-sm" src="../assets/icons/create_connected/copycat_block.png" alt="" loading="lazy"><span>コピーブロック</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="copycats:copycat_block"><img class="mc-icon-sm" src="../assets/icons/copycats/copycat_block.png" alt="" loading="lazy"><span>コピーブロック</span></span>
+          <span class="item-pill out" data-item-id="copycats:copycat_block" title="コピーブロック (copycats:copycat_block)"><img class="mc-icon-sm" src="../assets/icons/copycats/copycat_block.png" alt="" loading="lazy"><span>コピーブロック</span></span>
         </div>
     </article>
-    <article id="recipe-copycat_board" class="recipe-card" data-type="作業台（不定形）" data-search="コピーボード copycats:copycat_board 作業台（不定形） コピーボード">
+    <article id="recipe-copycat_board" class="recipe-card" data-type="作業台（不定形）" data-search="コピーボード copycats:copycat_board 作業台（不定形） コピーボード コピーボード">
       <div class="recipe-head">
         <span class="recipe-result-name" title="copycats:copycat_board">コピーボード</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create_connected:copycat_board"><img class="mc-icon-sm" src="../assets/icons/create_connected/copycat_board.png" alt="" loading="lazy"><span>コピーボード</span></span>
+          <span class="item-pill" data-item-id="create_connected:copycat_board" title="コピーボード (create_connected:copycat_board)"><img class="mc-icon-sm" src="../assets/icons/create_connected/copycat_board.png" alt="" loading="lazy"><span>コピーボード</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="copycats:copycat_board"><img class="mc-icon-sm" src="../assets/icons/copycats/copycat_board.png" alt="" loading="lazy"><span>コピーボード</span></span>
+          <span class="item-pill out" data-item-id="copycats:copycat_board" title="コピーボード (copycats:copycat_board)"><img class="mc-icon-sm" src="../assets/icons/copycats/copycat_board.png" alt="" loading="lazy"><span>コピーボード</span></span>
         </div>
     </article>
-    <article id="recipe-brake" class="recipe-card" data-type="作業台（不定形）" data-search="ブレーキ create_connected:brake 作業台（不定形） 安山岩ケーシング シャフト レッドストーンダスト 黒曜石">
+    <article id="recipe-brake" class="recipe-card" data-type="作業台（不定形）" data-search="ブレーキ create_connected:brake 作業台（不定形） 安山岩ケーシング シャフト レッドストーンダスト 黒曜石 ブレーキ">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create_connected:brake">ブレーキ</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create:andesite_casing"><img class="mc-icon-sm" src="../assets/icons/create/andesite_casing.png" alt="" loading="lazy"><span>安山岩ケーシング</span></span><span class="item-pill" title="create:shaft"><img class="mc-icon-sm" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span>シャフト</span></span><span class="item-pill" title="minecraft:redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーンダスト</span></span><span class="item-pill" title="minecraft:obsidian"><img class="mc-icon-sm" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span>黒曜石</span></span>
+          <span class="item-pill" data-item-id="create:andesite_casing" title="安山岩ケーシング (create:andesite_casing)"><img class="mc-icon-sm" src="../assets/icons/create/andesite_casing.png" alt="" loading="lazy"><span>安山岩ケーシング</span></span><span class="item-pill" data-item-id="create:shaft" title="シャフト (create:shaft)"><img class="mc-icon-sm" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span>シャフト</span></span><span class="item-pill" data-item-id="minecraft:redstone" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーンダスト</span></span><span class="item-pill" data-item-id="minecraft:obsidian" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon-sm" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span>黒曜石</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create_connected:brake"><img class="mc-icon-sm" src="../assets/icons/create_connected/brake.png" alt="" loading="lazy"><span>ブレーキ</span></span>
+          <span class="item-pill out" data-item-id="create_connected:brake" title="ブレーキ (create_connected:brake)"><img class="mc-icon-sm" src="../assets/icons/create_connected/brake.png" alt="" loading="lazy"><span>ブレーキ</span></span>
         </div>
     </article>
-    <article id="recipe-item_silo-2" class="recipe-card" data-type="作業台（不定形）" data-search="アイテム貯蔵庫 create_connected:item_silo 作業台（不定形） アイテム保管庫">
+    <article id="recipe-item_silo-2" class="recipe-card" data-type="作業台（不定形）" data-search="アイテム貯蔵庫 create_connected:item_silo 作業台（不定形） アイテム保管庫 アイテム貯蔵庫">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create_connected:item_silo">アイテム貯蔵庫</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create:item_vault"><img class="mc-icon-sm" src="../assets/icons/create/item_vault.png" alt="" loading="lazy"><span>アイテム保管庫</span></span>
+          <span class="item-pill" data-item-id="create:item_vault" title="アイテム保管庫 (create:item_vault)"><img class="mc-icon-sm" src="../assets/icons/create/item_vault.png" alt="" loading="lazy"><span>アイテム保管庫</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create_connected:item_silo"><img class="mc-icon-sm" src="../assets/icons/create_connected/item_silo.png" alt="" loading="lazy"><span>アイテム貯蔵庫</span></span>
+          <span class="item-pill out" data-item-id="create_connected:item_silo" title="アイテム貯蔵庫 (create_connected:item_silo)"><img class="mc-icon-sm" src="../assets/icons/create_connected/item_silo.png" alt="" loading="lazy"><span>アイテム貯蔵庫</span></span>
         </div>
     </article>
-    <article id="recipe-crank_wheel" class="recipe-card" data-type="作業台（不定形）" data-search="クランク歯車 create_connected:crank_wheel 作業台（不定形） ハンドクランク 歯車">
+    <article id="recipe-crank_wheel" class="recipe-card" data-type="作業台（不定形）" data-search="クランク歯車 create_connected:crank_wheel 作業台（不定形） ハンドクランク 歯車 クランク歯車">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create_connected:crank_wheel">クランク歯車</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create:hand_crank"><img class="mc-icon-sm" src="../assets/icons/create/hand_crank.png" alt="" loading="lazy"><span>ハンドクランク</span></span><span class="item-pill" title="create:cogwheel"><img class="mc-icon-sm" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span>歯車</span></span>
+          <span class="item-pill" data-item-id="create:hand_crank" title="ハンドクランク (create:hand_crank)"><img class="mc-icon-sm" src="../assets/icons/create/hand_crank.png" alt="" loading="lazy"><span>ハンドクランク</span></span><span class="item-pill" data-item-id="create:cogwheel" title="歯車 (create:cogwheel)"><img class="mc-icon-sm" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span>歯車</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create_connected:crank_wheel"><img class="mc-icon-sm" src="../assets/icons/create_connected/crank_wheel.png" alt="" loading="lazy"><span>クランク歯車</span></span>
+          <span class="item-pill out" data-item-id="create_connected:crank_wheel" title="クランク歯車 (create_connected:crank_wheel)"><img class="mc-icon-sm" src="../assets/icons/create_connected/crank_wheel.png" alt="" loading="lazy"><span>クランク歯車</span></span>
         </div>
     </article>
-    <article id="recipe-shear_pin" class="recipe-card" data-type="Create: メカニカルソー" data-search="せん断ピン create_connected:shear_pin create: メカニカルソー シャフト">
+    <article id="recipe-fluid_vessel-2" class="recipe-card" data-type="作業台（不定形）" data-search="液体ベッセル create_connected:fluid_vessel 作業台（不定形） 液体タンク 液体ベッセル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="create_connected:fluid_vessel">液体ベッセル</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="create:fluid_tank" title="液体タンク (create:fluid_tank)"><img class="mc-icon-sm" src="../assets/icons/create/fluid_tank.png" alt="" loading="lazy"><span>液体タンク</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="create_connected:fluid_vessel" title="液体ベッセル (create_connected:fluid_vessel)"><img class="mc-icon-sm" src="../assets/icons/create_connected/fluid_vessel.png" alt="" loading="lazy"><span>液体ベッセル</span></span>
+        </div>
+    </article>
+    <article id="recipe-copycat_vertical_step" class="recipe-card" data-type="作業台（不定形）" data-search="コピー垂直ステップ copycats:copycat_vertical_step 作業台（不定形） コピー垂直ステップ コピー垂直ステップ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="copycats:copycat_vertical_step">コピー垂直ステップ</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="create_connected:copycat_vertical_step" title="コピー垂直ステップ (create_connected:copycat_vertical_step)"><img class="mc-icon-sm" src="../assets/icons/create_connected/copycat_vertical_step.png" alt="" loading="lazy"><span>コピー垂直ステップ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="copycats:copycat_vertical_step" title="コピー垂直ステップ (copycats:copycat_vertical_step)"><img class="mc-icon-sm" src="../assets/icons/copycats/copycat_vertical_step.png" alt="" loading="lazy"><span>コピー垂直ステップ</span></span>
+        </div>
+    </article>
+    <article id="recipe-shear_pin" class="recipe-card" data-type="Create: メカニカルソー" data-search="せん断ピン create_connected:shear_pin create: メカニカルソー シャフト せん断ピン">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create_connected:shear_pin">せん断ピン</span>
-        <span class="badge">Create: メカニカルソー</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: メカニカルソー</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create:shaft"><img class="mc-icon-sm" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span>シャフト</span></span>
+          <span class="item-pill" data-item-id="create:shaft" title="シャフト (create:shaft)"><img class="mc-icon-sm" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span>シャフト</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create_connected:shear_pin"><img class="mc-icon-sm" src="../assets/icons/create_connected/shear_pin.png" alt="" loading="lazy"><span>せん断ピン</span></span>
+          <span class="item-pill out" data-item-id="create_connected:shear_pin" title="せん断ピン (create_connected:shear_pin)"><img class="mc-icon-sm" src="../assets/icons/create_connected/shear_pin.png" alt="" loading="lazy"><span>せん断ピン</span></span>
         </div>
     </article>
-    <article id="recipe-fan_blasting_catalyst" class="recipe-card" data-type="Create: 注液機" data-search="ファンの精錬触媒 create_connected:fan_blasting_catalyst create: 注液機 空のファンの触媒 lava">
+    <article id="recipe-fan_blasting_catalyst" class="recipe-card" data-type="Create: 注液機" data-search="ファンの精錬触媒 create_connected:fan_blasting_catalyst create: 注液機 空のファンの触媒 lava 1000mb ファンの精錬触媒">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create_connected:fan_blasting_catalyst">ファンの精錬触媒</span>
-        <span class="badge">Create: 注液機</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: 注液機</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create_connected:empty_fan_catalyst"><img class="mc-icon-sm" src="../assets/icons/create_connected/empty_fan_catalyst.png" alt="" loading="lazy"><span>空のファンの触媒</span></span><span class="item-pill" title="minecraft:lava"><img class="mc-icon-sm" src="../assets/icons/minecraft/lava.png" alt="" loading="lazy"><span>Lava</span></span>
+          <span class="item-pill" data-item-id="create_connected:empty_fan_catalyst" title="空のファンの触媒 (create_connected:empty_fan_catalyst)"><img class="mc-icon-sm" src="../assets/icons/create_connected/empty_fan_catalyst.png" alt="" loading="lazy"><span>空のファンの触媒</span></span><span class="item-pill" data-item-id="minecraft:lava" title="Lava 1000mB (minecraft:lava)"><img class="mc-icon-sm" src="../assets/icons/minecraft/lava.png" alt="" loading="lazy"><span>Lava 1000mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create_connected:fan_blasting_catalyst"><img class="mc-icon-sm" src="../assets/icons/create_connected/fan_blasting_catalyst.png" alt="" loading="lazy"><span>ファンの精錬触媒</span></span>
+          <span class="item-pill out" data-item-id="create_connected:fan_blasting_catalyst" title="ファンの精錬触媒 (create_connected:fan_blasting_catalyst)"><img class="mc-icon-sm" src="../assets/icons/create_connected/fan_blasting_catalyst.png" alt="" loading="lazy"><span>ファンの精錬触媒</span></span>
         </div>
     </article>
-    <article id="recipe-fan_splashing_catalyst" class="recipe-card" data-type="Create: 注液機" data-search="ファンの洗浄触媒 create_connected:fan_splashing_catalyst create: 注液機 空のファンの触媒 water">
+    <article id="recipe-fan_splashing_catalyst" class="recipe-card" data-type="Create: 注液機" data-search="ファンの洗浄触媒 create_connected:fan_splashing_catalyst create: 注液機 空のファンの触媒 water 1000mb ファンの洗浄触媒">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create_connected:fan_splashing_catalyst">ファンの洗浄触媒</span>
-        <span class="badge">Create: 注液機</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: 注液機</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create_connected:empty_fan_catalyst"><img class="mc-icon-sm" src="../assets/icons/create_connected/empty_fan_catalyst.png" alt="" loading="lazy"><span>空のファンの触媒</span></span><span class="item-pill" title="minecraft:water"><img class="mc-icon-sm" src="../assets/icons/minecraft/water.png" alt="" loading="lazy"><span>Water</span></span>
+          <span class="item-pill" data-item-id="create_connected:empty_fan_catalyst" title="空のファンの触媒 (create_connected:empty_fan_catalyst)"><img class="mc-icon-sm" src="../assets/icons/create_connected/empty_fan_catalyst.png" alt="" loading="lazy"><span>空のファンの触媒</span></span><span class="item-pill" data-item-id="minecraft:water" title="Water 1000mB (minecraft:water)"><img class="mc-icon-sm" src="../assets/icons/minecraft/water.png" alt="" loading="lazy"><span>Water 1000mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create_connected:fan_splashing_catalyst"><img class="mc-icon-sm" src="../assets/icons/create_connected/fan_splashing_catalyst.png" alt="" loading="lazy"><span>ファンの洗浄触媒</span></span>
+          <span class="item-pill out" data-item-id="create_connected:fan_splashing_catalyst" title="ファンの洗浄触媒 (create_connected:fan_splashing_catalyst)"><img class="mc-icon-sm" src="../assets/icons/create_connected/fan_splashing_catalyst.png" alt="" loading="lazy"><span>ファンの洗浄触媒</span></span>
         </div>
     </article>
-    <article id="recipe-red_fan_dyeing_catalyst" class="recipe-card" data-type="Create: 注液機" data-search="赤い扇の染色触媒 create_connected:red_fan_dyeing_catalyst create: 注液機 空のファンの触媒">
+    <article id="recipe-red_fan_dyeing_catalyst" class="recipe-card" data-type="Create: 注液機" data-search="赤い扇の染色触媒 create_connected:red_fan_dyeing_catalyst create: 注液機 空のファンの触媒 赤色の液体染料 1mb 赤い扇の染色触媒">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create_connected:red_fan_dyeing_catalyst">赤い扇の染色触媒</span>
-        <span class="badge">Create: 注液機</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: 注液機</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create_connected:empty_fan_catalyst"><img class="mc-icon-sm" src="../assets/icons/create_connected/empty_fan_catalyst.png" alt="" loading="lazy"><span>空のファンの触媒</span></span>
+          <span class="item-pill" data-item-id="create_connected:empty_fan_catalyst" title="空のファンの触媒 (create_connected:empty_fan_catalyst)"><img class="mc-icon-sm" src="../assets/icons/create_connected/empty_fan_catalyst.png" alt="" loading="lazy"><span>空のファンの触媒</span></span><span class="item-pill" data-item-id="create_dragons_plus:red_dye" title="赤色の液体染料 1mB (create_dragons_plus:red_dye)"><img class="mc-icon-sm" src="../assets/icons/create_dragons_plus/red_dye.png" alt="" loading="lazy"><span>赤色の液体染料 1mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create_connected:red_fan_dyeing_catalyst"><img class="mc-icon-sm" src="../assets/icons/create_connected/red_fan_dyeing_catalyst.png" alt="" loading="lazy"><span>赤い扇の染色触媒</span></span>
+          <span class="item-pill out" data-item-id="create_connected:red_fan_dyeing_catalyst" title="赤い扇の染色触媒 (create_connected:red_fan_dyeing_catalyst)"><img class="mc-icon-sm" src="../assets/icons/create_connected/red_fan_dyeing_catalyst.png" alt="" loading="lazy"><span>赤い扇の染色触媒</span></span>
         </div>
     </article>
-    <article id="recipe-red_fan_dyeing_catalyst-2" class="recipe-card" data-type="Create: 注液機" data-search="赤い扇の染色触媒 create_connected:red_fan_dyeing_catalyst create: 注液機 空のファンの触媒">
+    <article id="recipe-red_fan_dyeing_catalyst-2" class="recipe-card" data-type="Create: 注液機" data-search="赤い扇の染色触媒 create_connected:red_fan_dyeing_catalyst create: 注液機 空のファンの触媒 red mastic resin 1mb 赤い扇の染色触媒">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create_connected:red_fan_dyeing_catalyst">赤い扇の染色触媒</span>
-        <span class="badge">Create: 注液機</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: 注液機</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create_connected:empty_fan_catalyst"><img class="mc-icon-sm" src="../assets/icons/create_connected/empty_fan_catalyst.png" alt="" loading="lazy"><span>空のファンの触媒</span></span>
+          <span class="item-pill" data-item-id="create_connected:empty_fan_catalyst" title="空のファンの触媒 (create_connected:empty_fan_catalyst)"><img class="mc-icon-sm" src="../assets/icons/create_connected/empty_fan_catalyst.png" alt="" loading="lazy"><span>空のファンの触媒</span></span><span class="item-pill" data-item-id="garnished:red_mastic_resin" title="Red Mastic Resin 1mB (garnished:red_mastic_resin)"><span>Red Mastic Resin 1mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create_connected:red_fan_dyeing_catalyst"><img class="mc-icon-sm" src="../assets/icons/create_connected/red_fan_dyeing_catalyst.png" alt="" loading="lazy"><span>赤い扇の染色触媒</span></span>
+          <span class="item-pill out" data-item-id="create_connected:red_fan_dyeing_catalyst" title="赤い扇の染色触媒 (create_connected:red_fan_dyeing_catalyst)"><img class="mc-icon-sm" src="../assets/icons/create_connected/red_fan_dyeing_catalyst.png" alt="" loading="lazy"><span>赤い扇の染色触媒</span></span>
         </div>
     </article>
-    <article id="recipe-blue_fan_dyeing_catalyst" class="recipe-card" data-type="Create: 注液機" data-search="青い扇の染色触媒 create_connected:blue_fan_dyeing_catalyst create: 注液機 空のファンの触媒">
+    <article id="recipe-blue_fan_dyeing_catalyst" class="recipe-card" data-type="Create: 注液機" data-search="青い扇の染色触媒 create_connected:blue_fan_dyeing_catalyst create: 注液機 空のファンの触媒 青色の液体染料 1mb 青い扇の染色触媒">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create_connected:blue_fan_dyeing_catalyst">青い扇の染色触媒</span>
-        <span class="badge">Create: 注液機</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: 注液機</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create_connected:empty_fan_catalyst"><img class="mc-icon-sm" src="../assets/icons/create_connected/empty_fan_catalyst.png" alt="" loading="lazy"><span>空のファンの触媒</span></span>
+          <span class="item-pill" data-item-id="create_connected:empty_fan_catalyst" title="空のファンの触媒 (create_connected:empty_fan_catalyst)"><img class="mc-icon-sm" src="../assets/icons/create_connected/empty_fan_catalyst.png" alt="" loading="lazy"><span>空のファンの触媒</span></span><span class="item-pill" data-item-id="create_dragons_plus:blue_dye" title="青色の液体染料 1mB (create_dragons_plus:blue_dye)"><img class="mc-icon-sm" src="../assets/icons/create_dragons_plus/blue_dye.png" alt="" loading="lazy"><span>青色の液体染料 1mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create_connected:blue_fan_dyeing_catalyst"><img class="mc-icon-sm" src="../assets/icons/create_connected/blue_fan_dyeing_catalyst.png" alt="" loading="lazy"><span>青い扇の染色触媒</span></span>
+          <span class="item-pill out" data-item-id="create_connected:blue_fan_dyeing_catalyst" title="青い扇の染色触媒 (create_connected:blue_fan_dyeing_catalyst)"><img class="mc-icon-sm" src="../assets/icons/create_connected/blue_fan_dyeing_catalyst.png" alt="" loading="lazy"><span>青い扇の染色触媒</span></span>
         </div>
     </article>
-    <article id="recipe-blue_fan_dyeing_catalyst-2" class="recipe-card" data-type="Create: 注液機" data-search="青い扇の染色触媒 create_connected:blue_fan_dyeing_catalyst create: 注液機 空のファンの触媒">
+    <article id="recipe-blue_fan_dyeing_catalyst-2" class="recipe-card" data-type="Create: 注液機" data-search="青い扇の染色触媒 create_connected:blue_fan_dyeing_catalyst create: 注液機 空のファンの触媒 blue mastic resin 1mb 青い扇の染色触媒">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create_connected:blue_fan_dyeing_catalyst">青い扇の染色触媒</span>
-        <span class="badge">Create: 注液機</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: 注液機</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create_connected:empty_fan_catalyst"><img class="mc-icon-sm" src="../assets/icons/create_connected/empty_fan_catalyst.png" alt="" loading="lazy"><span>空のファンの触媒</span></span>
+          <span class="item-pill" data-item-id="create_connected:empty_fan_catalyst" title="空のファンの触媒 (create_connected:empty_fan_catalyst)"><img class="mc-icon-sm" src="../assets/icons/create_connected/empty_fan_catalyst.png" alt="" loading="lazy"><span>空のファンの触媒</span></span><span class="item-pill" data-item-id="garnished:blue_mastic_resin" title="Blue Mastic Resin 1mB (garnished:blue_mastic_resin)"><span>Blue Mastic Resin 1mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create_connected:blue_fan_dyeing_catalyst"><img class="mc-icon-sm" src="../assets/icons/create_connected/blue_fan_dyeing_catalyst.png" alt="" loading="lazy"><span>青い扇の染色触媒</span></span>
+          <span class="item-pill out" data-item-id="create_connected:blue_fan_dyeing_catalyst" title="青い扇の染色触媒 (create_connected:blue_fan_dyeing_catalyst)"><img class="mc-icon-sm" src="../assets/icons/create_connected/blue_fan_dyeing_catalyst.png" alt="" loading="lazy"><span>青い扇の染色触媒</span></span>
         </div>
     </article>
-    <article id="recipe-cyan_fan_dyeing_catalyst" class="recipe-card" data-type="Create: 注液機" data-search="シアンファン染色触媒 create_connected:cyan_fan_dyeing_catalyst create: 注液機 空のファンの触媒">
+    <article id="recipe-cyan_fan_dyeing_catalyst" class="recipe-card" data-type="Create: 注液機" data-search="シアンファン染色触媒 create_connected:cyan_fan_dyeing_catalyst create: 注液機 空のファンの触媒 青緑色の液体染料 1mb シアンファン染色触媒">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create_connected:cyan_fan_dyeing_catalyst">シアンファン染色触媒</span>
-        <span class="badge">Create: 注液機</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: 注液機</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create_connected:empty_fan_catalyst"><img class="mc-icon-sm" src="../assets/icons/create_connected/empty_fan_catalyst.png" alt="" loading="lazy"><span>空のファンの触媒</span></span>
+          <span class="item-pill" data-item-id="create_connected:empty_fan_catalyst" title="空のファンの触媒 (create_connected:empty_fan_catalyst)"><img class="mc-icon-sm" src="../assets/icons/create_connected/empty_fan_catalyst.png" alt="" loading="lazy"><span>空のファンの触媒</span></span><span class="item-pill" data-item-id="create_dragons_plus:cyan_dye" title="青緑色の液体染料 1mB (create_dragons_plus:cyan_dye)"><img class="mc-icon-sm" src="../assets/icons/create_dragons_plus/cyan_dye.png" alt="" loading="lazy"><span>青緑色の液体染料 1mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create_connected:cyan_fan_dyeing_catalyst"><img class="mc-icon-sm" src="../assets/icons/create_connected/cyan_fan_dyeing_catalyst.png" alt="" loading="lazy"><span>シアンファン染色触媒</span></span>
+          <span class="item-pill out" data-item-id="create_connected:cyan_fan_dyeing_catalyst" title="シアンファン染色触媒 (create_connected:cyan_fan_dyeing_catalyst)"><img class="mc-icon-sm" src="../assets/icons/create_connected/cyan_fan_dyeing_catalyst.png" alt="" loading="lazy"><span>シアンファン染色触媒</span></span>
         </div>
     </article>
-    <article id="recipe-cyan_fan_dyeing_catalyst-2" class="recipe-card" data-type="Create: 注液機" data-search="シアンファン染色触媒 create_connected:cyan_fan_dyeing_catalyst create: 注液機 空のファンの触媒">
+    <article id="recipe-cyan_fan_dyeing_catalyst-2" class="recipe-card" data-type="Create: 注液機" data-search="シアンファン染色触媒 create_connected:cyan_fan_dyeing_catalyst create: 注液機 空のファンの触媒 cyan mastic resin 1mb シアンファン染色触媒">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create_connected:cyan_fan_dyeing_catalyst">シアンファン染色触媒</span>
-        <span class="badge">Create: 注液機</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: 注液機</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create_connected:empty_fan_catalyst"><img class="mc-icon-sm" src="../assets/icons/create_connected/empty_fan_catalyst.png" alt="" loading="lazy"><span>空のファンの触媒</span></span>
+          <span class="item-pill" data-item-id="create_connected:empty_fan_catalyst" title="空のファンの触媒 (create_connected:empty_fan_catalyst)"><img class="mc-icon-sm" src="../assets/icons/create_connected/empty_fan_catalyst.png" alt="" loading="lazy"><span>空のファンの触媒</span></span><span class="item-pill" data-item-id="garnished:cyan_mastic_resin" title="Cyan Mastic Resin 1mB (garnished:cyan_mastic_resin)"><span>Cyan Mastic Resin 1mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create_connected:cyan_fan_dyeing_catalyst"><img class="mc-icon-sm" src="../assets/icons/create_connected/cyan_fan_dyeing_catalyst.png" alt="" loading="lazy"><span>シアンファン染色触媒</span></span>
+          <span class="item-pill out" data-item-id="create_connected:cyan_fan_dyeing_catalyst" title="シアンファン染色触媒 (create_connected:cyan_fan_dyeing_catalyst)"><img class="mc-icon-sm" src="../assets/icons/create_connected/cyan_fan_dyeing_catalyst.png" alt="" loading="lazy"><span>シアンファン染色触媒</span></span>
         </div>
     </article>
-    <article id="recipe-gray_fan_dyeing_catalyst" class="recipe-card" data-type="Create: 注液機" data-search="グレーファン染色触媒 create_connected:gray_fan_dyeing_catalyst create: 注液機 空のファンの触媒">
+    <article id="recipe-gray_fan_dyeing_catalyst" class="recipe-card" data-type="Create: 注液機" data-search="グレーファン染色触媒 create_connected:gray_fan_dyeing_catalyst create: 注液機 空のファンの触媒 灰色の液体染料 1mb グレーファン染色触媒">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create_connected:gray_fan_dyeing_catalyst">グレーファン染色触媒</span>
-        <span class="badge">Create: 注液機</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: 注液機</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create_connected:empty_fan_catalyst"><img class="mc-icon-sm" src="../assets/icons/create_connected/empty_fan_catalyst.png" alt="" loading="lazy"><span>空のファンの触媒</span></span>
+          <span class="item-pill" data-item-id="create_connected:empty_fan_catalyst" title="空のファンの触媒 (create_connected:empty_fan_catalyst)"><img class="mc-icon-sm" src="../assets/icons/create_connected/empty_fan_catalyst.png" alt="" loading="lazy"><span>空のファンの触媒</span></span><span class="item-pill" data-item-id="create_dragons_plus:gray_dye" title="灰色の液体染料 1mB (create_dragons_plus:gray_dye)"><img class="mc-icon-sm" src="../assets/icons/create_dragons_plus/gray_dye.png" alt="" loading="lazy"><span>灰色の液体染料 1mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create_connected:gray_fan_dyeing_catalyst"><img class="mc-icon-sm" src="../assets/icons/create_connected/gray_fan_dyeing_catalyst.png" alt="" loading="lazy"><span>グレーファン染色触媒</span></span>
+          <span class="item-pill out" data-item-id="create_connected:gray_fan_dyeing_catalyst" title="グレーファン染色触媒 (create_connected:gray_fan_dyeing_catalyst)"><img class="mc-icon-sm" src="../assets/icons/create_connected/gray_fan_dyeing_catalyst.png" alt="" loading="lazy"><span>グレーファン染色触媒</span></span>
         </div>
     </article>
-    <article id="recipe-gray_fan_dyeing_catalyst-2" class="recipe-card" data-type="Create: 注液機" data-search="グレーファン染色触媒 create_connected:gray_fan_dyeing_catalyst create: 注液機 空のファンの触媒">
+    <article id="recipe-gray_fan_dyeing_catalyst-2" class="recipe-card" data-type="Create: 注液機" data-search="グレーファン染色触媒 create_connected:gray_fan_dyeing_catalyst create: 注液機 空のファンの触媒 gray mastic resin 1mb グレーファン染色触媒">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create_connected:gray_fan_dyeing_catalyst">グレーファン染色触媒</span>
-        <span class="badge">Create: 注液機</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: 注液機</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create_connected:empty_fan_catalyst"><img class="mc-icon-sm" src="../assets/icons/create_connected/empty_fan_catalyst.png" alt="" loading="lazy"><span>空のファンの触媒</span></span>
+          <span class="item-pill" data-item-id="create_connected:empty_fan_catalyst" title="空のファンの触媒 (create_connected:empty_fan_catalyst)"><img class="mc-icon-sm" src="../assets/icons/create_connected/empty_fan_catalyst.png" alt="" loading="lazy"><span>空のファンの触媒</span></span><span class="item-pill" data-item-id="garnished:gray_mastic_resin" title="Gray Mastic Resin 1mB (garnished:gray_mastic_resin)"><span>Gray Mastic Resin 1mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create_connected:gray_fan_dyeing_catalyst"><img class="mc-icon-sm" src="../assets/icons/create_connected/gray_fan_dyeing_catalyst.png" alt="" loading="lazy"><span>グレーファン染色触媒</span></span>
+          <span class="item-pill out" data-item-id="create_connected:gray_fan_dyeing_catalyst" title="グレーファン染色触媒 (create_connected:gray_fan_dyeing_catalyst)"><img class="mc-icon-sm" src="../assets/icons/create_connected/gray_fan_dyeing_catalyst.png" alt="" loading="lazy"><span>グレーファン染色触媒</span></span>
         </div>
     </article>
-    <article id="recipe-lime_fan_dyeing_catalyst" class="recipe-card" data-type="Create: 注液機" data-search="ライムファン染色触媒 create_connected:lime_fan_dyeing_catalyst create: 注液機 空のファンの触媒">
+    <article id="recipe-lime_fan_dyeing_catalyst" class="recipe-card" data-type="Create: 注液機" data-search="ライムファン染色触媒 create_connected:lime_fan_dyeing_catalyst create: 注液機 空のファンの触媒 黄緑色の液体染料 1mb ライムファン染色触媒">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create_connected:lime_fan_dyeing_catalyst">ライムファン染色触媒</span>
-        <span class="badge">Create: 注液機</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: 注液機</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create_connected:empty_fan_catalyst"><img class="mc-icon-sm" src="../assets/icons/create_connected/empty_fan_catalyst.png" alt="" loading="lazy"><span>空のファンの触媒</span></span>
+          <span class="item-pill" data-item-id="create_connected:empty_fan_catalyst" title="空のファンの触媒 (create_connected:empty_fan_catalyst)"><img class="mc-icon-sm" src="../assets/icons/create_connected/empty_fan_catalyst.png" alt="" loading="lazy"><span>空のファンの触媒</span></span><span class="item-pill" data-item-id="create_dragons_plus:lime_dye" title="黄緑色の液体染料 1mB (create_dragons_plus:lime_dye)"><img class="mc-icon-sm" src="../assets/icons/create_dragons_plus/lime_dye.png" alt="" loading="lazy"><span>黄緑色の液体染料 1mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create_connected:lime_fan_dyeing_catalyst"><img class="mc-icon-sm" src="../assets/icons/create_connected/lime_fan_dyeing_catalyst.png" alt="" loading="lazy"><span>ライムファン染色触媒</span></span>
-        </div>
-    </article>
-    <article id="recipe-lime_fan_dyeing_catalyst-2" class="recipe-card" data-type="Create: 注液機" data-search="ライムファン染色触媒 create_connected:lime_fan_dyeing_catalyst create: 注液機 空のファンの触媒">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="create_connected:lime_fan_dyeing_catalyst">ライムファン染色触媒</span>
-        <span class="badge">Create: 注液機</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="create_connected:empty_fan_catalyst"><img class="mc-icon-sm" src="../assets/icons/create_connected/empty_fan_catalyst.png" alt="" loading="lazy"><span>空のファンの触媒</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create_connected:lime_fan_dyeing_catalyst"><img class="mc-icon-sm" src="../assets/icons/create_connected/lime_fan_dyeing_catalyst.png" alt="" loading="lazy"><span>ライムファン染色触媒</span></span>
-        </div>
-    </article>
-    <article id="recipe-fan_sanding_catalyst" class="recipe-card" data-type="Create: 手持ち適用" data-search="ファンの研磨触媒 create_connected:fan_sanding_catalyst create: 手持ち適用 空のファンの触媒 砂">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="create_connected:fan_sanding_catalyst">ファンの研磨触媒</span>
-        <span class="badge">Create: 手持ち適用</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="create_connected:empty_fan_catalyst"><img class="mc-icon-sm" src="../assets/icons/create_connected/empty_fan_catalyst.png" alt="" loading="lazy"><span>空のファンの触媒</span></span><span class="item-pill" title="minecraft:sand"><img class="mc-icon-sm" src="../assets/icons/minecraft/sand.png" alt="" loading="lazy"><span>砂</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create_connected:fan_sanding_catalyst"><img class="mc-icon-sm" src="../assets/icons/create_connected/fan_sanding_catalyst.png" alt="" loading="lazy"><span>ファンの研磨触媒</span></span>
-        </div>
-    </article>
-    <article id="recipe-fan_smoking_catalyst" class="recipe-card" data-type="Create: 手持ち適用" data-search="ファンの燻製触媒 create_connected:fan_smoking_catalyst create: 手持ち適用 空のファンの触媒 netherrack">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="create_connected:fan_smoking_catalyst">ファンの燻製触媒</span>
-        <span class="badge">Create: 手持ち適用</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="create_connected:empty_fan_catalyst"><img class="mc-icon-sm" src="../assets/icons/create_connected/empty_fan_catalyst.png" alt="" loading="lazy"><span>空のファンの触媒</span></span><span class="item-pill" title="minecraft:netherrack"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherrack.png" alt="" loading="lazy"><span>Netherrack</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create_connected:fan_smoking_catalyst"><img class="mc-icon-sm" src="../assets/icons/create_connected/fan_smoking_catalyst.png" alt="" loading="lazy"><span>ファンの燻製触媒</span></span>
-        </div>
-    </article>
-    <article id="recipe-fan_blasting_catalyst-2" class="recipe-card" data-type="Create: 手持ち適用" data-search="ファンの精錬触媒 create_connected:fan_blasting_catalyst create: 手持ち適用 空のファンの触媒 溶岩バケツ">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="create_connected:fan_blasting_catalyst">ファンの精錬触媒</span>
-        <span class="badge">Create: 手持ち適用</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="create_connected:empty_fan_catalyst"><img class="mc-icon-sm" src="../assets/icons/create_connected/empty_fan_catalyst.png" alt="" loading="lazy"><span>空のファンの触媒</span></span><span class="item-pill" title="minecraft:lava_bucket"><img class="mc-icon-sm" src="../assets/icons/minecraft/lava_bucket.png" alt="" loading="lazy"><span>溶岩バケツ</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create_connected:fan_blasting_catalyst"><img class="mc-icon-sm" src="../assets/icons/create_connected/fan_blasting_catalyst.png" alt="" loading="lazy"><span>ファンの精錬触媒</span></span>
+          <span class="item-pill out" data-item-id="create_connected:lime_fan_dyeing_catalyst" title="ライムファン染色触媒 (create_connected:lime_fan_dyeing_catalyst)"><img class="mc-icon-sm" src="../assets/icons/create_connected/lime_fan_dyeing_catalyst.png" alt="" loading="lazy"><span>ライムファン染色触媒</span></span>
         </div>
     </article></div>
     
@@ -563,6 +567,7 @@
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
+  <script src="../assets/recipe-links.js" defer></script>
   <script src="../assets/app.js" defer></script>
 </body>
 </html>

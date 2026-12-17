@@ -38,7 +38,7 @@
       </div>
     </section>
 
-    <nav class="toc-bar" aria-label="ページ内目次"><span class="toc-label">目次：</span><a class="toc-link" href="#sec-diagram">🗺️ 進行図解</a><a class="toc-link" href="#sec-steps">📖 進め方</a><a class="toc-link" href="#sec-quests">📜 クエスト (12)</a><a class="toc-link" href="#sec-recipes">🛠️ 実レシピ (0)</a><a class="toc-link" href="#sec-related">🔗 関連MOD</a></nav>
+    <nav class="toc-bar" aria-label="ページ内目次"><span class="toc-label">目次：</span><a class="toc-link" href="#sec-diagram">🗺️ 進行図解</a><a class="toc-link" href="#sec-steps">📖 進め方</a><a class="toc-link" href="#sec-quests">📜 クエスト (12)</a><a class="toc-link" href="#sec-recipes">🛠️ 実レシピ (80)</a><a class="toc-link" href="#sec-related">🔗 関連MOD</a></nav>
     
         <h2 id="sec-diagram" class="section-title">システム構成・進行フロー図解</h2>
         <div class="diagram-box">
@@ -75,8 +75,1006 @@
         <h2 id="sec-quests" class="section-title">FTB Quests 収録クエスト（一部抜粋）</h2>
         <div class="quest-list"><div class="quest-card"><h4>1kストレージコンポーネント</h4><p>ロジックプロセッサ、、いくらかのレッドストーン、、およびいくらかのクォーツガラス、で製作されました。 MEストレージコンポーネントは、すべてのアイテムを保管するための第一歩です。</p></div><div class="quest-card"><h4>4kストレージコンポーネント</h4><p>そのストレージ容量を4倍にするってこと？</p></div><div class="quest-card"><h4>16kストレージコンポーネント</h4><p>また4倍！ノリに乗ってるな！</p></div><div class="quest-card"><h4>64kストレージコンポーネント</h4><p>近いうちにQuarryを持つ予定はある？</p></div><div class="quest-card"><h4>256kストレージコンポーネント</h4><p>あのバイオーム丸ごと、お前のMEストレージに消えちまいそうだな……</p></div><div class="quest-card"><h4>MEプレーンズ</h4><p>The 消滅平面は、ブロックを破壊し、およびの目の前にあるアイテムを拾い上げます。</p></div><div class="quest-card"><h4>基本カード</h4><p>ベーシックカード は、アップグレード をクラフトするための素材です。</p></div><div class="quest-card"><h4>基本アップグレード</h4><p>Capacity Card は、Busesのフィルタースロット数を増加させます。</p></div><div class="quest-card"><h4>サータスクォーツ</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>チャージド・サータス</h4><p>パワード充電器を使用して、サータスクォーツクリスタルを充電してください。</p></div><div class="quest-card"><h4>充電器</h4><p>Chargerを製作し、Vibration Chamberや他MODの発電機で電力を供給しましょう。</p></div><div class="quest-card"><h4>芽生えブロック</h4><p>Budding Certusは隕石の中から見つかるほか、自作することも可能です。budding blockを作製する際には、Damaged、Chipped、Flawed、Flawlessというティアが存在します。これらを破壊すると、1段階ダウングレードされます。 -Harvestingの際、Budding Block にSilktouch Enchantment を使用すると、それをdowngradingすることなくブロックを入手できま</p></div></div>
     
-        <h2 id="sec-recipes" class="section-title">実レシピ一覧</h2>
-        <div class="empty-state">このMOD本体（JAR）には標準JSON形式のクラフトレシピが含まれていません（システム変更・UI・ライブラリ・ワールド生成系MODなど）。</div>
+        <h2 id="sec-recipes" class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 80 / 937 件</span></h2>
+        <p class="recipe-note">MOD本体から抽出した全 937 件のうち代表的な 80 件を掲載（未掲載レシピはゲーム内のEMIで確認できます）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" aria-label="抽出済みレシピを検索" placeholder="抽出済み 80 件から検索（スペース区切りAND検索可：例 鉄 インゴット）…">
+          <span class="stat-pill" aria-live="polite">表示中：<strong id="recipe-visible-count">80</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="作業台（定形）" aria-pressed="false">作業台（定形） (16)</button><button class="chip type-chip" data-type="作業台（不定形）" aria-pressed="false">作業台（不定形） (16)</button><button class="chip type-chip" data-type="AE2: 刻印機（Inscriber）" aria-pressed="false">AE2: 刻印機（Inscriber） (15)</button><button class="chip type-chip" data-type="AE2: 液体変換" aria-pressed="false">AE2: 液体変換 (8)</button><button class="chip type-chip" data-type="石切台" aria-pressed="false">石切台 (8)</button><button class="chip type-chip" data-type="鍛冶台（強化）" aria-pressed="false">鍛冶台（強化） (5)</button><button class="chip type-chip" data-type="かまど精錬" aria-pressed="false">かまど精錬 (4)</button><button class="chip type-chip" data-type="AE2: チャージャー" aria-pressed="false">AE2: チャージャー (3)</button><button class="chip type-chip" data-type="entropy" aria-pressed="false">entropy (3)</button><button class="chip type-chip" data-type="quartz cutting" aria-pressed="false">quartz cutting (1)</button><button class="chip type-chip" data-type="溶鉱炉" aria-pressed="false">溶鉱炉 (1)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article id="recipe-charger" class="recipe-card" data-type="作業台（定形）" data-search="チャージャー ae2:charger 作業台（定形） 鉄インゴット 銅インゴット 鉄インゴット 鉄インゴット 鉄インゴット 銅インゴット 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:charger">チャージャー</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="minecraft:copper_ingot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="minecraft:copper_ingot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="ae2:charger" title="チャージャー (ae2:charger)">
+            <img class="mc-icon" src="../assets/icons/ae2/charger.png" alt="" loading="lazy"><span class="slot-label">チャージャー</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-inscriber" class="recipe-card" data-type="作業台（定形）" data-search="刻印機 ae2:inscriber 作業台（定形） 鉄インゴット ピストン 鉄インゴット 銅インゴット 鉄インゴット 鉄インゴット ピストン 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:inscriber">刻印機</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="minecraft:piston" title="ピストン (minecraft:piston)"><img class="mc-icon" src="../assets/icons/minecraft/piston.png" alt="" loading="lazy"><span class="slot-label">ピストン</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="minecraft:copper_ingot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="minecraft:piston" title="ピストン (minecraft:piston)"><img class="mc-icon" src="../assets/icons/minecraft/piston.png" alt="" loading="lazy"><span class="slot-label">ピストン</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="ae2:inscriber" title="刻印機 (ae2:inscriber)">
+            <img class="mc-icon" src="../assets/icons/ae2/inscriber.png" alt="" loading="lazy"><span class="slot-label">刻印機</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-controller" class="recipe-card" data-type="作業台（定形）" data-search="meコントローラー ae2:controller 作業台（定形） スカイストーンブロック フルーシュの水晶 スカイストーンブロック フルーシュの水晶 情報処理プロセッサ フルーシュの水晶 スカイストーンブロック フルーシュの水晶 スカイストーンブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:controller">MEコントローラー</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="ae2:smooth_sky_stone_block" title="スカイストーンブロック (ae2:smooth_sky_stone_block)"><img class="mc-icon" src="../assets/icons/ae2/smooth_sky_stone_block.png" alt="" loading="lazy"><span class="slot-label">スカイストーンブロック</span></div><div class="slot" data-item-id="ae2:fluix_crystal" title="フルーシュの水晶 (ae2:fluix_crystal)"><img class="mc-icon" src="../assets/icons/ae2/fluix_crystal.png" alt="" loading="lazy"><span class="slot-label">フルーシュの水晶</span></div><div class="slot" data-item-id="ae2:smooth_sky_stone_block" title="スカイストーンブロック (ae2:smooth_sky_stone_block)"><img class="mc-icon" src="../assets/icons/ae2/smooth_sky_stone_block.png" alt="" loading="lazy"><span class="slot-label">スカイストーンブロック</span></div><div class="slot" data-item-id="ae2:fluix_crystal" title="フルーシュの水晶 (ae2:fluix_crystal)"><img class="mc-icon" src="../assets/icons/ae2/fluix_crystal.png" alt="" loading="lazy"><span class="slot-label">フルーシュの水晶</span></div><div class="slot" data-item-id="ae2:engineering_processor" title="情報処理プロセッサ (ae2:engineering_processor)"><img class="mc-icon" src="../assets/icons/ae2/engineering_processor.png" alt="" loading="lazy"><span class="slot-label">情報処理プロセッサ</span></div><div class="slot" data-item-id="ae2:fluix_crystal" title="フルーシュの水晶 (ae2:fluix_crystal)"><img class="mc-icon" src="../assets/icons/ae2/fluix_crystal.png" alt="" loading="lazy"><span class="slot-label">フルーシュの水晶</span></div><div class="slot" data-item-id="ae2:smooth_sky_stone_block" title="スカイストーンブロック (ae2:smooth_sky_stone_block)"><img class="mc-icon" src="../assets/icons/ae2/smooth_sky_stone_block.png" alt="" loading="lazy"><span class="slot-label">スカイストーンブロック</span></div><div class="slot" data-item-id="ae2:fluix_crystal" title="フルーシュの水晶 (ae2:fluix_crystal)"><img class="mc-icon" src="../assets/icons/ae2/fluix_crystal.png" alt="" loading="lazy"><span class="slot-label">フルーシュの水晶</span></div><div class="slot" data-item-id="ae2:smooth_sky_stone_block" title="スカイストーンブロック (ae2:smooth_sky_stone_block)"><img class="mc-icon" src="../assets/icons/ae2/smooth_sky_stone_block.png" alt="" loading="lazy"><span class="slot-label">スカイストーンブロック</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="ae2:controller" title="MEコントローラー (ae2:controller)">
+            <img class="mc-icon" src="../assets/icons/ae2/controller.png" alt="" loading="lazy"><span class="slot-label">MEコントローラー</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-wireless_terminal" class="recipe-card" data-type="作業台（定形）" data-search="無線ターミナル ae2:wireless_terminal 作業台（定形） 無線受信機 meターミナル 濃縮エネルギーセル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:wireless_terminal">無線ターミナル</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="ae2:wireless_receiver" title="無線受信機 (ae2:wireless_receiver)"><img class="mc-icon" src="../assets/icons/ae2/wireless_receiver.png" alt="" loading="lazy"><span class="slot-label">無線受信機</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="ae2:terminal" title="MEターミナル (ae2:terminal)"><img class="mc-icon" src="../assets/icons/ae2/terminal.png" alt="" loading="lazy"><span class="slot-label">MEターミナル</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="ae2:dense_energy_cell" title="濃縮エネルギーセル (ae2:dense_energy_cell)"><img class="mc-icon" src="../assets/icons/ae2/dense_energy_cell.png" alt="" loading="lazy"><span class="slot-label">濃縮エネルギーセル</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="ae2:wireless_terminal" title="無線ターミナル (ae2:wireless_terminal)">
+            <img class="mc-icon" src="../assets/icons/ae2/wireless_terminal.png" alt="" loading="lazy"><span class="slot-label">無線ターミナル</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-wireless_crafting_terminal" class="recipe-card" data-type="作業台（定形）" data-search="無線クラフトターミナル ae2:wireless_crafting_terminal 作業台（定形） 無線受信機 meクラフトターミナル 濃縮エネルギーセル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:wireless_crafting_terminal">無線クラフトターミナル</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="ae2:wireless_receiver" title="無線受信機 (ae2:wireless_receiver)"><img class="mc-icon" src="../assets/icons/ae2/wireless_receiver.png" alt="" loading="lazy"><span class="slot-label">無線受信機</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="ae2:crafting_terminal" title="MEクラフトターミナル (ae2:crafting_terminal)"><img class="mc-icon" src="../assets/icons/ae2/crafting_terminal.png" alt="" loading="lazy"><span class="slot-label">MEクラフトターミナル</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="ae2:dense_energy_cell" title="濃縮エネルギーセル (ae2:dense_energy_cell)"><img class="mc-icon" src="../assets/icons/ae2/dense_energy_cell.png" alt="" loading="lazy"><span class="slot-label">濃縮エネルギーセル</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="ae2:wireless_crafting_terminal" title="無線クラフトターミナル (ae2:wireless_crafting_terminal)">
+            <img class="mc-icon" src="../assets/icons/ae2/wireless_crafting_terminal.png" alt="" loading="lazy"><span class="slot-label">無線クラフトターミナル</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-chest" class="recipe-card" data-type="作業台（定形）" data-search="meチェスト ae2:chest 作業台（定形） ガラスビューアー 等 meターミナル ガラスビューアー 等 フルーシュのmeガラスケーブル フルーシュのmeガラスケーブル 鉄インゴット 銅インゴット 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:chest">MEチェスト</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="xycraft_world:glass_viewer" title="ガラスビューアー 等 (#c:glass_blocks/cheap)"><img class="mc-icon" src="../assets/icons/xycraft_world/glass_viewer.png" alt="" loading="lazy"><span class="slot-label">ガラスビューアー 等</span></div><div class="slot" data-item-id="ae2:terminal" title="MEターミナル (ae2:terminal)"><img class="mc-icon" src="../assets/icons/ae2/terminal.png" alt="" loading="lazy"><span class="slot-label">MEターミナル</span></div><div class="slot" data-item-id="xycraft_world:glass_viewer" title="ガラスビューアー 等 (#c:glass_blocks/cheap)"><img class="mc-icon" src="../assets/icons/xycraft_world/glass_viewer.png" alt="" loading="lazy"><span class="slot-label">ガラスビューアー 等</span></div><div class="slot" data-item-id="ae2:fluix_glass_cable" title="フルーシュのMEガラスケーブル (ae2:fluix_glass_cable)"><img class="mc-icon" src="../assets/icons/ae2/fluix_glass_cable.png" alt="" loading="lazy"><span class="slot-label">フルーシュのMEガラスケーブル</span></div><div class="slot empty"></div><div class="slot" data-item-id="ae2:fluix_glass_cable" title="フルーシュのMEガラスケーブル (ae2:fluix_glass_cable)"><img class="mc-icon" src="../assets/icons/ae2/fluix_glass_cable.png" alt="" loading="lazy"><span class="slot-label">フルーシュのMEガラスケーブル</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="minecraft:copper_ingot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="ae2:chest" title="MEチェスト (ae2:chest)">
+            <img class="mc-icon" src="../assets/icons/ae2/chest.png" alt="" loading="lazy"><span class="slot-label">MEチェスト</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-crank" class="recipe-card" data-type="作業台（定形）" data-search="木のクランク ae2:crank 作業台（定形） 棒 棒 棒 棒 銅インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:crank">木のクランク</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:stick" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" data-item-id="minecraft:stick" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" data-item-id="minecraft:stick" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:stick" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:copper_ingot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="ae2:crank" title="木のクランク (ae2:crank)">
+            <img class="mc-icon" src="../assets/icons/ae2/crank.png" alt="" loading="lazy"><span class="slot-label">木のクランク</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-drive" class="recipe-card" data-type="作業台（定形）" data-search="meドライブ ae2:drive 作業台（定形） 鉄インゴット 情報処理プロセッサ 鉄インゴット フルーシュのmeガラスケーブル フルーシュのmeガラスケーブル 鉄インゴット 情報処理プロセッサ 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:drive">MEドライブ</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="ae2:engineering_processor" title="情報処理プロセッサ (ae2:engineering_processor)"><img class="mc-icon" src="../assets/icons/ae2/engineering_processor.png" alt="" loading="lazy"><span class="slot-label">情報処理プロセッサ</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="ae2:fluix_glass_cable" title="フルーシュのMEガラスケーブル (ae2:fluix_glass_cable)"><img class="mc-icon" src="../assets/icons/ae2/fluix_glass_cable.png" alt="" loading="lazy"><span class="slot-label">フルーシュのMEガラスケーブル</span></div><div class="slot empty"></div><div class="slot" data-item-id="ae2:fluix_glass_cable" title="フルーシュのMEガラスケーブル (ae2:fluix_glass_cable)"><img class="mc-icon" src="../assets/icons/ae2/fluix_glass_cable.png" alt="" loading="lazy"><span class="slot-label">フルーシュのMEガラスケーブル</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="ae2:engineering_processor" title="情報処理プロセッサ (ae2:engineering_processor)"><img class="mc-icon" src="../assets/icons/ae2/engineering_processor.png" alt="" loading="lazy"><span class="slot-label">情報処理プロセッサ</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="ae2:drive" title="MEドライブ (ae2:drive)">
+            <img class="mc-icon" src="../assets/icons/ae2/drive.png" alt="" loading="lazy"><span class="slot-label">MEドライブ</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-io_port" class="recipe-card" data-type="作業台（定形）" data-search="me入出力ポート ae2:io_port 作業台（定形） ガラスビューアー 等 ガラスビューアー 等 ガラスビューアー 等 meドライブ フルーシュのmeガラスケーブル meドライブ 鉄インゴット 論理プロセッサ 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:io_port">ME入出力ポート</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="xycraft_world:glass_viewer" title="ガラスビューアー 等 (#c:glass_blocks/cheap)"><img class="mc-icon" src="../assets/icons/xycraft_world/glass_viewer.png" alt="" loading="lazy"><span class="slot-label">ガラスビューアー 等</span></div><div class="slot" data-item-id="xycraft_world:glass_viewer" title="ガラスビューアー 等 (#c:glass_blocks/cheap)"><img class="mc-icon" src="../assets/icons/xycraft_world/glass_viewer.png" alt="" loading="lazy"><span class="slot-label">ガラスビューアー 等</span></div><div class="slot" data-item-id="xycraft_world:glass_viewer" title="ガラスビューアー 等 (#c:glass_blocks/cheap)"><img class="mc-icon" src="../assets/icons/xycraft_world/glass_viewer.png" alt="" loading="lazy"><span class="slot-label">ガラスビューアー 等</span></div><div class="slot" data-item-id="ae2:drive" title="MEドライブ (ae2:drive)"><img class="mc-icon" src="../assets/icons/ae2/drive.png" alt="" loading="lazy"><span class="slot-label">MEドライブ</span></div><div class="slot" data-item-id="ae2:fluix_glass_cable" title="フルーシュのMEガラスケーブル (ae2:fluix_glass_cable)"><img class="mc-icon" src="../assets/icons/ae2/fluix_glass_cable.png" alt="" loading="lazy"><span class="slot-label">フルーシュのMEガラスケーブル</span></div><div class="slot" data-item-id="ae2:drive" title="MEドライブ (ae2:drive)"><img class="mc-icon" src="../assets/icons/ae2/drive.png" alt="" loading="lazy"><span class="slot-label">MEドライブ</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="ae2:logic_processor" title="論理プロセッサ (ae2:logic_processor)"><img class="mc-icon" src="../assets/icons/ae2/logic_processor.png" alt="" loading="lazy"><span class="slot-label">論理プロセッサ</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="ae2:io_port" title="ME入出力ポート (ae2:io_port)">
+            <img class="mc-icon" src="../assets/icons/ae2/io_port.png" alt="" loading="lazy"><span class="slot-label">ME入出力ポート</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-tiny_tnt" class="recipe-card" data-type="作業台（定形）" data-search="極小tnt ae2:tiny_tnt 作業台（定形） ケルタスクォーツダスト 等 火薬 火薬 ケルタスクォーツダスト 等">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:tiny_tnt">極小TNT</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="ae2:certus_quartz_dust" title="ケルタスクォーツダスト 等 (#ae2:all_quartz_dust)"><img class="mc-icon" src="../assets/icons/ae2/certus_quartz_dust.png" alt="" loading="lazy"><span class="slot-label">ケルタスクォーツダスト 等</span></div><div class="slot" data-item-id="minecraft:gunpowder" title="火薬 (minecraft:gunpowder)"><img class="mc-icon" src="../assets/icons/minecraft/gunpowder.png" alt="" loading="lazy"><span class="slot-label">火薬</span></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:gunpowder" title="火薬 (minecraft:gunpowder)"><img class="mc-icon" src="../assets/icons/minecraft/gunpowder.png" alt="" loading="lazy"><span class="slot-label">火薬</span></div><div class="slot" data-item-id="ae2:certus_quartz_dust" title="ケルタスクォーツダスト 等 (#ae2:all_quartz_dust)"><img class="mc-icon" src="../assets/icons/ae2/certus_quartz_dust.png" alt="" loading="lazy"><span class="slot-label">ケルタスクォーツダスト 等</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="ae2:tiny_tnt" title="極小TNT (ae2:tiny_tnt)">
+            <img class="mc-icon" src="../assets/icons/ae2/tiny_tnt.png" alt="" loading="lazy"><span class="slot-label">極小TNT</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-condenser" class="recipe-card" data-type="作業台（定形）" data-search="マターコンデンサー ae2:condenser 作業台（定形） 鉄インゴット ガラスビューアー 等 鉄インゴット ガラスビューアー 等 フルーシュダスト 等 ガラスビューアー 等 鉄インゴット ガラスビューアー 等 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:condenser">マターコンデンサー</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="xycraft_world:glass_viewer" title="ガラスビューアー 等 (#c:glass_blocks/cheap)"><img class="mc-icon" src="../assets/icons/xycraft_world/glass_viewer.png" alt="" loading="lazy"><span class="slot-label">ガラスビューアー 等</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="xycraft_world:glass_viewer" title="ガラスビューアー 等 (#c:glass_blocks/cheap)"><img class="mc-icon" src="../assets/icons/xycraft_world/glass_viewer.png" alt="" loading="lazy"><span class="slot-label">ガラスビューアー 等</span></div><div class="slot" data-item-id="ae2:fluix_dust" title="フルーシュダスト 等 (#c:dusts/fluix)"><img class="mc-icon" src="../assets/icons/ae2/fluix_dust.png" alt="" loading="lazy"><span class="slot-label">フルーシュダスト 等</span></div><div class="slot" data-item-id="xycraft_world:glass_viewer" title="ガラスビューアー 等 (#c:glass_blocks/cheap)"><img class="mc-icon" src="../assets/icons/xycraft_world/glass_viewer.png" alt="" loading="lazy"><span class="slot-label">ガラスビューアー 等</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="xycraft_world:glass_viewer" title="ガラスビューアー 等 (#c:glass_blocks/cheap)"><img class="mc-icon" src="../assets/icons/xycraft_world/glass_viewer.png" alt="" loading="lazy"><span class="slot-label">ガラスビューアー 等</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="ae2:condenser" title="マターコンデンサー (ae2:condenser)">
+            <img class="mc-icon" src="../assets/icons/ae2/condenser.png" alt="" loading="lazy"><span class="slot-label">マターコンデンサー</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-interface" class="recipe-card" data-type="作業台（定形）" data-search="meインターフェース ae2:interface 作業台（定形） 鉄インゴット ガラスビューアー 等 鉄インゴット 消滅コア 形成コア 鉄インゴット ガラスビューアー 等 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:interface">MEインターフェース</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="xycraft_world:glass_viewer" title="ガラスビューアー 等 (#c:glass_blocks/cheap)"><img class="mc-icon" src="../assets/icons/xycraft_world/glass_viewer.png" alt="" loading="lazy"><span class="slot-label">ガラスビューアー 等</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="ae2:annihilation_core" title="消滅コア (ae2:annihilation_core)"><img class="mc-icon" src="../assets/icons/ae2/annihilation_core.png" alt="" loading="lazy"><span class="slot-label">消滅コア</span></div><div class="slot empty"></div><div class="slot" data-item-id="ae2:formation_core" title="形成コア (ae2:formation_core)"><img class="mc-icon" src="../assets/icons/ae2/formation_core.png" alt="" loading="lazy"><span class="slot-label">形成コア</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="xycraft_world:glass_viewer" title="ガラスビューアー 等 (#c:glass_blocks/cheap)"><img class="mc-icon" src="../assets/icons/xycraft_world/glass_viewer.png" alt="" loading="lazy"><span class="slot-label">ガラスビューアー 等</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="ae2:interface" title="MEインターフェース (ae2:interface)">
+            <img class="mc-icon" src="../assets/icons/ae2/interface.png" alt="" loading="lazy"><span class="slot-label">MEインターフェース</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-view_cell" class="recipe-card" data-type="作業台（定形）" data-search="表示セル ae2:view_cell 作業台（定形） クォーツガラス レッドストーン クォーツガラス レッドストーン ケルタスクォーツ レッドストーン 鉄インゴット 鉄インゴット 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:view_cell">表示セル</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="ae2:quartz_glass" title="クォーツガラス (ae2:quartz_glass)"><img class="mc-icon" src="../assets/icons/ae2/quartz_glass.png" alt="" loading="lazy"><span class="slot-label">クォーツガラス</span></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" data-item-id="ae2:quartz_glass" title="クォーツガラス (ae2:quartz_glass)"><img class="mc-icon" src="../assets/icons/ae2/quartz_glass.png" alt="" loading="lazy"><span class="slot-label">クォーツガラス</span></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" data-item-id="ae2:certus_quartz_crystal" title="ケルタスクォーツ (#ae2:all_certus_quartz)"><img class="mc-icon" src="../assets/icons/ae2/certus_quartz_crystal.png" alt="" loading="lazy"><span class="slot-label">ケルタスクォーツ</span></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="ae2:view_cell" title="表示セル (ae2:view_cell)">
+            <img class="mc-icon" src="../assets/icons/ae2/view_cell.png" alt="" loading="lazy"><span class="slot-label">表示セル</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-basic_card" class="recipe-card" data-type="作業台（定形）" data-search="基本カード ae2:basic_card 作業台（定形） 金インゴット 鉄インゴット レッドストーン 演算プロセッサ 鉄インゴット 金インゴット 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:basic_card">基本カード ×2</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:gold_ingot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" data-item-id="ae2:calculation_processor" title="演算プロセッサ (ae2:calculation_processor)"><img class="mc-icon" src="../assets/icons/ae2/calculation_processor.png" alt="" loading="lazy"><span class="slot-label">演算プロセッサ</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="minecraft:gold_ingot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="ae2:basic_card" title="基本カード ×2 (ae2:basic_card)">
+            <img class="mc-icon" src="../assets/icons/ae2/basic_card.png" alt="" loading="lazy"><span class="slot-label">基本カード ×2</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-export_bus" class="recipe-card" data-type="作業台（定形）" data-search="meエクスポートバス ae2:export_bus 作業台（定形） 鉄インゴット 形成コア 鉄インゴット ピストン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:export_bus">MEエクスポートバス</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="ae2:formation_core" title="形成コア (ae2:formation_core)"><img class="mc-icon" src="../assets/icons/ae2/formation_core.png" alt="" loading="lazy"><span class="slot-label">形成コア</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:piston" title="ピストン (minecraft:piston)"><img class="mc-icon" src="../assets/icons/minecraft/piston.png" alt="" loading="lazy"><span class="slot-label">ピストン</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="ae2:export_bus" title="MEエクスポートバス (ae2:export_bus)">
+            <img class="mc-icon" src="../assets/icons/ae2/export_bus.png" alt="" loading="lazy"><span class="slot-label">MEエクスポートバス</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-import_bus" class="recipe-card" data-type="作業台（定形）" data-search="meインポートバス ae2:import_bus 作業台（定形） 消滅コア 鉄インゴット ピストン 鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:import_bus">MEインポートバス</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" data-item-id="ae2:annihilation_core" title="消滅コア (ae2:annihilation_core)"><img class="mc-icon" src="../assets/icons/ae2/annihilation_core.png" alt="" loading="lazy"><span class="slot-label">消滅コア</span></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="minecraft:piston" title="ピストン (minecraft:piston)"><img class="mc-icon" src="../assets/icons/minecraft/piston.png" alt="" loading="lazy"><span class="slot-label">ピストン</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="ae2:import_bus" title="MEインポートバス (ae2:import_bus)">
+            <img class="mc-icon" src="../assets/icons/ae2/import_bus.png" alt="" loading="lazy"><span class="slot-label">MEインポートバス</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-terminal" class="recipe-card" data-type="作業台（不定形）" data-search="meターミナル ae2:terminal 作業台（不定形） 形成コア 明るい照明パネル 等 論理プロセッサ 消滅コア meターミナル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:terminal">MEターミナル</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:formation_core" title="形成コア (ae2:formation_core)"><img class="mc-icon-sm" src="../assets/icons/ae2/formation_core.png" alt="" loading="lazy"><span>形成コア</span></span><span class="item-pill" data-item-id="ae2:monitor" title="明るい照明パネル 等 (#ae2:illuminated_panel)"><img class="mc-icon-sm" src="../assets/icons/ae2/monitor.png" alt="" loading="lazy"><span>明るい照明パネル 等</span></span><span class="item-pill" data-item-id="ae2:logic_processor" title="論理プロセッサ (ae2:logic_processor)"><img class="mc-icon-sm" src="../assets/icons/ae2/logic_processor.png" alt="" loading="lazy"><span>論理プロセッサ</span></span><span class="item-pill" data-item-id="ae2:annihilation_core" title="消滅コア (ae2:annihilation_core)"><img class="mc-icon-sm" src="../assets/icons/ae2/annihilation_core.png" alt="" loading="lazy"><span>消滅コア</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:terminal" title="MEターミナル (ae2:terminal)"><img class="mc-icon-sm" src="../assets/icons/ae2/terminal.png" alt="" loading="lazy"><span>MEターミナル</span></span>
+        </div>
+    </article>
+    <article id="recipe-crafting_terminal" class="recipe-card" data-type="作業台（不定形）" data-search="meクラフトターミナル ae2:crafting_terminal 作業台（不定形） meターミナル 作業台 演算プロセッサ meクラフトターミナル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:crafting_terminal">MEクラフトターミナル</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:terminal" title="MEターミナル (ae2:terminal)"><img class="mc-icon-sm" src="../assets/icons/ae2/terminal.png" alt="" loading="lazy"><span>MEターミナル</span></span><span class="item-pill" data-item-id="minecraft:crafting_table" title="作業台 (minecraft:crafting_table)"><img class="mc-icon-sm" src="../assets/icons/minecraft/crafting_table.png" alt="" loading="lazy"><span>作業台</span></span><span class="item-pill" data-item-id="ae2:calculation_processor" title="演算プロセッサ (ae2:calculation_processor)"><img class="mc-icon-sm" src="../assets/icons/ae2/calculation_processor.png" alt="" loading="lazy"><span>演算プロセッサ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:crafting_terminal" title="MEクラフトターミナル (ae2:crafting_terminal)"><img class="mc-icon-sm" src="../assets/icons/ae2/crafting_terminal.png" alt="" loading="lazy"><span>MEクラフトターミナル</span></span>
+        </div>
+    </article>
+    <article id="recipe-pattern_access_terminal" class="recipe-card" data-type="作業台（不定形）" data-search="meパターンアクセスターミナル ae2:pattern_access_terminal 作業台（不定形） 明るい照明パネル 等 情報処理プロセッサ 発展拡張型パターンプロバイダー 等 meパターンアクセスターミナル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:pattern_access_terminal">MEパターンアクセスターミナル</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:monitor" title="明るい照明パネル 等 (#ae2:illuminated_panel)"><img class="mc-icon-sm" src="../assets/icons/ae2/monitor.png" alt="" loading="lazy"><span>明るい照明パネル 等</span></span><span class="item-pill" data-item-id="ae2:engineering_processor" title="情報処理プロセッサ (ae2:engineering_processor)"><img class="mc-icon-sm" src="../assets/icons/ae2/engineering_processor.png" alt="" loading="lazy"><span>情報処理プロセッサ</span></span><span class="item-pill" data-item-id="advanced_ae:adv_pattern_provider" title="発展拡張型パターンプロバイダー 等 (#ae2:pattern_provider)"><img class="mc-icon-sm" src="../assets/icons/advanced_ae/adv_pattern_provider.png" alt="" loading="lazy"><span>発展拡張型パターンプロバイダー 等</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:pattern_access_terminal" title="MEパターンアクセスターミナル (ae2:pattern_access_terminal)"><img class="mc-icon-sm" src="../assets/icons/ae2/pattern_access_terminal.png" alt="" loading="lazy"><span>MEパターンアクセスターミナル</span></span>
+        </div>
+    </article>
+    <article id="recipe-pattern_encoding_terminal" class="recipe-card" data-type="作業台（不定形）" data-search="meパターンエンコーディングターミナル ae2:pattern_encoding_terminal 作業台（不定形） 情報処理プロセッサ meクラフトターミナル meパターンエンコーディングターミナル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:pattern_encoding_terminal">MEパターンエンコーディングターミナル</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:engineering_processor" title="情報処理プロセッサ (ae2:engineering_processor)"><img class="mc-icon-sm" src="../assets/icons/ae2/engineering_processor.png" alt="" loading="lazy"><span>情報処理プロセッサ</span></span><span class="item-pill" data-item-id="ae2:crafting_terminal" title="MEクラフトターミナル (ae2:crafting_terminal)"><img class="mc-icon-sm" src="../assets/icons/ae2/crafting_terminal.png" alt="" loading="lazy"><span>MEクラフトターミナル</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:pattern_encoding_terminal" title="MEパターンエンコーディングターミナル (ae2:pattern_encoding_terminal)"><img class="mc-icon-sm" src="../assets/icons/ae2/pattern_encoding_terminal.png" alt="" loading="lazy"><span>MEパターンエンコーディングターミナル</span></span>
+        </div>
+    </article>
+    <article id="recipe-wireless_crafting_terminal-2" class="recipe-card" data-type="作業台（不定形）" data-search="無線クラフトターミナル ae2:wireless_crafting_terminal 作業台（不定形） 無線ターミナル 作業台 演算プロセッサ 無線クラフトターミナル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:wireless_crafting_terminal">無線クラフトターミナル</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:wireless_terminal" title="無線ターミナル (ae2:wireless_terminal)"><img class="mc-icon-sm" src="../assets/icons/ae2/wireless_terminal.png" alt="" loading="lazy"><span>無線ターミナル</span></span><span class="item-pill" data-item-id="minecraft:crafting_table" title="作業台 (minecraft:crafting_table)"><img class="mc-icon-sm" src="../assets/icons/minecraft/crafting_table.png" alt="" loading="lazy"><span>作業台</span></span><span class="item-pill" data-item-id="ae2:calculation_processor" title="演算プロセッサ (ae2:calculation_processor)"><img class="mc-icon-sm" src="../assets/icons/ae2/calculation_processor.png" alt="" loading="lazy"><span>演算プロセッサ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:wireless_crafting_terminal" title="無線クラフトターミナル (ae2:wireless_crafting_terminal)"><img class="mc-icon-sm" src="../assets/icons/ae2/wireless_crafting_terminal.png" alt="" loading="lazy"><span>無線クラフトターミナル</span></span>
+        </div>
+    </article>
+    <article id="recipe-monitor" class="recipe-card" data-type="作業台（不定形）" data-search="明るい照明パネル ae2:monitor 作業台（不定形） 照明パネル 明るい照明パネル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:monitor">明るい照明パネル</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:semi_dark_monitor" title="照明パネル (ae2:semi_dark_monitor)"><img class="mc-icon-sm" src="../assets/icons/ae2/semi_dark_monitor.png" alt="" loading="lazy"><span>照明パネル</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:monitor" title="明るい照明パネル (ae2:monitor)"><img class="mc-icon-sm" src="../assets/icons/ae2/monitor.png" alt="" loading="lazy"><span>明るい照明パネル</span></span>
+        </div>
+    </article>
+    <article id="recipe-interface-2" class="recipe-card" data-type="作業台（不定形）" data-search="meインターフェース ae2:interface 作業台（不定形） meインターフェース meインターフェース">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:interface">MEインターフェース</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:cable_interface" title="MEインターフェース (ae2:cable_interface)"><img class="mc-icon-sm" src="../assets/icons/ae2/cable_interface.png" alt="" loading="lazy"><span>MEインターフェース</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:interface" title="MEインターフェース (ae2:interface)"><img class="mc-icon-sm" src="../assets/icons/ae2/interface.png" alt="" loading="lazy"><span>MEインターフェース</span></span>
+        </div>
+    </article>
+    <article id="recipe-view_cell-2" class="recipe-card" data-type="作業台（不定形）" data-search="表示セル ae2:view_cell 作業台（不定形） meアイテムセル筐体 ケルタスクォーツ 表示セル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:view_cell">表示セル</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:item_cell_housing" title="MEアイテムセル筐体 (ae2:item_cell_housing)"><img class="mc-icon-sm" src="../assets/icons/ae2/item_cell_housing.png" alt="" loading="lazy"><span>MEアイテムセル筐体</span></span><span class="item-pill" data-item-id="ae2:certus_quartz_crystal" title="ケルタスクォーツ (#ae2:all_certus_quartz)"><img class="mc-icon-sm" src="../assets/icons/ae2/certus_quartz_crystal.png" alt="" loading="lazy"><span>ケルタスクォーツ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:view_cell" title="表示セル (ae2:view_cell)"><img class="mc-icon-sm" src="../assets/icons/ae2/view_cell.png" alt="" loading="lazy"><span>表示セル</span></span>
+        </div>
+    </article>
+    <article id="recipe-void_card" class="recipe-card" data-type="作業台（不定形）" data-search="オーバーフロー破棄カード ae2:void_card 作業台（不定形） 演算プロセッサ 基本カード オーバーフロー破棄カード">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:void_card">オーバーフロー破棄カード</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:calculation_processor" title="演算プロセッサ (ae2:calculation_processor)"><img class="mc-icon-sm" src="../assets/icons/ae2/calculation_processor.png" alt="" loading="lazy"><span>演算プロセッサ</span></span><span class="item-pill" data-item-id="ae2:basic_card" title="基本カード (ae2:basic_card)"><img class="mc-icon-sm" src="../assets/icons/ae2/basic_card.png" alt="" loading="lazy"><span>基本カード</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:void_card" title="オーバーフロー破棄カード (ae2:void_card)"><img class="mc-icon-sm" src="../assets/icons/ae2/void_card.png" alt="" loading="lazy"><span>オーバーフロー破棄カード</span></span>
+        </div>
+    </article>
+    <article id="recipe-fuzzy_card" class="recipe-card" data-type="作業台（不定形）" data-search="ファジーカード ae2:fuzzy_card 作業台（不定形） 上級カード 任意の羊毛 ファジーカード">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:fuzzy_card">ファジーカード</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:advanced_card" title="上級カード (ae2:advanced_card)"><img class="mc-icon-sm" src="../assets/icons/ae2/advanced_card.png" alt="" loading="lazy"><span>上級カード</span></span><span class="item-pill" data-item-id="minecraft:white_wool" title="任意の羊毛 (#minecraft:wool)"><img class="mc-icon-sm" src="../assets/icons/minecraft/white_wool.png" alt="" loading="lazy"><span>任意の羊毛</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:fuzzy_card" title="ファジーカード (ae2:fuzzy_card)"><img class="mc-icon-sm" src="../assets/icons/ae2/fuzzy_card.png" alt="" loading="lazy"><span>ファジーカード</span></span>
+        </div>
+    </article>
+    <article id="recipe-speed_card" class="recipe-card" data-type="作業台（不定形）" data-search="加速カード ae2:speed_card 作業台（不定形） 上級カード フルーシュクリスタル 加速カード">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:speed_card">加速カード</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:advanced_card" title="上級カード (ae2:advanced_card)"><img class="mc-icon-sm" src="../assets/icons/ae2/advanced_card.png" alt="" loading="lazy"><span>上級カード</span></span><span class="item-pill" data-item-id="ae2:fluix_crystal" title="フルーシュクリスタル (#ae2:all_fluix)"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_crystal.png" alt="" loading="lazy"><span>フルーシュクリスタル</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:speed_card" title="加速カード (ae2:speed_card)"><img class="mc-icon-sm" src="../assets/icons/ae2/speed_card.png" alt="" loading="lazy"><span>加速カード</span></span>
+        </div>
+    </article>
+    <article id="recipe-toggle_bus" class="recipe-card" data-type="作業台（不定形）" data-search="meトグルバス ae2:toggle_bus 作業台（不定形） me反転トグルバス meトグルバス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:toggle_bus">MEトグルバス</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:inverted_toggle_bus" title="ME反転トグルバス (ae2:inverted_toggle_bus)"><img class="mc-icon-sm" src="../assets/icons/ae2/inverted_toggle_bus.png" alt="" loading="lazy"><span>ME反転トグルバス</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:toggle_bus" title="MEトグルバス (ae2:toggle_bus)"><img class="mc-icon-sm" src="../assets/icons/ae2/toggle_bus.png" alt="" loading="lazy"><span>MEトグルバス</span></span>
+        </div>
+    </article>
+    <article id="recipe-storage_bus" class="recipe-card" data-type="作業台（不定形）" data-search="meストレージバス ae2:storage_bus 作業台（不定形） ピストン ×2 meインターフェース 等 meストレージバス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:storage_bus">MEストレージバス</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:piston" title="ピストン ×2 (minecraft:piston)"><img class="mc-icon-sm" src="../assets/icons/minecraft/piston.png" alt="" loading="lazy"><span>ピストン ×2</span></span><span class="item-pill" data-item-id="ae2:cable_interface" title="MEインターフェース 等 (#ae2:interface)"><img class="mc-icon-sm" src="../assets/icons/ae2/cable_interface.png" alt="" loading="lazy"><span>MEインターフェース 等</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:storage_bus" title="MEストレージバス (ae2:storage_bus)"><img class="mc-icon-sm" src="../assets/icons/ae2/storage_bus.png" alt="" loading="lazy"><span>MEストレージバス</span></span>
+        </div>
+    </article>
+    <article id="recipe-dark_monitor" class="recipe-card" data-type="作業台（不定形）" data-search="暗い照明パネル ae2:dark_monitor 作業台（不定形） 明るい照明パネル 暗い照明パネル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:dark_monitor">暗い照明パネル</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:monitor" title="明るい照明パネル (ae2:monitor)"><img class="mc-icon-sm" src="../assets/icons/ae2/monitor.png" alt="" loading="lazy"><span>明るい照明パネル</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:dark_monitor" title="暗い照明パネル (ae2:dark_monitor)"><img class="mc-icon-sm" src="../assets/icons/ae2/dark_monitor.png" alt="" loading="lazy"><span>暗い照明パネル</span></span>
+        </div>
+    </article>
+    <article id="recipe-network_tool" class="recipe-card" data-type="作業台（不定形）" data-search="ネットワークツール ae2:network_tool 作業台（不定形） 明るい照明パネル 等 木のチェスト ケルタスクォーツのレンチ 等 演算プロセッサ ネットワークツール">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:network_tool">ネットワークツール</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:monitor" title="明るい照明パネル 等 (#ae2:illuminated_panel)"><img class="mc-icon-sm" src="../assets/icons/ae2/monitor.png" alt="" loading="lazy"><span>明るい照明パネル 等</span></span><span class="item-pill" data-item-id="minecraft:chest" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span>木のチェスト</span></span><span class="item-pill" data-item-id="ae2:certus_quartz_wrench" title="ケルタスクォーツのレンチ 等 (#ae2:quartz_wrench)"><img class="mc-icon-sm" src="../assets/icons/ae2/certus_quartz_wrench.png" alt="" loading="lazy"><span>ケルタスクォーツのレンチ 等</span></span><span class="item-pill" data-item-id="ae2:calculation_processor" title="演算プロセッサ (ae2:calculation_processor)"><img class="mc-icon-sm" src="../assets/icons/ae2/calculation_processor.png" alt="" loading="lazy"><span>演算プロセッサ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:network_tool" title="ネットワークツール (ae2:network_tool)"><img class="mc-icon-sm" src="../assets/icons/ae2/network_tool.png" alt="" loading="lazy"><span>ネットワークツール</span></span>
+        </div>
+    </article>
+    <article id="recipe-capacity_card" class="recipe-card" data-type="作業台（不定形）" data-search="容量カード ae2:capacity_card 作業台（不定形） ケルタスクォーツ 基本カード 容量カード">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:capacity_card">容量カード</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:certus_quartz_crystal" title="ケルタスクォーツ (#ae2:all_certus_quartz)"><img class="mc-icon-sm" src="../assets/icons/ae2/certus_quartz_crystal.png" alt="" loading="lazy"><span>ケルタスクォーツ</span></span><span class="item-pill" data-item-id="ae2:basic_card" title="基本カード (ae2:basic_card)"><img class="mc-icon-sm" src="../assets/icons/ae2/basic_card.png" alt="" loading="lazy"><span>基本カード</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:capacity_card" title="容量カード (ae2:capacity_card)"><img class="mc-icon-sm" src="../assets/icons/ae2/capacity_card.png" alt="" loading="lazy"><span>容量カード</span></span>
+        </div>
+    </article>
+    <article id="recipe-fluix_axe" class="recipe-card" data-type="鍛冶台（強化）" data-search="フルーシュの斧 ae2:fluix_axe 鍛冶台（強化） ケルタスクォーツの斧 等 フルーシュブロック フルーシュ強化 フルーシュの斧">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:fluix_axe">フルーシュの斧</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">鍛冶台（強化）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:certus_quartz_axe" title="ケルタスクォーツの斧 等 (#ae2:quartz_axe)"><img class="mc-icon-sm" src="../assets/icons/ae2/certus_quartz_axe.png" alt="" loading="lazy"><span>ケルタスクォーツの斧 等</span></span><span class="item-pill" data-item-id="ae2:fluix_block" title="フルーシュブロック (ae2:fluix_block)"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_block.png" alt="" loading="lazy"><span>フルーシュブロック</span></span><span class="item-pill" data-item-id="ae2:fluix_upgrade_smithing_template" title="フルーシュ強化 (ae2:fluix_upgrade_smithing_template)"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_upgrade_smithing_template.png" alt="" loading="lazy"><span>フルーシュ強化</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:fluix_axe" title="フルーシュの斧 (ae2:fluix_axe)"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_axe.png" alt="" loading="lazy"><span>フルーシュの斧</span></span>
+        </div>
+    </article>
+    <article id="recipe-fluix_hoe" class="recipe-card" data-type="鍛冶台（強化）" data-search="フルーシュのクワ ae2:fluix_hoe 鍛冶台（強化） ケルタスクォーツのクワ 等 フルーシュブロック フルーシュ強化 フルーシュのクワ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:fluix_hoe">フルーシュのクワ</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">鍛冶台（強化）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:certus_quartz_hoe" title="ケルタスクォーツのクワ 等 (#ae2:quartz_hoe)"><img class="mc-icon-sm" src="../assets/icons/ae2/certus_quartz_hoe.png" alt="" loading="lazy"><span>ケルタスクォーツのクワ 等</span></span><span class="item-pill" data-item-id="ae2:fluix_block" title="フルーシュブロック (ae2:fluix_block)"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_block.png" alt="" loading="lazy"><span>フルーシュブロック</span></span><span class="item-pill" data-item-id="ae2:fluix_upgrade_smithing_template" title="フルーシュ強化 (ae2:fluix_upgrade_smithing_template)"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_upgrade_smithing_template.png" alt="" loading="lazy"><span>フルーシュ強化</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:fluix_hoe" title="フルーシュのクワ (ae2:fluix_hoe)"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_hoe.png" alt="" loading="lazy"><span>フルーシュのクワ</span></span>
+        </div>
+    </article>
+    <article id="recipe-fluix_sword" class="recipe-card" data-type="鍛冶台（強化）" data-search="フルーシュの剣 ae2:fluix_sword 鍛冶台（強化） ケルタスクォーツの剣 等 フルーシュブロック フルーシュ強化 フルーシュの剣">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:fluix_sword">フルーシュの剣</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">鍛冶台（強化）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:certus_quartz_sword" title="ケルタスクォーツの剣 等 (#ae2:quartz_sword)"><img class="mc-icon-sm" src="../assets/icons/ae2/certus_quartz_sword.png" alt="" loading="lazy"><span>ケルタスクォーツの剣 等</span></span><span class="item-pill" data-item-id="ae2:fluix_block" title="フルーシュブロック (ae2:fluix_block)"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_block.png" alt="" loading="lazy"><span>フルーシュブロック</span></span><span class="item-pill" data-item-id="ae2:fluix_upgrade_smithing_template" title="フルーシュ強化 (ae2:fluix_upgrade_smithing_template)"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_upgrade_smithing_template.png" alt="" loading="lazy"><span>フルーシュ強化</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:fluix_sword" title="フルーシュの剣 (ae2:fluix_sword)"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_sword.png" alt="" loading="lazy"><span>フルーシュの剣</span></span>
+        </div>
+    </article>
+    <article id="recipe-fluix_shovel" class="recipe-card" data-type="鍛冶台（強化）" data-search="フルーシュのシャベル ae2:fluix_shovel 鍛冶台（強化） ケルタスクォーツのシャベル 等 フルーシュブロック フルーシュ強化 フルーシュのシャベル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:fluix_shovel">フルーシュのシャベル</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">鍛冶台（強化）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:certus_quartz_shovel" title="ケルタスクォーツのシャベル 等 (#ae2:quartz_shovel)"><img class="mc-icon-sm" src="../assets/icons/ae2/certus_quartz_shovel.png" alt="" loading="lazy"><span>ケルタスクォーツのシャベル 等</span></span><span class="item-pill" data-item-id="ae2:fluix_block" title="フルーシュブロック (ae2:fluix_block)"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_block.png" alt="" loading="lazy"><span>フルーシュブロック</span></span><span class="item-pill" data-item-id="ae2:fluix_upgrade_smithing_template" title="フルーシュ強化 (ae2:fluix_upgrade_smithing_template)"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_upgrade_smithing_template.png" alt="" loading="lazy"><span>フルーシュ強化</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:fluix_shovel" title="フルーシュのシャベル (ae2:fluix_shovel)"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_shovel.png" alt="" loading="lazy"><span>フルーシュのシャベル</span></span>
+        </div>
+    </article>
+    <article id="recipe-fluix_pickaxe" class="recipe-card" data-type="鍛冶台（強化）" data-search="フルーシュのツルハシ ae2:fluix_pickaxe 鍛冶台（強化） ケルタスクォーツのピッケル 等 フルーシュブロック フルーシュ強化 フルーシュのツルハシ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:fluix_pickaxe">フルーシュのツルハシ</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">鍛冶台（強化）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:certus_quartz_pickaxe" title="ケルタスクォーツのピッケル 等 (#ae2:quartz_pickaxe)"><img class="mc-icon-sm" src="../assets/icons/ae2/certus_quartz_pickaxe.png" alt="" loading="lazy"><span>ケルタスクォーツのピッケル 等</span></span><span class="item-pill" data-item-id="ae2:fluix_block" title="フルーシュブロック (ae2:fluix_block)"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_block.png" alt="" loading="lazy"><span>フルーシュブロック</span></span><span class="item-pill" data-item-id="ae2:fluix_upgrade_smithing_template" title="フルーシュ強化 (ae2:fluix_upgrade_smithing_template)"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_upgrade_smithing_template.png" alt="" loading="lazy"><span>フルーシュ強化</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:fluix_pickaxe" title="フルーシュのツルハシ (ae2:fluix_pickaxe)"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_pickaxe.png" alt="" loading="lazy"><span>フルーシュのツルハシ</span></span>
+        </div>
+    </article>
+    <article id="recipe-sky_dust" class="recipe-card" data-type="AE2: 刻印機（Inscriber）" data-search="スカイストーンダスト ae2:sky_dust ae2: 刻印機（inscriber） スカイストーン スカイストーンダスト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:sky_dust">スカイストーンダスト</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">AE2: 刻印機（Inscriber）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:sky_stone_block" title="スカイストーン (ae2:sky_stone_block)"><img class="mc-icon-sm" src="../assets/icons/ae2/sky_stone_block.png" alt="" loading="lazy"><span>スカイストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:sky_dust" title="スカイストーンダスト (ae2:sky_dust)"><img class="mc-icon-sm" src="../assets/icons/ae2/sky_dust.png" alt="" loading="lazy"><span>スカイストーンダスト</span></span>
+        </div>
+    </article>
+    <article id="recipe-ender_dust" class="recipe-card" data-type="AE2: 刻印機（Inscriber）" data-search="エンダーダスト ae2:ender_dust ae2: 刻印機（inscriber） エンダーパール エンダーダスト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:ender_dust">エンダーダスト</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">AE2: 刻印機（Inscriber）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:ender_pearl" title="エンダーパール (minecraft:ender_pearl)"><img class="mc-icon-sm" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span>エンダーパール</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:ender_dust" title="エンダーダスト (ae2:ender_dust)"><img class="mc-icon-sm" src="../assets/icons/ae2/ender_dust.png" alt="" loading="lazy"><span>エンダーダスト</span></span>
+        </div>
+    </article>
+    <article id="recipe-fluix_dust" class="recipe-card" data-type="AE2: 刻印機（Inscriber）" data-search="フルーシュダスト ae2:fluix_dust ae2: 刻印機（inscriber） フルーシュの水晶 等 フルーシュダスト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:fluix_dust">フルーシュダスト</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">AE2: 刻印機（Inscriber）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:fluix_crystal" title="フルーシュの水晶 等 (#c:gems/fluix)"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_crystal.png" alt="" loading="lazy"><span>フルーシュの水晶 等</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:fluix_dust" title="フルーシュダスト (ae2:fluix_dust)"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_dust.png" alt="" loading="lazy"><span>フルーシュダスト</span></span>
+        </div>
+    </article>
+    <article id="recipe-silicon_press" class="recipe-card" data-type="AE2: 刻印機（Inscriber）" data-search="シリコン基盤の金型 ae2:silicon_press ae2: 刻印機（inscriber） シリコン基盤の金型 鉄ブロック シリコン基盤の金型">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:silicon_press">シリコン基盤の金型</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">AE2: 刻印機（Inscriber）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:silicon_press" title="シリコン基盤の金型 (ae2:silicon_press)"><img class="mc-icon-sm" src="../assets/icons/ae2/silicon_press.png" alt="" loading="lazy"><span>シリコン基盤の金型</span></span><span class="item-pill" data-item-id="minecraft:iron_block" title="鉄ブロック (minecraft:iron_block)"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_block.png" alt="" loading="lazy"><span>鉄ブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:silicon_press" title="シリコン基盤の金型 (ae2:silicon_press)"><img class="mc-icon-sm" src="../assets/icons/ae2/silicon_press.png" alt="" loading="lazy"><span>シリコン基盤の金型</span></span>
+        </div>
+    </article>
+    <article id="recipe-logic_processor" class="recipe-card" data-type="AE2: 刻印機（Inscriber）" data-search="論理プロセッサ ae2:logic_processor ae2: 刻印機（inscriber） 論理回路 レッドストーンダスト シリコン基板 論理プロセッサ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:logic_processor">論理プロセッサ</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">AE2: 刻印機（Inscriber）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:printed_logic_processor" title="論理回路 (ae2:printed_logic_processor)"><img class="mc-icon-sm" src="../assets/icons/ae2/printed_logic_processor.png" alt="" loading="lazy"><span>論理回路</span></span><span class="item-pill" data-item-id="minecraft:redstone" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーンダスト</span></span><span class="item-pill" data-item-id="ae2:printed_silicon" title="シリコン基板 (ae2:printed_silicon)"><img class="mc-icon-sm" src="../assets/icons/ae2/printed_silicon.png" alt="" loading="lazy"><span>シリコン基板</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:logic_processor" title="論理プロセッサ (ae2:logic_processor)"><img class="mc-icon-sm" src="../assets/icons/ae2/logic_processor.png" alt="" loading="lazy"><span>論理プロセッサ</span></span>
+        </div>
+    </article>
+    <article id="recipe-printed_silicon" class="recipe-card" data-type="AE2: 刻印機（Inscriber）" data-search="シリコン基板 ae2:printed_silicon ae2: 刻印機（inscriber） シリコン基盤の金型 シリコン シリコン基板">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:printed_silicon">シリコン基板</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">AE2: 刻印機（Inscriber）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:silicon_press" title="シリコン基盤の金型 (ae2:silicon_press)"><img class="mc-icon-sm" src="../assets/icons/ae2/silicon_press.png" alt="" loading="lazy"><span>シリコン基盤の金型</span></span><span class="item-pill" data-item-id="ae2:silicon" title="シリコン (#c:silicon)"><img class="mc-icon-sm" src="../assets/icons/ae2/silicon.png" alt="" loading="lazy"><span>シリコン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:printed_silicon" title="シリコン基板 (ae2:printed_silicon)"><img class="mc-icon-sm" src="../assets/icons/ae2/printed_silicon.png" alt="" loading="lazy"><span>シリコン基板</span></span>
+        </div>
+    </article>
+    <article id="recipe-certus_quartz_dust" class="recipe-card" data-type="AE2: 刻印機（Inscriber）" data-search="ケルタスクォーツダスト ae2:certus_quartz_dust ae2: 刻印機（inscriber） ケルタスクォーツの水晶 等 ケルタスクォーツダスト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:certus_quartz_dust">ケルタスクォーツダスト</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">AE2: 刻印機（Inscriber）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:certus_quartz_crystal" title="ケルタスクォーツの水晶 等 (#c:gems/certus_quartz)"><img class="mc-icon-sm" src="../assets/icons/ae2/certus_quartz_crystal.png" alt="" loading="lazy"><span>ケルタスクォーツの水晶 等</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:certus_quartz_dust" title="ケルタスクォーツダスト (ae2:certus_quartz_dust)"><img class="mc-icon-sm" src="../assets/icons/ae2/certus_quartz_dust.png" alt="" loading="lazy"><span>ケルタスクォーツダスト</span></span>
+        </div>
+    </article>
+    <article id="recipe-calculation_processor" class="recipe-card" data-type="AE2: 刻印機（Inscriber）" data-search="演算プロセッサ ae2:calculation_processor ae2: 刻印機（inscriber） 演算回路 レッドストーンダスト シリコン基板 演算プロセッサ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:calculation_processor">演算プロセッサ</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">AE2: 刻印機（Inscriber）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:printed_calculation_processor" title="演算回路 (ae2:printed_calculation_processor)"><img class="mc-icon-sm" src="../assets/icons/ae2/printed_calculation_processor.png" alt="" loading="lazy"><span>演算回路</span></span><span class="item-pill" data-item-id="minecraft:redstone" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーンダスト</span></span><span class="item-pill" data-item-id="ae2:printed_silicon" title="シリコン基板 (ae2:printed_silicon)"><img class="mc-icon-sm" src="../assets/icons/ae2/printed_silicon.png" alt="" loading="lazy"><span>シリコン基板</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:calculation_processor" title="演算プロセッサ (ae2:calculation_processor)"><img class="mc-icon-sm" src="../assets/icons/ae2/calculation_processor.png" alt="" loading="lazy"><span>演算プロセッサ</span></span>
+        </div>
+    </article>
+    <article id="recipe-engineering_processor" class="recipe-card" data-type="AE2: 刻印機（Inscriber）" data-search="情報処理プロセッサ ae2:engineering_processor ae2: 刻印機（inscriber） 情報処理回路 レッドストーンダスト シリコン基板 情報処理プロセッサ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:engineering_processor">情報処理プロセッサ</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">AE2: 刻印機（Inscriber）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:printed_engineering_processor" title="情報処理回路 (ae2:printed_engineering_processor)"><img class="mc-icon-sm" src="../assets/icons/ae2/printed_engineering_processor.png" alt="" loading="lazy"><span>情報処理回路</span></span><span class="item-pill" data-item-id="minecraft:redstone" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーンダスト</span></span><span class="item-pill" data-item-id="ae2:printed_silicon" title="シリコン基板 (ae2:printed_silicon)"><img class="mc-icon-sm" src="../assets/icons/ae2/printed_silicon.png" alt="" loading="lazy"><span>シリコン基板</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:engineering_processor" title="情報処理プロセッサ (ae2:engineering_processor)"><img class="mc-icon-sm" src="../assets/icons/ae2/engineering_processor.png" alt="" loading="lazy"><span>情報処理プロセッサ</span></span>
+        </div>
+    </article>
+    <article id="recipe-logic_processor_press" class="recipe-card" data-type="AE2: 刻印機（Inscriber）" data-search="論理回路の金型 ae2:logic_processor_press ae2: 刻印機（inscriber） 論理回路の金型 鉄ブロック 論理回路の金型">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:logic_processor_press">論理回路の金型</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">AE2: 刻印機（Inscriber）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:logic_processor_press" title="論理回路の金型 (ae2:logic_processor_press)"><img class="mc-icon-sm" src="../assets/icons/ae2/logic_processor_press.png" alt="" loading="lazy"><span>論理回路の金型</span></span><span class="item-pill" data-item-id="minecraft:iron_block" title="鉄ブロック (minecraft:iron_block)"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_block.png" alt="" loading="lazy"><span>鉄ブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:logic_processor_press" title="論理回路の金型 (ae2:logic_processor_press)"><img class="mc-icon-sm" src="../assets/icons/ae2/logic_processor_press.png" alt="" loading="lazy"><span>論理回路の金型</span></span>
+        </div>
+    </article>
+    <article id="recipe-printed_logic_processor" class="recipe-card" data-type="AE2: 刻印機（Inscriber）" data-search="論理回路 ae2:printed_logic_processor ae2: 刻印機（inscriber） 論理回路の金型 金インゴット 論理回路">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:printed_logic_processor">論理回路</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">AE2: 刻印機（Inscriber）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:logic_processor_press" title="論理回路の金型 (ae2:logic_processor_press)"><img class="mc-icon-sm" src="../assets/icons/ae2/logic_processor_press.png" alt="" loading="lazy"><span>論理回路の金型</span></span><span class="item-pill" data-item-id="minecraft:gold_ingot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon-sm" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span>金インゴット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:printed_logic_processor" title="論理回路 (ae2:printed_logic_processor)"><img class="mc-icon-sm" src="../assets/icons/ae2/printed_logic_processor.png" alt="" loading="lazy"><span>論理回路</span></span>
+        </div>
+    </article>
+    <article id="recipe-calculation_processor_press" class="recipe-card" data-type="AE2: 刻印機（Inscriber）" data-search="演算回路の金型 ae2:calculation_processor_press ae2: 刻印機（inscriber） 演算回路の金型 鉄ブロック 演算回路の金型">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:calculation_processor_press">演算回路の金型</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">AE2: 刻印機（Inscriber）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:calculation_processor_press" title="演算回路の金型 (ae2:calculation_processor_press)"><img class="mc-icon-sm" src="../assets/icons/ae2/calculation_processor_press.png" alt="" loading="lazy"><span>演算回路の金型</span></span><span class="item-pill" data-item-id="minecraft:iron_block" title="鉄ブロック (minecraft:iron_block)"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_block.png" alt="" loading="lazy"><span>鉄ブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:calculation_processor_press" title="演算回路の金型 (ae2:calculation_processor_press)"><img class="mc-icon-sm" src="../assets/icons/ae2/calculation_processor_press.png" alt="" loading="lazy"><span>演算回路の金型</span></span>
+        </div>
+    </article>
+    <article id="recipe-engineering_processor_press" class="recipe-card" data-type="AE2: 刻印機（Inscriber）" data-search="情報処理回路の金型 ae2:engineering_processor_press ae2: 刻印機（inscriber） 情報処理回路の金型 鉄ブロック 情報処理回路の金型">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:engineering_processor_press">情報処理回路の金型</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">AE2: 刻印機（Inscriber）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:engineering_processor_press" title="情報処理回路の金型 (ae2:engineering_processor_press)"><img class="mc-icon-sm" src="../assets/icons/ae2/engineering_processor_press.png" alt="" loading="lazy"><span>情報処理回路の金型</span></span><span class="item-pill" data-item-id="minecraft:iron_block" title="鉄ブロック (minecraft:iron_block)"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_block.png" alt="" loading="lazy"><span>鉄ブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:engineering_processor_press" title="情報処理回路の金型 (ae2:engineering_processor_press)"><img class="mc-icon-sm" src="../assets/icons/ae2/engineering_processor_press.png" alt="" loading="lazy"><span>情報処理回路の金型</span></span>
+        </div>
+    </article>
+    <article id="recipe-printed_calculation_processor" class="recipe-card" data-type="AE2: 刻印機（Inscriber）" data-search="演算回路 ae2:printed_calculation_processor ae2: 刻印機（inscriber） 演算回路の金型 ケルタスクォーツの水晶 演算回路">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:printed_calculation_processor">演算回路</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">AE2: 刻印機（Inscriber）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:calculation_processor_press" title="演算回路の金型 (ae2:calculation_processor_press)"><img class="mc-icon-sm" src="../assets/icons/ae2/calculation_processor_press.png" alt="" loading="lazy"><span>演算回路の金型</span></span><span class="item-pill" data-item-id="ae2:certus_quartz_crystal" title="ケルタスクォーツの水晶 (ae2:certus_quartz_crystal)"><img class="mc-icon-sm" src="../assets/icons/ae2/certus_quartz_crystal.png" alt="" loading="lazy"><span>ケルタスクォーツの水晶</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:printed_calculation_processor" title="演算回路 (ae2:printed_calculation_processor)"><img class="mc-icon-sm" src="../assets/icons/ae2/printed_calculation_processor.png" alt="" loading="lazy"><span>演算回路</span></span>
+        </div>
+    </article>
+    <article id="recipe-printed_engineering_processor" class="recipe-card" data-type="AE2: 刻印機（Inscriber）" data-search="情報処理回路 ae2:printed_engineering_processor ae2: 刻印機（inscriber） 情報処理回路の金型 ダイヤモンド 情報処理回路">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:printed_engineering_processor">情報処理回路</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">AE2: 刻印機（Inscriber）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:engineering_processor_press" title="情報処理回路の金型 (ae2:engineering_processor_press)"><img class="mc-icon-sm" src="../assets/icons/ae2/engineering_processor_press.png" alt="" loading="lazy"><span>情報処理回路の金型</span></span><span class="item-pill" data-item-id="minecraft:diamond" title="ダイヤモンド (#c:gems/diamond)"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:printed_engineering_processor" title="情報処理回路 (ae2:printed_engineering_processor)"><img class="mc-icon-sm" src="../assets/icons/ae2/printed_engineering_processor.png" alt="" loading="lazy"><span>情報処理回路</span></span>
+        </div>
+    </article>
+    <article id="recipe-guide" class="recipe-card" data-type="AE2: チャージャー" data-search="ガイド ae2:guide ae2: チャージャー 本 ガイド">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:guide">ガイド</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">AE2: チャージャー</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:book" title="本 (minecraft:book)"><img class="mc-icon-sm" src="../assets/icons/minecraft/book.png" alt="" loading="lazy"><span>本</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:guide" title="ガイド (ae2:guide)"><img class="mc-icon-sm" src="../assets/icons/ae2/guide.png" alt="" loading="lazy"><span>ガイド</span></span>
+        </div>
+    </article>
+    <article id="recipe-meteorite_compass" class="recipe-card" data-type="AE2: チャージャー" data-search="隕石コンパス ae2:meteorite_compass ae2: チャージャー コンパス 隕石コンパス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:meteorite_compass">隕石コンパス</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">AE2: チャージャー</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:compass" title="コンパス (minecraft:compass)"><img class="mc-icon-sm" src="../assets/icons/minecraft/compass.png" alt="" loading="lazy"><span>コンパス</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:meteorite_compass" title="隕石コンパス (ae2:meteorite_compass)"><img class="mc-icon-sm" src="../assets/icons/ae2/meteorite_compass.png" alt="" loading="lazy"><span>隕石コンパス</span></span>
+        </div>
+    </article>
+    <article id="recipe-charged_certus_quartz_crystal" class="recipe-card" data-type="AE2: チャージャー" data-search="チャージ済みケルタスクォーツの水晶 ae2:charged_certus_quartz_crystal ae2: チャージャー ケルタスクォーツの水晶 チャージ済みケルタスクォーツの水晶">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:charged_certus_quartz_crystal">チャージ済みケルタスクォーツの水晶</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">AE2: チャージャー</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:certus_quartz_crystal" title="ケルタスクォーツの水晶 (ae2:certus_quartz_crystal)"><img class="mc-icon-sm" src="../assets/icons/ae2/certus_quartz_crystal.png" alt="" loading="lazy"><span>ケルタスクォーツの水晶</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:charged_certus_quartz_crystal" title="チャージ済みケルタスクォーツの水晶 (ae2:charged_certus_quartz_crystal)"><img class="mc-icon-sm" src="../assets/icons/ae2/charged_certus_quartz_crystal.png" alt="" loading="lazy"><span>チャージ済みケルタスクォーツの水晶</span></span>
+        </div>
+    </article>
+    <article id="recipe-fluix_crystal" class="recipe-card" data-type="AE2: 液体変換" data-search="フルーシュの水晶 ae2:fluix_crystal ae2: 液体変換 チャージ済みケルタスクォーツの水晶 フルーシュダスト フルーシュの水晶">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:fluix_crystal">フルーシュの水晶</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">AE2: 液体変換</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:charged_certus_quartz_crystal" title="チャージ済みケルタスクォーツの水晶 (ae2:charged_certus_quartz_crystal)"><img class="mc-icon-sm" src="../assets/icons/ae2/charged_certus_quartz_crystal.png" alt="" loading="lazy"><span>チャージ済みケルタスクォーツの水晶</span></span><span class="item-pill" data-item-id="ae2:fluix_dust" title="フルーシュダスト (ae2:fluix_dust)"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_dust.png" alt="" loading="lazy"><span>フルーシュダスト</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:fluix_crystal" title="フルーシュの水晶 (ae2:fluix_crystal)"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_crystal.png" alt="" loading="lazy"><span>フルーシュの水晶</span></span>
+        </div>
+    </article>
+    <article id="recipe-fluix_crystal-2" class="recipe-card" data-type="AE2: 液体変換" data-search="フルーシュの水晶 ae2:fluix_crystal ae2: 液体変換 チャージ済みケルタスクォーツの水晶 レッドストーンダスト ネザークォーツ フルーシュの水晶 ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:fluix_crystal">フルーシュの水晶 ×2</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">AE2: 液体変換</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:charged_certus_quartz_crystal" title="チャージ済みケルタスクォーツの水晶 (ae2:charged_certus_quartz_crystal)"><img class="mc-icon-sm" src="../assets/icons/ae2/charged_certus_quartz_crystal.png" alt="" loading="lazy"><span>チャージ済みケルタスクォーツの水晶</span></span><span class="item-pill" data-item-id="minecraft:redstone" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーンダスト</span></span><span class="item-pill" data-item-id="minecraft:quartz" title="ネザークォーツ (minecraft:quartz)"><img class="mc-icon-sm" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span>ネザークォーツ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:fluix_crystal" title="フルーシュの水晶 ×2 (ae2:fluix_crystal)"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_crystal.png" alt="" loading="lazy"><span>フルーシュの水晶 ×2</span></span>
+        </div>
+    </article>
+    <article id="recipe-certus_quartz_crystal" class="recipe-card" data-type="AE2: 液体変換" data-search="ケルタスクォーツの水晶 ae2:certus_quartz_crystal ae2: 液体変換 チャージ済みケルタスクォーツの水晶 ケルタスクォーツダスト ケルタスクォーツの水晶 ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:certus_quartz_crystal">ケルタスクォーツの水晶 ×2</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">AE2: 液体変換</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:charged_certus_quartz_crystal" title="チャージ済みケルタスクォーツの水晶 (ae2:charged_certus_quartz_crystal)"><img class="mc-icon-sm" src="../assets/icons/ae2/charged_certus_quartz_crystal.png" alt="" loading="lazy"><span>チャージ済みケルタスクォーツの水晶</span></span><span class="item-pill" data-item-id="ae2:certus_quartz_dust" title="ケルタスクォーツダスト (ae2:certus_quartz_dust)"><img class="mc-icon-sm" src="../assets/icons/ae2/certus_quartz_dust.png" alt="" loading="lazy"><span>ケルタスクォーツダスト</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:certus_quartz_crystal" title="ケルタスクォーツの水晶 ×2 (ae2:certus_quartz_crystal)"><img class="mc-icon-sm" src="../assets/icons/ae2/certus_quartz_crystal.png" alt="" loading="lazy"><span>ケルタスクォーツの水晶 ×2</span></span>
+        </div>
+    </article>
+    <article id="recipe-flawed_budding_quartz" class="recipe-card" data-type="AE2: 液体変換" data-search="傷ついた芽生えたケルタスクォーツ ae2:flawed_budding_quartz ae2: 液体変換 チャージ済みケルタスクォーツの水晶 欠けた芽生えたケルタスクォーツ 傷ついた芽生えたケルタスクォーツ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:flawed_budding_quartz">傷ついた芽生えたケルタスクォーツ</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">AE2: 液体変換</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:charged_certus_quartz_crystal" title="チャージ済みケルタスクォーツの水晶 (ae2:charged_certus_quartz_crystal)"><img class="mc-icon-sm" src="../assets/icons/ae2/charged_certus_quartz_crystal.png" alt="" loading="lazy"><span>チャージ済みケルタスクォーツの水晶</span></span><span class="item-pill" data-item-id="ae2:chipped_budding_quartz" title="欠けた芽生えたケルタスクォーツ (ae2:chipped_budding_quartz)"><img class="mc-icon-sm" src="../assets/icons/ae2/chipped_budding_quartz.png" alt="" loading="lazy"><span>欠けた芽生えたケルタスクォーツ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:flawed_budding_quartz" title="傷ついた芽生えたケルタスクォーツ (ae2:flawed_budding_quartz)"><img class="mc-icon-sm" src="../assets/icons/ae2/flawed_budding_quartz.png" alt="" loading="lazy"><span>傷ついた芽生えたケルタスクォーツ</span></span>
+        </div>
+    </article>
+    <article id="recipe-chipped_budding_quartz" class="recipe-card" data-type="AE2: 液体変換" data-search="欠けた芽生えたケルタスクォーツ ae2:chipped_budding_quartz ae2: 液体変換 チャージ済みケルタスクォーツの水晶 壊れかけの芽生えたケルタスクォーツ 欠けた芽生えたケルタスクォーツ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:chipped_budding_quartz">欠けた芽生えたケルタスクォーツ</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">AE2: 液体変換</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:charged_certus_quartz_crystal" title="チャージ済みケルタスクォーツの水晶 (ae2:charged_certus_quartz_crystal)"><img class="mc-icon-sm" src="../assets/icons/ae2/charged_certus_quartz_crystal.png" alt="" loading="lazy"><span>チャージ済みケルタスクォーツの水晶</span></span><span class="item-pill" data-item-id="ae2:damaged_budding_quartz" title="壊れかけの芽生えたケルタスクォーツ (ae2:damaged_budding_quartz)"><img class="mc-icon-sm" src="../assets/icons/ae2/damaged_budding_quartz.png" alt="" loading="lazy"><span>壊れかけの芽生えたケルタスクォーツ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:chipped_budding_quartz" title="欠けた芽生えたケルタスクォーツ (ae2:chipped_budding_quartz)"><img class="mc-icon-sm" src="../assets/icons/ae2/chipped_budding_quartz.png" alt="" loading="lazy"><span>欠けた芽生えたケルタスクォーツ</span></span>
+        </div>
+    </article>
+    <article id="recipe-damaged_budding_quartz" class="recipe-card" data-type="AE2: 液体変換" data-search="壊れかけの芽生えたケルタスクォーツ ae2:damaged_budding_quartz ae2: 液体変換 チャージ済みケルタスクォーツの水晶 ケルタスクォーツブロック 壊れかけの芽生えたケルタスクォーツ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:damaged_budding_quartz">壊れかけの芽生えたケルタスクォーツ</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">AE2: 液体変換</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:charged_certus_quartz_crystal" title="チャージ済みケルタスクォーツの水晶 (ae2:charged_certus_quartz_crystal)"><img class="mc-icon-sm" src="../assets/icons/ae2/charged_certus_quartz_crystal.png" alt="" loading="lazy"><span>チャージ済みケルタスクォーツの水晶</span></span><span class="item-pill" data-item-id="ae2:quartz_block" title="ケルタスクォーツブロック (ae2:quartz_block)"><img class="mc-icon-sm" src="../assets/icons/ae2/quartz_block.png" alt="" loading="lazy"><span>ケルタスクォーツブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:damaged_budding_quartz" title="壊れかけの芽生えたケルタスクォーツ (ae2:damaged_budding_quartz)"><img class="mc-icon-sm" src="../assets/icons/ae2/damaged_budding_quartz.png" alt="" loading="lazy"><span>壊れかけの芽生えたケルタスクォーツ</span></span>
+        </div>
+    </article>
+    <article id="recipe-quantum_entangled_singularity" class="recipe-card" data-type="AE2: 液体変換" data-search="量子もつれシンギュラリティ ae2:quantum_entangled_singularity ae2: 液体変換 シンギュラリティ エンダーダスト 等 量子もつれシンギュラリティ ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:quantum_entangled_singularity">量子もつれシンギュラリティ ×2</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">AE2: 液体変換</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:singularity" title="シンギュラリティ (ae2:singularity)"><img class="mc-icon-sm" src="../assets/icons/ae2/singularity.png" alt="" loading="lazy"><span>シンギュラリティ</span></span><span class="item-pill" data-item-id="ae2:ender_dust" title="エンダーダスト 等 (#c:dusts/ender_pearl)"><img class="mc-icon-sm" src="../assets/icons/ae2/ender_dust.png" alt="" loading="lazy"><span>エンダーダスト 等</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:quantum_entangled_singularity" title="量子もつれシンギュラリティ ×2 (ae2:quantum_entangled_singularity)"><img class="mc-icon-sm" src="../assets/icons/ae2/quantum_entangled_singularity.png" alt="" loading="lazy"><span>量子もつれシンギュラリティ ×2</span></span>
+        </div>
+    </article>
+    <article id="recipe-quantum_entangled_singularity-2" class="recipe-card" data-type="AE2: 液体変換" data-search="量子もつれシンギュラリティ ae2:quantum_entangled_singularity ae2: 液体変換 シンギュラリティ エンダーパール 量子もつれシンギュラリティ ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:quantum_entangled_singularity">量子もつれシンギュラリティ ×2</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">AE2: 液体変換</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:singularity" title="シンギュラリティ (ae2:singularity)"><img class="mc-icon-sm" src="../assets/icons/ae2/singularity.png" alt="" loading="lazy"><span>シンギュラリティ</span></span><span class="item-pill" data-item-id="minecraft:ender_pearl" title="エンダーパール (#c:ender_pearls)"><img class="mc-icon-sm" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span>エンダーパール</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:quantum_entangled_singularity" title="量子もつれシンギュラリティ ×2 (ae2:quantum_entangled_singularity)"><img class="mc-icon-sm" src="../assets/icons/ae2/quantum_entangled_singularity.png" alt="" loading="lazy"><span>量子もつれシンギュラリティ ×2</span></span>
+        </div>
+    </article>
+    <article id="recipe-air" class="recipe-card" data-type="entropy" data-search="air minecraft:air entropy water 1mb air">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:air">Air</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">entropy</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:water" title="Water 1mB (minecraft:water)"><img class="mc-icon-sm" src="../assets/icons/minecraft/water.png" alt="" loading="lazy"><span>Water 1mB</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:air" title="Air (minecraft:air)"><img class="mc-icon-sm" src="../assets/icons/minecraft/air.png" alt="" loading="lazy"><span>Air</span></span>
+        </div>
+    </article>
+    <article id="recipe-ice" class="recipe-card" data-type="entropy" data-search="ice minecraft:ice entropy water 1mb ice">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:ice">Ice</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">entropy</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:water" title="Water 1mB (minecraft:water)"><img class="mc-icon-sm" src="../assets/icons/minecraft/water.png" alt="" loading="lazy"><span>Water 1mB</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:ice" title="Ice (minecraft:ice)"><img class="mc-icon-sm" src="../assets/icons/minecraft/ice.png" alt="" loading="lazy"><span>Ice</span></span>
+        </div>
+    </article>
+    <article id="recipe-obsidian" class="recipe-card" data-type="entropy" data-search="黒曜石 minecraft:obsidian entropy lava 1mb 黒曜石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:obsidian">黒曜石</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">entropy</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:lava" title="Lava 1mB (minecraft:lava)"><img class="mc-icon-sm" src="../assets/icons/minecraft/lava.png" alt="" loading="lazy"><span>Lava 1mB</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:obsidian" title="黒曜石 (minecraft:obsidian)"><img class="mc-icon-sm" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span>黒曜石</span></span>
+        </div>
+    </article>
+    <article id="recipe-cable_anchor" class="recipe-card" data-type="quartz cutting" data-search="ケーブルアンカー ae2:cable_anchor quartz cutting ケルタスクォーツのナイフ 等 銅インゴット 等 ケーブルアンカー ×4">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:cable_anchor">ケーブルアンカー ×4</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">quartz cutting</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:certus_quartz_cutting_knife" title="ケルタスクォーツのナイフ 等 (#ae2:knife)"><img class="mc-icon-sm" src="../assets/icons/ae2/certus_quartz_cutting_knife.png" alt="" loading="lazy"><span>ケルタスクォーツのナイフ 等</span></span><span class="item-pill" data-item-id="minecraft:copper_ingot" title="銅インゴット 等 (#ae2:metal_ingots)"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span>銅インゴット 等</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:cable_anchor" title="ケーブルアンカー ×4 (ae2:cable_anchor)"><img class="mc-icon-sm" src="../assets/icons/ae2/cable_anchor.png" alt="" loading="lazy"><span>ケーブルアンカー ×4</span></span>
+        </div>
+    </article>
+    <article id="recipe-silicon" class="recipe-card" data-type="溶鉱炉" data-search="シリコン ae2:silicon 溶鉱炉 ケルタスクォーツダスト 等 シリコン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:silicon">シリコン</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">溶鉱炉</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:certus_quartz_dust" title="ケルタスクォーツダスト 等 (#c:dusts/certus_quartz)"><img class="mc-icon-sm" src="../assets/icons/ae2/certus_quartz_dust.png" alt="" loading="lazy"><span>ケルタスクォーツダスト 等</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:silicon" title="シリコン (ae2:silicon)"><img class="mc-icon-sm" src="../assets/icons/ae2/silicon.png" alt="" loading="lazy"><span>シリコン</span></span>
+        </div>
+    </article>
+    <article id="recipe-silicon-2" class="recipe-card" data-type="かまど精錬" data-search="シリコン ae2:silicon かまど精錬 ケルタスクォーツダスト 等 シリコン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:silicon">シリコン</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">かまど精錬</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:certus_quartz_dust" title="ケルタスクォーツダスト 等 (#c:dusts/certus_quartz)"><img class="mc-icon-sm" src="../assets/icons/ae2/certus_quartz_dust.png" alt="" loading="lazy"><span>ケルタスクォーツダスト 等</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:silicon" title="シリコン (ae2:silicon)"><img class="mc-icon-sm" src="../assets/icons/ae2/silicon.png" alt="" loading="lazy"><span>シリコン</span></span>
+        </div>
+    </article>
+    <article id="recipe-sky_stone_block" class="recipe-card" data-type="かまど精錬" data-search="スカイストーン ae2:sky_stone_block かまど精錬 スカイストーンダスト スカイストーン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:sky_stone_block">スカイストーン</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">かまど精錬</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:sky_dust" title="スカイストーンダスト (ae2:sky_dust)"><img class="mc-icon-sm" src="../assets/icons/ae2/sky_dust.png" alt="" loading="lazy"><span>スカイストーンダスト</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:sky_stone_block" title="スカイストーン (ae2:sky_stone_block)"><img class="mc-icon-sm" src="../assets/icons/ae2/sky_stone_block.png" alt="" loading="lazy"><span>スカイストーン</span></span>
+        </div>
+    </article>
+    <article id="recipe-smooth_quartz_block" class="recipe-card" data-type="かまど精錬" data-search="滑らかなケルタスクォーツブロック ae2:smooth_quartz_block かまど精錬 切り込み入りのケルタスクォーツブロック 滑らかなケルタスクォーツブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:smooth_quartz_block">滑らかなケルタスクォーツブロック</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">かまど精錬</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:cut_quartz_block" title="切り込み入りのケルタスクォーツブロック (ae2:cut_quartz_block)"><img class="mc-icon-sm" src="../assets/icons/ae2/cut_quartz_block.png" alt="" loading="lazy"><span>切り込み入りのケルタスクォーツブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:smooth_quartz_block" title="滑らかなケルタスクォーツブロック (ae2:smooth_quartz_block)"><img class="mc-icon-sm" src="../assets/icons/ae2/smooth_quartz_block.png" alt="" loading="lazy"><span>滑らかなケルタスクォーツブロック</span></span>
+        </div>
+    </article>
+    <article id="recipe-smooth_sky_stone_block" class="recipe-card" data-type="かまど精錬" data-search="スカイストーンブロック ae2:smooth_sky_stone_block かまど精錬 スカイストーン スカイストーンブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:smooth_sky_stone_block">スカイストーンブロック</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">かまど精錬</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:sky_stone_block" title="スカイストーン (ae2:sky_stone_block)"><img class="mc-icon-sm" src="../assets/icons/ae2/sky_stone_block.png" alt="" loading="lazy"><span>スカイストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:smooth_sky_stone_block" title="スカイストーンブロック (ae2:smooth_sky_stone_block)"><img class="mc-icon-sm" src="../assets/icons/ae2/smooth_sky_stone_block.png" alt="" loading="lazy"><span>スカイストーンブロック</span></span>
+        </div>
+    </article>
+    <article id="recipe-quartz_bricks" class="recipe-card" data-type="石切台" data-search="ケルタスクォーツレンガ ae2:quartz_bricks 石切台 切り込み入りのケルタスクォーツブロック ケルタスクォーツレンガ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:quartz_bricks">ケルタスクォーツレンガ</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">石切台</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:cut_quartz_block" title="切り込み入りのケルタスクォーツブロック (ae2:cut_quartz_block)"><img class="mc-icon-sm" src="../assets/icons/ae2/cut_quartz_block.png" alt="" loading="lazy"><span>切り込み入りのケルタスクォーツブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:quartz_bricks" title="ケルタスクォーツレンガ (ae2:quartz_bricks)"><img class="mc-icon-sm" src="../assets/icons/ae2/quartz_bricks.png" alt="" loading="lazy"><span>ケルタスクォーツレンガ</span></span>
+        </div>
+    </article>
+    <article id="recipe-sky_stone_brick" class="recipe-card" data-type="石切台" data-search="スカイストーンレンガ ae2:sky_stone_brick 石切台 スカイストーンブロック スカイストーンレンガ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:sky_stone_brick">スカイストーンレンガ</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">石切台</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:smooth_sky_stone_block" title="スカイストーンブロック (ae2:smooth_sky_stone_block)"><img class="mc-icon-sm" src="../assets/icons/ae2/smooth_sky_stone_block.png" alt="" loading="lazy"><span>スカイストーンブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:sky_stone_brick" title="スカイストーンレンガ (ae2:sky_stone_brick)"><img class="mc-icon-sm" src="../assets/icons/ae2/sky_stone_brick.png" alt="" loading="lazy"><span>スカイストーンレンガ</span></span>
+        </div>
+    </article>
+    <article id="recipe-chiseled_quartz_block" class="recipe-card" data-type="石切台" data-search="模様入りのケルタスクォーツブロック ae2:chiseled_quartz_block 石切台 切り込み入りのケルタスクォーツブロック 模様入りのケルタスクォーツブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:chiseled_quartz_block">模様入りのケルタスクォーツブロック</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">石切台</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:cut_quartz_block" title="切り込み入りのケルタスクォーツブロック (ae2:cut_quartz_block)"><img class="mc-icon-sm" src="../assets/icons/ae2/cut_quartz_block.png" alt="" loading="lazy"><span>切り込み入りのケルタスクォーツブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:chiseled_quartz_block" title="模様入りのケルタスクォーツブロック (ae2:chiseled_quartz_block)"><img class="mc-icon-sm" src="../assets/icons/ae2/chiseled_quartz_block.png" alt="" loading="lazy"><span>模様入りのケルタスクォーツブロック</span></span>
+        </div>
+    </article>
+    <article id="recipe-sky_stone_small_brick" class="recipe-card" data-type="石切台" data-search="スカイストーン小レンガ ae2:sky_stone_small_brick 石切台 スカイストーンブロック スカイストーン小レンガ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:sky_stone_small_brick">スカイストーン小レンガ</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">石切台</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:smooth_sky_stone_block" title="スカイストーンブロック (ae2:smooth_sky_stone_block)"><img class="mc-icon-sm" src="../assets/icons/ae2/smooth_sky_stone_block.png" alt="" loading="lazy"><span>スカイストーンブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:sky_stone_small_brick" title="スカイストーン小レンガ (ae2:sky_stone_small_brick)"><img class="mc-icon-sm" src="../assets/icons/ae2/sky_stone_small_brick.png" alt="" loading="lazy"><span>スカイストーン小レンガ</span></span>
+        </div>
+    </article>
+    <article id="recipe-fluix_slab" class="recipe-card" data-type="石切台" data-search="フルーシュのハーフブロック ae2:fluix_slab 石切台 フルーシュブロック フルーシュのハーフブロック ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:fluix_slab">フルーシュのハーフブロック ×2</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">石切台</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:fluix_block" title="フルーシュブロック (ae2:fluix_block)"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_block.png" alt="" loading="lazy"><span>フルーシュブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:fluix_slab" title="フルーシュのハーフブロック ×2 (ae2:fluix_slab)"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_slab.png" alt="" loading="lazy"><span>フルーシュのハーフブロック ×2</span></span>
+        </div>
+    </article>
+    <article id="recipe-fluix_wall" class="recipe-card" data-type="石切台" data-search="フルーシュの塀 ae2:fluix_wall 石切台 フルーシュブロック フルーシュの塀">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:fluix_wall">フルーシュの塀</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">石切台</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:fluix_block" title="フルーシュブロック (ae2:fluix_block)"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_block.png" alt="" loading="lazy"><span>フルーシュブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:fluix_wall" title="フルーシュの塀 (ae2:fluix_wall)"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_wall.png" alt="" loading="lazy"><span>フルーシュの塀</span></span>
+        </div>
+    </article>
+    <article id="recipe-quartz_slab" class="recipe-card" data-type="石切台" data-search="ケルタスクォーツのハーフブロック ae2:quartz_slab 石切台 ケルタスクォーツブロック ケルタスクォーツのハーフブロック ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:quartz_slab">ケルタスクォーツのハーフブロック ×2</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">石切台</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:quartz_block" title="ケルタスクォーツブロック (ae2:quartz_block)"><img class="mc-icon-sm" src="../assets/icons/ae2/quartz_block.png" alt="" loading="lazy"><span>ケルタスクォーツブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:quartz_slab" title="ケルタスクォーツのハーフブロック ×2 (ae2:quartz_slab)"><img class="mc-icon-sm" src="../assets/icons/ae2/quartz_slab.png" alt="" loading="lazy"><span>ケルタスクォーツのハーフブロック ×2</span></span>
+        </div>
+    </article>
+    <article id="recipe-quartz_wall" class="recipe-card" data-type="石切台" data-search="ケルタスクォーツの塀 ae2:quartz_wall 石切台 ケルタスクォーツブロック ケルタスクォーツの塀">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="ae2:quartz_wall">ケルタスクォーツの塀</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">石切台</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="ae2:quartz_block" title="ケルタスクォーツブロック (ae2:quartz_block)"><img class="mc-icon-sm" src="../assets/icons/ae2/quartz_block.png" alt="" loading="lazy"><span>ケルタスクォーツブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="ae2:quartz_wall" title="ケルタスクォーツの塀 (ae2:quartz_wall)"><img class="mc-icon-sm" src="../assets/icons/ae2/quartz_wall.png" alt="" loading="lazy"><span>ケルタスクォーツの塀</span></span>
+        </div>
+    </article></div>
     
         <h2 id="sec-related" class="section-title">同じカテゴリの関連MOD</h2>
         <div class="filter-chips"><a class="mod-link-tag" href="advanced_ae.html">Advanced AE →</a><a class="mod-link-tag" href="ae2importexportcard.html">AE2 Import Export Card →</a><a class="mod-link-tag" href="ae2tb.html">AE2 Tangible Bookmarks →</a><a class="mod-link-tag" href="wcwt.html">AE2 WCWT →</a><a class="mod-link-tag" href="ae2ct.html">AE2:Crafting Tree →</a><a class="mod-link-tag" href="ae2netanalyser.html">AE2NetworkAnalyzer →</a><a class="mod-link-tag" href="ae2wtlib.html">AE2WTLib →</a><a class="mod-link-tag" href="appliedsticks.html">Applied Construction Sticks →</a><a class="mod-link-tag" href="appmek.html">Applied Mekanistics →</a><a class="mod-link-tag" href="appliedpneumatics.html">Applied Pneumatics →</a><a class="mod-link-tag" href="apprep.html">Applied Replicatics →</a><a class="mod-link-tag" href="appflux.html">AppliedFlux →</a></div>
@@ -85,6 +1083,7 @@
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
+  <script src="../assets/recipe-links.js" defer></script>
   <script src="../assets/app.js" defer></script>
 </body>
 </html>

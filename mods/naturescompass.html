@@ -38,29 +38,43 @@
       </div>
     </section>
 
-    <nav class="toc-bar" aria-label="ページ内目次"><span class="toc-label">目次：</span><a class="toc-link" href="#sec-recipes">🛠️ 実レシピ (1)</a><a class="toc-link" href="#sec-related">🔗 関連MOD</a></nav>
+    <nav class="toc-bar" aria-label="ページ内目次"><span class="toc-label">目次：</span><a class="toc-link" href="#sec-recipes">🛠️ 実レシピ (2)</a><a class="toc-link" href="#sec-related">🔗 関連MOD</a></nav>
     
     
     
     
-        <h2 id="sec-recipes" class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 1 / 2 件</span></h2>
-        <p class="recipe-note">MOD本体から抽出した全 2 件のうち代表的な 1 件を掲載（未掲載レシピはゲーム内のEMIで確認できます）</p>
+        <h2 id="sec-recipes" class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 2 / 2 件</span></h2>
+        <p class="recipe-note">MOD本体から抽出した全 2 件のうち代表的な 2 件を掲載（未掲載レシピはゲーム内のEMIで確認できます）</p>
         <div class="controls">
-          <input id="recipe-search" class="search-input" type="search" aria-label="抽出済みレシピを検索" placeholder="抽出済み 1 件から検索（スペース区切りAND検索可：例 鉄 インゴット）…">
-          <span class="stat-pill" aria-live="polite">表示中：<strong id="recipe-visible-count">1</strong> 件</span>
+          <input id="recipe-search" class="search-input" type="search" aria-label="抽出済みレシピを検索" placeholder="抽出済み 2 件から検索（スペース区切りAND検索可：例 鉄 インゴット）…">
+          <span class="stat-pill" aria-live="polite">表示中：<strong id="recipe-visible-count">2</strong> 件</span>
         </div>
-        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="crafting shapeless" aria-pressed="false">crafting shapeless (1)</button></div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="crafting shaped" aria-pressed="false">crafting shaped (1)</button><button class="chip type-chip" data-type="crafting shapeless" aria-pressed="false">crafting shapeless (1)</button></div>
         <div id="recipe-grid" class="recipe-grid">
-    <article id="recipe-naturescompass" class="recipe-card" data-type="crafting shapeless" data-search="自然のコンパス naturescompass:naturescompass crafting shapeless 自然のコンパス コンパス">
+    <article id="recipe-naturescompass" class="recipe-card" data-type="crafting shaped" data-search="自然のコンパス naturescompass:naturescompass crafting shaped #saplings #logs #saplings #logs コンパス #logs #saplings #logs #saplings">
       <div class="recipe-head">
         <span class="recipe-result-name" title="naturescompass:naturescompass">自然のコンパス</span>
-        <span class="badge">crafting shapeless</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">crafting shaped</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="#saplings" title="#saplings (#saplings)"><span class="slot-label">#saplings</span></div><div class="slot" data-item-id="#logs" title="#logs (#logs)"><span class="slot-label">#logs</span></div><div class="slot" data-item-id="#saplings" title="#saplings (#saplings)"><span class="slot-label">#saplings</span></div><div class="slot" data-item-id="#logs" title="#logs (#logs)"><span class="slot-label">#logs</span></div><div class="slot" data-item-id="minecraft:compass" title="コンパス (minecraft:compass)"><img class="mc-icon" src="../assets/icons/minecraft/compass.png" alt="" loading="lazy"><span class="slot-label">コンパス</span></div><div class="slot" data-item-id="#logs" title="#logs (#logs)"><span class="slot-label">#logs</span></div><div class="slot" data-item-id="#saplings" title="#saplings (#saplings)"><span class="slot-label">#saplings</span></div><div class="slot" data-item-id="#logs" title="#logs (#logs)"><span class="slot-label">#logs</span></div><div class="slot" data-item-id="#saplings" title="#saplings (#saplings)"><span class="slot-label">#saplings</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="naturescompass:naturescompass" title="自然のコンパス (naturescompass:naturescompass)">
+            <img class="mc-icon" src="../assets/icons/naturescompass/naturescompass.png" alt="" loading="lazy"><span class="slot-label">自然のコンパス</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-naturescompass-2" class="recipe-card" data-type="crafting shapeless" data-search="自然のコンパス naturescompass:naturescompass crafting shapeless 自然のコンパス コンパス 自然のコンパス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="naturescompass:naturescompass">自然のコンパス</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">crafting shapeless</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="naturescompass:naturescompass"><img class="mc-icon-sm" src="../assets/icons/naturescompass/naturescompass.png" alt="" loading="lazy"><span>自然のコンパス</span></span><span class="item-pill" title="minecraft:compass"><img class="mc-icon-sm" src="../assets/icons/minecraft/compass.png" alt="" loading="lazy"><span>コンパス</span></span>
+          <span class="item-pill" data-item-id="naturescompass:naturescompass" title="自然のコンパス (naturescompass:naturescompass)"><img class="mc-icon-sm" src="../assets/icons/naturescompass/naturescompass.png" alt="" loading="lazy"><span>自然のコンパス</span></span><span class="item-pill" data-item-id="minecraft:compass" title="コンパス (minecraft:compass)"><img class="mc-icon-sm" src="../assets/icons/minecraft/compass.png" alt="" loading="lazy"><span>コンパス</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="naturescompass:naturescompass"><img class="mc-icon-sm" src="../assets/icons/naturescompass/naturescompass.png" alt="" loading="lazy"><span>自然のコンパス</span></span>
+          <span class="item-pill out" data-item-id="naturescompass:naturescompass" title="自然のコンパス (naturescompass:naturescompass)"><img class="mc-icon-sm" src="../assets/icons/naturescompass/naturescompass.png" alt="" loading="lazy"><span>自然のコンパス</span></span>
         </div>
     </article></div>
     
@@ -71,6 +85,7 @@
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
+  <script src="../assets/recipe-links.js" defer></script>
   <script src="../assets/app.js" defer></script>
 </body>
 </html>

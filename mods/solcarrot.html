@@ -51,16 +51,16 @@
         </div>
         <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="作業台（不定形）" aria-pressed="false">作業台（不定形） (1)</button></div>
         <div id="recipe-grid" class="recipe-grid">
-    <article id="recipe-food_book" class="recipe-card" data-type="作業台（不定形）" data-search="料理本 solcarrot:food_book 作業台（不定形） 本 ニンジン">
+    <article id="recipe-food_book" class="recipe-card" data-type="作業台（不定形）" data-search="料理本 solcarrot:food_book 作業台（不定形） 本 ニンジン 料理本">
       <div class="recipe-head">
         <span class="recipe-result-name" title="solcarrot:food_book">料理本</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:book"><img class="mc-icon-sm" src="../assets/icons/minecraft/book.png" alt="" loading="lazy"><span>本</span></span><span class="item-pill" title="minecraft:carrot"><img class="mc-icon-sm" src="../assets/icons/minecraft/carrot.png" alt="" loading="lazy"><span>ニンジン</span></span>
+          <span class="item-pill" data-item-id="minecraft:book" title="本 (minecraft:book)"><img class="mc-icon-sm" src="../assets/icons/minecraft/book.png" alt="" loading="lazy"><span>本</span></span><span class="item-pill" data-item-id="minecraft:carrot" title="ニンジン (minecraft:carrot)"><img class="mc-icon-sm" src="../assets/icons/minecraft/carrot.png" alt="" loading="lazy"><span>ニンジン</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="solcarrot:food_book"><img class="mc-icon-sm" src="../assets/icons/solcarrot/food_book.png" alt="" loading="lazy"><span>料理本</span></span>
+          <span class="item-pill out" data-item-id="solcarrot:food_book" title="料理本 (solcarrot:food_book)"><img class="mc-icon-sm" src="../assets/icons/solcarrot/food_book.png" alt="" loading="lazy"><span>料理本</span></span>
         </div>
     </article></div>
     
@@ -71,6 +71,7 @@
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
+  <script src="../assets/recipe-links.js" defer></script>
   <script src="../assets/app.js" defer></script>
 </body>
 </html>

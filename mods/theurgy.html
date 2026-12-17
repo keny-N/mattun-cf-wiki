@@ -71,18 +71,18 @@
           <input id="recipe-search" class="search-input" type="search" aria-label="抽出済みレシピを検索" placeholder="抽出済み 80 件から検索（スペース区切りAND検索可：例 鉄 インゴット）…">
           <span class="stat-pill" aria-live="polite">表示中：<strong id="recipe-visible-count">80</strong> 件</span>
         </div>
-        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="作業台（定形）" aria-pressed="false">作業台（定形） (13)</button><button class="chip type-chip" data-type="calcination" aria-pressed="false">calcination (13)</button><button class="chip type-chip" data-type="digestion" aria-pressed="false">digestion (13)</button><button class="chip type-chip" data-type="distillation" aria-pressed="false">distillation (13)</button><button class="chip type-chip" data-type="fermentation" aria-pressed="false">fermentation (13)</button><button class="chip type-chip" data-type="作業台（不定形）" aria-pressed="false">作業台（不定形） (10)</button><button class="chip type-chip" data-type="liquefaction" aria-pressed="false">liquefaction (5)</button></div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="作業台（定形）" aria-pressed="false">作業台（定形） (16)</button><button class="chip type-chip" data-type="digestion" aria-pressed="false">digestion (16)</button><button class="chip type-chip" data-type="fermentation" aria-pressed="false">fermentation (16)</button><button class="chip type-chip" data-type="作業台（不定形）" aria-pressed="false">作業台（不定形） (10)</button><button class="chip type-chip" data-type="calcination" aria-pressed="false">calcination (8)</button><button class="chip type-chip" data-type="liquefaction" aria-pressed="false">liquefaction (8)</button><button class="chip type-chip" data-type="divination rod" aria-pressed="false">divination rod (4)</button><button class="chip type-chip" data-type="distillation" aria-pressed="false">distillation (2)</button></div>
         <div id="recipe-grid" class="recipe-grid">
     <article id="recipe-distiller" class="recipe-card" data-type="作業台（定形）" data-search="水銀蒸留器 theurgy:distiller 作業台（定形） 鉄インゴット 鉄インゴット copper block 等 鉄インゴット 石 石 石">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:distiller">水銀蒸留器</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="Copper Block 等 (#c:storage_blocks/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_block.png" alt="" loading="lazy"><span class="slot-label">Copper Block 等</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="石 (#c:stones)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (#c:stones)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="石 (#c:stones)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div></div>
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="minecraft:copper_block" title="Copper Block 等 (#c:storage_blocks/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_block.png" alt="" loading="lazy"><span class="slot-label">Copper Block 等</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="minecraft:stone" title="石 (#c:stones)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" data-item-id="minecraft:stone" title="石 (#c:stones)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" data-item-id="minecraft:stone" title="石 (#c:stones)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="水銀蒸留器 (theurgy:distiller)">
+          <div class="slot output" data-item-id="theurgy:distiller" title="水銀蒸留器 (theurgy:distiller)">
             <img class="mc-icon" src="../assets/icons/theurgy/distiller.png" alt="" loading="lazy"><span class="slot-label">水銀蒸留器</span>
           </div>
         </div>
@@ -90,13 +90,13 @@
     <article id="recipe-incubator" class="recipe-card" data-type="作業台（定形）" data-search="錬成器 theurgy:incubator 作業台（定形） 任意の板材 石 任意の板材 金インゴット 金インゴット 金インゴット 石 銅インゴット 石">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:incubator">錬成器</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="石 (#c:stones)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="石 (#c:stones)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="石 (#c:stones)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="minecraft:stone" title="石 (#c:stones)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="minecraft:gold_ingot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" data-item-id="minecraft:gold_ingot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" data-item-id="minecraft:gold_ingot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" data-item-id="minecraft:stone" title="石 (#c:stones)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" data-item-id="minecraft:copper_ingot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" data-item-id="minecraft:stone" title="石 (#c:stones)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="錬成器 (theurgy:incubator)">
+          <div class="slot output" data-item-id="theurgy:incubator" title="錬成器 (theurgy:incubator)">
             <img class="mc-icon" src="../assets/icons/theurgy/incubator.png" alt="" loading="lazy"><span class="slot-label">錬成器</span>
           </div>
         </div>
@@ -104,13 +104,13 @@
     <article id="recipe-copper_wire" class="recipe-card" data-type="作業台（定形）" data-search="水銀の銅導線 theurgy:copper_wire 作業台（定形） 銅インゴット 水銀の欠片 銅インゴット">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:copper_wire">水銀の銅導線 ×10</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="水銀の欠片 (theurgy:mercury_shard)"><img class="mc-icon" src="../assets/icons/theurgy/mercury_shard.png" alt="" loading="lazy"><span class="slot-label">水銀の欠片</span></div><div class="slot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:copper_ingot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" data-item-id="theurgy:mercury_shard" title="水銀の欠片 (theurgy:mercury_shard)"><img class="mc-icon" src="../assets/icons/theurgy/mercury_shard.png" alt="" loading="lazy"><span class="slot-label">水銀の欠片</span></div><div class="slot" data-item-id="minecraft:copper_ingot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="水銀の銅導線 ×10 (theurgy:copper_wire)">
+          <div class="slot output" data-item-id="theurgy:copper_wire" title="水銀の銅導線 ×10 (theurgy:copper_wire)">
             <img class="mc-icon" src="../assets/icons/theurgy/copper_wire.png" alt="" loading="lazy"><span class="slot-label">水銀の銅導線 ×10</span>
           </div>
         </div>
@@ -118,13 +118,13 @@
     <article id="recipe-list_filter" class="recipe-card" data-type="作業台（定形）" data-search="水銀の目録フィルター theurgy:list_filter 作業台（定形） 紙 紙 紙 紙 水銀の欠片 紙 紙 紙 紙">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:list_filter">水銀の目録フィルター ×9</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" title="水銀の欠片 (theurgy:mercury_shard)"><img class="mc-icon" src="../assets/icons/theurgy/mercury_shard.png" alt="" loading="lazy"><span class="slot-label">水銀の欠片</span></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:paper" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" data-item-id="minecraft:paper" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" data-item-id="minecraft:paper" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" data-item-id="minecraft:paper" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" data-item-id="theurgy:mercury_shard" title="水銀の欠片 (theurgy:mercury_shard)"><img class="mc-icon" src="../assets/icons/theurgy/mercury_shard.png" alt="" loading="lazy"><span class="slot-label">水銀の欠片</span></div><div class="slot" data-item-id="minecraft:paper" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" data-item-id="minecraft:paper" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" data-item-id="minecraft:paper" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" data-item-id="minecraft:paper" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="水銀の目録フィルター ×9 (theurgy:list_filter)">
+          <div class="slot output" data-item-id="theurgy:list_filter" title="水銀の目録フィルター ×9 (theurgy:list_filter)">
             <img class="mc-icon" src="../assets/icons/theurgy/list_filter.png" alt="" loading="lazy"><span class="slot-label">水銀の目録フィルター ×9</span>
           </div>
         </div>
@@ -132,13 +132,13 @@
     <article id="recipe-digestion_vat" class="recipe-card" data-type="作業台（定形）" data-search="消化槽 theurgy:digestion_vat 作業台（定形） 塩化アンモニウム結晶 等 金インゴット decorated pot 金インゴット 黄昏の砂岩 等 黄昏の砂岩 等 黄昏の砂岩 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:digestion_vat">消化槽</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="塩化アンモニウム結晶 等 (#c:gems/sal_ammoniac)"><img class="mc-icon" src="../assets/icons/theurgy/sal_ammoniac_crystal.png" alt="" loading="lazy"><span class="slot-label">塩化アンモニウム結晶 等</span></div><div class="slot empty"></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="Decorated Pot (minecraft:decorated_pot)"><img class="mc-icon" src="../assets/icons/minecraft/decorated_pot.png" alt="" loading="lazy"><span class="slot-label">Decorated Pot</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="黄昏の砂岩 等 (#c:sandstone/blocks)"><img class="mc-icon" src="../assets/icons/eternal_starlight/twilight_sandstone.png" alt="" loading="lazy"><span class="slot-label">黄昏の砂岩 等</span></div><div class="slot" title="黄昏の砂岩 等 (#c:sandstone/blocks)"><img class="mc-icon" src="../assets/icons/eternal_starlight/twilight_sandstone.png" alt="" loading="lazy"><span class="slot-label">黄昏の砂岩 等</span></div><div class="slot" title="黄昏の砂岩 等 (#c:sandstone/blocks)"><img class="mc-icon" src="../assets/icons/eternal_starlight/twilight_sandstone.png" alt="" loading="lazy"><span class="slot-label">黄昏の砂岩 等</span></div></div>
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" data-item-id="theurgy:sal_ammoniac_crystal" title="塩化アンモニウム結晶 等 (#c:gems/sal_ammoniac)"><img class="mc-icon" src="../assets/icons/theurgy/sal_ammoniac_crystal.png" alt="" loading="lazy"><span class="slot-label">塩化アンモニウム結晶 等</span></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:gold_ingot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" data-item-id="minecraft:decorated_pot" title="Decorated Pot (minecraft:decorated_pot)"><img class="mc-icon" src="../assets/icons/minecraft/decorated_pot.png" alt="" loading="lazy"><span class="slot-label">Decorated Pot</span></div><div class="slot" data-item-id="minecraft:gold_ingot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" data-item-id="eternal_starlight:twilight_sandstone" title="黄昏の砂岩 等 (#c:sandstone/blocks)"><img class="mc-icon" src="../assets/icons/eternal_starlight/twilight_sandstone.png" alt="" loading="lazy"><span class="slot-label">黄昏の砂岩 等</span></div><div class="slot" data-item-id="eternal_starlight:twilight_sandstone" title="黄昏の砂岩 等 (#c:sandstone/blocks)"><img class="mc-icon" src="../assets/icons/eternal_starlight/twilight_sandstone.png" alt="" loading="lazy"><span class="slot-label">黄昏の砂岩 等</span></div><div class="slot" data-item-id="eternal_starlight:twilight_sandstone" title="黄昏の砂岩 等 (#c:sandstone/blocks)"><img class="mc-icon" src="../assets/icons/eternal_starlight/twilight_sandstone.png" alt="" loading="lazy"><span class="slot-label">黄昏の砂岩 等</span></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="消化槽 (theurgy:digestion_vat)">
+          <div class="slot output" data-item-id="theurgy:digestion_vat" title="消化槽 (theurgy:digestion_vat)">
             <img class="mc-icon" src="../assets/icons/theurgy/digestion_vat.png" alt="" loading="lazy"><span class="slot-label">消化槽</span>
           </div>
         </div>
@@ -146,13 +146,13 @@
     <article id="recipe-mercurial_wand" class="recipe-card" data-type="作業台（定形）" data-search="水銀の導杖 theurgy:mercurial_wand 作業台（定形） 棒 水銀の欠片 銅インゴット 棒 棒">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:mercurial_wand">水銀の導杖</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" title="水銀の欠片 (theurgy:mercury_shard)"><img class="mc-icon" src="../assets/icons/theurgy/mercury_shard.png" alt="" loading="lazy"><span class="slot-label">水銀の欠片</span></div><div class="slot empty"></div><div class="slot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" data-item-id="minecraft:stick" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" data-item-id="theurgy:mercury_shard" title="水銀の欠片 (theurgy:mercury_shard)"><img class="mc-icon" src="../assets/icons/theurgy/mercury_shard.png" alt="" loading="lazy"><span class="slot-label">水銀の欠片</span></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:copper_ingot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" data-item-id="minecraft:stick" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" data-item-id="minecraft:stick" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="水銀の導杖 (theurgy:mercurial_wand)">
+          <div class="slot output" data-item-id="theurgy:mercurial_wand" title="水銀の導杖 (theurgy:mercurial_wand)">
             <img class="mc-icon" src="../assets/icons/theurgy/mercurial_wand.png" alt="" loading="lazy"><span class="slot-label">水銀の導杖</span>
           </div>
         </div>
@@ -160,13 +160,13 @@
     <article id="recipe-attribute_filter" class="recipe-card" data-type="作業台（定形）" data-search="水銀の属性フィルター theurgy:attribute_filter 作業台（定形） 紙 羽根 紙 紙 水銀の欠片 紙 紙 紙 紙">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:attribute_filter">水銀の属性フィルター ×9</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" title="羽根 (minecraft:feather)"><img class="mc-icon" src="../assets/icons/minecraft/feather.png" alt="" loading="lazy"><span class="slot-label">羽根</span></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" title="水銀の欠片 (theurgy:mercury_shard)"><img class="mc-icon" src="../assets/icons/theurgy/mercury_shard.png" alt="" loading="lazy"><span class="slot-label">水銀の欠片</span></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:paper" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" data-item-id="minecraft:feather" title="羽根 (minecraft:feather)"><img class="mc-icon" src="../assets/icons/minecraft/feather.png" alt="" loading="lazy"><span class="slot-label">羽根</span></div><div class="slot" data-item-id="minecraft:paper" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" data-item-id="minecraft:paper" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" data-item-id="theurgy:mercury_shard" title="水銀の欠片 (theurgy:mercury_shard)"><img class="mc-icon" src="../assets/icons/theurgy/mercury_shard.png" alt="" loading="lazy"><span class="slot-label">水銀の欠片</span></div><div class="slot" data-item-id="minecraft:paper" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" data-item-id="minecraft:paper" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" data-item-id="minecraft:paper" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div><div class="slot" data-item-id="minecraft:paper" title="紙 (minecraft:paper)"><img class="mc-icon" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span class="slot-label">紙</span></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="水銀の属性フィルター ×9 (theurgy:attribute_filter)">
+          <div class="slot output" data-item-id="theurgy:attribute_filter" title="水銀の属性フィルター ×9 (theurgy:attribute_filter)">
             <img class="mc-icon" src="../assets/icons/theurgy/attribute_filter.png" alt="" loading="lazy"><span class="slot-label">水銀の属性フィルター ×9</span>
           </div>
         </div>
@@ -174,13 +174,13 @@
     <article id="recipe-calcination_oven" class="recipe-card" data-type="作業台（定形）" data-search="煆焼炉 theurgy:calcination_oven 作業台（定形） 鉄インゴット 鉄インゴット copper block 等 鉄インゴット 鉄インゴット">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:calcination_oven">煆焼炉</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="Copper Block 等 (#c:storage_blocks/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_block.png" alt="" loading="lazy"><span class="slot-label">Copper Block 等</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div></div>
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="minecraft:copper_block" title="Copper Block 等 (#c:storage_blocks/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_block.png" alt="" loading="lazy"><span class="slot-label">Copper Block 等</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="煆焼炉 (theurgy:calcination_oven)">
+          <div class="slot output" data-item-id="theurgy:calcination_oven" title="煆焼炉 (theurgy:calcination_oven)">
             <img class="mc-icon" src="../assets/icons/theurgy/calcination_oven.png" alt="" loading="lazy"><span class="slot-label">煆焼炉</span>
           </div>
         </div>
@@ -188,13 +188,13 @@
     <article id="recipe-fermentation_vat" class="recipe-card" data-type="作業台（定形）" data-search="発酵槽 theurgy:fermentation_vat 作業台（定形） 銅インゴット 錬金硫黄%s 等 銅インゴット 銅インゴット %s樽 等 銅インゴット 銅インゴット copper block 等 銅インゴット">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:fermentation_vat">発酵槽</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="錬金硫黄%s 等 (#theurgy:alchemical_sulfurs)"><span class="slot-label">錬金硫黄%s 等</span></div><div class="slot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="%s樽 等 (#c:barrels/wooden)"><span class="slot-label">%s樽 等</span></div><div class="slot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" title="Copper Block 等 (#c:storage_blocks/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_block.png" alt="" loading="lazy"><span class="slot-label">Copper Block 等</span></div><div class="slot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:copper_ingot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" data-item-id="theurgy:alchemical_sulfur_rotten_flesh" title="錬金硫黄%s 等 (#theurgy:alchemical_sulfurs)"><span class="slot-label">錬金硫黄%s 等</span></div><div class="slot" data-item-id="minecraft:copper_ingot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" data-item-id="minecraft:copper_ingot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" data-item-id="sophisticatedstorage:barrel" title="%s樽 等 (#c:barrels/wooden)"><span class="slot-label">%s樽 等</span></div><div class="slot" data-item-id="minecraft:copper_ingot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" data-item-id="minecraft:copper_ingot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" data-item-id="minecraft:copper_block" title="Copper Block 等 (#c:storage_blocks/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_block.png" alt="" loading="lazy"><span class="slot-label">Copper Block 等</span></div><div class="slot" data-item-id="minecraft:copper_ingot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="発酵槽 (theurgy:fermentation_vat)">
+          <div class="slot output" data-item-id="theurgy:fermentation_vat" title="発酵槽 (theurgy:fermentation_vat)">
             <img class="mc-icon" src="../assets/icons/theurgy/fermentation_vat.png" alt="" loading="lazy"><span class="slot-label">発酵槽</span>
           </div>
         </div>
@@ -202,13 +202,13 @@
     <article id="recipe-mercury_catalyst" class="recipe-card" data-type="作業台（定形）" data-search="水銀触媒 theurgy:mercury_catalyst 作業台（定形） 鉄インゴット 水銀の欠片 等 鉄インゴット 金インゴット quartz block 金インゴット 鉄インゴット 金インゴット 鉄インゴット">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:mercury_catalyst">水銀触媒</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="水銀の欠片 等 (#theurgy:alchemical_mercuries)"><img class="mc-icon" src="../assets/icons/theurgy/mercury_shard.png" alt="" loading="lazy"><span class="slot-label">水銀の欠片 等</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="Quartz Block (minecraft:quartz_block)"><img class="mc-icon" src="../assets/icons/minecraft/quartz_block.png" alt="" loading="lazy"><span class="slot-label">Quartz Block</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="theurgy:mercury_shard" title="水銀の欠片 等 (#theurgy:alchemical_mercuries)"><img class="mc-icon" src="../assets/icons/theurgy/mercury_shard.png" alt="" loading="lazy"><span class="slot-label">水銀の欠片 等</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="minecraft:gold_ingot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" data-item-id="minecraft:quartz_block" title="Quartz Block (minecraft:quartz_block)"><img class="mc-icon" src="../assets/icons/minecraft/quartz_block.png" alt="" loading="lazy"><span class="slot-label">Quartz Block</span></div><div class="slot" data-item-id="minecraft:gold_ingot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="minecraft:gold_ingot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="水銀触媒 (theurgy:mercury_catalyst)">
+          <div class="slot output" data-item-id="theurgy:mercury_catalyst" title="水銀触媒 (theurgy:mercury_catalyst)">
             <img class="mc-icon" src="../assets/icons/theurgy/mercury_catalyst.png" alt="" loading="lazy"><span class="slot-label">水銀触媒</span>
           </div>
         </div>
@@ -216,13 +216,13 @@
     <article id="recipe-divination_rod_t1" class="recipe-card" data-type="作業台（定形）" data-search="ガラスの探鉱杖 theurgy:divination_rod_t1 作業台（定形） ガラスブロック 棒 棒 ガラスブロック 棒">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:divination_rod_t1">ガラスの探鉱杖</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" data-item-id="minecraft:glass" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" data-item-id="minecraft:stick" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:stick" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" data-item-id="minecraft:glass" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" data-item-id="minecraft:stick" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="ガラスの探鉱杖 (theurgy:divination_rod_t1)">
+          <div class="slot output" data-item-id="theurgy:divination_rod_t1" title="ガラスの探鉱杖 (theurgy:divination_rod_t1)">
             <img class="mc-icon" src="../assets/icons/theurgy/divination_rod_t1.png" alt="" loading="lazy"><span class="slot-label">ガラスの探鉱杖</span>
           </div>
         </div>
@@ -230,13 +230,13 @@
     <article id="recipe-divination_rod_t2" class="recipe-card" data-type="作業台（定形）" data-search="鉄の探鉱杖 theurgy:divination_rod_t2 作業台（定形） ガラスブロック 金塊 アメジスト ガラスブロック 棒">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:divination_rod_t2">鉄の探鉱杖</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot empty"></div><div class="slot" title="アメジスト (#c:gems/amethyst)"><img class="mc-icon" src="../assets/icons/minecraft/amethyst_shard.png" alt="" loading="lazy"><span class="slot-label">アメジスト</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" data-item-id="minecraft:glass" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" data-item-id="minecraft:gold_nugget" title="金塊 (#c:nuggets/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_nugget.png" alt="" loading="lazy"><span class="slot-label">金塊</span></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:amethyst_shard" title="アメジスト (#c:gems/amethyst)"><img class="mc-icon" src="../assets/icons/minecraft/amethyst_shard.png" alt="" loading="lazy"><span class="slot-label">アメジスト</span></div><div class="slot" data-item-id="minecraft:glass" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" data-item-id="minecraft:stick" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="鉄の探鉱杖 (theurgy:divination_rod_t2)">
+          <div class="slot output" data-item-id="theurgy:divination_rod_t2" title="鉄の探鉱杖 (theurgy:divination_rod_t2)">
             <img class="mc-icon" src="../assets/icons/theurgy/divination_rod_t2.png" alt="" loading="lazy"><span class="slot-label">鉄の探鉱杖</span>
           </div>
         </div>
@@ -244,819 +244,833 @@
     <article id="recipe-divination_rod_t3" class="recipe-card" data-type="作業台（定形）" data-search="ダイヤモンドの探鉱杖 theurgy:divination_rod_t3 作業台（定形） ガラスブロック ダイヤモンド クォーツ ガラスブロック アメジスト">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:divination_rod_t3">ダイヤモンドの探鉱杖</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="ダイヤモンド (#c:gems/diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot empty"></div><div class="slot" title="クォーツ (#c:gems/quartz)"><img class="mc-icon" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span class="slot-label">クォーツ</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="アメジスト (#c:gems/amethyst)"><img class="mc-icon" src="../assets/icons/minecraft/amethyst_shard.png" alt="" loading="lazy"><span class="slot-label">アメジスト</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" data-item-id="minecraft:glass" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" data-item-id="minecraft:diamond" title="ダイヤモンド (#c:gems/diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:quartz" title="クォーツ (#c:gems/quartz)"><img class="mc-icon" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span class="slot-label">クォーツ</span></div><div class="slot" data-item-id="minecraft:glass" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" data-item-id="minecraft:amethyst_shard" title="アメジスト (#c:gems/amethyst)"><img class="mc-icon" src="../assets/icons/minecraft/amethyst_shard.png" alt="" loading="lazy"><span class="slot-label">アメジスト</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="ダイヤモンドの探鉱杖 (theurgy:divination_rod_t3)">
+          <div class="slot output" data-item-id="theurgy:divination_rod_t3" title="ダイヤモンドの探鉱杖 (theurgy:divination_rod_t3)">
             <img class="mc-icon" src="../assets/icons/theurgy/divination_rod_t3.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンドの探鉱杖</span>
           </div>
         </div>
     </article>
-    <article id="recipe-lava_bucket" class="recipe-card" data-type="作業台（不定形）" data-search="溶岩バケツ minecraft:lava_bucket 作業台（不定形） 結晶化した溶岩 バケツ">
+    <article id="recipe-divination_rod_t4" class="recipe-card" data-type="作業台（定形）" data-search="ネザライトの探鉱杖 theurgy:divination_rod_t4 作業台（定形） ガラスブロック #ores/netherite scrap ブレイズロッド ガラスブロック アメジスト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="theurgy:divination_rod_t4">ネザライトの探鉱杖</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" data-item-id="minecraft:glass" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" data-item-id="#c:ores/netherite_scrap" title="#ores/netherite scrap (#c:ores/netherite_scrap)"><span class="slot-label">#ores/netherite scrap</span></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:blaze_rod" title="ブレイズロッド (#c:rods/blaze)"><img class="mc-icon" src="../assets/icons/minecraft/blaze_rod.png" alt="" loading="lazy"><span class="slot-label">ブレイズロッド</span></div><div class="slot" data-item-id="minecraft:glass" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" data-item-id="minecraft:amethyst_shard" title="アメジスト (#c:gems/amethyst)"><img class="mc-icon" src="../assets/icons/minecraft/amethyst_shard.png" alt="" loading="lazy"><span class="slot-label">アメジスト</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="theurgy:divination_rod_t4" title="ネザライトの探鉱杖 (theurgy:divination_rod_t4)">
+            <img class="mc-icon" src="../assets/icons/theurgy/divination_rod_t4.png" alt="" loading="lazy"><span class="slot-label">ネザライトの探鉱杖</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-sal_ammoniac_tank" class="recipe-card" data-type="作業台（定形）" data-search="塩化アンモニウムタンク theurgy:sal_ammoniac_tank 作業台（定形） 鉄インゴット 銅インゴット 鉄インゴット 鉄インゴット 銅インゴット 鉄インゴット 棒 銅インゴット 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="theurgy:sal_ammoniac_tank">塩化アンモニウムタンク</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="minecraft:copper_ingot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="minecraft:copper_ingot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="minecraft:stick" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" data-item-id="minecraft:copper_ingot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" data-item-id="minecraft:stick" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="theurgy:sal_ammoniac_tank" title="塩化アンモニウムタンク (theurgy:sal_ammoniac_tank)">
+            <img class="mc-icon" src="../assets/icons/theurgy/sal_ammoniac_tank.png" alt="" loading="lazy"><span class="slot-label">塩化アンモニウムタンク</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-pyromantic_brazier" class="recipe-card" data-type="作業台（定形）" data-search="焦熱の火鉢 theurgy:pyromantic_brazier 作業台（定形） 銅インゴット 銅インゴット 銅インゴット 銅インゴット 石 銅インゴット 石 石 石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="theurgy:pyromantic_brazier">焦熱の火鉢</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:copper_ingot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" data-item-id="minecraft:copper_ingot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" data-item-id="minecraft:copper_ingot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" data-item-id="minecraft:copper_ingot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" data-item-id="minecraft:stone" title="石 (#c:stones)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" data-item-id="minecraft:copper_ingot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" data-item-id="minecraft:stone" title="石 (#c:stones)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" data-item-id="minecraft:stone" title="石 (#c:stones)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" data-item-id="minecraft:stone" title="石 (#c:stones)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="theurgy:pyromantic_brazier" title="焦熱の火鉢 (theurgy:pyromantic_brazier)">
+            <img class="mc-icon" src="../assets/icons/theurgy/pyromantic_brazier.png" alt="" loading="lazy"><span class="slot-label">焦熱の火鉢</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-lava_bucket" class="recipe-card" data-type="作業台（不定形）" data-search="溶岩バケツ minecraft:lava_bucket 作業台（不定形） 結晶化した溶岩 バケツ 溶岩バケツ">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:lava_bucket">溶岩バケツ</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="theurgy:crystallized_lava"><img class="mc-icon-sm" src="../assets/icons/theurgy/crystallized_lava.png" alt="" loading="lazy"><span>結晶化した溶岩</span></span><span class="item-pill" title="minecraft:bucket"><img class="mc-icon-sm" src="../assets/icons/minecraft/bucket.png" alt="" loading="lazy"><span>バケツ</span></span>
+          <span class="item-pill" data-item-id="theurgy:crystallized_lava" title="結晶化した溶岩 (theurgy:crystallized_lava)"><img class="mc-icon-sm" src="../assets/icons/theurgy/crystallized_lava.png" alt="" loading="lazy"><span>結晶化した溶岩</span></span><span class="item-pill" data-item-id="minecraft:bucket" title="バケツ (minecraft:bucket)"><img class="mc-icon-sm" src="../assets/icons/minecraft/bucket.png" alt="" loading="lazy"><span>バケツ</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:lava_bucket"><img class="mc-icon-sm" src="../assets/icons/minecraft/lava_bucket.png" alt="" loading="lazy"><span>溶岩バケツ</span></span>
+          <span class="item-pill out" data-item-id="minecraft:lava_bucket" title="溶岩バケツ (minecraft:lava_bucket)"><img class="mc-icon-sm" src="../assets/icons/minecraft/lava_bucket.png" alt="" loading="lazy"><span>溶岩バケツ</span></span>
         </div>
     </article>
-    <article id="recipe-mercury_shard" class="recipe-card" data-type="作業台（不定形）" data-search="水銀の欠片 theurgy:mercury_shard 作業台（不定形） 水銀の結晶">
+    <article id="recipe-mercury_shard" class="recipe-card" data-type="作業台（不定形）" data-search="水銀の欠片 theurgy:mercury_shard 作業台（不定形） 水銀の結晶 水銀の欠片 ×4">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:mercury_shard">水銀の欠片 ×4</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="theurgy:mercury_crystal"><img class="mc-icon-sm" src="../assets/icons/theurgy/mercury_crystal.png" alt="" loading="lazy"><span>水銀の結晶</span></span>
+          <span class="item-pill" data-item-id="theurgy:mercury_crystal" title="水銀の結晶 (theurgy:mercury_crystal)"><img class="mc-icon-sm" src="../assets/icons/theurgy/mercury_crystal.png" alt="" loading="lazy"><span>水銀の結晶</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:mercury_shard"><img class="mc-icon-sm" src="../assets/icons/theurgy/mercury_shard.png" alt="" loading="lazy"><span>水銀の欠片 ×4</span></span>
+          <span class="item-pill out" data-item-id="theurgy:mercury_shard" title="水銀の欠片 ×4 (theurgy:mercury_shard)"><img class="mc-icon-sm" src="../assets/icons/theurgy/mercury_shard.png" alt="" loading="lazy"><span>水銀の欠片 ×4</span></span>
         </div>
     </article>
-    <article id="recipe-water_bucket" class="recipe-card" data-type="作業台（不定形）" data-search="水入りバケツ minecraft:water_bucket 作業台（不定形） 結晶化した水 バケツ">
+    <article id="recipe-water_bucket" class="recipe-card" data-type="作業台（不定形）" data-search="水入りバケツ minecraft:water_bucket 作業台（不定形） 結晶化した水 バケツ 水入りバケツ">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:water_bucket">水入りバケツ</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="theurgy:crystallized_water"><img class="mc-icon-sm" src="../assets/icons/theurgy/crystallized_water.png" alt="" loading="lazy"><span>結晶化した水</span></span><span class="item-pill" title="minecraft:bucket"><img class="mc-icon-sm" src="../assets/icons/minecraft/bucket.png" alt="" loading="lazy"><span>バケツ</span></span>
+          <span class="item-pill" data-item-id="theurgy:crystallized_water" title="結晶化した水 (theurgy:crystallized_water)"><img class="mc-icon-sm" src="../assets/icons/theurgy/crystallized_water.png" alt="" loading="lazy"><span>結晶化した水</span></span><span class="item-pill" data-item-id="minecraft:bucket" title="バケツ (minecraft:bucket)"><img class="mc-icon-sm" src="../assets/icons/minecraft/bucket.png" alt="" loading="lazy"><span>バケツ</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:water_bucket"><img class="mc-icon-sm" src="../assets/icons/minecraft/water_bucket.png" alt="" loading="lazy"><span>水入りバケツ</span></span>
+          <span class="item-pill out" data-item-id="minecraft:water_bucket" title="水入りバケツ (minecraft:water_bucket)"><img class="mc-icon-sm" src="../assets/icons/minecraft/water_bucket.png" alt="" loading="lazy"><span>水入りバケツ</span></span>
         </div>
     </article>
-    <article id="recipe-modonomicon" class="recipe-card" data-type="作業台（不定形）" data-search="モドノミコン modonomicon:modonomicon 作業台（不定形） 本 #sands ×2">
+    <article id="recipe-modonomicon" class="recipe-card" data-type="作業台（不定形）" data-search="モドノミコン modonomicon:modonomicon 作業台（不定形） 本 レッドストーンの砂 等 モドノミコン">
       <div class="recipe-head">
         <span class="recipe-result-name" title="modonomicon:modonomicon">モドノミコン</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:book"><img class="mc-icon-sm" src="../assets/icons/minecraft/book.png" alt="" loading="lazy"><span>本</span></span><span class="item-pill" title="#c:sands"><img class="mc-icon-sm" src="../assets/icons/spectrum/redstone_sand.png" alt="" loading="lazy"><span>#sands ×2</span></span>
+          <span class="item-pill" data-item-id="minecraft:book" title="本 (minecraft:book)"><img class="mc-icon-sm" src="../assets/icons/minecraft/book.png" alt="" loading="lazy"><span>本</span></span><span class="item-pill" data-item-id="spectrum:redstone_sand" title="レッドストーンの砂 等 (#c:sands)"><img class="mc-icon-sm" src="../assets/icons/spectrum/redstone_sand.png" alt="" loading="lazy"><span>レッドストーンの砂 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="modonomicon:modonomicon"><span>モドノミコン</span></span>
+          <span class="item-pill out" data-item-id="modonomicon:modonomicon" title="モドノミコン (modonomicon:modonomicon)"><span>モドノミコン</span></span>
         </div>
     </article>
-    <article id="recipe-mercury_crystal" class="recipe-card" data-type="作業台（不定形）" data-search="水銀の結晶 theurgy:mercury_crystal 作業台（不定形） 水銀の欠片 ×4">
+    <article id="recipe-mercury_crystal" class="recipe-card" data-type="作業台（不定形）" data-search="水銀の結晶 theurgy:mercury_crystal 作業台（不定形） 水銀の欠片 ×4 水銀の結晶">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:mercury_crystal">水銀の結晶</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="theurgy:mercury_shard"><img class="mc-icon-sm" src="../assets/icons/theurgy/mercury_shard.png" alt="" loading="lazy"><span>水銀の欠片 ×4</span></span>
+          <span class="item-pill" data-item-id="theurgy:mercury_shard" title="水銀の欠片 ×4 (theurgy:mercury_shard)"><img class="mc-icon-sm" src="../assets/icons/theurgy/mercury_shard.png" alt="" loading="lazy"><span>水銀の欠片 ×4</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:mercury_crystal"><img class="mc-icon-sm" src="../assets/icons/theurgy/mercury_crystal.png" alt="" loading="lazy"><span>水銀の結晶</span></span>
+          <span class="item-pill out" data-item-id="theurgy:mercury_crystal" title="水銀の結晶 (theurgy:mercury_crystal)"><img class="mc-icon-sm" src="../assets/icons/theurgy/mercury_crystal.png" alt="" loading="lazy"><span>水銀の結晶</span></span>
         </div>
     </article>
-    <article id="recipe-crystallized_lava" class="recipe-card" data-type="作業台（不定形）" data-search="結晶化した溶岩 theurgy:crystallized_lava 作業台（不定形） #alchemical salts 溶岩バケツ">
+    <article id="recipe-crystallized_lava" class="recipe-card" data-type="作業台（不定形）" data-search="結晶化した溶岩 theurgy:crystallized_lava 作業台（不定形） 錬金塩%s 等 溶岩バケツ 結晶化した溶岩">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:crystallized_lava">結晶化した溶岩</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#theurgy:alchemical_salts"><img class="mc-icon-sm" src="../assets/icons/theurgy/alchemical_salt_strata.png" alt="" loading="lazy"><span>#alchemical salts</span></span><span class="item-pill" title="minecraft:lava_bucket"><img class="mc-icon-sm" src="../assets/icons/minecraft/lava_bucket.png" alt="" loading="lazy"><span>溶岩バケツ</span></span>
+          <span class="item-pill" data-item-id="theurgy:alchemical_salt_strata" title="錬金塩%s 等 (#theurgy:alchemical_salts)"><img class="mc-icon-sm" src="../assets/icons/theurgy/alchemical_salt_strata.png" alt="" loading="lazy"><span>錬金塩%s 等</span></span><span class="item-pill" data-item-id="minecraft:lava_bucket" title="溶岩バケツ (minecraft:lava_bucket)"><img class="mc-icon-sm" src="../assets/icons/minecraft/lava_bucket.png" alt="" loading="lazy"><span>溶岩バケツ</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:crystallized_lava"><img class="mc-icon-sm" src="../assets/icons/theurgy/crystallized_lava.png" alt="" loading="lazy"><span>結晶化した溶岩</span></span>
+          <span class="item-pill out" data-item-id="theurgy:crystallized_lava" title="結晶化した溶岩 (theurgy:crystallized_lava)"><img class="mc-icon-sm" src="../assets/icons/theurgy/crystallized_lava.png" alt="" loading="lazy"><span>結晶化した溶岩</span></span>
         </div>
     </article>
-    <article id="recipe-crystallized_water" class="recipe-card" data-type="作業台（不定形）" data-search="結晶化した水 theurgy:crystallized_water 作業台（不定形） #alchemical salts 水入りバケツ">
+    <article id="recipe-crystallized_water" class="recipe-card" data-type="作業台（不定形）" data-search="結晶化した水 theurgy:crystallized_water 作業台（不定形） 錬金塩%s 等 水入りバケツ 結晶化した水">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:crystallized_water">結晶化した水</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#theurgy:alchemical_salts"><img class="mc-icon-sm" src="../assets/icons/theurgy/alchemical_salt_strata.png" alt="" loading="lazy"><span>#alchemical salts</span></span><span class="item-pill" title="minecraft:water_bucket"><img class="mc-icon-sm" src="../assets/icons/minecraft/water_bucket.png" alt="" loading="lazy"><span>水入りバケツ</span></span>
+          <span class="item-pill" data-item-id="theurgy:alchemical_salt_strata" title="錬金塩%s 等 (#theurgy:alchemical_salts)"><img class="mc-icon-sm" src="../assets/icons/theurgy/alchemical_salt_strata.png" alt="" loading="lazy"><span>錬金塩%s 等</span></span><span class="item-pill" data-item-id="minecraft:water_bucket" title="水入りバケツ (minecraft:water_bucket)"><img class="mc-icon-sm" src="../assets/icons/minecraft/water_bucket.png" alt="" loading="lazy"><span>水入りバケツ</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:crystallized_water"><img class="mc-icon-sm" src="../assets/icons/theurgy/crystallized_water.png" alt="" loading="lazy"><span>結晶化した水</span></span>
+          <span class="item-pill out" data-item-id="theurgy:crystallized_water" title="結晶化した水 (theurgy:crystallized_water)"><img class="mc-icon-sm" src="../assets/icons/theurgy/crystallized_water.png" alt="" loading="lazy"><span>結晶化した水</span></span>
         </div>
     </article>
-    <article id="recipe-sal_ammoniac_crystal" class="recipe-card" data-type="作業台（不定形）" data-search="塩化アンモニウム結晶 theurgy:sal_ammoniac_crystal 作業台（不定形） 塩化アンモニウム入りバケツ">
+    <article id="recipe-sal_ammoniac_crystal" class="recipe-card" data-type="作業台（不定形）" data-search="塩化アンモニウム結晶 theurgy:sal_ammoniac_crystal 作業台（不定形） 塩化アンモニウム入りバケツ 塩化アンモニウム結晶">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:sal_ammoniac_crystal">塩化アンモニウム結晶</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="theurgy:sal_ammoniac_bucket"><span>塩化アンモニウム入りバケツ</span></span>
+          <span class="item-pill" data-item-id="theurgy:sal_ammoniac_bucket" title="塩化アンモニウム入りバケツ (theurgy:sal_ammoniac_bucket)"><span>塩化アンモニウム入りバケツ</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:sal_ammoniac_crystal"><img class="mc-icon-sm" src="../assets/icons/theurgy/sal_ammoniac_crystal.png" alt="" loading="lazy"><span>塩化アンモニウム結晶</span></span>
+          <span class="item-pill out" data-item-id="theurgy:sal_ammoniac_crystal" title="塩化アンモニウム結晶 (theurgy:sal_ammoniac_crystal)"><img class="mc-icon-sm" src="../assets/icons/theurgy/sal_ammoniac_crystal.png" alt="" loading="lazy"><span>塩化アンモニウム結晶</span></span>
         </div>
     </article>
-    <article id="recipe-logistics_item_inserter" class="recipe-card" data-type="作業台（不定形）" data-search="水銀のアイテム搬入器 theurgy:logistics_item_inserter 作業台（不定形） 水銀のアイテム搬出器">
+    <article id="recipe-logistics_item_inserter" class="recipe-card" data-type="作業台（不定形）" data-search="水銀のアイテム搬入器 theurgy:logistics_item_inserter 作業台（不定形） 水銀のアイテム搬出器 水銀のアイテム搬入器">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:logistics_item_inserter">水銀のアイテム搬入器</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="theurgy:logistics_item_extractor"><img class="mc-icon-sm" src="../assets/icons/theurgy/logistics_item_extractor.png" alt="" loading="lazy"><span>水銀のアイテム搬出器</span></span>
+          <span class="item-pill" data-item-id="theurgy:logistics_item_extractor" title="水銀のアイテム搬出器 (theurgy:logistics_item_extractor)"><img class="mc-icon-sm" src="../assets/icons/theurgy/logistics_item_extractor.png" alt="" loading="lazy"><span>水銀のアイテム搬出器</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:logistics_item_inserter"><img class="mc-icon-sm" src="../assets/icons/theurgy/logistics_item_inserter.png" alt="" loading="lazy"><span>水銀のアイテム搬入器</span></span>
+          <span class="item-pill out" data-item-id="theurgy:logistics_item_inserter" title="水銀のアイテム搬入器 (theurgy:logistics_item_inserter)"><img class="mc-icon-sm" src="../assets/icons/theurgy/logistics_item_inserter.png" alt="" loading="lazy"><span>水銀のアイテム搬入器</span></span>
         </div>
     </article>
-    <article id="recipe-logistics_item_extractor" class="recipe-card" data-type="作業台（不定形）" data-search="水銀のアイテム搬出器 theurgy:logistics_item_extractor 作業台（不定形） 水銀のアイテム搬入器">
+    <article id="recipe-logistics_item_extractor" class="recipe-card" data-type="作業台（不定形）" data-search="水銀のアイテム搬出器 theurgy:logistics_item_extractor 作業台（不定形） 水銀のアイテム搬入器 水銀のアイテム搬出器">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:logistics_item_extractor">水銀のアイテム搬出器</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="theurgy:logistics_item_inserter"><img class="mc-icon-sm" src="../assets/icons/theurgy/logistics_item_inserter.png" alt="" loading="lazy"><span>水銀のアイテム搬入器</span></span>
+          <span class="item-pill" data-item-id="theurgy:logistics_item_inserter" title="水銀のアイテム搬入器 (theurgy:logistics_item_inserter)"><img class="mc-icon-sm" src="../assets/icons/theurgy/logistics_item_inserter.png" alt="" loading="lazy"><span>水銀のアイテム搬入器</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:logistics_item_extractor"><img class="mc-icon-sm" src="../assets/icons/theurgy/logistics_item_extractor.png" alt="" loading="lazy"><span>水銀のアイテム搬出器</span></span>
+          <span class="item-pill out" data-item-id="theurgy:logistics_item_extractor" title="水銀のアイテム搬出器 (theurgy:logistics_item_extractor)"><img class="mc-icon-sm" src="../assets/icons/theurgy/logistics_item_extractor.png" alt="" loading="lazy"><span>水銀のアイテム搬出器</span></span>
         </div>
     </article>
-    <article id="recipe-alchemical_salt_plant" class="recipe-card" data-type="calcination" data-search="錬金塩%s theurgy:alchemical_salt_plant calcination #saplings">
+    <article id="recipe-alchemical_salt_plant" class="recipe-card" data-type="calcination" data-search="錬金塩%s theurgy:alchemical_salt_plant calcination oak sapling 等 錬金塩%s">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:alchemical_salt_plant">錬金塩%s</span>
-        <span class="badge">calcination</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">calcination</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#minecraft:saplings"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_sapling.png" alt="" loading="lazy"><span>#saplings</span></span>
+          <span class="item-pill" data-item-id="minecraft:oak_sapling" title="Oak Sapling 等 (#minecraft:saplings)"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_sapling.png" alt="" loading="lazy"><span>Oak Sapling 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:alchemical_salt_plant"><img class="mc-icon-sm" src="../assets/icons/theurgy/alchemical_salt_plant.png" alt="" loading="lazy"><span>錬金塩%s</span></span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_salt_plant" title="錬金塩%s (theurgy:alchemical_salt_plant)"><img class="mc-icon-sm" src="../assets/icons/theurgy/alchemical_salt_plant.png" alt="" loading="lazy"><span>錬金塩%s</span></span>
         </div>
     </article>
-    <article id="recipe-alchemical_salt_plant-2" class="recipe-card" data-type="calcination" data-search="錬金塩%s theurgy:alchemical_salt_plant calcination #crops">
+    <article id="recipe-alchemical_salt_plant-2" class="recipe-card" data-type="calcination" data-search="錬金塩%s theurgy:alchemical_salt_plant calcination メイジブルーム 等 錬金塩%s">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:alchemical_salt_plant">錬金塩%s</span>
-        <span class="badge">calcination</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">calcination</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:crops"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/magebloom.png" alt="" loading="lazy"><span>#crops</span></span>
+          <span class="item-pill" data-item-id="ars_nouveau:magebloom" title="メイジブルーム 等 (#c:crops)"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/magebloom.png" alt="" loading="lazy"><span>メイジブルーム 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:alchemical_salt_plant"><img class="mc-icon-sm" src="../assets/icons/theurgy/alchemical_salt_plant.png" alt="" loading="lazy"><span>錬金塩%s</span></span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_salt_plant" title="錬金塩%s (theurgy:alchemical_salt_plant)"><img class="mc-icon-sm" src="../assets/icons/theurgy/alchemical_salt_plant.png" alt="" loading="lazy"><span>錬金塩%s</span></span>
         </div>
     </article>
-    <article id="recipe-alchemical_salt_plant-3" class="recipe-card" data-type="calcination" data-search="錬金塩%s theurgy:alchemical_salt_plant calcination #leaves">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="theurgy:alchemical_salt_plant">錬金塩%s</span>
-        <span class="badge">calcination</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="#minecraft:leaves"><img class="mc-icon-sm" src="../assets/icons/minecraft/jungle_leaves.png" alt="" loading="lazy"><span>#leaves</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:alchemical_salt_plant"><img class="mc-icon-sm" src="../assets/icons/theurgy/alchemical_salt_plant.png" alt="" loading="lazy"><span>錬金塩%s</span></span>
-        </div>
-    </article>
-    <article id="recipe-alchemical_salt_plant-4" class="recipe-card" data-type="calcination" data-search="錬金塩%s theurgy:alchemical_salt_plant calcination 任意の原木">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="theurgy:alchemical_salt_plant">錬金塩%s</span>
-        <span class="badge">calcination</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="#minecraft:logs"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_log.png" alt="" loading="lazy"><span>任意の原木</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:alchemical_salt_plant"><img class="mc-icon-sm" src="../assets/icons/theurgy/alchemical_salt_plant.png" alt="" loading="lazy"><span>錬金塩%s</span></span>
-        </div>
-    </article>
-    <article id="recipe-alchemical_salt_strata" class="recipe-card" data-type="calcination" data-search="錬金塩%s theurgy:alchemical_salt_strata calcination 結晶化した水">
+    <article id="recipe-alchemical_salt_strata" class="recipe-card" data-type="calcination" data-search="錬金塩%s theurgy:alchemical_salt_strata calcination 結晶化した水 錬金塩%s ×4">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:alchemical_salt_strata">錬金塩%s ×4</span>
-        <span class="badge">calcination</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">calcination</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="theurgy:crystallized_water"><img class="mc-icon-sm" src="../assets/icons/theurgy/crystallized_water.png" alt="" loading="lazy"><span>結晶化した水</span></span>
+          <span class="item-pill" data-item-id="theurgy:crystallized_water" title="結晶化した水 (theurgy:crystallized_water)"><img class="mc-icon-sm" src="../assets/icons/theurgy/crystallized_water.png" alt="" loading="lazy"><span>結晶化した水</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:alchemical_salt_strata"><img class="mc-icon-sm" src="../assets/icons/theurgy/alchemical_salt_strata.png" alt="" loading="lazy"><span>錬金塩%s ×4</span></span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_salt_strata" title="錬金塩%s ×4 (theurgy:alchemical_salt_strata)"><img class="mc-icon-sm" src="../assets/icons/theurgy/alchemical_salt_strata.png" alt="" loading="lazy"><span>錬金塩%s ×4</span></span>
         </div>
     </article>
-    <article id="recipe-alchemical_salt_strata-2" class="recipe-card" data-type="calcination" data-search="錬金塩%s theurgy:alchemical_salt_strata calcination clay">
+    <article id="recipe-alchemical_salt_strata-2" class="recipe-card" data-type="calcination" data-search="錬金塩%s theurgy:alchemical_salt_strata calcination clay 錬金塩%s ×4">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:alchemical_salt_strata">錬金塩%s ×4</span>
-        <span class="badge">calcination</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">calcination</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:clay"><img class="mc-icon-sm" src="../assets/icons/minecraft/clay.png" alt="" loading="lazy"><span>Clay</span></span>
+          <span class="item-pill" data-item-id="minecraft:clay" title="Clay (minecraft:clay)"><img class="mc-icon-sm" src="../assets/icons/minecraft/clay.png" alt="" loading="lazy"><span>Clay</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:alchemical_salt_strata"><img class="mc-icon-sm" src="../assets/icons/theurgy/alchemical_salt_strata.png" alt="" loading="lazy"><span>錬金塩%s ×4</span></span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_salt_strata" title="錬金塩%s ×4 (theurgy:alchemical_salt_strata)"><img class="mc-icon-sm" src="../assets/icons/theurgy/alchemical_salt_strata.png" alt="" loading="lazy"><span>錬金塩%s ×4</span></span>
         </div>
     </article>
-    <article id="recipe-alchemical_salt_strata-3" class="recipe-card" data-type="calcination" data-search="錬金塩%s theurgy:alchemical_salt_strata calcination gravel">
+    <article id="recipe-alchemical_salt_mineral" class="recipe-card" data-type="calcination" data-search="錬金塩%s theurgy:alchemical_salt_mineral calcination 亜鉛の原石 等 錬金塩%s">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="theurgy:alchemical_salt_strata">錬金塩%s</span>
-        <span class="badge">calcination</span>
+        <span class="recipe-result-name" title="theurgy:alchemical_salt_mineral">錬金塩%s</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">calcination</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:gravel"><img class="mc-icon-sm" src="../assets/icons/minecraft/gravel.png" alt="" loading="lazy"><span>Gravel</span></span>
+          <span class="item-pill" data-item-id="create:raw_zinc" title="亜鉛の原石 等 (#c:raw_materials)"><img class="mc-icon-sm" src="../assets/icons/create/raw_zinc.png" alt="" loading="lazy"><span>亜鉛の原石 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:alchemical_salt_strata"><img class="mc-icon-sm" src="../assets/icons/theurgy/alchemical_salt_strata.png" alt="" loading="lazy"><span>錬金塩%s</span></span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_salt_mineral" title="錬金塩%s (theurgy:alchemical_salt_mineral)"><img class="mc-icon-sm" src="../assets/icons/theurgy/alchemical_salt_mineral.png" alt="" loading="lazy"><span>錬金塩%s</span></span>
         </div>
     </article>
-    <article id="recipe-alchemical_salt_strata-4" class="recipe-card" data-type="calcination" data-search="錬金塩%s theurgy:alchemical_salt_strata calcination magma block">
+    <article id="recipe-alchemical_salt_mineral-2" class="recipe-card" data-type="calcination" data-search="錬金塩%s theurgy:alchemical_salt_mineral calcination 石炭 等 錬金塩%s ×2">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="theurgy:alchemical_salt_strata">錬金塩%s ×2</span>
-        <span class="badge">calcination</span>
+        <span class="recipe-result-name" title="theurgy:alchemical_salt_mineral">錬金塩%s ×2</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">calcination</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:magma_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/magma_block.png" alt="" loading="lazy"><span>Magma Block</span></span>
+          <span class="item-pill" data-item-id="minecraft:coal" title="石炭 等 (#theurgy:other_minerals)"><img class="mc-icon-sm" src="../assets/icons/minecraft/coal.png" alt="" loading="lazy"><span>石炭 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:alchemical_salt_strata"><img class="mc-icon-sm" src="../assets/icons/theurgy/alchemical_salt_strata.png" alt="" loading="lazy"><span>錬金塩%s ×2</span></span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_salt_mineral" title="錬金塩%s ×2 (theurgy:alchemical_salt_mineral)"><img class="mc-icon-sm" src="../assets/icons/theurgy/alchemical_salt_mineral.png" alt="" loading="lazy"><span>錬金塩%s ×2</span></span>
         </div>
     </article>
-    <article id="recipe-alchemical_salt_strata-5" class="recipe-card" data-type="calcination" data-search="錬金塩%s theurgy:alchemical_salt_strata calcination #sandstone/blocks">
+    <article id="recipe-alchemical_salt_creature" class="recipe-card" data-type="calcination" data-search="錬金塩%s theurgy:alchemical_salt_creature calcination プリズマリンクリスタル 錬金塩%s ×3">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="theurgy:alchemical_salt_strata">錬金塩%s</span>
-        <span class="badge">calcination</span>
+        <span class="recipe-result-name" title="theurgy:alchemical_salt_creature">錬金塩%s ×3</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">calcination</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:sandstone/blocks"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/twilight_sandstone.png" alt="" loading="lazy"><span>#sandstone/blocks</span></span>
+          <span class="item-pill" data-item-id="minecraft:prismarine_crystals" title="プリズマリンクリスタル (minecraft:prismarine_crystals)"><img class="mc-icon-sm" src="../assets/icons/minecraft/prismarine_crystals.png" alt="" loading="lazy"><span>プリズマリンクリスタル</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:alchemical_salt_strata"><img class="mc-icon-sm" src="../assets/icons/theurgy/alchemical_salt_strata.png" alt="" loading="lazy"><span>錬金塩%s</span></span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_salt_creature" title="錬金塩%s ×3 (theurgy:alchemical_salt_creature)"><img class="mc-icon-sm" src="../assets/icons/theurgy/alchemical_salt_creature.png" alt="" loading="lazy"><span>錬金塩%s ×3</span></span>
         </div>
     </article>
-    <article id="recipe-alchemical_salt_strata-6" class="recipe-card" data-type="calcination" data-search="錬金塩%s theurgy:alchemical_salt_strata calcination soul soil">
+    <article id="recipe-alchemical_salt_creature-2" class="recipe-card" data-type="calcination" data-search="錬金塩%s theurgy:alchemical_salt_creature calcination 革 錬金塩%s">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="theurgy:alchemical_salt_strata">錬金塩%s</span>
-        <span class="badge">calcination</span>
+        <span class="recipe-result-name" title="theurgy:alchemical_salt_creature">錬金塩%s</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">calcination</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:soul_soil"><img class="mc-icon-sm" src="../assets/icons/minecraft/soul_soil.png" alt="" loading="lazy"><span>Soul Soil</span></span>
+          <span class="item-pill" data-item-id="minecraft:leather" title="革 (minecraft:leather)"><img class="mc-icon-sm" src="../assets/icons/minecraft/leather.png" alt="" loading="lazy"><span>革</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:alchemical_salt_strata"><img class="mc-icon-sm" src="../assets/icons/theurgy/alchemical_salt_strata.png" alt="" loading="lazy"><span>錬金塩%s</span></span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_salt_creature" title="錬金塩%s (theurgy:alchemical_salt_creature)"><img class="mc-icon-sm" src="../assets/icons/theurgy/alchemical_salt_creature.png" alt="" loading="lazy"><span>錬金塩%s</span></span>
         </div>
     </article>
-    <article id="recipe-alchemical_salt_strata-7" class="recipe-card" data-type="calcination" data-search="錬金塩%s theurgy:alchemical_salt_strata calcination warped nylium">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="theurgy:alchemical_salt_strata">錬金塩%s ×2</span>
-        <span class="badge">calcination</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="minecraft:warped_nylium"><img class="mc-icon-sm" src="../assets/icons/minecraft/warped_nylium.png" alt="" loading="lazy"><span>Warped Nylium</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:alchemical_salt_strata"><img class="mc-icon-sm" src="../assets/icons/theurgy/alchemical_salt_strata.png" alt="" loading="lazy"><span>錬金塩%s ×2</span></span>
-        </div>
-    </article>
-    <article id="recipe-alchemical_salt_strata-8" class="recipe-card" data-type="calcination" data-search="錬金塩%s theurgy:alchemical_salt_strata calcination 黒曜石">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="theurgy:alchemical_salt_strata">錬金塩%s ×2</span>
-        <span class="badge">calcination</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="minecraft:obsidian"><img class="mc-icon-sm" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span>黒曜石</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:alchemical_salt_strata"><img class="mc-icon-sm" src="../assets/icons/theurgy/alchemical_salt_strata.png" alt="" loading="lazy"><span>錬金塩%s ×2</span></span>
-        </div>
-    </article>
-    <article id="recipe-alchemical_salt_strata-9" class="recipe-card" data-type="calcination" data-search="錬金塩%s theurgy:alchemical_salt_strata calcination terracotta">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="theurgy:alchemical_salt_strata">錬金塩%s ×2</span>
-        <span class="badge">calcination</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="minecraft:terracotta"><img class="mc-icon-sm" src="../assets/icons/minecraft/terracotta.png" alt="" loading="lazy"><span>Terracotta</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:alchemical_salt_strata"><img class="mc-icon-sm" src="../assets/icons/theurgy/alchemical_salt_strata.png" alt="" loading="lazy"><span>錬金塩%s ×2</span></span>
-        </div>
-    </article>
-    <article id="recipe-purified_gold" class="recipe-card" data-type="digestion" data-search="精製された金 theurgy:purified_gold digestion 金インゴット #alchemical salts">
+    <article id="recipe-purified_gold" class="recipe-card" data-type="digestion" data-search="精製された金 theurgy:purified_gold digestion 金インゴット 錬金塩%s 等 精製された金 ×20">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:purified_gold">精製された金 ×20</span>
-        <span class="badge">digestion</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">digestion</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:ingots/gold"><img class="mc-icon-sm" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span>金インゴット</span></span><span class="item-pill" title="#theurgy:alchemical_salts"><img class="mc-icon-sm" src="../assets/icons/theurgy/alchemical_salt_strata.png" alt="" loading="lazy"><span>#alchemical salts</span></span>
+          <span class="item-pill" data-item-id="minecraft:gold_ingot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon-sm" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span>金インゴット</span></span><span class="item-pill" data-item-id="theurgy:alchemical_salt_strata" title="錬金塩%s 等 (#theurgy:alchemical_salts)"><img class="mc-icon-sm" src="../assets/icons/theurgy/alchemical_salt_strata.png" alt="" loading="lazy"><span>錬金塩%s 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:purified_gold"><img class="mc-icon-sm" src="../assets/icons/theurgy/purified_gold.png" alt="" loading="lazy"><span>精製された金 ×20</span></span>
+          <span class="item-pill out" data-item-id="theurgy:purified_gold" title="精製された金 ×20 (theurgy:purified_gold)"><img class="mc-icon-sm" src="../assets/icons/theurgy/purified_gold.png" alt="" loading="lazy"><span>精製された金 ×20</span></span>
         </div>
     </article>
-    <article id="recipe-alchemical_niter_gems_rare" class="recipe-card" data-type="digestion" data-search="錬金硝石%s theurgy:alchemical_niter_gems_rare digestion 錬金硝石%s 精製された金">
+    <article id="recipe-alchemical_niter_gems_rare" class="recipe-card" data-type="digestion" data-search="錬金硝石%s theurgy:alchemical_niter_gems_rare digestion 錬金硝石%s ×4 精製された金 錬金硝石%s">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:alchemical_niter_gems_rare">錬金硝石%s</span>
-        <span class="badge">digestion</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">digestion</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="theurgy:alchemical_niter_gems_common"><span>錬金硝石%s</span></span><span class="item-pill" title="theurgy:purified_gold"><img class="mc-icon-sm" src="../assets/icons/theurgy/purified_gold.png" alt="" loading="lazy"><span>精製された金</span></span>
+          <span class="item-pill" data-item-id="theurgy:alchemical_niter_gems_common" title="錬金硝石%s ×4 (theurgy:alchemical_niter_gems_common)"><span>錬金硝石%s ×4</span></span><span class="item-pill" data-item-id="theurgy:purified_gold" title="精製された金 (theurgy:purified_gold)"><img class="mc-icon-sm" src="../assets/icons/theurgy/purified_gold.png" alt="" loading="lazy"><span>精製された金</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:alchemical_niter_gems_rare"><span>錬金硝石%s</span></span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_niter_gems_rare" title="錬金硝石%s (theurgy:alchemical_niter_gems_rare)"><span>錬金硝石%s</span></span>
         </div>
     </article>
-    <article id="recipe-alchemical_niter_gems_rare-2" class="recipe-card" data-type="digestion" data-search="錬金硝石%s theurgy:alchemical_niter_gems_rare digestion 錬金硝石%s">
+    <article id="recipe-alchemical_niter_gems_rare-2" class="recipe-card" data-type="digestion" data-search="錬金硝石%s theurgy:alchemical_niter_gems_rare digestion 錬金硝石%s 錬金硝石%s ×4">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:alchemical_niter_gems_rare">錬金硝石%s ×4</span>
-        <span class="badge">digestion</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">digestion</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="theurgy:alchemical_niter_gems_precious"><span>錬金硝石%s</span></span>
+          <span class="item-pill" data-item-id="theurgy:alchemical_niter_gems_precious" title="錬金硝石%s (theurgy:alchemical_niter_gems_precious)"><span>錬金硝石%s</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:alchemical_niter_gems_rare"><span>錬金硝石%s ×4</span></span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_niter_gems_rare" title="錬金硝石%s ×4 (theurgy:alchemical_niter_gems_rare)"><span>錬金硝石%s ×4</span></span>
         </div>
     </article>
-    <article id="recipe-alchemical_niter_mobs_rare" class="recipe-card" data-type="digestion" data-search="錬金硝石%s theurgy:alchemical_niter_mobs_rare digestion 錬金硝石%s">
+    <article id="recipe-alchemical_niter_mobs_rare" class="recipe-card" data-type="digestion" data-search="錬金硝石%s theurgy:alchemical_niter_mobs_rare digestion 錬金硝石%s 錬金硝石%s ×16">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:alchemical_niter_mobs_rare">錬金硝石%s ×16</span>
-        <span class="badge">digestion</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">digestion</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="theurgy:alchemical_niter_mobs_precious"><span>錬金硝石%s</span></span>
+          <span class="item-pill" data-item-id="theurgy:alchemical_niter_mobs_precious" title="錬金硝石%s (theurgy:alchemical_niter_mobs_precious)"><span>錬金硝石%s</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:alchemical_niter_mobs_rare"><span>錬金硝石%s ×16</span></span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_niter_mobs_rare" title="錬金硝石%s ×16 (theurgy:alchemical_niter_mobs_rare)"><span>錬金硝石%s ×16</span></span>
         </div>
     </article>
-    <article id="recipe-alchemical_niter_mobs_rare-2" class="recipe-card" data-type="digestion" data-search="錬金硝石%s theurgy:alchemical_niter_mobs_rare digestion 錬金硝石%s 精製された金">
+    <article id="recipe-alchemical_niter_mobs_rare-2" class="recipe-card" data-type="digestion" data-search="錬金硝石%s theurgy:alchemical_niter_mobs_rare digestion 錬金硝石%s ×8 精製された金 錬金硝石%s">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:alchemical_niter_mobs_rare">錬金硝石%s</span>
-        <span class="badge">digestion</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">digestion</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="theurgy:alchemical_niter_mobs_commond"><span>錬金硝石%s</span></span><span class="item-pill" title="theurgy:purified_gold"><img class="mc-icon-sm" src="../assets/icons/theurgy/purified_gold.png" alt="" loading="lazy"><span>精製された金</span></span>
+          <span class="item-pill" data-item-id="theurgy:alchemical_niter_mobs_commond" title="錬金硝石%s ×8 (theurgy:alchemical_niter_mobs_commond)"><span>錬金硝石%s ×8</span></span><span class="item-pill" data-item-id="theurgy:purified_gold" title="精製された金 (theurgy:purified_gold)"><img class="mc-icon-sm" src="../assets/icons/theurgy/purified_gold.png" alt="" loading="lazy"><span>精製された金</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:alchemical_niter_mobs_rare"><span>錬金硝石%s</span></span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_niter_mobs_rare" title="錬金硝石%s (theurgy:alchemical_niter_mobs_rare)"><span>錬金硝石%s</span></span>
         </div>
     </article>
-    <article id="recipe-alchemical_niter_gems_common" class="recipe-card" data-type="digestion" data-search="錬金硝石%s theurgy:alchemical_niter_gems_common digestion 錬金硝石%s 精製された金">
+    <article id="recipe-alchemical_niter_gems_common" class="recipe-card" data-type="digestion" data-search="錬金硝石%s theurgy:alchemical_niter_gems_common digestion 錬金硝石%s ×4 精製された金 錬金硝石%s">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:alchemical_niter_gems_common">錬金硝石%s</span>
-        <span class="badge">digestion</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">digestion</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="theurgy:alchemical_niter_gems_abundant"><span>錬金硝石%s</span></span><span class="item-pill" title="theurgy:purified_gold"><img class="mc-icon-sm" src="../assets/icons/theurgy/purified_gold.png" alt="" loading="lazy"><span>精製された金</span></span>
+          <span class="item-pill" data-item-id="theurgy:alchemical_niter_gems_abundant" title="錬金硝石%s ×4 (theurgy:alchemical_niter_gems_abundant)"><span>錬金硝石%s ×4</span></span><span class="item-pill" data-item-id="theurgy:purified_gold" title="精製された金 (theurgy:purified_gold)"><img class="mc-icon-sm" src="../assets/icons/theurgy/purified_gold.png" alt="" loading="lazy"><span>精製された金</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:alchemical_niter_gems_common"><span>錬金硝石%s</span></span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_niter_gems_common" title="錬金硝石%s (theurgy:alchemical_niter_gems_common)"><span>錬金硝石%s</span></span>
         </div>
     </article>
-    <article id="recipe-alchemical_niter_gems_common-2" class="recipe-card" data-type="digestion" data-search="錬金硝石%s theurgy:alchemical_niter_gems_common digestion 錬金硝石%s">
+    <article id="recipe-alchemical_niter_gems_common-2" class="recipe-card" data-type="digestion" data-search="錬金硝石%s theurgy:alchemical_niter_gems_common digestion 錬金硝石%s 錬金硝石%s ×4">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:alchemical_niter_gems_common">錬金硝石%s ×4</span>
-        <span class="badge">digestion</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">digestion</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="theurgy:alchemical_niter_gems_rare"><span>錬金硝石%s</span></span>
+          <span class="item-pill" data-item-id="theurgy:alchemical_niter_gems_rare" title="錬金硝石%s (theurgy:alchemical_niter_gems_rare)"><span>錬金硝石%s</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:alchemical_niter_gems_common"><span>錬金硝石%s ×4</span></span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_niter_gems_common" title="錬金硝石%s ×4 (theurgy:alchemical_niter_gems_common)"><span>錬金硝石%s ×4</span></span>
         </div>
     </article>
-    <article id="recipe-alchemical_niter_metals_rare" class="recipe-card" data-type="digestion" data-search="錬金硝石%s theurgy:alchemical_niter_metals_rare digestion 錬金硝石%s 精製された金">
+    <article id="recipe-alchemical_niter_metals_rare" class="recipe-card" data-type="digestion" data-search="錬金硝石%s theurgy:alchemical_niter_metals_rare digestion 錬金硝石%s ×4 精製された金 錬金硝石%s">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:alchemical_niter_metals_rare">錬金硝石%s</span>
-        <span class="badge">digestion</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">digestion</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="theurgy:alchemical_niter_metals_common"><span>錬金硝石%s</span></span><span class="item-pill" title="theurgy:purified_gold"><img class="mc-icon-sm" src="../assets/icons/theurgy/purified_gold.png" alt="" loading="lazy"><span>精製された金</span></span>
+          <span class="item-pill" data-item-id="theurgy:alchemical_niter_metals_common" title="錬金硝石%s ×4 (theurgy:alchemical_niter_metals_common)"><span>錬金硝石%s ×4</span></span><span class="item-pill" data-item-id="theurgy:purified_gold" title="精製された金 (theurgy:purified_gold)"><img class="mc-icon-sm" src="../assets/icons/theurgy/purified_gold.png" alt="" loading="lazy"><span>精製された金</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:alchemical_niter_metals_rare"><span>錬金硝石%s</span></span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_niter_metals_rare" title="錬金硝石%s (theurgy:alchemical_niter_metals_rare)"><span>錬金硝石%s</span></span>
         </div>
     </article>
-    <article id="recipe-alchemical_niter_metals_rare-2" class="recipe-card" data-type="digestion" data-search="錬金硝石%s theurgy:alchemical_niter_metals_rare digestion 錬金硝石%s">
+    <article id="recipe-alchemical_niter_metals_rare-2" class="recipe-card" data-type="digestion" data-search="錬金硝石%s theurgy:alchemical_niter_metals_rare digestion 錬金硝石%s 錬金硝石%s ×4">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:alchemical_niter_metals_rare">錬金硝石%s ×4</span>
-        <span class="badge">digestion</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">digestion</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="theurgy:alchemical_niter_metals_precious"><span>錬金硝石%s</span></span>
+          <span class="item-pill" data-item-id="theurgy:alchemical_niter_metals_precious" title="錬金硝石%s (theurgy:alchemical_niter_metals_precious)"><span>錬金硝石%s</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:alchemical_niter_metals_rare"><span>錬金硝石%s ×4</span></span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_niter_metals_rare" title="錬金硝石%s ×4 (theurgy:alchemical_niter_metals_rare)"><span>錬金硝石%s ×4</span></span>
         </div>
     </article>
-    <article id="recipe-alchemical_niter_animals_rare" class="recipe-card" data-type="digestion" data-search="錬金硝石%s theurgy:alchemical_niter_animals_rare digestion 錬金硝石%s 精製された金">
+    <article id="recipe-alchemical_niter_animals_rare" class="recipe-card" data-type="digestion" data-search="錬金硝石%s theurgy:alchemical_niter_animals_rare digestion 錬金硝石%s ×4 精製された金 錬金硝石%s">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:alchemical_niter_animals_rare">錬金硝石%s</span>
-        <span class="badge">digestion</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">digestion</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="theurgy:alchemical_niter_animals_common"><span>錬金硝石%s</span></span><span class="item-pill" title="theurgy:purified_gold"><img class="mc-icon-sm" src="../assets/icons/theurgy/purified_gold.png" alt="" loading="lazy"><span>精製された金</span></span>
+          <span class="item-pill" data-item-id="theurgy:alchemical_niter_animals_common" title="錬金硝石%s ×4 (theurgy:alchemical_niter_animals_common)"><span>錬金硝石%s ×4</span></span><span class="item-pill" data-item-id="theurgy:purified_gold" title="精製された金 (theurgy:purified_gold)"><img class="mc-icon-sm" src="../assets/icons/theurgy/purified_gold.png" alt="" loading="lazy"><span>精製された金</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:alchemical_niter_animals_rare"><span>錬金硝石%s</span></span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_niter_animals_rare" title="錬金硝石%s (theurgy:alchemical_niter_animals_rare)"><span>錬金硝石%s</span></span>
         </div>
     </article>
-    <article id="recipe-alchemical_niter_mobs_commond" class="recipe-card" data-type="digestion" data-search="錬金硝石%s theurgy:alchemical_niter_mobs_commond digestion 錬金硝石%s 精製された金">
+    <article id="recipe-alchemical_niter_mobs_commond" class="recipe-card" data-type="digestion" data-search="錬金硝石%s theurgy:alchemical_niter_mobs_commond digestion 錬金硝石%s ×4 精製された金 錬金硝石%s">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:alchemical_niter_mobs_commond">錬金硝石%s</span>
-        <span class="badge">digestion</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">digestion</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="theurgy:alchemical_niter_mobs_abundant"><span>錬金硝石%s</span></span><span class="item-pill" title="theurgy:purified_gold"><img class="mc-icon-sm" src="../assets/icons/theurgy/purified_gold.png" alt="" loading="lazy"><span>精製された金</span></span>
+          <span class="item-pill" data-item-id="theurgy:alchemical_niter_mobs_abundant" title="錬金硝石%s ×4 (theurgy:alchemical_niter_mobs_abundant)"><span>錬金硝石%s ×4</span></span><span class="item-pill" data-item-id="theurgy:purified_gold" title="精製された金 (theurgy:purified_gold)"><img class="mc-icon-sm" src="../assets/icons/theurgy/purified_gold.png" alt="" loading="lazy"><span>精製された金</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:alchemical_niter_mobs_commond"><span>錬金硝石%s</span></span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_niter_mobs_commond" title="錬金硝石%s (theurgy:alchemical_niter_mobs_commond)"><span>錬金硝石%s</span></span>
         </div>
     </article>
-    <article id="recipe-alchemical_niter_mobs_commond-2" class="recipe-card" data-type="digestion" data-search="錬金硝石%s theurgy:alchemical_niter_mobs_commond digestion 錬金硝石%s">
+    <article id="recipe-alchemical_niter_mobs_commond-2" class="recipe-card" data-type="digestion" data-search="錬金硝石%s theurgy:alchemical_niter_mobs_commond digestion 錬金硝石%s 錬金硝石%s ×8">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:alchemical_niter_mobs_commond">錬金硝石%s ×8</span>
-        <span class="badge">digestion</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">digestion</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="theurgy:alchemical_niter_mobs_rare"><span>錬金硝石%s</span></span>
+          <span class="item-pill" data-item-id="theurgy:alchemical_niter_mobs_rare" title="錬金硝石%s (theurgy:alchemical_niter_mobs_rare)"><span>錬金硝石%s</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:alchemical_niter_mobs_commond"><span>錬金硝石%s ×8</span></span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_niter_mobs_commond" title="錬金硝石%s ×8 (theurgy:alchemical_niter_mobs_commond)"><span>錬金硝石%s ×8</span></span>
         </div>
     </article>
-    <article id="recipe-alchemical_niter_gems_abundant" class="recipe-card" data-type="digestion" data-search="錬金硝石%s theurgy:alchemical_niter_gems_abundant digestion 錬金硝石%s">
+    <article id="recipe-alchemical_niter_gems_abundant" class="recipe-card" data-type="digestion" data-search="錬金硝石%s theurgy:alchemical_niter_gems_abundant digestion 錬金硝石%s 錬金硝石%s ×4">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:alchemical_niter_gems_abundant">錬金硝石%s ×4</span>
-        <span class="badge">digestion</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">digestion</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="theurgy:alchemical_niter_gems_common"><span>錬金硝石%s</span></span>
+          <span class="item-pill" data-item-id="theurgy:alchemical_niter_gems_common" title="錬金硝石%s (theurgy:alchemical_niter_gems_common)"><span>錬金硝石%s</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:alchemical_niter_gems_abundant"><span>錬金硝石%s ×4</span></span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_niter_gems_abundant" title="錬金硝石%s ×4 (theurgy:alchemical_niter_gems_abundant)"><span>錬金硝石%s ×4</span></span>
         </div>
     </article>
-    <article id="recipe-mercury_shard-2" class="recipe-card" data-type="distillation" data-search="水銀の欠片 theurgy:mercury_shard distillation #saplings">
+    <article id="recipe-alchemical_niter_gems_precious" class="recipe-card" data-type="digestion" data-search="錬金硝石%s theurgy:alchemical_niter_gems_precious digestion 錬金硝石%s ×4 精製された金 錬金硝石%s">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="theurgy:alchemical_niter_gems_precious">錬金硝石%s</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">digestion</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="theurgy:alchemical_niter_gems_rare" title="錬金硝石%s ×4 (theurgy:alchemical_niter_gems_rare)"><span>錬金硝石%s ×4</span></span><span class="item-pill" data-item-id="theurgy:purified_gold" title="精製された金 (theurgy:purified_gold)"><img class="mc-icon-sm" src="../assets/icons/theurgy/purified_gold.png" alt="" loading="lazy"><span>精製された金</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_niter_gems_precious" title="錬金硝石%s (theurgy:alchemical_niter_gems_precious)"><span>錬金硝石%s</span></span>
+        </div>
+    </article>
+    <article id="recipe-alchemical_niter_metals_common" class="recipe-card" data-type="digestion" data-search="錬金硝石%s theurgy:alchemical_niter_metals_common digestion 錬金硝石%s ×4 精製された金 錬金硝石%s">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="theurgy:alchemical_niter_metals_common">錬金硝石%s</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">digestion</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="theurgy:alchemical_niter_metals_abundant" title="錬金硝石%s ×4 (theurgy:alchemical_niter_metals_abundant)"><span>錬金硝石%s ×4</span></span><span class="item-pill" data-item-id="theurgy:purified_gold" title="精製された金 (theurgy:purified_gold)"><img class="mc-icon-sm" src="../assets/icons/theurgy/purified_gold.png" alt="" loading="lazy"><span>精製された金</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_niter_metals_common" title="錬金硝石%s (theurgy:alchemical_niter_metals_common)"><span>錬金硝石%s</span></span>
+        </div>
+    </article>
+    <article id="recipe-alchemical_niter_metals_common-2" class="recipe-card" data-type="digestion" data-search="錬金硝石%s theurgy:alchemical_niter_metals_common digestion 錬金硝石%s 錬金硝石%s ×4">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="theurgy:alchemical_niter_metals_common">錬金硝石%s ×4</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">digestion</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="theurgy:alchemical_niter_metals_rare" title="錬金硝石%s (theurgy:alchemical_niter_metals_rare)"><span>錬金硝石%s</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_niter_metals_common" title="錬金硝石%s ×4 (theurgy:alchemical_niter_metals_common)"><span>錬金硝石%s ×4</span></span>
+        </div>
+    </article>
+    <article id="recipe-mercury_shard-2" class="recipe-card" data-type="distillation" data-search="水銀の欠片 theurgy:mercury_shard distillation oak sapling 等 水銀の欠片">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:mercury_shard">水銀の欠片</span>
-        <span class="badge">distillation</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">distillation</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#minecraft:saplings"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_sapling.png" alt="" loading="lazy"><span>#saplings</span></span>
+          <span class="item-pill" data-item-id="minecraft:oak_sapling" title="Oak Sapling 等 (#minecraft:saplings)"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_sapling.png" alt="" loading="lazy"><span>Oak Sapling 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:mercury_shard"><img class="mc-icon-sm" src="../assets/icons/theurgy/mercury_shard.png" alt="" loading="lazy"><span>水銀の欠片</span></span>
+          <span class="item-pill out" data-item-id="theurgy:mercury_shard" title="水銀の欠片 (theurgy:mercury_shard)"><img class="mc-icon-sm" src="../assets/icons/theurgy/mercury_shard.png" alt="" loading="lazy"><span>水銀の欠片</span></span>
         </div>
     </article>
-    <article id="recipe-mercury_shard-3" class="recipe-card" data-type="distillation" data-search="水銀の欠片 theurgy:mercury_shard distillation 生の鶏肉">
+    <article id="recipe-mercury_shard-3" class="recipe-card" data-type="distillation" data-search="水銀の欠片 theurgy:mercury_shard distillation 生の鶏肉 ×2 水銀の欠片">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:mercury_shard">水銀の欠片</span>
-        <span class="badge">distillation</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">distillation</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:chicken"><img class="mc-icon-sm" src="../assets/icons/minecraft/chicken.png" alt="" loading="lazy"><span>生の鶏肉</span></span>
+          <span class="item-pill" data-item-id="minecraft:chicken" title="生の鶏肉 ×2 (minecraft:chicken)"><img class="mc-icon-sm" src="../assets/icons/minecraft/chicken.png" alt="" loading="lazy"><span>生の鶏肉 ×2</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:mercury_shard"><img class="mc-icon-sm" src="../assets/icons/theurgy/mercury_shard.png" alt="" loading="lazy"><span>水銀の欠片</span></span>
+          <span class="item-pill out" data-item-id="theurgy:mercury_shard" title="水銀の欠片 (theurgy:mercury_shard)"><img class="mc-icon-sm" src="../assets/icons/theurgy/mercury_shard.png" alt="" loading="lazy"><span>水銀の欠片</span></span>
         </div>
     </article>
-    <article id="recipe-mercury_shard-4" class="recipe-card" data-type="distillation" data-search="水銀の欠片 theurgy:mercury_shard distillation #ores/mercury/high">
+    <article id="recipe-sulfur_attuned_divination_rod_rare" class="recipe-card" data-type="divination rod" data-search="探鉱杖：稀少なる素材 theurgy:sulfur_attuned_divination_rod_rare divination rod ガラスブロック 錬金硫黄%s 等 アメジスト ガラスブロック 棒">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="theurgy:mercury_shard">水銀の欠片 ×50</span>
-        <span class="badge">distillation</span>
+        <span class="recipe-result-name" title="theurgy:sulfur_attuned_divination_rod_rare">探鉱杖：稀少なる素材</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">divination rod</span></div>
       </div>
       
-        <div class="io-flow">
-          <span class="item-pill" title="#theurgy:ores/mercury/high"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond_ore.png" alt="" loading="lazy"><span>#ores/mercury/high</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:mercury_shard"><img class="mc-icon-sm" src="../assets/icons/theurgy/mercury_shard.png" alt="" loading="lazy"><span>水銀の欠片 ×50</span></span>
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" data-item-id="minecraft:glass" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" data-item-id="theurgy:alchemical_sulfur_silver" title="錬金硫黄%s 等 (#theurgy:alchemical_sulfurs/rare)"><span class="slot-label">錬金硫黄%s 等</span></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:amethyst_shard" title="アメジスト (#c:gems/amethyst)"><img class="mc-icon" src="../assets/icons/minecraft/amethyst_shard.png" alt="" loading="lazy"><span class="slot-label">アメジスト</span></div><div class="slot" data-item-id="minecraft:glass" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" data-item-id="minecraft:stick" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="theurgy:sulfur_attuned_divination_rod_rare" title="探鉱杖：稀少なる素材 (theurgy:sulfur_attuned_divination_rod_rare)">
+            <img class="mc-icon" src="../assets/icons/theurgy/sulfur_attuned_divination_rod_rare.png" alt="" loading="lazy"><span class="slot-label">探鉱杖：稀少なる素材</span>
+          </div>
         </div>
     </article>
-    <article id="recipe-mercury_shard-5" class="recipe-card" data-type="distillation" data-search="水銀の欠片 theurgy:mercury_shard distillation 丸石">
+    <article id="recipe-sulfur_attuned_divination_rod_common" class="recipe-card" data-type="divination rod" data-search="探鉱杖：普遍なる素材 theurgy:sulfur_attuned_divination_rod_common divination rod ガラスブロック 錬金硫黄%s 等 棒 ガラスブロック 棒">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="theurgy:mercury_shard">水銀の欠片</span>
-        <span class="badge">distillation</span>
+        <span class="recipe-result-name" title="theurgy:sulfur_attuned_divination_rod_common">探鉱杖：普遍なる素材</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">divination rod</span></div>
       </div>
       
-        <div class="io-flow">
-          <span class="item-pill" title="#c:cobblestones"><img class="mc-icon-sm" src="../assets/icons/minecraft/cobblestone.png" alt="" loading="lazy"><span>丸石</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:mercury_shard"><img class="mc-icon-sm" src="../assets/icons/theurgy/mercury_shard.png" alt="" loading="lazy"><span>水銀の欠片</span></span>
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" data-item-id="minecraft:glass" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" data-item-id="theurgy:alchemical_sulfur_iron" title="錬金硫黄%s 等 (#theurgy:alchemical_sulfurs/common)"><span class="slot-label">錬金硫黄%s 等</span></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:stick" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" data-item-id="minecraft:glass" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" data-item-id="minecraft:stick" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="theurgy:sulfur_attuned_divination_rod_common" title="探鉱杖：普遍なる素材 (theurgy:sulfur_attuned_divination_rod_common)">
+            <img class="mc-icon" src="../assets/icons/theurgy/sulfur_attuned_divination_rod_common.png" alt="" loading="lazy"><span class="slot-label">探鉱杖：普遍なる素材</span>
+          </div>
         </div>
     </article>
-    <article id="recipe-mercury_shard-6" class="recipe-card" data-type="distillation" data-search="水銀の欠片 theurgy:mercury_shard distillation #gems/mercury/low">
+    <article id="recipe-sulfur_attuned_divination_rod_abundant" class="recipe-card" data-type="divination rod" data-search="探鉱杖：豊富なる素材 theurgy:sulfur_attuned_divination_rod_abundant divination rod ガラスブロック 錬金硫黄%s 等 棒 ガラスブロック 棒">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="theurgy:mercury_shard">水銀の欠片</span>
-        <span class="badge">distillation</span>
+        <span class="recipe-result-name" title="theurgy:sulfur_attuned_divination_rod_abundant">探鉱杖：豊富なる素材</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">divination rod</span></div>
       </div>
       
-        <div class="io-flow">
-          <span class="item-pill" title="#theurgy:gems/mercury/low"><img class="mc-icon-sm" src="../assets/icons/minecraft/lapis_lazuli.png" alt="" loading="lazy"><span>#gems/mercury/low</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:mercury_shard"><img class="mc-icon-sm" src="../assets/icons/theurgy/mercury_shard.png" alt="" loading="lazy"><span>水銀の欠片</span></span>
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" data-item-id="minecraft:glass" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" data-item-id="theurgy:alchemical_sulfur_copper" title="錬金硫黄%s 等 (#theurgy:alchemical_sulfurs/abundant)"><span class="slot-label">錬金硫黄%s 等</span></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:stick" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" data-item-id="minecraft:glass" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" data-item-id="minecraft:stick" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="theurgy:sulfur_attuned_divination_rod_abundant" title="探鉱杖：豊富なる素材 (theurgy:sulfur_attuned_divination_rod_abundant)">
+            <img class="mc-icon" src="../assets/icons/theurgy/sulfur_attuned_divination_rod_abundant.png" alt="" loading="lazy"><span class="slot-label">探鉱杖：豊富なる素材</span>
+          </div>
         </div>
     </article>
-    <article id="recipe-mercury_shard-7" class="recipe-card" data-type="distillation" data-search="水銀の欠片 theurgy:mercury_shard distillation 石">
+    <article id="recipe-sulfur_attuned_divination_rod_precious" class="recipe-card" data-type="divination rod" data-search="探鉱杖：至宝なる素材 theurgy:sulfur_attuned_divination_rod_precious divination rod ガラスブロック 錬金硫黄%s 等 ダイヤモンド ガラスブロック アメジスト">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="theurgy:mercury_shard">水銀の欠片</span>
-        <span class="badge">distillation</span>
+        <span class="recipe-result-name" title="theurgy:sulfur_attuned_divination_rod_precious">探鉱杖：至宝なる素材</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">divination rod</span></div>
       </div>
       
-        <div class="io-flow">
-          <span class="item-pill" title="#c:stones"><img class="mc-icon-sm" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span>石</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:mercury_shard"><img class="mc-icon-sm" src="../assets/icons/theurgy/mercury_shard.png" alt="" loading="lazy"><span>水銀の欠片</span></span>
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" data-item-id="minecraft:glass" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" data-item-id="theurgy:alchemical_sulfur_netherite" title="錬金硫黄%s 等 (#theurgy:alchemical_sulfurs/precious)"><span class="slot-label">錬金硫黄%s 等</span></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:diamond" title="ダイヤモンド (#c:gems/diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot" data-item-id="minecraft:glass" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" data-item-id="minecraft:amethyst_shard" title="アメジスト (#c:gems/amethyst)"><img class="mc-icon" src="../assets/icons/minecraft/amethyst_shard.png" alt="" loading="lazy"><span class="slot-label">アメジスト</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="theurgy:sulfur_attuned_divination_rod_precious" title="探鉱杖：至宝なる素材 (theurgy:sulfur_attuned_divination_rod_precious)">
+            <img class="mc-icon" src="../assets/icons/theurgy/sulfur_attuned_divination_rod_precious.png" alt="" loading="lazy"><span class="slot-label">探鉱杖：至宝なる素材</span>
+          </div>
         </div>
     </article>
-    <article id="recipe-mercury_shard-8" class="recipe-card" data-type="distillation" data-search="水銀の欠片 theurgy:mercury_shard distillation bread">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="theurgy:mercury_shard">水銀の欠片</span>
-        <span class="badge">distillation</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="minecraft:bread"><img class="mc-icon-sm" src="../assets/icons/minecraft/bread.png" alt="" loading="lazy"><span>Bread</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:mercury_shard"><img class="mc-icon-sm" src="../assets/icons/theurgy/mercury_shard.png" alt="" loading="lazy"><span>水銀の欠片</span></span>
-        </div>
-    </article>
-    <article id="recipe-mercury_shard-9" class="recipe-card" data-type="distillation" data-search="水銀の欠片 theurgy:mercury_shard distillation #ores/mercury/low">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="theurgy:mercury_shard">水銀の欠片 ×5</span>
-        <span class="badge">distillation</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="#theurgy:ores/mercury/low"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ore.png" alt="" loading="lazy"><span>#ores/mercury/low</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:mercury_shard"><img class="mc-icon-sm" src="../assets/icons/theurgy/mercury_shard.png" alt="" loading="lazy"><span>水銀の欠片 ×5</span></span>
-        </div>
-    </article>
-    <article id="recipe-mercury_shard-10" class="recipe-card" data-type="distillation" data-search="水銀の欠片 theurgy:mercury_shard distillation #gems/mercury/high">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="theurgy:mercury_shard">水銀の欠片 ×10</span>
-        <span class="badge">distillation</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="#theurgy:gems/mercury/high"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>#gems/mercury/high</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:mercury_shard"><img class="mc-icon-sm" src="../assets/icons/theurgy/mercury_shard.png" alt="" loading="lazy"><span>水銀の欠片 ×10</span></span>
-        </div>
-    </article>
-    <article id="recipe-mercury_shard-11" class="recipe-card" data-type="distillation" data-search="水銀の欠片 theurgy:mercury_shard distillation 任意の板材">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="theurgy:mercury_shard">水銀の欠片</span>
-        <span class="badge">distillation</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="#minecraft:planks"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span>任意の板材</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:mercury_shard"><img class="mc-icon-sm" src="../assets/icons/theurgy/mercury_shard.png" alt="" loading="lazy"><span>水銀の欠片</span></span>
-        </div>
-    </article>
-    <article id="recipe-mercury_shard-12" class="recipe-card" data-type="distillation" data-search="水銀の欠片 theurgy:mercury_shard distillation 任意の花">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="theurgy:mercury_shard">水銀の欠片</span>
-        <span class="badge">distillation</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="#minecraft:flowers"><img class="mc-icon-sm" src="../assets/icons/minecraft/poppy.png" alt="" loading="lazy"><span>任意の花</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:mercury_shard"><img class="mc-icon-sm" src="../assets/icons/theurgy/mercury_shard.png" alt="" loading="lazy"><span>水銀の欠片</span></span>
-        </div>
-    </article>
-    <article id="recipe-mercury_shard-13" class="recipe-card" data-type="distillation" data-search="水銀の欠片 theurgy:mercury_shard distillation #raw materials/mercury/high">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="theurgy:mercury_shard">水銀の欠片 ×10</span>
-        <span class="badge">distillation</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="#theurgy:raw_materials/mercury/high"><span>#raw materials/mercury/high</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:mercury_shard"><img class="mc-icon-sm" src="../assets/icons/theurgy/mercury_shard.png" alt="" loading="lazy"><span>水銀の欠片 ×10</span></span>
-        </div>
-    </article>
-    <article id="recipe-mercury_shard-14" class="recipe-card" data-type="distillation" data-search="水銀の欠片 theurgy:mercury_shard distillation #leaves">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="theurgy:mercury_shard">水銀の欠片</span>
-        <span class="badge">distillation</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="#minecraft:leaves"><img class="mc-icon-sm" src="../assets/icons/minecraft/jungle_leaves.png" alt="" loading="lazy"><span>#leaves</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:mercury_shard"><img class="mc-icon-sm" src="../assets/icons/theurgy/mercury_shard.png" alt="" loading="lazy"><span>水銀の欠片</span></span>
-        </div>
-    </article>
-    <article id="recipe-fermentation_starter" class="recipe-card" data-type="fermentation" data-search="発酵の素 theurgy:fermentation_starter fermentation #seeds #sugars">
+    <article id="recipe-fermentation_starter" class="recipe-card" data-type="fermentation" data-search="発酵の素 theurgy:fermentation_starter fermentation メイジブルームの種 等 砂糖 等 発酵の素 ×20">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:fermentation_starter">発酵の素 ×20</span>
-        <span class="badge">fermentation</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">fermentation</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:seeds"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/magebloom_crop.png" alt="" loading="lazy"><span>#seeds</span></span><span class="item-pill" title="#c:sugars"><img class="mc-icon-sm" src="../assets/icons/minecraft/sugar.png" alt="" loading="lazy"><span>#sugars</span></span>
+          <span class="item-pill" data-item-id="ars_nouveau:magebloom_crop" title="メイジブルームの種 等 (#c:seeds)"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/magebloom_crop.png" alt="" loading="lazy"><span>メイジブルームの種 等</span></span><span class="item-pill" data-item-id="minecraft:sugar" title="砂糖 等 (#c:sugars)"><img class="mc-icon-sm" src="../assets/icons/minecraft/sugar.png" alt="" loading="lazy"><span>砂糖 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:fermentation_starter"><img class="mc-icon-sm" src="../assets/icons/theurgy/fermentation_starter.png" alt="" loading="lazy"><span>発酵の素 ×20</span></span>
+          <span class="item-pill out" data-item-id="theurgy:fermentation_starter" title="発酵の素 ×20 (theurgy:fermentation_starter)"><img class="mc-icon-sm" src="../assets/icons/theurgy/fermentation_starter.png" alt="" loading="lazy"><span>発酵の素 ×20</span></span>
         </div>
     </article>
-    <article id="recipe-fermentation_starter-2" class="recipe-card" data-type="fermentation" data-search="発酵の素 theurgy:fermentation_starter fermentation 任意の板材 #sugars">
+    <article id="recipe-fermentation_starter-2" class="recipe-card" data-type="fermentation" data-search="発酵の素 theurgy:fermentation_starter fermentation 任意の板材 砂糖 等 発酵の素 ×20">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:fermentation_starter">発酵の素 ×20</span>
-        <span class="badge">fermentation</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">fermentation</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#minecraft:planks"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span>任意の板材</span></span><span class="item-pill" title="#c:sugars"><img class="mc-icon-sm" src="../assets/icons/minecraft/sugar.png" alt="" loading="lazy"><span>#sugars</span></span>
+          <span class="item-pill" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span>任意の板材</span></span><span class="item-pill" data-item-id="minecraft:sugar" title="砂糖 等 (#c:sugars)"><img class="mc-icon-sm" src="../assets/icons/minecraft/sugar.png" alt="" loading="lazy"><span>砂糖 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:fermentation_starter"><img class="mc-icon-sm" src="../assets/icons/theurgy/fermentation_starter.png" alt="" loading="lazy"><span>発酵の素 ×20</span></span>
+          <span class="item-pill out" data-item-id="theurgy:fermentation_starter" title="発酵の素 ×20 (theurgy:fermentation_starter)"><img class="mc-icon-sm" src="../assets/icons/theurgy/fermentation_starter.png" alt="" loading="lazy"><span>発酵の素 ×20</span></span>
         </div>
     </article>
-    <article id="recipe-fermentation_starter-3" class="recipe-card" data-type="fermentation" data-search="発酵の素 theurgy:fermentation_starter fermentation #crops #sugars">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="theurgy:fermentation_starter">発酵の素 ×20</span>
-        <span class="badge">fermentation</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="#c:crops"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/magebloom.png" alt="" loading="lazy"><span>#crops</span></span><span class="item-pill" title="#c:sugars"><img class="mc-icon-sm" src="../assets/icons/minecraft/sugar.png" alt="" loading="lazy"><span>#sugars</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:fermentation_starter"><img class="mc-icon-sm" src="../assets/icons/theurgy/fermentation_starter.png" alt="" loading="lazy"><span>発酵の素 ×20</span></span>
-        </div>
-    </article>
-    <article id="recipe-fermentation_starter-4" class="recipe-card" data-type="fermentation" data-search="発酵の素 theurgy:fermentation_starter fermentation 任意の原木 #sugars">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="theurgy:fermentation_starter">発酵の素 ×20</span>
-        <span class="badge">fermentation</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="#minecraft:logs"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_log.png" alt="" loading="lazy"><span>任意の原木</span></span><span class="item-pill" title="#c:sugars"><img class="mc-icon-sm" src="../assets/icons/minecraft/sugar.png" alt="" loading="lazy"><span>#sugars</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:fermentation_starter"><img class="mc-icon-sm" src="../assets/icons/theurgy/fermentation_starter.png" alt="" loading="lazy"><span>発酵の素 ×20</span></span>
-        </div>
-    </article>
-    <article id="recipe-fermentation_starter-5" class="recipe-card" data-type="fermentation" data-search="発酵の素 theurgy:fermentation_starter fermentation #saplings #sugars">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="theurgy:fermentation_starter">発酵の素 ×20</span>
-        <span class="badge">fermentation</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="#minecraft:saplings"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_sapling.png" alt="" loading="lazy"><span>#saplings</span></span><span class="item-pill" title="#c:sugars"><img class="mc-icon-sm" src="../assets/icons/minecraft/sugar.png" alt="" loading="lazy"><span>#sugars</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:fermentation_starter"><img class="mc-icon-sm" src="../assets/icons/theurgy/fermentation_starter.png" alt="" loading="lazy"><span>発酵の素 ×20</span></span>
-        </div>
-    </article>
-    <article id="recipe-fermentation_starter-6" class="recipe-card" data-type="fermentation" data-search="発酵の素 theurgy:fermentation_starter fermentation 卵 #sugars">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="theurgy:fermentation_starter">発酵の素 ×20</span>
-        <span class="badge">fermentation</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="#c:eggs"><img class="mc-icon-sm" src="../assets/icons/minecraft/egg.png" alt="" loading="lazy"><span>卵</span></span><span class="item-pill" title="#c:sugars"><img class="mc-icon-sm" src="../assets/icons/minecraft/sugar.png" alt="" loading="lazy"><span>#sugars</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:fermentation_starter"><img class="mc-icon-sm" src="../assets/icons/theurgy/fermentation_starter.png" alt="" loading="lazy"><span>発酵の素 ×20</span></span>
-        </div>
-    </article>
-    <article id="recipe-fermentation_starter-7" class="recipe-card" data-type="fermentation" data-search="発酵の素 theurgy:fermentation_starter fermentation 任意の花 #sugars">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="theurgy:fermentation_starter">発酵の素 ×20</span>
-        <span class="badge">fermentation</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="#minecraft:flowers"><img class="mc-icon-sm" src="../assets/icons/minecraft/poppy.png" alt="" loading="lazy"><span>任意の花</span></span><span class="item-pill" title="#c:sugars"><img class="mc-icon-sm" src="../assets/icons/minecraft/sugar.png" alt="" loading="lazy"><span>#sugars</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:fermentation_starter"><img class="mc-icon-sm" src="../assets/icons/theurgy/fermentation_starter.png" alt="" loading="lazy"><span>発酵の素 ×20</span></span>
-        </div>
-    </article>
-    <article id="recipe-alchemical_niter_gems_rare-3" class="recipe-card" data-type="fermentation" data-search="錬金硝石%s theurgy:alchemical_niter_gems_rare fermentation #alchemical sulfurs/gems/rare #crops">
+    <article id="recipe-alchemical_niter_gems_rare-3" class="recipe-card" data-type="fermentation" data-search="錬金硝石%s theurgy:alchemical_niter_gems_rare fermentation 錬金硫黄%s 等 メイジブルーム 等 錬金硝石%s">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:alchemical_niter_gems_rare">錬金硝石%s</span>
-        <span class="badge">fermentation</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">fermentation</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#theurgy:alchemical_sulfurs/gems/rare"><span>#alchemical sulfurs/gems/rare</span></span><span class="item-pill" title="#c:crops"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/magebloom.png" alt="" loading="lazy"><span>#crops</span></span>
+          <span class="item-pill" data-item-id="theurgy:alchemical_sulfur_amethyst" title="錬金硫黄%s 等 (#theurgy:alchemical_sulfurs/gems/rare)"><span>錬金硫黄%s 等</span></span><span class="item-pill" data-item-id="ars_nouveau:magebloom" title="メイジブルーム 等 (#c:crops)"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/magebloom.png" alt="" loading="lazy"><span>メイジブルーム 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:alchemical_niter_gems_rare"><span>錬金硝石%s</span></span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_niter_gems_rare" title="錬金硝石%s (theurgy:alchemical_niter_gems_rare)"><span>錬金硝石%s</span></span>
         </div>
     </article>
-    <article id="recipe-alchemical_niter_gems_rare-4" class="recipe-card" data-type="fermentation" data-search="錬金硝石%s theurgy:alchemical_niter_gems_rare fermentation #alchemical sulfurs/gems/rare 卵">
+    <article id="recipe-alchemical_niter_gems_rare-4" class="recipe-card" data-type="fermentation" data-search="錬金硝石%s theurgy:alchemical_niter_gems_rare fermentation 錬金硫黄%s 等 卵 錬金硝石%s">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:alchemical_niter_gems_rare">錬金硝石%s</span>
-        <span class="badge">fermentation</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">fermentation</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#theurgy:alchemical_sulfurs/gems/rare"><span>#alchemical sulfurs/gems/rare</span></span><span class="item-pill" title="#c:eggs"><img class="mc-icon-sm" src="../assets/icons/minecraft/egg.png" alt="" loading="lazy"><span>卵</span></span>
+          <span class="item-pill" data-item-id="theurgy:alchemical_sulfur_amethyst" title="錬金硫黄%s 等 (#theurgy:alchemical_sulfurs/gems/rare)"><span>錬金硫黄%s 等</span></span><span class="item-pill" data-item-id="minecraft:egg" title="卵 (#c:eggs)"><img class="mc-icon-sm" src="../assets/icons/minecraft/egg.png" alt="" loading="lazy"><span>卵</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:alchemical_niter_gems_rare"><span>錬金硝石%s</span></span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_niter_gems_rare" title="錬金硝石%s (theurgy:alchemical_niter_gems_rare)"><span>錬金硝石%s</span></span>
         </div>
     </article>
-    <article id="recipe-alchemical_niter_gems_rare-5" class="recipe-card" data-type="fermentation" data-search="錬金硝石%s theurgy:alchemical_niter_gems_rare fermentation #alchemical sulfurs/gems/rare #saplings">
+    <article id="recipe-alchemical_niter_mobs_rare-3" class="recipe-card" data-type="fermentation" data-search="錬金硝石%s theurgy:alchemical_niter_mobs_rare fermentation 錬金硫黄%s 任意の花 錬金硝石%s ×2">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="theurgy:alchemical_niter_gems_rare">錬金硝石%s</span>
-        <span class="badge">fermentation</span>
+        <span class="recipe-result-name" title="theurgy:alchemical_niter_mobs_rare">錬金硝石%s ×2</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">fermentation</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#theurgy:alchemical_sulfurs/gems/rare"><span>#alchemical sulfurs/gems/rare</span></span><span class="item-pill" title="#minecraft:saplings"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_sapling.png" alt="" loading="lazy"><span>#saplings</span></span>
+          <span class="item-pill" data-item-id="theurgy:alchemical_sulfur_wither_skeleton_skull" title="錬金硫黄%s (theurgy:alchemical_sulfur_wither_skeleton_skull)"><span>錬金硫黄%s</span></span><span class="item-pill" data-item-id="minecraft:poppy" title="任意の花 (#minecraft:flowers)"><img class="mc-icon-sm" src="../assets/icons/minecraft/poppy.png" alt="" loading="lazy"><span>任意の花</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:alchemical_niter_gems_rare"><span>錬金硝石%s</span></span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_niter_mobs_rare" title="錬金硝石%s ×2 (theurgy:alchemical_niter_mobs_rare)"><span>錬金硝石%s ×2</span></span>
         </div>
     </article>
-    <article id="recipe-alchemical_niter_gems_rare-6" class="recipe-card" data-type="fermentation" data-search="錬金硝石%s theurgy:alchemical_niter_gems_rare fermentation #alchemical sulfurs/gems/rare 任意の原木">
+    <article id="recipe-alchemical_niter_mobs_rare-4" class="recipe-card" data-type="fermentation" data-search="錬金硝石%s theurgy:alchemical_niter_mobs_rare fermentation #alchemical sulfurs/mobs/rare/automatic recipes 任意の板材 錬金硝石%s">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="theurgy:alchemical_niter_gems_rare">錬金硝石%s</span>
-        <span class="badge">fermentation</span>
+        <span class="recipe-result-name" title="theurgy:alchemical_niter_mobs_rare">錬金硝石%s</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">fermentation</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#theurgy:alchemical_sulfurs/gems/rare"><span>#alchemical sulfurs/gems/rare</span></span><span class="item-pill" title="#minecraft:logs"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_log.png" alt="" loading="lazy"><span>任意の原木</span></span>
+          <span class="item-pill" data-item-id="#theurgy:alchemical_sulfurs/mobs/rare/automatic_recipes" title="#alchemical sulfurs/mobs/rare/automatic recipes (#theurgy:alchemical_sulfurs/mobs/rare/automatic_recipes)"><span>#alchemical sulfurs/mobs/rare/automatic recipes</span></span><span class="item-pill" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span>任意の板材</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:alchemical_niter_gems_rare"><span>錬金硝石%s</span></span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_niter_mobs_rare" title="錬金硝石%s (theurgy:alchemical_niter_mobs_rare)"><span>錬金硝石%s</span></span>
         </div>
     </article>
-    <article id="recipe-alchemical_niter_gems_rare-7" class="recipe-card" data-type="fermentation" data-search="錬金硝石%s theurgy:alchemical_niter_gems_rare fermentation #alchemical sulfurs/gems/rare #fermentation starters">
+    <article id="recipe-alchemical_niter_gems_common-3" class="recipe-card" data-type="fermentation" data-search="錬金硝石%s theurgy:alchemical_niter_gems_common fermentation 錬金硫黄%s 等 任意の板材 錬金硝石%s">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="theurgy:alchemical_niter_gems_rare">錬金硝石%s</span>
-        <span class="badge">fermentation</span>
+        <span class="recipe-result-name" title="theurgy:alchemical_niter_gems_common">錬金硝石%s</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">fermentation</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#theurgy:alchemical_sulfurs/gems/rare"><span>#alchemical sulfurs/gems/rare</span></span><span class="item-pill" title="#theurgy:fermentation_starters"><img class="mc-icon-sm" src="../assets/icons/theurgy/fermentation_starter.png" alt="" loading="lazy"><span>#fermentation starters</span></span>
+          <span class="item-pill" data-item-id="theurgy:alchemical_sulfur_lapis" title="錬金硫黄%s 等 (#theurgy:alchemical_sulfurs/gems/common)"><span>錬金硫黄%s 等</span></span><span class="item-pill" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span>任意の板材</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:alchemical_niter_gems_rare"><span>錬金硝石%s</span></span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_niter_gems_common" title="錬金硝石%s (theurgy:alchemical_niter_gems_common)"><span>錬金硝石%s</span></span>
         </div>
     </article>
-    <article id="recipe-alchemical_niter_gems_rare-8" class="recipe-card" data-type="fermentation" data-search="錬金硝石%s theurgy:alchemical_niter_gems_rare fermentation #alchemical sulfurs/gems/rare 任意の板材">
+    <article id="recipe-alchemical_niter_gems_common-4" class="recipe-card" data-type="fermentation" data-search="錬金硝石%s theurgy:alchemical_niter_gems_common fermentation 錬金硫黄%s 等 卵 錬金硝石%s">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="theurgy:alchemical_niter_gems_rare">錬金硝石%s</span>
-        <span class="badge">fermentation</span>
+        <span class="recipe-result-name" title="theurgy:alchemical_niter_gems_common">錬金硝石%s</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">fermentation</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#theurgy:alchemical_sulfurs/gems/rare"><span>#alchemical sulfurs/gems/rare</span></span><span class="item-pill" title="#minecraft:planks"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span>任意の板材</span></span>
+          <span class="item-pill" data-item-id="theurgy:alchemical_sulfur_lapis" title="錬金硫黄%s 等 (#theurgy:alchemical_sulfurs/gems/common)"><span>錬金硫黄%s 等</span></span><span class="item-pill" data-item-id="minecraft:egg" title="卵 (#c:eggs)"><img class="mc-icon-sm" src="../assets/icons/minecraft/egg.png" alt="" loading="lazy"><span>卵</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:alchemical_niter_gems_rare"><span>錬金硝石%s</span></span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_niter_gems_common" title="錬金硝石%s (theurgy:alchemical_niter_gems_common)"><span>錬金硝石%s</span></span>
         </div>
     </article>
-    <article id="recipe-alchemical_sulfur_cod" class="recipe-card" data-type="liquefaction" data-search="錬金硫黄%s theurgy:alchemical_sulfur_cod liquefaction 生鱈">
+    <article id="recipe-alchemical_niter_metals_rare-3" class="recipe-card" data-type="fermentation" data-search="錬金硝石%s theurgy:alchemical_niter_metals_rare fermentation 錬金硫黄%s 等 砂糖 等 錬金硝石%s">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="theurgy:alchemical_niter_metals_rare">錬金硝石%s</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">fermentation</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="theurgy:alchemical_sulfur_silver" title="錬金硫黄%s 等 (#theurgy:alchemical_sulfurs/metals/rare)"><span>錬金硫黄%s 等</span></span><span class="item-pill" data-item-id="minecraft:sugar" title="砂糖 等 (#c:sugars)"><img class="mc-icon-sm" src="../assets/icons/minecraft/sugar.png" alt="" loading="lazy"><span>砂糖 等</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_niter_metals_rare" title="錬金硝石%s (theurgy:alchemical_niter_metals_rare)"><span>錬金硝石%s</span></span>
+        </div>
+    </article>
+    <article id="recipe-alchemical_niter_metals_rare-4" class="recipe-card" data-type="fermentation" data-search="錬金硝石%s theurgy:alchemical_niter_metals_rare fermentation 錬金硫黄%s 等 発酵の素 等 錬金硝石%s">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="theurgy:alchemical_niter_metals_rare">錬金硝石%s</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">fermentation</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="theurgy:alchemical_sulfur_silver" title="錬金硫黄%s 等 (#theurgy:alchemical_sulfurs/metals/rare)"><span>錬金硫黄%s 等</span></span><span class="item-pill" data-item-id="theurgy:fermentation_starter" title="発酵の素 等 (#theurgy:fermentation_starters)"><img class="mc-icon-sm" src="../assets/icons/theurgy/fermentation_starter.png" alt="" loading="lazy"><span>発酵の素 等</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_niter_metals_rare" title="錬金硝石%s (theurgy:alchemical_niter_metals_rare)"><span>錬金硝石%s</span></span>
+        </div>
+    </article>
+    <article id="recipe-alchemical_niter_animals_rare-2" class="recipe-card" data-type="fermentation" data-search="錬金硝石%s theurgy:alchemical_niter_animals_rare fermentation 錬金硫黄%s 等 メイジブルーム 等 錬金硝石%s">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="theurgy:alchemical_niter_animals_rare">錬金硝石%s</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">fermentation</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="theurgy:alchemical_sulfur_rabbit_foot" title="錬金硫黄%s 等 (#theurgy:alchemical_sulfurs/animals/rare)"><span>錬金硫黄%s 等</span></span><span class="item-pill" data-item-id="ars_nouveau:magebloom" title="メイジブルーム 等 (#c:crops)"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/magebloom.png" alt="" loading="lazy"><span>メイジブルーム 等</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_niter_animals_rare" title="錬金硝石%s (theurgy:alchemical_niter_animals_rare)"><span>錬金硝石%s</span></span>
+        </div>
+    </article>
+    <article id="recipe-alchemical_niter_animals_rare-3" class="recipe-card" data-type="fermentation" data-search="錬金硝石%s theurgy:alchemical_niter_animals_rare fermentation 錬金硫黄%s 等 任意の花 錬金硝石%s">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="theurgy:alchemical_niter_animals_rare">錬金硝石%s</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">fermentation</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="theurgy:alchemical_sulfur_rabbit_foot" title="錬金硫黄%s 等 (#theurgy:alchemical_sulfurs/animals/rare)"><span>錬金硫黄%s 等</span></span><span class="item-pill" data-item-id="minecraft:poppy" title="任意の花 (#minecraft:flowers)"><img class="mc-icon-sm" src="../assets/icons/minecraft/poppy.png" alt="" loading="lazy"><span>任意の花</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_niter_animals_rare" title="錬金硝石%s (theurgy:alchemical_niter_animals_rare)"><span>錬金硝石%s</span></span>
+        </div>
+    </article>
+    <article id="recipe-alchemical_niter_mobs_commond-3" class="recipe-card" data-type="fermentation" data-search="錬金硝石%s theurgy:alchemical_niter_mobs_commond fermentation 錬金硫黄%s 等 メイジブルーム 等 錬金硝石%s">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="theurgy:alchemical_niter_mobs_commond">錬金硝石%s</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">fermentation</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="theurgy:alchemical_sulfur_arrow" title="錬金硫黄%s 等 (#theurgy:alchemical_sulfurs/mobs/common/automatic_recipes)"><span>錬金硫黄%s 等</span></span><span class="item-pill" data-item-id="ars_nouveau:magebloom" title="メイジブルーム 等 (#c:crops)"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/magebloom.png" alt="" loading="lazy"><span>メイジブルーム 等</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_niter_mobs_commond" title="錬金硝石%s (theurgy:alchemical_niter_mobs_commond)"><span>錬金硝石%s</span></span>
+        </div>
+    </article>
+    <article id="recipe-alchemical_niter_mobs_commond-4" class="recipe-card" data-type="fermentation" data-search="錬金硝石%s theurgy:alchemical_niter_mobs_commond fermentation 錬金硫黄%s メイジブルームの種 等 錬金硝石%s ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="theurgy:alchemical_niter_mobs_commond">錬金硝石%s ×2</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">fermentation</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="theurgy:alchemical_sulfur_skeleton_skull" title="錬金硫黄%s (theurgy:alchemical_sulfur_skeleton_skull)"><span>錬金硫黄%s</span></span><span class="item-pill" data-item-id="ars_nouveau:magebloom_crop" title="メイジブルームの種 等 (#c:seeds)"><img class="mc-icon-sm" src="../assets/icons/ars_nouveau/magebloom_crop.png" alt="" loading="lazy"><span>メイジブルームの種 等</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_niter_mobs_commond" title="錬金硝石%s ×2 (theurgy:alchemical_niter_mobs_commond)"><span>錬金硝石%s ×2</span></span>
+        </div>
+    </article>
+    <article id="recipe-alchemical_niter_gems_abundant-2" class="recipe-card" data-type="fermentation" data-search="錬金硝石%s theurgy:alchemical_niter_gems_abundant fermentation 錬金硫黄%s 等 任意の板材 錬金硝石%s">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="theurgy:alchemical_niter_gems_abundant">錬金硝石%s</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">fermentation</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="theurgy:alchemical_sulfur_apatite" title="錬金硫黄%s 等 (#theurgy:alchemical_sulfurs/gems/abundant)"><span>錬金硫黄%s 等</span></span><span class="item-pill" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span>任意の板材</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_niter_gems_abundant" title="錬金硝石%s (theurgy:alchemical_niter_gems_abundant)"><span>錬金硝石%s</span></span>
+        </div>
+    </article>
+    <article id="recipe-alchemical_niter_gems_abundant-3" class="recipe-card" data-type="fermentation" data-search="錬金硝石%s theurgy:alchemical_niter_gems_abundant fermentation 錬金硫黄%s 等 発酵の素 等 錬金硝石%s">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="theurgy:alchemical_niter_gems_abundant">錬金硝石%s</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">fermentation</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="theurgy:alchemical_sulfur_apatite" title="錬金硫黄%s 等 (#theurgy:alchemical_sulfurs/gems/abundant)"><span>錬金硫黄%s 等</span></span><span class="item-pill" data-item-id="theurgy:fermentation_starter" title="発酵の素 等 (#theurgy:fermentation_starters)"><img class="mc-icon-sm" src="../assets/icons/theurgy/fermentation_starter.png" alt="" loading="lazy"><span>発酵の素 等</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_niter_gems_abundant" title="錬金硝石%s (theurgy:alchemical_niter_gems_abundant)"><span>錬金硝石%s</span></span>
+        </div>
+    </article>
+    <article id="recipe-alchemical_sulfur_cod" class="recipe-card" data-type="liquefaction" data-search="錬金硫黄%s theurgy:alchemical_sulfur_cod liquefaction 生鱈 錬金硫黄%s">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:alchemical_sulfur_cod">錬金硫黄%s</span>
-        <span class="badge">liquefaction</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">liquefaction</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:cod"><img class="mc-icon-sm" src="../assets/icons/minecraft/cod.png" alt="" loading="lazy"><span>生鱈</span></span>
+          <span class="item-pill" data-item-id="minecraft:cod" title="生鱈 (minecraft:cod)"><img class="mc-icon-sm" src="../assets/icons/minecraft/cod.png" alt="" loading="lazy"><span>生鱈</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:alchemical_sulfur_cod"><span>錬金硫黄%s</span></span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_sulfur_cod" title="錬金硫黄%s (theurgy:alchemical_sulfur_cod)"><span>錬金硫黄%s</span></span>
         </div>
     </article>
-    <article id="recipe-alchemical_sulfur_egg" class="recipe-card" data-type="liquefaction" data-search="錬金硫黄%s theurgy:alchemical_sulfur_egg liquefaction 卵">
+    <article id="recipe-alchemical_sulfur_egg" class="recipe-card" data-type="liquefaction" data-search="錬金硫黄%s theurgy:alchemical_sulfur_egg liquefaction 卵 錬金硫黄%s">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:alchemical_sulfur_egg">錬金硫黄%s</span>
-        <span class="badge">liquefaction</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">liquefaction</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:egg"><img class="mc-icon-sm" src="../assets/icons/minecraft/egg.png" alt="" loading="lazy"><span>卵</span></span>
+          <span class="item-pill" data-item-id="minecraft:egg" title="卵 (minecraft:egg)"><img class="mc-icon-sm" src="../assets/icons/minecraft/egg.png" alt="" loading="lazy"><span>卵</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:alchemical_sulfur_egg"><span>錬金硫黄%s</span></span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_sulfur_egg" title="錬金硫黄%s (theurgy:alchemical_sulfur_egg)"><span>錬金硫黄%s</span></span>
         </div>
     </article>
-    <article id="recipe-alchemical_sulfur_fir" class="recipe-card" data-type="liquefaction" data-search="錬金硫黄%s theurgy:alchemical_sulfur_fir liquefaction #logs/fir">
+    <article id="recipe-alchemical_sulfur_fir" class="recipe-card" data-type="liquefaction" data-search="錬金硫黄%s theurgy:alchemical_sulfur_fir liquefaction #logs/fir 錬金硫黄%s">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:alchemical_sulfur_fir">錬金硫黄%s</span>
-        <span class="badge">liquefaction</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">liquefaction</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:logs/fir"><span>#logs/fir</span></span>
+          <span class="item-pill" data-item-id="#c:logs/fir" title="#logs/fir (#c:logs/fir)"><span>#logs/fir</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:alchemical_sulfur_fir"><span>錬金硫黄%s</span></span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_sulfur_fir" title="錬金硫黄%s (theurgy:alchemical_sulfur_fir)"><span>錬金硫黄%s</span></span>
         </div>
     </article>
-    <article id="recipe-alchemical_sulfur_ice" class="recipe-card" data-type="liquefaction" data-search="錬金硫黄%s theurgy:alchemical_sulfur_ice liquefaction packed ice">
+    <article id="recipe-alchemical_sulfur_ice" class="recipe-card" data-type="liquefaction" data-search="錬金硫黄%s theurgy:alchemical_sulfur_ice liquefaction packed ice 錬金硫黄%s ×9">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:alchemical_sulfur_ice">錬金硫黄%s ×9</span>
-        <span class="badge">liquefaction</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">liquefaction</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:packed_ice"><img class="mc-icon-sm" src="../assets/icons/minecraft/packed_ice.png" alt="" loading="lazy"><span>Packed Ice</span></span>
+          <span class="item-pill" data-item-id="minecraft:packed_ice" title="Packed Ice (minecraft:packed_ice)"><img class="mc-icon-sm" src="../assets/icons/minecraft/packed_ice.png" alt="" loading="lazy"><span>Packed Ice</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:alchemical_sulfur_ice"><span>錬金硫黄%s ×9</span></span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_sulfur_ice" title="錬金硫黄%s ×9 (theurgy:alchemical_sulfur_ice)"><span>錬金硫黄%s ×9</span></span>
         </div>
     </article>
-    <article id="recipe-alchemical_sulfur_ice-2" class="recipe-card" data-type="liquefaction" data-search="錬金硫黄%s theurgy:alchemical_sulfur_ice liquefaction ice">
+    <article id="recipe-alchemical_sulfur_ice-2" class="recipe-card" data-type="liquefaction" data-search="錬金硫黄%s theurgy:alchemical_sulfur_ice liquefaction ice 錬金硫黄%s">
       <div class="recipe-head">
         <span class="recipe-result-name" title="theurgy:alchemical_sulfur_ice">錬金硫黄%s</span>
-        <span class="badge">liquefaction</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">liquefaction</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:ice"><img class="mc-icon-sm" src="../assets/icons/minecraft/ice.png" alt="" loading="lazy"><span>Ice</span></span>
+          <span class="item-pill" data-item-id="minecraft:ice" title="Ice (minecraft:ice)"><img class="mc-icon-sm" src="../assets/icons/minecraft/ice.png" alt="" loading="lazy"><span>Ice</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="theurgy:alchemical_sulfur_ice"><span>錬金硫黄%s</span></span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_sulfur_ice" title="錬金硫黄%s (theurgy:alchemical_sulfur_ice)"><span>錬金硫黄%s</span></span>
+        </div>
+    </article>
+    <article id="recipe-alchemical_sulfur_mud" class="recipe-card" data-type="liquefaction" data-search="錬金硫黄%s theurgy:alchemical_sulfur_mud liquefaction mud 錬金硫黄%s">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="theurgy:alchemical_sulfur_mud">錬金硫黄%s</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">liquefaction</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:mud" title="Mud (minecraft:mud)"><img class="mc-icon-sm" src="../assets/icons/minecraft/mud.png" alt="" loading="lazy"><span>Mud</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_sulfur_mud" title="錬金硫黄%s (theurgy:alchemical_sulfur_mud)"><span>錬金硫黄%s</span></span>
+        </div>
+    </article>
+    <article id="recipe-alchemical_sulfur_oat" class="recipe-card" data-type="liquefaction" data-search="錬金硫黄%s theurgy:alchemical_sulfur_oat liquefaction #crops/oat 錬金硫黄%s">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="theurgy:alchemical_sulfur_oat">錬金硫黄%s</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">liquefaction</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="#c:crops/oat" title="#crops/oat (#c:crops/oat)"><span>#crops/oat</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_sulfur_oat" title="錬金硫黄%s (theurgy:alchemical_sulfur_oat)"><span>錬金硫黄%s</span></span>
+        </div>
+    </article>
+    <article id="recipe-alchemical_sulfur_red" class="recipe-card" data-type="liquefaction" data-search="錬金硫黄%s theurgy:alchemical_sulfur_red liquefaction #sands/red 錬金硫黄%s">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="theurgy:alchemical_sulfur_red">錬金硫黄%s</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">liquefaction</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="#c:sands/red" title="#sands/red (#c:sands/red)"><span>#sands/red</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="theurgy:alchemical_sulfur_red" title="錬金硫黄%s (theurgy:alchemical_sulfur_red)"><span>錬金硫黄%s</span></span>
         </div>
     </article></div>
     
@@ -1067,6 +1081,7 @@
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
+  <script src="../assets/recipe-links.js" defer></script>
   <script src="../assets/app.js" defer></script>
 </body>
 </html>

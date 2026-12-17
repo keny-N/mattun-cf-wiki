@@ -38,7 +38,7 @@
       </div>
     </section>
 
-    <nav class="toc-bar" aria-label="ページ内目次"><span class="toc-label">目次：</span><a class="toc-link" href="#sec-diagram">🗺️ 進行図解</a><a class="toc-link" href="#sec-steps">📖 進め方</a><a class="toc-link" href="#sec-quests">📜 クエスト (12)</a><a class="toc-link" href="#sec-recipes">🛠️ 実レシピ (0)</a><a class="toc-link" href="#sec-related">🔗 関連MOD</a></nav>
+    <nav class="toc-bar" aria-label="ページ内目次"><span class="toc-label">目次：</span><a class="toc-link" href="#sec-diagram">🗺️ 進行図解</a><a class="toc-link" href="#sec-steps">📖 進め方</a><a class="toc-link" href="#sec-quests">📜 クエスト (12)</a><a class="toc-link" href="#sec-recipes">🛠️ 実レシピ (80)</a><a class="toc-link" href="#sec-related">🔗 関連MOD</a></nav>
     
         <h2 id="sec-diagram" class="section-title">システム構成・進行フロー図解</h2>
         <div class="diagram-box">
@@ -70,8 +70,1036 @@
         <h2 id="sec-quests" class="section-title">FTB Quests 収録クエスト（一部抜粋）</h2>
         <div class="quest-list"><div class="quest-card"><h4>ようこそ to PNC</h4><p>圧縮鋼 は、鉄インゴット を地面に投げつけ、onで爆破し、TNTで TNTを用いてクラフトしますが、必ずしも元が取れるとは限りません。 Expected loss is 25% of your Iron thrown. - ケーブルティアの変換には Casing が必要です（デフォルトは LV）。 注：SHIFTを任意のPNCアイテムにかざすと、そのアイテムの説明が表示されます。</p></div><div class="quest-card"><h4>初めての圧力室</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>精製所</h4><p>The Refinery is a multiblock in which you place the Refinery Controller on the bottom and and Refineries on top of it, two to begin with. You can place up to 4 but this will not increase the speed of the Refinery, but al</p></div><div class="quest-card"><h4>ディーゼル</h4><p>This substance can be processed in a Thermopneumatic Processing Plant to produce Kerosene or, by adding Redstone, Lubricant. これは妥当な 液体燃料として機能し、また配置 炉に入れることもできます。</p></div><div class="quest-card"><h4>灯油</h4><p>This substance can be processed in a Thermopneumatic Processing Plant to produce Gasoline, which is a high-quality liquid fuel. また、placedをFurnaceに入れることもできます。</p></div><div class="quest-card"><h4>ガソリン</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>溶融プラスチック</h4><p>Pour the liquid into the world or chill it in an inventory with a Heat Frame to solidify it into Plastic Sheets. Heat Frameを使用すると、より良い結果が得られる場合があります。</p></div><div class="quest-card"><h4>潤滑剤</h4><p>RedstoneおよびDieselで作成され、Speed Upgradeに使用される。</p></div><div class="quest-card"><h4>エッチング酸</h4><p>Add Etching Acid to an Etching Tank to convert: 空のPCB -&gt; 未組み立てのPCB.</p></div><div class="quest-card"><h4>圧力 ゲージ</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>エレベーター</h4><p>The Elevator uses pressure to move you up and down to different floors using the Controller, by placing one Elevator you can go up a total of six blocks, if you stack the Elevator Bases on top of each above the max heigh</p></div><div class="quest-card"><h4>物流フレーム</h4><p>ロジスティクスフレームは、ドローンや少なくとも3barまで加圧されたパイプを用いることで、ネットワーク内の物流作業を簡素化します。すべてのロジスティクスフレームを扱うには、logistics wrenchが必要です。 フレームはネットワーク内で、優先順位の高い順に以下のように動作します。 - アクティブなプロバイダーフレームは、アイテムをリクエスト元、ストレージ、およびデフォルトストレージフレームにプッシュします。 - デフォルトのスト</p></div></div>
     
-        <h2 id="sec-recipes" class="section-title">実レシピ一覧</h2>
-        <div class="empty-state">このMOD本体（JAR）には標準JSON形式のクラフトレシピが含まれていません（システム変更・UI・ライブラリ・ワールド生成系MODなど）。</div>
+        <h2 id="sec-recipes" class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 80 / 751 件</span></h2>
+        <p class="recipe-note">MOD本体から抽出した全 751 件のうち代表的な 80 件を掲載（未掲載レシピはゲーム内のEMIで確認できます）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" aria-label="抽出済みレシピを検索" placeholder="抽出済み 80 件から検索（スペース区切りAND検索可：例 鉄 インゴット）…">
+          <span class="stat-pill" aria-live="polite">表示中：<strong id="recipe-visible-count">80</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="作業台（定形）" aria-pressed="false">作業台（定形） (16)</button><button class="chip type-chip" data-type="作業台（不定形）" aria-pressed="false">作業台（不定形） (16)</button><button class="chip type-chip" data-type="石切台" aria-pressed="false">石切台 (16)</button><button class="chip type-chip" data-type="crafting shaped pressurizable" aria-pressed="false">crafting shaped pressurizable (13)</button><button class="chip type-chip" data-type="assembly drill" aria-pressed="false">assembly drill (4)</button><button class="chip type-chip" data-type="assembly laser" aria-pressed="false">assembly laser (4)</button><button class="chip type-chip" data-type="かまど精錬" aria-pressed="false">かまど精錬 (3)</button><button class="chip type-chip" data-type="explosion crafting" aria-pressed="false">explosion crafting (3)</button><button class="chip type-chip" data-type="compressor upgrade crafting" aria-pressed="false">compressor upgrade crafting (2)</button><button class="chip type-chip" data-type="pressure chamber" aria-pressed="false">pressure chamber (2)</button><button class="chip type-chip" data-type="溶鉱炉" aria-pressed="false">溶鉱炉 (1)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article id="recipe-assembly_controller" class="recipe-card" data-type="作業台（定形）" data-search="組立コントローラー pneumaticcraft:assembly_controller 作業台（定形） 完成したpcb 圧力チューブ 完成したpcb 完成したpcb 圧縮鉄インゴット 等 圧縮鉄インゴット 等 圧縮鉄インゴット 等">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:assembly_controller">組立コントローラー</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" data-item-id="pneumaticcraft:printed_circuit_board" title="完成したPCB (pneumaticcraft:printed_circuit_board)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/printed_circuit_board.png" alt="" loading="lazy"><span class="slot-label">完成したPCB</span></div><div class="slot empty"></div><div class="slot" data-item-id="pneumaticcraft:pressure_tube" title="圧力チューブ (pneumaticcraft:pressure_tube)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/pressure_tube.png" alt="" loading="lazy"><span class="slot-label">圧力チューブ</span></div><div class="slot" data-item-id="pneumaticcraft:printed_circuit_board" title="完成したPCB (pneumaticcraft:printed_circuit_board)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/printed_circuit_board.png" alt="" loading="lazy"><span class="slot-label">完成したPCB</span></div><div class="slot" data-item-id="pneumaticcraft:printed_circuit_board" title="完成したPCB (pneumaticcraft:printed_circuit_board)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/printed_circuit_board.png" alt="" loading="lazy"><span class="slot-label">完成したPCB</span></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="pneumaticcraft:assembly_controller" title="組立コントローラー (pneumaticcraft:assembly_controller)">
+            <img class="mc-icon" src="../assets/icons/pneumaticcraft/assembly_controller.png" alt="" loading="lazy"><span class="slot-label">組立コントローラー</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-programmable_controller" class="recipe-card" data-type="作業台（定形）" data-search="プログラマブルコントローラー pneumaticcraft:programmable_controller 作業台（定形） 圧縮鉄インゴット 等 リモート 圧縮鉄インゴット 等 完成したpcb ドローン 高機能圧力チューブ 圧縮鉄インゴット 等 ネットワークレジストリ 圧縮鉄インゴット 等">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:programmable_controller">プログラマブルコントローラー</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot" data-item-id="pneumaticcraft:remote" title="リモート (pneumaticcraft:remote)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/remote.png" alt="" loading="lazy"><span class="slot-label">リモート</span></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot" data-item-id="pneumaticcraft:printed_circuit_board" title="完成したPCB (pneumaticcraft:printed_circuit_board)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/printed_circuit_board.png" alt="" loading="lazy"><span class="slot-label">完成したPCB</span></div><div class="slot" data-item-id="pneumaticcraft:drone" title="ドローン (pneumaticcraft:drone)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/drone.png" alt="" loading="lazy"><span class="slot-label">ドローン</span></div><div class="slot" data-item-id="pneumaticcraft:advanced_pressure_tube" title="高機能圧力チューブ (pneumaticcraft:advanced_pressure_tube)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/advanced_pressure_tube.png" alt="" loading="lazy"><span class="slot-label">高機能圧力チューブ</span></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot" data-item-id="pneumaticcraft:network_registry" title="ネットワークレジストリ (pneumaticcraft:network_registry)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/network_registry.png" alt="" loading="lazy"><span class="slot-label">ネットワークレジストリ</span></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="pneumaticcraft:programmable_controller" title="プログラマブルコントローラー (pneumaticcraft:programmable_controller)">
+            <img class="mc-icon" src="../assets/icons/pneumaticcraft/programmable_controller.png" alt="" loading="lazy"><span class="slot-label">プログラマブルコントローラー</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-drone" class="recipe-card" data-type="作業台（定形）" data-search="ドローン pneumaticcraft:drone 作業台（定形） タービンローター タービンローター 完成したpcb タービンローター タービンローター">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:drone">ドローン</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" data-item-id="pneumaticcraft:turbine_rotor" title="タービンローター (pneumaticcraft:turbine_rotor)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/turbine_rotor.png" alt="" loading="lazy"><span class="slot-label">タービンローター</span></div><div class="slot empty"></div><div class="slot" data-item-id="pneumaticcraft:turbine_rotor" title="タービンローター (pneumaticcraft:turbine_rotor)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/turbine_rotor.png" alt="" loading="lazy"><span class="slot-label">タービンローター</span></div><div class="slot" data-item-id="pneumaticcraft:printed_circuit_board" title="完成したPCB (pneumaticcraft:printed_circuit_board)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/printed_circuit_board.png" alt="" loading="lazy"><span class="slot-label">完成したPCB</span></div><div class="slot" data-item-id="pneumaticcraft:turbine_rotor" title="タービンローター (pneumaticcraft:turbine_rotor)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/turbine_rotor.png" alt="" loading="lazy"><span class="slot-label">タービンローター</span></div><div class="slot empty"></div><div class="slot" data-item-id="pneumaticcraft:turbine_rotor" title="タービンローター (pneumaticcraft:turbine_rotor)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/turbine_rotor.png" alt="" loading="lazy"><span class="slot-label">タービンローター</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="pneumaticcraft:drone" title="ドローン (pneumaticcraft:drone)">
+            <img class="mc-icon" src="../assets/icons/pneumaticcraft/drone.png" alt="" loading="lazy"><span class="slot-label">ドローン</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-remote" class="recipe-card" data-type="作業台（定形）" data-search="リモート pneumaticcraft:remote 作業台（定形） ネットワークioポート トランジスタ gpsツール トランジスタ トランジスタ ネットワークデータストレージ トランジスタ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:remote">リモート</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" data-item-id="pneumaticcraft:network_io_port" title="ネットワークIOポート (pneumaticcraft:network_io_port)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/network_io_port.png" alt="" loading="lazy"><span class="slot-label">ネットワークIOポート</span></div><div class="slot empty"></div><div class="slot" data-item-id="pneumaticcraft:transistor" title="トランジスタ (pneumaticcraft:transistor)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/transistor.png" alt="" loading="lazy"><span class="slot-label">トランジスタ</span></div><div class="slot" data-item-id="pneumaticcraft:gps_tool" title="GPSツール (pneumaticcraft:gps_tool)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/gps_tool.png" alt="" loading="lazy"><span class="slot-label">GPSツール</span></div><div class="slot" data-item-id="pneumaticcraft:transistor" title="トランジスタ (pneumaticcraft:transistor)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/transistor.png" alt="" loading="lazy"><span class="slot-label">トランジスタ</span></div><div class="slot" data-item-id="pneumaticcraft:transistor" title="トランジスタ (pneumaticcraft:transistor)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/transistor.png" alt="" loading="lazy"><span class="slot-label">トランジスタ</span></div><div class="slot" data-item-id="pneumaticcraft:network_data_storage" title="ネットワークデータストレージ (pneumaticcraft:network_data_storage)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/network_data_storage.png" alt="" loading="lazy"><span class="slot-label">ネットワークデータストレージ</span></div><div class="slot" data-item-id="pneumaticcraft:transistor" title="トランジスタ (pneumaticcraft:transistor)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/transistor.png" alt="" loading="lazy"><span class="slot-label">トランジスタ</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="pneumaticcraft:remote" title="リモート (pneumaticcraft:remote)">
+            <img class="mc-icon" src="../assets/icons/pneumaticcraft/remote.png" alt="" loading="lazy"><span class="slot-label">リモート</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-copper_ingot" class="recipe-card" data-type="作業台（定形）" data-search="銅インゴット minecraft:copper_ingot 作業台（定形） 銅塊 銅塊 銅塊 銅塊 銅塊 銅塊 銅塊 銅塊 銅塊">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:copper_ingot">銅インゴット</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="pneumaticcraft:copper_nugget" title="銅塊 (pneumaticcraft:copper_nugget)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/copper_nugget.png" alt="" loading="lazy"><span class="slot-label">銅塊</span></div><div class="slot" data-item-id="pneumaticcraft:copper_nugget" title="銅塊 (pneumaticcraft:copper_nugget)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/copper_nugget.png" alt="" loading="lazy"><span class="slot-label">銅塊</span></div><div class="slot" data-item-id="pneumaticcraft:copper_nugget" title="銅塊 (pneumaticcraft:copper_nugget)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/copper_nugget.png" alt="" loading="lazy"><span class="slot-label">銅塊</span></div><div class="slot" data-item-id="pneumaticcraft:copper_nugget" title="銅塊 (pneumaticcraft:copper_nugget)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/copper_nugget.png" alt="" loading="lazy"><span class="slot-label">銅塊</span></div><div class="slot" data-item-id="pneumaticcraft:copper_nugget" title="銅塊 (pneumaticcraft:copper_nugget)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/copper_nugget.png" alt="" loading="lazy"><span class="slot-label">銅塊</span></div><div class="slot" data-item-id="pneumaticcraft:copper_nugget" title="銅塊 (pneumaticcraft:copper_nugget)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/copper_nugget.png" alt="" loading="lazy"><span class="slot-label">銅塊</span></div><div class="slot" data-item-id="pneumaticcraft:copper_nugget" title="銅塊 (pneumaticcraft:copper_nugget)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/copper_nugget.png" alt="" loading="lazy"><span class="slot-label">銅塊</span></div><div class="slot" data-item-id="pneumaticcraft:copper_nugget" title="銅塊 (pneumaticcraft:copper_nugget)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/copper_nugget.png" alt="" loading="lazy"><span class="slot-label">銅塊</span></div><div class="slot" data-item-id="pneumaticcraft:copper_nugget" title="銅塊 (pneumaticcraft:copper_nugget)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/copper_nugget.png" alt="" loading="lazy"><span class="slot-label">銅塊</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="minecraft:copper_ingot" title="銅インゴット (minecraft:copper_ingot)">
+            <img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-bandage" class="recipe-card" data-type="作業台（定形）" data-search="絆創膏 pneumaticcraft:bandage 作業台（定形） グリセロールの滴 グリセロールの滴 white carpet 等 グリセロールの滴 グリセロールの滴">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:bandage">絆創膏</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" data-item-id="pneumaticcraft:glycerol" title="グリセロールの滴 (pneumaticcraft:glycerol)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/glycerol.png" alt="" loading="lazy"><span class="slot-label">グリセロールの滴</span></div><div class="slot empty"></div><div class="slot" data-item-id="pneumaticcraft:glycerol" title="グリセロールの滴 (pneumaticcraft:glycerol)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/glycerol.png" alt="" loading="lazy"><span class="slot-label">グリセロールの滴</span></div><div class="slot" data-item-id="minecraft:white_carpet" title="White Carpet 等 (#minecraft:wool_carpets)"><img class="mc-icon" src="../assets/icons/minecraft/white_carpet.png" alt="" loading="lazy"><span class="slot-label">White Carpet 等</span></div><div class="slot" data-item-id="pneumaticcraft:glycerol" title="グリセロールの滴 (pneumaticcraft:glycerol)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/glycerol.png" alt="" loading="lazy"><span class="slot-label">グリセロールの滴</span></div><div class="slot empty"></div><div class="slot" data-item-id="pneumaticcraft:glycerol" title="グリセロールの滴 (pneumaticcraft:glycerol)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/glycerol.png" alt="" loading="lazy"><span class="slot-label">グリセロールの滴</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="pneumaticcraft:bandage" title="絆創膏 (pneumaticcraft:bandage)">
+            <img class="mc-icon" src="../assets/icons/pneumaticcraft/bandage.png" alt="" loading="lazy"><span class="slot-label">絆創膏</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-gas_lift" class="recipe-card" data-type="作業台（定形）" data-search="ガスリフト pneumaticcraft:gas_lift 作業台（定形） 圧力チューブ 圧力チューブ 小型流体タンク 圧力チューブ 強化された石のハーフブロック 強化された石のハーフブロック 強化された石のハーフブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:gas_lift">ガスリフト</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" data-item-id="pneumaticcraft:pressure_tube" title="圧力チューブ (pneumaticcraft:pressure_tube)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/pressure_tube.png" alt="" loading="lazy"><span class="slot-label">圧力チューブ</span></div><div class="slot empty"></div><div class="slot" data-item-id="pneumaticcraft:pressure_tube" title="圧力チューブ (pneumaticcraft:pressure_tube)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/pressure_tube.png" alt="" loading="lazy"><span class="slot-label">圧力チューブ</span></div><div class="slot" data-item-id="pneumaticcraft:small_tank" title="小型流体タンク (pneumaticcraft:small_tank)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/small_tank.png" alt="" loading="lazy"><span class="slot-label">小型流体タンク</span></div><div class="slot" data-item-id="pneumaticcraft:pressure_tube" title="圧力チューブ (pneumaticcraft:pressure_tube)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/pressure_tube.png" alt="" loading="lazy"><span class="slot-label">圧力チューブ</span></div><div class="slot" data-item-id="pneumaticcraft:reinforced_stone_slab" title="強化された石のハーフブロック (pneumaticcraft:reinforced_stone_slab)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/reinforced_stone_slab.png" alt="" loading="lazy"><span class="slot-label">強化された石のハーフブロック</span></div><div class="slot" data-item-id="pneumaticcraft:reinforced_stone_slab" title="強化された石のハーフブロック (pneumaticcraft:reinforced_stone_slab)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/reinforced_stone_slab.png" alt="" loading="lazy"><span class="slot-label">強化された石のハーフブロック</span></div><div class="slot" data-item-id="pneumaticcraft:reinforced_stone_slab" title="強化された石のハーフブロック (pneumaticcraft:reinforced_stone_slab)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/reinforced_stone_slab.png" alt="" loading="lazy"><span class="slot-label">強化された石のハーフブロック</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="pneumaticcraft:gas_lift" title="ガスリフト (pneumaticcraft:gas_lift)">
+            <img class="mc-icon" src="../assets/icons/pneumaticcraft/gas_lift.png" alt="" loading="lazy"><span class="slot-label">ガスリフト</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-gps_tool" class="recipe-card" data-type="作業台（定形）" data-search="gpsツール pneumaticcraft:gps_tool 作業台（定形） レッドストーントーチ プラスチックシート 等 タイルガラス板 等 プラスチックシート 等 プラスチックシート 等 ダイヤモンド プラスチックシート 等">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:gps_tool">GPSツール</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" data-item-id="minecraft:redstone_torch" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span class="slot-label">レッドストーントーチ</span></div><div class="slot empty"></div><div class="slot" data-item-id="pneumaticcraft:plastic" title="プラスチックシート 等 (#pneumaticcraft:plastic_sheets)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/plastic.png" alt="" loading="lazy"><span class="slot-label">プラスチックシート 等</span></div><div class="slot" data-item-id="create:tiled_glass_pane" title="タイルガラス板 等 (#c:glass_panes)"><img class="mc-icon" src="../assets/icons/create/tiled_glass_pane.png" alt="" loading="lazy"><span class="slot-label">タイルガラス板 等</span></div><div class="slot" data-item-id="pneumaticcraft:plastic" title="プラスチックシート 等 (#pneumaticcraft:plastic_sheets)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/plastic.png" alt="" loading="lazy"><span class="slot-label">プラスチックシート 等</span></div><div class="slot" data-item-id="pneumaticcraft:plastic" title="プラスチックシート 等 (#pneumaticcraft:plastic_sheets)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/plastic.png" alt="" loading="lazy"><span class="slot-label">プラスチックシート 等</span></div><div class="slot" data-item-id="minecraft:diamond" title="ダイヤモンド (#c:gems/diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot" data-item-id="pneumaticcraft:plastic" title="プラスチックシート 等 (#pneumaticcraft:plastic_sheets)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/plastic.png" alt="" loading="lazy"><span class="slot-label">プラスチックシート 等</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="pneumaticcraft:gps_tool" title="GPSツール (pneumaticcraft:gps_tool)">
+            <img class="mc-icon" src="../assets/icons/pneumaticcraft/gps_tool.png" alt="" loading="lazy"><span class="slot-label">GPSツール</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-refinery" class="recipe-card" data-type="作業台（定形）" data-search="製油所コントローラー pneumaticcraft:refinery 作業台（定形） 強化された石のハーフブロック 強化された石のハーフブロック 強化された石のハーフブロック レッドストーン 小型流体タンク レッドストーン 強化された石のハーフブロック 強化された石のハーフブロック 強化された石のハーフブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:refinery">製油所コントローラー</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="pneumaticcraft:reinforced_stone_slab" title="強化された石のハーフブロック (pneumaticcraft:reinforced_stone_slab)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/reinforced_stone_slab.png" alt="" loading="lazy"><span class="slot-label">強化された石のハーフブロック</span></div><div class="slot" data-item-id="pneumaticcraft:reinforced_stone_slab" title="強化された石のハーフブロック (pneumaticcraft:reinforced_stone_slab)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/reinforced_stone_slab.png" alt="" loading="lazy"><span class="slot-label">強化された石のハーフブロック</span></div><div class="slot" data-item-id="pneumaticcraft:reinforced_stone_slab" title="強化された石のハーフブロック (pneumaticcraft:reinforced_stone_slab)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/reinforced_stone_slab.png" alt="" loading="lazy"><span class="slot-label">強化された石のハーフブロック</span></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" data-item-id="pneumaticcraft:small_tank" title="小型流体タンク (pneumaticcraft:small_tank)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/small_tank.png" alt="" loading="lazy"><span class="slot-label">小型流体タンク</span></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーン</span></div><div class="slot" data-item-id="pneumaticcraft:reinforced_stone_slab" title="強化された石のハーフブロック (pneumaticcraft:reinforced_stone_slab)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/reinforced_stone_slab.png" alt="" loading="lazy"><span class="slot-label">強化された石のハーフブロック</span></div><div class="slot" data-item-id="pneumaticcraft:reinforced_stone_slab" title="強化された石のハーフブロック (pneumaticcraft:reinforced_stone_slab)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/reinforced_stone_slab.png" alt="" loading="lazy"><span class="slot-label">強化された石のハーフブロック</span></div><div class="slot" data-item-id="pneumaticcraft:reinforced_stone_slab" title="強化された石のハーフブロック (pneumaticcraft:reinforced_stone_slab)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/reinforced_stone_slab.png" alt="" loading="lazy"><span class="slot-label">強化された石のハーフブロック</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="pneumaticcraft:refinery" title="製油所コントローラー (pneumaticcraft:refinery)">
+            <img class="mc-icon" src="../assets/icons/pneumaticcraft/refinery.png" alt="" loading="lazy"><span class="slot-label">製油所コントローラー</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-heat_pipe" class="recipe-card" data-type="作業台（定形）" data-search="ヒートパイプ pneumaticcraft:heat_pipe 作業台（定形） 断熱材 断熱材 断熱材 copper block 等 copper block 等 copper block 等 断熱材 断熱材 断熱材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:heat_pipe">ヒートパイプ ×6</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="pneumaticcraft:thermal_lagging" title="断熱材 (pneumaticcraft:thermal_lagging)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/thermal_lagging.png" alt="" loading="lazy"><span class="slot-label">断熱材</span></div><div class="slot" data-item-id="pneumaticcraft:thermal_lagging" title="断熱材 (pneumaticcraft:thermal_lagging)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/thermal_lagging.png" alt="" loading="lazy"><span class="slot-label">断熱材</span></div><div class="slot" data-item-id="pneumaticcraft:thermal_lagging" title="断熱材 (pneumaticcraft:thermal_lagging)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/thermal_lagging.png" alt="" loading="lazy"><span class="slot-label">断熱材</span></div><div class="slot" data-item-id="minecraft:copper_block" title="Copper Block 等 (#pneumaticcraft:heat_pipe_conductors)"><img class="mc-icon" src="../assets/icons/minecraft/copper_block.png" alt="" loading="lazy"><span class="slot-label">Copper Block 等</span></div><div class="slot" data-item-id="minecraft:copper_block" title="Copper Block 等 (#pneumaticcraft:heat_pipe_conductors)"><img class="mc-icon" src="../assets/icons/minecraft/copper_block.png" alt="" loading="lazy"><span class="slot-label">Copper Block 等</span></div><div class="slot" data-item-id="minecraft:copper_block" title="Copper Block 等 (#pneumaticcraft:heat_pipe_conductors)"><img class="mc-icon" src="../assets/icons/minecraft/copper_block.png" alt="" loading="lazy"><span class="slot-label">Copper Block 等</span></div><div class="slot" data-item-id="pneumaticcraft:thermal_lagging" title="断熱材 (pneumaticcraft:thermal_lagging)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/thermal_lagging.png" alt="" loading="lazy"><span class="slot-label">断熱材</span></div><div class="slot" data-item-id="pneumaticcraft:thermal_lagging" title="断熱材 (pneumaticcraft:thermal_lagging)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/thermal_lagging.png" alt="" loading="lazy"><span class="slot-label">断熱材</span></div><div class="slot" data-item-id="pneumaticcraft:thermal_lagging" title="断熱材 (pneumaticcraft:thermal_lagging)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/thermal_lagging.png" alt="" loading="lazy"><span class="slot-label">断熱材</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="pneumaticcraft:heat_pipe" title="ヒートパイプ ×6 (pneumaticcraft:heat_pipe)">
+            <img class="mc-icon" src="../assets/icons/pneumaticcraft/heat_pipe.png" alt="" loading="lazy"><span class="slot-label">ヒートパイプ ×6</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-heat_sink" class="recipe-card" data-type="作業台（定形）" data-search="ヒートシンク pneumaticcraft:heat_sink 作業台（定形） 鉄格子 鉄格子 鉄格子 圧縮鉄インゴット 等 銅インゴット 圧縮鉄インゴット 等">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:heat_sink">ヒートシンク</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:iron_bars" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" data-item-id="minecraft:iron_bars" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" data-item-id="minecraft:iron_bars" title="鉄格子 (minecraft:iron_bars)"><img class="mc-icon" src="../assets/icons/minecraft/iron_bars.png" alt="" loading="lazy"><span class="slot-label">鉄格子</span></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot" data-item-id="minecraft:copper_ingot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="pneumaticcraft:heat_sink" title="ヒートシンク (pneumaticcraft:heat_sink)">
+            <img class="mc-icon" src="../assets/icons/pneumaticcraft/heat_sink.png" alt="" loading="lazy"><span class="slot-label">ヒートシンク</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-huge_tank" class="recipe-card" data-type="作業台（定形）" data-search="巨大流体タンク pneumaticcraft:huge_tank 作業台（定形） ネザライトインゴット 等 大型流体タンク ネザライトインゴット 等 大型流体タンク 強化されたエアキャニスター 大型流体タンク ネザライトインゴット 等 大型流体タンク ネザライトインゴット 等">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:huge_tank">巨大流体タンク</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:netherite_ingot" title="ネザライトインゴット 等 (#c:ingots/netherite)"><img class="mc-icon" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span class="slot-label">ネザライトインゴット 等</span></div><div class="slot" data-item-id="pneumaticcraft:large_tank" title="大型流体タンク (pneumaticcraft:large_tank)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/large_tank.png" alt="" loading="lazy"><span class="slot-label">大型流体タンク</span></div><div class="slot" data-item-id="minecraft:netherite_ingot" title="ネザライトインゴット 等 (#c:ingots/netherite)"><img class="mc-icon" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span class="slot-label">ネザライトインゴット 等</span></div><div class="slot" data-item-id="pneumaticcraft:large_tank" title="大型流体タンク (pneumaticcraft:large_tank)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/large_tank.png" alt="" loading="lazy"><span class="slot-label">大型流体タンク</span></div><div class="slot" data-item-id="pneumaticcraft:reinforced_air_canister" title="強化されたエアキャニスター (pneumaticcraft:reinforced_air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/reinforced_air_canister.png" alt="" loading="lazy"><span class="slot-label">強化されたエアキャニスター</span></div><div class="slot" data-item-id="pneumaticcraft:large_tank" title="大型流体タンク (pneumaticcraft:large_tank)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/large_tank.png" alt="" loading="lazy"><span class="slot-label">大型流体タンク</span></div><div class="slot" data-item-id="minecraft:netherite_ingot" title="ネザライトインゴット 等 (#c:ingots/netherite)"><img class="mc-icon" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span class="slot-label">ネザライトインゴット 等</span></div><div class="slot" data-item-id="pneumaticcraft:large_tank" title="大型流体タンク (pneumaticcraft:large_tank)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/large_tank.png" alt="" loading="lazy"><span class="slot-label">大型流体タンク</span></div><div class="slot" data-item-id="minecraft:netherite_ingot" title="ネザライトインゴット 等 (#c:ingots/netherite)"><img class="mc-icon" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span class="slot-label">ネザライトインゴット 等</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="pneumaticcraft:huge_tank" title="巨大流体タンク (pneumaticcraft:huge_tank)">
+            <img class="mc-icon" src="../assets/icons/pneumaticcraft/huge_tank.png" alt="" loading="lazy"><span class="slot-label">巨大流体タンク</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-sourdough" class="recipe-card" data-type="作業台（定形）" data-search="サワードゥ pneumaticcraft:sourdough 作業台（定形） 小麦粉 等 小麦粉 等 小麦粉 等 小麦粉 等 酵母培養液 小麦粉 等 小麦粉 等 小麦粉 等 小麦粉 等">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:sourdough">サワードゥ ×8</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="pneumaticcraft:wheat_flour" title="小麦粉 等 (#c:dusts/flour)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/wheat_flour.png" alt="" loading="lazy"><span class="slot-label">小麦粉 等</span></div><div class="slot" data-item-id="pneumaticcraft:wheat_flour" title="小麦粉 等 (#c:dusts/flour)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/wheat_flour.png" alt="" loading="lazy"><span class="slot-label">小麦粉 等</span></div><div class="slot" data-item-id="pneumaticcraft:wheat_flour" title="小麦粉 等 (#c:dusts/flour)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/wheat_flour.png" alt="" loading="lazy"><span class="slot-label">小麦粉 等</span></div><div class="slot" data-item-id="pneumaticcraft:wheat_flour" title="小麦粉 等 (#c:dusts/flour)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/wheat_flour.png" alt="" loading="lazy"><span class="slot-label">小麦粉 等</span></div><div class="slot" data-item-id="pneumaticcraft:yeast_culture" title="酵母培養液 (pneumaticcraft:yeast_culture)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/yeast_culture.png" alt="" loading="lazy"><span class="slot-label">酵母培養液</span></div><div class="slot" data-item-id="pneumaticcraft:wheat_flour" title="小麦粉 等 (#c:dusts/flour)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/wheat_flour.png" alt="" loading="lazy"><span class="slot-label">小麦粉 等</span></div><div class="slot" data-item-id="pneumaticcraft:wheat_flour" title="小麦粉 等 (#c:dusts/flour)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/wheat_flour.png" alt="" loading="lazy"><span class="slot-label">小麦粉 等</span></div><div class="slot" data-item-id="pneumaticcraft:wheat_flour" title="小麦粉 等 (#c:dusts/flour)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/wheat_flour.png" alt="" loading="lazy"><span class="slot-label">小麦粉 等</span></div><div class="slot" data-item-id="pneumaticcraft:wheat_flour" title="小麦粉 等 (#c:dusts/flour)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/wheat_flour.png" alt="" loading="lazy"><span class="slot-label">小麦粉 等</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="pneumaticcraft:sourdough" title="サワードゥ ×8 (pneumaticcraft:sourdough)">
+            <img class="mc-icon" src="../assets/icons/pneumaticcraft/sourdough.png" alt="" loading="lazy"><span class="slot-label">サワードゥ ×8</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-air_cannon" class="recipe-card" data-type="作業台（定形）" data-search="空気砲 pneumaticcraft:air_cannon 作業台（定形） 大砲の筒 石のベース 圧力チューブ 強化された石のハーフブロック 強化された石のハーフブロック 強化された石のハーフブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:air_cannon">空気砲</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" data-item-id="pneumaticcraft:cannon_barrel" title="大砲の筒 (pneumaticcraft:cannon_barrel)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/cannon_barrel.png" alt="" loading="lazy"><span class="slot-label">大砲の筒</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="pneumaticcraft:stone_base" title="石のベース (pneumaticcraft:stone_base)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/stone_base.png" alt="" loading="lazy"><span class="slot-label">石のベース</span></div><div class="slot" data-item-id="pneumaticcraft:pressure_tube" title="圧力チューブ (pneumaticcraft:pressure_tube)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/pressure_tube.png" alt="" loading="lazy"><span class="slot-label">圧力チューブ</span></div><div class="slot" data-item-id="pneumaticcraft:reinforced_stone_slab" title="強化された石のハーフブロック (pneumaticcraft:reinforced_stone_slab)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/reinforced_stone_slab.png" alt="" loading="lazy"><span class="slot-label">強化された石のハーフブロック</span></div><div class="slot" data-item-id="pneumaticcraft:reinforced_stone_slab" title="強化された石のハーフブロック (pneumaticcraft:reinforced_stone_slab)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/reinforced_stone_slab.png" alt="" loading="lazy"><span class="slot-label">強化された石のハーフブロック</span></div><div class="slot" data-item-id="pneumaticcraft:reinforced_stone_slab" title="強化された石のハーフブロック (pneumaticcraft:reinforced_stone_slab)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/reinforced_stone_slab.png" alt="" loading="lazy"><span class="slot-label">強化された石のハーフブロック</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="pneumaticcraft:air_cannon" title="空気砲 (pneumaticcraft:air_cannon)">
+            <img class="mc-icon" src="../assets/icons/pneumaticcraft/air_cannon.png" alt="" loading="lazy"><span class="slot-label">空気砲</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-drill_pipe" class="recipe-card" data-type="作業台（定形）" data-search="ドリルパイプ pneumaticcraft:drill_pipe 作業台（定形） 圧力チューブ 圧力チューブ 圧力チューブ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:drill_pipe">ドリルパイプ ×3</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="pneumaticcraft:pressure_tube" title="圧力チューブ (pneumaticcraft:pressure_tube)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/pressure_tube.png" alt="" loading="lazy"><span class="slot-label">圧力チューブ</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="pneumaticcraft:pressure_tube" title="圧力チューブ (pneumaticcraft:pressure_tube)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/pressure_tube.png" alt="" loading="lazy"><span class="slot-label">圧力チューブ</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="pneumaticcraft:pressure_tube" title="圧力チューブ (pneumaticcraft:pressure_tube)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/pressure_tube.png" alt="" loading="lazy"><span class="slot-label">圧力チューブ</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="pneumaticcraft:drill_pipe" title="ドリルパイプ ×3 (pneumaticcraft:drill_pipe)">
+            <img class="mc-icon" src="../assets/icons/pneumaticcraft/drill_pipe.png" alt="" loading="lazy"><span class="slot-label">ドリルパイプ ×3</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-heat_frame" class="recipe-card" data-type="作業台（定形）" data-search="ヒートフレーム pneumaticcraft:heat_frame 作業台（定形） 圧縮鉄インゴット 等 圧縮鉄インゴット 等 圧縮鉄インゴット 等 圧縮鉄インゴット 等 かまど 圧縮鉄インゴット 等 圧縮鉄インゴット 等 圧縮鉄インゴット 等 圧縮鉄インゴット 等">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:heat_frame">ヒートフレーム</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot" data-item-id="minecraft:furnace" title="かまど (minecraft:furnace)"><img class="mc-icon" src="../assets/icons/minecraft/furnace.png" alt="" loading="lazy"><span class="slot-label">かまど</span></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="pneumaticcraft:heat_frame" title="ヒートフレーム (pneumaticcraft:heat_frame)">
+            <img class="mc-icon" src="../assets/icons/pneumaticcraft/heat_frame.png" alt="" loading="lazy"><span class="slot-label">ヒートフレーム</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-paper" class="recipe-card" data-type="作業台（不定形）" data-search="紙 minecraft:paper 作業台（不定形） タグフィルター 紙">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:paper">紙</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:tag_filter" title="タグフィルター (pneumaticcraft:tag_filter)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/tag_filter.png" alt="" loading="lazy"><span>タグフィルター</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:paper" title="紙 (minecraft:paper)"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙</span></span>
+        </div>
+    </article>
+    <article id="recipe-guide_book" class="recipe-card" data-type="作業台（不定形）" data-search="ガイドブック patchouli:guide_book 作業台（不定形） 圧縮鉄インゴット 本 ガイドブック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="patchouli:guide_book">ガイドブック</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット (pneumaticcraft:ingot_iron_compressed)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span>圧縮鉄インゴット</span></span><span class="item-pill" data-item-id="minecraft:book" title="本 (minecraft:book)"><img class="mc-icon-sm" src="../assets/icons/minecraft/book.png" alt="" loading="lazy"><span>本</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="patchouli:guide_book" title="ガイドブック (patchouli:guide_book)"><img class="mc-icon-sm" src="../assets/icons/patchouli/guide_book.png" alt="" loading="lazy"><span>ガイドブック</span></span>
+        </div>
+    </article>
+    <article id="recipe-gps_tool-2" class="recipe-card" data-type="作業台（不定形）" data-search="gpsツール pneumaticcraft:gps_tool 作業台（不定形） gpsエリアツール gpsツール ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:gps_tool">GPSツール ×2</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:gps_area_tool" title="GPSエリアツール (pneumaticcraft:gps_area_tool)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/gps_area_tool.png" alt="" loading="lazy"><span>GPSエリアツール</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:gps_tool" title="GPSツール ×2 (pneumaticcraft:gps_tool)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/gps_tool.png" alt="" loading="lazy"><span>GPSツール ×2</span></span>
+        </div>
+    </article>
+    <article id="recipe-gun_ammo" class="recipe-card" data-type="作業台（不定形）" data-search="通常弾 pneumaticcraft:gun_ammo 作業台（不定形） #gunpowders 圧縮鉄インゴット 等 銅インゴット 通常弾">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:gun_ammo">通常弾</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="#c:gunpowders" title="#gunpowders (#c:gunpowders)"><span>#gunpowders</span></span><span class="item-pill" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span>圧縮鉄インゴット 等</span></span><span class="item-pill" data-item-id="minecraft:copper_ingot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span>銅インゴット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:gun_ammo" title="通常弾 (pneumaticcraft:gun_ammo)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/gun_ammo.png" alt="" loading="lazy"><span>通常弾</span></span>
+        </div>
+    </article>
+    <article id="recipe-cod_n_chips" class="recipe-card" data-type="作業台（不定形）" data-search="焼き鱈チップス pneumaticcraft:cod_n_chips 作業台（不定形） チップス cooked cod 紙 焼き鱈チップス">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:cod_n_chips">焼き鱈チップス</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:chips" title="チップス (pneumaticcraft:chips)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/chips.png" alt="" loading="lazy"><span>チップス</span></span><span class="item-pill" data-item-id="minecraft:cooked_cod" title="Cooked Cod (minecraft:cooked_cod)"><img class="mc-icon-sm" src="../assets/icons/minecraft/cooked_cod.png" alt="" loading="lazy"><span>Cooked Cod</span></span><span class="item-pill" data-item-id="minecraft:paper" title="紙 (minecraft:paper)"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:cod_n_chips" title="焼き鱈チップス (pneumaticcraft:cod_n_chips)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/cod_n_chips.png" alt="" loading="lazy"><span>焼き鱈チップス</span></span>
+        </div>
+    </article>
+    <article id="recipe-copper_nugget" class="recipe-card" data-type="作業台（不定形）" data-search="銅塊 pneumaticcraft:copper_nugget 作業台（不定形） 銅インゴット 銅塊 ×9">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:copper_nugget">銅塊 ×9</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:copper_ingot" title="銅インゴット (minecraft:copper_ingot)"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span>銅インゴット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:copper_nugget" title="銅塊 ×9 (pneumaticcraft:copper_nugget)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/copper_nugget.png" alt="" loading="lazy"><span>銅塊 ×9</span></span>
+        </div>
+    </article>
+    <article id="recipe-display_shelf" class="recipe-card" data-type="作業台（不定形）" data-search="ディスプレイ棚 pneumaticcraft:display_shelf 作業台（不定形） ディスプレイテーブル ディスプレイ棚">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:display_shelf">ディスプレイ棚</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:display_table" title="ディスプレイテーブル (pneumaticcraft:display_table)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/display_table.png" alt="" loading="lazy"><span>ディスプレイテーブル</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:display_shelf" title="ディスプレイ棚 (pneumaticcraft:display_shelf)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/display_shelf.png" alt="" loading="lazy"><span>ディスプレイ棚</span></span>
+        </div>
+    </article>
+    <article id="recipe-display_table" class="recipe-card" data-type="作業台（不定形）" data-search="ディスプレイテーブル pneumaticcraft:display_table 作業台（不定形） ディスプレイ棚 ディスプレイテーブル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:display_table">ディスプレイテーブル</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:display_shelf" title="ディスプレイ棚 (pneumaticcraft:display_shelf)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/display_shelf.png" alt="" loading="lazy"><span>ディスプレイ棚</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:display_table" title="ディスプレイテーブル (pneumaticcraft:display_table)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/display_table.png" alt="" loading="lazy"><span>ディスプレイテーブル</span></span>
+        </div>
+    </article>
+    <article id="recipe-gps_area_tool" class="recipe-card" data-type="作業台（不定形）" data-search="gpsエリアツール pneumaticcraft:gps_area_tool 作業台（不定形） gpsツール ×2 gpsエリアツール">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:gps_area_tool">GPSエリアツール</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:gps_tool" title="GPSツール ×2 (pneumaticcraft:gps_tool)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/gps_tool.png" alt="" loading="lazy"><span>GPSツール ×2</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:gps_area_tool" title="GPSエリアツール (pneumaticcraft:gps_area_tool)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/gps_area_tool.png" alt="" loading="lazy"><span>GPSエリアツール</span></span>
+        </div>
+    </article>
+    <article id="recipe-classify_filter" class="recipe-card" data-type="作業台（不定形）" data-search="分類フィルター pneumaticcraft:classify_filter 作業台（不定形） 物流コア プラスチックシート 分類フィルター">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:classify_filter">分類フィルター</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:logistics_core" title="物流コア (pneumaticcraft:logistics_core)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/logistics_core.png" alt="" loading="lazy"><span>物流コア</span></span><span class="item-pill" data-item-id="pneumaticcraft:plastic" title="プラスチックシート (pneumaticcraft:plastic)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/plastic.png" alt="" loading="lazy"><span>プラスチックシート</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:classify_filter" title="分類フィルター (pneumaticcraft:classify_filter)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/classify_filter.png" alt="" loading="lazy"><span>分類フィルター</span></span>
+        </div>
+    </article>
+    <article id="recipe-transfer_gadget" class="recipe-card" data-type="作業台（不定形）" data-search="転送ガジェット pneumaticcraft:transfer_gadget 作業台（不定形） ホッパー 圧縮鉄インゴット 等 転送ガジェット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:transfer_gadget">転送ガジェット</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:hopper" title="ホッパー (minecraft:hopper)"><img class="mc-icon-sm" src="../assets/icons/minecraft/hopper.png" alt="" loading="lazy"><span>ホッパー</span></span><span class="item-pill" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span>圧縮鉄インゴット 等</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:transfer_gadget" title="転送ガジェット (pneumaticcraft:transfer_gadget)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/transfer_gadget.png" alt="" loading="lazy"><span>転送ガジェット</span></span>
+        </div>
+    </article>
+    <article id="recipe-compressed_bricks" class="recipe-card" data-type="作業台（不定形）" data-search="圧縮レンガ pneumaticcraft:compressed_bricks 作業台（不定形） 圧縮レンガのタイル 圧縮レンガ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:compressed_bricks">圧縮レンガ</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:compressed_brick_tile" title="圧縮レンガのタイル (pneumaticcraft:compressed_brick_tile)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/compressed_brick_tile.png" alt="" loading="lazy"><span>圧縮レンガのタイル</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:compressed_bricks" title="圧縮レンガ (pneumaticcraft:compressed_bricks)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/compressed_bricks.png" alt="" loading="lazy"><span>圧縮レンガ</span></span>
+        </div>
+    </article>
+    <article id="recipe-reinforced_bricks" class="recipe-card" data-type="作業台（不定形）" data-search="強化されたレンガ pneumaticcraft:reinforced_bricks 作業台（不定形） 強化されたレンガのタイル 強化されたレンガ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:reinforced_bricks">強化されたレンガ</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:reinforced_brick_tile" title="強化されたレンガのタイル (pneumaticcraft:reinforced_brick_tile)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/reinforced_brick_tile.png" alt="" loading="lazy"><span>強化されたレンガのタイル</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:reinforced_bricks" title="強化されたレンガ (pneumaticcraft:reinforced_bricks)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/reinforced_bricks.png" alt="" loading="lazy"><span>強化されたレンガ</span></span>
+        </div>
+    </article>
+    <article id="recipe-raw_salmon_tempura" class="recipe-card" data-type="作業台（不定形）" data-search="生鮭の天ぷら pneumaticcraft:raw_salmon_tempura 作業台（不定形） 生鮭 サワードゥ 生鮭の天ぷら">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:raw_salmon_tempura">生鮭の天ぷら</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:salmon" title="生鮭 (minecraft:salmon)"><img class="mc-icon-sm" src="../assets/icons/minecraft/salmon.png" alt="" loading="lazy"><span>生鮭</span></span><span class="item-pill" data-item-id="pneumaticcraft:sourdough" title="サワードゥ (pneumaticcraft:sourdough)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/sourdough.png" alt="" loading="lazy"><span>サワードゥ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:raw_salmon_tempura" title="生鮭の天ぷら (pneumaticcraft:raw_salmon_tempura)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/raw_salmon_tempura.png" alt="" loading="lazy"><span>生鮭の天ぷら</span></span>
+        </div>
+    </article>
+    <article id="recipe-ingot_iron_compressed" class="recipe-card" data-type="作業台（不定形）" data-search="圧縮鉄インゴット pneumaticcraft:ingot_iron_compressed 作業台（不定形） 圧縮鉄ブロック 圧縮鉄インゴット ×9">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:ingot_iron_compressed">圧縮鉄インゴット ×9</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:compressed_iron_block" title="圧縮鉄ブロック (pneumaticcraft:compressed_iron_block)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/compressed_iron_block.png" alt="" loading="lazy"><span>圧縮鉄ブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット ×9 (pneumaticcraft:ingot_iron_compressed)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span>圧縮鉄インゴット ×9</span></span>
+        </div>
+    </article>
+    <article id="recipe-pressure_chamber_glass" class="recipe-card" data-type="作業台（不定形）" data-search="圧力室のガラス pneumaticcraft:pressure_chamber_glass 作業台（不定形） ガラスブロック 圧力室の壁 ×4 圧力室のガラス ×4">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:pressure_chamber_glass">圧力室のガラス ×4</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:glass" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon-sm" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span>ガラスブロック</span></span><span class="item-pill" data-item-id="pneumaticcraft:pressure_chamber_wall" title="圧力室の壁 ×4 (pneumaticcraft:pressure_chamber_wall)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/pressure_chamber_wall.png" alt="" loading="lazy"><span>圧力室の壁 ×4</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:pressure_chamber_glass" title="圧力室のガラス ×4 (pneumaticcraft:pressure_chamber_glass)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/pressure_chamber_glass.png" alt="" loading="lazy"><span>圧力室のガラス ×4</span></span>
+        </div>
+    </article>
+    <article id="recipe-empty_pcb" class="recipe-card" data-type="溶鉱炉" data-search="空のpcb pneumaticcraft:empty_pcb 溶鉱炉 不良pcb 空のpcb">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:empty_pcb">空のPCB</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">溶鉱炉</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:failed_pcb" title="不良PCB (pneumaticcraft:failed_pcb)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/failed_pcb.png" alt="" loading="lazy"><span>不良PCB</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:empty_pcb" title="空のPCB (pneumaticcraft:empty_pcb)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/empty_pcb.png" alt="" loading="lazy"><span>空のPCB</span></span>
+        </div>
+    </article>
+    <article id="recipe-plastic" class="recipe-card" data-type="かまど精錬" data-search="プラスチックシート pneumaticcraft:plastic かまど精錬 白色のプラスチック製レンガ™ 等 プラスチックシート">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:plastic">プラスチックシート</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">かまど精錬</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:plastic_brick_white" title="白色のプラスチック製レンガ™ 等 (#pneumaticcraft:plastic_bricks)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/plastic_brick_white.png" alt="" loading="lazy"><span>白色のプラスチック製レンガ™ 等</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:plastic" title="プラスチックシート (pneumaticcraft:plastic)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/plastic.png" alt="" loading="lazy"><span>プラスチックシート</span></span>
+        </div>
+    </article>
+    <article id="recipe-plastic-2" class="recipe-card" data-type="かまど精錬" data-search="プラスチックシート pneumaticcraft:plastic かまど精錬 滑らかな白色のプラスチック製レンガ™ 等 プラスチックシート">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:plastic">プラスチックシート</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">かまど精錬</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:smooth_plastic_brick_white" title="滑らかな白色のプラスチック製レンガ™ 等 (#pneumaticcraft:smooth_plastic_bricks)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/smooth_plastic_brick_white.png" alt="" loading="lazy"><span>滑らかな白色のプラスチック製レンガ™ 等</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:plastic" title="プラスチックシート (pneumaticcraft:plastic)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/plastic.png" alt="" loading="lazy"><span>プラスチックシート</span></span>
+        </div>
+    </article>
+    <article id="recipe-sourdough_bread" class="recipe-card" data-type="かまど精錬" data-search="サワードゥのパン pneumaticcraft:sourdough_bread かまど精錬 サワードゥ サワードゥのパン">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:sourdough_bread">サワードゥのパン</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">かまど精錬</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:sourdough" title="サワードゥ (pneumaticcraft:sourdough)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/sourdough.png" alt="" loading="lazy"><span>サワードゥ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:sourdough_bread" title="サワードゥのパン (pneumaticcraft:sourdough_bread)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/sourdough_bread.png" alt="" loading="lazy"><span>サワードゥのパン</span></span>
+        </div>
+    </article>
+    <article id="recipe-compressed_bricks-2" class="recipe-card" data-type="石切台" data-search="圧縮レンガ pneumaticcraft:compressed_bricks 石切台 圧縮された石 圧縮レンガ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:compressed_bricks">圧縮レンガ</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">石切台</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:compressed_stone" title="圧縮された石 (pneumaticcraft:compressed_stone)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/compressed_stone.png" alt="" loading="lazy"><span>圧縮された石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:compressed_bricks" title="圧縮レンガ (pneumaticcraft:compressed_bricks)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/compressed_bricks.png" alt="" loading="lazy"><span>圧縮レンガ</span></span>
+        </div>
+    </article>
+    <article id="recipe-compressed_bricks-3" class="recipe-card" data-type="石切台" data-search="圧縮レンガ pneumaticcraft:compressed_bricks 石切台 圧縮レンガのタイル 圧縮レンガ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:compressed_bricks">圧縮レンガ</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">石切台</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:compressed_brick_tile" title="圧縮レンガのタイル (pneumaticcraft:compressed_brick_tile)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/compressed_brick_tile.png" alt="" loading="lazy"><span>圧縮レンガのタイル</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:compressed_bricks" title="圧縮レンガ (pneumaticcraft:compressed_bricks)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/compressed_bricks.png" alt="" loading="lazy"><span>圧縮レンガ</span></span>
+        </div>
+    </article>
+    <article id="recipe-reinforced_bricks-2" class="recipe-card" data-type="石切台" data-search="強化されたレンガ pneumaticcraft:reinforced_bricks 石切台 強化されたレンガのタイル 強化されたレンガ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:reinforced_bricks">強化されたレンガ</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">石切台</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:reinforced_brick_tile" title="強化されたレンガのタイル (pneumaticcraft:reinforced_brick_tile)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/reinforced_brick_tile.png" alt="" loading="lazy"><span>強化されたレンガのタイル</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:reinforced_bricks" title="強化されたレンガ (pneumaticcraft:reinforced_bricks)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/reinforced_bricks.png" alt="" loading="lazy"><span>強化されたレンガ</span></span>
+        </div>
+    </article>
+    <article id="recipe-reinforced_bricks-3" class="recipe-card" data-type="石切台" data-search="強化されたレンガ pneumaticcraft:reinforced_bricks 石切台 強化された石 強化されたレンガ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:reinforced_bricks">強化されたレンガ</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">石切台</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:reinforced_stone" title="強化された石 (pneumaticcraft:reinforced_stone)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/reinforced_stone.png" alt="" loading="lazy"><span>強化された石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:reinforced_bricks" title="強化されたレンガ (pneumaticcraft:reinforced_bricks)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/reinforced_bricks.png" alt="" loading="lazy"><span>強化されたレンガ</span></span>
+        </div>
+    </article>
+    <article id="recipe-compressed_brick_slab" class="recipe-card" data-type="石切台" data-search="圧縮レンガのハーフブロック pneumaticcraft:compressed_brick_slab 石切台 圧縮された石 圧縮レンガのハーフブロック ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:compressed_brick_slab">圧縮レンガのハーフブロック ×2</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">石切台</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:compressed_stone" title="圧縮された石 (pneumaticcraft:compressed_stone)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/compressed_stone.png" alt="" loading="lazy"><span>圧縮された石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:compressed_brick_slab" title="圧縮レンガのハーフブロック ×2 (pneumaticcraft:compressed_brick_slab)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/compressed_brick_slab.png" alt="" loading="lazy"><span>圧縮レンガのハーフブロック ×2</span></span>
+        </div>
+    </article>
+    <article id="recipe-compressed_brick_slab-2" class="recipe-card" data-type="石切台" data-search="圧縮レンガのハーフブロック pneumaticcraft:compressed_brick_slab 石切台 圧縮レンガ 圧縮レンガのハーフブロック ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:compressed_brick_slab">圧縮レンガのハーフブロック ×2</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">石切台</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:compressed_bricks" title="圧縮レンガ (pneumaticcraft:compressed_bricks)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/compressed_bricks.png" alt="" loading="lazy"><span>圧縮レンガ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:compressed_brick_slab" title="圧縮レンガのハーフブロック ×2 (pneumaticcraft:compressed_brick_slab)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/compressed_brick_slab.png" alt="" loading="lazy"><span>圧縮レンガのハーフブロック ×2</span></span>
+        </div>
+    </article>
+    <article id="recipe-compressed_brick_tile" class="recipe-card" data-type="石切台" data-search="圧縮レンガのタイル pneumaticcraft:compressed_brick_tile 石切台 圧縮レンガ 圧縮レンガのタイル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:compressed_brick_tile">圧縮レンガのタイル</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">石切台</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:compressed_bricks" title="圧縮レンガ (pneumaticcraft:compressed_bricks)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/compressed_bricks.png" alt="" loading="lazy"><span>圧縮レンガ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:compressed_brick_tile" title="圧縮レンガのタイル (pneumaticcraft:compressed_brick_tile)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/compressed_brick_tile.png" alt="" loading="lazy"><span>圧縮レンガのタイル</span></span>
+        </div>
+    </article>
+    <article id="recipe-compressed_brick_wall" class="recipe-card" data-type="石切台" data-search="圧縮レンガの塀 pneumaticcraft:compressed_brick_wall 石切台 圧縮された石 圧縮レンガの塀">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:compressed_brick_wall">圧縮レンガの塀</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">石切台</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:compressed_stone" title="圧縮された石 (pneumaticcraft:compressed_stone)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/compressed_stone.png" alt="" loading="lazy"><span>圧縮された石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:compressed_brick_wall" title="圧縮レンガの塀 (pneumaticcraft:compressed_brick_wall)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/compressed_brick_wall.png" alt="" loading="lazy"><span>圧縮レンガの塀</span></span>
+        </div>
+    </article>
+    <article id="recipe-compressed_brick_wall-2" class="recipe-card" data-type="石切台" data-search="圧縮レンガの塀 pneumaticcraft:compressed_brick_wall 石切台 圧縮レンガ 圧縮レンガの塀">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:compressed_brick_wall">圧縮レンガの塀</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">石切台</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:compressed_bricks" title="圧縮レンガ (pneumaticcraft:compressed_bricks)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/compressed_bricks.png" alt="" loading="lazy"><span>圧縮レンガ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:compressed_brick_wall" title="圧縮レンガの塀 (pneumaticcraft:compressed_brick_wall)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/compressed_brick_wall.png" alt="" loading="lazy"><span>圧縮レンガの塀</span></span>
+        </div>
+    </article>
+    <article id="recipe-compressed_stone_slab" class="recipe-card" data-type="石切台" data-search="圧縮された石のハーフブロック pneumaticcraft:compressed_stone_slab 石切台 圧縮された石 圧縮された石のハーフブロック ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:compressed_stone_slab">圧縮された石のハーフブロック ×2</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">石切台</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:compressed_stone" title="圧縮された石 (pneumaticcraft:compressed_stone)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/compressed_stone.png" alt="" loading="lazy"><span>圧縮された石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:compressed_stone_slab" title="圧縮された石のハーフブロック ×2 (pneumaticcraft:compressed_stone_slab)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/compressed_stone_slab.png" alt="" loading="lazy"><span>圧縮された石のハーフブロック ×2</span></span>
+        </div>
+    </article>
+    <article id="recipe-reinforced_brick_slab" class="recipe-card" data-type="石切台" data-search="強化されたレンガのハーフブロック pneumaticcraft:reinforced_brick_slab 石切台 強化された石 強化されたレンガのハーフブロック ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:reinforced_brick_slab">強化されたレンガのハーフブロック ×2</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">石切台</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:reinforced_stone" title="強化された石 (pneumaticcraft:reinforced_stone)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/reinforced_stone.png" alt="" loading="lazy"><span>強化された石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:reinforced_brick_slab" title="強化されたレンガのハーフブロック ×2 (pneumaticcraft:reinforced_brick_slab)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/reinforced_brick_slab.png" alt="" loading="lazy"><span>強化されたレンガのハーフブロック ×2</span></span>
+        </div>
+    </article>
+    <article id="recipe-reinforced_brick_slab-2" class="recipe-card" data-type="石切台" data-search="強化されたレンガのハーフブロック pneumaticcraft:reinforced_brick_slab 石切台 強化されたレンガ 強化されたレンガのハーフブロック ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:reinforced_brick_slab">強化されたレンガのハーフブロック ×2</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">石切台</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:reinforced_bricks" title="強化されたレンガ (pneumaticcraft:reinforced_bricks)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/reinforced_bricks.png" alt="" loading="lazy"><span>強化されたレンガ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:reinforced_brick_slab" title="強化されたレンガのハーフブロック ×2 (pneumaticcraft:reinforced_brick_slab)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/reinforced_brick_slab.png" alt="" loading="lazy"><span>強化されたレンガのハーフブロック ×2</span></span>
+        </div>
+    </article>
+    <article id="recipe-reinforced_brick_tile" class="recipe-card" data-type="石切台" data-search="強化されたレンガのタイル pneumaticcraft:reinforced_brick_tile 石切台 強化されたレンガ 強化されたレンガのタイル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:reinforced_brick_tile">強化されたレンガのタイル</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">石切台</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:reinforced_bricks" title="強化されたレンガ (pneumaticcraft:reinforced_bricks)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/reinforced_bricks.png" alt="" loading="lazy"><span>強化されたレンガ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:reinforced_brick_tile" title="強化されたレンガのタイル (pneumaticcraft:reinforced_brick_tile)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/reinforced_brick_tile.png" alt="" loading="lazy"><span>強化されたレンガのタイル</span></span>
+        </div>
+    </article>
+    <article id="recipe-reinforced_brick_wall" class="recipe-card" data-type="石切台" data-search="強化されたレンガの塀 pneumaticcraft:reinforced_brick_wall 石切台 強化されたレンガ 強化されたレンガの塀">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:reinforced_brick_wall">強化されたレンガの塀</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">石切台</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:reinforced_bricks" title="強化されたレンガ (pneumaticcraft:reinforced_bricks)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/reinforced_bricks.png" alt="" loading="lazy"><span>強化されたレンガ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:reinforced_brick_wall" title="強化されたレンガの塀 (pneumaticcraft:reinforced_brick_wall)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/reinforced_brick_wall.png" alt="" loading="lazy"><span>強化されたレンガの塀</span></span>
+        </div>
+    </article>
+    <article id="recipe-reinforced_brick_wall-2" class="recipe-card" data-type="石切台" data-search="強化されたレンガの塀 pneumaticcraft:reinforced_brick_wall 石切台 強化された石 強化されたレンガの塀">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:reinforced_brick_wall">強化されたレンガの塀</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">石切台</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:reinforced_stone" title="強化された石 (pneumaticcraft:reinforced_stone)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/reinforced_stone.png" alt="" loading="lazy"><span>強化された石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:reinforced_brick_wall" title="強化されたレンガの塀 (pneumaticcraft:reinforced_brick_wall)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/reinforced_brick_wall.png" alt="" loading="lazy"><span>強化されたレンガの塀</span></span>
+        </div>
+    </article>
+    <article id="recipe-reinforced_stone_slab" class="recipe-card" data-type="石切台" data-search="強化された石のハーフブロック pneumaticcraft:reinforced_stone_slab 石切台 強化された石 強化された石のハーフブロック ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:reinforced_stone_slab">強化された石のハーフブロック ×2</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">石切台</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:reinforced_stone" title="強化された石 (pneumaticcraft:reinforced_stone)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/reinforced_stone.png" alt="" loading="lazy"><span>強化された石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:reinforced_stone_slab" title="強化された石のハーフブロック ×2 (pneumaticcraft:reinforced_stone_slab)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/reinforced_stone_slab.png" alt="" loading="lazy"><span>強化された石のハーフブロック ×2</span></span>
+        </div>
+    </article>
+    <article id="recipe-red_dye" class="recipe-card" data-type="assembly drill" data-search="red dye minecraft:red_dye assembly drill レッドストーン red dye ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:red_dye">Red Dye ×2</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">assembly drill</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:redstone" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:red_dye" title="Red Dye ×2 (minecraft:red_dye)"><img class="mc-icon-sm" src="../assets/icons/minecraft/red_dye.png" alt="" loading="lazy"><span>Red Dye ×2</span></span>
+        </div>
+    </article>
+    <article id="recipe-solar_cell" class="recipe-card" data-type="assembly drill" data-search="太陽電池 pneumaticcraft:solar_cell assembly drill ソーラーウエーバー 太陽電池">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:solar_cell">太陽電池</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">assembly drill</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:solar_wafer" title="ソーラーウエーバー (pneumaticcraft:solar_wafer)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/solar_wafer.png" alt="" loading="lazy"><span>ソーラーウエーバー</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:solar_cell" title="太陽電池 (pneumaticcraft:solar_cell)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/solar_cell.png" alt="" loading="lazy"><span>太陽電池</span></span>
+        </div>
+    </article>
+    <article id="recipe-drill_bit_netherite" class="recipe-card" data-type="assembly drill" data-search="ネザライトのドリルビット pneumaticcraft:drill_bit_netherite assembly drill 未組立のネザライトのドリルビット ネザライトのドリルビット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:drill_bit_netherite">ネザライトのドリルビット</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">assembly drill</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:unassembled_netherite_drill_bit" title="未組立のネザライトのドリルビット (pneumaticcraft:unassembled_netherite_drill_bit)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/unassembled_netherite_drill_bit.png" alt="" loading="lazy"><span>未組立のネザライトのドリルビット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:drill_bit_netherite" title="ネザライトのドリルビット (pneumaticcraft:drill_bit_netherite)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/drill_bit_netherite.png" alt="" loading="lazy"><span>ネザライトのドリルビット</span></span>
+        </div>
+    </article>
+    <article id="recipe-pressure_chamber_valve" class="recipe-card" data-type="assembly drill" data-search="圧力室のバルブ pneumaticcraft:pressure_chamber_valve assembly drill 圧縮鉄ブロック 圧力室のバルブ ×20">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:pressure_chamber_valve">圧力室のバルブ ×20</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">assembly drill</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:compressed_iron_block" title="圧縮鉄ブロック (pneumaticcraft:compressed_iron_block)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/compressed_iron_block.png" alt="" loading="lazy"><span>圧縮鉄ブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:pressure_chamber_valve" title="圧力室のバルブ ×20 (pneumaticcraft:pressure_chamber_valve)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/pressure_chamber_valve.png" alt="" loading="lazy"><span>圧力室のバルブ ×20</span></span>
+        </div>
+    </article>
+    <article id="recipe-unassembled_pcb" class="recipe-card" data-type="assembly laser" data-search="未組立のpcb pneumaticcraft:unassembled_pcb assembly laser 空のpcb 未組立のpcb">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:unassembled_pcb">未組立のPCB</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">assembly laser</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:empty_pcb" title="空のPCB (pneumaticcraft:empty_pcb)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/empty_pcb.png" alt="" loading="lazy"><span>空のPCB</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:unassembled_pcb" title="未組立のPCB (pneumaticcraft:unassembled_pcb)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/unassembled_pcb.png" alt="" loading="lazy"><span>未組立のPCB</span></span>
+        </div>
+    </article>
+    <article id="recipe-advanced_pressure_tube" class="recipe-card" data-type="assembly laser" data-search="高機能圧力チューブ pneumaticcraft:advanced_pressure_tube assembly laser 圧力室のバルブ ×20 高機能圧力チューブ ×8">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:advanced_pressure_tube">高機能圧力チューブ ×8</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">assembly laser</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:pressure_chamber_valve" title="圧力室のバルブ ×20 (pneumaticcraft:pressure_chamber_valve)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/pressure_chamber_valve.png" alt="" loading="lazy"><span>圧力室のバルブ ×20</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:advanced_pressure_tube" title="高機能圧力チューブ ×8 (pneumaticcraft:advanced_pressure_tube)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/advanced_pressure_tube.png" alt="" loading="lazy"><span>高機能圧力チューブ ×8</span></span>
+        </div>
+    </article>
+    <article id="recipe-reinforced_pressure_chamber_valve" class="recipe-card" data-type="assembly laser" data-search="強化圧力室バルブ pneumaticcraft:reinforced_pressure_chamber_valve assembly laser 未組立の強化圧力室バルブ 強化圧力室バルブ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:reinforced_pressure_chamber_valve">強化圧力室バルブ</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">assembly laser</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="pneumaticcraft:unassembled_reinforced_pressure_chamber_valve" title="未組立の強化圧力室バルブ (pneumaticcraft:unassembled_reinforced_pressure_chamber_valve)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/unassembled_reinforced_pressure_chamber_valve.png" alt="" loading="lazy"><span>未組立の強化圧力室バルブ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:reinforced_pressure_chamber_valve" title="強化圧力室バルブ (pneumaticcraft:reinforced_pressure_chamber_valve)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/reinforced_pressure_chamber_valve.png" alt="" loading="lazy"><span>強化圧力室バルブ</span></span>
+        </div>
+    </article>
+    <article id="recipe-aphorism_tile" class="recipe-card" data-type="assembly laser" data-search="格言タイル pneumaticcraft:aphorism_tile assembly laser quartz block 格言タイル ×4">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:aphorism_tile">格言タイル ×4</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">assembly laser</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:quartz_block" title="Quartz Block (minecraft:quartz_block)"><img class="mc-icon-sm" src="../assets/icons/minecraft/quartz_block.png" alt="" loading="lazy"><span>Quartz Block</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:aphorism_tile" title="格言タイル ×4 (pneumaticcraft:aphorism_tile)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/aphorism_tile.png" alt="" loading="lazy"><span>格言タイル ×4</span></span>
+        </div>
+    </article>
+    <article id="recipe-advanced_air_compressor" class="recipe-card" data-type="compressor upgrade crafting" data-search="高性能エアコンプレッサー pneumaticcraft:advanced_air_compressor compressor upgrade crafting 圧縮鉄インゴット 等 圧縮鉄インゴット 等 圧縮鉄インゴット 等 圧縮鉄インゴット 等 高機能圧力チューブ 圧縮鉄インゴット 等 空気圧縮機 圧縮鉄インゴット 等">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:advanced_air_compressor">高性能エアコンプレッサー</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">compressor upgrade crafting</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot empty"></div><div class="slot" data-item-id="pneumaticcraft:advanced_pressure_tube" title="高機能圧力チューブ (pneumaticcraft:advanced_pressure_tube)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/advanced_pressure_tube.png" alt="" loading="lazy"><span class="slot-label">高機能圧力チューブ</span></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot" data-item-id="pneumaticcraft:air_compressor" title="空気圧縮機 (pneumaticcraft:air_compressor)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/air_compressor.png" alt="" loading="lazy"><span class="slot-label">空気圧縮機</span></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="pneumaticcraft:advanced_air_compressor" title="高性能エアコンプレッサー (pneumaticcraft:advanced_air_compressor)">
+            <img class="mc-icon" src="../assets/icons/pneumaticcraft/advanced_air_compressor.png" alt="" loading="lazy"><span class="slot-label">高性能エアコンプレッサー</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-advanced_liquid_compressor" class="recipe-card" data-type="compressor upgrade crafting" data-search="高性能流体コンプレッサー pneumaticcraft:advanced_liquid_compressor compressor upgrade crafting 圧縮鉄インゴット 等 圧縮鉄インゴット 等 圧縮鉄インゴット 等 圧縮鉄インゴット 等 高機能圧力チューブ 高機能圧力チューブ 圧縮鉄インゴット 等 流体コンプレッサー 圧縮鉄インゴット 等">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:advanced_liquid_compressor">高性能流体コンプレッサー</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">compressor upgrade crafting</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot" data-item-id="pneumaticcraft:advanced_pressure_tube" title="高機能圧力チューブ (pneumaticcraft:advanced_pressure_tube)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/advanced_pressure_tube.png" alt="" loading="lazy"><span class="slot-label">高機能圧力チューブ</span></div><div class="slot" data-item-id="pneumaticcraft:advanced_pressure_tube" title="高機能圧力チューブ (pneumaticcraft:advanced_pressure_tube)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/advanced_pressure_tube.png" alt="" loading="lazy"><span class="slot-label">高機能圧力チューブ</span></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot" data-item-id="pneumaticcraft:liquid_compressor" title="流体コンプレッサー (pneumaticcraft:liquid_compressor)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/liquid_compressor.png" alt="" loading="lazy"><span class="slot-label">流体コンプレッサー</span></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="pneumaticcraft:advanced_liquid_compressor" title="高性能流体コンプレッサー (pneumaticcraft:advanced_liquid_compressor)">
+            <img class="mc-icon" src="../assets/icons/pneumaticcraft/advanced_liquid_compressor.png" alt="" loading="lazy"><span class="slot-label">高性能流体コンプレッサー</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-minigun" class="recipe-card" data-type="crafting shaped pressurizable" data-search="ミニガン pneumaticcraft:minigun crafting shaped pressurizable エアキャニスター 木のチェスト 圧縮鉄インゴット 等 大砲の筒 銅インゴット lever">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:minigun">ミニガン</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">crafting shaped pressurizable</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="pneumaticcraft:air_canister" title="エアキャニスター (pneumaticcraft:air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/air_canister.png" alt="" loading="lazy"><span class="slot-label">エアキャニスター</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:chest" title="木のチェスト (#c:chests/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">木のチェスト</span></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot" data-item-id="pneumaticcraft:cannon_barrel" title="大砲の筒 (pneumaticcraft:cannon_barrel)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/cannon_barrel.png" alt="" loading="lazy"><span class="slot-label">大砲の筒</span></div><div class="slot" data-item-id="minecraft:copper_ingot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" data-item-id="minecraft:lever" title="Lever (minecraft:lever)"><img class="mc-icon" src="../assets/icons/minecraft/lever.png" alt="" loading="lazy"><span class="slot-label">Lever</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="pneumaticcraft:minigun" title="ミニガン (pneumaticcraft:minigun)">
+            <img class="mc-icon" src="../assets/icons/pneumaticcraft/minigun.png" alt="" loading="lazy"><span class="slot-label">ミニガン</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-manometer" class="recipe-card" data-type="crafting shaped pressurizable" data-search="圧力計 pneumaticcraft:manometer crafting shaped pressurizable 圧力計 エアキャニスター">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:manometer">圧力計</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">crafting shaped pressurizable</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="pneumaticcraft:pressure_gauge" title="圧力計 (pneumaticcraft:pressure_gauge)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/pressure_gauge.png" alt="" loading="lazy"><span class="slot-label">圧力計</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="pneumaticcraft:air_canister" title="エアキャニスター (pneumaticcraft:air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/air_canister.png" alt="" loading="lazy"><span class="slot-label">エアキャニスター</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="pneumaticcraft:manometer" title="圧力計 (pneumaticcraft:manometer)">
+            <img class="mc-icon" src="../assets/icons/pneumaticcraft/manometer.png" alt="" loading="lazy"><span class="slot-label">圧力計</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-vortex_cannon" class="recipe-card" data-type="crafting shaped pressurizable" data-search="ボルテックスキャノン pneumaticcraft:vortex_cannon crafting shaped pressurizable 圧縮鉄インゴット 等 flowing yellow dye 等 圧縮鉄インゴット 等 エアキャニスター 圧縮鉄インゴット 等 lever 圧縮鉄インゴット 等">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:vortex_cannon">ボルテックスキャノン</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">crafting shaped pressurizable</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot" data-item-id="create_dragons_plus:flowing_yellow_dye" title="Flowing Yellow Dye 等 (#c:dyes/yellow)"><span class="slot-label">Flowing Yellow Dye 等</span></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot" data-item-id="pneumaticcraft:air_canister" title="エアキャニスター (pneumaticcraft:air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/air_canister.png" alt="" loading="lazy"><span class="slot-label">エアキャニスター</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot" data-item-id="minecraft:lever" title="Lever (minecraft:lever)"><img class="mc-icon" src="../assets/icons/minecraft/lever.png" alt="" loading="lazy"><span class="slot-label">Lever</span></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="pneumaticcraft:vortex_cannon" title="ボルテックスキャノン (pneumaticcraft:vortex_cannon)">
+            <img class="mc-icon" src="../assets/icons/pneumaticcraft/vortex_cannon.png" alt="" loading="lazy"><span class="slot-label">ボルテックスキャノン</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-amadron_tablet" class="recipe-card" data-type="crafting shaped pressurizable" data-search="アマドローンタブレット pneumaticcraft:amadron_tablet crafting shaped pressurizable プラスチックシート 等 プラスチックシート 等 プラスチックシート 等 プラスチックシート 等 gpsツール プラスチックシート 等 プラスチックシート 等 エアキャニスター プラスチックシート 等">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:amadron_tablet">アマドローンタブレット</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">crafting shaped pressurizable</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="pneumaticcraft:plastic" title="プラスチックシート 等 (#pneumaticcraft:plastic_sheets)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/plastic.png" alt="" loading="lazy"><span class="slot-label">プラスチックシート 等</span></div><div class="slot" data-item-id="pneumaticcraft:plastic" title="プラスチックシート 等 (#pneumaticcraft:plastic_sheets)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/plastic.png" alt="" loading="lazy"><span class="slot-label">プラスチックシート 等</span></div><div class="slot" data-item-id="pneumaticcraft:plastic" title="プラスチックシート 等 (#pneumaticcraft:plastic_sheets)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/plastic.png" alt="" loading="lazy"><span class="slot-label">プラスチックシート 等</span></div><div class="slot" data-item-id="pneumaticcraft:plastic" title="プラスチックシート 等 (#pneumaticcraft:plastic_sheets)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/plastic.png" alt="" loading="lazy"><span class="slot-label">プラスチックシート 等</span></div><div class="slot" data-item-id="pneumaticcraft:gps_tool" title="GPSツール (pneumaticcraft:gps_tool)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/gps_tool.png" alt="" loading="lazy"><span class="slot-label">GPSツール</span></div><div class="slot" data-item-id="pneumaticcraft:plastic" title="プラスチックシート 等 (#pneumaticcraft:plastic_sheets)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/plastic.png" alt="" loading="lazy"><span class="slot-label">プラスチックシート 等</span></div><div class="slot" data-item-id="pneumaticcraft:plastic" title="プラスチックシート 等 (#pneumaticcraft:plastic_sheets)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/plastic.png" alt="" loading="lazy"><span class="slot-label">プラスチックシート 等</span></div><div class="slot" data-item-id="pneumaticcraft:air_canister" title="エアキャニスター (pneumaticcraft:air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/air_canister.png" alt="" loading="lazy"><span class="slot-label">エアキャニスター</span></div><div class="slot" data-item-id="pneumaticcraft:plastic" title="プラスチックシート 等 (#pneumaticcraft:plastic_sheets)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/plastic.png" alt="" loading="lazy"><span class="slot-label">プラスチックシート 等</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="pneumaticcraft:amadron_tablet" title="アマドローンタブレット (pneumaticcraft:amadron_tablet)">
+            <img class="mc-icon" src="../assets/icons/pneumaticcraft/amadron_tablet.png" alt="" loading="lazy"><span class="slot-label">アマドローンタブレット</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-camo_applicator" class="recipe-card" data-type="crafting shaped pressurizable" data-search="迷彩塗布器 pneumaticcraft:camo_applicator crafting shaped pressurizable 圧縮鉄インゴット 等 flowing blue dye 等 圧縮鉄インゴット 等 エアキャニスター 圧縮鉄インゴット 等 lever 圧縮鉄インゴット 等">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:camo_applicator">迷彩塗布器</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">crafting shaped pressurizable</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot" data-item-id="create_dragons_plus:flowing_blue_dye" title="Flowing Blue Dye 等 (#c:dyes/blue)"><span class="slot-label">Flowing Blue Dye 等</span></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot" data-item-id="pneumaticcraft:air_canister" title="エアキャニスター (pneumaticcraft:air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/air_canister.png" alt="" loading="lazy"><span class="slot-label">エアキャニスター</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot" data-item-id="minecraft:lever" title="Lever (minecraft:lever)"><img class="mc-icon" src="../assets/icons/minecraft/lever.png" alt="" loading="lazy"><span class="slot-label">Lever</span></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="pneumaticcraft:camo_applicator" title="迷彩塗布器 (pneumaticcraft:camo_applicator)">
+            <img class="mc-icon" src="../assets/icons/pneumaticcraft/camo_applicator.png" alt="" loading="lazy"><span class="slot-label">迷彩塗布器</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-pneumatic_boots" class="recipe-card" data-type="crafting shaped pressurizable" data-search="空気圧ブーツ pneumaticcraft:pneumatic_boots crafting shaped pressurizable エアキャニスター 完成したpcb エアキャニスター エアキャニスター 圧縮鉄のブーツ エアキャニスター">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:pneumatic_boots">空気圧ブーツ</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">crafting shaped pressurizable</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="pneumaticcraft:air_canister" title="エアキャニスター (pneumaticcraft:air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/air_canister.png" alt="" loading="lazy"><span class="slot-label">エアキャニスター</span></div><div class="slot" data-item-id="pneumaticcraft:printed_circuit_board" title="完成したPCB (pneumaticcraft:printed_circuit_board)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/printed_circuit_board.png" alt="" loading="lazy"><span class="slot-label">完成したPCB</span></div><div class="slot" data-item-id="pneumaticcraft:air_canister" title="エアキャニスター (pneumaticcraft:air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/air_canister.png" alt="" loading="lazy"><span class="slot-label">エアキャニスター</span></div><div class="slot" data-item-id="pneumaticcraft:air_canister" title="エアキャニスター (pneumaticcraft:air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/air_canister.png" alt="" loading="lazy"><span class="slot-label">エアキャニスター</span></div><div class="slot" data-item-id="pneumaticcraft:compressed_iron_boots" title="圧縮鉄のブーツ (pneumaticcraft:compressed_iron_boots)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/compressed_iron_boots.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄のブーツ</span></div><div class="slot" data-item-id="pneumaticcraft:air_canister" title="エアキャニスター (pneumaticcraft:air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/air_canister.png" alt="" loading="lazy"><span class="slot-label">エアキャニスター</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="pneumaticcraft:pneumatic_boots" title="空気圧ブーツ (pneumaticcraft:pneumatic_boots)">
+            <img class="mc-icon" src="../assets/icons/pneumaticcraft/pneumatic_boots.png" alt="" loading="lazy"><span class="slot-label">空気圧ブーツ</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-pneumatic_helmet" class="recipe-card" data-type="crafting shaped pressurizable" data-search="空気圧ヘルメット pneumaticcraft:pneumatic_helmet crafting shaped pressurizable エアキャニスター 完成したpcb エアキャニスター エアキャニスター 圧縮鉄のヘルメット エアキャニスター エアキャニスター エアキャニスター エアキャニスター">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:pneumatic_helmet">空気圧ヘルメット</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">crafting shaped pressurizable</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="pneumaticcraft:air_canister" title="エアキャニスター (pneumaticcraft:air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/air_canister.png" alt="" loading="lazy"><span class="slot-label">エアキャニスター</span></div><div class="slot" data-item-id="pneumaticcraft:printed_circuit_board" title="完成したPCB (pneumaticcraft:printed_circuit_board)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/printed_circuit_board.png" alt="" loading="lazy"><span class="slot-label">完成したPCB</span></div><div class="slot" data-item-id="pneumaticcraft:air_canister" title="エアキャニスター (pneumaticcraft:air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/air_canister.png" alt="" loading="lazy"><span class="slot-label">エアキャニスター</span></div><div class="slot" data-item-id="pneumaticcraft:air_canister" title="エアキャニスター (pneumaticcraft:air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/air_canister.png" alt="" loading="lazy"><span class="slot-label">エアキャニスター</span></div><div class="slot" data-item-id="pneumaticcraft:compressed_iron_helmet" title="圧縮鉄のヘルメット (pneumaticcraft:compressed_iron_helmet)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/compressed_iron_helmet.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄のヘルメット</span></div><div class="slot" data-item-id="pneumaticcraft:air_canister" title="エアキャニスター (pneumaticcraft:air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/air_canister.png" alt="" loading="lazy"><span class="slot-label">エアキャニスター</span></div><div class="slot" data-item-id="pneumaticcraft:air_canister" title="エアキャニスター (pneumaticcraft:air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/air_canister.png" alt="" loading="lazy"><span class="slot-label">エアキャニスター</span></div><div class="slot" data-item-id="pneumaticcraft:air_canister" title="エアキャニスター (pneumaticcraft:air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/air_canister.png" alt="" loading="lazy"><span class="slot-label">エアキャニスター</span></div><div class="slot" data-item-id="pneumaticcraft:air_canister" title="エアキャニスター (pneumaticcraft:air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/air_canister.png" alt="" loading="lazy"><span class="slot-label">エアキャニスター</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="pneumaticcraft:pneumatic_helmet" title="空気圧ヘルメット (pneumaticcraft:pneumatic_helmet)">
+            <img class="mc-icon" src="../assets/icons/pneumaticcraft/pneumatic_helmet.png" alt="" loading="lazy"><span class="slot-label">空気圧ヘルメット</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-pneumatic_wrench" class="recipe-card" data-type="crafting shaped pressurizable" data-search="空気圧レンチ pneumaticcraft:pneumatic_wrench crafting shaped pressurizable 圧縮鉄インゴット 等 flowing orange dye 等 圧縮鉄インゴット 等 エアキャニスター 圧縮鉄インゴット 等 lever 圧縮鉄インゴット 等">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:pneumatic_wrench">空気圧レンチ</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">crafting shaped pressurizable</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot" data-item-id="create_dragons_plus:flowing_orange_dye" title="Flowing Orange Dye 等 (#c:dyes/orange)"><span class="slot-label">Flowing Orange Dye 等</span></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot" data-item-id="pneumaticcraft:air_canister" title="エアキャニスター (pneumaticcraft:air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/air_canister.png" alt="" loading="lazy"><span class="slot-label">エアキャニスター</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot" data-item-id="minecraft:lever" title="Lever (minecraft:lever)"><img class="mc-icon" src="../assets/icons/minecraft/lever.png" alt="" loading="lazy"><span class="slot-label">Lever</span></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="pneumaticcraft:pneumatic_wrench" title="空気圧レンチ (pneumaticcraft:pneumatic_wrench)">
+            <img class="mc-icon" src="../assets/icons/pneumaticcraft/pneumatic_wrench.png" alt="" loading="lazy"><span class="slot-label">空気圧レンチ</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-air_canister_array" class="recipe-card" data-type="crafting shaped pressurizable" data-search="エアキャニスター配列 pneumaticcraft:air_canister_array crafting shaped pressurizable エアキャニスター エアキャニスター エアキャニスター エアキャニスター">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:air_canister_array">エアキャニスター配列</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">crafting shaped pressurizable</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="pneumaticcraft:air_canister" title="エアキャニスター (pneumaticcraft:air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/air_canister.png" alt="" loading="lazy"><span class="slot-label">エアキャニスター</span></div><div class="slot" data-item-id="pneumaticcraft:air_canister" title="エアキャニスター (pneumaticcraft:air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/air_canister.png" alt="" loading="lazy"><span class="slot-label">エアキャニスター</span></div><div class="slot empty"></div><div class="slot" data-item-id="pneumaticcraft:air_canister" title="エアキャニスター (pneumaticcraft:air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/air_canister.png" alt="" loading="lazy"><span class="slot-label">エアキャニスター</span></div><div class="slot" data-item-id="pneumaticcraft:air_canister" title="エアキャニスター (pneumaticcraft:air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/air_canister.png" alt="" loading="lazy"><span class="slot-label">エアキャニスター</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="pneumaticcraft:air_canister_array" title="エアキャニスター配列 (pneumaticcraft:air_canister_array)">
+            <img class="mc-icon" src="../assets/icons/pneumaticcraft/air_canister_array.png" alt="" loading="lazy"><span class="slot-label">エアキャニスター配列</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-pneumatic_leggings" class="recipe-card" data-type="crafting shaped pressurizable" data-search="空気圧レギンス pneumaticcraft:pneumatic_leggings crafting shaped pressurizable エアキャニスター 完成したpcb エアキャニスター エアキャニスター 圧縮鉄のレギンス エアキャニスター 圧縮鉄インゴット 等 圧縮鉄インゴット 等">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:pneumatic_leggings">空気圧レギンス</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">crafting shaped pressurizable</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="pneumaticcraft:air_canister" title="エアキャニスター (pneumaticcraft:air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/air_canister.png" alt="" loading="lazy"><span class="slot-label">エアキャニスター</span></div><div class="slot" data-item-id="pneumaticcraft:printed_circuit_board" title="完成したPCB (pneumaticcraft:printed_circuit_board)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/printed_circuit_board.png" alt="" loading="lazy"><span class="slot-label">完成したPCB</span></div><div class="slot" data-item-id="pneumaticcraft:air_canister" title="エアキャニスター (pneumaticcraft:air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/air_canister.png" alt="" loading="lazy"><span class="slot-label">エアキャニスター</span></div><div class="slot" data-item-id="pneumaticcraft:air_canister" title="エアキャニスター (pneumaticcraft:air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/air_canister.png" alt="" loading="lazy"><span class="slot-label">エアキャニスター</span></div><div class="slot" data-item-id="pneumaticcraft:compressed_iron_leggings" title="圧縮鉄のレギンス (pneumaticcraft:compressed_iron_leggings)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/compressed_iron_leggings.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄のレギンス</span></div><div class="slot" data-item-id="pneumaticcraft:air_canister" title="エアキャニスター (pneumaticcraft:air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/air_canister.png" alt="" loading="lazy"><span class="slot-label">エアキャニスター</span></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot empty"></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="pneumaticcraft:pneumatic_leggings" title="空気圧レギンス (pneumaticcraft:pneumatic_leggings)">
+            <img class="mc-icon" src="../assets/icons/pneumaticcraft/pneumatic_leggings.png" alt="" loading="lazy"><span class="slot-label">空気圧レギンス</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-pneumatic_chestplate" class="recipe-card" data-type="crafting shaped pressurizable" data-search="空気圧チェストプレート pneumaticcraft:pneumatic_chestplate crafting shaped pressurizable エアキャニスター 完成したpcb エアキャニスター エアキャニスター 圧縮鉄のチェストプレート エアキャニスター エアキャニスター エアキャニスター エアキャニスター">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:pneumatic_chestplate">空気圧チェストプレート</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">crafting shaped pressurizable</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="pneumaticcraft:air_canister" title="エアキャニスター (pneumaticcraft:air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/air_canister.png" alt="" loading="lazy"><span class="slot-label">エアキャニスター</span></div><div class="slot" data-item-id="pneumaticcraft:printed_circuit_board" title="完成したPCB (pneumaticcraft:printed_circuit_board)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/printed_circuit_board.png" alt="" loading="lazy"><span class="slot-label">完成したPCB</span></div><div class="slot" data-item-id="pneumaticcraft:air_canister" title="エアキャニスター (pneumaticcraft:air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/air_canister.png" alt="" loading="lazy"><span class="slot-label">エアキャニスター</span></div><div class="slot" data-item-id="pneumaticcraft:air_canister" title="エアキャニスター (pneumaticcraft:air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/air_canister.png" alt="" loading="lazy"><span class="slot-label">エアキャニスター</span></div><div class="slot" data-item-id="pneumaticcraft:compressed_iron_chestplate" title="圧縮鉄のチェストプレート (pneumaticcraft:compressed_iron_chestplate)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/compressed_iron_chestplate.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄のチェストプレート</span></div><div class="slot" data-item-id="pneumaticcraft:air_canister" title="エアキャニスター (pneumaticcraft:air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/air_canister.png" alt="" loading="lazy"><span class="slot-label">エアキャニスター</span></div><div class="slot" data-item-id="pneumaticcraft:air_canister" title="エアキャニスター (pneumaticcraft:air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/air_canister.png" alt="" loading="lazy"><span class="slot-label">エアキャニスター</span></div><div class="slot" data-item-id="pneumaticcraft:air_canister" title="エアキャニスター (pneumaticcraft:air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/air_canister.png" alt="" loading="lazy"><span class="slot-label">エアキャニスター</span></div><div class="slot" data-item-id="pneumaticcraft:air_canister" title="エアキャニスター (pneumaticcraft:air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/air_canister.png" alt="" loading="lazy"><span class="slot-label">エアキャニスター</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="pneumaticcraft:pneumatic_chestplate" title="空気圧チェストプレート (pneumaticcraft:pneumatic_chestplate)">
+            <img class="mc-icon" src="../assets/icons/pneumaticcraft/pneumatic_chestplate.png" alt="" loading="lazy"><span class="slot-label">空気圧チェストプレート</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-logistics_configurator" class="recipe-card" data-type="crafting shaped pressurizable" data-search="物流コンフィギュレーター pneumaticcraft:logistics_configurator crafting shaped pressurizable 圧縮鉄インゴット 等 flowing red dye 等 圧縮鉄インゴット 等 エアキャニスター 圧縮鉄インゴット 等 lever 圧縮鉄インゴット 等">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:logistics_configurator">物流コンフィギュレーター</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">crafting shaped pressurizable</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot" data-item-id="create_dragons_plus:flowing_red_dye" title="Flowing Red Dye 等 (#c:dyes/red)"><span class="slot-label">Flowing Red Dye 等</span></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot" data-item-id="pneumaticcraft:air_canister" title="エアキャニスター (pneumaticcraft:air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/air_canister.png" alt="" loading="lazy"><span class="slot-label">エアキャニスター</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div><div class="slot" data-item-id="minecraft:lever" title="Lever (minecraft:lever)"><img class="mc-icon" src="../assets/icons/minecraft/lever.png" alt="" loading="lazy"><span class="slot-label">Lever</span></div><div class="slot" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット 等 (#c:ingots/compressed_iron)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span class="slot-label">圧縮鉄インゴット 等</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="pneumaticcraft:logistics_configurator" title="物流コンフィギュレーター (pneumaticcraft:logistics_configurator)">
+            <img class="mc-icon" src="../assets/icons/pneumaticcraft/logistics_configurator.png" alt="" loading="lazy"><span class="slot-label">物流コンフィギュレーター</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-reinforced_air_canister_array" class="recipe-card" data-type="crafting shaped pressurizable" data-search="強化されたエアキャニスター配列 pneumaticcraft:reinforced_air_canister_array crafting shaped pressurizable 強化されたエアキャニスター 強化されたエアキャニスター 強化されたエアキャニスター 強化されたエアキャニスター">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:reinforced_air_canister_array">強化されたエアキャニスター配列</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">crafting shaped pressurizable</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="pneumaticcraft:reinforced_air_canister" title="強化されたエアキャニスター (pneumaticcraft:reinforced_air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/reinforced_air_canister.png" alt="" loading="lazy"><span class="slot-label">強化されたエアキャニスター</span></div><div class="slot" data-item-id="pneumaticcraft:reinforced_air_canister" title="強化されたエアキャニスター (pneumaticcraft:reinforced_air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/reinforced_air_canister.png" alt="" loading="lazy"><span class="slot-label">強化されたエアキャニスター</span></div><div class="slot empty"></div><div class="slot" data-item-id="pneumaticcraft:reinforced_air_canister" title="強化されたエアキャニスター (pneumaticcraft:reinforced_air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/reinforced_air_canister.png" alt="" loading="lazy"><span class="slot-label">強化されたエアキャニスター</span></div><div class="slot" data-item-id="pneumaticcraft:reinforced_air_canister" title="強化されたエアキャニスター (pneumaticcraft:reinforced_air_canister)"><img class="mc-icon" src="../assets/icons/pneumaticcraft/reinforced_air_canister.png" alt="" loading="lazy"><span class="slot-label">強化されたエアキャニスター</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="pneumaticcraft:reinforced_air_canister_array" title="強化されたエアキャニスター配列 (pneumaticcraft:reinforced_air_canister_array)">
+            <img class="mc-icon" src="../assets/icons/pneumaticcraft/reinforced_air_canister_array.png" alt="" loading="lazy"><span class="slot-label">強化されたエアキャニスター配列</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-wheat_flour" class="recipe-card" data-type="explosion crafting" data-search="小麦粉 pneumaticcraft:wheat_flour explosion crafting 小麦 小麦粉">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:wheat_flour">小麦粉</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">explosion crafting</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:wheat" title="小麦 (#c:crops/wheat)"><img class="mc-icon-sm" src="../assets/icons/minecraft/wheat.png" alt="" loading="lazy"><span>小麦</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:wheat_flour" title="小麦粉 (pneumaticcraft:wheat_flour)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/wheat_flour.png" alt="" loading="lazy"><span>小麦粉</span></span>
+        </div>
+    </article>
+    <article id="recipe-compressed_iron_block" class="recipe-card" data-type="explosion crafting" data-search="圧縮鉄ブロック pneumaticcraft:compressed_iron_block explosion crafting 鉄ブロック 等 圧縮鉄ブロック">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:compressed_iron_block">圧縮鉄ブロック</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">explosion crafting</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:iron_block" title="鉄ブロック 等 (#c:storage_blocks/iron)"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_block.png" alt="" loading="lazy"><span>鉄ブロック 等</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:compressed_iron_block" title="圧縮鉄ブロック (pneumaticcraft:compressed_iron_block)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/compressed_iron_block.png" alt="" loading="lazy"><span>圧縮鉄ブロック</span></span>
+        </div>
+    </article>
+    <article id="recipe-ingot_iron_compressed-2" class="recipe-card" data-type="explosion crafting" data-search="圧縮鉄インゴット pneumaticcraft:ingot_iron_compressed explosion crafting 鉄インゴット 圧縮鉄インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="pneumaticcraft:ingot_iron_compressed">圧縮鉄インゴット</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">explosion crafting</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="pneumaticcraft:ingot_iron_compressed" title="圧縮鉄インゴット (pneumaticcraft:ingot_iron_compressed)"><img class="mc-icon-sm" src="../assets/icons/pneumaticcraft/ingot_iron_compressed.png" alt="" loading="lazy"><span>圧縮鉄インゴット</span></span>
+        </div>
+    </article>
+    <article id="recipe-ice" class="recipe-card" data-type="pressure chamber" data-search="ice minecraft:ice pressure chamber snow block ×4 ice">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:ice">Ice</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">pressure chamber</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:snow_block" title="Snow Block ×4 (minecraft:snow_block)"><img class="mc-icon-sm" src="../assets/icons/minecraft/snow_block.png" alt="" loading="lazy"><span>Snow Block ×4</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:ice" title="Ice (minecraft:ice)"><img class="mc-icon-sm" src="../assets/icons/minecraft/ice.png" alt="" loading="lazy"><span>Ice</span></span>
+        </div>
+    </article>
+    <article id="recipe-diamond" class="recipe-card" data-type="pressure chamber" data-search="ダイヤモンド minecraft:diamond pressure chamber coal block 等 ダイヤモンド">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:diamond">ダイヤモンド</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">pressure chamber</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:coal_block" title="Coal Block 等 (#c:storage_blocks/coal)"><img class="mc-icon-sm" src="../assets/icons/minecraft/coal_block.png" alt="" loading="lazy"><span>Coal Block 等</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:diamond" title="ダイヤモンド (minecraft:diamond)"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span>ダイヤモンド</span></span>
+        </div>
+    </article></div>
     
         <h2 id="sec-related" class="section-title">同じカテゴリの関連MOD</h2>
         <div class="filter-chips"><a class="mod-link-tag" href="actuallyadditions.html">Actually Additions →</a><a class="mod-link-tag" href="advancedperipherals.html">Advanced Peripherals →</a><a class="mod-link-tag" href="computercraft.html">CC: Tweaked →</a><a class="mod-link-tag" href="cfm_wap.html">CFM Refurbished: Watt about Power? →</a><a class="mod-link-tag" href="cognition.html">Cognition →</a><a class="mod-link-tag" href="compactmachines.html">Compact Machines →</a><a class="mod-link-tag" href="create.html">Create →</a><a class="mod-link-tag" href="createaddition.html">Create Crafts &amp; Additions →</a><a class="mod-link-tag" href="createdeco.html">Create Deco →</a><a class="mod-link-tag" href="createcasing.html">Create Encased →</a><a class="mod-link-tag" href="createultimine.html">Create Ultimine →</a><a class="mod-link-tag" href="bellsandwhistles.html">Create: Bells &amp; Whistles →</a></div>
@@ -80,6 +1108,7 @@
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
+  <script src="../assets/recipe-links.js" defer></script>
   <script src="../assets/app.js" defer></script>
 </body>
 </html>

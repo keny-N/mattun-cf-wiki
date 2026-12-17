@@ -49,18 +49,18 @@
           <input id="recipe-search" class="search-input" type="search" aria-label="抽出済みレシピを検索" placeholder="抽出済み 40 件から検索（スペース区切りAND検索可：例 鉄 インゴット）…">
           <span class="stat-pill" aria-live="polite">表示中：<strong id="recipe-visible-count">40</strong> 件</span>
         </div>
-        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="stamper" aria-pressed="false">stamper (9)</button><button class="chip type-chip" data-type="作業台（定形）" aria-pressed="false">作業台（定形） (7)</button><button class="chip type-chip" data-type="lathe" aria-pressed="false">lathe (6)</button><button class="chip type-chip" data-type="enriching" aria-pressed="false">enriching (5)</button><button class="chip type-chip" data-type="rolling mill" aria-pressed="false">rolling mill (4)</button><button class="chip type-chip" data-type="作業台（不定形）" aria-pressed="false">作業台（不定形） (3)</button><button class="chip type-chip" data-type="crushing" aria-pressed="false">crushing (2)</button><button class="chip type-chip" data-type="recycler" aria-pressed="false">recycler (2)</button><button class="chip type-chip" data-type="chemical conversion" aria-pressed="false">chemical conversion (1)</button><button class="chip type-chip" data-type="oxidizing" aria-pressed="false">oxidizing (1)</button></div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="mek data" aria-pressed="false">mek data (12)</button><button class="chip type-chip" data-type="作業台（定形）" aria-pressed="false">作業台（定形） (7)</button><button class="chip type-chip" data-type="dissolution" aria-pressed="false">dissolution (4)</button><button class="chip type-chip" data-type="作業台（不定形）" aria-pressed="false">作業台（不定形） (3)</button><button class="chip type-chip" data-type="enriching" aria-pressed="false">enriching (3)</button><button class="chip type-chip" data-type="compressing" aria-pressed="false">compressing (3)</button><button class="chip type-chip" data-type="crushing" aria-pressed="false">crushing (2)</button><button class="chip type-chip" data-type="combining" aria-pressed="false">combining (2)</button><button class="chip type-chip" data-type="injecting" aria-pressed="false">injecting (2)</button><button class="chip type-chip" data-type="chemical conversion" aria-pressed="false">chemical conversion (1)</button><button class="chip type-chip" data-type="crystallizing" aria-pressed="false">crystallizing (1)</button></div>
         <div id="recipe-grid" class="recipe-grid">
     <article id="recipe-connector" class="recipe-card" data-type="作業台（定形）" data-search="connector mekmm:connector 作業台（定形） 鉄インゴット テレポーテーションコア オスミウムインゴット 等 鋼鉄インゴット 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekmm:connector">Connector</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="テレポーテーションコア (mekanism:teleportation_core)"><img class="mc-icon" src="../assets/icons/mekanism/teleportation_core.png" alt="" loading="lazy"><span class="slot-label">テレポーテーションコア</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="オスミウムインゴット 等 (#c:ingots/osmium)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_osmium.png" alt="" loading="lazy"><span class="slot-label">オスミウムインゴット 等</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="鋼鉄インゴット 等 (#c:ingots/steel)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_steel.png" alt="" loading="lazy"><span class="slot-label">鋼鉄インゴット 等</span></div><div class="slot empty"></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="mekanism:teleportation_core" title="テレポーテーションコア (mekanism:teleportation_core)"><img class="mc-icon" src="../assets/icons/mekanism/teleportation_core.png" alt="" loading="lazy"><span class="slot-label">テレポーテーションコア</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="mekanism:ingot_osmium" title="オスミウムインゴット 等 (#c:ingots/osmium)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_osmium.png" alt="" loading="lazy"><span class="slot-label">オスミウムインゴット 等</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="mekanism:ingot_steel" title="鋼鉄インゴット 等 (#c:ingots/steel)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_steel.png" alt="" loading="lazy"><span class="slot-label">鋼鉄インゴット 等</span></div><div class="slot empty"></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="Connector (mekmm:connector)">
+          <div class="slot output" data-item-id="mekmm:connector" title="Connector (mekmm:connector)">
             <img class="mc-icon" src="../assets/icons/mekmm/connector.png" alt="" loading="lazy"><span class="slot-label">Connector</span>
           </div>
         </div>
@@ -68,13 +68,13 @@
     <article id="recipe-block_silver" class="recipe-card" data-type="作業台（定形）" data-search="block of silver mekmm:block_silver 作業台（定形） silver ingot 等 silver ingot 等 silver ingot 等 silver ingot 等 silver ingot silver ingot 等 silver ingot 等 silver ingot 等 silver ingot 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekmm:block_silver">Block of Silver</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="Silver Ingot 等 (#c:ingots/silver)"><img class="mc-icon" src="../assets/icons/mekmm/ingot_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Ingot 等</span></div><div class="slot" title="Silver Ingot 等 (#c:ingots/silver)"><img class="mc-icon" src="../assets/icons/mekmm/ingot_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Ingot 等</span></div><div class="slot" title="Silver Ingot 等 (#c:ingots/silver)"><img class="mc-icon" src="../assets/icons/mekmm/ingot_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Ingot 等</span></div><div class="slot" title="Silver Ingot 等 (#c:ingots/silver)"><img class="mc-icon" src="../assets/icons/mekmm/ingot_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Ingot 等</span></div><div class="slot" title="Silver Ingot (mekmm:ingot_silver)"><img class="mc-icon" src="../assets/icons/mekmm/ingot_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Ingot</span></div><div class="slot" title="Silver Ingot 等 (#c:ingots/silver)"><img class="mc-icon" src="../assets/icons/mekmm/ingot_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Ingot 等</span></div><div class="slot" title="Silver Ingot 等 (#c:ingots/silver)"><img class="mc-icon" src="../assets/icons/mekmm/ingot_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Ingot 等</span></div><div class="slot" title="Silver Ingot 等 (#c:ingots/silver)"><img class="mc-icon" src="../assets/icons/mekmm/ingot_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Ingot 等</span></div><div class="slot" title="Silver Ingot 等 (#c:ingots/silver)"><img class="mc-icon" src="../assets/icons/mekmm/ingot_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Ingot 等</span></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="mekmm:ingot_silver" title="Silver Ingot 等 (#c:ingots/silver)"><img class="mc-icon" src="../assets/icons/mekmm/ingot_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Ingot 等</span></div><div class="slot" data-item-id="mekmm:ingot_silver" title="Silver Ingot 等 (#c:ingots/silver)"><img class="mc-icon" src="../assets/icons/mekmm/ingot_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Ingot 等</span></div><div class="slot" data-item-id="mekmm:ingot_silver" title="Silver Ingot 等 (#c:ingots/silver)"><img class="mc-icon" src="../assets/icons/mekmm/ingot_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Ingot 等</span></div><div class="slot" data-item-id="mekmm:ingot_silver" title="Silver Ingot 等 (#c:ingots/silver)"><img class="mc-icon" src="../assets/icons/mekmm/ingot_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Ingot 等</span></div><div class="slot" data-item-id="mekmm:ingot_silver" title="Silver Ingot (mekmm:ingot_silver)"><img class="mc-icon" src="../assets/icons/mekmm/ingot_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Ingot</span></div><div class="slot" data-item-id="mekmm:ingot_silver" title="Silver Ingot 等 (#c:ingots/silver)"><img class="mc-icon" src="../assets/icons/mekmm/ingot_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Ingot 等</span></div><div class="slot" data-item-id="mekmm:ingot_silver" title="Silver Ingot 等 (#c:ingots/silver)"><img class="mc-icon" src="../assets/icons/mekmm/ingot_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Ingot 等</span></div><div class="slot" data-item-id="mekmm:ingot_silver" title="Silver Ingot 等 (#c:ingots/silver)"><img class="mc-icon" src="../assets/icons/mekmm/ingot_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Ingot 等</span></div><div class="slot" data-item-id="mekmm:ingot_silver" title="Silver Ingot 等 (#c:ingots/silver)"><img class="mc-icon" src="../assets/icons/mekmm/ingot_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Ingot 等</span></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="Block of Silver (mekmm:block_silver)">
+          <div class="slot output" data-item-id="mekmm:block_silver" title="Block of Silver (mekmm:block_silver)">
             <img class="mc-icon" src="../assets/icons/mekmm/block_silver.png" alt="" loading="lazy"><span class="slot-label">Block of Silver</span>
           </div>
         </div>
@@ -82,13 +82,13 @@
     <article id="recipe-ingot_silver" class="recipe-card" data-type="作業台（定形）" data-search="silver ingot mekmm:ingot_silver 作業台（定形） silver nugget 等 silver nugget 等 silver nugget 等 silver nugget 等 silver nugget silver nugget 等 silver nugget 等 silver nugget 等 silver nugget 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekmm:ingot_silver">Silver Ingot</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="Silver Nugget 等 (#c:nuggets/silver)"><img class="mc-icon" src="../assets/icons/mekmm/nugget_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Nugget 等</span></div><div class="slot" title="Silver Nugget 等 (#c:nuggets/silver)"><img class="mc-icon" src="../assets/icons/mekmm/nugget_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Nugget 等</span></div><div class="slot" title="Silver Nugget 等 (#c:nuggets/silver)"><img class="mc-icon" src="../assets/icons/mekmm/nugget_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Nugget 等</span></div><div class="slot" title="Silver Nugget 等 (#c:nuggets/silver)"><img class="mc-icon" src="../assets/icons/mekmm/nugget_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Nugget 等</span></div><div class="slot" title="Silver Nugget (mekmm:nugget_silver)"><img class="mc-icon" src="../assets/icons/mekmm/nugget_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Nugget</span></div><div class="slot" title="Silver Nugget 等 (#c:nuggets/silver)"><img class="mc-icon" src="../assets/icons/mekmm/nugget_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Nugget 等</span></div><div class="slot" title="Silver Nugget 等 (#c:nuggets/silver)"><img class="mc-icon" src="../assets/icons/mekmm/nugget_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Nugget 等</span></div><div class="slot" title="Silver Nugget 等 (#c:nuggets/silver)"><img class="mc-icon" src="../assets/icons/mekmm/nugget_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Nugget 等</span></div><div class="slot" title="Silver Nugget 等 (#c:nuggets/silver)"><img class="mc-icon" src="../assets/icons/mekmm/nugget_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Nugget 等</span></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="mekmm:nugget_silver" title="Silver Nugget 等 (#c:nuggets/silver)"><img class="mc-icon" src="../assets/icons/mekmm/nugget_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Nugget 等</span></div><div class="slot" data-item-id="mekmm:nugget_silver" title="Silver Nugget 等 (#c:nuggets/silver)"><img class="mc-icon" src="../assets/icons/mekmm/nugget_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Nugget 等</span></div><div class="slot" data-item-id="mekmm:nugget_silver" title="Silver Nugget 等 (#c:nuggets/silver)"><img class="mc-icon" src="../assets/icons/mekmm/nugget_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Nugget 等</span></div><div class="slot" data-item-id="mekmm:nugget_silver" title="Silver Nugget 等 (#c:nuggets/silver)"><img class="mc-icon" src="../assets/icons/mekmm/nugget_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Nugget 等</span></div><div class="slot" data-item-id="mekmm:nugget_silver" title="Silver Nugget (mekmm:nugget_silver)"><img class="mc-icon" src="../assets/icons/mekmm/nugget_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Nugget</span></div><div class="slot" data-item-id="mekmm:nugget_silver" title="Silver Nugget 等 (#c:nuggets/silver)"><img class="mc-icon" src="../assets/icons/mekmm/nugget_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Nugget 等</span></div><div class="slot" data-item-id="mekmm:nugget_silver" title="Silver Nugget 等 (#c:nuggets/silver)"><img class="mc-icon" src="../assets/icons/mekmm/nugget_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Nugget 等</span></div><div class="slot" data-item-id="mekmm:nugget_silver" title="Silver Nugget 等 (#c:nuggets/silver)"><img class="mc-icon" src="../assets/icons/mekmm/nugget_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Nugget 等</span></div><div class="slot" data-item-id="mekmm:nugget_silver" title="Silver Nugget 等 (#c:nuggets/silver)"><img class="mc-icon" src="../assets/icons/mekmm/nugget_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Nugget 等</span></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="Silver Ingot (mekmm:ingot_silver)">
+          <div class="slot output" data-item-id="mekmm:ingot_silver" title="Silver Ingot (mekmm:ingot_silver)">
             <img class="mc-icon" src="../assets/icons/mekmm/ingot_silver.png" alt="" loading="lazy"><span class="slot-label">Silver Ingot</span>
           </div>
         </div>
@@ -96,13 +96,13 @@
     <article id="recipe-block_raw_silver" class="recipe-card" data-type="作業台（定形）" data-search="block of raw silver mekmm:block_raw_silver 作業台（定形） raw silver 等 raw silver 等 raw silver 等 raw silver 等 raw silver raw silver 等 raw silver 等 raw silver 等 raw silver 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekmm:block_raw_silver">Block of Raw Silver</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="Raw Silver 等 (#c:raw_materials/silver)"><img class="mc-icon" src="../assets/icons/mekmm/raw_silver.png" alt="" loading="lazy"><span class="slot-label">Raw Silver 等</span></div><div class="slot" title="Raw Silver 等 (#c:raw_materials/silver)"><img class="mc-icon" src="../assets/icons/mekmm/raw_silver.png" alt="" loading="lazy"><span class="slot-label">Raw Silver 等</span></div><div class="slot" title="Raw Silver 等 (#c:raw_materials/silver)"><img class="mc-icon" src="../assets/icons/mekmm/raw_silver.png" alt="" loading="lazy"><span class="slot-label">Raw Silver 等</span></div><div class="slot" title="Raw Silver 等 (#c:raw_materials/silver)"><img class="mc-icon" src="../assets/icons/mekmm/raw_silver.png" alt="" loading="lazy"><span class="slot-label">Raw Silver 等</span></div><div class="slot" title="Raw Silver (mekmm:raw_silver)"><img class="mc-icon" src="../assets/icons/mekmm/raw_silver.png" alt="" loading="lazy"><span class="slot-label">Raw Silver</span></div><div class="slot" title="Raw Silver 等 (#c:raw_materials/silver)"><img class="mc-icon" src="../assets/icons/mekmm/raw_silver.png" alt="" loading="lazy"><span class="slot-label">Raw Silver 等</span></div><div class="slot" title="Raw Silver 等 (#c:raw_materials/silver)"><img class="mc-icon" src="../assets/icons/mekmm/raw_silver.png" alt="" loading="lazy"><span class="slot-label">Raw Silver 等</span></div><div class="slot" title="Raw Silver 等 (#c:raw_materials/silver)"><img class="mc-icon" src="../assets/icons/mekmm/raw_silver.png" alt="" loading="lazy"><span class="slot-label">Raw Silver 等</span></div><div class="slot" title="Raw Silver 等 (#c:raw_materials/silver)"><img class="mc-icon" src="../assets/icons/mekmm/raw_silver.png" alt="" loading="lazy"><span class="slot-label">Raw Silver 等</span></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="mekmm:raw_silver" title="Raw Silver 等 (#c:raw_materials/silver)"><img class="mc-icon" src="../assets/icons/mekmm/raw_silver.png" alt="" loading="lazy"><span class="slot-label">Raw Silver 等</span></div><div class="slot" data-item-id="mekmm:raw_silver" title="Raw Silver 等 (#c:raw_materials/silver)"><img class="mc-icon" src="../assets/icons/mekmm/raw_silver.png" alt="" loading="lazy"><span class="slot-label">Raw Silver 等</span></div><div class="slot" data-item-id="mekmm:raw_silver" title="Raw Silver 等 (#c:raw_materials/silver)"><img class="mc-icon" src="../assets/icons/mekmm/raw_silver.png" alt="" loading="lazy"><span class="slot-label">Raw Silver 等</span></div><div class="slot" data-item-id="mekmm:raw_silver" title="Raw Silver 等 (#c:raw_materials/silver)"><img class="mc-icon" src="../assets/icons/mekmm/raw_silver.png" alt="" loading="lazy"><span class="slot-label">Raw Silver 等</span></div><div class="slot" data-item-id="mekmm:raw_silver" title="Raw Silver (mekmm:raw_silver)"><img class="mc-icon" src="../assets/icons/mekmm/raw_silver.png" alt="" loading="lazy"><span class="slot-label">Raw Silver</span></div><div class="slot" data-item-id="mekmm:raw_silver" title="Raw Silver 等 (#c:raw_materials/silver)"><img class="mc-icon" src="../assets/icons/mekmm/raw_silver.png" alt="" loading="lazy"><span class="slot-label">Raw Silver 等</span></div><div class="slot" data-item-id="mekmm:raw_silver" title="Raw Silver 等 (#c:raw_materials/silver)"><img class="mc-icon" src="../assets/icons/mekmm/raw_silver.png" alt="" loading="lazy"><span class="slot-label">Raw Silver 等</span></div><div class="slot" data-item-id="mekmm:raw_silver" title="Raw Silver 等 (#c:raw_materials/silver)"><img class="mc-icon" src="../assets/icons/mekmm/raw_silver.png" alt="" loading="lazy"><span class="slot-label">Raw Silver 等</span></div><div class="slot" data-item-id="mekmm:raw_silver" title="Raw Silver 等 (#c:raw_materials/silver)"><img class="mc-icon" src="../assets/icons/mekmm/raw_silver.png" alt="" loading="lazy"><span class="slot-label">Raw Silver 等</span></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="Block of Raw Silver (mekmm:block_raw_silver)">
+          <div class="slot output" data-item-id="mekmm:block_raw_silver" title="Block of Raw Silver (mekmm:block_raw_silver)">
             <img class="mc-icon" src="../assets/icons/mekmm/block_raw_silver.png" alt="" loading="lazy"><span class="slot-label">Block of Raw Silver</span>
           </div>
         </div>
@@ -110,13 +110,13 @@
     <article id="recipe-ambient_gas_collector" class="recipe-card" data-type="作業台（定形）" data-search="環境ガス収集機 mekmm:ambient_gas_collector 作業台（定形） 原子合金 等 究極加圧チューブ 原子合金 等 究極化学タンク 鋼鉄ケーシング 究極化学タンク オスミウムブロック 等 オスミウムブロック 等 オスミウムブロック 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekmm:ambient_gas_collector">環境ガス収集機</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="原子合金 等 (#mekanism:alloys/atomic)"><img class="mc-icon" src="../assets/icons/mekanism/alloy_atomic.png" alt="" loading="lazy"><span class="slot-label">原子合金 等</span></div><div class="slot" title="究極加圧チューブ (mekanism:ultimate_pressurized_tube)"><img class="mc-icon" src="../assets/icons/mekanism/ultimate_pressurized_tube.png" alt="" loading="lazy"><span class="slot-label">究極加圧チューブ</span></div><div class="slot" title="原子合金 等 (#mekanism:alloys/atomic)"><img class="mc-icon" src="../assets/icons/mekanism/alloy_atomic.png" alt="" loading="lazy"><span class="slot-label">原子合金 等</span></div><div class="slot" title="究極化学タンク (mekanism:ultimate_chemical_tank)"><img class="mc-icon" src="../assets/icons/mekanism/ultimate_chemical_tank.png" alt="" loading="lazy"><span class="slot-label">究極化学タンク</span></div><div class="slot" title="鋼鉄ケーシング (mekanism:steel_casing)"><img class="mc-icon" src="../assets/icons/mekanism/steel_casing.png" alt="" loading="lazy"><span class="slot-label">鋼鉄ケーシング</span></div><div class="slot" title="究極化学タンク (mekanism:ultimate_chemical_tank)"><img class="mc-icon" src="../assets/icons/mekanism/ultimate_chemical_tank.png" alt="" loading="lazy"><span class="slot-label">究極化学タンク</span></div><div class="slot" title="オスミウムブロック 等 (#c:storage_blocks/osmium)"><img class="mc-icon" src="../assets/icons/mekanism/block_osmium.png" alt="" loading="lazy"><span class="slot-label">オスミウムブロック 等</span></div><div class="slot" title="オスミウムブロック 等 (#c:storage_blocks/osmium)"><img class="mc-icon" src="../assets/icons/mekanism/block_osmium.png" alt="" loading="lazy"><span class="slot-label">オスミウムブロック 等</span></div><div class="slot" title="オスミウムブロック 等 (#c:storage_blocks/osmium)"><img class="mc-icon" src="../assets/icons/mekanism/block_osmium.png" alt="" loading="lazy"><span class="slot-label">オスミウムブロック 等</span></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="mekanism:alloy_atomic" title="原子合金 等 (#mekanism:alloys/atomic)"><img class="mc-icon" src="../assets/icons/mekanism/alloy_atomic.png" alt="" loading="lazy"><span class="slot-label">原子合金 等</span></div><div class="slot" data-item-id="mekanism:ultimate_pressurized_tube" title="究極加圧チューブ (mekanism:ultimate_pressurized_tube)"><img class="mc-icon" src="../assets/icons/mekanism/ultimate_pressurized_tube.png" alt="" loading="lazy"><span class="slot-label">究極加圧チューブ</span></div><div class="slot" data-item-id="mekanism:alloy_atomic" title="原子合金 等 (#mekanism:alloys/atomic)"><img class="mc-icon" src="../assets/icons/mekanism/alloy_atomic.png" alt="" loading="lazy"><span class="slot-label">原子合金 等</span></div><div class="slot" data-item-id="mekanism:ultimate_chemical_tank" title="究極化学タンク (mekanism:ultimate_chemical_tank)"><img class="mc-icon" src="../assets/icons/mekanism/ultimate_chemical_tank.png" alt="" loading="lazy"><span class="slot-label">究極化学タンク</span></div><div class="slot" data-item-id="mekanism:steel_casing" title="鋼鉄ケーシング (mekanism:steel_casing)"><img class="mc-icon" src="../assets/icons/mekanism/steel_casing.png" alt="" loading="lazy"><span class="slot-label">鋼鉄ケーシング</span></div><div class="slot" data-item-id="mekanism:ultimate_chemical_tank" title="究極化学タンク (mekanism:ultimate_chemical_tank)"><img class="mc-icon" src="../assets/icons/mekanism/ultimate_chemical_tank.png" alt="" loading="lazy"><span class="slot-label">究極化学タンク</span></div><div class="slot" data-item-id="mekanism:block_osmium" title="オスミウムブロック 等 (#c:storage_blocks/osmium)"><img class="mc-icon" src="../assets/icons/mekanism/block_osmium.png" alt="" loading="lazy"><span class="slot-label">オスミウムブロック 等</span></div><div class="slot" data-item-id="mekanism:block_osmium" title="オスミウムブロック 等 (#c:storage_blocks/osmium)"><img class="mc-icon" src="../assets/icons/mekanism/block_osmium.png" alt="" loading="lazy"><span class="slot-label">オスミウムブロック 等</span></div><div class="slot" data-item-id="mekanism:block_osmium" title="オスミウムブロック 等 (#c:storage_blocks/osmium)"><img class="mc-icon" src="../assets/icons/mekanism/block_osmium.png" alt="" loading="lazy"><span class="slot-label">オスミウムブロック 等</span></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="環境ガス収集機 (mekmm:ambient_gas_collector)">
+          <div class="slot output" data-item-id="mekmm:ambient_gas_collector" title="環境ガス収集機 (mekmm:ambient_gas_collector)">
             <img class="mc-icon" src="../assets/icons/mekmm/ambient_gas_collector.png" alt="" loading="lazy"><span class="slot-label">環境ガス収集機</span>
           </div>
         </div>
@@ -124,13 +124,13 @@
     <article id="recipe-wireless_charging_station" class="recipe-card" data-type="作業台（定形）" data-search="wireless charging station mekmm:wireless_charging_station 作業台（定形） hdpeシート テレポーテーションコア hdpeシート hdpeシート ロビット hdpeシート 究極制御回路 等 究極エネルギーキューブ 究極制御回路 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekmm:wireless_charging_station">Wireless Charging Station</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="HDPEシート (mekanism:hdpe_sheet)"><img class="mc-icon" src="../assets/icons/mekanism/hdpe_sheet.png" alt="" loading="lazy"><span class="slot-label">HDPEシート</span></div><div class="slot" title="テレポーテーションコア (mekanism:teleportation_core)"><img class="mc-icon" src="../assets/icons/mekanism/teleportation_core.png" alt="" loading="lazy"><span class="slot-label">テレポーテーションコア</span></div><div class="slot" title="HDPEシート (mekanism:hdpe_sheet)"><img class="mc-icon" src="../assets/icons/mekanism/hdpe_sheet.png" alt="" loading="lazy"><span class="slot-label">HDPEシート</span></div><div class="slot" title="HDPEシート (mekanism:hdpe_sheet)"><img class="mc-icon" src="../assets/icons/mekanism/hdpe_sheet.png" alt="" loading="lazy"><span class="slot-label">HDPEシート</span></div><div class="slot" title="ロビット (mekanism:robit)"><img class="mc-icon" src="../assets/icons/mekanism/robit.png" alt="" loading="lazy"><span class="slot-label">ロビット</span></div><div class="slot" title="HDPEシート (mekanism:hdpe_sheet)"><img class="mc-icon" src="../assets/icons/mekanism/hdpe_sheet.png" alt="" loading="lazy"><span class="slot-label">HDPEシート</span></div><div class="slot" title="究極制御回路 等 (#c:circuits/ultimate)"><img class="mc-icon" src="../assets/icons/mekanism/ultimate_control_circuit.png" alt="" loading="lazy"><span class="slot-label">究極制御回路 等</span></div><div class="slot" title="究極エネルギーキューブ (mekanism:ultimate_energy_cube)"><img class="mc-icon" src="../assets/icons/mekanism/ultimate_energy_cube.png" alt="" loading="lazy"><span class="slot-label">究極エネルギーキューブ</span></div><div class="slot" title="究極制御回路 等 (#c:circuits/ultimate)"><img class="mc-icon" src="../assets/icons/mekanism/ultimate_control_circuit.png" alt="" loading="lazy"><span class="slot-label">究極制御回路 等</span></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="mekanism:hdpe_sheet" title="HDPEシート (mekanism:hdpe_sheet)"><img class="mc-icon" src="../assets/icons/mekanism/hdpe_sheet.png" alt="" loading="lazy"><span class="slot-label">HDPEシート</span></div><div class="slot" data-item-id="mekanism:teleportation_core" title="テレポーテーションコア (mekanism:teleportation_core)"><img class="mc-icon" src="../assets/icons/mekanism/teleportation_core.png" alt="" loading="lazy"><span class="slot-label">テレポーテーションコア</span></div><div class="slot" data-item-id="mekanism:hdpe_sheet" title="HDPEシート (mekanism:hdpe_sheet)"><img class="mc-icon" src="../assets/icons/mekanism/hdpe_sheet.png" alt="" loading="lazy"><span class="slot-label">HDPEシート</span></div><div class="slot" data-item-id="mekanism:hdpe_sheet" title="HDPEシート (mekanism:hdpe_sheet)"><img class="mc-icon" src="../assets/icons/mekanism/hdpe_sheet.png" alt="" loading="lazy"><span class="slot-label">HDPEシート</span></div><div class="slot" data-item-id="mekanism:robit" title="ロビット (mekanism:robit)"><img class="mc-icon" src="../assets/icons/mekanism/robit.png" alt="" loading="lazy"><span class="slot-label">ロビット</span></div><div class="slot" data-item-id="mekanism:hdpe_sheet" title="HDPEシート (mekanism:hdpe_sheet)"><img class="mc-icon" src="../assets/icons/mekanism/hdpe_sheet.png" alt="" loading="lazy"><span class="slot-label">HDPEシート</span></div><div class="slot" data-item-id="mekanism:ultimate_control_circuit" title="究極制御回路 等 (#c:circuits/ultimate)"><img class="mc-icon" src="../assets/icons/mekanism/ultimate_control_circuit.png" alt="" loading="lazy"><span class="slot-label">究極制御回路 等</span></div><div class="slot" data-item-id="mekanism:ultimate_energy_cube" title="究極エネルギーキューブ (mekanism:ultimate_energy_cube)"><img class="mc-icon" src="../assets/icons/mekanism/ultimate_energy_cube.png" alt="" loading="lazy"><span class="slot-label">究極エネルギーキューブ</span></div><div class="slot" data-item-id="mekanism:ultimate_control_circuit" title="究極制御回路 等 (#c:circuits/ultimate)"><img class="mc-icon" src="../assets/icons/mekanism/ultimate_control_circuit.png" alt="" loading="lazy"><span class="slot-label">究極制御回路 等</span></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="Wireless Charging Station (mekmm:wireless_charging_station)">
+          <div class="slot output" data-item-id="mekmm:wireless_charging_station" title="Wireless Charging Station (mekmm:wireless_charging_station)">
             <img class="mc-icon" src="../assets/icons/mekmm/wireless_charging_station.png" alt="" loading="lazy"><span class="slot-label">Wireless Charging Station</span>
           </div>
         </div>
@@ -138,411 +138,435 @@
     <article id="recipe-wireless_transmission_station" class="recipe-card" data-type="作業台（定形）" data-search="wireless transmission station mekmm:wireless_transmission_station 作業台（定形） hdpeシート 過充電コイル hdpeシート hdpeシート ロビット hdpeシート プルトニウムペレット 等 量子もつれ転送機 プルトニウムペレット 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekmm:wireless_transmission_station">Wireless Transmission Station</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="HDPEシート (mekanism:hdpe_sheet)"><img class="mc-icon" src="../assets/icons/mekanism/hdpe_sheet.png" alt="" loading="lazy"><span class="slot-label">HDPEシート</span></div><div class="slot" title="過充電コイル (mekanism:supercharged_coil)"><img class="mc-icon" src="../assets/icons/mekanism/supercharged_coil.png" alt="" loading="lazy"><span class="slot-label">過充電コイル</span></div><div class="slot" title="HDPEシート (mekanism:hdpe_sheet)"><img class="mc-icon" src="../assets/icons/mekanism/hdpe_sheet.png" alt="" loading="lazy"><span class="slot-label">HDPEシート</span></div><div class="slot" title="HDPEシート (mekanism:hdpe_sheet)"><img class="mc-icon" src="../assets/icons/mekanism/hdpe_sheet.png" alt="" loading="lazy"><span class="slot-label">HDPEシート</span></div><div class="slot" title="ロビット (mekanism:robit)"><img class="mc-icon" src="../assets/icons/mekanism/robit.png" alt="" loading="lazy"><span class="slot-label">ロビット</span></div><div class="slot" title="HDPEシート (mekanism:hdpe_sheet)"><img class="mc-icon" src="../assets/icons/mekanism/hdpe_sheet.png" alt="" loading="lazy"><span class="slot-label">HDPEシート</span></div><div class="slot" title="プルトニウムペレット 等 (#c:pellets/plutonium)"><img class="mc-icon" src="../assets/icons/mekanism/pellet_plutonium.png" alt="" loading="lazy"><span class="slot-label">プルトニウムペレット 等</span></div><div class="slot" title="量子もつれ転送機 (mekanism:quantum_entangloporter)"><img class="mc-icon" src="../assets/icons/mekanism/quantum_entangloporter.png" alt="" loading="lazy"><span class="slot-label">量子もつれ転送機</span></div><div class="slot" title="プルトニウムペレット 等 (#c:pellets/plutonium)"><img class="mc-icon" src="../assets/icons/mekanism/pellet_plutonium.png" alt="" loading="lazy"><span class="slot-label">プルトニウムペレット 等</span></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="mekanism:hdpe_sheet" title="HDPEシート (mekanism:hdpe_sheet)"><img class="mc-icon" src="../assets/icons/mekanism/hdpe_sheet.png" alt="" loading="lazy"><span class="slot-label">HDPEシート</span></div><div class="slot" data-item-id="mekanism:supercharged_coil" title="過充電コイル (mekanism:supercharged_coil)"><img class="mc-icon" src="../assets/icons/mekanism/supercharged_coil.png" alt="" loading="lazy"><span class="slot-label">過充電コイル</span></div><div class="slot" data-item-id="mekanism:hdpe_sheet" title="HDPEシート (mekanism:hdpe_sheet)"><img class="mc-icon" src="../assets/icons/mekanism/hdpe_sheet.png" alt="" loading="lazy"><span class="slot-label">HDPEシート</span></div><div class="slot" data-item-id="mekanism:hdpe_sheet" title="HDPEシート (mekanism:hdpe_sheet)"><img class="mc-icon" src="../assets/icons/mekanism/hdpe_sheet.png" alt="" loading="lazy"><span class="slot-label">HDPEシート</span></div><div class="slot" data-item-id="mekanism:robit" title="ロビット (mekanism:robit)"><img class="mc-icon" src="../assets/icons/mekanism/robit.png" alt="" loading="lazy"><span class="slot-label">ロビット</span></div><div class="slot" data-item-id="mekanism:hdpe_sheet" title="HDPEシート (mekanism:hdpe_sheet)"><img class="mc-icon" src="../assets/icons/mekanism/hdpe_sheet.png" alt="" loading="lazy"><span class="slot-label">HDPEシート</span></div><div class="slot" data-item-id="mekanism:pellet_plutonium" title="プルトニウムペレット 等 (#c:pellets/plutonium)"><img class="mc-icon" src="../assets/icons/mekanism/pellet_plutonium.png" alt="" loading="lazy"><span class="slot-label">プルトニウムペレット 等</span></div><div class="slot" data-item-id="mekanism:quantum_entangloporter" title="量子もつれ転送機 (mekanism:quantum_entangloporter)"><img class="mc-icon" src="../assets/icons/mekanism/quantum_entangloporter.png" alt="" loading="lazy"><span class="slot-label">量子もつれ転送機</span></div><div class="slot" data-item-id="mekanism:pellet_plutonium" title="プルトニウムペレット 等 (#c:pellets/plutonium)"><img class="mc-icon" src="../assets/icons/mekanism/pellet_plutonium.png" alt="" loading="lazy"><span class="slot-label">プルトニウムペレット 等</span></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="Wireless Transmission Station (mekmm:wireless_transmission_station)">
+          <div class="slot output" data-item-id="mekmm:wireless_transmission_station" title="Wireless Transmission Station (mekmm:wireless_transmission_station)">
             <img class="mc-icon" src="../assets/icons/mekmm/wireless_transmission_station.png" alt="" loading="lazy"><span class="slot-label">Wireless Transmission Station</span>
           </div>
         </div>
     </article>
-    <article id="recipe-raw_silver" class="recipe-card" data-type="作業台（不定形）" data-search="raw silver mekmm:raw_silver 作業台（不定形） block of raw silver">
+    <article id="recipe-raw_silver" class="recipe-card" data-type="作業台（不定形）" data-search="raw silver mekmm:raw_silver 作業台（不定形） block of raw silver raw silver ×9">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekmm:raw_silver">Raw Silver ×9</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="mekmm:block_raw_silver"><img class="mc-icon-sm" src="../assets/icons/mekmm/block_raw_silver.png" alt="" loading="lazy"><span>Block of Raw Silver</span></span>
+          <span class="item-pill" data-item-id="mekmm:block_raw_silver" title="Block of Raw Silver (mekmm:block_raw_silver)"><img class="mc-icon-sm" src="../assets/icons/mekmm/block_raw_silver.png" alt="" loading="lazy"><span>Block of Raw Silver</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekmm:raw_silver"><img class="mc-icon-sm" src="../assets/icons/mekmm/raw_silver.png" alt="" loading="lazy"><span>Raw Silver ×9</span></span>
+          <span class="item-pill out" data-item-id="mekmm:raw_silver" title="Raw Silver ×9 (mekmm:raw_silver)"><img class="mc-icon-sm" src="../assets/icons/mekmm/raw_silver.png" alt="" loading="lazy"><span>Raw Silver ×9</span></span>
         </div>
     </article>
-    <article id="recipe-ingot_silver-2" class="recipe-card" data-type="作業台（不定形）" data-search="silver ingot mekmm:ingot_silver 作業台（不定形） block of silver">
+    <article id="recipe-ingot_silver-2" class="recipe-card" data-type="作業台（不定形）" data-search="silver ingot mekmm:ingot_silver 作業台（不定形） block of silver silver ingot ×9">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekmm:ingot_silver">Silver Ingot ×9</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="mekmm:block_silver"><img class="mc-icon-sm" src="../assets/icons/mekmm/block_silver.png" alt="" loading="lazy"><span>Block of Silver</span></span>
+          <span class="item-pill" data-item-id="mekmm:block_silver" title="Block of Silver (mekmm:block_silver)"><img class="mc-icon-sm" src="../assets/icons/mekmm/block_silver.png" alt="" loading="lazy"><span>Block of Silver</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekmm:ingot_silver"><img class="mc-icon-sm" src="../assets/icons/mekmm/ingot_silver.png" alt="" loading="lazy"><span>Silver Ingot ×9</span></span>
+          <span class="item-pill out" data-item-id="mekmm:ingot_silver" title="Silver Ingot ×9 (mekmm:ingot_silver)"><img class="mc-icon-sm" src="../assets/icons/mekmm/ingot_silver.png" alt="" loading="lazy"><span>Silver Ingot ×9</span></span>
         </div>
     </article>
-    <article id="recipe-nugget_silver" class="recipe-card" data-type="作業台（不定形）" data-search="silver nugget mekmm:nugget_silver 作業台（不定形） silver ingot">
+    <article id="recipe-nugget_silver" class="recipe-card" data-type="作業台（不定形）" data-search="silver nugget mekmm:nugget_silver 作業台（不定形） silver ingot silver nugget ×9">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekmm:nugget_silver">Silver Nugget ×9</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="mekmm:ingot_silver"><img class="mc-icon-sm" src="../assets/icons/mekmm/ingot_silver.png" alt="" loading="lazy"><span>Silver Ingot</span></span>
+          <span class="item-pill" data-item-id="mekmm:ingot_silver" title="Silver Ingot (mekmm:ingot_silver)"><img class="mc-icon-sm" src="../assets/icons/mekmm/ingot_silver.png" alt="" loading="lazy"><span>Silver Ingot</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekmm:nugget_silver"><img class="mc-icon-sm" src="../assets/icons/mekmm/nugget_silver.png" alt="" loading="lazy"><span>Silver Nugget ×9</span></span>
+          <span class="item-pill out" data-item-id="mekmm:nugget_silver" title="Silver Nugget ×9 (mekmm:nugget_silver)"><img class="mc-icon-sm" src="../assets/icons/mekmm/nugget_silver.png" alt="" loading="lazy"><span>Silver Nugget ×9</span></span>
         </div>
     </article>
-    <article id="recipe-uu_matter" class="recipe-card" data-type="chemical conversion" data-search="uuマター mekmm:uu_matter chemical conversion uuマター">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="mekmm:uu_matter">UUマター ×500</span>
-        <span class="badge">chemical conversion</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="mekmm:uu_matter"><img class="mc-icon-sm" src="../assets/icons/mekmm/uu_matter.png" alt="" loading="lazy"><span>UUマター</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekmm:uu_matter"><img class="mc-icon-sm" src="../assets/icons/mekmm/uu_matter.png" alt="" loading="lazy"><span>UUマター ×500</span></span>
-        </div>
-    </article>
-    <article id="recipe-dust_silver" class="recipe-card" data-type="crushing" data-search="silver dust mekmm:dust_silver crushing #ingots/silver">
+    <article id="recipe-dust_silver" class="recipe-card" data-type="enriching" data-search="silver dust mekmm:dust_silver enriching dirty silver dust 等 silver dust">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekmm:dust_silver">Silver Dust</span>
-        <span class="badge">crushing</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">enriching</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:ingots/silver"><img class="mc-icon-sm" src="../assets/icons/mekmm/ingot_silver.png" alt="" loading="lazy"><span>#ingots/silver</span></span>
+          <span class="item-pill" data-item-id="mekmm:dirty_dust_silver" title="Dirty Silver Dust 等 (#c:dirty_dusts/silver)"><img class="mc-icon-sm" src="../assets/icons/mekmm/dirty_dust_silver.png" alt="" loading="lazy"><span>Dirty Silver Dust 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekmm:dust_silver"><img class="mc-icon-sm" src="../assets/icons/mekmm/dust_silver.png" alt="" loading="lazy"><span>Silver Dust</span></span>
+          <span class="item-pill out" data-item-id="mekmm:dust_silver" title="Silver Dust (mekmm:dust_silver)"><img class="mc-icon-sm" src="../assets/icons/mekmm/dust_silver.png" alt="" loading="lazy"><span>Silver Dust</span></span>
         </div>
     </article>
-    <article id="recipe-dirty_dust_silver" class="recipe-card" data-type="crushing" data-search="dirty silver dust mekmm:dirty_dust_silver crushing #clumps/silver">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="mekmm:dirty_dust_silver">Dirty Silver Dust</span>
-        <span class="badge">crushing</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="#c:clumps/silver"><img class="mc-icon-sm" src="../assets/icons/mekmm/clump_silver.png" alt="" loading="lazy"><span>#clumps/silver</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekmm:dirty_dust_silver"><img class="mc-icon-sm" src="../assets/icons/mekmm/dirty_dust_silver.png" alt="" loading="lazy"><span>Dirty Silver Dust</span></span>
-        </div>
-    </article>
-    <article id="recipe-dust_silver-2" class="recipe-card" data-type="enriching" data-search="silver dust mekmm:dust_silver enriching #dirty dusts/silver">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="mekmm:dust_silver">Silver Dust</span>
-        <span class="badge">enriching</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="#c:dirty_dusts/silver"><img class="mc-icon-sm" src="../assets/icons/mekmm/dirty_dust_silver.png" alt="" loading="lazy"><span>#dirty dusts/silver</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekmm:dust_silver"><img class="mc-icon-sm" src="../assets/icons/mekmm/dust_silver.png" alt="" loading="lazy"><span>Silver Dust</span></span>
-        </div>
-    </article>
-    <article id="recipe-dust_silver-3" class="recipe-card" data-type="enriching" data-search="silver dust mekmm:dust_silver enriching #ores/silver">
+    <article id="recipe-dust_silver-2" class="recipe-card" data-type="enriching" data-search="silver dust mekmm:dust_silver enriching silver ore 等 silver dust ×2">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekmm:dust_silver">Silver Dust ×2</span>
-        <span class="badge">enriching</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">enriching</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:ores/silver"><img class="mc-icon-sm" src="../assets/icons/mekmm/silver_ore.png" alt="" loading="lazy"><span>#ores/silver</span></span>
+          <span class="item-pill" data-item-id="mekmm:silver_ore" title="Silver Ore 等 (#c:ores/silver)"><img class="mc-icon-sm" src="../assets/icons/mekmm/silver_ore.png" alt="" loading="lazy"><span>Silver Ore 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekmm:dust_silver"><img class="mc-icon-sm" src="../assets/icons/mekmm/dust_silver.png" alt="" loading="lazy"><span>Silver Dust ×2</span></span>
+          <span class="item-pill out" data-item-id="mekmm:dust_silver" title="Silver Dust ×2 (mekmm:dust_silver)"><img class="mc-icon-sm" src="../assets/icons/mekmm/dust_silver.png" alt="" loading="lazy"><span>Silver Dust ×2</span></span>
         </div>
     </article>
-    <article id="recipe-dust_silver-4" class="recipe-card" data-type="enriching" data-search="silver dust mekmm:dust_silver enriching #storage blocks/raw silver">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="mekmm:dust_silver">Silver Dust ×12</span>
-        <span class="badge">enriching</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="#c:storage_blocks/raw_silver"><img class="mc-icon-sm" src="../assets/icons/mekmm/block_raw_silver.png" alt="" loading="lazy"><span>#storage blocks/raw silver</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekmm:dust_silver"><img class="mc-icon-sm" src="../assets/icons/mekmm/dust_silver.png" alt="" loading="lazy"><span>Silver Dust ×12</span></span>
-        </div>
-    </article>
-    <article id="recipe-dust_silver-5" class="recipe-card" data-type="enriching" data-search="silver dust mekmm:dust_silver enriching #raw materials/silver">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="mekmm:dust_silver">Silver Dust ×4</span>
-        <span class="badge">enriching</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="#c:raw_materials/silver"><img class="mc-icon-sm" src="../assets/icons/mekmm/raw_silver.png" alt="" loading="lazy"><span>#raw materials/silver</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekmm:dust_silver"><img class="mc-icon-sm" src="../assets/icons/mekmm/dust_silver.png" alt="" loading="lazy"><span>Silver Dust ×4</span></span>
-        </div>
-    </article>
-    <article id="recipe-enriched_silver" class="recipe-card" data-type="enriching" data-search="enriched silver mekmm:enriched_silver enriching #dusts/silver">
+    <article id="recipe-enriched_silver" class="recipe-card" data-type="enriching" data-search="enriched silver mekmm:enriched_silver enriching silver dust 等 enriched silver">
       <div class="recipe-head">
         <span class="recipe-result-name" title="mekmm:enriched_silver">Enriched Silver</span>
-        <span class="badge">enriching</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">enriching</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:dusts/silver"><img class="mc-icon-sm" src="../assets/icons/mekmm/dust_silver.png" alt="" loading="lazy"><span>#dusts/silver</span></span>
+          <span class="item-pill" data-item-id="mekmm:dust_silver" title="Silver Dust 等 (#c:dusts/silver)"><img class="mc-icon-sm" src="../assets/icons/mekmm/dust_silver.png" alt="" loading="lazy"><span>Silver Dust 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekmm:enriched_silver"><img class="mc-icon-sm" src="../assets/icons/mekmm/enriched_silver.png" alt="" loading="lazy"><span>Enriched Silver</span></span>
+          <span class="item-pill out" data-item-id="mekmm:enriched_silver" title="Enriched Silver (mekmm:enriched_silver)"><img class="mc-icon-sm" src="../assets/icons/mekmm/enriched_silver.png" alt="" loading="lazy"><span>Enriched Silver</span></span>
         </div>
     </article>
-    <article id="recipe-uu_matter-2" class="recipe-card" data-type="oxidizing" data-search="uuマター mekmm:uu_matter oxidizing uuマター">
+    <article id="recipe-dust_silver-3" class="recipe-card" data-type="crushing" data-search="silver dust mekmm:dust_silver crushing silver ingot 等 silver dust">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="mekmm:uu_matter">UUマター ×500</span>
-        <span class="badge">oxidizing</span>
+        <span class="recipe-result-name" title="mekmm:dust_silver">Silver Dust</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">crushing</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="mekmm:uu_matter"><img class="mc-icon-sm" src="../assets/icons/mekmm/uu_matter.png" alt="" loading="lazy"><span>UUマター</span></span>
+          <span class="item-pill" data-item-id="mekmm:ingot_silver" title="Silver Ingot 等 (#c:ingots/silver)"><img class="mc-icon-sm" src="../assets/icons/mekmm/ingot_silver.png" alt="" loading="lazy"><span>Silver Ingot 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekmm:uu_matter"><img class="mc-icon-sm" src="../assets/icons/mekmm/uu_matter.png" alt="" loading="lazy"><span>UUマター ×500</span></span>
+          <span class="item-pill out" data-item-id="mekmm:dust_silver" title="Silver Dust (mekmm:dust_silver)"><img class="mc-icon-sm" src="../assets/icons/mekmm/dust_silver.png" alt="" loading="lazy"><span>Silver Dust</span></span>
         </div>
     </article>
-    <article id="recipe-gold_rod" class="recipe-card" data-type="lathe" data-search="金の棒 createaddition:gold_rod lathe 金インゴット">
+    <article id="recipe-dirty_dust_silver" class="recipe-card" data-type="crushing" data-search="dirty silver dust mekmm:dirty_dust_silver crushing silver clump 等 dirty silver dust">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="createaddition:gold_rod">金の棒 ×2</span>
-        <span class="badge">lathe</span>
+        <span class="recipe-result-name" title="mekmm:dirty_dust_silver">Dirty Silver Dust</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">crushing</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:ingots/gold"><img class="mc-icon-sm" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span>金インゴット</span></span>
+          <span class="item-pill" data-item-id="mekmm:clump_silver" title="Silver Clump 等 (#c:clumps/silver)"><img class="mc-icon-sm" src="../assets/icons/mekmm/clump_silver.png" alt="" loading="lazy"><span>Silver Clump 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="createaddition:gold_rod"><img class="mc-icon-sm" src="../assets/icons/createaddition/gold_rod.png" alt="" loading="lazy"><span>金の棒 ×2</span></span>
+          <span class="item-pill out" data-item-id="mekmm:dirty_dust_silver" title="Dirty Silver Dust (mekmm:dirty_dust_silver)"><img class="mc-icon-sm" src="../assets/icons/mekmm/dirty_dust_silver.png" alt="" loading="lazy"><span>Dirty Silver Dust</span></span>
         </div>
     </article>
-    <article id="recipe-brass_rod" class="recipe-card" data-type="lathe" data-search="真鍮の棒 createaddition:brass_rod lathe 真鍮インゴット">
+    <article id="recipe-uu_matter" class="recipe-card" data-type="chemical conversion" data-search="uuマター mekmm:uu_matter chemical conversion uuマター uuマター 500mb">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="createaddition:brass_rod">真鍮の棒 ×2</span>
-        <span class="badge">lathe</span>
+        <span class="recipe-result-name" title="mekmm:uu_matter">UUマター 500mB</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">chemical conversion</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:ingots/brass"><img class="mc-icon-sm" src="../assets/icons/create/brass_ingot.png" alt="" loading="lazy"><span>真鍮インゴット</span></span>
+          <span class="item-pill" data-item-id="mekmm:uu_matter" title="UUマター (mekmm:uu_matter)"><img class="mc-icon-sm" src="../assets/icons/mekmm/uu_matter.png" alt="" loading="lazy"><span>UUマター</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="createaddition:brass_rod"><img class="mc-icon-sm" src="../assets/icons/createaddition/brass_rod.png" alt="" loading="lazy"><span>真鍮の棒 ×2</span></span>
+          <span class="item-pill out" data-item-id="mekmm:uu_matter" title="UUマター 500mB (mekmm:uu_matter)"><img class="mc-icon-sm" src="../assets/icons/mekmm/uu_matter.png" alt="" loading="lazy"><span>UUマター 500mB</span></span>
         </div>
     </article>
-    <article id="recipe-copper_rod" class="recipe-card" data-type="lathe" data-search="銅の棒 createaddition:copper_rod lathe 銅インゴット">
+    <article id="recipe-silver_ore" class="recipe-card" data-type="combining" data-search="silver ore mekmm:silver_ore combining raw silver 等 糖の染み込んだ丸石 等 silver ore">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="createaddition:copper_rod">銅の棒 ×2</span>
-        <span class="badge">lathe</span>
+        <span class="recipe-result-name" title="mekmm:silver_ore">Silver Ore</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">combining</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:ingots/copper"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span>銅インゴット</span></span>
+          <span class="item-pill" data-item-id="mekmm:raw_silver" title="Raw Silver 等 (#c:raw_materials/silver)"><img class="mc-icon-sm" src="../assets/icons/mekmm/raw_silver.png" alt="" loading="lazy"><span>Raw Silver 等</span></span><span class="item-pill" data-item-id="the_bumblezone:sugar_infused_cobblestone" title="糖の染み込んだ丸石 等 (#c:cobblestones/normal)"><img class="mc-icon-sm" src="../assets/icons/the_bumblezone/sugar_infused_cobblestone.png" alt="" loading="lazy"><span>糖の染み込んだ丸石 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="createaddition:copper_rod"><img class="mc-icon-sm" src="../assets/icons/createaddition/copper_rod.png" alt="" loading="lazy"><span>銅の棒 ×2</span></span>
+          <span class="item-pill out" data-item-id="mekmm:silver_ore" title="Silver Ore (mekmm:silver_ore)"><img class="mc-icon-sm" src="../assets/icons/mekmm/silver_ore.png" alt="" loading="lazy"><span>Silver Ore</span></span>
         </div>
     </article>
-    <article id="recipe-electrum_rod" class="recipe-card" data-type="lathe" data-search="エレクトラムの棒 createaddition:electrum_rod lathe #ingots/electrum">
+    <article id="recipe-deepslate_silver_ore" class="recipe-card" data-type="combining" data-search="deepslate silver ore mekmm:deepslate_silver_ore combining raw silver 等 #cobblestones/deepslate deepslate silver ore">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="createaddition:electrum_rod">エレクトラムの棒 ×2</span>
-        <span class="badge">lathe</span>
+        <span class="recipe-result-name" title="mekmm:deepslate_silver_ore">Deepslate Silver Ore</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">combining</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:ingots/electrum"><img class="mc-icon-sm" src="../assets/icons/createaddition/electrum_ingot.png" alt="" loading="lazy"><span>#ingots/electrum</span></span>
+          <span class="item-pill" data-item-id="mekmm:raw_silver" title="Raw Silver 等 (#c:raw_materials/silver)"><img class="mc-icon-sm" src="../assets/icons/mekmm/raw_silver.png" alt="" loading="lazy"><span>Raw Silver 等</span></span><span class="item-pill" data-item-id="#c:cobblestones/deepslate" title="#cobblestones/deepslate (#c:cobblestones/deepslate)"><span>#cobblestones/deepslate</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="createaddition:electrum_rod"><img class="mc-icon-sm" src="../assets/icons/createaddition/electrum_rod.png" alt="" loading="lazy"><span>エレクトラムの棒 ×2</span></span>
+          <span class="item-pill out" data-item-id="mekmm:deepslate_silver_ore" title="Deepslate Silver Ore (mekmm:deepslate_silver_ore)"><img class="mc-icon-sm" src="../assets/icons/mekmm/deepslate_silver_ore.png" alt="" loading="lazy"><span>Deepslate Silver Ore</span></span>
         </div>
     </article>
-    <article id="recipe-stick_steel" class="recipe-card" data-type="lathe" data-search="stick steel immersiveengineering:stick_steel lathe #ingots/steel">
+    <article id="recipe-scrap_box" class="recipe-card" data-type="compressing" data-search="スクラップボックス mekmm:scrap_box compressing スクラップ ×64 osmium 1mb スクラップボックス">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="immersiveengineering:stick_steel">Stick Steel ×2</span>
-        <span class="badge">lathe</span>
+        <span class="recipe-result-name" title="mekmm:scrap_box">スクラップボックス</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">compressing</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:ingots/steel"><img class="mc-icon-sm" src="../assets/icons/mekanism/ingot_steel.png" alt="" loading="lazy"><span>#ingots/steel</span></span>
+          <span class="item-pill" data-item-id="mekmm:scrap" title="スクラップ ×64 (mekmm:scrap)"><img class="mc-icon-sm" src="../assets/icons/mekmm/scrap.png" alt="" loading="lazy"><span>スクラップ ×64</span></span><span class="item-pill" data-item-id="mekanism:osmium" title="Osmium 1mB (mekanism:osmium)"><span>Osmium 1mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="immersiveengineering:stick_steel"><span>Stick Steel ×2</span></span>
+          <span class="item-pill out" data-item-id="mekmm:scrap_box" title="スクラップボックス (mekmm:scrap_box)"><img class="mc-icon-sm" src="../assets/icons/mekmm/scrap_box.png" alt="" loading="lazy"><span>スクラップボックス</span></span>
         </div>
     </article>
-    <article id="recipe-stick_aluminum" class="recipe-card" data-type="lathe" data-search="stick aluminum immersiveengineering:stick_aluminum lathe #ingots/aluminum">
+    <article id="recipe-author_doll" class="recipe-card" data-type="compressing" data-search="lostmyself mekmm:author_doll compressing uuマター ×64 antimatter 1mb lostmyself">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="immersiveengineering:stick_aluminum">Stick Aluminum ×2</span>
-        <span class="badge">lathe</span>
+        <span class="recipe-result-name" title="mekmm:author_doll">LostMyself</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">compressing</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:ingots/aluminum"><img class="mc-icon-sm" src="../assets/icons/modern_industrialization/aluminum_ingot.png" alt="" loading="lazy"><span>#ingots/aluminum</span></span>
+          <span class="item-pill" data-item-id="mekmm:uu_matter" title="UUマター ×64 (mekmm:uu_matter)"><img class="mc-icon-sm" src="../assets/icons/mekmm/uu_matter.png" alt="" loading="lazy"><span>UUマター ×64</span></span><span class="item-pill" data-item-id="mekanism:antimatter" title="Antimatter 1mB (mekanism:antimatter)"><span>Antimatter 1mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="immersiveengineering:stick_aluminum"><span>Stick Aluminum ×2</span></span>
+          <span class="item-pill out" data-item-id="mekmm:author_doll" title="LostMyself (mekmm:author_doll)"><img class="mc-icon-sm" src="../assets/icons/mekmm/author_doll.png" alt="" loading="lazy"><span>LostMyself</span></span>
         </div>
     </article>
-    <article id="recipe-scrap" class="recipe-card" data-type="recycler" data-search="スクラップ mekmm:scrap recycler 石">
+    <article id="recipe-modeler_doll" class="recipe-card" data-type="compressing" data-search="tedxenon mekmm:modeler_doll compressing uuマター ×64 uuマター 1mb tedxenon">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="mekmm:scrap">スクラップ</span>
-        <span class="badge">recycler</span>
+        <span class="recipe-result-name" title="mekmm:modeler_doll">TedXenon</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">compressing</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:stones"><img class="mc-icon-sm" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span>石</span></span>
+          <span class="item-pill" data-item-id="mekmm:uu_matter" title="UUマター ×64 (mekmm:uu_matter)"><img class="mc-icon-sm" src="../assets/icons/mekmm/uu_matter.png" alt="" loading="lazy"><span>UUマター ×64</span></span><span class="item-pill" data-item-id="mekmm:uu_matter" title="UUマター 1mB (mekmm:uu_matter)"><img class="mc-icon-sm" src="../assets/icons/mekmm/uu_matter.png" alt="" loading="lazy"><span>UUマター 1mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekmm:scrap"><img class="mc-icon-sm" src="../assets/icons/mekmm/scrap.png" alt="" loading="lazy"><span>スクラップ</span></span>
+          <span class="item-pill out" data-item-id="mekmm:modeler_doll" title="TedXenon (mekmm:modeler_doll)"><img class="mc-icon-sm" src="../assets/icons/mekmm/modeler_doll.png" alt="" loading="lazy"><span>TedXenon</span></span>
         </div>
     </article>
-    <article id="recipe-scrap-2" class="recipe-card" data-type="recycler" data-search="スクラップ mekmm:scrap recycler 基質">
+    <article id="recipe-crystal_silver" class="recipe-card" data-type="crystallizing" data-search="silver crystal mekmm:crystal_silver crystallizing clean silver 200mb silver crystal">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="mekmm:scrap">スクラップ</span>
-        <span class="badge">recycler</span>
+        <span class="recipe-result-name" title="mekmm:crystal_silver">Silver Crystal</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">crystallizing</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="mekanism:substrate"><img class="mc-icon-sm" src="../assets/icons/mekanism/substrate.png" alt="" loading="lazy"><span>基質</span></span>
+          <span class="item-pill" data-item-id="mekmm:clean_silver" title="Clean Silver 200mB (mekmm:clean_silver)"><span>Clean Silver 200mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="mekmm:scrap"><img class="mc-icon-sm" src="../assets/icons/mekmm/scrap.png" alt="" loading="lazy"><span>スクラップ</span></span>
+          <span class="item-pill out" data-item-id="mekmm:crystal_silver" title="Silver Crystal (mekmm:crystal_silver)"><img class="mc-icon-sm" src="../assets/icons/mekmm/crystal_silver.png" alt="" loading="lazy"><span>Silver Crystal</span></span>
         </div>
     </article>
-    <article id="recipe-wire_lead" class="recipe-card" data-type="rolling mill" data-search="wire lead immersiveengineering:wire_lead rolling mill #ingots/lead">
+    <article id="recipe-dirty_silver" class="recipe-card" data-type="dissolution" data-search="dirty silver mekmm:dirty_silver dissolution silver ore 等 液体硫酸 1mb dirty silver 1000mb">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="immersiveengineering:wire_lead">Wire Lead ×2</span>
-        <span class="badge">rolling mill</span>
+        <span class="recipe-result-name" title="mekmm:dirty_silver">Dirty Silver 1000mB</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">dissolution</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:ingots/lead"><img class="mc-icon-sm" src="../assets/icons/mekanism/ingot_lead.png" alt="" loading="lazy"><span>#ingots/lead</span></span>
+          <span class="item-pill" data-item-id="mekmm:silver_ore" title="Silver Ore 等 (#c:ores/silver)"><img class="mc-icon-sm" src="../assets/icons/mekmm/silver_ore.png" alt="" loading="lazy"><span>Silver Ore 等</span></span><span class="item-pill" data-item-id="mekanism:sulfuric_acid" title="液体硫酸 1mB (mekanism:sulfuric_acid)"><img class="mc-icon-sm" src="../assets/icons/mekanism/sulfuric_acid.png" alt="" loading="lazy"><span>液体硫酸 1mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="immersiveengineering:wire_lead"><span>Wire Lead ×2</span></span>
+          <span class="item-pill out" data-item-id="mekmm:dirty_silver" title="Dirty Silver 1000mB (mekmm:dirty_silver)"><span>Dirty Silver 1000mB</span></span>
         </div>
     </article>
-    <article id="recipe-wire_steel" class="recipe-card" data-type="rolling mill" data-search="wire steel immersiveengineering:wire_steel rolling mill #ingots/steel">
+    <article id="recipe-dirty_silver-2" class="recipe-card" data-type="dissolution" data-search="dirty silver mekmm:dirty_silver dissolution block of raw silver 等 液体硫酸 2mb dirty silver 6000mb">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="immersiveengineering:wire_steel">Wire Steel ×2</span>
-        <span class="badge">rolling mill</span>
+        <span class="recipe-result-name" title="mekmm:dirty_silver">Dirty Silver 6000mB</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">dissolution</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:ingots/steel"><img class="mc-icon-sm" src="../assets/icons/mekanism/ingot_steel.png" alt="" loading="lazy"><span>#ingots/steel</span></span>
+          <span class="item-pill" data-item-id="mekmm:block_raw_silver" title="Block of Raw Silver 等 (#c:storage_blocks/raw_silver)"><img class="mc-icon-sm" src="../assets/icons/mekmm/block_raw_silver.png" alt="" loading="lazy"><span>Block of Raw Silver 等</span></span><span class="item-pill" data-item-id="mekanism:sulfuric_acid" title="液体硫酸 2mB (mekanism:sulfuric_acid)"><img class="mc-icon-sm" src="../assets/icons/mekanism/sulfuric_acid.png" alt="" loading="lazy"><span>液体硫酸 2mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="immersiveengineering:wire_steel"><span>Wire Steel ×2</span></span>
+          <span class="item-pill out" data-item-id="mekmm:dirty_silver" title="Dirty Silver 6000mB (mekmm:dirty_silver)"><span>Dirty Silver 6000mB</span></span>
         </div>
     </article>
-    <article id="recipe-wire_copper" class="recipe-card" data-type="rolling mill" data-search="wire copper immersiveengineering:wire_copper rolling mill 銅インゴット">
+    <article id="recipe-nutrient_solution" class="recipe-card" data-type="dissolution" data-search="nutrient solution mekmm:nutrient_solution dissolution バイオマス 等 nutritional paste 1mb nutrient solution 100mb">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="immersiveengineering:wire_copper">Wire Copper ×2</span>
-        <span class="badge">rolling mill</span>
+        <span class="recipe-result-name" title="mekmm:nutrient_solution">Nutrient Solution 100mB</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">dissolution</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:ingots/copper"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span>銅インゴット</span></span>
+          <span class="item-pill" data-item-id="createaddition:biomass" title="バイオマス 等 (#c:fuels/bio)"><img class="mc-icon-sm" src="../assets/icons/createaddition/biomass.png" alt="" loading="lazy"><span>バイオマス 等</span></span><span class="item-pill" data-item-id="mekmm:nutritional_paste" title="Nutritional Paste 1mB (mekmm:nutritional_paste)"><span>Nutritional Paste 1mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="immersiveengineering:wire_copper"><span>Wire Copper ×2</span></span>
+          <span class="item-pill out" data-item-id="mekmm:nutrient_solution" title="Nutrient Solution 100mB (mekmm:nutrient_solution)"><span>Nutrient Solution 100mB</span></span>
         </div>
     </article>
-    <article id="recipe-wire_aluminum" class="recipe-card" data-type="rolling mill" data-search="wire aluminum immersiveengineering:wire_aluminum rolling mill #ingots/aluminum">
+    <article id="recipe-nutrient_solution-2" class="recipe-card" data-type="dissolution" data-search="nutrient solution mekmm:nutrient_solution dissolution バイオ燃料ブロック 等 nutritional paste 9mb nutrient solution 900mb">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="immersiveengineering:wire_aluminum">Wire Aluminum ×2</span>
-        <span class="badge">rolling mill</span>
+        <span class="recipe-result-name" title="mekmm:nutrient_solution">Nutrient Solution 900mB</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">dissolution</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:ingots/aluminum"><img class="mc-icon-sm" src="../assets/icons/modern_industrialization/aluminum_ingot.png" alt="" loading="lazy"><span>#ingots/aluminum</span></span>
+          <span class="item-pill" data-item-id="mekanism:block_bio_fuel" title="バイオ燃料ブロック 等 (#c:fuels/block/bio)"><img class="mc-icon-sm" src="../assets/icons/mekanism/block_bio_fuel.png" alt="" loading="lazy"><span>バイオ燃料ブロック 等</span></span><span class="item-pill" data-item-id="mekmm:nutritional_paste" title="Nutritional Paste 9mB (mekmm:nutritional_paste)"><span>Nutritional Paste 9mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="immersiveengineering:wire_aluminum"><span>Wire Aluminum ×2</span></span>
+          <span class="item-pill out" data-item-id="mekmm:nutrient_solution" title="Nutrient Solution 900mB (mekmm:nutrient_solution)"><span>Nutrient Solution 900mB</span></span>
         </div>
     </article>
-    <article id="recipe-printed_silicon" class="recipe-card" data-type="stamper" data-search="シリコン基板 ae2:printed_silicon stamper シリコン">
+    <article id="recipe-shard_silver" class="recipe-card" data-type="injecting" data-search="silver shard mekmm:shard_silver injecting silver crystal 等 液体塩化水素 1mb silver shard">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="ae2:printed_silicon">シリコン基板</span>
-        <span class="badge">stamper</span>
+        <span class="recipe-result-name" title="mekmm:shard_silver">Silver Shard</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">injecting</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:silicon"><img class="mc-icon-sm" src="../assets/icons/ae2/silicon.png" alt="" loading="lazy"><span>シリコン</span></span>
+          <span class="item-pill" data-item-id="mekmm:crystal_silver" title="Silver Crystal 等 (#c:crystals/silver)"><img class="mc-icon-sm" src="../assets/icons/mekmm/crystal_silver.png" alt="" loading="lazy"><span>Silver Crystal 等</span></span><span class="item-pill" data-item-id="mekanism:hydrogen_chloride" title="液体塩化水素 1mB (mekanism:hydrogen_chloride)"><img class="mc-icon-sm" src="../assets/icons/mekanism/hydrogen_chloride.png" alt="" loading="lazy"><span>液体塩化水素 1mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="ae2:printed_silicon"><img class="mc-icon-sm" src="../assets/icons/ae2/printed_silicon.png" alt="" loading="lazy"><span>シリコン基板</span></span>
+          <span class="item-pill out" data-item-id="mekmm:shard_silver" title="Silver Shard (mekmm:shard_silver)"><img class="mc-icon-sm" src="../assets/icons/mekmm/shard_silver.png" alt="" loading="lazy"><span>Silver Shard</span></span>
         </div>
     </article>
-    <article id="recipe-melon_slice" class="recipe-card" data-type="stamper" data-search="melon slice minecraft:melon_slice stamper melon">
+    <article id="recipe-shard_silver-2" class="recipe-card" data-type="injecting" data-search="silver shard mekmm:shard_silver injecting silver ore 等 液体塩化水素 1mb silver shard ×4">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="minecraft:melon_slice">Melon Slice ×9</span>
-        <span class="badge">stamper</span>
+        <span class="recipe-result-name" title="mekmm:shard_silver">Silver Shard ×4</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">injecting</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:melon"><img class="mc-icon-sm" src="../assets/icons/minecraft/melon.png" alt="" loading="lazy"><span>Melon</span></span>
+          <span class="item-pill" data-item-id="mekmm:silver_ore" title="Silver Ore 等 (#c:ores/silver)"><img class="mc-icon-sm" src="../assets/icons/mekmm/silver_ore.png" alt="" loading="lazy"><span>Silver Ore 等</span></span><span class="item-pill" data-item-id="mekanism:hydrogen_chloride" title="液体塩化水素 1mB (mekanism:hydrogen_chloride)"><img class="mc-icon-sm" src="../assets/icons/mekanism/hydrogen_chloride.png" alt="" loading="lazy"><span>液体塩化水素 1mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:melon_slice"><img class="mc-icon-sm" src="../assets/icons/minecraft/melon_slice.png" alt="" loading="lazy"><span>Melon Slice ×9</span></span>
+          <span class="item-pill out" data-item-id="mekmm:shard_silver" title="Silver Shard ×4 (mekmm:shard_silver)"><img class="mc-icon-sm" src="../assets/icons/mekmm/shard_silver.png" alt="" loading="lazy"><span>Silver Shard ×4</span></span>
         </div>
     </article>
-    <article id="recipe-simple_circuit_print" class="recipe-card" data-type="stamper" data-search="simple circuit print ae2cs:simple_circuit_print stamper クォーツ">
+    <article id="recipe-presser" class="recipe-card" data-type="mek data" data-search="presser mekmm:presser mek data 強化合金 等 ピストン 強化合金 等 精鋭制御回路 等 コンピューター数値制御打圧機 精鋭制御回路 等 強化合金 等 ピストン 強化合金 等">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="ae2cs:simple_circuit_print">Simple Circuit Print</span>
-        <span class="badge">stamper</span>
+        <span class="recipe-result-name" title="mekmm:presser">Presser</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">mek data</span></div>
       </div>
       
-        <div class="io-flow">
-          <span class="item-pill" title="#c:gems/quartz"><img class="mc-icon-sm" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span>クォーツ</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="ae2cs:simple_circuit_print"><span>Simple Circuit Print</span></span>
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="mekanism:alloy_reinforced" title="強化合金 等 (#c:alloys/elite)"><img class="mc-icon" src="../assets/icons/mekanism/alloy_reinforced.png" alt="" loading="lazy"><span class="slot-label">強化合金 等</span></div><div class="slot" data-item-id="minecraft:piston" title="ピストン (minecraft:piston)"><img class="mc-icon" src="../assets/icons/minecraft/piston.png" alt="" loading="lazy"><span class="slot-label">ピストン</span></div><div class="slot" data-item-id="mekanism:alloy_reinforced" title="強化合金 等 (#c:alloys/elite)"><img class="mc-icon" src="../assets/icons/mekanism/alloy_reinforced.png" alt="" loading="lazy"><span class="slot-label">強化合金 等</span></div><div class="slot" data-item-id="mekanism:elite_control_circuit" title="精鋭制御回路 等 (#c:circuits/elite)"><img class="mc-icon" src="../assets/icons/mekanism/elite_control_circuit.png" alt="" loading="lazy"><span class="slot-label">精鋭制御回路 等</span></div><div class="slot" data-item-id="mekmm:cnc_stamper" title="コンピューター数値制御打圧機 (mekmm:cnc_stamper)"><img class="mc-icon" src="../assets/icons/mekmm/cnc_stamper.png" alt="" loading="lazy"><span class="slot-label">コンピューター数値制御打圧機</span></div><div class="slot" data-item-id="mekanism:elite_control_circuit" title="精鋭制御回路 等 (#c:circuits/elite)"><img class="mc-icon" src="../assets/icons/mekanism/elite_control_circuit.png" alt="" loading="lazy"><span class="slot-label">精鋭制御回路 等</span></div><div class="slot" data-item-id="mekanism:alloy_reinforced" title="強化合金 等 (#c:alloys/elite)"><img class="mc-icon" src="../assets/icons/mekanism/alloy_reinforced.png" alt="" loading="lazy"><span class="slot-label">強化合金 等</span></div><div class="slot" data-item-id="minecraft:piston" title="ピストン (minecraft:piston)"><img class="mc-icon" src="../assets/icons/minecraft/piston.png" alt="" loading="lazy"><span class="slot-label">ピストン</span></div><div class="slot" data-item-id="mekanism:alloy_reinforced" title="強化合金 等 (#c:alloys/elite)"><img class="mc-icon" src="../assets/icons/mekanism/alloy_reinforced.png" alt="" loading="lazy"><span class="slot-label">強化合金 等</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="mekmm:presser" title="Presser (mekmm:presser)">
+            <img class="mc-icon" src="../assets/icons/mekmm/presser.png" alt="" loading="lazy"><span class="slot-label">Presser</span>
+          </div>
         </div>
     </article>
-    <article id="recipe-printed_logic_processor" class="recipe-card" data-type="stamper" data-search="論理回路 ae2:printed_logic_processor stamper 金インゴット">
+    <article id="recipe-recycler" class="recipe-card" data-type="mek data" data-search="資源再環機 mekmm:recycler mek data 吹込合金 等 発展制御回路 等 吹込合金 等 オスミウムインゴット 等 粉砕機 オスミウムインゴット 等 吹込合金 等 発展制御回路 等 吹込合金 等">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="ae2:printed_logic_processor">論理回路</span>
-        <span class="badge">stamper</span>
+        <span class="recipe-result-name" title="mekmm:recycler">資源再環機</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">mek data</span></div>
       </div>
       
-        <div class="io-flow">
-          <span class="item-pill" title="#c:ingots/gold"><img class="mc-icon-sm" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span>金インゴット</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="ae2:printed_logic_processor"><img class="mc-icon-sm" src="../assets/icons/ae2/printed_logic_processor.png" alt="" loading="lazy"><span>論理回路</span></span>
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="mekanism:alloy_infused" title="吹込合金 等 (#c:alloys/advanced)"><img class="mc-icon" src="../assets/icons/mekanism/alloy_infused.png" alt="" loading="lazy"><span class="slot-label">吹込合金 等</span></div><div class="slot" data-item-id="mekanism:advanced_control_circuit" title="発展制御回路 等 (#c:circuits/advanced)"><img class="mc-icon" src="../assets/icons/mekanism/advanced_control_circuit.png" alt="" loading="lazy"><span class="slot-label">発展制御回路 等</span></div><div class="slot" data-item-id="mekanism:alloy_infused" title="吹込合金 等 (#c:alloys/advanced)"><img class="mc-icon" src="../assets/icons/mekanism/alloy_infused.png" alt="" loading="lazy"><span class="slot-label">吹込合金 等</span></div><div class="slot" data-item-id="mekanism:ingot_osmium" title="オスミウムインゴット 等 (#c:ingots/osmium)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_osmium.png" alt="" loading="lazy"><span class="slot-label">オスミウムインゴット 等</span></div><div class="slot" data-item-id="mekanism:crusher" title="粉砕機 (mekanism:crusher)"><img class="mc-icon" src="../assets/icons/mekanism/crusher.png" alt="" loading="lazy"><span class="slot-label">粉砕機</span></div><div class="slot" data-item-id="mekanism:ingot_osmium" title="オスミウムインゴット 等 (#c:ingots/osmium)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_osmium.png" alt="" loading="lazy"><span class="slot-label">オスミウムインゴット 等</span></div><div class="slot" data-item-id="mekanism:alloy_infused" title="吹込合金 等 (#c:alloys/advanced)"><img class="mc-icon" src="../assets/icons/mekanism/alloy_infused.png" alt="" loading="lazy"><span class="slot-label">吹込合金 等</span></div><div class="slot" data-item-id="mekanism:advanced_control_circuit" title="発展制御回路 等 (#c:circuits/advanced)"><img class="mc-icon" src="../assets/icons/mekanism/advanced_control_circuit.png" alt="" loading="lazy"><span class="slot-label">発展制御回路 等</span></div><div class="slot" data-item-id="mekanism:alloy_infused" title="吹込合金 等 (#c:alloys/advanced)"><img class="mc-icon" src="../assets/icons/mekanism/alloy_infused.png" alt="" loading="lazy"><span class="slot-label">吹込合金 等</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="mekmm:recycler" title="資源再環機 (mekmm:recycler)">
+            <img class="mc-icon" src="../assets/icons/mekmm/recycler.png" alt="" loading="lazy"><span class="slot-label">資源再環機</span>
+          </div>
         </div>
     </article>
-    <article id="recipe-resonating_circuit_print" class="recipe-card" data-type="stamper" data-search="resonating circuit print ae2cs:resonating_circuit_print stamper #gems/resonating">
+    <article id="recipe-cnc_lathe" class="recipe-card" data-type="mek data" data-search="コンピューター数値制御旋盤機 mekmm:cnc_lathe mek data レッドストーンダスト 等 基本制御回路 等 レッドストーンダスト 等 ロビット 鋼鉄ケーシング ロビット レッドストーンダスト 等 基本制御回路 等 レッドストーンダスト 等">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="ae2cs:resonating_circuit_print">Resonating Circuit Print</span>
-        <span class="badge">stamper</span>
+        <span class="recipe-result-name" title="mekmm:cnc_lathe">コンピューター数値制御旋盤機</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">mek data</span></div>
       </div>
       
-        <div class="io-flow">
-          <span class="item-pill" title="#c:gems/resonating"><span>#gems/resonating</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="ae2cs:resonating_circuit_print"><span>Resonating Circuit Print</span></span>
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:redstone" title="レッドストーンダスト 等 (#mekanism:alloys/basic)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト 等</span></div><div class="slot" data-item-id="mekanism:basic_control_circuit" title="基本制御回路 等 (#c:circuits/basic)"><img class="mc-icon" src="../assets/icons/mekanism/basic_control_circuit.png" alt="" loading="lazy"><span class="slot-label">基本制御回路 等</span></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーンダスト 等 (#mekanism:alloys/basic)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト 等</span></div><div class="slot" data-item-id="mekanism:robit" title="ロビット (mekanism:robit)"><img class="mc-icon" src="../assets/icons/mekanism/robit.png" alt="" loading="lazy"><span class="slot-label">ロビット</span></div><div class="slot" data-item-id="mekanism:steel_casing" title="鋼鉄ケーシング (mekanism:steel_casing)"><img class="mc-icon" src="../assets/icons/mekanism/steel_casing.png" alt="" loading="lazy"><span class="slot-label">鋼鉄ケーシング</span></div><div class="slot" data-item-id="mekanism:robit" title="ロビット (mekanism:robit)"><img class="mc-icon" src="../assets/icons/mekanism/robit.png" alt="" loading="lazy"><span class="slot-label">ロビット</span></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーンダスト 等 (#mekanism:alloys/basic)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト 等</span></div><div class="slot" data-item-id="mekanism:basic_control_circuit" title="基本制御回路 等 (#c:circuits/basic)"><img class="mc-icon" src="../assets/icons/mekanism/basic_control_circuit.png" alt="" loading="lazy"><span class="slot-label">基本制御回路 等</span></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーンダスト 等 (#mekanism:alloys/basic)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト 等</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="mekmm:cnc_lathe" title="コンピューター数値制御旋盤機 (mekmm:cnc_lathe)">
+            <img class="mc-icon" src="../assets/icons/mekmm/cnc_lathe.png" alt="" loading="lazy"><span class="slot-label">コンピューター数値制御旋盤機</span>
+          </div>
         </div>
     </article>
-    <article id="recipe-wire_lead-2" class="recipe-card" data-type="stamper" data-search="wire lead immersiveengineering:wire_lead stamper #ingots/lead">
+    <article id="recipe-cnc_stamper" class="recipe-card" data-type="mek data" data-search="コンピューター数値制御打圧機 mekmm:cnc_stamper mek data レッドストーンダスト 等 基本制御回路 等 レッドストーンダスト 等 ピストン 鋼鉄ケーシング ピストン レッドストーンダスト 等 基本制御回路 等 レッドストーンダスト 等">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="immersiveengineering:wire_lead">Wire Lead ×2</span>
-        <span class="badge">stamper</span>
+        <span class="recipe-result-name" title="mekmm:cnc_stamper">コンピューター数値制御打圧機</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">mek data</span></div>
       </div>
       
-        <div class="io-flow">
-          <span class="item-pill" title="#c:ingots/lead"><img class="mc-icon-sm" src="../assets/icons/mekanism/ingot_lead.png" alt="" loading="lazy"><span>#ingots/lead</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="immersiveengineering:wire_lead"><span>Wire Lead ×2</span></span>
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:redstone" title="レッドストーンダスト 等 (#mekanism:alloys/basic)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト 等</span></div><div class="slot" data-item-id="mekanism:basic_control_circuit" title="基本制御回路 等 (#c:circuits/basic)"><img class="mc-icon" src="../assets/icons/mekanism/basic_control_circuit.png" alt="" loading="lazy"><span class="slot-label">基本制御回路 等</span></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーンダスト 等 (#mekanism:alloys/basic)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト 等</span></div><div class="slot" data-item-id="minecraft:piston" title="ピストン (minecraft:piston)"><img class="mc-icon" src="../assets/icons/minecraft/piston.png" alt="" loading="lazy"><span class="slot-label">ピストン</span></div><div class="slot" data-item-id="mekanism:steel_casing" title="鋼鉄ケーシング (mekanism:steel_casing)"><img class="mc-icon" src="../assets/icons/mekanism/steel_casing.png" alt="" loading="lazy"><span class="slot-label">鋼鉄ケーシング</span></div><div class="slot" data-item-id="minecraft:piston" title="ピストン (minecraft:piston)"><img class="mc-icon" src="../assets/icons/minecraft/piston.png" alt="" loading="lazy"><span class="slot-label">ピストン</span></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーンダスト 等 (#mekanism:alloys/basic)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト 等</span></div><div class="slot" data-item-id="mekanism:basic_control_circuit" title="基本制御回路 等 (#c:circuits/basic)"><img class="mc-icon" src="../assets/icons/mekanism/basic_control_circuit.png" alt="" loading="lazy"><span class="slot-label">基本制御回路 等</span></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーンダスト 等 (#mekanism:alloys/basic)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト 等</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="mekmm:cnc_stamper" title="コンピューター数値制御打圧機 (mekmm:cnc_stamper)">
+            <img class="mc-icon" src="../assets/icons/mekmm/cnc_stamper.png" alt="" loading="lazy"><span class="slot-label">コンピューター数値制御打圧機</span>
+          </div>
         </div>
     </article>
-    <article id="recipe-plate_gold" class="recipe-card" data-type="stamper" data-search="plate gold immersiveengineering:plate_gold stamper 金インゴット">
+    <article id="recipe-cnc_rolling_mill" class="recipe-card" data-type="mek data" data-search="コンピューター数値制御圧延機 mekmm:cnc_rolling_mill mek data レッドストーンダスト 等 基本制御回路 等 レッドストーンダスト 等 鋼鉄インゴット 等 鋼鉄ケーシング 鋼鉄インゴット 等 レッドストーンダスト 等 基本制御回路 等 レッドストーンダスト 等">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="immersiveengineering:plate_gold">Plate Gold</span>
-        <span class="badge">stamper</span>
+        <span class="recipe-result-name" title="mekmm:cnc_rolling_mill">コンピューター数値制御圧延機</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">mek data</span></div>
       </div>
       
-        <div class="io-flow">
-          <span class="item-pill" title="#c:ingots/gold"><img class="mc-icon-sm" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span>金インゴット</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="immersiveengineering:plate_gold"><span>Plate Gold</span></span>
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:redstone" title="レッドストーンダスト 等 (#mekanism:alloys/basic)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト 等</span></div><div class="slot" data-item-id="mekanism:basic_control_circuit" title="基本制御回路 等 (#c:circuits/basic)"><img class="mc-icon" src="../assets/icons/mekanism/basic_control_circuit.png" alt="" loading="lazy"><span class="slot-label">基本制御回路 等</span></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーンダスト 等 (#mekanism:alloys/basic)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト 等</span></div><div class="slot" data-item-id="mekanism:ingot_steel" title="鋼鉄インゴット 等 (#c:ingots/steel)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_steel.png" alt="" loading="lazy"><span class="slot-label">鋼鉄インゴット 等</span></div><div class="slot" data-item-id="mekanism:steel_casing" title="鋼鉄ケーシング (mekanism:steel_casing)"><img class="mc-icon" src="../assets/icons/mekanism/steel_casing.png" alt="" loading="lazy"><span class="slot-label">鋼鉄ケーシング</span></div><div class="slot" data-item-id="mekanism:ingot_steel" title="鋼鉄インゴット 等 (#c:ingots/steel)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_steel.png" alt="" loading="lazy"><span class="slot-label">鋼鉄インゴット 等</span></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーンダスト 等 (#mekanism:alloys/basic)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト 等</span></div><div class="slot" data-item-id="mekanism:basic_control_circuit" title="基本制御回路 等 (#c:circuits/basic)"><img class="mc-icon" src="../assets/icons/mekanism/basic_control_circuit.png" alt="" loading="lazy"><span class="slot-label">基本制御回路 等</span></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーンダスト 等 (#mekanism:alloys/basic)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト 等</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="mekmm:cnc_rolling_mill" title="コンピューター数値制御圧延機 (mekmm:cnc_rolling_mill)">
+            <img class="mc-icon" src="../assets/icons/mekmm/cnc_rolling_mill.png" alt="" loading="lazy"><span class="slot-label">コンピューター数値制御圧延機</span>
+          </div>
         </div>
     </article>
-    <article id="recipe-plate_iron" class="recipe-card" data-type="stamper" data-search="plate iron immersiveengineering:plate_iron stamper 鉄インゴット">
+    <article id="recipe-planting_station" class="recipe-card" data-type="mek data" data-search="植物成長栽培ステーション mekmm:planting_station mek data 強化合金 等 精鋭制御回路 等 強化合金 等 バイオ燃料 鋼鉄ケーシング バイオ燃料 強化合金 等 精鋭制御回路 等 強化合金 等">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="immersiveengineering:plate_iron">Plate Iron</span>
-        <span class="badge">stamper</span>
+        <span class="recipe-result-name" title="mekmm:planting_station">植物成長栽培ステーション</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">mek data</span></div>
       </div>
       
-        <div class="io-flow">
-          <span class="item-pill" title="#c:ingots/iron"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="immersiveengineering:plate_iron"><span>Plate Iron</span></span>
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="mekanism:alloy_reinforced" title="強化合金 等 (#mekanism:alloys/reinforced)"><img class="mc-icon" src="../assets/icons/mekanism/alloy_reinforced.png" alt="" loading="lazy"><span class="slot-label">強化合金 等</span></div><div class="slot" data-item-id="mekanism:elite_control_circuit" title="精鋭制御回路 等 (#c:circuits/elite)"><img class="mc-icon" src="../assets/icons/mekanism/elite_control_circuit.png" alt="" loading="lazy"><span class="slot-label">精鋭制御回路 等</span></div><div class="slot" data-item-id="mekanism:alloy_reinforced" title="強化合金 等 (#mekanism:alloys/reinforced)"><img class="mc-icon" src="../assets/icons/mekanism/alloy_reinforced.png" alt="" loading="lazy"><span class="slot-label">強化合金 等</span></div><div class="slot" data-item-id="mekanism:bio_fuel" title="バイオ燃料 (mekanism:bio_fuel)"><img class="mc-icon" src="../assets/icons/mekanism/bio_fuel.png" alt="" loading="lazy"><span class="slot-label">バイオ燃料</span></div><div class="slot" data-item-id="mekanism:steel_casing" title="鋼鉄ケーシング (mekanism:steel_casing)"><img class="mc-icon" src="../assets/icons/mekanism/steel_casing.png" alt="" loading="lazy"><span class="slot-label">鋼鉄ケーシング</span></div><div class="slot" data-item-id="mekanism:bio_fuel" title="バイオ燃料 (mekanism:bio_fuel)"><img class="mc-icon" src="../assets/icons/mekanism/bio_fuel.png" alt="" loading="lazy"><span class="slot-label">バイオ燃料</span></div><div class="slot" data-item-id="mekanism:alloy_reinforced" title="強化合金 等 (#mekanism:alloys/reinforced)"><img class="mc-icon" src="../assets/icons/mekanism/alloy_reinforced.png" alt="" loading="lazy"><span class="slot-label">強化合金 等</span></div><div class="slot" data-item-id="mekanism:elite_control_circuit" title="精鋭制御回路 等 (#c:circuits/elite)"><img class="mc-icon" src="../assets/icons/mekanism/elite_control_circuit.png" alt="" loading="lazy"><span class="slot-label">精鋭制御回路 等</span></div><div class="slot" data-item-id="mekanism:alloy_reinforced" title="強化合金 等 (#mekanism:alloys/reinforced)"><img class="mc-icon" src="../assets/icons/mekanism/alloy_reinforced.png" alt="" loading="lazy"><span class="slot-label">強化合金 等</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="mekmm:planting_station" title="植物成長栽培ステーション (mekmm:planting_station)">
+            <img class="mc-icon" src="../assets/icons/mekmm/planting_station.png" alt="" loading="lazy"><span class="slot-label">植物成長栽培ステーション</span>
+          </div>
         </div>
     </article>
-    <article id="recipe-plate_lead" class="recipe-card" data-type="stamper" data-search="plate lead immersiveengineering:plate_lead stamper #ingots/lead">
+    <article id="recipe-large_pigment_mixer" class="recipe-card" data-type="mek data" data-search="large pigment mixer mekmm:large_pigment_mixer mek data 鋼鉄ブロック 等 hdpeの棒 鋼鉄ブロック 等 ultimate max chemical tank ロビット ultimate max chemical tank 鋼鉄ブロック 等 ultimate max chemical tank 鋼鉄ブロック 等">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="immersiveengineering:plate_lead">Plate Lead</span>
-        <span class="badge">stamper</span>
+        <span class="recipe-result-name" title="mekmm:large_pigment_mixer">Large Pigment Mixer</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">mek data</span></div>
       </div>
       
-        <div class="io-flow">
-          <span class="item-pill" title="#c:ingots/lead"><img class="mc-icon-sm" src="../assets/icons/mekanism/ingot_lead.png" alt="" loading="lazy"><span>#ingots/lead</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="immersiveengineering:plate_lead"><span>Plate Lead</span></span>
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="mekanism:block_steel" title="鋼鉄ブロック 等 (#c:storage_blocks/steel)"><img class="mc-icon" src="../assets/icons/mekanism/block_steel.png" alt="" loading="lazy"><span class="slot-label">鋼鉄ブロック 等</span></div><div class="slot" data-item-id="mekanism:hdpe_rod" title="HDPEの棒 (mekanism:hdpe_rod)"><img class="mc-icon" src="../assets/icons/mekanism/hdpe_rod.png" alt="" loading="lazy"><span class="slot-label">HDPEの棒</span></div><div class="slot" data-item-id="mekanism:block_steel" title="鋼鉄ブロック 等 (#c:storage_blocks/steel)"><img class="mc-icon" src="../assets/icons/mekanism/block_steel.png" alt="" loading="lazy"><span class="slot-label">鋼鉄ブロック 等</span></div><div class="slot" data-item-id="mekmm:ultimate_max_chemical_tank" title="Ultimate Max Chemical Tank (mekmm:ultimate_max_chemical_tank)"><img class="mc-icon" src="../assets/icons/mekmm/ultimate_max_chemical_tank.png" alt="" loading="lazy"><span class="slot-label">Ultimate Max Chemical Tank</span></div><div class="slot" data-item-id="mekanism:robit" title="ロビット (mekanism:robit)"><img class="mc-icon" src="../assets/icons/mekanism/robit.png" alt="" loading="lazy"><span class="slot-label">ロビット</span></div><div class="slot" data-item-id="mekmm:ultimate_max_chemical_tank" title="Ultimate Max Chemical Tank (mekmm:ultimate_max_chemical_tank)"><img class="mc-icon" src="../assets/icons/mekmm/ultimate_max_chemical_tank.png" alt="" loading="lazy"><span class="slot-label">Ultimate Max Chemical Tank</span></div><div class="slot" data-item-id="mekanism:block_steel" title="鋼鉄ブロック 等 (#c:storage_blocks/steel)"><img class="mc-icon" src="../assets/icons/mekanism/block_steel.png" alt="" loading="lazy"><span class="slot-label">鋼鉄ブロック 等</span></div><div class="slot" data-item-id="mekmm:ultimate_max_chemical_tank" title="Ultimate Max Chemical Tank (mekmm:ultimate_max_chemical_tank)"><img class="mc-icon" src="../assets/icons/mekmm/ultimate_max_chemical_tank.png" alt="" loading="lazy"><span class="slot-label">Ultimate Max Chemical Tank</span></div><div class="slot" data-item-id="mekanism:block_steel" title="鋼鉄ブロック 等 (#c:storage_blocks/steel)"><img class="mc-icon" src="../assets/icons/mekanism/block_steel.png" alt="" loading="lazy"><span class="slot-label">鋼鉄ブロック 等</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="mekmm:large_pigment_mixer" title="Large Pigment Mixer (mekmm:large_pigment_mixer)">
+            <img class="mc-icon" src="../assets/icons/mekmm/large_pigment_mixer.png" alt="" loading="lazy"><span class="slot-label">Large Pigment Mixer</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-large_heat_generator" class="recipe-card" data-type="mek data" data-search="large heat generator mekmm:large_heat_generator mek data 鋼鉄ブロック 等 過熱素子 鋼鉄ブロック 等 究極流体タンク ロビット 究極流体タンク 鋼鉄ブロック 等 過熱素子 鋼鉄ブロック 等">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekmm:large_heat_generator">Large Heat Generator</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">mek data</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="mekanism:block_steel" title="鋼鉄ブロック 等 (#c:storage_blocks/steel)"><img class="mc-icon" src="../assets/icons/mekanism/block_steel.png" alt="" loading="lazy"><span class="slot-label">鋼鉄ブロック 等</span></div><div class="slot" data-item-id="mekanism:superheating_element" title="過熱素子 (mekanism:superheating_element)"><img class="mc-icon" src="../assets/icons/mekanism/superheating_element.png" alt="" loading="lazy"><span class="slot-label">過熱素子</span></div><div class="slot" data-item-id="mekanism:block_steel" title="鋼鉄ブロック 等 (#c:storage_blocks/steel)"><img class="mc-icon" src="../assets/icons/mekanism/block_steel.png" alt="" loading="lazy"><span class="slot-label">鋼鉄ブロック 等</span></div><div class="slot" data-item-id="mekanism:ultimate_fluid_tank" title="究極流体タンク (mekanism:ultimate_fluid_tank)"><img class="mc-icon" src="../assets/icons/mekanism/ultimate_fluid_tank.png" alt="" loading="lazy"><span class="slot-label">究極流体タンク</span></div><div class="slot" data-item-id="mekanism:robit" title="ロビット (mekanism:robit)"><img class="mc-icon" src="../assets/icons/mekanism/robit.png" alt="" loading="lazy"><span class="slot-label">ロビット</span></div><div class="slot" data-item-id="mekanism:ultimate_fluid_tank" title="究極流体タンク (mekanism:ultimate_fluid_tank)"><img class="mc-icon" src="../assets/icons/mekanism/ultimate_fluid_tank.png" alt="" loading="lazy"><span class="slot-label">究極流体タンク</span></div><div class="slot" data-item-id="mekanism:block_steel" title="鋼鉄ブロック 等 (#c:storage_blocks/steel)"><img class="mc-icon" src="../assets/icons/mekanism/block_steel.png" alt="" loading="lazy"><span class="slot-label">鋼鉄ブロック 等</span></div><div class="slot" data-item-id="mekanism:superheating_element" title="過熱素子 (mekanism:superheating_element)"><img class="mc-icon" src="../assets/icons/mekanism/superheating_element.png" alt="" loading="lazy"><span class="slot-label">過熱素子</span></div><div class="slot" data-item-id="mekanism:block_steel" title="鋼鉄ブロック 等 (#c:storage_blocks/steel)"><img class="mc-icon" src="../assets/icons/mekanism/block_steel.png" alt="" loading="lazy"><span class="slot-label">鋼鉄ブロック 等</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="mekmm:large_heat_generator" title="Large Heat Generator (mekmm:large_heat_generator)">
+            <img class="mc-icon" src="../assets/icons/mekmm/large_heat_generator.png" alt="" loading="lazy"><span class="slot-label">Large Heat Generator</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-large_wind_generator" class="recipe-card" data-type="mek data" data-search="large wind generator mekmm:large_wind_generator mek data 鋼鉄ブロック 等 風力発電機 鋼鉄ブロック 等 鋼鉄ブロック 等 ロビット 鋼鉄ブロック 等 鋼鉄ブロック 等 究極インダクションセル 鋼鉄ブロック 等">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekmm:large_wind_generator">Large Wind Generator</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">mek data</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="mekanism:block_steel" title="鋼鉄ブロック 等 (#c:storage_blocks/steel)"><img class="mc-icon" src="../assets/icons/mekanism/block_steel.png" alt="" loading="lazy"><span class="slot-label">鋼鉄ブロック 等</span></div><div class="slot" data-item-id="mekanismgenerators:wind_generator" title="風力発電機 (mekanismgenerators:wind_generator)"><img class="mc-icon" src="../assets/icons/mekanismgenerators/wind_generator.png" alt="" loading="lazy"><span class="slot-label">風力発電機</span></div><div class="slot" data-item-id="mekanism:block_steel" title="鋼鉄ブロック 等 (#c:storage_blocks/steel)"><img class="mc-icon" src="../assets/icons/mekanism/block_steel.png" alt="" loading="lazy"><span class="slot-label">鋼鉄ブロック 等</span></div><div class="slot" data-item-id="mekanism:block_steel" title="鋼鉄ブロック 等 (#c:storage_blocks/steel)"><img class="mc-icon" src="../assets/icons/mekanism/block_steel.png" alt="" loading="lazy"><span class="slot-label">鋼鉄ブロック 等</span></div><div class="slot" data-item-id="mekanism:robit" title="ロビット (mekanism:robit)"><img class="mc-icon" src="../assets/icons/mekanism/robit.png" alt="" loading="lazy"><span class="slot-label">ロビット</span></div><div class="slot" data-item-id="mekanism:block_steel" title="鋼鉄ブロック 等 (#c:storage_blocks/steel)"><img class="mc-icon" src="../assets/icons/mekanism/block_steel.png" alt="" loading="lazy"><span class="slot-label">鋼鉄ブロック 等</span></div><div class="slot" data-item-id="mekanism:block_steel" title="鋼鉄ブロック 等 (#c:storage_blocks/steel)"><img class="mc-icon" src="../assets/icons/mekanism/block_steel.png" alt="" loading="lazy"><span class="slot-label">鋼鉄ブロック 等</span></div><div class="slot" data-item-id="mekanism:ultimate_induction_cell" title="究極インダクションセル (mekanism:ultimate_induction_cell)"><img class="mc-icon" src="../assets/icons/mekanism/ultimate_induction_cell.png" alt="" loading="lazy"><span class="slot-label">究極インダクションセル</span></div><div class="slot" data-item-id="mekanism:block_steel" title="鋼鉄ブロック 等 (#c:storage_blocks/steel)"><img class="mc-icon" src="../assets/icons/mekanism/block_steel.png" alt="" loading="lazy"><span class="slot-label">鋼鉄ブロック 等</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="mekmm:large_wind_generator" title="Large Wind Generator (mekmm:large_wind_generator)">
+            <img class="mc-icon" src="../assets/icons/mekmm/large_wind_generator.png" alt="" loading="lazy"><span class="slot-label">Large Wind Generator</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-basic_lathing_factory" class="recipe-card" data-type="mek data" data-search="基本旋盤ファクトリー mekmm:basic_lathing_factory mek data レッドストーンダスト 等 基本制御回路 等 レッドストーンダスト 等 鉄インゴット コンピューター数値制御旋盤機 鉄インゴット レッドストーンダスト 等 基本制御回路 等 レッドストーンダスト 等">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekmm:basic_lathing_factory">基本旋盤ファクトリー</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">mek data</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:redstone" title="レッドストーンダスト 等 (#mekanism:alloys/basic)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト 等</span></div><div class="slot" data-item-id="mekanism:basic_control_circuit" title="基本制御回路 等 (#c:circuits/basic)"><img class="mc-icon" src="../assets/icons/mekanism/basic_control_circuit.png" alt="" loading="lazy"><span class="slot-label">基本制御回路 等</span></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーンダスト 等 (#mekanism:alloys/basic)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト 等</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="mekmm:cnc_lathe" title="コンピューター数値制御旋盤機 (mekmm:cnc_lathe)"><img class="mc-icon" src="../assets/icons/mekmm/cnc_lathe.png" alt="" loading="lazy"><span class="slot-label">コンピューター数値制御旋盤機</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーンダスト 等 (#mekanism:alloys/basic)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト 等</span></div><div class="slot" data-item-id="mekanism:basic_control_circuit" title="基本制御回路 等 (#c:circuits/basic)"><img class="mc-icon" src="../assets/icons/mekanism/basic_control_circuit.png" alt="" loading="lazy"><span class="slot-label">基本制御回路 等</span></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーンダスト 等 (#mekanism:alloys/basic)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト 等</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="mekmm:basic_lathing_factory" title="基本旋盤ファクトリー (mekmm:basic_lathing_factory)">
+            <img class="mc-icon" src="../assets/icons/mekmm/basic_lathing_factory.png" alt="" loading="lazy"><span class="slot-label">基本旋盤ファクトリー</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-basic_washing_factory" class="recipe-card" data-type="mek data" data-search="基本洗浄ファクトリー mekmm:basic_washing_factory mek data レッドストーンダスト 等 基本制御回路 等 レッドストーンダスト 等 鉄インゴット 化学洗浄機 鉄インゴット レッドストーンダスト 等 基本制御回路 等 レッドストーンダスト 等">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekmm:basic_washing_factory">基本洗浄ファクトリー</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">mek data</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:redstone" title="レッドストーンダスト 等 (#mekanism:alloys/basic)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト 等</span></div><div class="slot" data-item-id="mekanism:basic_control_circuit" title="基本制御回路 等 (#c:circuits/basic)"><img class="mc-icon" src="../assets/icons/mekanism/basic_control_circuit.png" alt="" loading="lazy"><span class="slot-label">基本制御回路 等</span></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーンダスト 等 (#mekanism:alloys/basic)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト 等</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="mekanism:chemical_washer" title="化学洗浄機 (mekanism:chemical_washer)"><img class="mc-icon" src="../assets/icons/mekanism/chemical_washer.png" alt="" loading="lazy"><span class="slot-label">化学洗浄機</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーンダスト 等 (#mekanism:alloys/basic)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト 等</span></div><div class="slot" data-item-id="mekanism:basic_control_circuit" title="基本制御回路 等 (#c:circuits/basic)"><img class="mc-icon" src="../assets/icons/mekanism/basic_control_circuit.png" alt="" loading="lazy"><span class="slot-label">基本制御回路 等</span></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーンダスト 等 (#mekanism:alloys/basic)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト 等</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="mekmm:basic_washing_factory" title="基本洗浄ファクトリー (mekmm:basic_washing_factory)">
+            <img class="mc-icon" src="../assets/icons/mekmm/basic_washing_factory.png" alt="" loading="lazy"><span class="slot-label">基本洗浄ファクトリー</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-dense_lathing_factory" class="recipe-card" data-type="mek data" data-search="dense lathe factory mekmm:dense_lathing_factory mek data #alloys/dense #circuits/dense #alloys/dense 青銅インゴット 等 quantum lathe factory 青銅インゴット 等 #alloys/dense #circuits/dense #alloys/dense">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="mekmm:dense_lathing_factory">Dense Lathe Factory</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">mek data</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="#c:alloys/dense" title="#alloys/dense (#c:alloys/dense)"><span class="slot-label">#alloys/dense</span></div><div class="slot" data-item-id="#c:circuits/dense" title="#circuits/dense (#c:circuits/dense)"><span class="slot-label">#circuits/dense</span></div><div class="slot" data-item-id="#c:alloys/dense" title="#alloys/dense (#c:alloys/dense)"><span class="slot-label">#alloys/dense</span></div><div class="slot" data-item-id="mekanism:ingot_bronze" title="青銅インゴット 等 (#c:ingots/bronze)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_bronze.png" alt="" loading="lazy"><span class="slot-label">青銅インゴット 等</span></div><div class="slot" data-item-id="mekmm:quantum_lathing_factory" title="Quantum Lathe Factory (mekmm:quantum_lathing_factory)"><img class="mc-icon" src="../assets/icons/mekmm/quantum_lathing_factory.png" alt="" loading="lazy"><span class="slot-label">Quantum Lathe Factory</span></div><div class="slot" data-item-id="mekanism:ingot_bronze" title="青銅インゴット 等 (#c:ingots/bronze)"><img class="mc-icon" src="../assets/icons/mekanism/ingot_bronze.png" alt="" loading="lazy"><span class="slot-label">青銅インゴット 等</span></div><div class="slot" data-item-id="#c:alloys/dense" title="#alloys/dense (#c:alloys/dense)"><span class="slot-label">#alloys/dense</span></div><div class="slot" data-item-id="#c:circuits/dense" title="#circuits/dense (#c:circuits/dense)"><span class="slot-label">#circuits/dense</span></div><div class="slot" data-item-id="#c:alloys/dense" title="#alloys/dense (#c:alloys/dense)"><span class="slot-label">#alloys/dense</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="mekmm:dense_lathing_factory" title="Dense Lathe Factory (mekmm:dense_lathing_factory)">
+            <img class="mc-icon" src="../assets/icons/mekmm/dense_lathing_factory.png" alt="" loading="lazy"><span class="slot-label">Dense Lathe Factory</span>
+          </div>
         </div>
     </article></div>
     
@@ -553,6 +577,7 @@
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
+  <script src="../assets/recipe-links.js" defer></script>
   <script src="../assets/app.js" defer></script>
 </body>
 </html>

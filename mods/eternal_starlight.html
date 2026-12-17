@@ -38,7 +38,7 @@
       </div>
     </section>
 
-    <nav class="toc-bar" aria-label="ページ内目次"><span class="toc-label">目次：</span><a class="toc-link" href="#sec-diagram">🗺️ 進行図解</a><a class="toc-link" href="#sec-steps">📖 進め方</a><a class="toc-link" href="#sec-quests">📜 クエスト (12)</a><a class="toc-link" href="#sec-recipes">🛠️ 実レシピ (0)</a><a class="toc-link" href="#sec-related">🔗 関連MOD</a></nav>
+    <nav class="toc-bar" aria-label="ページ内目次"><span class="toc-label">目次：</span><a class="toc-link" href="#sec-diagram">🗺️ 進行図解</a><a class="toc-link" href="#sec-steps">📖 進め方</a><a class="toc-link" href="#sec-quests">📜 クエスト (12)</a><a class="toc-link" href="#sec-recipes">🛠️ 実レシピ (80)</a><a class="toc-link" href="#sec-related">🔗 関連MOD</a></nav>
     
         <h2 id="sec-diagram" class="section-title">システム構成・進行フロー図解</h2>
         <div class="diagram-box">
@@ -65,8 +65,1006 @@
         <h2 id="sec-quests" class="section-title">FTB Quests 収録クエスト（一部抜粋）</h2>
         <div class="quest-list"><div class="quest-card"><h4>イグニス</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>古代の遺物</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>リヴァイアサン</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>ハービンジャー</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>エンダーガーディアン</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>ネザライトの怪物</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>ヴォイドブロッサム</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>ナイトリッチ</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>オブシディリス</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>ネザーガントレット</h4><p>（ゲーム内のFTB Quests画面で条件と報酬を確認）</p></div><div class="quest-card"><h4>ナガ</h4><p>Courtyardには障害物がほとんどなく、Nagaはそれらを容易に破壊できる。 Nagaを倒し、その魔法の鱗に触れると、次のエリアに進むことができます。</p></div><div class="quest-card"><h4>リッチ</h4><p>Towerは、ブロックの破壊や敵への攻撃を防ぐ呪文によって保護されています。 入る唯一の方法は、Nagaを倒すことだ。 Lichを倒し、その魔法の笏のいずれかを入手すると、次に探索できる3つのエリアが解放されます： * 沼地 * 雪の森 * 闇の森</p></div></div>
     
-        <h2 id="sec-recipes" class="section-title">実レシピ一覧</h2>
-        <div class="empty-state">このMOD本体（JAR）には標準JSON形式のクラフトレシピが含まれていません（システム変更・UI・ライブラリ・ワールド生成系MODなど）。</div>
+        <h2 id="sec-recipes" class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 80 / 2561 件</span></h2>
+        <p class="recipe-note">MOD本体から抽出した全 2561 件のうち代表的な 80 件を掲載（未掲載レシピはゲーム内のEMIで確認できます）</p>
+        <div class="controls">
+          <input id="recipe-search" class="search-input" type="search" aria-label="抽出済みレシピを検索" placeholder="抽出済み 80 件から検索（スペース区切りAND検索可：例 鉄 インゴット）…">
+          <span class="stat-pill" aria-live="polite">表示中：<strong id="recipe-visible-count">80</strong> 件</span>
+        </div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="作業台（定形）" aria-pressed="false">作業台（定形） (16)</button><button class="chip type-chip" data-type="作業台（不定形）" aria-pressed="false">作業台（不定形） (16)</button><button class="chip type-chip" data-type="鍛冶台（強化）" aria-pressed="false">鍛冶台（強化） (16)</button><button class="chip type-chip" data-type="alloy" aria-pressed="false">alloy (11)</button><button class="chip type-chip" data-type="溶鉱炉" aria-pressed="false">溶鉱炉 (11)</button><button class="chip type-chip" data-type="drying" aria-pressed="false">drying (5)</button><button class="chip type-chip" data-type="geyser smoking" aria-pressed="false">geyser smoking (3)</button><button class="chip type-chip" data-type="tool modification" aria-pressed="false">tool modification (2)</button></div>
+        <div id="recipe-grid" class="recipe-grid">
+    <article id="recipe-arrow" class="recipe-card" data-type="作業台（定形）" data-search="arrow minecraft:arrow 作業台（定形） 火打石 棒 ラセンコンブ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:arrow">Arrow ×4</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:flint" title="火打石 (minecraft:flint)"><img class="mc-icon" src="../assets/icons/minecraft/flint.png" alt="" loading="lazy"><span class="slot-label">火打石</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:stick" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="eternal_starlight:spiral_kelp" title="ラセンコンブ (eternal_starlight:spiral_kelp)"><img class="mc-icon" src="../assets/icons/eternal_starlight/spiral_kelp.png" alt="" loading="lazy"><span class="slot-label">ラセンコンブ</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="minecraft:arrow" title="Arrow ×4 (minecraft:arrow)">
+            <img class="mc-icon" src="../assets/icons/minecraft/arrow.png" alt="" loading="lazy"><span class="slot-label">Arrow ×4</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-lever" class="recipe-card" data-type="作業台（定形）" data-search="lever minecraft:lever 作業台（定形） 棒 灰燼レンガ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:lever">Lever ×4</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:stick" title="棒 (minecraft:stick)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="eternal_starlight:cinder_brick" title="灰燼レンガ (eternal_starlight:cinder_brick)"><img class="mc-icon" src="../assets/icons/eternal_starlight/cinder_brick.png" alt="" loading="lazy"><span class="slot-label">灰燼レンガ</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="minecraft:lever" title="Lever ×4 (minecraft:lever)">
+            <img class="mc-icon" src="../assets/icons/minecraft/lever.png" alt="" loading="lazy"><span class="slot-label">Lever ×4</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-torch" class="recipe-card" data-type="作業台（定形）" data-search="松明 minecraft:torch 作業台（定形） アマラ琥珀塊 等 棒">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:torch">松明 ×6</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="eternal_starlight:amaramber_nugget" title="アマラ琥珀塊 等 (#c:nuggets/amaramber)"><img class="mc-icon" src="../assets/icons/eternal_starlight/amaramber_nugget.png" alt="" loading="lazy"><span class="slot-label">アマラ琥珀塊 等</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:stick" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="minecraft:torch" title="松明 ×6 (minecraft:torch)">
+            <img class="mc-icon" src="../assets/icons/minecraft/torch.png" alt="" loading="lazy"><span class="slot-label">松明 ×6</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-bucket" class="recipe-card" data-type="作業台（定形）" data-search="バケツ minecraft:bucket 作業台（定形） 深銀インゴット 等 深銀インゴット 等 深銀インゴット 等">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:bucket">バケツ</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="eternal_starlight:deepsilver_ingot" title="深銀インゴット 等 (#c:ingots/deepsilver)"><img class="mc-icon" src="../assets/icons/eternal_starlight/deepsilver_ingot.png" alt="" loading="lazy"><span class="slot-label">深銀インゴット 等</span></div><div class="slot empty"></div><div class="slot" data-item-id="eternal_starlight:deepsilver_ingot" title="深銀インゴット 等 (#c:ingots/deepsilver)"><img class="mc-icon" src="../assets/icons/eternal_starlight/deepsilver_ingot.png" alt="" loading="lazy"><span class="slot-label">深銀インゴット 等</span></div><div class="slot empty"></div><div class="slot" data-item-id="eternal_starlight:deepsilver_ingot" title="深銀インゴット 等 (#c:ingots/deepsilver)"><img class="mc-icon" src="../assets/icons/eternal_starlight/deepsilver_ingot.png" alt="" loading="lazy"><span class="slot-label">深銀インゴット 等</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="minecraft:bucket" title="バケツ (minecraft:bucket)">
+            <img class="mc-icon" src="../assets/icons/minecraft/bucket.png" alt="" loading="lazy"><span class="slot-label">バケツ</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-piston" class="recipe-card" data-type="作業台（定形）" data-search="ピストン minecraft:piston 作業台（定形） 任意の板材 任意の板材 任意の板材 灰燼レンガ 鉄インゴット 灰燼レンガ 灰燼レンガ レッドストーンダスト 灰燼レンガ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:piston">ピストン ×4</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="eternal_starlight:cinder_brick" title="灰燼レンガ (eternal_starlight:cinder_brick)"><img class="mc-icon" src="../assets/icons/eternal_starlight/cinder_brick.png" alt="" loading="lazy"><span class="slot-label">灰燼レンガ</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="eternal_starlight:cinder_brick" title="灰燼レンガ (eternal_starlight:cinder_brick)"><img class="mc-icon" src="../assets/icons/eternal_starlight/cinder_brick.png" alt="" loading="lazy"><span class="slot-label">灰燼レンガ</span></div><div class="slot" data-item-id="eternal_starlight:cinder_brick" title="灰燼レンガ (eternal_starlight:cinder_brick)"><img class="mc-icon" src="../assets/icons/eternal_starlight/cinder_brick.png" alt="" loading="lazy"><span class="slot-label">灰燼レンガ</span></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト</span></div><div class="slot" data-item-id="eternal_starlight:cinder_brick" title="灰燼レンガ (eternal_starlight:cinder_brick)"><img class="mc-icon" src="../assets/icons/eternal_starlight/cinder_brick.png" alt="" loading="lazy"><span class="slot-label">灰燼レンガ</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="minecraft:piston" title="ピストン ×4 (minecraft:piston)">
+            <img class="mc-icon" src="../assets/icons/minecraft/piston.png" alt="" loading="lazy"><span class="slot-label">ピストン ×4</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-shears" class="recipe-card" data-type="作業台（定形）" data-search="ハサミ minecraft:shears 作業台（定形） 深銀インゴット 等 深銀インゴット 等">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:shears">ハサミ</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="eternal_starlight:deepsilver_ingot" title="深銀インゴット 等 (#c:ingots/deepsilver)"><img class="mc-icon" src="../assets/icons/eternal_starlight/deepsilver_ingot.png" alt="" loading="lazy"><span class="slot-label">深銀インゴット 等</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="eternal_starlight:deepsilver_ingot" title="深銀インゴット 等 (#c:ingots/deepsilver)"><img class="mc-icon" src="../assets/icons/eternal_starlight/deepsilver_ingot.png" alt="" loading="lazy"><span class="slot-label">深銀インゴット 等</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="minecraft:shears" title="ハサミ (minecraft:shears)">
+            <img class="mc-icon" src="../assets/icons/minecraft/shears.png" alt="" loading="lazy"><span class="slot-label">ハサミ</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-shield" class="recipe-card" data-type="作業台（定形）" data-search="shield minecraft:shield 作業台（定形） 任意の板材 深銀インゴット 等 任意の板材 任意の板材 任意の板材 任意の板材 任意の板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:shield">Shield</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="eternal_starlight:deepsilver_ingot" title="深銀インゴット 等 (#c:ingots/deepsilver)"><img class="mc-icon" src="../assets/icons/eternal_starlight/deepsilver_ingot.png" alt="" loading="lazy"><span class="slot-label">深銀インゴット 等</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="minecraft:shield" title="Shield (minecraft:shield)">
+            <img class="mc-icon" src="../assets/icons/minecraft/shield.png" alt="" loading="lazy"><span class="slot-label">Shield</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-dropper" class="recipe-card" data-type="作業台（定形）" data-search="ドロッパー minecraft:dropper 作業台（定形） 灰燼レンガ 灰燼レンガ 灰燼レンガ 灰燼レンガ 灰燼レンガ 灰燼レンガ レッドストーンダスト 灰燼レンガ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:dropper">ドロッパー ×4</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="eternal_starlight:cinder_brick" title="灰燼レンガ (eternal_starlight:cinder_brick)"><img class="mc-icon" src="../assets/icons/eternal_starlight/cinder_brick.png" alt="" loading="lazy"><span class="slot-label">灰燼レンガ</span></div><div class="slot" data-item-id="eternal_starlight:cinder_brick" title="灰燼レンガ (eternal_starlight:cinder_brick)"><img class="mc-icon" src="../assets/icons/eternal_starlight/cinder_brick.png" alt="" loading="lazy"><span class="slot-label">灰燼レンガ</span></div><div class="slot" data-item-id="eternal_starlight:cinder_brick" title="灰燼レンガ (eternal_starlight:cinder_brick)"><img class="mc-icon" src="../assets/icons/eternal_starlight/cinder_brick.png" alt="" loading="lazy"><span class="slot-label">灰燼レンガ</span></div><div class="slot" data-item-id="eternal_starlight:cinder_brick" title="灰燼レンガ (eternal_starlight:cinder_brick)"><img class="mc-icon" src="../assets/icons/eternal_starlight/cinder_brick.png" alt="" loading="lazy"><span class="slot-label">灰燼レンガ</span></div><div class="slot empty"></div><div class="slot" data-item-id="eternal_starlight:cinder_brick" title="灰燼レンガ (eternal_starlight:cinder_brick)"><img class="mc-icon" src="../assets/icons/eternal_starlight/cinder_brick.png" alt="" loading="lazy"><span class="slot-label">灰燼レンガ</span></div><div class="slot" data-item-id="eternal_starlight:cinder_brick" title="灰燼レンガ (eternal_starlight:cinder_brick)"><img class="mc-icon" src="../assets/icons/eternal_starlight/cinder_brick.png" alt="" loading="lazy"><span class="slot-label">灰燼レンガ</span></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト</span></div><div class="slot" data-item-id="eternal_starlight:cinder_brick" title="灰燼レンガ (eternal_starlight:cinder_brick)"><img class="mc-icon" src="../assets/icons/eternal_starlight/cinder_brick.png" alt="" loading="lazy"><span class="slot-label">灰燼レンガ</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="minecraft:dropper" title="ドロッパー ×4 (minecraft:dropper)">
+            <img class="mc-icon" src="../assets/icons/minecraft/dropper.png" alt="" loading="lazy"><span class="slot-label">ドロッパー ×4</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-jukebox" class="recipe-card" data-type="作業台（定形）" data-search="jukebox minecraft:jukebox 作業台（定形） 任意の板材 任意の板材 任意の板材 任意の板材 星明りのダイヤモンド 等 任意の板材 任意の板材 任意の板材 任意の板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:jukebox">Jukebox</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="eternal_starlight:starlit_diamond" title="星明りのダイヤモンド 等 (#c:gems/starlit_diamond)"><img class="mc-icon" src="../assets/icons/eternal_starlight/starlit_diamond.png" alt="" loading="lazy"><span class="slot-label">星明りのダイヤモンド 等</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="minecraft:jukebox" title="Jukebox (minecraft:jukebox)">
+            <img class="mc-icon" src="../assets/icons/minecraft/jukebox.png" alt="" loading="lazy"><span class="slot-label">Jukebox</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-red_bed" class="recipe-card" data-type="作業台（定形）" data-search="red bed minecraft:red_bed 作業台（定形） 赤色のイエティの毛皮 赤色のイエティの毛皮 赤色のイエティの毛皮 任意の板材 任意の板材 任意の板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:red_bed">Red Bed</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="eternal_starlight:red_yeti_fur" title="赤色のイエティの毛皮 (eternal_starlight:red_yeti_fur)"><img class="mc-icon" src="../assets/icons/eternal_starlight/red_yeti_fur.png" alt="" loading="lazy"><span class="slot-label">赤色のイエティの毛皮</span></div><div class="slot" data-item-id="eternal_starlight:red_yeti_fur" title="赤色のイエティの毛皮 (eternal_starlight:red_yeti_fur)"><img class="mc-icon" src="../assets/icons/eternal_starlight/red_yeti_fur.png" alt="" loading="lazy"><span class="slot-label">赤色のイエティの毛皮</span></div><div class="slot" data-item-id="eternal_starlight:red_yeti_fur" title="赤色のイエティの毛皮 (eternal_starlight:red_yeti_fur)"><img class="mc-icon" src="../assets/icons/eternal_starlight/red_yeti_fur.png" alt="" loading="lazy"><span class="slot-label">赤色のイエティの毛皮</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="minecraft:red_bed" title="Red Bed (minecraft:red_bed)">
+            <img class="mc-icon" src="../assets/icons/minecraft/red_bed.png" alt="" loading="lazy"><span class="slot-label">Red Bed</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-blue_bed" class="recipe-card" data-type="作業台（定形）" data-search="blue bed minecraft:blue_bed 作業台（定形） 青色のイエティの毛皮 青色のイエティの毛皮 青色のイエティの毛皮 任意の板材 任意の板材 任意の板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:blue_bed">Blue Bed</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="eternal_starlight:blue_yeti_fur" title="青色のイエティの毛皮 (eternal_starlight:blue_yeti_fur)"><img class="mc-icon" src="../assets/icons/eternal_starlight/blue_yeti_fur.png" alt="" loading="lazy"><span class="slot-label">青色のイエティの毛皮</span></div><div class="slot" data-item-id="eternal_starlight:blue_yeti_fur" title="青色のイエティの毛皮 (eternal_starlight:blue_yeti_fur)"><img class="mc-icon" src="../assets/icons/eternal_starlight/blue_yeti_fur.png" alt="" loading="lazy"><span class="slot-label">青色のイエティの毛皮</span></div><div class="slot" data-item-id="eternal_starlight:blue_yeti_fur" title="青色のイエティの毛皮 (eternal_starlight:blue_yeti_fur)"><img class="mc-icon" src="../assets/icons/eternal_starlight/blue_yeti_fur.png" alt="" loading="lazy"><span class="slot-label">青色のイエティの毛皮</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="minecraft:blue_bed" title="Blue Bed (minecraft:blue_bed)">
+            <img class="mc-icon" src="../assets/icons/minecraft/blue_bed.png" alt="" loading="lazy"><span class="slot-label">Blue Bed</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-cauldron" class="recipe-card" data-type="作業台（定形）" data-search="大釜 minecraft:cauldron 作業台（定形） 深銀インゴット 等 深銀インゴット 等 深銀インゴット 等 深銀インゴット 等 深銀インゴット 等 深銀インゴット 等 深銀インゴット 等">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:cauldron">大釜</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="eternal_starlight:deepsilver_ingot" title="深銀インゴット 等 (#c:ingots/deepsilver)"><img class="mc-icon" src="../assets/icons/eternal_starlight/deepsilver_ingot.png" alt="" loading="lazy"><span class="slot-label">深銀インゴット 等</span></div><div class="slot empty"></div><div class="slot" data-item-id="eternal_starlight:deepsilver_ingot" title="深銀インゴット 等 (#c:ingots/deepsilver)"><img class="mc-icon" src="../assets/icons/eternal_starlight/deepsilver_ingot.png" alt="" loading="lazy"><span class="slot-label">深銀インゴット 等</span></div><div class="slot" data-item-id="eternal_starlight:deepsilver_ingot" title="深銀インゴット 等 (#c:ingots/deepsilver)"><img class="mc-icon" src="../assets/icons/eternal_starlight/deepsilver_ingot.png" alt="" loading="lazy"><span class="slot-label">深銀インゴット 等</span></div><div class="slot empty"></div><div class="slot" data-item-id="eternal_starlight:deepsilver_ingot" title="深銀インゴット 等 (#c:ingots/deepsilver)"><img class="mc-icon" src="../assets/icons/eternal_starlight/deepsilver_ingot.png" alt="" loading="lazy"><span class="slot-label">深銀インゴット 等</span></div><div class="slot" data-item-id="eternal_starlight:deepsilver_ingot" title="深銀インゴット 等 (#c:ingots/deepsilver)"><img class="mc-icon" src="../assets/icons/eternal_starlight/deepsilver_ingot.png" alt="" loading="lazy"><span class="slot-label">深銀インゴット 等</span></div><div class="slot" data-item-id="eternal_starlight:deepsilver_ingot" title="深銀インゴット 等 (#c:ingots/deepsilver)"><img class="mc-icon" src="../assets/icons/eternal_starlight/deepsilver_ingot.png" alt="" loading="lazy"><span class="slot-label">深銀インゴット 等</span></div><div class="slot" data-item-id="eternal_starlight:deepsilver_ingot" title="深銀インゴット 等 (#c:ingots/deepsilver)"><img class="mc-icon" src="../assets/icons/eternal_starlight/deepsilver_ingot.png" alt="" loading="lazy"><span class="slot-label">深銀インゴット 等</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="minecraft:cauldron" title="大釜 (minecraft:cauldron)">
+            <img class="mc-icon" src="../assets/icons/minecraft/cauldron.png" alt="" loading="lazy"><span class="slot-label">大釜</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-cyan_bed" class="recipe-card" data-type="作業台（定形）" data-search="cyan bed minecraft:cyan_bed 作業台（定形） 青緑色のイエティの毛皮 青緑色のイエティの毛皮 青緑色のイエティの毛皮 任意の板材 任意の板材 任意の板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:cyan_bed">Cyan Bed</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="eternal_starlight:cyan_yeti_fur" title="青緑色のイエティの毛皮 (eternal_starlight:cyan_yeti_fur)"><img class="mc-icon" src="../assets/icons/eternal_starlight/cyan_yeti_fur.png" alt="" loading="lazy"><span class="slot-label">青緑色のイエティの毛皮</span></div><div class="slot" data-item-id="eternal_starlight:cyan_yeti_fur" title="青緑色のイエティの毛皮 (eternal_starlight:cyan_yeti_fur)"><img class="mc-icon" src="../assets/icons/eternal_starlight/cyan_yeti_fur.png" alt="" loading="lazy"><span class="slot-label">青緑色のイエティの毛皮</span></div><div class="slot" data-item-id="eternal_starlight:cyan_yeti_fur" title="青緑色のイエティの毛皮 (eternal_starlight:cyan_yeti_fur)"><img class="mc-icon" src="../assets/icons/eternal_starlight/cyan_yeti_fur.png" alt="" loading="lazy"><span class="slot-label">青緑色のイエティの毛皮</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="minecraft:cyan_bed" title="Cyan Bed (minecraft:cyan_bed)">
+            <img class="mc-icon" src="../assets/icons/minecraft/cyan_bed.png" alt="" loading="lazy"><span class="slot-label">Cyan Bed</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-gray_bed" class="recipe-card" data-type="作業台（定形）" data-search="gray bed minecraft:gray_bed 作業台（定形） 灰色のイエティの毛皮 灰色のイエティの毛皮 灰色のイエティの毛皮 任意の板材 任意の板材 任意の板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:gray_bed">Gray Bed</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="eternal_starlight:gray_yeti_fur" title="灰色のイエティの毛皮 (eternal_starlight:gray_yeti_fur)"><img class="mc-icon" src="../assets/icons/eternal_starlight/gray_yeti_fur.png" alt="" loading="lazy"><span class="slot-label">灰色のイエティの毛皮</span></div><div class="slot" data-item-id="eternal_starlight:gray_yeti_fur" title="灰色のイエティの毛皮 (eternal_starlight:gray_yeti_fur)"><img class="mc-icon" src="../assets/icons/eternal_starlight/gray_yeti_fur.png" alt="" loading="lazy"><span class="slot-label">灰色のイエティの毛皮</span></div><div class="slot" data-item-id="eternal_starlight:gray_yeti_fur" title="灰色のイエティの毛皮 (eternal_starlight:gray_yeti_fur)"><img class="mc-icon" src="../assets/icons/eternal_starlight/gray_yeti_fur.png" alt="" loading="lazy"><span class="slot-label">灰色のイエティの毛皮</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="minecraft:gray_bed" title="Gray Bed (minecraft:gray_bed)">
+            <img class="mc-icon" src="../assets/icons/minecraft/gray_bed.png" alt="" loading="lazy"><span class="slot-label">Gray Bed</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-lime_bed" class="recipe-card" data-type="作業台（定形）" data-search="lime bed minecraft:lime_bed 作業台（定形） 黄緑色のイエティの毛皮 黄緑色のイエティの毛皮 黄緑色のイエティの毛皮 任意の板材 任意の板材 任意の板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:lime_bed">Lime Bed</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="eternal_starlight:lime_yeti_fur" title="黄緑色のイエティの毛皮 (eternal_starlight:lime_yeti_fur)"><img class="mc-icon" src="../assets/icons/eternal_starlight/lime_yeti_fur.png" alt="" loading="lazy"><span class="slot-label">黄緑色のイエティの毛皮</span></div><div class="slot" data-item-id="eternal_starlight:lime_yeti_fur" title="黄緑色のイエティの毛皮 (eternal_starlight:lime_yeti_fur)"><img class="mc-icon" src="../assets/icons/eternal_starlight/lime_yeti_fur.png" alt="" loading="lazy"><span class="slot-label">黄緑色のイエティの毛皮</span></div><div class="slot" data-item-id="eternal_starlight:lime_yeti_fur" title="黄緑色のイエティの毛皮 (eternal_starlight:lime_yeti_fur)"><img class="mc-icon" src="../assets/icons/eternal_starlight/lime_yeti_fur.png" alt="" loading="lazy"><span class="slot-label">黄緑色のイエティの毛皮</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="minecraft:lime_bed" title="Lime Bed (minecraft:lime_bed)">
+            <img class="mc-icon" src="../assets/icons/minecraft/lime_bed.png" alt="" loading="lazy"><span class="slot-label">Lime Bed</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-observer" class="recipe-card" data-type="作業台（定形）" data-search="オブザーバー minecraft:observer 作業台（定形） 灰燼レンガ 灰燼レンガ 灰燼レンガ レッドストーンダスト レッドストーンダスト ネザークォーツ 灰燼レンガ 灰燼レンガ 灰燼レンガ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:observer">オブザーバー ×4</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="eternal_starlight:cinder_brick" title="灰燼レンガ (eternal_starlight:cinder_brick)"><img class="mc-icon" src="../assets/icons/eternal_starlight/cinder_brick.png" alt="" loading="lazy"><span class="slot-label">灰燼レンガ</span></div><div class="slot" data-item-id="eternal_starlight:cinder_brick" title="灰燼レンガ (eternal_starlight:cinder_brick)"><img class="mc-icon" src="../assets/icons/eternal_starlight/cinder_brick.png" alt="" loading="lazy"><span class="slot-label">灰燼レンガ</span></div><div class="slot" data-item-id="eternal_starlight:cinder_brick" title="灰燼レンガ (eternal_starlight:cinder_brick)"><img class="mc-icon" src="../assets/icons/eternal_starlight/cinder_brick.png" alt="" loading="lazy"><span class="slot-label">灰燼レンガ</span></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト</span></div><div class="slot" data-item-id="minecraft:redstone" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span class="slot-label">レッドストーンダスト</span></div><div class="slot" data-item-id="minecraft:quartz" title="ネザークォーツ (minecraft:quartz)"><img class="mc-icon" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span class="slot-label">ネザークォーツ</span></div><div class="slot" data-item-id="eternal_starlight:cinder_brick" title="灰燼レンガ (eternal_starlight:cinder_brick)"><img class="mc-icon" src="../assets/icons/eternal_starlight/cinder_brick.png" alt="" loading="lazy"><span class="slot-label">灰燼レンガ</span></div><div class="slot" data-item-id="eternal_starlight:cinder_brick" title="灰燼レンガ (eternal_starlight:cinder_brick)"><img class="mc-icon" src="../assets/icons/eternal_starlight/cinder_brick.png" alt="" loading="lazy"><span class="slot-label">灰燼レンガ</span></div><div class="slot" data-item-id="eternal_starlight:cinder_brick" title="灰燼レンガ (eternal_starlight:cinder_brick)"><img class="mc-icon" src="../assets/icons/eternal_starlight/cinder_brick.png" alt="" loading="lazy"><span class="slot-label">灰燼レンガ</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="minecraft:observer" title="オブザーバー ×4 (minecraft:observer)">
+            <img class="mc-icon" src="../assets/icons/minecraft/observer.png" alt="" loading="lazy"><span class="slot-label">オブザーバー ×4</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-red_dye" class="recipe-card" data-type="作業台（不定形）" data-search="red dye minecraft:red_dye 作業台（不定形） ブレイズバンクの草 red dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:red_dye">Red Dye</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:blazebank_grass" title="ブレイズバンクの草 (eternal_starlight:blazebank_grass)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/blazebank_grass.png" alt="" loading="lazy"><span>ブレイズバンクの草</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:red_dye" title="Red Dye (minecraft:red_dye)"><img class="mc-icon-sm" src="../assets/icons/minecraft/red_dye.png" alt="" loading="lazy"><span>Red Dye</span></span>
+        </div>
+    </article>
+    <article id="recipe-red_dye-2" class="recipe-card" data-type="作業台（不定形）" data-search="red dye minecraft:red_dye 作業台（不定形） ファイヤーオーキッド red dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:red_dye">Red Dye</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:fire_orchid" title="ファイヤーオーキッド (eternal_starlight:fire_orchid)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/fire_orchid.png" alt="" loading="lazy"><span>ファイヤーオーキッド</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:red_dye" title="Red Dye (minecraft:red_dye)"><img class="mc-icon-sm" src="../assets/icons/minecraft/red_dye.png" alt="" loading="lazy"><span>Red Dye</span></span>
+        </div>
+    </article>
+    <article id="recipe-blue_dye" class="recipe-card" data-type="作業台（不定形）" data-search="blue dye minecraft:blue_dye 作業台（不定形） 青いクリスタルフルール blue dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:blue_dye">Blue Dye</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:blue_crystalfleur" title="青いクリスタルフルール (eternal_starlight:blue_crystalfleur)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/blue_crystalfleur.png" alt="" loading="lazy"><span>青いクリスタルフルール</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:blue_dye" title="Blue Dye (minecraft:blue_dye)"><img class="mc-icon-sm" src="../assets/icons/minecraft/blue_dye.png" alt="" loading="lazy"><span>Blue Dye</span></span>
+        </div>
+    </article>
+    <article id="recipe-blue_dye-2" class="recipe-card" data-type="作業台（不定形）" data-search="blue dye minecraft:blue_dye 作業台（不定形） 星明りの花 blue dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:blue_dye">Blue Dye</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:starlight_flower" title="星明りの花 (eternal_starlight:starlight_flower)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/starlight_flower.png" alt="" loading="lazy"><span>星明りの花</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:blue_dye" title="Blue Dye (minecraft:blue_dye)"><img class="mc-icon-sm" src="../assets/icons/minecraft/blue_dye.png" alt="" loading="lazy"><span>Blue Dye</span></span>
+        </div>
+    </article>
+    <article id="recipe-lime_dye" class="recipe-card" data-type="作業台（不定形）" data-search="lime dye minecraft:lime_dye 作業台（不定形） グルームキャンドルの根 lime dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:lime_dye">Lime Dye</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:gloomcandle_root" title="グルームキャンドルの根 (eternal_starlight:gloomcandle_root)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/gloomcandle_root.png" alt="" loading="lazy"><span>グルームキャンドルの根</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:lime_dye" title="Lime Dye (minecraft:lime_dye)"><img class="mc-icon-sm" src="../assets/icons/minecraft/lime_dye.png" alt="" loading="lazy"><span>Lime Dye</span></span>
+        </div>
+    </article>
+    <article id="recipe-pink_dye" class="recipe-card" data-type="作業台（不定形）" data-search="pink dye minecraft:pink_dye 作業台（不定形） 桃色のバラ pink dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:pink_dye">Pink Dye</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:pink_rose" title="桃色のバラ (eternal_starlight:pink_rose)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/pink_rose.png" alt="" loading="lazy"><span>桃色のバラ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:pink_dye" title="Pink Dye (minecraft:pink_dye)"><img class="mc-icon-sm" src="../assets/icons/minecraft/pink_dye.png" alt="" loading="lazy"><span>Pink Dye</span></span>
+        </div>
+    </article>
+    <article id="recipe-pink_dye-2" class="recipe-card" data-type="作業台（不定形）" data-search="pink dye minecraft:pink_dye 作業台（不定形） 桃色のバラの低木 pink dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:pink_dye">Pink Dye</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:pink_rose_bush" title="桃色のバラの低木 (eternal_starlight:pink_rose_bush)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/pink_rose_bush.png" alt="" loading="lazy"><span>桃色のバラの低木</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:pink_dye" title="Pink Dye (minecraft:pink_dye)"><img class="mc-icon-sm" src="../assets/icons/minecraft/pink_dye.png" alt="" loading="lazy"><span>Pink Dye</span></span>
+        </div>
+    </article>
+    <article id="recipe-black_dye" class="recipe-card" data-type="作業台（不定形）" data-search="black dye minecraft:black_dye 作業台（不定形） カゲツムリの殻の粉 black dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:black_dye">Black Dye</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:shadow_snail_shell_powder" title="カゲツムリの殻の粉 (eternal_starlight:shadow_snail_shell_powder)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/shadow_snail_shell_powder.png" alt="" loading="lazy"><span>カゲツムリの殻の粉</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:black_dye" title="Black Dye (minecraft:black_dye)"><img class="mc-icon-sm" src="../assets/icons/minecraft/black_dye.png" alt="" loading="lazy"><span>Black Dye</span></span>
+        </div>
+    </article>
+    <article id="recipe-brown_dye" class="recipe-card" data-type="作業台（不定形）" data-search="brown dye minecraft:brown_dye 作業台（不定形） コーンブルーム brown dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:brown_dye">Brown Dye</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:conebloom" title="コーンブルーム (eternal_starlight:conebloom)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/conebloom.png" alt="" loading="lazy"><span>コーンブルーム</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:brown_dye" title="Brown Dye (minecraft:brown_dye)"><img class="mc-icon-sm" src="../assets/icons/minecraft/brown_dye.png" alt="" loading="lazy"><span>Brown Dye</span></span>
+        </div>
+    </article>
+    <article id="recipe-green_dye" class="recipe-card" data-type="作業台（不定形）" data-search="green dye minecraft:green_dye 作業台（不定形） 沼地のバラ green dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:green_dye">Green Dye</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:swamp_rose" title="沼地のバラ (eternal_starlight:swamp_rose)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/swamp_rose.png" alt="" loading="lazy"><span>沼地のバラ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:green_dye" title="Green Dye (minecraft:green_dye)"><img class="mc-icon-sm" src="../assets/icons/minecraft/green_dye.png" alt="" loading="lazy"><span>Green Dye</span></span>
+        </div>
+    </article>
+    <article id="recipe-orange_dye" class="recipe-card" data-type="作業台（不定形）" data-search="orange dye minecraft:orange_dye 作業台（不定形） 橙色のスカーレットの芽 orange dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:orange_dye">Orange Dye</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:orange_scarlet_bud" title="橙色のスカーレットの芽 (eternal_starlight:orange_scarlet_bud)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/orange_scarlet_bud.png" alt="" loading="lazy"><span>橙色のスカーレットの芽</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:orange_dye" title="Orange Dye (minecraft:orange_dye)"><img class="mc-icon-sm" src="../assets/icons/minecraft/orange_dye.png" alt="" loading="lazy"><span>Orange Dye</span></span>
+        </div>
+    </article>
+    <article id="recipe-orange_dye-2" class="recipe-card" data-type="作業台（不定形）" data-search="orange dye minecraft:orange_dye 作業台（不定形） 日没のソーンブルーム orange dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:orange_dye">Orange Dye</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:sunset_thornbloom" title="日没のソーンブルーム (eternal_starlight:sunset_thornbloom)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/sunset_thornbloom.png" alt="" loading="lazy"><span>日没のソーンブルーム</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:orange_dye" title="Orange Dye (minecraft:orange_dye)"><img class="mc-icon-sm" src="../assets/icons/minecraft/orange_dye.png" alt="" loading="lazy"><span>Orange Dye</span></span>
+        </div>
+    </article>
+    <article id="recipe-purple_dye" class="recipe-card" data-type="作業台（不定形）" data-search="purple dye minecraft:purple_dye 作業台（不定形） アメジシアの草 purple dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:purple_dye">Purple Dye</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:amethysia_grass" title="アメジシアの草 (eternal_starlight:amethysia_grass)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/amethysia_grass.png" alt="" loading="lazy"><span>アメジシアの草</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:purple_dye" title="Purple Dye (minecraft:purple_dye)"><img class="mc-icon-sm" src="../assets/icons/minecraft/purple_dye.png" alt="" loading="lazy"><span>Purple Dye</span></span>
+        </div>
+    </article>
+    <article id="recipe-purple_dye-2" class="recipe-card" data-type="作業台（不定形）" data-search="purple dye minecraft:purple_dye 作業台（不定形） 砂漠のアメジシア purple dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:purple_dye">Purple Dye</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:desert_amethysia" title="砂漠のアメジシア (eternal_starlight:desert_amethysia)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/desert_amethysia.png" alt="" loading="lazy"><span>砂漠のアメジシア</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:purple_dye" title="Purple Dye (minecraft:purple_dye)"><img class="mc-icon-sm" src="../assets/icons/minecraft/purple_dye.png" alt="" loading="lazy"><span>Purple Dye</span></span>
+        </div>
+    </article>
+    <article id="recipe-slime_ball" class="recipe-card" data-type="作業台（不定形）" data-search="スライムボール minecraft:slime_ball 作業台（不定形） ベルベットの苔玉 スライムボール ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:slime_ball">スライムボール ×2</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:velvetumoss_ball" title="ベルベットの苔玉 (eternal_starlight:velvetumoss_ball)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/velvetumoss_ball.png" alt="" loading="lazy"><span>ベルベットの苔玉</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:slime_ball" title="スライムボール ×2 (minecraft:slime_ball)"><img class="mc-icon-sm" src="../assets/icons/minecraft/slime_ball.png" alt="" loading="lazy"><span>スライムボール ×2</span></span>
+        </div>
+    </article>
+    <article id="recipe-yellow_dye" class="recipe-card" data-type="作業台（不定形）" data-search="yellow dye minecraft:yellow_dye 作業台（不定形） アマラ琥珀の草 yellow dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:yellow_dye">Yellow Dye</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:amaramber_grass" title="アマラ琥珀の草 (eternal_starlight:amaramber_grass)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/amaramber_grass.png" alt="" loading="lazy"><span>アマラ琥珀の草</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:yellow_dye" title="Yellow Dye (minecraft:yellow_dye)"><img class="mc-icon-sm" src="../assets/icons/minecraft/yellow_dye.png" alt="" loading="lazy"><span>Yellow Dye</span></span>
+        </div>
+    </article>
+    <article id="recipe-starfire_axe" class="recipe-card" data-type="鍛冶台（強化）" data-search="星火の斧 eternal_starlight:starfire_axe 鍛冶台（強化） 熱泉石の斧 星火 鍛冶型 星火の斧">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="eternal_starlight:starfire_axe">星火の斧</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">鍛冶台（強化）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:thermal_springstone_axe" title="熱泉石の斧 (eternal_starlight:thermal_springstone_axe)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/thermal_springstone_axe.png" alt="" loading="lazy"><span>熱泉石の斧</span></span><span class="item-pill" data-item-id="eternal_starlight:starfire" title="星火 (eternal_starlight:starfire)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/starfire.png" alt="" loading="lazy"><span>星火</span></span><span class="item-pill" data-item-id="eternal_starlight:starfire_upgrade_smithing_template" title="鍛冶型 (eternal_starlight:starfire_upgrade_smithing_template)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/starfire_upgrade_smithing_template.png" alt="" loading="lazy"><span>鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="eternal_starlight:starfire_axe" title="星火の斧 (eternal_starlight:starfire_axe)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/starfire_axe.png" alt="" loading="lazy"><span>星火の斧</span></span>
+        </div>
+    </article>
+    <article id="recipe-starfire_hoe" class="recipe-card" data-type="鍛冶台（強化）" data-search="星火のクワ eternal_starlight:starfire_hoe 鍛冶台（強化） 熱泉石のクワ 星火 鍛冶型 星火のクワ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="eternal_starlight:starfire_hoe">星火のクワ</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">鍛冶台（強化）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:thermal_springstone_hoe" title="熱泉石のクワ (eternal_starlight:thermal_springstone_hoe)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/thermal_springstone_hoe.png" alt="" loading="lazy"><span>熱泉石のクワ</span></span><span class="item-pill" data-item-id="eternal_starlight:starfire" title="星火 (eternal_starlight:starfire)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/starfire.png" alt="" loading="lazy"><span>星火</span></span><span class="item-pill" data-item-id="eternal_starlight:starfire_upgrade_smithing_template" title="鍛冶型 (eternal_starlight:starfire_upgrade_smithing_template)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/starfire_upgrade_smithing_template.png" alt="" loading="lazy"><span>鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="eternal_starlight:starfire_hoe" title="星火のクワ (eternal_starlight:starfire_hoe)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/starfire_hoe.png" alt="" loading="lazy"><span>星火のクワ</span></span>
+        </div>
+    </article>
+    <article id="recipe-flowglaze_axe" class="recipe-card" data-type="鍛冶台（強化）" data-search="流璃の斧 eternal_starlight:flowglaze_axe 鍛冶台（強化） 永凍石の斧 流璃 鍛冶型 流璃の斧">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="eternal_starlight:flowglaze_axe">流璃の斧</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">鍛冶台（強化）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:glacite_axe" title="永凍石の斧 (eternal_starlight:glacite_axe)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/glacite_axe.png" alt="" loading="lazy"><span>永凍石の斧</span></span><span class="item-pill" data-item-id="eternal_starlight:flowglaze" title="流璃 (eternal_starlight:flowglaze)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/flowglaze.png" alt="" loading="lazy"><span>流璃</span></span><span class="item-pill" data-item-id="eternal_starlight:flowglaze_upgrade_smithing_template" title="鍛冶型 (eternal_starlight:flowglaze_upgrade_smithing_template)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/flowglaze_upgrade_smithing_template.png" alt="" loading="lazy"><span>鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="eternal_starlight:flowglaze_axe" title="流璃の斧 (eternal_starlight:flowglaze_axe)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/flowglaze_axe.png" alt="" loading="lazy"><span>流璃の斧</span></span>
+        </div>
+    </article>
+    <article id="recipe-flowglaze_bow" class="recipe-card" data-type="鍛冶台（強化）" data-search="流璃の弓 eternal_starlight:flowglaze_bow 鍛冶台（強化） bow 流璃 鍛冶型 流璃の弓">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="eternal_starlight:flowglaze_bow">流璃の弓</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">鍛冶台（強化）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:bow" title="Bow (minecraft:bow)"><img class="mc-icon-sm" src="../assets/icons/minecraft/bow.png" alt="" loading="lazy"><span>Bow</span></span><span class="item-pill" data-item-id="eternal_starlight:flowglaze" title="流璃 (eternal_starlight:flowglaze)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/flowglaze.png" alt="" loading="lazy"><span>流璃</span></span><span class="item-pill" data-item-id="eternal_starlight:flowglaze_upgrade_smithing_template" title="鍛冶型 (eternal_starlight:flowglaze_upgrade_smithing_template)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/flowglaze_upgrade_smithing_template.png" alt="" loading="lazy"><span>鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="eternal_starlight:flowglaze_bow" title="流璃の弓 (eternal_starlight:flowglaze_bow)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/flowglaze_bow.png" alt="" loading="lazy"><span>流璃の弓</span></span>
+        </div>
+    </article>
+    <article id="recipe-flowglaze_hoe" class="recipe-card" data-type="鍛冶台（強化）" data-search="流璃のクワ eternal_starlight:flowglaze_hoe 鍛冶台（強化） 永凍石のクワ 流璃 鍛冶型 流璃のクワ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="eternal_starlight:flowglaze_hoe">流璃のクワ</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">鍛冶台（強化）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:glacite_hoe" title="永凍石のクワ (eternal_starlight:glacite_hoe)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/glacite_hoe.png" alt="" loading="lazy"><span>永凍石のクワ</span></span><span class="item-pill" data-item-id="eternal_starlight:flowglaze" title="流璃 (eternal_starlight:flowglaze)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/flowglaze.png" alt="" loading="lazy"><span>流璃</span></span><span class="item-pill" data-item-id="eternal_starlight:flowglaze_upgrade_smithing_template" title="鍛冶型 (eternal_starlight:flowglaze_upgrade_smithing_template)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/flowglaze_upgrade_smithing_template.png" alt="" loading="lazy"><span>鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="eternal_starlight:flowglaze_hoe" title="流璃のクワ (eternal_starlight:flowglaze_hoe)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/flowglaze_hoe.png" alt="" loading="lazy"><span>流璃のクワ</span></span>
+        </div>
+    </article>
+    <article id="recipe-starfire_sword" class="recipe-card" data-type="鍛冶台（強化）" data-search="星火の剣 eternal_starlight:starfire_sword 鍛冶台（強化） 熱泉石の剣 星火 鍛冶型 星火の剣">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="eternal_starlight:starfire_sword">星火の剣</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">鍛冶台（強化）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:thermal_springstone_sword" title="熱泉石の剣 (eternal_starlight:thermal_springstone_sword)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/thermal_springstone_sword.png" alt="" loading="lazy"><span>熱泉石の剣</span></span><span class="item-pill" data-item-id="eternal_starlight:starfire" title="星火 (eternal_starlight:starfire)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/starfire.png" alt="" loading="lazy"><span>星火</span></span><span class="item-pill" data-item-id="eternal_starlight:starfire_upgrade_smithing_template" title="鍛冶型 (eternal_starlight:starfire_upgrade_smithing_template)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/starfire_upgrade_smithing_template.png" alt="" loading="lazy"><span>鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="eternal_starlight:starfire_sword" title="星火の剣 (eternal_starlight:starfire_sword)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/starfire_sword.png" alt="" loading="lazy"><span>星火の剣</span></span>
+        </div>
+    </article>
+    <article id="recipe-flowglaze_sword" class="recipe-card" data-type="鍛冶台（強化）" data-search="流璃の剣 eternal_starlight:flowglaze_sword 鍛冶台（強化） 永凍石の剣 流璃 鍛冶型 流璃の剣">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="eternal_starlight:flowglaze_sword">流璃の剣</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">鍛冶台（強化）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:glacite_sword" title="永凍石の剣 (eternal_starlight:glacite_sword)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/glacite_sword.png" alt="" loading="lazy"><span>永凍石の剣</span></span><span class="item-pill" data-item-id="eternal_starlight:flowglaze" title="流璃 (eternal_starlight:flowglaze)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/flowglaze.png" alt="" loading="lazy"><span>流璃</span></span><span class="item-pill" data-item-id="eternal_starlight:flowglaze_upgrade_smithing_template" title="鍛冶型 (eternal_starlight:flowglaze_upgrade_smithing_template)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/flowglaze_upgrade_smithing_template.png" alt="" loading="lazy"><span>鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="eternal_starlight:flowglaze_sword" title="流璃の剣 (eternal_starlight:flowglaze_sword)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/flowglaze_sword.png" alt="" loading="lazy"><span>流璃の剣</span></span>
+        </div>
+    </article>
+    <article id="recipe-starfire_hammer" class="recipe-card" data-type="鍛冶台（強化）" data-search="星火のハンマー eternal_starlight:starfire_hammer 鍛冶台（強化） 熱泉石のハンマー 星火 鍛冶型 星火のハンマー">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="eternal_starlight:starfire_hammer">星火のハンマー</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">鍛冶台（強化）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:thermal_springstone_hammer" title="熱泉石のハンマー (eternal_starlight:thermal_springstone_hammer)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/thermal_springstone_hammer.png" alt="" loading="lazy"><span>熱泉石のハンマー</span></span><span class="item-pill" data-item-id="eternal_starlight:starfire" title="星火 (eternal_starlight:starfire)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/starfire.png" alt="" loading="lazy"><span>星火</span></span><span class="item-pill" data-item-id="eternal_starlight:starfire_upgrade_smithing_template" title="鍛冶型 (eternal_starlight:starfire_upgrade_smithing_template)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/starfire_upgrade_smithing_template.png" alt="" loading="lazy"><span>鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="eternal_starlight:starfire_hammer" title="星火のハンマー (eternal_starlight:starfire_hammer)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/starfire_hammer.png" alt="" loading="lazy"><span>星火のハンマー</span></span>
+        </div>
+    </article>
+    <article id="recipe-starfire_scythe" class="recipe-card" data-type="鍛冶台（強化）" data-search="星火の大鎌 eternal_starlight:starfire_scythe 鍛冶台（強化） 熱泉石の大鎌 星火 鍛冶型 星火の大鎌">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="eternal_starlight:starfire_scythe">星火の大鎌</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">鍛冶台（強化）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:thermal_springstone_scythe" title="熱泉石の大鎌 (eternal_starlight:thermal_springstone_scythe)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/thermal_springstone_scythe.png" alt="" loading="lazy"><span>熱泉石の大鎌</span></span><span class="item-pill" data-item-id="eternal_starlight:starfire" title="星火 (eternal_starlight:starfire)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/starfire.png" alt="" loading="lazy"><span>星火</span></span><span class="item-pill" data-item-id="eternal_starlight:starfire_upgrade_smithing_template" title="鍛冶型 (eternal_starlight:starfire_upgrade_smithing_template)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/starfire_upgrade_smithing_template.png" alt="" loading="lazy"><span>鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="eternal_starlight:starfire_scythe" title="星火の大鎌 (eternal_starlight:starfire_scythe)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/starfire_scythe.png" alt="" loading="lazy"><span>星火の大鎌</span></span>
+        </div>
+    </article>
+    <article id="recipe-starfire_shovel" class="recipe-card" data-type="鍛冶台（強化）" data-search="星火のシャベル eternal_starlight:starfire_shovel 鍛冶台（強化） 熱泉石のシャベル 星火 鍛冶型 星火のシャベル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="eternal_starlight:starfire_shovel">星火のシャベル</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">鍛冶台（強化）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:thermal_springstone_shovel" title="熱泉石のシャベル (eternal_starlight:thermal_springstone_shovel)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/thermal_springstone_shovel.png" alt="" loading="lazy"><span>熱泉石のシャベル</span></span><span class="item-pill" data-item-id="eternal_starlight:starfire" title="星火 (eternal_starlight:starfire)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/starfire.png" alt="" loading="lazy"><span>星火</span></span><span class="item-pill" data-item-id="eternal_starlight:starfire_upgrade_smithing_template" title="鍛冶型 (eternal_starlight:starfire_upgrade_smithing_template)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/starfire_upgrade_smithing_template.png" alt="" loading="lazy"><span>鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="eternal_starlight:starfire_shovel" title="星火のシャベル (eternal_starlight:starfire_shovel)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/starfire_shovel.png" alt="" loading="lazy"><span>星火のシャベル</span></span>
+        </div>
+    </article>
+    <article id="recipe-flowglaze_scythe" class="recipe-card" data-type="鍛冶台（強化）" data-search="流璃の大鎌 eternal_starlight:flowglaze_scythe 鍛冶台（強化） 永凍石の大鎌 流璃 鍛冶型 流璃の大鎌">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="eternal_starlight:flowglaze_scythe">流璃の大鎌</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">鍛冶台（強化）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:glacite_scythe" title="永凍石の大鎌 (eternal_starlight:glacite_scythe)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/glacite_scythe.png" alt="" loading="lazy"><span>永凍石の大鎌</span></span><span class="item-pill" data-item-id="eternal_starlight:flowglaze" title="流璃 (eternal_starlight:flowglaze)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/flowglaze.png" alt="" loading="lazy"><span>流璃</span></span><span class="item-pill" data-item-id="eternal_starlight:flowglaze_upgrade_smithing_template" title="鍛冶型 (eternal_starlight:flowglaze_upgrade_smithing_template)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/flowglaze_upgrade_smithing_template.png" alt="" loading="lazy"><span>鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="eternal_starlight:flowglaze_scythe" title="流璃の大鎌 (eternal_starlight:flowglaze_scythe)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/flowglaze_scythe.png" alt="" loading="lazy"><span>流璃の大鎌</span></span>
+        </div>
+    </article>
+    <article id="recipe-flowglaze_shield" class="recipe-card" data-type="鍛冶台（強化）" data-search="流璃の盾 eternal_starlight:flowglaze_shield 鍛冶台（強化） 永凍石の盾 流璃 鍛冶型 流璃の盾">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="eternal_starlight:flowglaze_shield">流璃の盾</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">鍛冶台（強化）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:glacite_shield" title="永凍石の盾 (eternal_starlight:glacite_shield)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/glacite_shield.png" alt="" loading="lazy"><span>永凍石の盾</span></span><span class="item-pill" data-item-id="eternal_starlight:flowglaze" title="流璃 (eternal_starlight:flowglaze)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/flowglaze.png" alt="" loading="lazy"><span>流璃</span></span><span class="item-pill" data-item-id="eternal_starlight:flowglaze_upgrade_smithing_template" title="鍛冶型 (eternal_starlight:flowglaze_upgrade_smithing_template)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/flowglaze_upgrade_smithing_template.png" alt="" loading="lazy"><span>鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="eternal_starlight:flowglaze_shield" title="流璃の盾 (eternal_starlight:flowglaze_shield)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/flowglaze_shield.png" alt="" loading="lazy"><span>流璃の盾</span></span>
+        </div>
+    </article>
+    <article id="recipe-flowglaze_shovel" class="recipe-card" data-type="鍛冶台（強化）" data-search="流璃のシャベル eternal_starlight:flowglaze_shovel 鍛冶台（強化） 永凍石のシャベル 流璃 鍛冶型 流璃のシャベル">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="eternal_starlight:flowglaze_shovel">流璃のシャベル</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">鍛冶台（強化）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:glacite_shovel" title="永凍石のシャベル (eternal_starlight:glacite_shovel)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/glacite_shovel.png" alt="" loading="lazy"><span>永凍石のシャベル</span></span><span class="item-pill" data-item-id="eternal_starlight:flowglaze" title="流璃 (eternal_starlight:flowglaze)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/flowglaze.png" alt="" loading="lazy"><span>流璃</span></span><span class="item-pill" data-item-id="eternal_starlight:flowglaze_upgrade_smithing_template" title="鍛冶型 (eternal_starlight:flowglaze_upgrade_smithing_template)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/flowglaze_upgrade_smithing_template.png" alt="" loading="lazy"><span>鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="eternal_starlight:flowglaze_shovel" title="流璃のシャベル (eternal_starlight:flowglaze_shovel)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/flowglaze_shovel.png" alt="" loading="lazy"><span>流璃のシャベル</span></span>
+        </div>
+    </article>
+    <article id="recipe-starfire_pickaxe" class="recipe-card" data-type="鍛冶台（強化）" data-search="星火のツルハシ eternal_starlight:starfire_pickaxe 鍛冶台（強化） 熱泉石のツルハシ 星火 鍛冶型 星火のツルハシ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="eternal_starlight:starfire_pickaxe">星火のツルハシ</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">鍛冶台（強化）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:thermal_springstone_pickaxe" title="熱泉石のツルハシ (eternal_starlight:thermal_springstone_pickaxe)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/thermal_springstone_pickaxe.png" alt="" loading="lazy"><span>熱泉石のツルハシ</span></span><span class="item-pill" data-item-id="eternal_starlight:starfire" title="星火 (eternal_starlight:starfire)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/starfire.png" alt="" loading="lazy"><span>星火</span></span><span class="item-pill" data-item-id="eternal_starlight:starfire_upgrade_smithing_template" title="鍛冶型 (eternal_starlight:starfire_upgrade_smithing_template)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/starfire_upgrade_smithing_template.png" alt="" loading="lazy"><span>鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="eternal_starlight:starfire_pickaxe" title="星火のツルハシ (eternal_starlight:starfire_pickaxe)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/starfire_pickaxe.png" alt="" loading="lazy"><span>星火のツルハシ</span></span>
+        </div>
+    </article>
+    <article id="recipe-flowglaze_pickaxe" class="recipe-card" data-type="鍛冶台（強化）" data-search="流璃のツルハシ eternal_starlight:flowglaze_pickaxe 鍛冶台（強化） 永凍石のツルハシ 流璃 鍛冶型 流璃のツルハシ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="eternal_starlight:flowglaze_pickaxe">流璃のツルハシ</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">鍛冶台（強化）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:glacite_pickaxe" title="永凍石のツルハシ (eternal_starlight:glacite_pickaxe)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/glacite_pickaxe.png" alt="" loading="lazy"><span>永凍石のツルハシ</span></span><span class="item-pill" data-item-id="eternal_starlight:flowglaze" title="流璃 (eternal_starlight:flowglaze)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/flowglaze.png" alt="" loading="lazy"><span>流璃</span></span><span class="item-pill" data-item-id="eternal_starlight:flowglaze_upgrade_smithing_template" title="鍛冶型 (eternal_starlight:flowglaze_upgrade_smithing_template)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/flowglaze_upgrade_smithing_template.png" alt="" loading="lazy"><span>鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="eternal_starlight:flowglaze_pickaxe" title="流璃のツルハシ (eternal_starlight:flowglaze_pickaxe)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/flowglaze_pickaxe.png" alt="" loading="lazy"><span>流璃のツルハシ</span></span>
+        </div>
+    </article>
+    <article id="recipe-starfire_crossbow" class="recipe-card" data-type="鍛冶台（強化）" data-search="星火のクロスボウ eternal_starlight:starfire_crossbow 鍛冶台（強化） crossbow 星火 鍛冶型 星火のクロスボウ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="eternal_starlight:starfire_crossbow">星火のクロスボウ</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">鍛冶台（強化）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:crossbow" title="Crossbow (minecraft:crossbow)"><img class="mc-icon-sm" src="../assets/icons/minecraft/crossbow.png" alt="" loading="lazy"><span>Crossbow</span></span><span class="item-pill" data-item-id="eternal_starlight:starfire" title="星火 (eternal_starlight:starfire)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/starfire.png" alt="" loading="lazy"><span>星火</span></span><span class="item-pill" data-item-id="eternal_starlight:starfire_upgrade_smithing_template" title="鍛冶型 (eternal_starlight:starfire_upgrade_smithing_template)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/starfire_upgrade_smithing_template.png" alt="" loading="lazy"><span>鍛冶型</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="eternal_starlight:starfire_crossbow" title="星火のクロスボウ (eternal_starlight:starfire_crossbow)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/starfire_crossbow.png" alt="" loading="lazy"><span>星火のクロスボウ</span></span>
+        </div>
+    </article>
+    <article id="recipe-gold_ingot" class="recipe-card" data-type="alloy" data-search="金インゴット minecraft:gold_ingot alloy gold ore 等 星核 硝石の粉 金インゴット 薄暗い鉱滓 薄暗い鉱滓">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:gold_ingot">金インゴット</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">alloy</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:gold_ore" title="Gold Ore 等 (#c:ores/gold)"><img class="mc-icon-sm" src="../assets/icons/minecraft/gold_ore.png" alt="" loading="lazy"><span>Gold Ore 等</span></span><span class="item-pill" data-item-id="eternal_starlight:starcore" title="星核 (eternal_starlight:starcore)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/starcore.png" alt="" loading="lazy"><span>星核</span></span><span class="item-pill" data-item-id="eternal_starlight:saltpeter_powder" title="硝石の粉 (eternal_starlight:saltpeter_powder)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/saltpeter_powder.png" alt="" loading="lazy"><span>硝石の粉</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:gold_ingot" title="金インゴット (minecraft:gold_ingot)"><img class="mc-icon-sm" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span>金インゴット</span></span><span class="item-pill out" data-item-id="eternal_starlight:dimslag" title="薄暗い鉱滓 (eternal_starlight:dimslag)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/dimslag.png" alt="" loading="lazy"><span>薄暗い鉱滓</span></span><span class="item-pill out" data-item-id="eternal_starlight:dimslag" title="薄暗い鉱滓 (eternal_starlight:dimslag)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/dimslag.png" alt="" loading="lazy"><span>薄暗い鉱滓</span></span>
+        </div>
+    </article>
+    <article id="recipe-gold_ingot-2" class="recipe-card" data-type="alloy" data-search="金インゴット minecraft:gold_ingot alloy raw gold 等 星核 硝石の粉 金インゴット 薄暗い鉱滓 薄暗い鉱滓">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:gold_ingot">金インゴット</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">alloy</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:raw_gold" title="Raw Gold 等 (#c:raw_materials/gold)"><img class="mc-icon-sm" src="../assets/icons/minecraft/raw_gold.png" alt="" loading="lazy"><span>Raw Gold 等</span></span><span class="item-pill" data-item-id="eternal_starlight:starcore" title="星核 (eternal_starlight:starcore)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/starcore.png" alt="" loading="lazy"><span>星核</span></span><span class="item-pill" data-item-id="eternal_starlight:saltpeter_powder" title="硝石の粉 (eternal_starlight:saltpeter_powder)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/saltpeter_powder.png" alt="" loading="lazy"><span>硝石の粉</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:gold_ingot" title="金インゴット (minecraft:gold_ingot)"><img class="mc-icon-sm" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span>金インゴット</span></span><span class="item-pill out" data-item-id="eternal_starlight:dimslag" title="薄暗い鉱滓 (eternal_starlight:dimslag)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/dimslag.png" alt="" loading="lazy"><span>薄暗い鉱滓</span></span><span class="item-pill out" data-item-id="eternal_starlight:dimslag" title="薄暗い鉱滓 (eternal_starlight:dimslag)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/dimslag.png" alt="" loading="lazy"><span>薄暗い鉱滓</span></span>
+        </div>
+    </article>
+    <article id="recipe-iron_ingot" class="recipe-card" data-type="alloy" data-search="鉄インゴット minecraft:iron_ingot alloy iron ore 等 硝石の粉 鉄インゴット 薄暗い鉱滓 薄暗い鉱滓">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:iron_ingot">鉄インゴット</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">alloy</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:iron_ore" title="Iron Ore 等 (#c:ores/iron)"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ore.png" alt="" loading="lazy"><span>Iron Ore 等</span></span><span class="item-pill" data-item-id="eternal_starlight:saltpeter_powder" title="硝石の粉 (eternal_starlight:saltpeter_powder)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/saltpeter_powder.png" alt="" loading="lazy"><span>硝石の粉</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:iron_ingot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット</span></span><span class="item-pill out" data-item-id="eternal_starlight:dimslag" title="薄暗い鉱滓 (eternal_starlight:dimslag)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/dimslag.png" alt="" loading="lazy"><span>薄暗い鉱滓</span></span><span class="item-pill out" data-item-id="eternal_starlight:dimslag" title="薄暗い鉱滓 (eternal_starlight:dimslag)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/dimslag.png" alt="" loading="lazy"><span>薄暗い鉱滓</span></span>
+        </div>
+    </article>
+    <article id="recipe-iron_ingot-2" class="recipe-card" data-type="alloy" data-search="鉄インゴット minecraft:iron_ingot alloy raw iron 等 硝石の粉 鉄インゴット 薄暗い鉱滓 薄暗い鉱滓">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:iron_ingot">鉄インゴット</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">alloy</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:raw_iron" title="Raw Iron 等 (#c:raw_materials/iron)"><img class="mc-icon-sm" src="../assets/icons/minecraft/raw_iron.png" alt="" loading="lazy"><span>Raw Iron 等</span></span><span class="item-pill" data-item-id="eternal_starlight:saltpeter_powder" title="硝石の粉 (eternal_starlight:saltpeter_powder)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/saltpeter_powder.png" alt="" loading="lazy"><span>硝石の粉</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:iron_ingot" title="鉄インゴット (minecraft:iron_ingot)"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット</span></span><span class="item-pill out" data-item-id="eternal_starlight:dimslag" title="薄暗い鉱滓 (eternal_starlight:dimslag)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/dimslag.png" alt="" loading="lazy"><span>薄暗い鉱滓</span></span><span class="item-pill out" data-item-id="eternal_starlight:dimslag" title="薄暗い鉱滓 (eternal_starlight:dimslag)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/dimslag.png" alt="" loading="lazy"><span>薄暗い鉱滓</span></span>
+        </div>
+    </article>
+    <article id="recipe-copper_ingot" class="recipe-card" data-type="alloy" data-search="銅インゴット minecraft:copper_ingot alloy copper ore 等 星核 硝石の粉 銅インゴット 薄暗い鉱滓 薄暗い鉱滓">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:copper_ingot">銅インゴット</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">alloy</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:copper_ore" title="Copper Ore 等 (#c:ores/copper)"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_ore.png" alt="" loading="lazy"><span>Copper Ore 等</span></span><span class="item-pill" data-item-id="eternal_starlight:starcore" title="星核 (eternal_starlight:starcore)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/starcore.png" alt="" loading="lazy"><span>星核</span></span><span class="item-pill" data-item-id="eternal_starlight:saltpeter_powder" title="硝石の粉 (eternal_starlight:saltpeter_powder)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/saltpeter_powder.png" alt="" loading="lazy"><span>硝石の粉</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:copper_ingot" title="銅インゴット (minecraft:copper_ingot)"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span>銅インゴット</span></span><span class="item-pill out" data-item-id="eternal_starlight:dimslag" title="薄暗い鉱滓 (eternal_starlight:dimslag)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/dimslag.png" alt="" loading="lazy"><span>薄暗い鉱滓</span></span><span class="item-pill out" data-item-id="eternal_starlight:dimslag" title="薄暗い鉱滓 (eternal_starlight:dimslag)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/dimslag.png" alt="" loading="lazy"><span>薄暗い鉱滓</span></span>
+        </div>
+    </article>
+    <article id="recipe-copper_ingot-2" class="recipe-card" data-type="alloy" data-search="銅インゴット minecraft:copper_ingot alloy raw copper 等 星核 硝石の粉 銅インゴット 薄暗い鉱滓 薄暗い鉱滓">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:copper_ingot">銅インゴット</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">alloy</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:raw_copper" title="Raw Copper 等 (#c:raw_materials/copper)"><img class="mc-icon-sm" src="../assets/icons/minecraft/raw_copper.png" alt="" loading="lazy"><span>Raw Copper 等</span></span><span class="item-pill" data-item-id="eternal_starlight:starcore" title="星核 (eternal_starlight:starcore)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/starcore.png" alt="" loading="lazy"><span>星核</span></span><span class="item-pill" data-item-id="eternal_starlight:saltpeter_powder" title="硝石の粉 (eternal_starlight:saltpeter_powder)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/saltpeter_powder.png" alt="" loading="lazy"><span>硝石の粉</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:copper_ingot" title="銅インゴット (minecraft:copper_ingot)"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span>銅インゴット</span></span><span class="item-pill out" data-item-id="eternal_starlight:dimslag" title="薄暗い鉱滓 (eternal_starlight:dimslag)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/dimslag.png" alt="" loading="lazy"><span>薄暗い鉱滓</span></span><span class="item-pill out" data-item-id="eternal_starlight:dimslag" title="薄暗い鉱滓 (eternal_starlight:dimslag)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/dimslag.png" alt="" loading="lazy"><span>薄暗い鉱滓</span></span>
+        </div>
+    </article>
+    <article id="recipe-netherite_ingot" class="recipe-card" data-type="alloy" data-search="ネザライトインゴット minecraft:netherite_ingot alloy 金インゴット ×4 netherite scrap ×2 ネザライトインゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:netherite_ingot">ネザライトインゴット</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">alloy</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:gold_ingot" title="金インゴット ×4 (#c:ingots/gold)"><img class="mc-icon-sm" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span>金インゴット ×4</span></span><span class="item-pill" data-item-id="minecraft:netherite_scrap" title="Netherite Scrap ×2 (minecraft:netherite_scrap)"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_scrap.png" alt="" loading="lazy"><span>Netherite Scrap ×2</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:netherite_ingot" title="ネザライトインゴット (minecraft:netherite_ingot)"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span>ネザライトインゴット</span></span>
+        </div>
+    </article>
+    <article id="recipe-unrealium_ingot" class="recipe-card" data-type="alloy" data-search="虚素インゴット eternal_starlight:unrealium_ingot alloy 深銀インゴット 等 ゴーレム鋼インゴット 等 瘴紫石 等 魂の露玉 虚素インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="eternal_starlight:unrealium_ingot">虚素インゴット</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">alloy</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:deepsilver_ingot" title="深銀インゴット 等 (#c:ingots/deepsilver)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/deepsilver_ingot.png" alt="" loading="lazy"><span>深銀インゴット 等</span></span><span class="item-pill" data-item-id="eternal_starlight:golem_steel_ingot" title="ゴーレム鋼インゴット 等 (#c:ingots/golem_steel)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/golem_steel_ingot.png" alt="" loading="lazy"><span>ゴーレム鋼インゴット 等</span></span><span class="item-pill" data-item-id="eternal_starlight:malarite" title="瘴紫石 等 (#c:gems/malarite)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/malarite.png" alt="" loading="lazy"><span>瘴紫石 等</span></span><span class="item-pill" data-item-id="eternal_starlight:soul_dew" title="魂の露玉 (eternal_starlight:soul_dew)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/soul_dew.png" alt="" loading="lazy"><span>魂の露玉</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="eternal_starlight:unrealium_ingot" title="虚素インゴット (eternal_starlight:unrealium_ingot)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/unrealium_ingot.png" alt="" loading="lazy"><span>虚素インゴット</span></span>
+        </div>
+    </article>
+    <article id="recipe-deepsilver_ingot" class="recipe-card" data-type="alloy" data-search="深銀インゴット eternal_starlight:deepsilver_ingot alloy グリム深銀鉱石 等 硝石の粉 深銀インゴット 薄暗い鉱滓 薄暗い鉱滓">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="eternal_starlight:deepsilver_ingot">深銀インゴット</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">alloy</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:grimstone_deepsilver_ore" title="グリム深銀鉱石 等 (#c:ores/deepsilver)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/grimstone_deepsilver_ore.png" alt="" loading="lazy"><span>グリム深銀鉱石 等</span></span><span class="item-pill" data-item-id="eternal_starlight:saltpeter_powder" title="硝石の粉 (eternal_starlight:saltpeter_powder)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/saltpeter_powder.png" alt="" loading="lazy"><span>硝石の粉</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="eternal_starlight:deepsilver_ingot" title="深銀インゴット (eternal_starlight:deepsilver_ingot)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/deepsilver_ingot.png" alt="" loading="lazy"><span>深銀インゴット</span></span><span class="item-pill out" data-item-id="eternal_starlight:dimslag" title="薄暗い鉱滓 (eternal_starlight:dimslag)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/dimslag.png" alt="" loading="lazy"><span>薄暗い鉱滓</span></span><span class="item-pill out" data-item-id="eternal_starlight:dimslag" title="薄暗い鉱滓 (eternal_starlight:dimslag)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/dimslag.png" alt="" loading="lazy"><span>薄暗い鉱滓</span></span>
+        </div>
+    </article>
+    <article id="recipe-deepsilver_ingot-2" class="recipe-card" data-type="alloy" data-search="深銀インゴット eternal_starlight:deepsilver_ingot alloy 深銀の原石 等 硝石の粉 深銀インゴット 薄暗い鉱滓 薄暗い鉱滓">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="eternal_starlight:deepsilver_ingot">深銀インゴット</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">alloy</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:raw_deepsilver" title="深銀の原石 等 (#c:raw_materials/deepsilver)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/raw_deepsilver.png" alt="" loading="lazy"><span>深銀の原石 等</span></span><span class="item-pill" data-item-id="eternal_starlight:saltpeter_powder" title="硝石の粉 (eternal_starlight:saltpeter_powder)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/saltpeter_powder.png" alt="" loading="lazy"><span>硝石の粉</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="eternal_starlight:deepsilver_ingot" title="深銀インゴット (eternal_starlight:deepsilver_ingot)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/deepsilver_ingot.png" alt="" loading="lazy"><span>深銀インゴット</span></span><span class="item-pill out" data-item-id="eternal_starlight:dimslag" title="薄暗い鉱滓 (eternal_starlight:dimslag)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/dimslag.png" alt="" loading="lazy"><span>薄暗い鉱滓</span></span><span class="item-pill out" data-item-id="eternal_starlight:dimslag" title="薄暗い鉱滓 (eternal_starlight:dimslag)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/dimslag.png" alt="" loading="lazy"><span>薄暗い鉱滓</span></span>
+        </div>
+    </article>
+    <article id="recipe-golem_steel_ingot" class="recipe-card" data-type="alloy" data-search="ゴーレム鋼インゴット eternal_starlight:golem_steel_ingot alloy 深銀インゴット 等 ゴーレム鋼塊 等 ゴーレム鋼インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="eternal_starlight:golem_steel_ingot">ゴーレム鋼インゴット</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">alloy</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:deepsilver_ingot" title="深銀インゴット 等 (#c:ingots/deepsilver)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/deepsilver_ingot.png" alt="" loading="lazy"><span>深銀インゴット 等</span></span><span class="item-pill" data-item-id="eternal_starlight:golem_steel_nugget" title="ゴーレム鋼塊 等 (#c:nuggets/golem_steel)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/golem_steel_nugget.png" alt="" loading="lazy"><span>ゴーレム鋼塊 等</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="eternal_starlight:golem_steel_ingot" title="ゴーレム鋼インゴット (eternal_starlight:golem_steel_ingot)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/golem_steel_ingot.png" alt="" loading="lazy"><span>ゴーレム鋼インゴット</span></span>
+        </div>
+    </article>
+    <article id="recipe-brick" class="recipe-card" data-type="drying" data-search="レンガ minecraft:brick drying 粘土玉 レンガ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:brick">レンガ</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">drying</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:clay_ball" title="粘土玉 (minecraft:clay_ball)"><img class="mc-icon-sm" src="../assets/icons/minecraft/clay_ball.png" alt="" loading="lazy"><span>粘土玉</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:brick" title="レンガ (minecraft:brick)"><img class="mc-icon-sm" src="../assets/icons/minecraft/brick.png" alt="" loading="lazy"><span>レンガ</span></span>
+        </div>
+    </article>
+    <article id="recipe-sponge" class="recipe-card" data-type="drying" data-search="sponge minecraft:sponge drying wet sponge sponge">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:sponge">Sponge</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">drying</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:wet_sponge" title="Wet Sponge (minecraft:wet_sponge)"><img class="mc-icon-sm" src="../assets/icons/minecraft/wet_sponge.png" alt="" loading="lazy"><span>Wet Sponge</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:sponge" title="Sponge (minecraft:sponge)"><img class="mc-icon-sm" src="../assets/icons/minecraft/sponge.png" alt="" loading="lazy"><span>Sponge</span></span>
+        </div>
+    </article>
+    <article id="recipe-leather" class="recipe-card" data-type="drying" data-search="革 minecraft:leather drying rotten flesh 革">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:leather">革</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">drying</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:rotten_flesh" title="Rotten Flesh (minecraft:rotten_flesh)"><img class="mc-icon-sm" src="../assets/icons/minecraft/rotten_flesh.png" alt="" loading="lazy"><span>Rotten Flesh</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:leather" title="革 (minecraft:leather)"><img class="mc-icon-sm" src="../assets/icons/minecraft/leather.png" alt="" loading="lazy"><span>革</span></span>
+        </div>
+    </article>
+    <article id="recipe-dried_kelp" class="recipe-card" data-type="drying" data-search="乾燥したコンブ minecraft:dried_kelp drying コンブ 乾燥したコンブ">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:dried_kelp">乾燥したコンブ</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">drying</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:kelp" title="コンブ (minecraft:kelp)"><img class="mc-icon-sm" src="../assets/icons/minecraft/kelp.png" alt="" loading="lazy"><span>コンブ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:dried_kelp" title="乾燥したコンブ (minecraft:dried_kelp)"><img class="mc-icon-sm" src="../assets/icons/minecraft/dried_kelp.png" alt="" loading="lazy"><span>乾燥したコンブ</span></span>
+        </div>
+    </article>
+    <article id="recipe-rotten_flesh_jerky" class="recipe-card" data-type="drying" data-search="腐った肉のジャーキー eternal_starlight:rotten_flesh_jerky drying rotten flesh 腐った肉のジャーキー">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="eternal_starlight:rotten_flesh_jerky">腐った肉のジャーキー</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">drying</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:rotten_flesh" title="Rotten Flesh (minecraft:rotten_flesh)"><img class="mc-icon-sm" src="../assets/icons/minecraft/rotten_flesh.png" alt="" loading="lazy"><span>Rotten Flesh</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="eternal_starlight:rotten_flesh_jerky" title="腐った肉のジャーキー (eternal_starlight:rotten_flesh_jerky)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/rotten_flesh_jerky.png" alt="" loading="lazy"><span>腐った肉のジャーキー</span></span>
+        </div>
+    </article>
+    <article id="recipe-black_dye-2" class="recipe-card" data-type="geyser smoking" data-search="black dye minecraft:black_dye geyser smoking white dye black dye">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:black_dye">Black Dye</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">geyser smoking</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:white_dye" title="White Dye (minecraft:white_dye)"><img class="mc-icon-sm" src="../assets/icons/minecraft/white_dye.png" alt="" loading="lazy"><span>White Dye</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:black_dye" title="Black Dye (minecraft:black_dye)"><img class="mc-icon-sm" src="../assets/icons/minecraft/black_dye.png" alt="" loading="lazy"><span>Black Dye</span></span>
+        </div>
+    </article>
+    <article id="recipe-voidstone" class="recipe-card" data-type="geyser smoking" data-search="ヴォイドストーン eternal_starlight:voidstone geyser smoking グリムストーン ヴォイドストーン ×2">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="eternal_starlight:voidstone">ヴォイドストーン ×2</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">geyser smoking</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:grimstone" title="グリムストーン (eternal_starlight:grimstone)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/grimstone.png" alt="" loading="lazy"><span>グリムストーン</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="eternal_starlight:voidstone" title="ヴォイドストーン ×2 (eternal_starlight:voidstone)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/voidstone.png" alt="" loading="lazy"><span>ヴォイドストーン ×2</span></span>
+        </div>
+    </article>
+    <article id="recipe-wither_skeleton_skull" class="recipe-card" data-type="geyser smoking" data-search="wither skeleton skull minecraft:wither_skeleton_skull geyser smoking skeleton skull wither skeleton skull">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:wither_skeleton_skull">Wither Skeleton Skull</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">geyser smoking</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:skeleton_skull" title="Skeleton Skull (minecraft:skeleton_skull)"><img class="mc-icon-sm" src="../assets/icons/minecraft/skeleton_skull.png" alt="" loading="lazy"><span>Skeleton Skull</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:wither_skeleton_skull" title="Wither Skeleton Skull (minecraft:wither_skeleton_skull)"><img class="mc-icon-sm" src="../assets/icons/minecraft/wither_skeleton_skull.png" alt="" loading="lazy"><span>Wither Skeleton Skull</span></span>
+        </div>
+    </article>
+    <article id="recipe-torch-2" class="recipe-card" data-type="tool modification" data-search="松明 minecraft:torch tool modification 棒 硝石のマッチ箱 松明 ×4">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:torch">松明 ×4</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">tool modification</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:stick" title="棒 (minecraft:stick)"><img class="mc-icon-sm" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span>棒</span></span><span class="item-pill" data-item-id="eternal_starlight:saltpeter_matchbox" title="硝石のマッチ箱 (eternal_starlight:saltpeter_matchbox)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/saltpeter_matchbox.png" alt="" loading="lazy"><span>硝石のマッチ箱</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:torch" title="松明 ×4 (minecraft:torch)"><img class="mc-icon-sm" src="../assets/icons/minecraft/torch.png" alt="" loading="lazy"><span>松明 ×4</span></span>
+        </div>
+    </article>
+    <article id="recipe-blooming_armor_trim_smithing_template" class="recipe-card" data-type="tool modification" data-search="鍛冶型 eternal_starlight:blooming_armor_trim_smithing_template tool modification 鍛冶型 ハサミ 鍛冶型">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="eternal_starlight:blooming_armor_trim_smithing_template">鍛冶型</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">tool modification</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:twining_armor_trim_smithing_template" title="鍛冶型 (eternal_starlight:twining_armor_trim_smithing_template)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/twining_armor_trim_smithing_template.png" alt="" loading="lazy"><span>鍛冶型</span></span><span class="item-pill" data-item-id="minecraft:shears" title="ハサミ (minecraft:shears)"><img class="mc-icon-sm" src="../assets/icons/minecraft/shears.png" alt="" loading="lazy"><span>ハサミ</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="eternal_starlight:blooming_armor_trim_smithing_template" title="鍛冶型 (eternal_starlight:blooming_armor_trim_smithing_template)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/blooming_armor_trim_smithing_template.png" alt="" loading="lazy"><span>鍛冶型</span></span>
+        </div>
+    </article>
+    <article id="recipe-redstone" class="recipe-card" data-type="溶鉱炉" data-search="レッドストーンダスト minecraft:redstone 溶鉱炉 永久凍土レッドストーン鉱石 レッドストーンダスト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:redstone">レッドストーンダスト</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">溶鉱炉</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:eternal_ice_redstone_ore" title="永久凍土レッドストーン鉱石 (eternal_starlight:eternal_ice_redstone_ore)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/eternal_ice_redstone_ore.png" alt="" loading="lazy"><span>永久凍土レッドストーン鉱石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:redstone" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーンダスト</span></span>
+        </div>
+    </article>
+    <article id="recipe-redstone-2" class="recipe-card" data-type="溶鉱炉" data-search="レッドストーンダスト minecraft:redstone 溶鉱炉 グリムレッドストーン鉱石 レッドストーンダスト">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="minecraft:redstone">レッドストーンダスト</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">溶鉱炉</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:grimstone_redstone_ore" title="グリムレッドストーン鉱石 (eternal_starlight:grimstone_redstone_ore)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/grimstone_redstone_ore.png" alt="" loading="lazy"><span>グリムレッドストーン鉱石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="minecraft:redstone" title="レッドストーンダスト (minecraft:redstone)"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーンダスト</span></span>
+        </div>
+    </article>
+    <article id="recipe-malarite" class="recipe-card" data-type="溶鉱炉" data-search="瘴紫石 eternal_starlight:malarite 溶鉱炉 グリム瘴紫石鉱石 瘴紫石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="eternal_starlight:malarite">瘴紫石</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">溶鉱炉</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:grimstone_malarite_ore" title="グリム瘴紫石鉱石 (eternal_starlight:grimstone_malarite_ore)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/grimstone_malarite_ore.png" alt="" loading="lazy"><span>グリム瘴紫石鉱石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="eternal_starlight:malarite" title="瘴紫石 (eternal_starlight:malarite)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/malarite.png" alt="" loading="lazy"><span>瘴紫石</span></span>
+        </div>
+    </article>
+    <article id="recipe-malarite-2" class="recipe-card" data-type="溶鉱炉" data-search="瘴紫石 eternal_starlight:malarite 溶鉱炉 夕暮れの泥瘴紫石鉱石 瘴紫石">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="eternal_starlight:malarite">瘴紫石</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">溶鉱炉</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:nightfall_mud_malarite_ore" title="夕暮れの泥瘴紫石鉱石 (eternal_starlight:nightfall_mud_malarite_ore)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/nightfall_mud_malarite_ore.png" alt="" loading="lazy"><span>夕暮れの泥瘴紫石鉱石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="eternal_starlight:malarite" title="瘴紫石 (eternal_starlight:malarite)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/malarite.png" alt="" loading="lazy"><span>瘴紫石</span></span>
+        </div>
+    </article>
+    <article id="recipe-starcore" class="recipe-card" data-type="溶鉱炉" data-search="星核 eternal_starlight:starcore 溶鉱炉 永久凍土星核鉱石 星核">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="eternal_starlight:starcore">星核</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">溶鉱炉</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:eternal_ice_starcore_ore" title="永久凍土星核鉱石 (eternal_starlight:eternal_ice_starcore_ore)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/eternal_ice_starcore_ore.png" alt="" loading="lazy"><span>永久凍土星核鉱石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="eternal_starlight:starcore" title="星核 (eternal_starlight:starcore)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/starcore.png" alt="" loading="lazy"><span>星核</span></span>
+        </div>
+    </article>
+    <article id="recipe-starcore-2" class="recipe-card" data-type="溶鉱炉" data-search="星核 eternal_starlight:starcore 溶鉱炉 グリム星核鉱石 星核">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="eternal_starlight:starcore">星核</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">溶鉱炉</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:grimstone_starcore_ore" title="グリム星核鉱石 (eternal_starlight:grimstone_starcore_ore)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/grimstone_starcore_ore.png" alt="" loading="lazy"><span>グリム星核鉱石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="eternal_starlight:starcore" title="星核 (eternal_starlight:starcore)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/starcore.png" alt="" loading="lazy"><span>星核</span></span>
+        </div>
+    </article>
+    <article id="recipe-flowglaze" class="recipe-card" data-type="溶鉱炉" data-search="流璃 eternal_starlight:flowglaze 溶鉱炉 流璃の原石 流璃">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="eternal_starlight:flowglaze">流璃</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">溶鉱炉</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:raw_flowglaze" title="流璃の原石 (eternal_starlight:raw_flowglaze)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/raw_flowglaze.png" alt="" loading="lazy"><span>流璃の原石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="eternal_starlight:flowglaze" title="流璃 (eternal_starlight:flowglaze)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/flowglaze.png" alt="" loading="lazy"><span>流璃</span></span>
+        </div>
+    </article>
+    <article id="recipe-glacite_shard" class="recipe-card" data-type="溶鉱炉" data-search="永凍石の欠片 eternal_starlight:glacite_shard 溶鉱炉 永凍石 永凍石の欠片">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="eternal_starlight:glacite_shard">永凍石の欠片</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">溶鉱炉</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:glacite" title="永凍石 (eternal_starlight:glacite)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/glacite.png" alt="" loading="lazy"><span>永凍石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="eternal_starlight:glacite_shard" title="永凍石の欠片 (eternal_starlight:glacite_shard)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/glacite_shard.png" alt="" loading="lazy"><span>永凍石の欠片</span></span>
+        </div>
+    </article>
+    <article id="recipe-starlit_diamond" class="recipe-card" data-type="溶鉱炉" data-search="星明りのダイヤモンド eternal_starlight:starlit_diamond 溶鉱炉 永久凍土星明りのダイヤモンド鉱石 星明りのダイヤモンド">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="eternal_starlight:starlit_diamond">星明りのダイヤモンド</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">溶鉱炉</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:eternal_ice_starlit_diamond_ore" title="永久凍土星明りのダイヤモンド鉱石 (eternal_starlight:eternal_ice_starlit_diamond_ore)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/eternal_ice_starlit_diamond_ore.png" alt="" loading="lazy"><span>永久凍土星明りのダイヤモンド鉱石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="eternal_starlight:starlit_diamond" title="星明りのダイヤモンド (eternal_starlight:starlit_diamond)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/starlit_diamond.png" alt="" loading="lazy"><span>星明りのダイヤモンド</span></span>
+        </div>
+    </article>
+    <article id="recipe-starlit_diamond-2" class="recipe-card" data-type="溶鉱炉" data-search="星明りのダイヤモンド eternal_starlight:starlit_diamond 溶鉱炉 グリム星明りのダイヤモンド鉱石 星明りのダイヤモンド">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="eternal_starlight:starlit_diamond">星明りのダイヤモンド</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">溶鉱炉</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:grimstone_starlit_diamond_ore" title="グリム星明りのダイヤモンド鉱石 (eternal_starlight:grimstone_starlit_diamond_ore)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/grimstone_starlit_diamond_ore.png" alt="" loading="lazy"><span>グリム星明りのダイヤモンド鉱石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="eternal_starlight:starlit_diamond" title="星明りのダイヤモンド (eternal_starlight:starlit_diamond)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/starlit_diamond.png" alt="" loading="lazy"><span>星明りのダイヤモンド</span></span>
+        </div>
+    </article>
+    <article id="recipe-aethersent_ingot" class="recipe-card" data-type="溶鉱炉" data-search="エーテルセントインゴット eternal_starlight:aethersent_ingot 溶鉱炉 エーテルセントの原石 エーテルセントインゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="eternal_starlight:aethersent_ingot">エーテルセントインゴット</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">溶鉱炉</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="eternal_starlight:raw_aethersent" title="エーテルセントの原石 (eternal_starlight:raw_aethersent)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/raw_aethersent.png" alt="" loading="lazy"><span>エーテルセントの原石</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="eternal_starlight:aethersent_ingot" title="エーテルセントインゴット (eternal_starlight:aethersent_ingot)"><img class="mc-icon-sm" src="../assets/icons/eternal_starlight/aethersent_ingot.png" alt="" loading="lazy"><span>エーテルセントインゴット</span></span>
+        </div>
+    </article></div>
     
         <h2 id="sec-related" class="section-title">同じカテゴリの関連MOD</h2>
         <div class="filter-chips"><a class="mod-link-tag" href="woodwevegot.html">All the Wood We&#x27;ve Got →</a><a class="mod-link-tag" href="biolith.html">Biolith →</a><a class="mod-link-tag" href="crystal_chronicles.html">CrystalChronicles →</a><a class="mod-link-tag" href="desert_oasis.html">Desert Oasis →</a><a class="mod-link-tag" href="hopo.html">HopoBetterMineshaft →</a><a class="mod-link-tag" href="hoporp.html">HopoBetterRuinedPortals →</a><a class="mod-link-tag" href="hopour.html">HopoBetterUnderwaterRuins →</a><a class="mod-link-tag" href="jamd.html">Just Another Mining Dimension →</a><a class="mod-link-tag" href="javd.html">Just Another Void Dimension →</a><a class="mod-link-tag" href="lithostitched.html">Lithostitched →</a><a class="mod-link-tag" href="lootintegration_townsandtowers.html">lootintegration_townsandtowers mod →</a><a class="mod-link-tag" href="lootintegration_wda.html">lootintegration_wda mod →</a></div>
@@ -75,6 +1073,7 @@
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
+  <script src="../assets/recipe-links.js" defer></script>
   <script src="../assets/app.js" defer></script>
 </body>
 </html>

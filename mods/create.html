@@ -79,32 +79,74 @@
           <input id="recipe-search" class="search-input" type="search" aria-label="抽出済みレシピを検索" placeholder="抽出済み 80 件から検索（スペース区切りAND検索可：例 鉄 インゴット）…">
           <span class="stat-pill" aria-live="polite">表示中：<strong id="recipe-visible-count">80</strong> 件</span>
         </div>
-        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="作業台（定形）" aria-pressed="false">作業台（定形） (13)</button><button class="chip type-chip" data-type="作業台（不定形）" aria-pressed="false">作業台（不定形） (13)</button><button class="chip type-chip" data-type="Create: ミキサー" aria-pressed="false">Create: ミキサー (13)</button><button class="chip type-chip" data-type="Create: プレス機" aria-pressed="false">Create: プレス機 (13)</button><button class="chip type-chip" data-type="Create: デプロイヤー" aria-pressed="false">Create: デプロイヤー (13)</button><button class="chip type-chip" data-type="Create: 圧縮（プレス＋鉢）" aria-pressed="false">Create: 圧縮（プレス＋鉢） (7)</button><button class="chip type-chip" data-type="鍛冶台（強化）" aria-pressed="false">鍛冶台（強化） (6)</button><button class="chip type-chip" data-type="Create: 粉砕ホイール" aria-pressed="false">Create: 粉砕ホイール (2)</button></div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="作業台（定形）" aria-pressed="false">作業台（定形） (16)</button><button class="chip type-chip" data-type="作業台（不定形）" aria-pressed="false">作業台（不定形） (16)</button><button class="chip type-chip" data-type="Create: プレス機" aria-pressed="false">Create: プレス機 (16)</button><button class="chip type-chip" data-type="Create: ミキサー" aria-pressed="false">Create: ミキサー (14)</button><button class="chip type-chip" data-type="Create: デプロイヤー" aria-pressed="false">Create: デプロイヤー (8)</button><button class="chip type-chip" data-type="鍛冶台（強化）" aria-pressed="false">鍛冶台（強化） (6)</button><button class="chip type-chip" data-type="Create: メカニカルクラフター" aria-pressed="false">Create: メカニカルクラフター (4)</button></div>
         <div id="recipe-grid" class="recipe-grid">
-    <article id="recipe-controller_rail" class="recipe-card" data-type="作業台（定形）" data-search="コントローラーレール create:controller_rail 作業台（定形） 金インゴット 金インゴット 金インゴット 棒 金インゴット 金インゴット 電子管 金インゴット">
+    <article id="recipe-water_wheel" class="recipe-card" data-type="作業台（定形）" data-search="水車 create:water_wheel 作業台（定形） 任意の板材 任意の板材 任意の板材 任意の板材 シャフト 任意の板材 任意の板材 任意の板材 任意の板材">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="create:controller_rail">コントローラーレール ×6</span>
-        <span class="badge">作業台（定形）</span>
+        <span class="recipe-result-name" title="create:water_wheel">水車</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot empty"></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="電子管 (create:electron_tube)"><img class="mc-icon" src="../assets/icons/create/electron_tube.png" alt="" loading="lazy"><span class="slot-label">電子管</span></div><div class="slot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="create:shaft" title="シャフト (create:shaft)"><img class="mc-icon" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span class="slot-label">シャフト</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="コントローラーレール ×6 (create:controller_rail)">
+          <div class="slot output" data-item-id="create:water_wheel" title="水車 (create:water_wheel)">
+            <img class="mc-icon" src="../assets/icons/create/water_wheel.png" alt="" loading="lazy"><span class="slot-label">水車</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-controller_rail" class="recipe-card" data-type="作業台（定形）" data-search="コントローラーレール create:controller_rail 作業台（定形） 金インゴット 金インゴット 金インゴット 棒 金インゴット 金インゴット 電子管 金インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="create:controller_rail">コントローラーレール ×6</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:gold_ingot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:gold_ingot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" data-item-id="minecraft:gold_ingot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" data-item-id="minecraft:stick" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" data-item-id="minecraft:gold_ingot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" data-item-id="minecraft:gold_ingot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" data-item-id="create:electron_tube" title="電子管 (create:electron_tube)"><img class="mc-icon" src="../assets/icons/create/electron_tube.png" alt="" loading="lazy"><span class="slot-label">電子管</span></div><div class="slot" data-item-id="minecraft:gold_ingot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="create:controller_rail" title="コントローラーレール ×6 (create:controller_rail)">
             <img class="mc-icon" src="../assets/icons/create/controller_rail.png" alt="" loading="lazy"><span class="slot-label">コントローラーレール ×6</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-mechanical_press" class="recipe-card" data-type="作業台（定形）" data-search="メカニカルプレス create:mechanical_press 作業台（定形） シャフト 安山岩ケーシング 鉄ブロック 等">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="create:mechanical_press">メカニカルプレス</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="create:shaft" title="シャフト (create:shaft)"><img class="mc-icon" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span class="slot-label">シャフト</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="create:andesite_casing" title="安山岩ケーシング (create:andesite_casing)"><img class="mc-icon" src="../assets/icons/create/andesite_casing.png" alt="" loading="lazy"><span class="slot-label">安山岩ケーシング</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:iron_block" title="鉄ブロック 等 (#c:storage_blocks/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_block.png" alt="" loading="lazy"><span class="slot-label">鉄ブロック 等</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="create:mechanical_press" title="メカニカルプレス (create:mechanical_press)">
+            <img class="mc-icon" src="../assets/icons/create/mechanical_press.png" alt="" loading="lazy"><span class="slot-label">メカニカルプレス</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-large_water_wheel" class="recipe-card" data-type="作業台（定形）" data-search="大きな水車 create:large_water_wheel 作業台（定形） 任意の板材 任意の板材 任意の板材 任意の板材 水車 任意の板材 任意の板材 任意の板材 任意の板材">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="create:large_water_wheel">大きな水車</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="create:water_wheel" title="水車 (create:water_wheel)"><img class="mc-icon" src="../assets/icons/create/water_wheel.png" alt="" loading="lazy"><span class="slot-label">水車</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="create:large_water_wheel" title="大きな水車 (create:large_water_wheel)">
+            <img class="mc-icon" src="../assets/icons/create/large_water_wheel.png" alt="" loading="lazy"><span class="slot-label">大きな水車</span>
           </div>
         </div>
     </article>
     <article id="recipe-linked_controller" class="recipe-card" data-type="作業台（定形）" data-search="リンクコントローラー create:linked_controller 作業台（定形） oak button 等 oak button 等 oak button 等 レッドストーンリンク oak button 等 oak button 等 oak button 等">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:linked_controller">リンクコントローラー</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="Oak Button 等 (#minecraft:wooden_buttons)"><img class="mc-icon" src="../assets/icons/minecraft/oak_button.png" alt="" loading="lazy"><span class="slot-label">Oak Button 等</span></div><div class="slot" title="Oak Button 等 (#minecraft:wooden_buttons)"><img class="mc-icon" src="../assets/icons/minecraft/oak_button.png" alt="" loading="lazy"><span class="slot-label">Oak Button 等</span></div><div class="slot" title="Oak Button 等 (#minecraft:wooden_buttons)"><img class="mc-icon" src="../assets/icons/minecraft/oak_button.png" alt="" loading="lazy"><span class="slot-label">Oak Button 等</span></div><div class="slot empty"></div><div class="slot" title="レッドストーンリンク (create:redstone_link)"><img class="mc-icon" src="../assets/icons/create/redstone_link.png" alt="" loading="lazy"><span class="slot-label">レッドストーンリンク</span></div><div class="slot empty"></div><div class="slot" title="Oak Button 等 (#minecraft:wooden_buttons)"><img class="mc-icon" src="../assets/icons/minecraft/oak_button.png" alt="" loading="lazy"><span class="slot-label">Oak Button 等</span></div><div class="slot" title="Oak Button 等 (#minecraft:wooden_buttons)"><img class="mc-icon" src="../assets/icons/minecraft/oak_button.png" alt="" loading="lazy"><span class="slot-label">Oak Button 等</span></div><div class="slot" title="Oak Button 等 (#minecraft:wooden_buttons)"><img class="mc-icon" src="../assets/icons/minecraft/oak_button.png" alt="" loading="lazy"><span class="slot-label">Oak Button 等</span></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:oak_button" title="Oak Button 等 (#minecraft:wooden_buttons)"><img class="mc-icon" src="../assets/icons/minecraft/oak_button.png" alt="" loading="lazy"><span class="slot-label">Oak Button 等</span></div><div class="slot" data-item-id="minecraft:oak_button" title="Oak Button 等 (#minecraft:wooden_buttons)"><img class="mc-icon" src="../assets/icons/minecraft/oak_button.png" alt="" loading="lazy"><span class="slot-label">Oak Button 等</span></div><div class="slot" data-item-id="minecraft:oak_button" title="Oak Button 等 (#minecraft:wooden_buttons)"><img class="mc-icon" src="../assets/icons/minecraft/oak_button.png" alt="" loading="lazy"><span class="slot-label">Oak Button 等</span></div><div class="slot empty"></div><div class="slot" data-item-id="create:redstone_link" title="レッドストーンリンク (create:redstone_link)"><img class="mc-icon" src="../assets/icons/create/redstone_link.png" alt="" loading="lazy"><span class="slot-label">レッドストーンリンク</span></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:oak_button" title="Oak Button 等 (#minecraft:wooden_buttons)"><img class="mc-icon" src="../assets/icons/minecraft/oak_button.png" alt="" loading="lazy"><span class="slot-label">Oak Button 等</span></div><div class="slot" data-item-id="minecraft:oak_button" title="Oak Button 等 (#minecraft:wooden_buttons)"><img class="mc-icon" src="../assets/icons/minecraft/oak_button.png" alt="" loading="lazy"><span class="slot-label">Oak Button 等</span></div><div class="slot" data-item-id="minecraft:oak_button" title="Oak Button 等 (#minecraft:wooden_buttons)"><img class="mc-icon" src="../assets/icons/minecraft/oak_button.png" alt="" loading="lazy"><span class="slot-label">Oak Button 等</span></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="リンクコントローラー (create:linked_controller)">
+          <div class="slot output" data-item-id="create:linked_controller" title="リンクコントローラー (create:linked_controller)">
             <img class="mc-icon" src="../assets/icons/create/linked_controller.png" alt="" loading="lazy"><span class="slot-label">リンクコントローラー</span>
           </div>
         </div>
@@ -112,13 +154,13 @@
     <article id="recipe-rotation_speed_controller" class="recipe-card" data-type="作業台（定形）" data-search="回転速度コントローラー create:rotation_speed_controller 作業台（定形） 精密機構 真鍮ケーシング">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:rotation_speed_controller">回転速度コントローラー</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="精密機構 (create:precision_mechanism)"><img class="mc-icon" src="../assets/icons/create/precision_mechanism.png" alt="" loading="lazy"><span class="slot-label">精密機構</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="真鍮ケーシング (create:brass_casing)"><img class="mc-icon" src="../assets/icons/create/brass_casing.png" alt="" loading="lazy"><span class="slot-label">真鍮ケーシング</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="create:precision_mechanism" title="精密機構 (create:precision_mechanism)"><img class="mc-icon" src="../assets/icons/create/precision_mechanism.png" alt="" loading="lazy"><span class="slot-label">精密機構</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="create:brass_casing" title="真鍮ケーシング (create:brass_casing)"><img class="mc-icon" src="../assets/icons/create/brass_casing.png" alt="" loading="lazy"><span class="slot-label">真鍮ケーシング</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="回転速度コントローラー (create:rotation_speed_controller)">
+          <div class="slot output" data-item-id="create:rotation_speed_controller" title="回転速度コントローラー (create:rotation_speed_controller)">
             <img class="mc-icon" src="../assets/icons/create/rotation_speed_controller.png" alt="" loading="lazy"><span class="slot-label">回転速度コントローラー</span>
           </div>
         </div>
@@ -126,13 +168,13 @@
     <article id="recipe-basin" class="recipe-card" data-type="作業台（定形）" data-search="鉢 create:basin 作業台（定形） 安山岩合金 安山岩合金 安山岩合金 安山岩合金 安山岩合金">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:basin">鉢</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot empty"></div><div class="slot" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="create:andesite_alloy" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot empty"></div><div class="slot" data-item-id="create:andesite_alloy" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot" data-item-id="create:andesite_alloy" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot" data-item-id="create:andesite_alloy" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot" data-item-id="create:andesite_alloy" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="鉢 (create:basin)">
+          <div class="slot output" data-item-id="create:basin" title="鉢 (create:basin)">
             <img class="mc-icon" src="../assets/icons/create/basin.png" alt="" loading="lazy"><span class="slot-label">鉢</span>
           </div>
         </div>
@@ -140,13 +182,13 @@
     <article id="recipe-chute" class="recipe-card" data-type="作業台（定形）" data-search="シュート create:chute 作業台（定形） 鉄板 鉄インゴット 鉄板">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:chute">シュート ×4</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="鉄板 (#c:plates/iron)"><img class="mc-icon" src="../assets/icons/create/iron_sheet.png" alt="" loading="lazy"><span class="slot-label">鉄板</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="鉄板 (#c:plates/iron)"><img class="mc-icon" src="../assets/icons/create/iron_sheet.png" alt="" loading="lazy"><span class="slot-label">鉄板</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="create:iron_sheet" title="鉄板 (#c:plates/iron)"><img class="mc-icon" src="../assets/icons/create/iron_sheet.png" alt="" loading="lazy"><span class="slot-label">鉄板</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="create:iron_sheet" title="鉄板 (#c:plates/iron)"><img class="mc-icon" src="../assets/icons/create/iron_sheet.png" alt="" loading="lazy"><span class="slot-label">鉄板</span></div><div class="slot empty"></div><div class="slot empty"></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="シュート ×4 (create:chute)">
+          <div class="slot output" data-item-id="create:chute" title="シュート ×4 (create:chute)">
             <img class="mc-icon" src="../assets/icons/create/chute.png" alt="" loading="lazy"><span class="slot-label">シュート ×4</span>
           </div>
         </div>
@@ -154,13 +196,13 @@
     <article id="recipe-shaft" class="recipe-card" data-type="作業台（定形）" data-search="シャフト create:shaft 作業台（定形） 安山岩合金 安山岩合金">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:shaft">シャフト ×8</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="create:andesite_alloy" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="create:andesite_alloy" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="シャフト ×8 (create:shaft)">
+          <div class="slot output" data-item-id="create:shaft" title="シャフト ×8 (create:shaft)">
             <img class="mc-icon" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span class="slot-label">シャフト ×8</span>
           </div>
         </div>
@@ -168,13 +210,13 @@
     <article id="recipe-spout" class="recipe-card" data-type="作業台（定形）" data-search="アイテム注液口 create:spout 作業台（定形） 銅ケーシング 乾燥したコンブ">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:spout">アイテム注液口</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="銅ケーシング (create:copper_casing)"><img class="mc-icon" src="../assets/icons/create/copper_casing.png" alt="" loading="lazy"><span class="slot-label">銅ケーシング</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="乾燥したコンブ (minecraft:dried_kelp)"><img class="mc-icon" src="../assets/icons/minecraft/dried_kelp.png" alt="" loading="lazy"><span class="slot-label">乾燥したコンブ</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="create:copper_casing" title="銅ケーシング (create:copper_casing)"><img class="mc-icon" src="../assets/icons/create/copper_casing.png" alt="" loading="lazy"><span class="slot-label">銅ケーシング</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:dried_kelp" title="乾燥したコンブ (minecraft:dried_kelp)"><img class="mc-icon" src="../assets/icons/minecraft/dried_kelp.png" alt="" loading="lazy"><span class="slot-label">乾燥したコンブ</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="アイテム注液口 (create:spout)">
+          <div class="slot output" data-item-id="create:spout" title="アイテム注液口 (create:spout)">
             <img class="mc-icon" src="../assets/icons/create/spout.png" alt="" loading="lazy"><span class="slot-label">アイテム注液口</span>
           </div>
         </div>
@@ -182,13 +224,13 @@
     <article id="recipe-whisk" class="recipe-card" data-type="作業台（定形）" data-search="泡立て器 create:whisk 作業台（定形） 安山岩合金 鉄板 安山岩合金 鉄板 鉄板 鉄板 鉄板">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:whisk">泡立て器</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot empty"></div><div class="slot" title="鉄板 (#c:plates/iron)"><img class="mc-icon" src="../assets/icons/create/iron_sheet.png" alt="" loading="lazy"><span class="slot-label">鉄板</span></div><div class="slot" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot" title="鉄板 (#c:plates/iron)"><img class="mc-icon" src="../assets/icons/create/iron_sheet.png" alt="" loading="lazy"><span class="slot-label">鉄板</span></div><div class="slot" title="鉄板 (#c:plates/iron)"><img class="mc-icon" src="../assets/icons/create/iron_sheet.png" alt="" loading="lazy"><span class="slot-label">鉄板</span></div><div class="slot" title="鉄板 (#c:plates/iron)"><img class="mc-icon" src="../assets/icons/create/iron_sheet.png" alt="" loading="lazy"><span class="slot-label">鉄板</span></div><div class="slot" title="鉄板 (#c:plates/iron)"><img class="mc-icon" src="../assets/icons/create/iron_sheet.png" alt="" loading="lazy"><span class="slot-label">鉄板</span></div></div>
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" data-item-id="create:andesite_alloy" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot empty"></div><div class="slot" data-item-id="create:iron_sheet" title="鉄板 (#c:plates/iron)"><img class="mc-icon" src="../assets/icons/create/iron_sheet.png" alt="" loading="lazy"><span class="slot-label">鉄板</span></div><div class="slot" data-item-id="create:andesite_alloy" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot" data-item-id="create:iron_sheet" title="鉄板 (#c:plates/iron)"><img class="mc-icon" src="../assets/icons/create/iron_sheet.png" alt="" loading="lazy"><span class="slot-label">鉄板</span></div><div class="slot" data-item-id="create:iron_sheet" title="鉄板 (#c:plates/iron)"><img class="mc-icon" src="../assets/icons/create/iron_sheet.png" alt="" loading="lazy"><span class="slot-label">鉄板</span></div><div class="slot" data-item-id="create:iron_sheet" title="鉄板 (#c:plates/iron)"><img class="mc-icon" src="../assets/icons/create/iron_sheet.png" alt="" loading="lazy"><span class="slot-label">鉄板</span></div><div class="slot" data-item-id="create:iron_sheet" title="鉄板 (#c:plates/iron)"><img class="mc-icon" src="../assets/icons/create/iron_sheet.png" alt="" loading="lazy"><span class="slot-label">鉄板</span></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="泡立て器 (create:whisk)">
+          <div class="slot output" data-item-id="create:whisk" title="泡立て器 (create:whisk)">
             <img class="mc-icon" src="../assets/icons/create/whisk.png" alt="" loading="lazy"><span class="slot-label">泡立て器</span>
           </div>
         </div>
@@ -196,13 +238,13 @@
     <article id="recipe-filter" class="recipe-card" data-type="作業台（定形）" data-search="リストフィルター create:filter 作業台（定形） 鉄塊 任意の羊毛 鉄塊">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:filter">リストフィルター</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" title="任意の羊毛 (#minecraft:wool)"><img class="mc-icon" src="../assets/icons/minecraft/white_wool.png" alt="" loading="lazy"><span class="slot-label">任意の羊毛</span></div><div class="slot" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:iron_nugget" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot" data-item-id="minecraft:white_wool" title="任意の羊毛 (#minecraft:wool)"><img class="mc-icon" src="../assets/icons/minecraft/white_wool.png" alt="" loading="lazy"><span class="slot-label">任意の羊毛</span></div><div class="slot" data-item-id="minecraft:iron_nugget" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span class="slot-label">鉄塊</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="リストフィルター (create:filter)">
+          <div class="slot output" data-item-id="create:filter" title="リストフィルター (create:filter)">
             <img class="mc-icon" src="../assets/icons/create/filter.png" alt="" loading="lazy"><span class="slot-label">リストフィルター</span>
           </div>
         </div>
@@ -210,13 +252,13 @@
     <article id="recipe-nozzle" class="recipe-card" data-type="作業台（定形）" data-search="ノズル create:nozzle 作業台（定形） 安山岩合金 任意の羊毛 安山岩合金 安山岩合金 安山岩合金">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:nozzle">ノズル</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="任意の羊毛 (#minecraft:wool)"><img class="mc-icon" src="../assets/icons/minecraft/white_wool.png" alt="" loading="lazy"><span class="slot-label">任意の羊毛</span></div><div class="slot empty"></div><div class="slot" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div></div>
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" data-item-id="create:andesite_alloy" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:white_wool" title="任意の羊毛 (#minecraft:wool)"><img class="mc-icon" src="../assets/icons/minecraft/white_wool.png" alt="" loading="lazy"><span class="slot-label">任意の羊毛</span></div><div class="slot empty"></div><div class="slot" data-item-id="create:andesite_alloy" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot" data-item-id="create:andesite_alloy" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot" data-item-id="create:andesite_alloy" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="ノズル (create:nozzle)">
+          <div class="slot output" data-item-id="create:nozzle" title="ノズル (create:nozzle)">
             <img class="mc-icon" src="../assets/icons/create/nozzle.png" alt="" loading="lazy"><span class="slot-label">ノズル</span>
           </div>
         </div>
@@ -224,13 +266,13 @@
     <article id="recipe-wrench" class="recipe-card" data-type="作業台（定形）" data-search="レンチ create:wrench 作業台（定形） 金板 金板 金板 歯車 棒">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:wrench">レンチ</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot" title="金板 (#c:plates/gold)"><img class="mc-icon" src="../assets/icons/create/golden_sheet.png" alt="" loading="lazy"><span class="slot-label">金板</span></div><div class="slot" title="金板 (#c:plates/gold)"><img class="mc-icon" src="../assets/icons/create/golden_sheet.png" alt="" loading="lazy"><span class="slot-label">金板</span></div><div class="slot empty"></div><div class="slot" title="金板 (#c:plates/gold)"><img class="mc-icon" src="../assets/icons/create/golden_sheet.png" alt="" loading="lazy"><span class="slot-label">金板</span></div><div class="slot" title="歯車 (create:cogwheel)"><img class="mc-icon" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span class="slot-label">歯車</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div></div>
+          <div class="craft-3x3"><div class="slot" data-item-id="create:golden_sheet" title="金板 (#c:plates/gold)"><img class="mc-icon" src="../assets/icons/create/golden_sheet.png" alt="" loading="lazy"><span class="slot-label">金板</span></div><div class="slot" data-item-id="create:golden_sheet" title="金板 (#c:plates/gold)"><img class="mc-icon" src="../assets/icons/create/golden_sheet.png" alt="" loading="lazy"><span class="slot-label">金板</span></div><div class="slot empty"></div><div class="slot" data-item-id="create:golden_sheet" title="金板 (#c:plates/gold)"><img class="mc-icon" src="../assets/icons/create/golden_sheet.png" alt="" loading="lazy"><span class="slot-label">金板</span></div><div class="slot" data-item-id="create:cogwheel" title="歯車 (create:cogwheel)"><img class="mc-icon" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span class="slot-label">歯車</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:stick" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="レンチ (create:wrench)">
+          <div class="slot output" data-item-id="create:wrench" title="レンチ (create:wrench)">
             <img class="mc-icon" src="../assets/icons/create/wrench.png" alt="" loading="lazy"><span class="slot-label">レンチ</span>
           </div>
         </div>
@@ -238,13 +280,13 @@
     <article id="recipe-gearbox" class="recipe-card" data-type="作業台（定形）" data-search="ギアボックス create:gearbox 作業台（定形） 歯車 歯車 安山岩ケーシング 歯車 歯車">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:gearbox">ギアボックス</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="歯車 (create:cogwheel)"><img class="mc-icon" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span class="slot-label">歯車</span></div><div class="slot empty"></div><div class="slot" title="歯車 (create:cogwheel)"><img class="mc-icon" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span class="slot-label">歯車</span></div><div class="slot" title="安山岩ケーシング (create:andesite_casing)"><img class="mc-icon" src="../assets/icons/create/andesite_casing.png" alt="" loading="lazy"><span class="slot-label">安山岩ケーシング</span></div><div class="slot" title="歯車 (create:cogwheel)"><img class="mc-icon" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span class="slot-label">歯車</span></div><div class="slot empty"></div><div class="slot" title="歯車 (create:cogwheel)"><img class="mc-icon" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span class="slot-label">歯車</span></div><div class="slot empty"></div></div>
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" data-item-id="create:cogwheel" title="歯車 (create:cogwheel)"><img class="mc-icon" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span class="slot-label">歯車</span></div><div class="slot empty"></div><div class="slot" data-item-id="create:cogwheel" title="歯車 (create:cogwheel)"><img class="mc-icon" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span class="slot-label">歯車</span></div><div class="slot" data-item-id="create:andesite_casing" title="安山岩ケーシング (create:andesite_casing)"><img class="mc-icon" src="../assets/icons/create/andesite_casing.png" alt="" loading="lazy"><span class="slot-label">安山岩ケーシング</span></div><div class="slot" data-item-id="create:cogwheel" title="歯車 (create:cogwheel)"><img class="mc-icon" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span class="slot-label">歯車</span></div><div class="slot empty"></div><div class="slot" data-item-id="create:cogwheel" title="歯車 (create:cogwheel)"><img class="mc-icon" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span class="slot-label">歯車</span></div><div class="slot empty"></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="ギアボックス (create:gearbox)">
+          <div class="slot output" data-item-id="create:gearbox" title="ギアボックス (create:gearbox)">
             <img class="mc-icon" src="../assets/icons/create/gearbox.png" alt="" loading="lazy"><span class="slot-label">ギアボックス</span>
           </div>
         </div>
@@ -252,819 +294,791 @@
     <article id="recipe-goggles" class="recipe-card" data-type="作業台（定形）" data-search="エンジニアのゴーグル create:goggles 作業台（定形） 糸 ガラスブロック 金板 ガラスブロック">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:goggles">エンジニアのゴーグル</span>
-        <span class="badge">作業台（定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（定形）</span></div>
       </div>
       
         <div class="recipe-body">
-          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot empty"></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" title="金板 (#c:plates/gold)"><img class="mc-icon" src="../assets/icons/create/golden_sheet.png" alt="" loading="lazy"><span class="slot-label">金板</span></div><div class="slot" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" data-item-id="minecraft:string" title="糸 (#c:strings)"><img class="mc-icon" src="../assets/icons/minecraft/string.png" alt="" loading="lazy"><span class="slot-label">糸</span></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:glass" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" data-item-id="create:golden_sheet" title="金板 (#c:plates/gold)"><img class="mc-icon" src="../assets/icons/create/golden_sheet.png" alt="" loading="lazy"><span class="slot-label">金板</span></div><div class="slot" data-item-id="minecraft:glass" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
           <div class="recipe-arrow">→</div>
-          <div class="slot output" title="エンジニアのゴーグル (create:goggles)">
+          <div class="slot output" data-item-id="create:goggles" title="エンジニアのゴーグル (create:goggles)">
             <img class="mc-icon" src="../assets/icons/create/goggles.png" alt="" loading="lazy"><span class="slot-label">エンジニアのゴーグル</span>
           </div>
         </div>
     </article>
-    <article id="recipe-depot" class="recipe-card" data-type="作業台（不定形）" data-search="デポ create:depot 作業台（不定形） 安山岩合金 安山岩ケーシング">
+    <article id="recipe-depot" class="recipe-card" data-type="作業台（不定形）" data-search="デポ create:depot 作業台（不定形） 安山岩合金 安山岩ケーシング デポ">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:depot">デポ</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create:andesite_alloy"><img class="mc-icon-sm" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span>安山岩合金</span></span><span class="item-pill" title="create:andesite_casing"><img class="mc-icon-sm" src="../assets/icons/create/andesite_casing.png" alt="" loading="lazy"><span>安山岩ケーシング</span></span>
+          <span class="item-pill" data-item-id="create:andesite_alloy" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon-sm" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span>安山岩合金</span></span><span class="item-pill" data-item-id="create:andesite_casing" title="安山岩ケーシング (create:andesite_casing)"><img class="mc-icon-sm" src="../assets/icons/create/andesite_casing.png" alt="" loading="lazy"><span>安山岩ケーシング</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:depot"><img class="mc-icon-sm" src="../assets/icons/create/depot.png" alt="" loading="lazy"><span>デポ</span></span>
+          <span class="item-pill out" data-item-id="create:depot" title="デポ (create:depot)"><img class="mc-icon-sm" src="../assets/icons/create/depot.png" alt="" loading="lazy"><span>デポ</span></span>
         </div>
     </article>
-    <article id="recipe-dough" class="recipe-card" data-type="作業台（不定形）" data-search="生地 create:dough 作業台（不定形） #flours/wheat 水入りバケツ">
+    <article id="recipe-dough" class="recipe-card" data-type="作業台（不定形）" data-search="生地 create:dough 作業台（不定形） 小麦粉 等 水入りバケツ 生地">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:dough">生地</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:flours/wheat"><img class="mc-icon-sm" src="../assets/icons/create/wheat_flour.png" alt="" loading="lazy"><span>#flours/wheat</span></span><span class="item-pill" title="minecraft:water_bucket"><img class="mc-icon-sm" src="../assets/icons/minecraft/water_bucket.png" alt="" loading="lazy"><span>水入りバケツ</span></span>
+          <span class="item-pill" data-item-id="create:wheat_flour" title="小麦粉 等 (#c:flours/wheat)"><img class="mc-icon-sm" src="../assets/icons/create/wheat_flour.png" alt="" loading="lazy"><span>小麦粉 等</span></span><span class="item-pill" data-item-id="minecraft:water_bucket" title="水入りバケツ (minecraft:water_bucket)"><img class="mc-icon-sm" src="../assets/icons/minecraft/water_bucket.png" alt="" loading="lazy"><span>水入りバケツ</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:dough"><img class="mc-icon-sm" src="../assets/icons/create/dough.png" alt="" loading="lazy"><span>生地</span></span>
+          <span class="item-pill out" data-item-id="create:dough" title="生地 (create:dough)"><img class="mc-icon-sm" src="../assets/icons/create/dough.png" alt="" loading="lazy"><span>生地</span></span>
         </div>
     </article>
-    <article id="recipe-clutch" class="recipe-card" data-type="作業台（不定形）" data-search="クラッチ create:clutch 作業台（不定形） 安山岩ケーシング シャフト レッドストーン">
+    <article id="recipe-clutch" class="recipe-card" data-type="作業台（不定形）" data-search="クラッチ create:clutch 作業台（不定形） 安山岩ケーシング シャフト レッドストーン クラッチ">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:clutch">クラッチ</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create:andesite_casing"><img class="mc-icon-sm" src="../assets/icons/create/andesite_casing.png" alt="" loading="lazy"><span>安山岩ケーシング</span></span><span class="item-pill" title="create:shaft"><img class="mc-icon-sm" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span>シャフト</span></span><span class="item-pill" title="#c:dusts/redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン</span></span>
+          <span class="item-pill" data-item-id="create:andesite_casing" title="安山岩ケーシング (create:andesite_casing)"><img class="mc-icon-sm" src="../assets/icons/create/andesite_casing.png" alt="" loading="lazy"><span>安山岩ケーシング</span></span><span class="item-pill" data-item-id="create:shaft" title="シャフト (create:shaft)"><img class="mc-icon-sm" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span>シャフト</span></span><span class="item-pill" data-item-id="minecraft:redstone" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:clutch"><img class="mc-icon-sm" src="../assets/icons/create/clutch.png" alt="" loading="lazy"><span>クラッチ</span></span>
+          <span class="item-pill out" data-item-id="create:clutch" title="クラッチ (create:clutch)"><img class="mc-icon-sm" src="../assets/icons/create/clutch.png" alt="" loading="lazy"><span>クラッチ</span></span>
         </div>
     </article>
-    <article id="recipe-filter-2" class="recipe-card" data-type="作業台（不定形）" data-search="リストフィルター create:filter 作業台（不定形） リストフィルター">
+    <article id="recipe-filter-2" class="recipe-card" data-type="作業台（不定形）" data-search="リストフィルター create:filter 作業台（不定形） リストフィルター リストフィルター">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:filter">リストフィルター</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create:filter"><img class="mc-icon-sm" src="../assets/icons/create/filter.png" alt="" loading="lazy"><span>リストフィルター</span></span>
+          <span class="item-pill" data-item-id="create:filter" title="リストフィルター (create:filter)"><img class="mc-icon-sm" src="../assets/icons/create/filter.png" alt="" loading="lazy"><span>リストフィルター</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:filter"><img class="mc-icon-sm" src="../assets/icons/create/filter.png" alt="" loading="lazy"><span>リストフィルター</span></span>
+          <span class="item-pill out" data-item-id="create:filter" title="リストフィルター (create:filter)"><img class="mc-icon-sm" src="../assets/icons/create/filter.png" alt="" loading="lazy"><span>リストフィルター</span></span>
         </div>
     </article>
-    <article id="recipe-gearbox-2" class="recipe-card" data-type="作業台（不定形）" data-search="ギアボックス create:gearbox 作業台（不定形） 垂直ギアボックス">
+    <article id="recipe-gearbox-2" class="recipe-card" data-type="作業台（不定形）" data-search="ギアボックス create:gearbox 作業台（不定形） 垂直ギアボックス ギアボックス">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:gearbox">ギアボックス</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create:vertical_gearbox"><img class="mc-icon-sm" src="../assets/icons/create/vertical_gearbox.png" alt="" loading="lazy"><span>垂直ギアボックス</span></span>
+          <span class="item-pill" data-item-id="create:vertical_gearbox" title="垂直ギアボックス (create:vertical_gearbox)"><img class="mc-icon-sm" src="../assets/icons/create/vertical_gearbox.png" alt="" loading="lazy"><span>垂直ギアボックス</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:gearbox"><img class="mc-icon-sm" src="../assets/icons/create/gearbox.png" alt="" loading="lazy"><span>ギアボックス</span></span>
+          <span class="item-pill out" data-item-id="create:gearbox" title="ギアボックス (create:gearbox)"><img class="mc-icon-sm" src="../assets/icons/create/gearbox.png" alt="" loading="lazy"><span>ギアボックス</span></span>
         </div>
     </article>
-    <article id="recipe-placard" class="recipe-card" data-type="作業台（不定形）" data-search="プラカード create:placard 作業台（不定形） item frame 真鍮板">
+    <article id="recipe-placard" class="recipe-card" data-type="作業台（不定形）" data-search="プラカード create:placard 作業台（不定形） item frame 真鍮板 プラカード">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:placard">プラカード</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:item_frame"><img class="mc-icon-sm" src="../assets/icons/minecraft/item_frame.png" alt="" loading="lazy"><span>Item Frame</span></span><span class="item-pill" title="#c:plates/brass"><img class="mc-icon-sm" src="../assets/icons/create/brass_sheet.png" alt="" loading="lazy"><span>真鍮板</span></span>
+          <span class="item-pill" data-item-id="minecraft:item_frame" title="Item Frame (minecraft:item_frame)"><img class="mc-icon-sm" src="../assets/icons/minecraft/item_frame.png" alt="" loading="lazy"><span>Item Frame</span></span><span class="item-pill" data-item-id="create:brass_sheet" title="真鍮板 (#c:plates/brass)"><img class="mc-icon-sm" src="../assets/icons/create/brass_sheet.png" alt="" loading="lazy"><span>真鍮板</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:placard"><img class="mc-icon-sm" src="../assets/icons/create/placard.png" alt="" loading="lazy"><span>プラカード</span></span>
+          <span class="item-pill out" data-item-id="create:placard" title="プラカード (create:placard)"><img class="mc-icon-sm" src="../assets/icons/create/placard.png" alt="" loading="lazy"><span>プラカード</span></span>
         </div>
     </article>
-    <article id="recipe-book" class="recipe-card" data-type="作業台（不定形）" data-search="本 minecraft:book 作業台（不定形） 段ボール 紙 ×3">
+    <article id="recipe-book" class="recipe-card" data-type="作業台（不定形）" data-search="本 minecraft:book 作業台（不定形） 段ボール 紙 ×3 本">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:book">本</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create:cardboard"><img class="mc-icon-sm" src="../assets/icons/create/cardboard.png" alt="" loading="lazy"><span>段ボール</span></span><span class="item-pill" title="minecraft:paper"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙 ×3</span></span>
+          <span class="item-pill" data-item-id="create:cardboard" title="段ボール (create:cardboard)"><img class="mc-icon-sm" src="../assets/icons/create/cardboard.png" alt="" loading="lazy"><span>段ボール</span></span><span class="item-pill" data-item-id="minecraft:paper" title="紙 ×3 (minecraft:paper)"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙 ×3</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:book"><img class="mc-icon-sm" src="../assets/icons/minecraft/book.png" alt="" loading="lazy"><span>本</span></span>
+          <span class="item-pill out" data-item-id="minecraft:book" title="本 (minecraft:book)"><img class="mc-icon-sm" src="../assets/icons/minecraft/book.png" alt="" loading="lazy"><span>本</span></span>
         </div>
     </article>
-    <article id="recipe-cogwheel" class="recipe-card" data-type="作業台（不定形）" data-search="歯車 create:cogwheel 作業台（不定形） シャフト 任意の板材">
+    <article id="recipe-cogwheel" class="recipe-card" data-type="作業台（不定形）" data-search="歯車 create:cogwheel 作業台（不定形） シャフト 任意の板材 歯車">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:cogwheel">歯車</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create:shaft"><img class="mc-icon-sm" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span>シャフト</span></span><span class="item-pill" title="#minecraft:planks"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span>任意の板材</span></span>
+          <span class="item-pill" data-item-id="create:shaft" title="シャフト (create:shaft)"><img class="mc-icon-sm" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span>シャフト</span></span><span class="item-pill" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span>任意の板材</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:cogwheel"><img class="mc-icon-sm" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span>歯車</span></span>
+          <span class="item-pill out" data-item-id="create:cogwheel" title="歯車 (create:cogwheel)"><img class="mc-icon-sm" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span>歯車</span></span>
         </div>
     </article>
-    <article id="recipe-packager" class="recipe-card" data-type="作業台（不定形）" data-search="梱包機 create:packager 作業台（不定形） 再梱包機">
+    <article id="recipe-packager" class="recipe-card" data-type="作業台（不定形）" data-search="梱包機 create:packager 作業台（不定形） 再梱包機 梱包機">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:packager">梱包機</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create:repackager"><img class="mc-icon-sm" src="../assets/icons/create/repackager.png" alt="" loading="lazy"><span>再梱包機</span></span>
+          <span class="item-pill" data-item-id="create:repackager" title="再梱包機 (create:repackager)"><img class="mc-icon-sm" src="../assets/icons/create/repackager.png" alt="" loading="lazy"><span>再梱包機</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:packager"><img class="mc-icon-sm" src="../assets/icons/create/packager.png" alt="" loading="lazy"><span>梱包機</span></span>
+          <span class="item-pill out" data-item-id="create:packager" title="梱包機 (create:packager)"><img class="mc-icon-sm" src="../assets/icons/create/packager.png" alt="" loading="lazy"><span>梱包機</span></span>
         </div>
     </article>
-    <article id="recipe-raw_zinc" class="recipe-card" data-type="作業台（不定形）" data-search="亜鉛の原石 create:raw_zinc 作業台（不定形） 亜鉛の原石ブロック">
+    <article id="recipe-raw_zinc" class="recipe-card" data-type="作業台（不定形）" data-search="亜鉛の原石 create:raw_zinc 作業台（不定形） 亜鉛の原石ブロック 亜鉛の原石 ×9">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:raw_zinc">亜鉛の原石 ×9</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create:raw_zinc_block"><img class="mc-icon-sm" src="../assets/icons/create/raw_zinc_block.png" alt="" loading="lazy"><span>亜鉛の原石ブロック</span></span>
+          <span class="item-pill" data-item-id="create:raw_zinc_block" title="亜鉛の原石ブロック (create:raw_zinc_block)"><img class="mc-icon-sm" src="../assets/icons/create/raw_zinc_block.png" alt="" loading="lazy"><span>亜鉛の原石ブロック</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:raw_zinc"><img class="mc-icon-sm" src="../assets/icons/create/raw_zinc.png" alt="" loading="lazy"><span>亜鉛の原石 ×9</span></span>
+          <span class="item-pill out" data-item-id="create:raw_zinc" title="亜鉛の原石 ×9 (create:raw_zinc)"><img class="mc-icon-sm" src="../assets/icons/create/raw_zinc.png" alt="" loading="lazy"><span>亜鉛の原石 ×9</span></span>
         </div>
     </article>
-    <article id="recipe-red_seat" class="recipe-card" data-type="作業台（不定形）" data-search="赤色のシート create:red_seat 作業台（不定形） #dyes/red #seats">
+    <article id="recipe-red_seat" class="recipe-card" data-type="作業台（不定形）" data-search="赤色のシート create:red_seat 作業台（不定形） flowing red dye 等 白色のシート 等 赤色のシート">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:red_seat">赤色のシート</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:dyes/red"><span>#dyes/red</span></span><span class="item-pill" title="#create:seats"><img class="mc-icon-sm" src="../assets/icons/create/white_seat.png" alt="" loading="lazy"><span>#seats</span></span>
+          <span class="item-pill" data-item-id="create_dragons_plus:flowing_red_dye" title="Flowing Red Dye 等 (#c:dyes/red)"><span>Flowing Red Dye 等</span></span><span class="item-pill" data-item-id="create:white_seat" title="白色のシート 等 (#create:seats)"><img class="mc-icon-sm" src="../assets/icons/create/white_seat.png" alt="" loading="lazy"><span>白色のシート 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:red_seat"><img class="mc-icon-sm" src="../assets/icons/create/red_seat.png" alt="" loading="lazy"><span>赤色のシート</span></span>
+          <span class="item-pill out" data-item-id="create:red_seat" title="赤色のシート (create:red_seat)"><img class="mc-icon-sm" src="../assets/icons/create/red_seat.png" alt="" loading="lazy"><span>赤色のシート</span></span>
         </div>
     </article>
-    <article id="recipe-red_seat-2" class="recipe-card" data-type="作業台（不定形）" data-search="赤色のシート create:red_seat 作業台（不定形） red wool 任意の木のハーフブロック">
+    <article id="recipe-red_seat-2" class="recipe-card" data-type="作業台（不定形）" data-search="赤色のシート create:red_seat 作業台（不定形） red wool 任意の木のハーフブロック 赤色のシート">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:red_seat">赤色のシート</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:red_wool"><img class="mc-icon-sm" src="../assets/icons/minecraft/red_wool.png" alt="" loading="lazy"><span>Red Wool</span></span><span class="item-pill" title="#minecraft:wooden_slabs"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span>任意の木のハーフブロック</span></span>
+          <span class="item-pill" data-item-id="minecraft:red_wool" title="Red Wool (minecraft:red_wool)"><img class="mc-icon-sm" src="../assets/icons/minecraft/red_wool.png" alt="" loading="lazy"><span>Red Wool</span></span><span class="item-pill" data-item-id="minecraft:oak_planks" title="任意の木のハーフブロック (#minecraft:wooden_slabs)"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span>任意の木のハーフブロック</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:red_seat"><img class="mc-icon-sm" src="../assets/icons/create/red_seat.png" alt="" loading="lazy"><span>赤色のシート</span></span>
+          <span class="item-pill out" data-item-id="create:red_seat" title="赤色のシート (create:red_seat)"><img class="mc-icon-sm" src="../assets/icons/create/red_seat.png" alt="" loading="lazy"><span>赤色のシート</span></span>
         </div>
     </article>
-    <article id="recipe-schedule" class="recipe-card" data-type="作業台（不定形）" data-search="鉄道時刻表 create:schedule 作業台（不定形） 鉄道時刻表">
+    <article id="recipe-schedule" class="recipe-card" data-type="作業台（不定形）" data-search="鉄道時刻表 create:schedule 作業台（不定形） 鉄道時刻表 鉄道時刻表">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:schedule">鉄道時刻表</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create:schedule"><img class="mc-icon-sm" src="../assets/icons/create/schedule.png" alt="" loading="lazy"><span>鉄道時刻表</span></span>
+          <span class="item-pill" data-item-id="create:schedule" title="鉄道時刻表 (create:schedule)"><img class="mc-icon-sm" src="../assets/icons/create/schedule.png" alt="" loading="lazy"><span>鉄道時刻表</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:schedule"><img class="mc-icon-sm" src="../assets/icons/create/schedule.png" alt="" loading="lazy"><span>鉄道時刻表</span></span>
+          <span class="item-pill out" data-item-id="create:schedule" title="鉄道時刻表 (create:schedule)"><img class="mc-icon-sm" src="../assets/icons/create/schedule.png" alt="" loading="lazy"><span>鉄道時刻表</span></span>
         </div>
     </article>
-    <article id="recipe-netherite_backtank" class="recipe-card" data-type="鍛冶台（強化）" data-search="ネザライトのバックタンク create:netherite_backtank 鍛冶台（強化） 銅のバックタンク #ingots/netherite netherite upgrade smithing template">
+    <article id="recipe-schedule-2" class="recipe-card" data-type="作業台（不定形）" data-search="鉄道時刻表 create:schedule 作業台（不定形） 頑丈な板 等 紙 鉄道時刻表 ×4">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="create:schedule">鉄道時刻表 ×4</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="create:sturdy_sheet" title="頑丈な板 等 (#c:plates/obsidian)"><img class="mc-icon-sm" src="../assets/icons/create/sturdy_sheet.png" alt="" loading="lazy"><span>頑丈な板 等</span></span><span class="item-pill" data-item-id="minecraft:paper" title="紙 (minecraft:paper)"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="create:schedule" title="鉄道時刻表 ×4 (create:schedule)"><img class="mc-icon-sm" src="../assets/icons/create/schedule.png" alt="" loading="lazy"><span>鉄道時刻表 ×4</span></span>
+        </div>
+    </article>
+    <article id="recipe-blue_seat" class="recipe-card" data-type="作業台（不定形）" data-search="青色のシート create:blue_seat 作業台（不定形） flowing blue dye 等 白色のシート 等 青色のシート">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="create:blue_seat">青色のシート</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="create_dragons_plus:flowing_blue_dye" title="Flowing Blue Dye 等 (#c:dyes/blue)"><span>Flowing Blue Dye 等</span></span><span class="item-pill" data-item-id="create:white_seat" title="白色のシート 等 (#create:seats)"><img class="mc-icon-sm" src="../assets/icons/create/white_seat.png" alt="" loading="lazy"><span>白色のシート 等</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="create:blue_seat" title="青色のシート (create:blue_seat)"><img class="mc-icon-sm" src="../assets/icons/create/blue_seat.png" alt="" loading="lazy"><span>青色のシート</span></span>
+        </div>
+    </article>
+    <article id="recipe-blue_seat-2" class="recipe-card" data-type="作業台（不定形）" data-search="青色のシート create:blue_seat 作業台（不定形） blue wool 任意の木のハーフブロック 青色のシート">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="create:blue_seat">青色のシート</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="minecraft:blue_wool" title="Blue Wool (minecraft:blue_wool)"><img class="mc-icon-sm" src="../assets/icons/minecraft/blue_wool.png" alt="" loading="lazy"><span>Blue Wool</span></span><span class="item-pill" data-item-id="minecraft:oak_planks" title="任意の木のハーフブロック (#minecraft:wooden_slabs)"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span>任意の木のハーフブロック</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="create:blue_seat" title="青色のシート (create:blue_seat)"><img class="mc-icon-sm" src="../assets/icons/create/blue_seat.png" alt="" loading="lazy"><span>青色のシート</span></span>
+        </div>
+    </article>
+    <article id="recipe-netherite_backtank" class="recipe-card" data-type="鍛冶台（強化）" data-search="ネザライトのバックタンク create:netherite_backtank 鍛冶台（強化） 銅のバックタンク ネザライトインゴット 等 netherite upgrade smithing template ネザライトのバックタンク">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:netherite_backtank">ネザライトのバックタンク</span>
-        <span class="badge">鍛冶台（強化）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">鍛冶台（強化）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create:copper_backtank"><img class="mc-icon-sm" src="../assets/icons/create/copper_backtank.png" alt="" loading="lazy"><span>銅のバックタンク</span></span><span class="item-pill" title="#c:ingots/netherite"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span>#ingots/netherite</span></span><span class="item-pill" title="minecraft:netherite_upgrade_smithing_template"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_upgrade_smithing_template.png" alt="" loading="lazy"><span>Netherite Upgrade Smithing Template</span></span>
+          <span class="item-pill" data-item-id="create:copper_backtank" title="銅のバックタンク (create:copper_backtank)"><img class="mc-icon-sm" src="../assets/icons/create/copper_backtank.png" alt="" loading="lazy"><span>銅のバックタンク</span></span><span class="item-pill" data-item-id="minecraft:netherite_ingot" title="ネザライトインゴット 等 (#c:ingots/netherite)"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span>ネザライトインゴット 等</span></span><span class="item-pill" data-item-id="minecraft:netherite_upgrade_smithing_template" title="Netherite Upgrade Smithing Template (minecraft:netherite_upgrade_smithing_template)"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_upgrade_smithing_template.png" alt="" loading="lazy"><span>Netherite Upgrade Smithing Template</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:netherite_backtank"><img class="mc-icon-sm" src="../assets/icons/create/netherite_backtank.png" alt="" loading="lazy"><span>ネザライトのバックタンク</span></span>
+          <span class="item-pill out" data-item-id="create:netherite_backtank" title="ネザライトのバックタンク (create:netherite_backtank)"><img class="mc-icon-sm" src="../assets/icons/create/netherite_backtank.png" alt="" loading="lazy"><span>ネザライトのバックタンク</span></span>
         </div>
     </article>
-    <article id="recipe-netherite_backtank-2" class="recipe-card" data-type="鍛冶台（強化）" data-search="ネザライトのバックタンク create:netherite_backtank 鍛冶台（強化） netherite chestplate 銅のバックタンク netherite upgrade smithing template">
+    <article id="recipe-netherite_backtank-2" class="recipe-card" data-type="鍛冶台（強化）" data-search="ネザライトのバックタンク create:netherite_backtank 鍛冶台（強化） netherite chestplate 銅のバックタンク netherite upgrade smithing template ネザライトのバックタンク">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:netherite_backtank">ネザライトのバックタンク</span>
-        <span class="badge">鍛冶台（強化）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">鍛冶台（強化）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:netherite_chestplate"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_chestplate.png" alt="" loading="lazy"><span>Netherite Chestplate</span></span><span class="item-pill" title="create:copper_backtank"><img class="mc-icon-sm" src="../assets/icons/create/copper_backtank.png" alt="" loading="lazy"><span>銅のバックタンク</span></span><span class="item-pill" title="minecraft:netherite_upgrade_smithing_template"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_upgrade_smithing_template.png" alt="" loading="lazy"><span>Netherite Upgrade Smithing Template</span></span>
+          <span class="item-pill" data-item-id="minecraft:netherite_chestplate" title="Netherite Chestplate (minecraft:netherite_chestplate)"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_chestplate.png" alt="" loading="lazy"><span>Netherite Chestplate</span></span><span class="item-pill" data-item-id="create:copper_backtank" title="銅のバックタンク (create:copper_backtank)"><img class="mc-icon-sm" src="../assets/icons/create/copper_backtank.png" alt="" loading="lazy"><span>銅のバックタンク</span></span><span class="item-pill" data-item-id="minecraft:netherite_upgrade_smithing_template" title="Netherite Upgrade Smithing Template (minecraft:netherite_upgrade_smithing_template)"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_upgrade_smithing_template.png" alt="" loading="lazy"><span>Netherite Upgrade Smithing Template</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:netherite_backtank"><img class="mc-icon-sm" src="../assets/icons/create/netherite_backtank.png" alt="" loading="lazy"><span>ネザライトのバックタンク</span></span>
+          <span class="item-pill out" data-item-id="create:netherite_backtank" title="ネザライトのバックタンク (create:netherite_backtank)"><img class="mc-icon-sm" src="../assets/icons/create/netherite_backtank.png" alt="" loading="lazy"><span>ネザライトのバックタンク</span></span>
         </div>
     </article>
-    <article id="recipe-netherite_diving_boots" class="recipe-card" data-type="鍛冶台（強化）" data-search="ネザライトの潜水ブーツ create:netherite_diving_boots 鍛冶台（強化） netherite boots 銅の潜水ブーツ netherite upgrade smithing template">
+    <article id="recipe-netherite_diving_boots" class="recipe-card" data-type="鍛冶台（強化）" data-search="ネザライトの潜水ブーツ create:netherite_diving_boots 鍛冶台（強化） netherite boots 銅の潜水ブーツ netherite upgrade smithing template ネザライトの潜水ブーツ">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:netherite_diving_boots">ネザライトの潜水ブーツ</span>
-        <span class="badge">鍛冶台（強化）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">鍛冶台（強化）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:netherite_boots"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_boots.png" alt="" loading="lazy"><span>Netherite Boots</span></span><span class="item-pill" title="create:copper_diving_boots"><img class="mc-icon-sm" src="../assets/icons/create/copper_diving_boots.png" alt="" loading="lazy"><span>銅の潜水ブーツ</span></span><span class="item-pill" title="minecraft:netherite_upgrade_smithing_template"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_upgrade_smithing_template.png" alt="" loading="lazy"><span>Netherite Upgrade Smithing Template</span></span>
+          <span class="item-pill" data-item-id="minecraft:netherite_boots" title="Netherite Boots (minecraft:netherite_boots)"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_boots.png" alt="" loading="lazy"><span>Netherite Boots</span></span><span class="item-pill" data-item-id="create:copper_diving_boots" title="銅の潜水ブーツ (create:copper_diving_boots)"><img class="mc-icon-sm" src="../assets/icons/create/copper_diving_boots.png" alt="" loading="lazy"><span>銅の潜水ブーツ</span></span><span class="item-pill" data-item-id="minecraft:netherite_upgrade_smithing_template" title="Netherite Upgrade Smithing Template (minecraft:netherite_upgrade_smithing_template)"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_upgrade_smithing_template.png" alt="" loading="lazy"><span>Netherite Upgrade Smithing Template</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:netherite_diving_boots"><img class="mc-icon-sm" src="../assets/icons/create/netherite_diving_boots.png" alt="" loading="lazy"><span>ネザライトの潜水ブーツ</span></span>
+          <span class="item-pill out" data-item-id="create:netherite_diving_boots" title="ネザライトの潜水ブーツ (create:netherite_diving_boots)"><img class="mc-icon-sm" src="../assets/icons/create/netherite_diving_boots.png" alt="" loading="lazy"><span>ネザライトの潜水ブーツ</span></span>
         </div>
     </article>
-    <article id="recipe-netherite_diving_boots-2" class="recipe-card" data-type="鍛冶台（強化）" data-search="ネザライトの潜水ブーツ create:netherite_diving_boots 鍛冶台（強化） 銅の潜水ブーツ #ingots/netherite netherite upgrade smithing template">
+    <article id="recipe-netherite_diving_boots-2" class="recipe-card" data-type="鍛冶台（強化）" data-search="ネザライトの潜水ブーツ create:netherite_diving_boots 鍛冶台（強化） 銅の潜水ブーツ ネザライトインゴット 等 netherite upgrade smithing template ネザライトの潜水ブーツ">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:netherite_diving_boots">ネザライトの潜水ブーツ</span>
-        <span class="badge">鍛冶台（強化）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">鍛冶台（強化）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create:copper_diving_boots"><img class="mc-icon-sm" src="../assets/icons/create/copper_diving_boots.png" alt="" loading="lazy"><span>銅の潜水ブーツ</span></span><span class="item-pill" title="#c:ingots/netherite"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span>#ingots/netherite</span></span><span class="item-pill" title="minecraft:netherite_upgrade_smithing_template"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_upgrade_smithing_template.png" alt="" loading="lazy"><span>Netherite Upgrade Smithing Template</span></span>
+          <span class="item-pill" data-item-id="create:copper_diving_boots" title="銅の潜水ブーツ (create:copper_diving_boots)"><img class="mc-icon-sm" src="../assets/icons/create/copper_diving_boots.png" alt="" loading="lazy"><span>銅の潜水ブーツ</span></span><span class="item-pill" data-item-id="minecraft:netherite_ingot" title="ネザライトインゴット 等 (#c:ingots/netherite)"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span>ネザライトインゴット 等</span></span><span class="item-pill" data-item-id="minecraft:netherite_upgrade_smithing_template" title="Netherite Upgrade Smithing Template (minecraft:netherite_upgrade_smithing_template)"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_upgrade_smithing_template.png" alt="" loading="lazy"><span>Netherite Upgrade Smithing Template</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:netherite_diving_boots"><img class="mc-icon-sm" src="../assets/icons/create/netherite_diving_boots.png" alt="" loading="lazy"><span>ネザライトの潜水ブーツ</span></span>
+          <span class="item-pill out" data-item-id="create:netherite_diving_boots" title="ネザライトの潜水ブーツ (create:netherite_diving_boots)"><img class="mc-icon-sm" src="../assets/icons/create/netherite_diving_boots.png" alt="" loading="lazy"><span>ネザライトの潜水ブーツ</span></span>
         </div>
     </article>
-    <article id="recipe-netherite_diving_helmet" class="recipe-card" data-type="鍛冶台（強化）" data-search="ネザライトの潜水ヘルメット create:netherite_diving_helmet 鍛冶台（強化） netherite helmet 銅の潜水ヘルメット netherite upgrade smithing template">
+    <article id="recipe-netherite_diving_helmet" class="recipe-card" data-type="鍛冶台（強化）" data-search="ネザライトの潜水ヘルメット create:netherite_diving_helmet 鍛冶台（強化） netherite helmet 銅の潜水ヘルメット netherite upgrade smithing template ネザライトの潜水ヘルメット">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:netherite_diving_helmet">ネザライトの潜水ヘルメット</span>
-        <span class="badge">鍛冶台（強化）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">鍛冶台（強化）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:netherite_helmet"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_helmet.png" alt="" loading="lazy"><span>Netherite Helmet</span></span><span class="item-pill" title="create:copper_diving_helmet"><img class="mc-icon-sm" src="../assets/icons/create/copper_diving_helmet.png" alt="" loading="lazy"><span>銅の潜水ヘルメット</span></span><span class="item-pill" title="minecraft:netherite_upgrade_smithing_template"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_upgrade_smithing_template.png" alt="" loading="lazy"><span>Netherite Upgrade Smithing Template</span></span>
+          <span class="item-pill" data-item-id="minecraft:netherite_helmet" title="Netherite Helmet (minecraft:netherite_helmet)"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_helmet.png" alt="" loading="lazy"><span>Netherite Helmet</span></span><span class="item-pill" data-item-id="create:copper_diving_helmet" title="銅の潜水ヘルメット (create:copper_diving_helmet)"><img class="mc-icon-sm" src="../assets/icons/create/copper_diving_helmet.png" alt="" loading="lazy"><span>銅の潜水ヘルメット</span></span><span class="item-pill" data-item-id="minecraft:netherite_upgrade_smithing_template" title="Netherite Upgrade Smithing Template (minecraft:netherite_upgrade_smithing_template)"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_upgrade_smithing_template.png" alt="" loading="lazy"><span>Netherite Upgrade Smithing Template</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:netherite_diving_helmet"><img class="mc-icon-sm" src="../assets/icons/create/netherite_diving_helmet.png" alt="" loading="lazy"><span>ネザライトの潜水ヘルメット</span></span>
+          <span class="item-pill out" data-item-id="create:netherite_diving_helmet" title="ネザライトの潜水ヘルメット (create:netherite_diving_helmet)"><img class="mc-icon-sm" src="../assets/icons/create/netherite_diving_helmet.png" alt="" loading="lazy"><span>ネザライトの潜水ヘルメット</span></span>
         </div>
     </article>
-    <article id="recipe-netherite_diving_helmet-2" class="recipe-card" data-type="鍛冶台（強化）" data-search="ネザライトの潜水ヘルメット create:netherite_diving_helmet 鍛冶台（強化） 銅の潜水ヘルメット #ingots/netherite netherite upgrade smithing template">
+    <article id="recipe-netherite_diving_helmet-2" class="recipe-card" data-type="鍛冶台（強化）" data-search="ネザライトの潜水ヘルメット create:netherite_diving_helmet 鍛冶台（強化） 銅の潜水ヘルメット ネザライトインゴット 等 netherite upgrade smithing template ネザライトの潜水ヘルメット">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:netherite_diving_helmet">ネザライトの潜水ヘルメット</span>
-        <span class="badge">鍛冶台（強化）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">鍛冶台（強化）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create:copper_diving_helmet"><img class="mc-icon-sm" src="../assets/icons/create/copper_diving_helmet.png" alt="" loading="lazy"><span>銅の潜水ヘルメット</span></span><span class="item-pill" title="#c:ingots/netherite"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span>#ingots/netherite</span></span><span class="item-pill" title="minecraft:netherite_upgrade_smithing_template"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_upgrade_smithing_template.png" alt="" loading="lazy"><span>Netherite Upgrade Smithing Template</span></span>
+          <span class="item-pill" data-item-id="create:copper_diving_helmet" title="銅の潜水ヘルメット (create:copper_diving_helmet)"><img class="mc-icon-sm" src="../assets/icons/create/copper_diving_helmet.png" alt="" loading="lazy"><span>銅の潜水ヘルメット</span></span><span class="item-pill" data-item-id="minecraft:netherite_ingot" title="ネザライトインゴット 等 (#c:ingots/netherite)"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span>ネザライトインゴット 等</span></span><span class="item-pill" data-item-id="minecraft:netherite_upgrade_smithing_template" title="Netherite Upgrade Smithing Template (minecraft:netherite_upgrade_smithing_template)"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_upgrade_smithing_template.png" alt="" loading="lazy"><span>Netherite Upgrade Smithing Template</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:netherite_diving_helmet"><img class="mc-icon-sm" src="../assets/icons/create/netherite_diving_helmet.png" alt="" loading="lazy"><span>ネザライトの潜水ヘルメット</span></span>
+          <span class="item-pill out" data-item-id="create:netherite_diving_helmet" title="ネザライトの潜水ヘルメット (create:netherite_diving_helmet)"><img class="mc-icon-sm" src="../assets/icons/create/netherite_diving_helmet.png" alt="" loading="lazy"><span>ネザライトの潜水ヘルメット</span></span>
         </div>
     </article>
-    <article id="recipe-tea" class="recipe-card" data-type="Create: ミキサー" data-search="tea create:tea create: ミキサー #leaves water #milk">
+    <article id="recipe-crushing_wheel" class="recipe-card" data-type="Create: メカニカルクラフター" data-search="破砕ホイール create:crushing_wheel create: メカニカルクラフター 安山岩合金 安山岩合金 安山岩合金 安山岩合金 安山岩合金 任意の板材 安山岩合金 安山岩合金 安山岩合金 任意の板材 石 任意の板材 安山岩合金 安山岩合金 安山岩合金 任意の板材 安山岩合金 安山岩合金 安山岩合金 安山岩合金 安山岩合金">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="create:tea">Tea ×500</span>
-        <span class="badge">Create: ミキサー</span>
+        <span class="recipe-result-name" title="create:crushing_wheel">破砕ホイール ×2</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: メカニカルクラフター</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3" style="grid-template-columns:repeat(5,minmax(0,1fr));"><div class="slot empty"></div><div class="slot" data-item-id="create:andesite_alloy" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot" data-item-id="create:andesite_alloy" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot" data-item-id="create:andesite_alloy" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot empty"></div><div class="slot" data-item-id="create:andesite_alloy" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot" data-item-id="create:andesite_alloy" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="create:andesite_alloy" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot" data-item-id="create:andesite_alloy" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot" data-item-id="create:andesite_alloy" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="minecraft:stone" title="石 (#c:stones)"><img class="mc-icon" src="../assets/icons/minecraft/stone.png" alt="" loading="lazy"><span class="slot-label">石</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="create:andesite_alloy" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot" data-item-id="create:andesite_alloy" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot" data-item-id="create:andesite_alloy" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span class="slot-label">任意の板材</span></div><div class="slot" data-item-id="create:andesite_alloy" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot" data-item-id="create:andesite_alloy" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot empty"></div><div class="slot" data-item-id="create:andesite_alloy" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot" data-item-id="create:andesite_alloy" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot" data-item-id="create:andesite_alloy" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="create:crushing_wheel" title="破砕ホイール ×2 (create:crushing_wheel)">
+            <img class="mc-icon" src="../assets/icons/create/crushing_wheel.png" alt="" loading="lazy"><span class="slot-label">破砕ホイール ×2</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-extendo_grip" class="recipe-card" data-type="Create: メカニカルクラフター" data-search="マジックハンド create:extendo_grip create: メカニカルクラフター 真鍮インゴット 精密機構 棒 棒 棒 棒 棒 棒 真鍮の手">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="create:extendo_grip">マジックハンド</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: メカニカルクラフター</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" data-item-id="create:brass_ingot" title="真鍮インゴット (#c:ingots/brass)"><img class="mc-icon" src="../assets/icons/create/brass_ingot.png" alt="" loading="lazy"><span class="slot-label">真鍮インゴット</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="create:precision_mechanism" title="精密機構 (create:precision_mechanism)"><img class="mc-icon" src="../assets/icons/create/precision_mechanism.png" alt="" loading="lazy"><span class="slot-label">精密機構</span></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:stick" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" data-item-id="minecraft:stick" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" data-item-id="minecraft:stick" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" data-item-id="minecraft:stick" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" data-item-id="minecraft:stick" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot" data-item-id="minecraft:stick" title="棒 (#c:rods/wooden)"><img class="mc-icon" src="../assets/icons/minecraft/stick.png" alt="" loading="lazy"><span class="slot-label">棒</span></div><div class="slot empty"></div><div class="slot" data-item-id="create:brass_hand" title="真鍮の手 (create:brass_hand)"><img class="mc-icon" src="../assets/icons/create/brass_hand.png" alt="" loading="lazy"><span class="slot-label">真鍮の手</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="create:extendo_grip" title="マジックハンド (create:extendo_grip)">
+            <img class="mc-icon" src="../assets/icons/create/extendo_grip.png" alt="" loading="lazy"><span class="slot-label">マジックハンド</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-potato_cannon" class="recipe-card" data-type="Create: メカニカルクラフター" data-search="ポテトキャノン create:potato_cannon create: メカニカルクラフター 安山岩合金 精密機構 液体パイプ 液体パイプ 液体パイプ 銅インゴット 銅インゴット">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="create:potato_cannon">ポテトキャノン</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: メカニカルクラフター</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3" style="grid-template-columns:repeat(5,minmax(0,1fr));"><div class="slot" data-item-id="create:andesite_alloy" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span class="slot-label">安山岩合金</span></div><div class="slot" data-item-id="create:precision_mechanism" title="精密機構 (create:precision_mechanism)"><img class="mc-icon" src="../assets/icons/create/precision_mechanism.png" alt="" loading="lazy"><span class="slot-label">精密機構</span></div><div class="slot" data-item-id="create:fluid_pipe" title="液体パイプ (create:fluid_pipe)"><img class="mc-icon" src="../assets/icons/create/fluid_pipe.png" alt="" loading="lazy"><span class="slot-label">液体パイプ</span></div><div class="slot" data-item-id="create:fluid_pipe" title="液体パイプ (create:fluid_pipe)"><img class="mc-icon" src="../assets/icons/create/fluid_pipe.png" alt="" loading="lazy"><span class="slot-label">液体パイプ</span></div><div class="slot" data-item-id="create:fluid_pipe" title="液体パイプ (create:fluid_pipe)"><img class="mc-icon" src="../assets/icons/create/fluid_pipe.png" alt="" loading="lazy"><span class="slot-label">液体パイプ</span></div><div class="slot" data-item-id="minecraft:copper_ingot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot" data-item-id="minecraft:copper_ingot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span class="slot-label">銅インゴット</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="create:potato_cannon" title="ポテトキャノン (create:potato_cannon)">
+            <img class="mc-icon" src="../assets/icons/create/potato_cannon.png" alt="" loading="lazy"><span class="slot-label">ポテトキャノン</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-wand_of_symmetry" class="recipe-card" data-type="Create: メカニカルクラフター" data-search="対称の杖 create:wand_of_symmetry create: メカニカルクラフター ガラスブロック ガラスブロック エンダーパール ガラスブロック 精密機構 真鍮インゴット 黒曜石 等">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="create:wand_of_symmetry">対称の杖</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: メカニカルクラフター</span></div>
+      </div>
+      
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" data-item-id="minecraft:glass" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:glass" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot" data-item-id="minecraft:ender_pearl" title="エンダーパール (#c:ender_pearls)"><img class="mc-icon" src="../assets/icons/minecraft/ender_pearl.png" alt="" loading="lazy"><span class="slot-label">エンダーパール</span></div><div class="slot" data-item-id="minecraft:glass" title="ガラスブロック (#c:glass_blocks)"><img class="mc-icon" src="../assets/icons/minecraft/glass.png" alt="" loading="lazy"><span class="slot-label">ガラスブロック</span></div><div class="slot empty"></div><div class="slot" data-item-id="create:precision_mechanism" title="精密機構 (create:precision_mechanism)"><img class="mc-icon" src="../assets/icons/create/precision_mechanism.png" alt="" loading="lazy"><span class="slot-label">精密機構</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="create:brass_ingot" title="真鍮インゴット (#c:ingots/brass)"><img class="mc-icon" src="../assets/icons/create/brass_ingot.png" alt="" loading="lazy"><span class="slot-label">真鍮インゴット</span></div><div class="slot empty"></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:obsidian" title="黒曜石 等 (#c:obsidians)"><img class="mc-icon" src="../assets/icons/minecraft/obsidian.png" alt="" loading="lazy"><span class="slot-label">黒曜石 等</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="create:wand_of_symmetry" title="対称の杖 (create:wand_of_symmetry)">
+            <img class="mc-icon" src="../assets/icons/create/wand_of_symmetry.png" alt="" loading="lazy"><span class="slot-label">対称の杖</span>
+          </div>
+        </div>
+    </article>
+    <article id="recipe-tea" class="recipe-card" data-type="Create: ミキサー" data-search="tea create:tea create: ミキサー jungle leaves 等 water 250mb ミルク入りバケツ 等 tea 500mb">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="create:tea">Tea 500mB</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: ミキサー</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#minecraft:leaves"><img class="mc-icon-sm" src="../assets/icons/minecraft/jungle_leaves.png" alt="" loading="lazy"><span>#leaves</span></span><span class="item-pill" title="minecraft:water"><img class="mc-icon-sm" src="../assets/icons/minecraft/water.png" alt="" loading="lazy"><span>Water</span></span><span class="item-pill" title="#c:milk"><img class="mc-icon-sm" src="../assets/icons/minecraft/milk_bucket.png" alt="" loading="lazy"><span>#milk</span></span>
+          <span class="item-pill" data-item-id="minecraft:jungle_leaves" title="Jungle Leaves 等 (#minecraft:leaves)"><img class="mc-icon-sm" src="../assets/icons/minecraft/jungle_leaves.png" alt="" loading="lazy"><span>Jungle Leaves 等</span></span><span class="item-pill" data-item-id="minecraft:water" title="Water 250mB (minecraft:water)"><img class="mc-icon-sm" src="../assets/icons/minecraft/water.png" alt="" loading="lazy"><span>Water 250mB</span></span><span class="item-pill" data-item-id="minecraft:milk_bucket" title="ミルク入りバケツ 等 (#c:milk)"><img class="mc-icon-sm" src="../assets/icons/minecraft/milk_bucket.png" alt="" loading="lazy"><span>ミルク入りバケツ 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:tea"><span>Tea ×500</span></span>
+          <span class="item-pill out" data-item-id="create:tea" title="Tea 500mB (create:tea)"><span>Tea 500mB</span></span>
         </div>
     </article>
-    <article id="recipe-pulp" class="recipe-card" data-type="Create: ミキサー" data-search="パルプ create:pulp create: ミキサー #pulpifiable ×4 water">
+    <article id="recipe-pulp" class="recipe-card" data-type="Create: ミキサー" data-search="パルプ create:pulp create: ミキサー bamboo 等 water 250mb パルプ">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:pulp">パルプ</span>
-        <span class="badge">Create: ミキサー</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: ミキサー</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#create:pulpifiable"><img class="mc-icon-sm" src="../assets/icons/minecraft/bamboo.png" alt="" loading="lazy"><span>#pulpifiable ×4</span></span><span class="item-pill" title="minecraft:water"><img class="mc-icon-sm" src="../assets/icons/minecraft/water.png" alt="" loading="lazy"><span>Water</span></span>
+          <span class="item-pill" data-item-id="minecraft:bamboo" title="Bamboo 等 (#create:pulpifiable)"><img class="mc-icon-sm" src="../assets/icons/minecraft/bamboo.png" alt="" loading="lazy"><span>Bamboo 等</span></span><span class="item-pill" data-item-id="minecraft:water" title="Water 250mB (minecraft:water)"><img class="mc-icon-sm" src="../assets/icons/minecraft/water.png" alt="" loading="lazy"><span>Water 250mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:pulp"><img class="mc-icon-sm" src="../assets/icons/create/pulp.png" alt="" loading="lazy"><span>パルプ</span></span>
+          <span class="item-pill out" data-item-id="create:pulp" title="パルプ (create:pulp)"><img class="mc-icon-sm" src="../assets/icons/create/pulp.png" alt="" loading="lazy"><span>パルプ</span></span>
         </div>
     </article>
-    <article id="recipe-dough-2" class="recipe-card" data-type="Create: ミキサー" data-search="生地 create:dough create: ミキサー #flours/wheat water">
+    <article id="recipe-dough-2" class="recipe-card" data-type="Create: ミキサー" data-search="生地 create:dough create: ミキサー 小麦粉 等 water 1000mb 生地">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:dough">生地</span>
-        <span class="badge">Create: ミキサー</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: ミキサー</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:flours/wheat"><img class="mc-icon-sm" src="../assets/icons/create/wheat_flour.png" alt="" loading="lazy"><span>#flours/wheat</span></span><span class="item-pill" title="minecraft:water"><img class="mc-icon-sm" src="../assets/icons/minecraft/water.png" alt="" loading="lazy"><span>Water</span></span>
+          <span class="item-pill" data-item-id="create:wheat_flour" title="小麦粉 等 (#c:flours/wheat)"><img class="mc-icon-sm" src="../assets/icons/create/wheat_flour.png" alt="" loading="lazy"><span>小麦粉 等</span></span><span class="item-pill" data-item-id="minecraft:water" title="Water 1000mB (minecraft:water)"><img class="mc-icon-sm" src="../assets/icons/minecraft/water.png" alt="" loading="lazy"><span>Water 1000mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:dough"><img class="mc-icon-sm" src="../assets/icons/create/dough.png" alt="" loading="lazy"><span>生地</span></span>
+          <span class="item-pill out" data-item-id="create:dough" title="生地 (create:dough)"><img class="mc-icon-sm" src="../assets/icons/create/dough.png" alt="" loading="lazy"><span>生地</span></span>
         </div>
     </article>
-    <article id="recipe-honey" class="recipe-card" data-type="Create: ミキサー" data-search="ハチミツ create:honey create: ミキサー honey block">
+    <article id="recipe-honey" class="recipe-card" data-type="Create: ミキサー" data-search="ハチミツ create:honey create: ミキサー honey block ハチミツ 1000mb">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="create:honey">ハチミツ ×1000</span>
-        <span class="badge">Create: ミキサー</span>
+        <span class="recipe-result-name" title="create:honey">ハチミツ 1000mB</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: ミキサー</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:honey_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/honey_block.png" alt="" loading="lazy"><span>Honey Block</span></span>
+          <span class="item-pill" data-item-id="minecraft:honey_block" title="Honey Block (minecraft:honey_block)"><img class="mc-icon-sm" src="../assets/icons/minecraft/honey_block.png" alt="" loading="lazy"><span>Honey Block</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:honey"><img class="mc-icon-sm" src="../assets/icons/create/honey.png" alt="" loading="lazy"><span>ハチミツ ×1000</span></span>
+          <span class="item-pill out" data-item-id="create:honey" title="ハチミツ 1000mB (create:honey)"><img class="mc-icon-sm" src="../assets/icons/create/honey.png" alt="" loading="lazy"><span>ハチミツ 1000mB</span></span>
         </div>
     </article>
-    <article id="recipe-mud" class="recipe-card" data-type="Create: ミキサー" data-search="mud minecraft:mud create: ミキサー #convertable to mud water">
+    <article id="recipe-mud" class="recipe-card" data-type="Create: ミキサー" data-search="mud minecraft:mud create: ミキサー #convertable to mud water 250mb mud">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:mud">Mud</span>
-        <span class="badge">Create: ミキサー</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: ミキサー</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#minecraft:convertable_to_mud"><span>#convertable to mud</span></span><span class="item-pill" title="minecraft:water"><img class="mc-icon-sm" src="../assets/icons/minecraft/water.png" alt="" loading="lazy"><span>Water</span></span>
+          <span class="item-pill" data-item-id="#minecraft:convertable_to_mud" title="#convertable to mud (#minecraft:convertable_to_mud)"><span>#convertable to mud</span></span><span class="item-pill" data-item-id="minecraft:water" title="Water 250mB (minecraft:water)"><img class="mc-icon-sm" src="../assets/icons/minecraft/water.png" alt="" loading="lazy"><span>Water 250mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:mud"><img class="mc-icon-sm" src="../assets/icons/minecraft/mud.png" alt="" loading="lazy"><span>Mud</span></span>
+          <span class="item-pill out" data-item-id="minecraft:mud" title="Mud (minecraft:mud)"><img class="mc-icon-sm" src="../assets/icons/minecraft/mud.png" alt="" loading="lazy"><span>Mud</span></span>
         </div>
     </article>
-    <article id="recipe-lava" class="recipe-card" data-type="Create: ミキサー" data-search="lava minecraft:lava create: ミキサー 丸石">
+    <article id="recipe-lava" class="recipe-card" data-type="Create: ミキサー" data-search="lava minecraft:lava create: ミキサー 丸石 lava 50mb">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="minecraft:lava">Lava ×50</span>
-        <span class="badge">Create: ミキサー</span>
+        <span class="recipe-result-name" title="minecraft:lava">Lava 50mB</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: ミキサー</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:cobblestones"><img class="mc-icon-sm" src="../assets/icons/minecraft/cobblestone.png" alt="" loading="lazy"><span>丸石</span></span>
+          <span class="item-pill" data-item-id="minecraft:cobblestone" title="丸石 (#c:cobblestones)"><img class="mc-icon-sm" src="../assets/icons/minecraft/cobblestone.png" alt="" loading="lazy"><span>丸石</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:lava"><img class="mc-icon-sm" src="../assets/icons/minecraft/lava.png" alt="" loading="lazy"><span>Lava ×50</span></span>
+          <span class="item-pill out" data-item-id="minecraft:lava" title="Lava 50mB (minecraft:lava)"><img class="mc-icon-sm" src="../assets/icons/minecraft/lava.png" alt="" loading="lazy"><span>Lava 50mB</span></span>
         </div>
     </article>
-    <article id="recipe-chocolate" class="recipe-card" data-type="Create: ミキサー" data-search="チョコレート create:chocolate create: ミキサー 砂糖 cocoa beans #milk">
+    <article id="recipe-chocolate" class="recipe-card" data-type="Create: ミキサー" data-search="チョコレート create:chocolate create: ミキサー 砂糖 cocoa beans ミルク入りバケツ 等 チョコレート 250mb">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="create:chocolate">チョコレート ×250</span>
-        <span class="badge">Create: ミキサー</span>
+        <span class="recipe-result-name" title="create:chocolate">チョコレート 250mB</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: ミキサー</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:sugar"><img class="mc-icon-sm" src="../assets/icons/minecraft/sugar.png" alt="" loading="lazy"><span>砂糖</span></span><span class="item-pill" title="minecraft:cocoa_beans"><img class="mc-icon-sm" src="../assets/icons/minecraft/cocoa_beans.png" alt="" loading="lazy"><span>Cocoa Beans</span></span><span class="item-pill" title="#c:milk"><img class="mc-icon-sm" src="../assets/icons/minecraft/milk_bucket.png" alt="" loading="lazy"><span>#milk</span></span>
+          <span class="item-pill" data-item-id="minecraft:sugar" title="砂糖 (minecraft:sugar)"><img class="mc-icon-sm" src="../assets/icons/minecraft/sugar.png" alt="" loading="lazy"><span>砂糖</span></span><span class="item-pill" data-item-id="minecraft:cocoa_beans" title="Cocoa Beans (minecraft:cocoa_beans)"><img class="mc-icon-sm" src="../assets/icons/minecraft/cocoa_beans.png" alt="" loading="lazy"><span>Cocoa Beans</span></span><span class="item-pill" data-item-id="minecraft:milk_bucket" title="ミルク入りバケツ 等 (#c:milk)"><img class="mc-icon-sm" src="../assets/icons/minecraft/milk_bucket.png" alt="" loading="lazy"><span>ミルク入りバケツ 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:chocolate"><img class="mc-icon-sm" src="../assets/icons/create/chocolate.png" alt="" loading="lazy"><span>チョコレート ×250</span></span>
+          <span class="item-pill out" data-item-id="create:chocolate" title="チョコレート 250mB (create:chocolate)"><img class="mc-icon-sm" src="../assets/icons/create/chocolate.png" alt="" loading="lazy"><span>チョコレート 250mB</span></span>
         </div>
     </article>
-    <article id="recipe-chocolate-2" class="recipe-card" data-type="Create: ミキサー" data-search="チョコレート create:chocolate create: ミキサー チョコレートバー">
+    <article id="recipe-chocolate-2" class="recipe-card" data-type="Create: ミキサー" data-search="チョコレート create:chocolate create: ミキサー チョコレートバー チョコレート 250mb">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="create:chocolate">チョコレート ×250</span>
-        <span class="badge">Create: ミキサー</span>
+        <span class="recipe-result-name" title="create:chocolate">チョコレート 250mB</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: ミキサー</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create:bar_of_chocolate"><img class="mc-icon-sm" src="../assets/icons/create/bar_of_chocolate.png" alt="" loading="lazy"><span>チョコレートバー</span></span>
+          <span class="item-pill" data-item-id="create:bar_of_chocolate" title="チョコレートバー (create:bar_of_chocolate)"><img class="mc-icon-sm" src="../assets/icons/create/bar_of_chocolate.png" alt="" loading="lazy"><span>チョコレートバー</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:chocolate"><img class="mc-icon-sm" src="../assets/icons/create/chocolate.png" alt="" loading="lazy"><span>チョコレート ×250</span></span>
+          <span class="item-pill out" data-item-id="create:chocolate" title="チョコレート 250mB (create:chocolate)"><img class="mc-icon-sm" src="../assets/icons/create/chocolate.png" alt="" loading="lazy"><span>チョコレート 250mB</span></span>
         </div>
     </article>
-    <article id="recipe-fluix_crystal" class="recipe-card" data-type="Create: ミキサー" data-search="フルーシュの水晶 ae2:fluix_crystal create: ミキサー レッドストーン クォーツ water">
+    <article id="recipe-fluix_crystal" class="recipe-card" data-type="Create: ミキサー" data-search="フルーシュの水晶 ae2:fluix_crystal create: ミキサー レッドストーン チャージ済みケルタスクォーツの水晶 クォーツ water 250mb フルーシュの水晶 ×2">
       <div class="recipe-head">
         <span class="recipe-result-name" title="ae2:fluix_crystal">フルーシュの水晶 ×2</span>
-        <span class="badge">Create: ミキサー</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: ミキサー</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:dusts/redstone"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン</span></span><span class="item-pill" title="#c:gems/quartz"><img class="mc-icon-sm" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span>クォーツ</span></span><span class="item-pill" title="minecraft:water"><img class="mc-icon-sm" src="../assets/icons/minecraft/water.png" alt="" loading="lazy"><span>Water</span></span>
+          <span class="item-pill" data-item-id="minecraft:redstone" title="レッドストーン (#c:dusts/redstone)"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone.png" alt="" loading="lazy"><span>レッドストーン</span></span><span class="item-pill" data-item-id="ae2:charged_certus_quartz_crystal" title="チャージ済みケルタスクォーツの水晶 (ae2:charged_certus_quartz_crystal)"><img class="mc-icon-sm" src="../assets/icons/ae2/charged_certus_quartz_crystal.png" alt="" loading="lazy"><span>チャージ済みケルタスクォーツの水晶</span></span><span class="item-pill" data-item-id="minecraft:quartz" title="クォーツ (#c:gems/quartz)"><img class="mc-icon-sm" src="../assets/icons/minecraft/quartz.png" alt="" loading="lazy"><span>クォーツ</span></span><span class="item-pill" data-item-id="minecraft:water" title="Water 250mB (minecraft:water)"><img class="mc-icon-sm" src="../assets/icons/minecraft/water.png" alt="" loading="lazy"><span>Water 250mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="ae2:fluix_crystal"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_crystal.png" alt="" loading="lazy"><span>フルーシュの水晶 ×2</span></span>
+          <span class="item-pill out" data-item-id="ae2:fluix_crystal" title="フルーシュの水晶 ×2 (ae2:fluix_crystal)"><img class="mc-icon-sm" src="../assets/icons/ae2/fluix_crystal.png" alt="" loading="lazy"><span>フルーシュの水晶 ×2</span></span>
         </div>
     </article>
-    <article id="recipe-brass_ingot" class="recipe-card" data-type="Create: ミキサー" data-search="真鍮インゴット create:brass_ingot create: ミキサー 銅インゴット 亜鉛インゴット">
+    <article id="recipe-brass_ingot" class="recipe-card" data-type="Create: ミキサー" data-search="真鍮インゴット create:brass_ingot create: ミキサー 銅インゴット 亜鉛インゴット 真鍮インゴット ×2">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:brass_ingot">真鍮インゴット ×2</span>
-        <span class="badge">Create: ミキサー</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: ミキサー</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:ingots/copper"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span>銅インゴット</span></span><span class="item-pill" title="#c:ingots/zinc"><img class="mc-icon-sm" src="../assets/icons/create/zinc_ingot.png" alt="" loading="lazy"><span>亜鉛インゴット</span></span>
+          <span class="item-pill" data-item-id="minecraft:copper_ingot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span>銅インゴット</span></span><span class="item-pill" data-item-id="create:zinc_ingot" title="亜鉛インゴット (#c:ingots/zinc)"><img class="mc-icon-sm" src="../assets/icons/create/zinc_ingot.png" alt="" loading="lazy"><span>亜鉛インゴット</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:brass_ingot"><img class="mc-icon-sm" src="../assets/icons/create/brass_ingot.png" alt="" loading="lazy"><span>真鍮インゴット ×2</span></span>
+          <span class="item-pill out" data-item-id="create:brass_ingot" title="真鍮インゴット ×2 (create:brass_ingot)"><img class="mc-icon-sm" src="../assets/icons/create/brass_ingot.png" alt="" loading="lazy"><span>真鍮インゴット ×2</span></span>
         </div>
     </article>
-    <article id="recipe-andesite_alloy" class="recipe-card" data-type="Create: ミキサー" data-search="安山岩合金 create:andesite_alloy create: ミキサー 安山岩 亜鉛塊">
+    <article id="recipe-andesite_alloy" class="recipe-card" data-type="Create: ミキサー" data-search="安山岩合金 create:andesite_alloy create: ミキサー 安山岩 亜鉛塊 安山岩合金">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:andesite_alloy">安山岩合金</span>
-        <span class="badge">Create: ミキサー</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: ミキサー</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:andesite"><img class="mc-icon-sm" src="../assets/icons/minecraft/andesite.png" alt="" loading="lazy"><span>安山岩</span></span><span class="item-pill" title="#c:nuggets/zinc"><img class="mc-icon-sm" src="../assets/icons/create/zinc_nugget.png" alt="" loading="lazy"><span>亜鉛塊</span></span>
+          <span class="item-pill" data-item-id="minecraft:andesite" title="安山岩 (minecraft:andesite)"><img class="mc-icon-sm" src="../assets/icons/minecraft/andesite.png" alt="" loading="lazy"><span>安山岩</span></span><span class="item-pill" data-item-id="create:zinc_nugget" title="亜鉛塊 (#c:nuggets/zinc)"><img class="mc-icon-sm" src="../assets/icons/create/zinc_nugget.png" alt="" loading="lazy"><span>亜鉛塊</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:andesite_alloy"><img class="mc-icon-sm" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span>安山岩合金</span></span>
+          <span class="item-pill out" data-item-id="create:andesite_alloy" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon-sm" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span>安山岩合金</span></span>
         </div>
     </article>
-    <article id="recipe-andesite_alloy-2" class="recipe-card" data-type="Create: ミキサー" data-search="安山岩合金 create:andesite_alloy create: ミキサー 安山岩 鉄塊">
+    <article id="recipe-andesite_alloy-2" class="recipe-card" data-type="Create: ミキサー" data-search="安山岩合金 create:andesite_alloy create: ミキサー 安山岩 鉄塊 安山岩合金">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:andesite_alloy">安山岩合金</span>
-        <span class="badge">Create: ミキサー</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: ミキサー</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:andesite"><img class="mc-icon-sm" src="../assets/icons/minecraft/andesite.png" alt="" loading="lazy"><span>安山岩</span></span><span class="item-pill" title="#c:nuggets/iron"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span>鉄塊</span></span>
+          <span class="item-pill" data-item-id="minecraft:andesite" title="安山岩 (minecraft:andesite)"><img class="mc-icon-sm" src="../assets/icons/minecraft/andesite.png" alt="" loading="lazy"><span>安山岩</span></span><span class="item-pill" data-item-id="minecraft:iron_nugget" title="鉄塊 (#c:nuggets/iron)"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_nugget.png" alt="" loading="lazy"><span>鉄塊</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:andesite_alloy"><img class="mc-icon-sm" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span>安山岩合金</span></span>
+          <span class="item-pill out" data-item-id="create:andesite_alloy" title="安山岩合金 (create:andesite_alloy)"><img class="mc-icon-sm" src="../assets/icons/create/andesite_alloy.png" alt="" loading="lazy"><span>安山岩合金</span></span>
         </div>
     </article>
-    <article id="recipe-peat_mud" class="recipe-card" data-type="Create: ミキサー" data-search="peat mud regions_unexplored:peat_mud create: ミキサー water">
+    <article id="recipe-peat_mud" class="recipe-card" data-type="Create: ミキサー" data-search="peat mud regions_unexplored:peat_mud create: ミキサー peat dirt water 250mb peat mud">
       <div class="recipe-head">
         <span class="recipe-result-name" title="regions_unexplored:peat_mud">Peat Mud</span>
-        <span class="badge">Create: ミキサー</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: ミキサー</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:water"><img class="mc-icon-sm" src="../assets/icons/minecraft/water.png" alt="" loading="lazy"><span>Water</span></span>
+          <span class="item-pill" data-item-id="regions_unexplored:peat_dirt" title="Peat Dirt (regions_unexplored:peat_dirt)"><span>Peat Dirt</span></span><span class="item-pill" data-item-id="minecraft:water" title="Water 250mB (minecraft:water)"><img class="mc-icon-sm" src="../assets/icons/minecraft/water.png" alt="" loading="lazy"><span>Water 250mB</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="regions_unexplored:peat_mud"><span>Peat Mud</span></span>
+          <span class="item-pill out" data-item-id="regions_unexplored:peat_mud" title="Peat Mud (regions_unexplored:peat_mud)"><span>Peat Mud</span></span>
         </div>
     </article>
-    <article id="recipe-paper" class="recipe-card" data-type="Create: プレス機" data-search="紙 minecraft:paper create: プレス機 sugar cane">
+    <article id="recipe-silt_mud" class="recipe-card" data-type="Create: ミキサー" data-search="silt mud regions_unexplored:silt_mud create: ミキサー silt dirt water 250mb silt mud">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="regions_unexplored:silt_mud">Silt Mud</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: ミキサー</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="regions_unexplored:silt_dirt" title="Silt Dirt (regions_unexplored:silt_dirt)"><span>Silt Dirt</span></span><span class="item-pill" data-item-id="minecraft:water" title="Water 250mB (minecraft:water)"><img class="mc-icon-sm" src="../assets/icons/minecraft/water.png" alt="" loading="lazy"><span>Water 250mB</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="regions_unexplored:silt_mud" title="Silt Mud (regions_unexplored:silt_mud)"><span>Silt Mud</span></span>
+        </div>
+    </article>
+    <article id="recipe-paper" class="recipe-card" data-type="Create: プレス機" data-search="紙 minecraft:paper create: プレス機 sugar cane 紙">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:paper">紙</span>
-        <span class="badge">Create: プレス機</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: プレス機</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:sugar_cane"><img class="mc-icon-sm" src="../assets/icons/minecraft/sugar_cane.png" alt="" loading="lazy"><span>Sugar Cane</span></span>
+          <span class="item-pill" data-item-id="minecraft:sugar_cane" title="Sugar Cane (minecraft:sugar_cane)"><img class="mc-icon-sm" src="../assets/icons/minecraft/sugar_cane.png" alt="" loading="lazy"><span>Sugar Cane</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:paper"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙</span></span>
+          <span class="item-pill out" data-item-id="minecraft:paper" title="紙 (minecraft:paper)"><img class="mc-icon-sm" src="../assets/icons/minecraft/paper.png" alt="" loading="lazy"><span>紙</span></span>
         </div>
     </article>
-    <article id="recipe-cardboard" class="recipe-card" data-type="Create: プレス機" data-search="段ボール create:cardboard create: プレス機 パルプ">
+    <article id="recipe-cardboard" class="recipe-card" data-type="Create: プレス機" data-search="段ボール create:cardboard create: プレス機 パルプ 段ボール">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:cardboard">段ボール</span>
-        <span class="badge">Create: プレス機</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: プレス機</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create:pulp"><img class="mc-icon-sm" src="../assets/icons/create/pulp.png" alt="" loading="lazy"><span>パルプ</span></span>
+          <span class="item-pill" data-item-id="create:pulp" title="パルプ (create:pulp)"><img class="mc-icon-sm" src="../assets/icons/create/pulp.png" alt="" loading="lazy"><span>パルプ</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:cardboard"><img class="mc-icon-sm" src="../assets/icons/create/cardboard.png" alt="" loading="lazy"><span>段ボール</span></span>
+          <span class="item-pill out" data-item-id="create:cardboard" title="段ボール (create:cardboard)"><img class="mc-icon-sm" src="../assets/icons/create/cardboard.png" alt="" loading="lazy"><span>段ボール</span></span>
         </div>
     </article>
-    <article id="recipe-iron_sheet" class="recipe-card" data-type="Create: プレス機" data-search="鉄の板 create:iron_sheet create: プレス機 鉄インゴット">
+    <article id="recipe-iron_sheet" class="recipe-card" data-type="Create: プレス機" data-search="鉄の板 create:iron_sheet create: プレス機 鉄インゴット 鉄の板">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:iron_sheet">鉄の板</span>
-        <span class="badge">Create: プレス機</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: プレス機</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:ingots/iron"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット</span></span>
+          <span class="item-pill" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon-sm" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span>鉄インゴット</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:iron_sheet"><img class="mc-icon-sm" src="../assets/icons/create/iron_sheet.png" alt="" loading="lazy"><span>鉄の板</span></span>
+          <span class="item-pill out" data-item-id="create:iron_sheet" title="鉄の板 (create:iron_sheet)"><img class="mc-icon-sm" src="../assets/icons/create/iron_sheet.png" alt="" loading="lazy"><span>鉄の板</span></span>
         </div>
     </article>
-    <article id="recipe-brass_sheet" class="recipe-card" data-type="Create: プレス機" data-search="真鍮の板 create:brass_sheet create: プレス機 真鍮インゴット">
+    <article id="recipe-brass_sheet" class="recipe-card" data-type="Create: プレス機" data-search="真鍮の板 create:brass_sheet create: プレス機 真鍮インゴット 真鍮の板">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:brass_sheet">真鍮の板</span>
-        <span class="badge">Create: プレス機</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: プレス機</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:ingots/brass"><img class="mc-icon-sm" src="../assets/icons/create/brass_ingot.png" alt="" loading="lazy"><span>真鍮インゴット</span></span>
+          <span class="item-pill" data-item-id="create:brass_ingot" title="真鍮インゴット (#c:ingots/brass)"><img class="mc-icon-sm" src="../assets/icons/create/brass_ingot.png" alt="" loading="lazy"><span>真鍮インゴット</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:brass_sheet"><img class="mc-icon-sm" src="../assets/icons/create/brass_sheet.png" alt="" loading="lazy"><span>真鍮の板</span></span>
+          <span class="item-pill out" data-item-id="create:brass_sheet" title="真鍮の板 (create:brass_sheet)"><img class="mc-icon-sm" src="../assets/icons/create/brass_sheet.png" alt="" loading="lazy"><span>真鍮の板</span></span>
         </div>
     </article>
-    <article id="recipe-copper_sheet" class="recipe-card" data-type="Create: プレス機" data-search="銅の板 create:copper_sheet create: プレス機 銅インゴット">
+    <article id="recipe-copper_sheet" class="recipe-card" data-type="Create: プレス機" data-search="銅の板 create:copper_sheet create: プレス機 銅インゴット 銅の板">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:copper_sheet">銅の板</span>
-        <span class="badge">Create: プレス機</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: プレス機</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:ingots/copper"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span>銅インゴット</span></span>
+          <span class="item-pill" data-item-id="minecraft:copper_ingot" title="銅インゴット (#c:ingots/copper)"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_ingot.png" alt="" loading="lazy"><span>銅インゴット</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:copper_sheet"><img class="mc-icon-sm" src="../assets/icons/create/copper_sheet.png" alt="" loading="lazy"><span>銅の板</span></span>
+          <span class="item-pill out" data-item-id="create:copper_sheet" title="銅の板 (create:copper_sheet)"><img class="mc-icon-sm" src="../assets/icons/create/copper_sheet.png" alt="" loading="lazy"><span>銅の板</span></span>
         </div>
     </article>
-    <article id="recipe-golden_sheet" class="recipe-card" data-type="Create: プレス機" data-search="金の板 create:golden_sheet create: プレス機 金インゴット">
+    <article id="recipe-golden_sheet" class="recipe-card" data-type="Create: プレス機" data-search="金の板 create:golden_sheet create: プレス機 金インゴット 金の板">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:golden_sheet">金の板</span>
-        <span class="badge">Create: プレス機</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: プレス機</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:ingots/gold"><img class="mc-icon-sm" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span>金インゴット</span></span>
+          <span class="item-pill" data-item-id="minecraft:gold_ingot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon-sm" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span>金インゴット</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:golden_sheet"><img class="mc-icon-sm" src="../assets/icons/create/golden_sheet.png" alt="" loading="lazy"><span>金の板</span></span>
+          <span class="item-pill out" data-item-id="create:golden_sheet" title="金の板 (create:golden_sheet)"><img class="mc-icon-sm" src="../assets/icons/create/golden_sheet.png" alt="" loading="lazy"><span>金の板</span></span>
         </div>
     </article>
-    <article id="recipe-dirt_path" class="recipe-card" data-type="Create: プレス機" data-search="dirt path minecraft:dirt_path create: プレス機 dirt">
+    <article id="recipe-dirt_path" class="recipe-card" data-type="Create: プレス機" data-search="dirt path minecraft:dirt_path create: プレス機 dirt dirt path">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:dirt_path">Dirt Path</span>
-        <span class="badge">Create: プレス機</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: プレス機</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:dirt"><img class="mc-icon-sm" src="../assets/icons/minecraft/dirt.png" alt="" loading="lazy"><span>Dirt</span></span>
+          <span class="item-pill" data-item-id="minecraft:dirt" title="Dirt (minecraft:dirt)"><img class="mc-icon-sm" src="../assets/icons/minecraft/dirt.png" alt="" loading="lazy"><span>Dirt</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:dirt_path"><img class="mc-icon-sm" src="../assets/icons/minecraft/dirt_path.png" alt="" loading="lazy"><span>Dirt Path</span></span>
+          <span class="item-pill out" data-item-id="minecraft:dirt_path" title="Dirt Path (minecraft:dirt_path)"><img class="mc-icon-sm" src="../assets/icons/minecraft/dirt_path.png" alt="" loading="lazy"><span>Dirt Path</span></span>
         </div>
     </article>
-    <article id="recipe-dirt_path-2" class="recipe-card" data-type="Create: プレス機" data-search="dirt path minecraft:dirt_path create: プレス機 grass block">
+    <article id="recipe-dirt_path-2" class="recipe-card" data-type="Create: プレス機" data-search="dirt path minecraft:dirt_path create: プレス機 grass block dirt path">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:dirt_path">Dirt Path</span>
-        <span class="badge">Create: プレス機</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: プレス機</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:grass_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/grass_block.png" alt="" loading="lazy"><span>Grass Block</span></span>
+          <span class="item-pill" data-item-id="minecraft:grass_block" title="Grass Block (minecraft:grass_block)"><img class="mc-icon-sm" src="../assets/icons/minecraft/grass_block.png" alt="" loading="lazy"><span>Grass Block</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:dirt_path"><img class="mc-icon-sm" src="../assets/icons/minecraft/dirt_path.png" alt="" loading="lazy"><span>Dirt Path</span></span>
+          <span class="item-pill out" data-item-id="minecraft:dirt_path" title="Dirt Path (minecraft:dirt_path)"><img class="mc-icon-sm" src="../assets/icons/minecraft/dirt_path.png" alt="" loading="lazy"><span>Dirt Path</span></span>
         </div>
     </article>
-    <article id="recipe-dirt_path-3" class="recipe-card" data-type="Create: プレス機" data-search="dirt path environmental:dirt_path create: プレス機 dirt">
+    <article id="recipe-aether_dirt_path" class="recipe-card" data-type="Create: プレス機" data-search="aether dirt path aether:aether_dirt_path create: プレス機 aether dirt aether dirt path">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="aether:aether_dirt_path">Aether Dirt Path</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: プレス機</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="aether:aether_dirt" title="Aether Dirt (aether:aether_dirt)"><span>Aether Dirt</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="aether:aether_dirt_path" title="Aether Dirt Path (aether:aether_dirt_path)"><span>Aether Dirt Path</span></span>
+        </div>
+    </article>
+    <article id="recipe-aether_dirt_path-2" class="recipe-card" data-type="Create: プレス機" data-search="aether dirt path aether:aether_dirt_path create: プレス機 aether grass block aether dirt path">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="aether:aether_dirt_path">Aether Dirt Path</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: プレス機</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="aether:aether_grass_block" title="Aether Grass Block (aether:aether_grass_block)"><span>Aether Grass Block</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="aether:aether_dirt_path" title="Aether Dirt Path (aether:aether_dirt_path)"><span>Aether Dirt Path</span></span>
+        </div>
+    </article>
+    <article id="recipe-dirt_path-3" class="recipe-card" data-type="Create: プレス機" data-search="dirt path environmental:dirt_path create: プレス機 dirt dirt path">
       <div class="recipe-head">
         <span class="recipe-result-name" title="environmental:dirt_path">Dirt Path</span>
-        <span class="badge">Create: プレス機</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: プレス機</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:dirt"><img class="mc-icon-sm" src="../assets/icons/minecraft/dirt.png" alt="" loading="lazy"><span>Dirt</span></span>
+          <span class="item-pill" data-item-id="minecraft:dirt" title="Dirt (minecraft:dirt)"><img class="mc-icon-sm" src="../assets/icons/minecraft/dirt.png" alt="" loading="lazy"><span>Dirt</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="environmental:dirt_path"><span>Dirt Path</span></span>
+          <span class="item-pill out" data-item-id="environmental:dirt_path" title="Dirt Path (environmental:dirt_path)"><span>Dirt Path</span></span>
         </div>
     </article>
-    <article id="recipe-podzol_path" class="recipe-card" data-type="Create: プレス機" data-search="podzol path environmental:podzol_path create: プレス機 podzol">
+    <article id="recipe-crustose_path" class="recipe-card" data-type="Create: プレス機" data-search="crustose path atmospheric:crustose_path create: プレス機 crustose crustose path">
+      <div class="recipe-head">
+        <span class="recipe-result-name" title="atmospheric:crustose_path">Crustose Path</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: プレス機</span></div>
+      </div>
+      
+        <div class="io-flow">
+          <span class="item-pill" data-item-id="atmospheric:crustose" title="Crustose (atmospheric:crustose)"><span>Crustose</span></span>
+          <span class="recipe-arrow">→</span>
+          <span class="item-pill out" data-item-id="atmospheric:crustose_path" title="Crustose Path (atmospheric:crustose_path)"><span>Crustose Path</span></span>
+        </div>
+    </article>
+    <article id="recipe-podzol_path" class="recipe-card" data-type="Create: プレス機" data-search="podzol path environmental:podzol_path create: プレス機 podzol podzol path">
       <div class="recipe-head">
         <span class="recipe-result-name" title="environmental:podzol_path">Podzol Path</span>
-        <span class="badge">Create: プレス機</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: プレス機</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:podzol"><img class="mc-icon-sm" src="../assets/icons/minecraft/podzol.png" alt="" loading="lazy"><span>Podzol</span></span>
+          <span class="item-pill" data-item-id="minecraft:podzol" title="Podzol (minecraft:podzol)"><img class="mc-icon-sm" src="../assets/icons/minecraft/podzol.png" alt="" loading="lazy"><span>Podzol</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="environmental:podzol_path"><span>Podzol Path</span></span>
+          <span class="item-pill out" data-item-id="environmental:podzol_path" title="Podzol Path (environmental:podzol_path)"><span>Podzol Path</span></span>
         </div>
     </article>
-    <article id="recipe-soul_soil_path" class="recipe-card" data-type="Create: プレス機" data-search="soul soil path infernalexp:soul_soil_path create: プレス機 soul soil">
+    <article id="recipe-soul_soil_path" class="recipe-card" data-type="Create: プレス機" data-search="soul soil path infernalexp:soul_soil_path create: プレス機 soul soil soul soil path">
       <div class="recipe-head">
         <span class="recipe-result-name" title="infernalexp:soul_soil_path">Soul Soil Path</span>
-        <span class="badge">Create: プレス機</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: プレス機</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:soul_soil"><img class="mc-icon-sm" src="../assets/icons/minecraft/soul_soil.png" alt="" loading="lazy"><span>Soul Soil</span></span>
+          <span class="item-pill" data-item-id="minecraft:soul_soil" title="Soul Soil (minecraft:soul_soil)"><img class="mc-icon-sm" src="../assets/icons/minecraft/soul_soil.png" alt="" loading="lazy"><span>Soul Soil</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="infernalexp:soul_soil_path"><span>Soul Soil Path</span></span>
+          <span class="item-pill out" data-item-id="infernalexp:soul_soil_path" title="Soul Soil Path (infernalexp:soul_soil_path)"><span>Soul Soil Path</span></span>
         </div>
     </article>
-    <article id="recipe-mycelium_path" class="recipe-card" data-type="Create: プレス機" data-search="mycelium path environmental:mycelium_path create: プレス機 mycelium">
+    <article id="recipe-mycelium_path" class="recipe-card" data-type="Create: プレス機" data-search="mycelium path environmental:mycelium_path create: プレス機 mycelium mycelium path">
       <div class="recipe-head">
         <span class="recipe-result-name" title="environmental:mycelium_path">Mycelium Path</span>
-        <span class="badge">Create: プレス機</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: プレス機</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:mycelium"><img class="mc-icon-sm" src="../assets/icons/minecraft/mycelium.png" alt="" loading="lazy"><span>Mycelium</span></span>
+          <span class="item-pill" data-item-id="minecraft:mycelium" title="Mycelium (minecraft:mycelium)"><img class="mc-icon-sm" src="../assets/icons/minecraft/mycelium.png" alt="" loading="lazy"><span>Mycelium</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="environmental:mycelium_path"><span>Mycelium Path</span></span>
+          <span class="item-pill out" data-item-id="environmental:mycelium_path" title="Mycelium Path (environmental:mycelium_path)"><span>Mycelium Path</span></span>
         </div>
     </article>
-    <article id="recipe-warped_nylium_path" class="recipe-card" data-type="Create: プレス機" data-search="warped nylium path infernalexp:warped_nylium_path create: プレス機 warped nylium">
+    <article id="recipe-cursed_earth_path" class="recipe-card" data-type="Create: プレス機" data-search="cursed earth path vampirism:cursed_earth_path create: プレス機 cursed grass cursed earth path">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="infernalexp:warped_nylium_path">Warped Nylium Path</span>
-        <span class="badge">Create: プレス機</span>
+        <span class="recipe-result-name" title="vampirism:cursed_earth_path">Cursed Earth Path</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: プレス機</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:warped_nylium"><img class="mc-icon-sm" src="../assets/icons/minecraft/warped_nylium.png" alt="" loading="lazy"><span>Warped Nylium</span></span>
+          <span class="item-pill" data-item-id="vampirism:cursed_grass" title="Cursed Grass (vampirism:cursed_grass)"><span>Cursed Grass</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="infernalexp:warped_nylium_path"><span>Warped Nylium Path</span></span>
+          <span class="item-pill out" data-item-id="vampirism:cursed_earth_path" title="Cursed Earth Path (vampirism:cursed_earth_path)"><span>Cursed Earth Path</span></span>
         </div>
     </article>
-    <article id="recipe-cogwheel-2" class="recipe-card" data-type="Create: デプロイヤー" data-search="歯車 create:cogwheel create: デプロイヤー シャフト 任意の板材">
+    <article id="recipe-cogwheel-2" class="recipe-card" data-type="Create: デプロイヤー" data-search="歯車 create:cogwheel create: デプロイヤー シャフト 任意の板材 歯車">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:cogwheel">歯車</span>
-        <span class="badge">Create: デプロイヤー</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: デプロイヤー</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create:shaft"><img class="mc-icon-sm" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span>シャフト</span></span><span class="item-pill" title="#minecraft:planks"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span>任意の板材</span></span>
+          <span class="item-pill" data-item-id="create:shaft" title="シャフト (create:shaft)"><img class="mc-icon-sm" src="../assets/icons/create/shaft.png" alt="" loading="lazy"><span>シャフト</span></span><span class="item-pill" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span>任意の板材</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:cogwheel"><img class="mc-icon-sm" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span>歯車</span></span>
+          <span class="item-pill out" data-item-id="create:cogwheel" title="歯車 (create:cogwheel)"><img class="mc-icon-sm" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span>歯車</span></span>
         </div>
     </article>
-    <article id="recipe-large_cogwheel" class="recipe-card" data-type="Create: デプロイヤー" data-search="大きな歯車 create:large_cogwheel create: デプロイヤー 歯車 任意の板材">
+    <article id="recipe-large_cogwheel" class="recipe-card" data-type="Create: デプロイヤー" data-search="大きな歯車 create:large_cogwheel create: デプロイヤー 歯車 任意の板材 大きな歯車">
       <div class="recipe-head">
         <span class="recipe-result-name" title="create:large_cogwheel">大きな歯車</span>
-        <span class="badge">Create: デプロイヤー</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: デプロイヤー</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="create:cogwheel"><img class="mc-icon-sm" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span>歯車</span></span><span class="item-pill" title="#minecraft:planks"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span>任意の板材</span></span>
+          <span class="item-pill" data-item-id="create:cogwheel" title="歯車 (create:cogwheel)"><img class="mc-icon-sm" src="../assets/icons/create/cogwheel.png" alt="" loading="lazy"><span>歯車</span></span><span class="item-pill" data-item-id="minecraft:oak_planks" title="任意の板材 (#minecraft:planks)"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_planks.png" alt="" loading="lazy"><span>任意の板材</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:large_cogwheel"><img class="mc-icon-sm" src="../assets/icons/create/large_cogwheel.png" alt="" loading="lazy"><span>大きな歯車</span></span>
+          <span class="item-pill out" data-item-id="create:large_cogwheel" title="大きな歯車 (create:large_cogwheel)"><img class="mc-icon-sm" src="../assets/icons/create/large_cogwheel.png" alt="" loading="lazy"><span>大きな歯車</span></span>
         </div>
     </article>
-    <article id="recipe-copper_bulb" class="recipe-card" data-type="Create: デプロイヤー" data-search="copper bulb minecraft:copper_bulb create: デプロイヤー waxed copper bulb #axes">
+    <article id="recipe-copper_bulb" class="recipe-card" data-type="Create: デプロイヤー" data-search="copper bulb minecraft:copper_bulb create: デプロイヤー waxed copper bulb diamond axe 等 copper bulb">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:copper_bulb">Copper Bulb</span>
-        <span class="badge">Create: デプロイヤー</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: デプロイヤー</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:waxed_copper_bulb"><img class="mc-icon-sm" src="../assets/icons/minecraft/waxed_copper_bulb.png" alt="" loading="lazy"><span>Waxed Copper Bulb</span></span><span class="item-pill" title="#minecraft:axes"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond_axe.png" alt="" loading="lazy"><span>#axes</span></span>
+          <span class="item-pill" data-item-id="minecraft:waxed_copper_bulb" title="Waxed Copper Bulb (minecraft:waxed_copper_bulb)"><img class="mc-icon-sm" src="../assets/icons/minecraft/waxed_copper_bulb.png" alt="" loading="lazy"><span>Waxed Copper Bulb</span></span><span class="item-pill" data-item-id="minecraft:diamond_axe" title="Diamond Axe 等 (#minecraft:axes)"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond_axe.png" alt="" loading="lazy"><span>Diamond Axe 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:copper_bulb"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_bulb.png" alt="" loading="lazy"><span>Copper Bulb</span></span>
+          <span class="item-pill out" data-item-id="minecraft:copper_bulb" title="Copper Bulb (minecraft:copper_bulb)"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_bulb.png" alt="" loading="lazy"><span>Copper Bulb</span></span>
         </div>
     </article>
-    <article id="recipe-copper_bulb-2" class="recipe-card" data-type="Create: デプロイヤー" data-search="copper bulb minecraft:copper_bulb create: デプロイヤー exposed copper bulb #axes">
+    <article id="recipe-copper_bulb-2" class="recipe-card" data-type="Create: デプロイヤー" data-search="copper bulb minecraft:copper_bulb create: デプロイヤー exposed copper bulb diamond axe 等 copper bulb">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:copper_bulb">Copper Bulb</span>
-        <span class="badge">Create: デプロイヤー</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: デプロイヤー</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:exposed_copper_bulb"><img class="mc-icon-sm" src="../assets/icons/minecraft/exposed_copper_bulb.png" alt="" loading="lazy"><span>Exposed Copper Bulb</span></span><span class="item-pill" title="#minecraft:axes"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond_axe.png" alt="" loading="lazy"><span>#axes</span></span>
+          <span class="item-pill" data-item-id="minecraft:exposed_copper_bulb" title="Exposed Copper Bulb (minecraft:exposed_copper_bulb)"><img class="mc-icon-sm" src="../assets/icons/minecraft/exposed_copper_bulb.png" alt="" loading="lazy"><span>Exposed Copper Bulb</span></span><span class="item-pill" data-item-id="minecraft:diamond_axe" title="Diamond Axe 等 (#minecraft:axes)"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond_axe.png" alt="" loading="lazy"><span>Diamond Axe 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:copper_bulb"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_bulb.png" alt="" loading="lazy"><span>Copper Bulb</span></span>
+          <span class="item-pill out" data-item-id="minecraft:copper_bulb" title="Copper Bulb (minecraft:copper_bulb)"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_bulb.png" alt="" loading="lazy"><span>Copper Bulb</span></span>
         </div>
     </article>
-    <article id="recipe-copper_door" class="recipe-card" data-type="Create: デプロイヤー" data-search="copper door minecraft:copper_door create: デプロイヤー exposed copper door #axes">
+    <article id="recipe-copper_door" class="recipe-card" data-type="Create: デプロイヤー" data-search="copper door minecraft:copper_door create: デプロイヤー exposed copper door diamond axe 等 copper door">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:copper_door">Copper Door</span>
-        <span class="badge">Create: デプロイヤー</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: デプロイヤー</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:exposed_copper_door"><img class="mc-icon-sm" src="../assets/icons/minecraft/exposed_copper_door.png" alt="" loading="lazy"><span>Exposed Copper Door</span></span><span class="item-pill" title="#minecraft:axes"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond_axe.png" alt="" loading="lazy"><span>#axes</span></span>
+          <span class="item-pill" data-item-id="minecraft:exposed_copper_door" title="Exposed Copper Door (minecraft:exposed_copper_door)"><img class="mc-icon-sm" src="../assets/icons/minecraft/exposed_copper_door.png" alt="" loading="lazy"><span>Exposed Copper Door</span></span><span class="item-pill" data-item-id="minecraft:diamond_axe" title="Diamond Axe 等 (#minecraft:axes)"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond_axe.png" alt="" loading="lazy"><span>Diamond Axe 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:copper_door"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_door.png" alt="" loading="lazy"><span>Copper Door</span></span>
+          <span class="item-pill out" data-item-id="minecraft:copper_door" title="Copper Door (minecraft:copper_door)"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_door.png" alt="" loading="lazy"><span>Copper Door</span></span>
         </div>
     </article>
-    <article id="recipe-copper_door-2" class="recipe-card" data-type="Create: デプロイヤー" data-search="copper door minecraft:copper_door create: デプロイヤー waxed copper door #axes">
+    <article id="recipe-copper_door-2" class="recipe-card" data-type="Create: デプロイヤー" data-search="copper door minecraft:copper_door create: デプロイヤー waxed copper door diamond axe 等 copper door">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:copper_door">Copper Door</span>
-        <span class="badge">Create: デプロイヤー</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: デプロイヤー</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:waxed_copper_door"><img class="mc-icon-sm" src="../assets/icons/minecraft/waxed_copper_door.png" alt="" loading="lazy"><span>Waxed Copper Door</span></span><span class="item-pill" title="#minecraft:axes"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond_axe.png" alt="" loading="lazy"><span>#axes</span></span>
+          <span class="item-pill" data-item-id="minecraft:waxed_copper_door" title="Waxed Copper Door (minecraft:waxed_copper_door)"><img class="mc-icon-sm" src="../assets/icons/minecraft/waxed_copper_door.png" alt="" loading="lazy"><span>Waxed Copper Door</span></span><span class="item-pill" data-item-id="minecraft:diamond_axe" title="Diamond Axe 等 (#minecraft:axes)"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond_axe.png" alt="" loading="lazy"><span>Diamond Axe 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:copper_door"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_door.png" alt="" loading="lazy"><span>Copper Door</span></span>
+          <span class="item-pill out" data-item-id="minecraft:copper_door" title="Copper Door (minecraft:copper_door)"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_door.png" alt="" loading="lazy"><span>Copper Door</span></span>
         </div>
     </article>
-    <article id="recipe-copper_block" class="recipe-card" data-type="Create: デプロイヤー" data-search="copper block minecraft:copper_block create: デプロイヤー waxed copper block #axes">
+    <article id="recipe-copper_block" class="recipe-card" data-type="Create: デプロイヤー" data-search="copper block minecraft:copper_block create: デプロイヤー waxed copper block diamond axe 等 copper block">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:copper_block">Copper Block</span>
-        <span class="badge">Create: デプロイヤー</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: デプロイヤー</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:waxed_copper_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/waxed_copper_block.png" alt="" loading="lazy"><span>Waxed Copper Block</span></span><span class="item-pill" title="#minecraft:axes"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond_axe.png" alt="" loading="lazy"><span>#axes</span></span>
+          <span class="item-pill" data-item-id="minecraft:waxed_copper_block" title="Waxed Copper Block (minecraft:waxed_copper_block)"><img class="mc-icon-sm" src="../assets/icons/minecraft/waxed_copper_block.png" alt="" loading="lazy"><span>Waxed Copper Block</span></span><span class="item-pill" data-item-id="minecraft:diamond_axe" title="Diamond Axe 等 (#minecraft:axes)"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond_axe.png" alt="" loading="lazy"><span>Diamond Axe 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:copper_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_block.png" alt="" loading="lazy"><span>Copper Block</span></span>
+          <span class="item-pill out" data-item-id="minecraft:copper_block" title="Copper Block (minecraft:copper_block)"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_block.png" alt="" loading="lazy"><span>Copper Block</span></span>
         </div>
     </article>
-    <article id="recipe-copper_block-2" class="recipe-card" data-type="Create: デプロイヤー" data-search="copper block minecraft:copper_block create: デプロイヤー exposed copper #axes">
+    <article id="recipe-copper_block-2" class="recipe-card" data-type="Create: デプロイヤー" data-search="copper block minecraft:copper_block create: デプロイヤー exposed copper diamond axe 等 copper block">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:copper_block">Copper Block</span>
-        <span class="badge">Create: デプロイヤー</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">Create: デプロイヤー</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:exposed_copper"><img class="mc-icon-sm" src="../assets/icons/minecraft/exposed_copper.png" alt="" loading="lazy"><span>Exposed Copper</span></span><span class="item-pill" title="#minecraft:axes"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond_axe.png" alt="" loading="lazy"><span>#axes</span></span>
+          <span class="item-pill" data-item-id="minecraft:exposed_copper" title="Exposed Copper (minecraft:exposed_copper)"><img class="mc-icon-sm" src="../assets/icons/minecraft/exposed_copper.png" alt="" loading="lazy"><span>Exposed Copper</span></span><span class="item-pill" data-item-id="minecraft:diamond_axe" title="Diamond Axe 等 (#minecraft:axes)"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond_axe.png" alt="" loading="lazy"><span>Diamond Axe 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:copper_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_block.png" alt="" loading="lazy"><span>Copper Block</span></span>
-        </div>
-    </article>
-    <article id="recipe-copper_grate" class="recipe-card" data-type="Create: デプロイヤー" data-search="copper grate minecraft:copper_grate create: デプロイヤー exposed copper grate #axes">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="minecraft:copper_grate">Copper Grate</span>
-        <span class="badge">Create: デプロイヤー</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="minecraft:exposed_copper_grate"><img class="mc-icon-sm" src="../assets/icons/minecraft/exposed_copper_grate.png" alt="" loading="lazy"><span>Exposed Copper Grate</span></span><span class="item-pill" title="#minecraft:axes"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond_axe.png" alt="" loading="lazy"><span>#axes</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:copper_grate"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_grate.png" alt="" loading="lazy"><span>Copper Grate</span></span>
-        </div>
-    </article>
-    <article id="recipe-copper_grate-2" class="recipe-card" data-type="Create: デプロイヤー" data-search="copper grate minecraft:copper_grate create: デプロイヤー waxed copper grate #axes">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="minecraft:copper_grate">Copper Grate</span>
-        <span class="badge">Create: デプロイヤー</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="minecraft:waxed_copper_grate"><img class="mc-icon-sm" src="../assets/icons/minecraft/waxed_copper_grate.png" alt="" loading="lazy"><span>Waxed Copper Grate</span></span><span class="item-pill" title="#minecraft:axes"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond_axe.png" alt="" loading="lazy"><span>#axes</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:copper_grate"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_grate.png" alt="" loading="lazy"><span>Copper Grate</span></span>
-        </div>
-    </article>
-    <article id="recipe-chiseled_copper" class="recipe-card" data-type="Create: デプロイヤー" data-search="chiseled copper minecraft:chiseled_copper create: デプロイヤー waxed chiseled copper #axes">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="minecraft:chiseled_copper">Chiseled Copper</span>
-        <span class="badge">Create: デプロイヤー</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="minecraft:waxed_chiseled_copper"><img class="mc-icon-sm" src="../assets/icons/minecraft/waxed_chiseled_copper.png" alt="" loading="lazy"><span>Waxed Chiseled Copper</span></span><span class="item-pill" title="#minecraft:axes"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond_axe.png" alt="" loading="lazy"><span>#axes</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:chiseled_copper"><img class="mc-icon-sm" src="../assets/icons/minecraft/chiseled_copper.png" alt="" loading="lazy"><span>Chiseled Copper</span></span>
-        </div>
-    </article>
-    <article id="recipe-chiseled_copper-2" class="recipe-card" data-type="Create: デプロイヤー" data-search="chiseled copper minecraft:chiseled_copper create: デプロイヤー exposed chiseled copper #axes">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="minecraft:chiseled_copper">Chiseled Copper</span>
-        <span class="badge">Create: デプロイヤー</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="minecraft:exposed_chiseled_copper"><img class="mc-icon-sm" src="../assets/icons/minecraft/exposed_chiseled_copper.png" alt="" loading="lazy"><span>Exposed Chiseled Copper</span></span><span class="item-pill" title="#minecraft:axes"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond_axe.png" alt="" loading="lazy"><span>#axes</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:chiseled_copper"><img class="mc-icon-sm" src="../assets/icons/minecraft/chiseled_copper.png" alt="" loading="lazy"><span>Chiseled Copper</span></span>
-        </div>
-    </article>
-    <article id="recipe-copper_trapdoor" class="recipe-card" data-type="Create: デプロイヤー" data-search="copper trapdoor minecraft:copper_trapdoor create: デプロイヤー exposed copper trapdoor #axes">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="minecraft:copper_trapdoor">Copper Trapdoor</span>
-        <span class="badge">Create: デプロイヤー</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="minecraft:exposed_copper_trapdoor"><img class="mc-icon-sm" src="../assets/icons/minecraft/exposed_copper_trapdoor.png" alt="" loading="lazy"><span>Exposed Copper Trapdoor</span></span><span class="item-pill" title="#minecraft:axes"><img class="mc-icon-sm" src="../assets/icons/minecraft/diamond_axe.png" alt="" loading="lazy"><span>#axes</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:copper_trapdoor"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_trapdoor.png" alt="" loading="lazy"><span>Copper Trapdoor</span></span>
-        </div>
-    </article>
-    <article id="recipe-ice" class="recipe-card" data-type="Create: 圧縮（プレス＋鉢）" data-search="ice minecraft:ice create: 圧縮（プレス＋鉢） snow block ×9">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="minecraft:ice">Ice</span>
-        <span class="badge">Create: 圧縮（プレス＋鉢）</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="minecraft:snow_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/snow_block.png" alt="" loading="lazy"><span>Snow Block ×9</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:ice"><img class="mc-icon-sm" src="../assets/icons/minecraft/ice.png" alt="" loading="lazy"><span>Ice</span></span>
-        </div>
-    </article>
-    <article id="recipe-diorite" class="recipe-card" data-type="Create: 圧縮（プレス＋鉢）" data-search="閃緑岩 minecraft:diorite create: 圧縮（プレス＋鉢） 火打石 ×2 calcite lava">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="minecraft:diorite">閃緑岩</span>
-        <span class="badge">Create: 圧縮（プレス＋鉢）</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="minecraft:flint"><img class="mc-icon-sm" src="../assets/icons/minecraft/flint.png" alt="" loading="lazy"><span>火打石 ×2</span></span><span class="item-pill" title="minecraft:calcite"><img class="mc-icon-sm" src="../assets/icons/minecraft/calcite.png" alt="" loading="lazy"><span>Calcite</span></span><span class="item-pill" title="minecraft:lava"><img class="mc-icon-sm" src="../assets/icons/minecraft/lava.png" alt="" loading="lazy"><span>Lava</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:diorite"><img class="mc-icon-sm" src="../assets/icons/minecraft/diorite.png" alt="" loading="lazy"><span>閃緑岩</span></span>
-        </div>
-    </article>
-    <article id="recipe-granite" class="recipe-card" data-type="Create: 圧縮（プレス＋鉢）" data-search="花崗岩 minecraft:granite create: 圧縮（プレス＋鉢） 火打石 ×2 red sand lava">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="minecraft:granite">花崗岩</span>
-        <span class="badge">Create: 圧縮（プレス＋鉢）</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="minecraft:flint"><img class="mc-icon-sm" src="../assets/icons/minecraft/flint.png" alt="" loading="lazy"><span>火打石 ×2</span></span><span class="item-pill" title="minecraft:red_sand"><img class="mc-icon-sm" src="../assets/icons/minecraft/red_sand.png" alt="" loading="lazy"><span>Red Sand</span></span><span class="item-pill" title="minecraft:lava"><img class="mc-icon-sm" src="../assets/icons/minecraft/lava.png" alt="" loading="lazy"><span>Lava</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:granite"><img class="mc-icon-sm" src="../assets/icons/minecraft/granite.png" alt="" loading="lazy"><span>花崗岩</span></span>
-        </div>
-    </article>
-    <article id="recipe-andesite" class="recipe-card" data-type="Create: 圧縮（プレス＋鉢）" data-search="安山岩 minecraft:andesite create: 圧縮（プレス＋鉢） 火打石 ×2 gravel lava">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="minecraft:andesite">安山岩</span>
-        <span class="badge">Create: 圧縮（プレス＋鉢）</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="minecraft:flint"><img class="mc-icon-sm" src="../assets/icons/minecraft/flint.png" alt="" loading="lazy"><span>火打石 ×2</span></span><span class="item-pill" title="minecraft:gravel"><img class="mc-icon-sm" src="../assets/icons/minecraft/gravel.png" alt="" loading="lazy"><span>Gravel</span></span><span class="item-pill" title="minecraft:lava"><img class="mc-icon-sm" src="../assets/icons/minecraft/lava.png" alt="" loading="lazy"><span>Lava</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:andesite"><img class="mc-icon-sm" src="../assets/icons/minecraft/andesite.png" alt="" loading="lazy"><span>安山岩</span></span>
-        </div>
-    </article>
-    <article id="recipe-honey_block" class="recipe-card" data-type="Create: 圧縮（プレス＋鉢）" data-search="honey block minecraft:honey_block create: 圧縮（プレス＋鉢） #honey">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="minecraft:honey_block">Honey Block</span>
-        <span class="badge">Create: 圧縮（プレス＋鉢）</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="#c:honey"><span>#honey</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:honey_block"><img class="mc-icon-sm" src="../assets/icons/minecraft/honey_block.png" alt="" loading="lazy"><span>Honey Block</span></span>
-        </div>
-    </article>
-    <article id="recipe-blaze_cake_base" class="recipe-card" data-type="Create: 圧縮（プレス＋鉢）" data-search="ブレイズケーキの型 create:blaze_cake_base create: 圧縮（プレス＋鉢） 卵 砂糖 ネザーラックの粉">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="create:blaze_cake_base">ブレイズケーキの型</span>
-        <span class="badge">Create: 圧縮（プレス＋鉢）</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="#c:eggs"><img class="mc-icon-sm" src="../assets/icons/minecraft/egg.png" alt="" loading="lazy"><span>卵</span></span><span class="item-pill" title="minecraft:sugar"><img class="mc-icon-sm" src="../assets/icons/minecraft/sugar.png" alt="" loading="lazy"><span>砂糖</span></span><span class="item-pill" title="create:cinder_flour"><img class="mc-icon-sm" src="../assets/icons/create/cinder_flour.png" alt="" loading="lazy"><span>ネザーラックの粉</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:blaze_cake_base"><img class="mc-icon-sm" src="../assets/icons/create/blaze_cake_base.png" alt="" loading="lazy"><span>ブレイズケーキの型</span></span>
-        </div>
-    </article>
-    <article id="recipe-bar_of_chocolate" class="recipe-card" data-type="Create: 圧縮（プレス＋鉢）" data-search="チョコレートバー create:bar_of_chocolate create: 圧縮（プレス＋鉢） チョコレート">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="create:bar_of_chocolate">チョコレートバー</span>
-        <span class="badge">Create: 圧縮（プレス＋鉢）</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="create:chocolate"><img class="mc-icon-sm" src="../assets/icons/create/chocolate.png" alt="" loading="lazy"><span>チョコレート</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="create:bar_of_chocolate"><img class="mc-icon-sm" src="../assets/icons/create/bar_of_chocolate.png" alt="" loading="lazy"><span>チョコレートバー</span></span>
-        </div>
-    </article>
-    <article id="recipe-coal" class="recipe-card" data-type="Create: 粉砕ホイール" data-search="石炭 minecraft:coal create: 粉砕ホイール deepslate coal ore">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="minecraft:coal">石炭 ×2</span>
-        <span class="badge">Create: 粉砕ホイール</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="minecraft:deepslate_coal_ore"><img class="mc-icon-sm" src="../assets/icons/minecraft/deepslate_coal_ore.png" alt="" loading="lazy"><span>Deepslate Coal Ore</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:coal"><img class="mc-icon-sm" src="../assets/icons/minecraft/coal.png" alt="" loading="lazy"><span>石炭 ×2</span></span>
-        </div>
-    </article>
-    <article id="recipe-coal-2" class="recipe-card" data-type="Create: 粉砕ホイール" data-search="石炭 minecraft:coal create: 粉砕ホイール coal ore">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="minecraft:coal">石炭</span>
-        <span class="badge">Create: 粉砕ホイール</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="minecraft:coal_ore"><img class="mc-icon-sm" src="../assets/icons/minecraft/coal_ore.png" alt="" loading="lazy"><span>Coal Ore</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:coal"><img class="mc-icon-sm" src="../assets/icons/minecraft/coal.png" alt="" loading="lazy"><span>石炭</span></span>
+          <span class="item-pill out" data-item-id="minecraft:copper_block" title="Copper Block (minecraft:copper_block)"><img class="mc-icon-sm" src="../assets/icons/minecraft/copper_block.png" alt="" loading="lazy"><span>Copper Block</span></span>
         </div>
     </article></div>
     
@@ -1075,6 +1089,7 @@
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
+  <script src="../assets/recipe-links.js" defer></script>
   <script src="../assets/app.js" defer></script>
 </body>
 </html>

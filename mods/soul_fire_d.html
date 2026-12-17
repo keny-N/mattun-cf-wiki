@@ -51,16 +51,16 @@
         </div>
         <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="作業台（不定形）" aria-pressed="false">作業台（不定形） (1)</button></div>
         <div id="recipe-grid" class="recipe-grid">
-    <article id="recipe-soul_fire_charge" class="recipe-card" data-type="作業台（不定形）" data-search="魂の火のチャージ minecraft:soul_fire_charge 作業台（不定形） 火薬 ガストの涙 石炭">
+    <article id="recipe-soul_fire_charge" class="recipe-card" data-type="作業台（不定形）" data-search="魂の火のチャージ minecraft:soul_fire_charge 作業台（不定形） 火薬 ガストの涙 石炭 魂の火のチャージ ×16">
       <div class="recipe-head">
         <span class="recipe-result-name" title="minecraft:soul_fire_charge">魂の火のチャージ ×16</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:gunpowder"><img class="mc-icon-sm" src="../assets/icons/minecraft/gunpowder.png" alt="" loading="lazy"><span>火薬</span></span><span class="item-pill" title="minecraft:ghast_tear"><img class="mc-icon-sm" src="../assets/icons/minecraft/ghast_tear.png" alt="" loading="lazy"><span>ガストの涙</span></span><span class="item-pill" title="minecraft:coal"><img class="mc-icon-sm" src="../assets/icons/minecraft/coal.png" alt="" loading="lazy"><span>石炭</span></span>
+          <span class="item-pill" data-item-id="minecraft:gunpowder" title="火薬 (minecraft:gunpowder)"><img class="mc-icon-sm" src="../assets/icons/minecraft/gunpowder.png" alt="" loading="lazy"><span>火薬</span></span><span class="item-pill" data-item-id="minecraft:ghast_tear" title="ガストの涙 (minecraft:ghast_tear)"><img class="mc-icon-sm" src="../assets/icons/minecraft/ghast_tear.png" alt="" loading="lazy"><span>ガストの涙</span></span><span class="item-pill" data-item-id="minecraft:coal" title="石炭 (minecraft:coal)"><img class="mc-icon-sm" src="../assets/icons/minecraft/coal.png" alt="" loading="lazy"><span>石炭</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="minecraft:soul_fire_charge"><img class="mc-icon-sm" src="../assets/icons/minecraft/soul_fire_charge.png" alt="" loading="lazy"><span>魂の火のチャージ ×16</span></span>
+          <span class="item-pill out" data-item-id="minecraft:soul_fire_charge" title="魂の火のチャージ ×16 (minecraft:soul_fire_charge)"><img class="mc-icon-sm" src="../assets/icons/minecraft/soul_fire_charge.png" alt="" loading="lazy"><span>魂の火のチャージ ×16</span></span>
         </div>
     </article></div>
     
@@ -71,6 +71,7 @@
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
+  <script src="../assets/recipe-links.js" defer></script>
   <script src="../assets/app.js" defer></script>
 </body>
 </html>

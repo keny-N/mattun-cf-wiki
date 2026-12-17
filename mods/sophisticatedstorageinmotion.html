@@ -38,413 +38,193 @@
       </div>
     </section>
 
-    <nav class="toc-bar" aria-label="ページ内目次"><span class="toc-label">目次：</span><a class="toc-link" href="#sec-recipes">🛠️ 実レシピ (33)</a><a class="toc-link" href="#sec-related">🔗 関連MOD</a></nav>
+    <nav class="toc-bar" aria-label="ページ内目次"><span class="toc-label">目次：</span><a class="toc-link" href="#sec-recipes">🛠️ 実レシピ (14)</a><a class="toc-link" href="#sec-related">🔗 関連MOD</a></nav>
     
     
     
     
-        <h2 id="sec-recipes" class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 33 / 209 件</span></h2>
-        <p class="recipe-note">MOD本体から抽出した全 209 件のうち代表的な 33 件を掲載（未掲載レシピはゲーム内のEMIで確認できます）</p>
+        <h2 id="sec-recipes" class="section-title">実レシピ一覧 <span class="badge badge-green">抽出済 14 / 209 件</span></h2>
+        <p class="recipe-note">MOD本体から抽出した全 209 件のうち代表的な 14 件を掲載（未掲載レシピはゲーム内のEMIで確認できます）</p>
         <div class="controls">
-          <input id="recipe-search" class="search-input" type="search" aria-label="抽出済みレシピを検索" placeholder="抽出済み 33 件から検索（スペース区切りAND検索可：例 鉄 インゴット）…">
-          <span class="stat-pill" aria-live="polite">表示中：<strong id="recipe-visible-count">33</strong> 件</span>
+          <input id="recipe-search" class="search-input" type="search" aria-label="抽出済みレシピを検索" placeholder="抽出済み 14 件から検索（スペース区切りAND検索可：例 鉄 インゴット）…">
+          <span class="stat-pill" aria-live="polite">表示中：<strong id="recipe-visible-count">14</strong> 件</span>
         </div>
-        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="moving storage tier upgrade shapeless recipe" aria-pressed="false">moving storage tier upgrade shapeless recipe (13)</button><button class="chip type-chip" data-type="作業台（不定形）" aria-pressed="false">作業台（不定形） (10)</button><button class="chip type-chip" data-type="moving storage from storage" aria-pressed="false">moving storage from storage (10)</button></div>
+        <div class="filter-chips"><button class="chip type-chip active" data-type="ALL" aria-pressed="true">すべて</button><button class="chip type-chip" data-type="moving storage tier upgrade shaped recipe" aria-pressed="false">moving storage tier upgrade shaped recipe (4)</button><button class="chip type-chip" data-type="moving storage tier upgrade shapeless recipe" aria-pressed="false">moving storage tier upgrade shapeless recipe (4)</button><button class="chip type-chip" data-type="作業台（不定形）" aria-pressed="false">作業台（不定形） (3)</button><button class="chip type-chip" data-type="moving storage from storage" aria-pressed="false">moving storage from storage (3)</button></div>
         <div id="recipe-grid" class="recipe-grid">
-    <article id="recipe-storage_boat" class="recipe-card" data-type="作業台（不定形）" data-search="%2$s付きの%1$sボート sophisticatedstorageinmotion:storage_boat 作業台（不定形） spruce chest boat レッドストーントーチ">
+    <article id="recipe-storage_boat" class="recipe-card" data-type="作業台（不定形）" data-search="%2$s付きの%1$sボート sophisticatedstorageinmotion:storage_boat 作業台（不定形） spruce chest boat レッドストーントーチ %2$s付きの%1$sボート">
       <div class="recipe-head">
         <span class="recipe-result-name" title="sophisticatedstorageinmotion:storage_boat">%2$s付きの%1$sボート</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:spruce_chest_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/spruce_chest_boat.png" alt="" loading="lazy"><span>Spruce Chest Boat</span></span><span class="item-pill" title="minecraft:redstone_torch"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span>レッドストーントーチ</span></span>
+          <span class="item-pill" data-item-id="minecraft:spruce_chest_boat" title="Spruce Chest Boat (minecraft:spruce_chest_boat)"><img class="mc-icon-sm" src="../assets/icons/minecraft/spruce_chest_boat.png" alt="" loading="lazy"><span>Spruce Chest Boat</span></span><span class="item-pill" data-item-id="minecraft:redstone_torch" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span>レッドストーントーチ</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="sophisticatedstorageinmotion:storage_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_boat.png" alt="" loading="lazy"><span>%2$s付きの%1$sボート</span></span>
+          <span class="item-pill out" data-item-id="sophisticatedstorageinmotion:storage_boat" title="%2$s付きの%1$sボート (sophisticatedstorageinmotion:storage_boat)"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_boat.png" alt="" loading="lazy"><span>%2$s付きの%1$sボート</span></span>
         </div>
     </article>
-    <article id="recipe-storage_boat-2" class="recipe-card" data-type="作業台（不定形）" data-search="%2$s付きの%1$sボート sophisticatedstorageinmotion:storage_boat 作業台（不定形） cherry chest boat レッドストーントーチ">
+    <article id="recipe-storage_boat-2" class="recipe-card" data-type="作業台（不定形）" data-search="%2$s付きの%1$sボート sophisticatedstorageinmotion:storage_boat 作業台（不定形） cherry chest boat レッドストーントーチ %2$s付きの%1$sボート">
       <div class="recipe-head">
         <span class="recipe-result-name" title="sophisticatedstorageinmotion:storage_boat">%2$s付きの%1$sボート</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:cherry_chest_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/cherry_chest_boat.png" alt="" loading="lazy"><span>Cherry Chest Boat</span></span><span class="item-pill" title="minecraft:redstone_torch"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span>レッドストーントーチ</span></span>
+          <span class="item-pill" data-item-id="minecraft:cherry_chest_boat" title="Cherry Chest Boat (minecraft:cherry_chest_boat)"><img class="mc-icon-sm" src="../assets/icons/minecraft/cherry_chest_boat.png" alt="" loading="lazy"><span>Cherry Chest Boat</span></span><span class="item-pill" data-item-id="minecraft:redstone_torch" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span>レッドストーントーチ</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="sophisticatedstorageinmotion:storage_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_boat.png" alt="" loading="lazy"><span>%2$s付きの%1$sボート</span></span>
+          <span class="item-pill out" data-item-id="sophisticatedstorageinmotion:storage_boat" title="%2$s付きの%1$sボート (sophisticatedstorageinmotion:storage_boat)"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_boat.png" alt="" loading="lazy"><span>%2$s付きの%1$sボート</span></span>
         </div>
     </article>
-    <article id="recipe-storage_boat-3" class="recipe-card" data-type="作業台（不定形）" data-search="%2$s付きの%1$sボート sophisticatedstorageinmotion:storage_boat 作業台（不定形） dark oak chest boat レッドストーントーチ">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="sophisticatedstorageinmotion:storage_boat">%2$s付きの%1$sボート</span>
-        <span class="badge">作業台（不定形）</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="minecraft:dark_oak_chest_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/dark_oak_chest_boat.png" alt="" loading="lazy"><span>Dark Oak Chest Boat</span></span><span class="item-pill" title="minecraft:redstone_torch"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span>レッドストーントーチ</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="sophisticatedstorageinmotion:storage_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_boat.png" alt="" loading="lazy"><span>%2$s付きの%1$sボート</span></span>
-        </div>
-    </article>
-    <article id="recipe-storage_boat-4" class="recipe-card" data-type="作業台（不定形）" data-search="%2$s付きの%1$sボート sophisticatedstorageinmotion:storage_boat 作業台（不定形） jungle chest boat レッドストーントーチ">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="sophisticatedstorageinmotion:storage_boat">%2$s付きの%1$sボート</span>
-        <span class="badge">作業台（不定形）</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="minecraft:jungle_chest_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/jungle_chest_boat.png" alt="" loading="lazy"><span>Jungle Chest Boat</span></span><span class="item-pill" title="minecraft:redstone_torch"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span>レッドストーントーチ</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="sophisticatedstorageinmotion:storage_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_boat.png" alt="" loading="lazy"><span>%2$s付きの%1$sボート</span></span>
-        </div>
-    </article>
-    <article id="recipe-storage_boat-5" class="recipe-card" data-type="作業台（不定形）" data-search="%2$s付きの%1$sボート sophisticatedstorageinmotion:storage_boat 作業台（不定形） acacia chest boat レッドストーントーチ">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="sophisticatedstorageinmotion:storage_boat">%2$s付きの%1$sボート</span>
-        <span class="badge">作業台（不定形）</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="minecraft:acacia_chest_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/acacia_chest_boat.png" alt="" loading="lazy"><span>Acacia Chest Boat</span></span><span class="item-pill" title="minecraft:redstone_torch"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span>レッドストーントーチ</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="sophisticatedstorageinmotion:storage_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_boat.png" alt="" loading="lazy"><span>%2$s付きの%1$sボート</span></span>
-        </div>
-    </article>
-    <article id="recipe-storage_boat-6" class="recipe-card" data-type="作業台（不定形）" data-search="%2$s付きの%1$sボート sophisticatedstorageinmotion:storage_boat 作業台（不定形） bamboo chest raft レッドストーントーチ">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="sophisticatedstorageinmotion:storage_boat">%2$s付きの%1$sボート</span>
-        <span class="badge">作業台（不定形）</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="minecraft:bamboo_chest_raft"><img class="mc-icon-sm" src="../assets/icons/minecraft/bamboo_chest_raft.png" alt="" loading="lazy"><span>Bamboo Chest Raft</span></span><span class="item-pill" title="minecraft:redstone_torch"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span>レッドストーントーチ</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="sophisticatedstorageinmotion:storage_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_boat.png" alt="" loading="lazy"><span>%2$s付きの%1$sボート</span></span>
-        </div>
-    </article>
-    <article id="recipe-storage_boat-7" class="recipe-card" data-type="作業台（不定形）" data-search="%2$s付きの%1$sボート sophisticatedstorageinmotion:storage_boat 作業台（不定形） birch chest boat レッドストーントーチ">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="sophisticatedstorageinmotion:storage_boat">%2$s付きの%1$sボート</span>
-        <span class="badge">作業台（不定形）</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="minecraft:birch_chest_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/birch_chest_boat.png" alt="" loading="lazy"><span>Birch Chest Boat</span></span><span class="item-pill" title="minecraft:redstone_torch"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span>レッドストーントーチ</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="sophisticatedstorageinmotion:storage_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_boat.png" alt="" loading="lazy"><span>%2$s付きの%1$sボート</span></span>
-        </div>
-    </article>
-    <article id="recipe-storage_boat-8" class="recipe-card" data-type="作業台（不定形）" data-search="%2$s付きの%1$sボート sophisticatedstorageinmotion:storage_boat 作業台（不定形） oak chest boat レッドストーントーチ">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="sophisticatedstorageinmotion:storage_boat">%2$s付きの%1$sボート</span>
-        <span class="badge">作業台（不定形）</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="minecraft:oak_chest_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_chest_boat.png" alt="" loading="lazy"><span>Oak Chest Boat</span></span><span class="item-pill" title="minecraft:redstone_torch"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span>レッドストーントーチ</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="sophisticatedstorageinmotion:storage_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_boat.png" alt="" loading="lazy"><span>%2$s付きの%1$sボート</span></span>
-        </div>
-    </article>
-    <article id="recipe-storage_boat-9" class="recipe-card" data-type="作業台（不定形）" data-search="%2$s付きの%1$sボート sophisticatedstorageinmotion:storage_boat 作業台（不定形） mangrove chest boat レッドストーントーチ">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="sophisticatedstorageinmotion:storage_boat">%2$s付きの%1$sボート</span>
-        <span class="badge">作業台（不定形）</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="minecraft:mangrove_chest_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/mangrove_chest_boat.png" alt="" loading="lazy"><span>Mangrove Chest Boat</span></span><span class="item-pill" title="minecraft:redstone_torch"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span>レッドストーントーチ</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="sophisticatedstorageinmotion:storage_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_boat.png" alt="" loading="lazy"><span>%2$s付きの%1$sボート</span></span>
-        </div>
-    </article>
-    <article id="recipe-storage_minecart" class="recipe-card" data-type="作業台（不定形）" data-search="%s付きのトロッコ sophisticatedstorageinmotion:storage_minecart 作業台（不定形） chest minecart レッドストーントーチ">
+    <article id="recipe-storage_minecart" class="recipe-card" data-type="作業台（不定形）" data-search="%s付きのトロッコ sophisticatedstorageinmotion:storage_minecart 作業台（不定形） chest minecart レッドストーントーチ %s付きのトロッコ">
       <div class="recipe-head">
         <span class="recipe-result-name" title="sophisticatedstorageinmotion:storage_minecart">%s付きのトロッコ</span>
-        <span class="badge">作業台（不定形）</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">作業台（不定形）</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:chest_minecart"><img class="mc-icon-sm" src="../assets/icons/minecraft/chest_minecart.png" alt="" loading="lazy"><span>Chest Minecart</span></span><span class="item-pill" title="minecraft:redstone_torch"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span>レッドストーントーチ</span></span>
+          <span class="item-pill" data-item-id="minecraft:chest_minecart" title="Chest Minecart (minecraft:chest_minecart)"><img class="mc-icon-sm" src="../assets/icons/minecraft/chest_minecart.png" alt="" loading="lazy"><span>Chest Minecart</span></span><span class="item-pill" data-item-id="minecraft:redstone_torch" title="レッドストーントーチ (minecraft:redstone_torch)"><img class="mc-icon-sm" src="../assets/icons/minecraft/redstone_torch.png" alt="" loading="lazy"><span>レッドストーントーチ</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="sophisticatedstorageinmotion:storage_minecart"><span>%s付きのトロッコ</span></span>
+          <span class="item-pill out" data-item-id="sophisticatedstorageinmotion:storage_minecart" title="%s付きのトロッコ (sophisticatedstorageinmotion:storage_minecart)"><span>%s付きのトロッコ</span></span>
         </div>
     </article>
-    <article id="recipe-storage_boat-10" class="recipe-card" data-type="moving storage from storage" data-search="%2$s付きの%1$sボート sophisticatedstorageinmotion:storage_boat moving storage from storage oak boat #all storage">
+    <article id="recipe-storage_boat-3" class="recipe-card" data-type="moving storage from storage" data-search="%2$s付きの%1$sボート sophisticatedstorageinmotion:storage_boat moving storage from storage oak boat %s樽 等 %2$s付きの%1$sボート">
       <div class="recipe-head">
         <span class="recipe-result-name" title="sophisticatedstorageinmotion:storage_boat">%2$s付きの%1$sボート</span>
-        <span class="badge">moving storage from storage</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">moving storage from storage</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:oak_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_boat.png" alt="" loading="lazy"><span>Oak Boat</span></span><span class="item-pill" title="#sophisticatedstorage:all_storage"><span>#all storage</span></span>
+          <span class="item-pill" data-item-id="minecraft:oak_boat" title="Oak Boat (minecraft:oak_boat)"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_boat.png" alt="" loading="lazy"><span>Oak Boat</span></span><span class="item-pill" data-item-id="sophisticatedstorage:barrel" title="%s樽 等 (#sophisticatedstorage:all_storage)"><span>%s樽 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="sophisticatedstorageinmotion:storage_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_boat.png" alt="" loading="lazy"><span>%2$s付きの%1$sボート</span></span>
+          <span class="item-pill out" data-item-id="sophisticatedstorageinmotion:storage_boat" title="%2$s付きの%1$sボート (sophisticatedstorageinmotion:storage_boat)"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_boat.png" alt="" loading="lazy"><span>%2$s付きの%1$sボート</span></span>
         </div>
     </article>
-    <article id="recipe-storage_boat-11" class="recipe-card" data-type="moving storage from storage" data-search="%2$s付きの%1$sボート sophisticatedstorageinmotion:storage_boat moving storage from storage birch boat #all storage">
+    <article id="recipe-storage_boat-4" class="recipe-card" data-type="moving storage from storage" data-search="%2$s付きの%1$sボート sophisticatedstorageinmotion:storage_boat moving storage from storage birch boat %s樽 等 %2$s付きの%1$sボート">
       <div class="recipe-head">
         <span class="recipe-result-name" title="sophisticatedstorageinmotion:storage_boat">%2$s付きの%1$sボート</span>
-        <span class="badge">moving storage from storage</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">moving storage from storage</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:birch_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/birch_boat.png" alt="" loading="lazy"><span>Birch Boat</span></span><span class="item-pill" title="#sophisticatedstorage:all_storage"><span>#all storage</span></span>
+          <span class="item-pill" data-item-id="minecraft:birch_boat" title="Birch Boat (minecraft:birch_boat)"><img class="mc-icon-sm" src="../assets/icons/minecraft/birch_boat.png" alt="" loading="lazy"><span>Birch Boat</span></span><span class="item-pill" data-item-id="sophisticatedstorage:barrel" title="%s樽 等 (#sophisticatedstorage:all_storage)"><span>%s樽 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="sophisticatedstorageinmotion:storage_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_boat.png" alt="" loading="lazy"><span>%2$s付きの%1$sボート</span></span>
+          <span class="item-pill out" data-item-id="sophisticatedstorageinmotion:storage_boat" title="%2$s付きの%1$sボート (sophisticatedstorageinmotion:storage_boat)"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_boat.png" alt="" loading="lazy"><span>%2$s付きの%1$sボート</span></span>
         </div>
     </article>
-    <article id="recipe-storage_boat-12" class="recipe-card" data-type="moving storage from storage" data-search="%2$s付きの%1$sボート sophisticatedstorageinmotion:storage_boat moving storage from storage cherry boat #all storage">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="sophisticatedstorageinmotion:storage_boat">%2$s付きの%1$sボート</span>
-        <span class="badge">moving storage from storage</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="minecraft:cherry_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/cherry_boat.png" alt="" loading="lazy"><span>Cherry Boat</span></span><span class="item-pill" title="#sophisticatedstorage:all_storage"><span>#all storage</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="sophisticatedstorageinmotion:storage_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_boat.png" alt="" loading="lazy"><span>%2$s付きの%1$sボート</span></span>
-        </div>
-    </article>
-    <article id="recipe-storage_boat-13" class="recipe-card" data-type="moving storage from storage" data-search="%2$s付きの%1$sボート sophisticatedstorageinmotion:storage_boat moving storage from storage bamboo raft #all storage">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="sophisticatedstorageinmotion:storage_boat">%2$s付きの%1$sボート</span>
-        <span class="badge">moving storage from storage</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="minecraft:bamboo_raft"><img class="mc-icon-sm" src="../assets/icons/minecraft/bamboo_raft.png" alt="" loading="lazy"><span>Bamboo Raft</span></span><span class="item-pill" title="#sophisticatedstorage:all_storage"><span>#all storage</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="sophisticatedstorageinmotion:storage_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_boat.png" alt="" loading="lazy"><span>%2$s付きの%1$sボート</span></span>
-        </div>
-    </article>
-    <article id="recipe-storage_boat-14" class="recipe-card" data-type="moving storage from storage" data-search="%2$s付きの%1$sボート sophisticatedstorageinmotion:storage_boat moving storage from storage acacia boat #all storage">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="sophisticatedstorageinmotion:storage_boat">%2$s付きの%1$sボート</span>
-        <span class="badge">moving storage from storage</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="minecraft:acacia_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/acacia_boat.png" alt="" loading="lazy"><span>Acacia Boat</span></span><span class="item-pill" title="#sophisticatedstorage:all_storage"><span>#all storage</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="sophisticatedstorageinmotion:storage_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_boat.png" alt="" loading="lazy"><span>%2$s付きの%1$sボート</span></span>
-        </div>
-    </article>
-    <article id="recipe-storage_boat-15" class="recipe-card" data-type="moving storage from storage" data-search="%2$s付きの%1$sボート sophisticatedstorageinmotion:storage_boat moving storage from storage spruce boat #all storage">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="sophisticatedstorageinmotion:storage_boat">%2$s付きの%1$sボート</span>
-        <span class="badge">moving storage from storage</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="minecraft:spruce_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/spruce_boat.png" alt="" loading="lazy"><span>Spruce Boat</span></span><span class="item-pill" title="#sophisticatedstorage:all_storage"><span>#all storage</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="sophisticatedstorageinmotion:storage_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_boat.png" alt="" loading="lazy"><span>%2$s付きの%1$sボート</span></span>
-        </div>
-    </article>
-    <article id="recipe-storage_boat-16" class="recipe-card" data-type="moving storage from storage" data-search="%2$s付きの%1$sボート sophisticatedstorageinmotion:storage_boat moving storage from storage mangrove boat #all storage">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="sophisticatedstorageinmotion:storage_boat">%2$s付きの%1$sボート</span>
-        <span class="badge">moving storage from storage</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="minecraft:mangrove_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/mangrove_boat.png" alt="" loading="lazy"><span>Mangrove Boat</span></span><span class="item-pill" title="#sophisticatedstorage:all_storage"><span>#all storage</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="sophisticatedstorageinmotion:storage_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_boat.png" alt="" loading="lazy"><span>%2$s付きの%1$sボート</span></span>
-        </div>
-    </article>
-    <article id="recipe-storage_boat-17" class="recipe-card" data-type="moving storage from storage" data-search="%2$s付きの%1$sボート sophisticatedstorageinmotion:storage_boat moving storage from storage jungle boat #all storage">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="sophisticatedstorageinmotion:storage_boat">%2$s付きの%1$sボート</span>
-        <span class="badge">moving storage from storage</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="minecraft:jungle_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/jungle_boat.png" alt="" loading="lazy"><span>Jungle Boat</span></span><span class="item-pill" title="#sophisticatedstorage:all_storage"><span>#all storage</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="sophisticatedstorageinmotion:storage_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_boat.png" alt="" loading="lazy"><span>%2$s付きの%1$sボート</span></span>
-        </div>
-    </article>
-    <article id="recipe-storage_boat-18" class="recipe-card" data-type="moving storage from storage" data-search="%2$s付きの%1$sボート sophisticatedstorageinmotion:storage_boat moving storage from storage dark oak boat #all storage">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="sophisticatedstorageinmotion:storage_boat">%2$s付きの%1$sボート</span>
-        <span class="badge">moving storage from storage</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="minecraft:dark_oak_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/dark_oak_boat.png" alt="" loading="lazy"><span>Dark Oak Boat</span></span><span class="item-pill" title="#sophisticatedstorage:all_storage"><span>#all storage</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="sophisticatedstorageinmotion:storage_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_boat.png" alt="" loading="lazy"><span>%2$s付きの%1$sボート</span></span>
-        </div>
-    </article>
-    <article id="recipe-storage_minecart-2" class="recipe-card" data-type="moving storage from storage" data-search="%s付きのトロッコ sophisticatedstorageinmotion:storage_minecart moving storage from storage minecart #all storage">
+    <article id="recipe-storage_minecart-2" class="recipe-card" data-type="moving storage from storage" data-search="%s付きのトロッコ sophisticatedstorageinmotion:storage_minecart moving storage from storage minecart %s樽 等 %s付きのトロッコ">
       <div class="recipe-head">
         <span class="recipe-result-name" title="sophisticatedstorageinmotion:storage_minecart">%s付きのトロッコ</span>
-        <span class="badge">moving storage from storage</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">moving storage from storage</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="minecraft:minecart"><img class="mc-icon-sm" src="../assets/icons/minecraft/minecart.png" alt="" loading="lazy"><span>Minecart</span></span><span class="item-pill" title="#sophisticatedstorage:all_storage"><span>#all storage</span></span>
+          <span class="item-pill" data-item-id="minecraft:minecart" title="Minecart (minecraft:minecart)"><img class="mc-icon-sm" src="../assets/icons/minecraft/minecart.png" alt="" loading="lazy"><span>Minecart</span></span><span class="item-pill" data-item-id="sophisticatedstorage:barrel" title="%s樽 等 (#sophisticatedstorage:all_storage)"><span>%s樽 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="sophisticatedstorageinmotion:storage_minecart"><span>%s付きのトロッコ</span></span>
+          <span class="item-pill out" data-item-id="sophisticatedstorageinmotion:storage_minecart" title="%s付きのトロッコ (sophisticatedstorageinmotion:storage_minecart)"><span>%s付きのトロッコ</span></span>
         </div>
     </article>
-    <article id="recipe-storage_boat-19" class="recipe-card" data-type="moving storage tier upgrade shapeless recipe" data-search="%2$s付きの%1$sボート sophisticatedstorageinmotion:storage_boat moving storage tier upgrade shapeless recipe #ingots/netherite">
+    <article id="recipe-storage_boat-5" class="recipe-card" data-type="moving storage tier upgrade shaped recipe" data-search="%2$s付きの%1$sボート sophisticatedstorageinmotion:storage_boat moving storage tier upgrade shaped recipe 金インゴット 金インゴット 金インゴット 金インゴット 特殊素材 金インゴット 金インゴット 金インゴット 金インゴット">
       <div class="recipe-head">
         <span class="recipe-result-name" title="sophisticatedstorageinmotion:storage_boat">%2$s付きの%1$sボート</span>
-        <span class="badge">moving storage tier upgrade shapeless recipe</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">moving storage tier upgrade shaped recipe</span></div>
       </div>
       
-        <div class="io-flow">
-          <span class="item-pill" title="#c:ingots/netherite"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span>#ingots/netherite</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="sophisticatedstorageinmotion:storage_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_boat.png" alt="" loading="lazy"><span>%2$s付きの%1$sボート</span></span>
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:gold_ingot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" data-item-id="minecraft:gold_ingot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" data-item-id="minecraft:gold_ingot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" data-item-id="minecraft:gold_ingot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" title="特殊素材 ()"><span class="slot-label">特殊素材</span></div><div class="slot" data-item-id="minecraft:gold_ingot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" data-item-id="minecraft:gold_ingot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" data-item-id="minecraft:gold_ingot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div><div class="slot" data-item-id="minecraft:gold_ingot" title="金インゴット (#c:ingots/gold)"><img class="mc-icon" src="../assets/icons/minecraft/gold_ingot.png" alt="" loading="lazy"><span class="slot-label">金インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="sophisticatedstorageinmotion:storage_boat" title="%2$s付きの%1$sボート (sophisticatedstorageinmotion:storage_boat)">
+            <img class="mc-icon" src="../assets/icons/minecraft/oak_boat.png" alt="" loading="lazy"><span class="slot-label">%2$s付きの%1$sボート</span>
+          </div>
         </div>
     </article>
-    <article id="recipe-storage_boat-20" class="recipe-card" data-type="moving storage tier upgrade shapeless recipe" data-search="%2$s付きの%1$sボート sophisticatedstorageinmotion:storage_boat moving storage tier upgrade shapeless recipe #ingots/netherite">
+    <article id="recipe-storage_boat-6" class="recipe-card" data-type="moving storage tier upgrade shaped recipe" data-search="%2$s付きの%1$sボート sophisticatedstorageinmotion:storage_boat moving storage tier upgrade shaped recipe ダイヤモンド ダイヤモンド ダイヤモンド ダイヤモンド 特殊素材 ダイヤモンド ダイヤモンド ダイヤモンド ダイヤモンド">
       <div class="recipe-head">
         <span class="recipe-result-name" title="sophisticatedstorageinmotion:storage_boat">%2$s付きの%1$sボート</span>
-        <span class="badge">moving storage tier upgrade shapeless recipe</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">moving storage tier upgrade shaped recipe</span></div>
       </div>
       
-        <div class="io-flow">
-          <span class="item-pill" title="#c:ingots/netherite"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span>#ingots/netherite</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="sophisticatedstorageinmotion:storage_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_boat.png" alt="" loading="lazy"><span>%2$s付きの%1$sボート</span></span>
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:diamond" title="ダイヤモンド (#c:gems/diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot" data-item-id="minecraft:diamond" title="ダイヤモンド (#c:gems/diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot" data-item-id="minecraft:diamond" title="ダイヤモンド (#c:gems/diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot" data-item-id="minecraft:diamond" title="ダイヤモンド (#c:gems/diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot" title="特殊素材 ()"><span class="slot-label">特殊素材</span></div><div class="slot" data-item-id="minecraft:diamond" title="ダイヤモンド (#c:gems/diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot" data-item-id="minecraft:diamond" title="ダイヤモンド (#c:gems/diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot" data-item-id="minecraft:diamond" title="ダイヤモンド (#c:gems/diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div><div class="slot" data-item-id="minecraft:diamond" title="ダイヤモンド (#c:gems/diamond)"><img class="mc-icon" src="../assets/icons/minecraft/diamond.png" alt="" loading="lazy"><span class="slot-label">ダイヤモンド</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="sophisticatedstorageinmotion:storage_boat" title="%2$s付きの%1$sボート (sophisticatedstorageinmotion:storage_boat)">
+            <img class="mc-icon" src="../assets/icons/minecraft/oak_boat.png" alt="" loading="lazy"><span class="slot-label">%2$s付きの%1$sボート</span>
+          </div>
         </div>
     </article>
-    <article id="recipe-storage_boat-21" class="recipe-card" data-type="moving storage tier upgrade shapeless recipe" data-search="%2$s付きの%1$sボート sophisticatedstorageinmotion:storage_boat moving storage tier upgrade shapeless recipe #ingots/netherite">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="sophisticatedstorageinmotion:storage_boat">%2$s付きの%1$sボート</span>
-        <span class="badge">moving storage tier upgrade shapeless recipe</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="#c:ingots/netherite"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span>#ingots/netherite</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="sophisticatedstorageinmotion:storage_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_boat.png" alt="" loading="lazy"><span>%2$s付きの%1$sボート</span></span>
-        </div>
-    </article>
-    <article id="recipe-storage_boat-22" class="recipe-card" data-type="moving storage tier upgrade shapeless recipe" data-search="%2$s付きの%1$sボート sophisticatedstorageinmotion:storage_boat moving storage tier upgrade shapeless recipe #ingots/netherite">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="sophisticatedstorageinmotion:storage_boat">%2$s付きの%1$sボート</span>
-        <span class="badge">moving storage tier upgrade shapeless recipe</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="#c:ingots/netherite"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span>#ingots/netherite</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="sophisticatedstorageinmotion:storage_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_boat.png" alt="" loading="lazy"><span>%2$s付きの%1$sボート</span></span>
-        </div>
-    </article>
-    <article id="recipe-storage_boat-23" class="recipe-card" data-type="moving storage tier upgrade shapeless recipe" data-search="%2$s付きの%1$sボート sophisticatedstorageinmotion:storage_boat moving storage tier upgrade shapeless recipe #ingots/netherite">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="sophisticatedstorageinmotion:storage_boat">%2$s付きの%1$sボート</span>
-        <span class="badge">moving storage tier upgrade shapeless recipe</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="#c:ingots/netherite"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span>#ingots/netherite</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="sophisticatedstorageinmotion:storage_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_boat.png" alt="" loading="lazy"><span>%2$s付きの%1$sボート</span></span>
-        </div>
-    </article>
-    <article id="recipe-storage_boat-24" class="recipe-card" data-type="moving storage tier upgrade shapeless recipe" data-search="%2$s付きの%1$sボート sophisticatedstorageinmotion:storage_boat moving storage tier upgrade shapeless recipe #ingots/netherite">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="sophisticatedstorageinmotion:storage_boat">%2$s付きの%1$sボート</span>
-        <span class="badge">moving storage tier upgrade shapeless recipe</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="#c:ingots/netherite"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span>#ingots/netherite</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="sophisticatedstorageinmotion:storage_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_boat.png" alt="" loading="lazy"><span>%2$s付きの%1$sボート</span></span>
-        </div>
-    </article>
-    <article id="recipe-storage_boat-25" class="recipe-card" data-type="moving storage tier upgrade shapeless recipe" data-search="%2$s付きの%1$sボート sophisticatedstorageinmotion:storage_boat moving storage tier upgrade shapeless recipe #ingots/netherite">
-      <div class="recipe-head">
-        <span class="recipe-result-name" title="sophisticatedstorageinmotion:storage_boat">%2$s付きの%1$sボート</span>
-        <span class="badge">moving storage tier upgrade shapeless recipe</span>
-      </div>
-      
-        <div class="io-flow">
-          <span class="item-pill" title="#c:ingots/netherite"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span>#ingots/netherite</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="sophisticatedstorageinmotion:storage_boat"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_boat.png" alt="" loading="lazy"><span>%2$s付きの%1$sボート</span></span>
-        </div>
-    </article>
-    <article id="recipe-storage_minecart-3" class="recipe-card" data-type="moving storage tier upgrade shapeless recipe" data-search="%s付きのトロッコ sophisticatedstorageinmotion:storage_minecart moving storage tier upgrade shapeless recipe #ingots/netherite">
+    <article id="recipe-storage_minecart-3" class="recipe-card" data-type="moving storage tier upgrade shaped recipe" data-search="%s付きのトロッコ sophisticatedstorageinmotion:storage_minecart moving storage tier upgrade shaped recipe 鉄インゴット 鉄インゴット 鉄インゴット 鉄インゴット 特殊素材 鉄インゴット 鉄インゴット 鉄インゴット 鉄インゴット">
       <div class="recipe-head">
         <span class="recipe-result-name" title="sophisticatedstorageinmotion:storage_minecart">%s付きのトロッコ</span>
-        <span class="badge">moving storage tier upgrade shapeless recipe</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">moving storage tier upgrade shaped recipe</span></div>
       </div>
       
-        <div class="io-flow">
-          <span class="item-pill" title="#c:ingots/netherite"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span>#ingots/netherite</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="sophisticatedstorageinmotion:storage_minecart"><span>%s付きのトロッコ</span></span>
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="特殊素材 ()"><span class="slot-label">特殊素材</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="sophisticatedstorageinmotion:storage_minecart" title="%s付きのトロッコ (sophisticatedstorageinmotion:storage_minecart)">
+            <span class="slot-label">%s付きのトロッコ</span>
+          </div>
         </div>
     </article>
-    <article id="recipe-storage_minecart-4" class="recipe-card" data-type="moving storage tier upgrade shapeless recipe" data-search="%s付きのトロッコ sophisticatedstorageinmotion:storage_minecart moving storage tier upgrade shapeless recipe #ingots/netherite">
+    <article id="recipe-storage_minecart-4" class="recipe-card" data-type="moving storage tier upgrade shaped recipe" data-search="%s付きのトロッコ sophisticatedstorageinmotion:storage_minecart moving storage tier upgrade shaped recipe 鉄インゴット 鉄インゴット 特殊素材 鉄インゴット 鉄インゴット">
       <div class="recipe-head">
         <span class="recipe-result-name" title="sophisticatedstorageinmotion:storage_minecart">%s付きのトロッコ</span>
-        <span class="badge">moving storage tier upgrade shapeless recipe</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">moving storage tier upgrade shaped recipe</span></div>
       </div>
       
-        <div class="io-flow">
-          <span class="item-pill" title="#c:ingots/netherite"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span>#ingots/netherite</span></span>
-          <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="sophisticatedstorageinmotion:storage_minecart"><span>%s付きのトロッコ</span></span>
+        <div class="recipe-body">
+          <div class="craft-3x3"><div class="slot empty"></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot" title="特殊素材 ()"><span class="slot-label">特殊素材</span></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div><div class="slot" data-item-id="minecraft:iron_ingot" title="鉄インゴット (#c:ingots/iron)"><img class="mc-icon" src="../assets/icons/minecraft/iron_ingot.png" alt="" loading="lazy"><span class="slot-label">鉄インゴット</span></div><div class="slot empty"></div></div>
+          <div class="recipe-arrow">→</div>
+          <div class="slot output" data-item-id="sophisticatedstorageinmotion:storage_minecart" title="%s付きのトロッコ (sophisticatedstorageinmotion:storage_minecart)">
+            <span class="slot-label">%s付きのトロッコ</span>
+          </div>
         </div>
     </article>
-    <article id="recipe-storage_minecart-5" class="recipe-card" data-type="moving storage tier upgrade shapeless recipe" data-search="%s付きのトロッコ sophisticatedstorageinmotion:storage_minecart moving storage tier upgrade shapeless recipe #ingots/netherite">
+    <article id="recipe-storage_boat-7" class="recipe-card" data-type="moving storage tier upgrade shapeless recipe" data-search="%2$s付きの%1$sボート sophisticatedstorageinmotion:storage_boat moving storage tier upgrade shapeless recipe ネザライトインゴット 等 %2$s付きの%1$sボート">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="sophisticatedstorageinmotion:storage_minecart">%s付きのトロッコ</span>
-        <span class="badge">moving storage tier upgrade shapeless recipe</span>
+        <span class="recipe-result-name" title="sophisticatedstorageinmotion:storage_boat">%2$s付きの%1$sボート</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">moving storage tier upgrade shapeless recipe</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:ingots/netherite"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span>#ingots/netherite</span></span>
+          <span class="item-pill" data-item-id="minecraft:netherite_ingot" title="ネザライトインゴット 等 (#c:ingots/netherite)"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span>ネザライトインゴット 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="sophisticatedstorageinmotion:storage_minecart"><span>%s付きのトロッコ</span></span>
+          <span class="item-pill out" data-item-id="sophisticatedstorageinmotion:storage_boat" title="%2$s付きの%1$sボート (sophisticatedstorageinmotion:storage_boat)"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_boat.png" alt="" loading="lazy"><span>%2$s付きの%1$sボート</span></span>
         </div>
     </article>
-    <article id="recipe-storage_minecart-6" class="recipe-card" data-type="moving storage tier upgrade shapeless recipe" data-search="%s付きのトロッコ sophisticatedstorageinmotion:storage_minecart moving storage tier upgrade shapeless recipe #ingots/netherite">
+    <article id="recipe-storage_boat-8" class="recipe-card" data-type="moving storage tier upgrade shapeless recipe" data-search="%2$s付きの%1$sボート sophisticatedstorageinmotion:storage_boat moving storage tier upgrade shapeless recipe ネザライトインゴット 等 %2$s付きの%1$sボート">
       <div class="recipe-head">
-        <span class="recipe-result-name" title="sophisticatedstorageinmotion:storage_minecart">%s付きのトロッコ</span>
-        <span class="badge">moving storage tier upgrade shapeless recipe</span>
+        <span class="recipe-result-name" title="sophisticatedstorageinmotion:storage_boat">%2$s付きの%1$sボート</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">moving storage tier upgrade shapeless recipe</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:ingots/netherite"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span>#ingots/netherite</span></span>
+          <span class="item-pill" data-item-id="minecraft:netherite_ingot" title="ネザライトインゴット 等 (#c:ingots/netherite)"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span>ネザライトインゴット 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="sophisticatedstorageinmotion:storage_minecart"><span>%s付きのトロッコ</span></span>
+          <span class="item-pill out" data-item-id="sophisticatedstorageinmotion:storage_boat" title="%2$s付きの%1$sボート (sophisticatedstorageinmotion:storage_boat)"><img class="mc-icon-sm" src="../assets/icons/minecraft/oak_boat.png" alt="" loading="lazy"><span>%2$s付きの%1$sボート</span></span>
         </div>
     </article>
-    <article id="recipe-storage_minecart-7" class="recipe-card" data-type="moving storage tier upgrade shapeless recipe" data-search="%s付きのトロッコ sophisticatedstorageinmotion:storage_minecart moving storage tier upgrade shapeless recipe #ingots/netherite">
+    <article id="recipe-storage_minecart-5" class="recipe-card" data-type="moving storage tier upgrade shapeless recipe" data-search="%s付きのトロッコ sophisticatedstorageinmotion:storage_minecart moving storage tier upgrade shapeless recipe ネザライトインゴット 等 %s付きのトロッコ">
       <div class="recipe-head">
         <span class="recipe-result-name" title="sophisticatedstorageinmotion:storage_minecart">%s付きのトロッコ</span>
-        <span class="badge">moving storage tier upgrade shapeless recipe</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">moving storage tier upgrade shapeless recipe</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:ingots/netherite"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span>#ingots/netherite</span></span>
+          <span class="item-pill" data-item-id="minecraft:netherite_ingot" title="ネザライトインゴット 等 (#c:ingots/netherite)"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span>ネザライトインゴット 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="sophisticatedstorageinmotion:storage_minecart"><span>%s付きのトロッコ</span></span>
+          <span class="item-pill out" data-item-id="sophisticatedstorageinmotion:storage_minecart" title="%s付きのトロッコ (sophisticatedstorageinmotion:storage_minecart)"><span>%s付きのトロッコ</span></span>
         </div>
     </article>
-    <article id="recipe-storage_minecart-8" class="recipe-card" data-type="moving storage tier upgrade shapeless recipe" data-search="%s付きのトロッコ sophisticatedstorageinmotion:storage_minecart moving storage tier upgrade shapeless recipe #ingots/netherite">
+    <article id="recipe-storage_minecart-6" class="recipe-card" data-type="moving storage tier upgrade shapeless recipe" data-search="%s付きのトロッコ sophisticatedstorageinmotion:storage_minecart moving storage tier upgrade shapeless recipe ネザライトインゴット 等 %s付きのトロッコ">
       <div class="recipe-head">
         <span class="recipe-result-name" title="sophisticatedstorageinmotion:storage_minecart">%s付きのトロッコ</span>
-        <span class="badge">moving storage tier upgrade shapeless recipe</span>
+        <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:flex-end;"><span class="badge">moving storage tier upgrade shapeless recipe</span></div>
       </div>
       
         <div class="io-flow">
-          <span class="item-pill" title="#c:ingots/netherite"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span>#ingots/netherite</span></span>
+          <span class="item-pill" data-item-id="minecraft:netherite_ingot" title="ネザライトインゴット 等 (#c:ingots/netherite)"><img class="mc-icon-sm" src="../assets/icons/minecraft/netherite_ingot.png" alt="" loading="lazy"><span>ネザライトインゴット 等</span></span>
           <span class="recipe-arrow">→</span>
-          <span class="item-pill out" title="sophisticatedstorageinmotion:storage_minecart"><span>%s付きのトロッコ</span></span>
+          <span class="item-pill out" data-item-id="sophisticatedstorageinmotion:storage_minecart" title="%s付きのトロッコ (sophisticatedstorageinmotion:storage_minecart)"><span>%s付きのトロッコ</span></span>
         </div>
     </article></div>
     
@@ -455,6 +235,7 @@
       Craftoria（MC 1.21.1 / NeoForge）導入MODデータ・Craftoria-ja.zip・FTB Questsから自動生成
     </footer>
   </main>
+  <script src="../assets/recipe-links.js" defer></script>
   <script src="../assets/app.js" defer></script>
 </body>
 </html>
