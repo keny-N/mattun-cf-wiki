@@ -36,6 +36,20 @@
 
     
 
+    <details style="background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:0.9rem 1.15rem;margin-bottom:1.25rem;">
+      <summary style="cursor:pointer;font-weight:700;font-size:0.96rem;color:var(--accent);">🔄 この在庫一覧を更新する方法（クリックで手順を表示）</summary>
+      <div style="margin-top:0.85rem;font-size:0.88rem;color:var(--text-muted);">
+        <p style="margin:0 0 0.5rem;">拠点のストレージコントローラー横に置いてある <strong>CC: Tweaked コンピュータ</strong> を開いて、次の2行を順に実行してください：</p>
+        <pre style="background:var(--slot-bg);border:1px solid var(--slot-border);border-radius:8px;padding:0.7rem 0.9rem;overflow-x:auto;color:var(--text);font-size:0.85rem;margin:0.4rem 0 0.7rem;"><code>scan
+pastebin put inventory.json</code></pre>
+        <ol style="margin:0;padding-left:1.3rem;">
+          <li><code>Scan complete!</code> と表示されたあと、<code>Uploaded as https://pastebin.com/XXXXXXXX</code> のようなURLが表示されます。</li>
+          <li>そのURL（または末尾の8文字コード）を管理担当に伝えて「在庫を更新して」と依頼すると、数分でこのページが最新化されます。</li>
+        </ol>
+        <p style="margin:0.65rem 0 0;font-size:0.8rem;">※新しいコンピュータで初回セットアップする場合は、先に <code>wget https://keny-n.github.io/mattun-cf-wiki/inventory_tools/scan.lua scan.lua</code> を実行してください。</p>
+      </div>
+    </details>
+
     <div class="controls">
       <input id="mod-search" class="search-input" type="search" placeholder="在庫アイテムを検索（例：鉄、ダイヤ、安山岩、トマト、create）…">
       <span class="stat-pill">該当：<strong id="mod-visible-count">260</strong> 種</span>
