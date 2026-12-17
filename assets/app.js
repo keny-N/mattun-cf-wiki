@@ -389,6 +389,9 @@
       const imgHtml = iconSrc ? `<img class="mc-icon" src="${esc(iconSrc)}" alt="">` : '';
       let bodyHtml = '';
 
+      if (info.desc) {
+        bodyHtml += `<div class="obtain-section"><div class="obtain-section-title">📖 アイテム説明・効果</div><div>${esc(info.desc)}</div></div>`;
+      }
       if (info.tip) {
         bodyHtml += `<div class="obtain-section"><div class="obtain-section-title">📍 入手方法・集め方</div><div>${esc(info.tip)}</div></div>`;
       }
