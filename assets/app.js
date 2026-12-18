@@ -201,20 +201,31 @@
     const getLinks = () => Array.from(gPanel.querySelectorAll('.gs-item'));
     const syncActive = () => {
       const links = getLinks();
-      links.forEach((el, i) => el.classList.toggle('kb-active', i === activeIdx));
+      links.forEach((el, i) => {
+        const isAct = i === activeIdx;
+        el.classList.toggle('kb-active', isAct);
+        el.setAttribute('aria-selected', isAct ? 'true' : 'false');
+      });
       if (activeIdx >= 0 && links[activeIdx]) {
+        gInput.setAttribute('aria-activedescendant', links[activeIdx].id || '');
         links[activeIdx].scrollIntoView({ block: 'nearest' });
+      } else {
+        gInput.removeAttribute('aria-activedescendant');
       }
     };
 
     const closePanel = () => {
       gPanel.hidden = true;
       gInput.setAttribute('aria-expanded', 'false');
+      gInput.removeAttribute('aria-activedescendant');
       activeIdx = -1;
     };
 
+    gPanel.setAttribute('role', 'listbox');
+
     const renderResults = () => {
-      const q = gInput.value.trim().toLowerCase();
+      const rawQ = gInput.value.trim();
+      const q = rawQ.toLowerCase();
       if (!q) {
         gPanel.innerHTML = '';
         closePanel();
@@ -227,6 +238,11 @@
         gPanel.innerHTML = '<div class="gs-empty">検索インデックスを読み込み中です…</div>';
         return;
       }
+
+      const isTagQuery = rawQ.startsWith('#') || rawQ.startsWith('@');
+      const tagHref = rawQ.startsWith('@')
+        ? `tags.html?q=${encodeURIComponent(rawQ)}#mod`
+        : `tags.html?q=${encodeURIComponent(rawQ)}#item`;
 
       const modHits = [];
       let totalModHits = 0;
@@ -251,18 +267,42 @@
       activeIdx = -1;
       gPanel.hidden = false;
       gInput.setAttribute('aria-expanded', 'true');
+      gInput.removeAttribute('aria-activedescendant');
 
-      if (!totalModHits && !totalItemHits) {
-        gPanel.innerHTML = `<div class="gs-empty">「${esc(gInput.value)}」に一致するMOD・アイテムが見つかりませんでした</div>`;
+      let html = '';
+      let optIdx = 0;
+      if (isTagQuery) {
+        html += `<div class="gs-group-title">🏷️ タグ辞典で検索</div>`;
+        html += `
+          <a id="gs-opt-${optIdx++}" role="option" aria-selected="false" class="gs-item" href="${esc(tagHref)}">
+            <span class="badge badge-purple">TAG</span>
+            <div class="gs-item-main">
+              <div class="gs-item-title">「${esc(rawQ)}」をタグ一覧ページで検索</div>
+              <div class="gs-item-sub">MODタグ（@）・アイテムタグ（#）一覧へ移動してコピー</div>
+            </div>
+            <span style="color:var(--accent);font-size:0.8rem;">開く →</span>
+          </a>`;
+      }
+
+      if (!totalModHits && !totalItemHits && !isTagQuery) {
+        gPanel.innerHTML = `
+          <div class="gs-empty">「${esc(rawQ)}」に一致するMOD・アイテムが見つかりませんでした</div>
+          <a id="gs-opt-0" role="option" aria-selected="false" class="gs-item" href="${esc(tagHref)}">
+            <span class="badge badge-purple">TAG</span>
+            <div class="gs-item-main">
+              <div class="gs-item-title">「${esc(rawQ)}」をタグ一覧（# / @）で探す</div>
+              <div class="gs-item-sub">アイテムタグ・MODタグ辞典で検索</div>
+            </div>
+            <span style="color:var(--accent);font-size:0.8rem;">開く →</span>
+          </a>`;
         return;
       }
 
-      let html = '';
       if (modHits.length) {
         html += `<div class="gs-group-title">📦 MOD（全 ${totalModHits} 件中 ${modHits.length} 件表示）</div>`;
         for (const m of modHits) {
           html += `
-            <a class="gs-item" href="${esc(m[4])}">
+            <a id="gs-opt-${optIdx++}" role="option" aria-selected="false" class="gs-item" href="${esc(m[4])}">
               <span class="badge">MOD</span>
               <div class="gs-item-main">
                 <div class="gs-item-title">${esc(m[0])}</div>
@@ -274,13 +314,13 @@
       }
 
       if (itemHits.length) {
-        html += `<div class="gs-group-title">🛠️ アイテム・レシピ（全 ${totalItemHits} 件中 ${itemHits.length} 件表示 — クリックで該当レシピへ）</div>`;
+        html += `<div class="gs-group-title">🛠️ アイテム・レシピ・宝石（全 ${totalItemHits} 件中 ${itemHits.length} 件表示）</div>`;
         for (const it of itemHits) {
           const iconHtml = it[4]
             ? `<img class="mc-icon-sm" src="${esc(it[4])}" alt="" loading="lazy">`
             : '<span class="badge badge-green">ITEM</span>';
           html += `
-            <a class="gs-item" href="${esc(it[3])}">
+            <a id="gs-opt-${optIdx++}" role="option" aria-selected="false" class="gs-item" href="${esc(it[3])}">
               ${iconHtml}
               <div class="gs-item-main">
                 <div class="gs-item-title">${esc(it[0])}</div>
@@ -333,15 +373,21 @@
     });
   }
 
-  // URLハッシュ遷移時のハイライト＆スクロール（#recipe-... と #role-... 両対応、フィルタ非表示も自動解除）
+  // URLハッシュ遷移時のハイライト＆スクロール（#recipe- / #role- / #item- / #gem- / #tr- 全対応）
   const highlightTarget = () => {
     const hash = window.location.hash;
-    if (!hash || (!hash.startsWith('#recipe-') && !hash.startsWith('#role-') && !hash.startsWith('#item-'))) return;
+    const valid = ['#recipe-', '#role-', '#item-', '#gem-', '#tr-'].some((p) => hash && hash.startsWith(p));
+    if (!valid) return;
     const el = document.getElementById(hash.slice(1));
     if (!el) return;
     if (hash.startsWith('#recipe-') && el.style.display === 'none' && resetRecipeFilterFn) {
       resetRecipeFilterFn();
     }
+    if ((hash.startsWith('#gem-') || hash.startsWith('#tr-')) && el.style.display === 'none' && window.CraftoriaResetTreasureFilter) {
+      window.CraftoriaResetTreasureFilter();
+    }
+    const det = el.querySelector('details');
+    if (det) det.open = true;
     document.querySelectorAll('.target-highlight').forEach((x) => x.classList.remove('target-highlight'));
     el.classList.add('target-highlight');
     el.scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -364,14 +410,39 @@
     backdrop.hidden = true;
     backdrop.setAttribute('role', 'dialog');
     backdrop.setAttribute('aria-modal', 'true');
+    backdrop.setAttribute('aria-labelledby', 'obtain-modal-title');
     backdrop.innerHTML = '<div class="obtain-modal"></div>';
     document.body.appendChild(backdrop);
 
-    const close = () => { backdrop.hidden = true; };
+    let lastFocused = null;
+    const close = () => {
+      backdrop.hidden = true;
+      if (lastFocused && typeof lastFocused.focus === 'function') {
+        lastFocused.focus();
+      }
+      lastFocused = null;
+    };
+    const open = () => {
+      lastFocused = document.activeElement;
+      backdrop.hidden = false;
+      const closeBtn = backdrop.querySelector('#obtain-close-btn');
+      if (closeBtn) closeBtn.focus();
+    };
     backdrop.addEventListener('click', (e) => { if (e.target === backdrop) close(); });
-    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !backdrop.hidden) close(); });
+    document.addEventListener('keydown', (e) => {
+      if (backdrop.hidden) return;
+      if (e.key === 'Escape') { close(); return; }
+      if (e.key === 'Tab') {
+        const focusables = backdrop.querySelectorAll('button, [href], input, [tabindex]:not([tabindex="-1"])');
+        if (!focusables.length) return;
+        const first = focusables[0];
+        const last = focusables[focusables.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      }
+    });
 
-    return { backdrop, modal: backdrop.querySelector('.obtain-modal'), close };
+    return { backdrop, modal: backdrop.querySelector('.obtain-modal'), close, open };
   };
 
   const initRecipeLinks = () => {
@@ -418,7 +489,7 @@
           <div class="obtain-head-left">
             ${imgHtml}
             <div style="min-width:0;">
-              <h3 class="obtain-title">${esc(label)}</h3>
+              <h3 id="obtain-modal-title" class="obtain-title">${esc(label)}</h3>
               <div class="obtain-id">${esc(itemId)}</div>
             </div>
           </div>
@@ -445,7 +516,7 @@
           }
         });
       }
-      ui.backdrop.hidden = false;
+      ui.open();
     };
 
     document.querySelectorAll('.slot[data-item-id], .item-pill[data-item-id]').forEach((el) => {

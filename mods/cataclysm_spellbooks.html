@@ -15,7 +15,7 @@
         <span>MOD完全攻略Wiki</span>
       </a>
       <nav class="topbar-nav" aria-label="メインナビゲーション">
-        <a href="../index.html" aria-current="page" class="nav-link active">🏠 MOD一覧</a><a href="../treasures.html" class="nav-link">💎 宝石・レリック図鑑</a><a href="../useful.html" class="nav-link">✨ 便利機能・逆引き</a><a href="../party.html" class="nav-link">👥 マルチ＆職業診断</a><a href="../inventory.html" class="nav-link">📦 拠点在庫</a>
+        <a href="../index.html" aria-current="page" class="nav-link active">🏠 MOD一覧</a><a href="../treasures.html" class="nav-link">💎 宝石・レリック</a><a href="../tags.html" class="nav-link">🏷️ タグ一覧</a><a href="../useful.html" class="nav-link">✨ 便利逆引き</a><a href="../party.html" class="nav-link">👥 マルチ＆職業</a><a href="../inventory.html" class="nav-link">📦 拠点在庫</a>
         <button id="theme-toggle" class="btn" type="button" aria-label="表示テーマ切り替え">☀️ ライト</button>
       </nav>
     </div>
@@ -602,7 +602,7 @@
     
         <h2 id="sec-extra-items" class="section-title">探索限定・その他の収録アイテム <span class="badge badge-purple">60 件</span></h2>
         <p class="recipe-note">クラフトレシピを持たない探索限定アイテム・ドロップ品・アクセサリ・レリック等（MOD言語ファイルより詳細抽出）</p>
-        <div class="mod-grid">
+        <div class="mod-grid extra-items-grid">
             <article id="item-burst_sheath" class="mod-card extra-item-card" data-item-id="cataclysm_spellbooks:burst_sheath">
               <div class="icon-title-row">
                 <img class="mc-icon" src="../assets/icons/cataclysm_spellbooks/burst_sheath.png" alt="" loading="lazy">
@@ -1005,7 +1005,7 @@
             </article>
             <article id="item-disc_driver_description" class="mod-card extra-item-card" data-item-id="cataclysm_spellbooks:disc_driver_description">
               <div class="icon-title-row">
-                
+                <span class="mc-icon--placeholder" aria-hidden="true">📦</span>
                 <div style="min-width:0;">
                   <div class="mod-card-title" title="cataclysm_spellbooks:disc_driver_description">装備するとハービンジャーの呪文が使用可能になる</div>
                   <div class="inv-card-id">cataclysm_spellbooks:disc_driver_description</div>
@@ -1065,7 +1065,7 @@
             </article>
             <article id="item-strange_disc_description" class="mod-card extra-item-card" data-item-id="cataclysm_spellbooks:strange_disc_description">
               <div class="icon-title-row">
-                
+                <span class="mc-icon--placeholder" aria-hidden="true">📦</span>
                 <div style="min-width:0;">
                   <div class="mod-card-title" title="cataclysm_spellbooks:strange_disc_description">ジュークボックスを流しながらスニークして、古代の工場に暗号化された失われた呪文を習得しよう。</div>
                   <div class="inv-card-id">cataclysm_spellbooks:strange_disc_description</div>
@@ -1075,7 +1075,7 @@
             </article>
             <article id="item-encoded_print_description" class="mod-card extra-item-card" data-item-id="cataclysm_spellbooks:encoded_print_description">
               <div class="icon-title-row">
-                
+                <span class="mc-icon--placeholder" aria-hidden="true">📦</span>
                 <div style="min-width:0;">
                   <div class="mod-card-title" title="cataclysm_spellbooks:encoded_print_description">ネザライトの怪物に組み込まれていた地獄の呪文を習得するために使用する。</div>
                   <div class="inv-card-id">cataclysm_spellbooks:encoded_print_description</div>
@@ -1095,7 +1095,7 @@
             </article>
             <article id="item-frozen_tablet_description" class="mod-card extra-item-card" data-item-id="cataclysm_spellbooks:frozen_tablet_description">
               <div class="icon-title-row">
-                
+                <span class="mc-icon--placeholder" aria-hidden="true">📦</span>
                 <div style="min-width:0;">
                   <div class="mod-card-title" title="cataclysm_spellbooks:frozen_tablet_description">霜の牢獄に封印された呪われた呪文を習得するために使用する。</div>
                   <div class="inv-card-id">cataclysm_spellbooks:frozen_tablet_description</div>
@@ -1165,7 +1165,7 @@
             </article>
             <article id="item-abyssal_manuscript_description" class="mod-card extra-item-card" data-item-id="cataclysm_spellbooks:abyssal_manuscript_description">
               <div class="icon-title-row">
-                
+                <span class="mc-icon--placeholder" aria-hidden="true">📦</span>
                 <div style="min-width:0;">
                   <div class="mod-card-title" title="cataclysm_spellbooks:abyssal_manuscript_description">沈んだ街でディープリングたちが守る深淵の呪文を習得するために使用する。</div>
                   <div class="inv-card-id">cataclysm_spellbooks:abyssal_manuscript_description</div>
@@ -1175,7 +1175,7 @@
             </article>
             <article id="item-burning_manuscript_description" class="mod-card extra-item-card" data-item-id="cataclysm_spellbooks:burning_manuscript_description">
               <div class="icon-title-row">
-                
+                <span class="mc-icon--placeholder" aria-hidden="true">📦</span>
                 <div style="min-width:0;">
                   <div class="mod-card-title" title="cataclysm_spellbooks:burning_manuscript_description">イグニスが持つ灼熱の呪文を習得するために使用する。</div>
                   <div class="inv-card-id">cataclysm_spellbooks:burning_manuscript_description</div>
@@ -1195,7 +1195,7 @@
             </article>
             <article id="item-hieroglyph_manuscript_description" class="mod-card extra-item-card" data-item-id="cataclysm_spellbooks:hieroglyph_manuscript_description">
               <div class="icon-title-row">
-                
+                <span class="mc-icon--placeholder" aria-hidden="true">📦</span>
                 <div style="min-width:0;">
                   <div class="mod-card-title" title="cataclysm_spellbooks:hieroglyph_manuscript_description">呪われたピラミッドに眠る忘れ去られた呪文を習得するために使用する。</div>
                   <div class="inv-card-id">cataclysm_spellbooks:hieroglyph_manuscript_description</div>

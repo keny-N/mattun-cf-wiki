@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MODタグ・アイテムタグ一覧 | Craftoria 1.21.1 Wiki</title>
+  <script>(function(){try{var t=localStorage.getItem('craftoria-theme');if(t){document.documentElement.setAttribute('data-theme',t);}else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches){document.documentElement.setAttribute('data-theme','light');}}catch(e){}})();</script>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">Craftoria 1.21.1</span>
+        <span>MOD完全攻略Wiki</span>
+      </a>
+      <nav class="topbar-nav" aria-label="メインナビゲーション">
+        <a href="index.html" class="nav-link">🏠 MOD一覧</a><a href="treasures.html" class="nav-link">💎 宝石・レリック</a><a href="tags.html" aria-current="page" class="nav-link active">🏷️ タグ一覧</a><a href="useful.html" class="nav-link">✨ 便利逆引き</a><a href="party.html" class="nav-link">👥 マルチ＆職業</a><a href="inventory.html" class="nav-link">📦 拠点在庫</a>
+        <button id="theme-toggle" class="btn" type="button" aria-label="表示テーマ切り替え">☀️ ライト</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb" aria-label="パンくずリスト"><a href="index.html">トップ</a> / <strong>MODタグ・アイテムタグ一覧</strong></nav>
+
+    <section class="hero">
+      <h1>🏷️ MODタグ（@）・アイテムタグ（#）一覧</h1>
+      <p>
+        EMI・AE2ターミナル検索・Pipezフィルター・Modular Routers・Createフィルター・Sophisticated Storage などでそのまま使える
+        <strong>アイテムタグ（全 3,927 件）</strong> と <strong>MODタグ（全 524 件）</strong> を検索・ワンクリックコピーできる辞典ページです。
+      </p>
+      <div class="stats-row">
+        <div class="stat-pill">🏷️ アイテムタグ <strong>3,927</strong></div>
+        <div class="stat-pill">📦 MODタグ <strong>524</strong></div>
+      </div>
+    </section>
+
+    <div class="notice-banner">
+      <strong>💡 ゲーム内での使い方：</strong>
+      <ul>
+        <li><strong>アイテムタグ（<code>#c:ingots/iron</code> 等）</strong>：Pipez・Createフィルター・Modular Routers のタグフィルターや、EMI検索欄に貼り付けて「同種アイテムをまとめて指定」できます。</li>
+        <li><strong>MODタグ（<code>@create</code> / <code>@mekanism</code> 等）</strong>：EMI や AE2 / 倉庫の検索欄に貼り付けると、そのMODのアイテムだけを一瞬で絞り込めます。</li>
+      </ul>
+    </div>
+
+    <div class="tag-mode-tabs" role="tablist" aria-label="タグ種別切り替え">
+      <button id="tab-item" class="tag-tab active" type="button" role="tab" aria-selected="true" aria-controls="tag-panel" tabindex="0" data-mode="item">🏷️ アイテムタグ (#tag) — 3,927件</button>
+      <button id="tab-mod" class="tag-tab" type="button" role="tab" aria-selected="false" aria-controls="tag-panel" tabindex="-1" data-mode="mod">📦 MODタグ (@modid) — 524件</button>
+    </div>
+
+    <div id="tag-panel" role="tabpanel" aria-labelledby="tab-item">
+      <div class="controls">
+        <input id="tag-search" class="search-input" type="search" placeholder="タグ名・アイテム名・MOD名で検索（例: ingots, planks, curios, 鉄, create, mekanism）" aria-label="タグ検索">
+        <button id="tag-clear" class="btn" type="button">クリア</button>
+        <span class="stat-pill" aria-live="polite" id="tag-count">読み込み中…</span>
+      </div>
+
+      <div class="filter-subbar" id="tag-quick-bar">
+        <span class="filter-subbar-label">🔥 よく使うタグ：</span>
+        <button class="chip quick-tag-chip" type="button" data-q="#c:ingots">#c:ingots</button>
+        <button class="chip quick-tag-chip" type="button" data-q="#c:ores">#c:ores</button>
+        <button class="chip quick-tag-chip" type="button" data-q="#c:gems">#c:gems</button>
+        <button class="chip quick-tag-chip" type="button" data-q="#c:dusts">#c:dusts</button>
+        <button class="chip quick-tag-chip" type="button" data-q="#c:storage_blocks">#c:storage_blocks</button>
+        <button class="chip quick-tag-chip" type="button" data-q="#minecraft:planks">#minecraft:planks</button>
+        <button class="chip quick-tag-chip" type="button" data-q="#minecraft:logs">#minecraft:logs</button>
+        <button class="chip quick-tag-chip" type="button" data-q="#c:foods">#c:foods</button>
+        <button class="chip quick-tag-chip" type="button" data-q="#curios:">#curios:</button>
+      </div>
+
+      <div class="filter-chips" id="item-tag-cats">
+        <button class="chip tag-cat-chip active" data-cat="ALL" aria-pressed="true">すべて</button>
+        <button class="chip tag-cat-chip" data-cat="material" aria-pressed="false">⛏️ 鉱石・インゴット・素材</button>
+        <button class="chip tag-cat-chip" data-cat="gear" aria-pressed="false">⚔️ 装備・Curios・ツール</button>
+        <button class="chip tag-cat-chip" data-cat="building" aria-pressed="false">🧱 建築・木材・石材</button>
+        <button class="chip tag-cat-chip" data-cat="food" aria-pressed="false">🍳 食材・農業・植物</button>
+        <button class="chip tag-cat-chip" data-cat="common" aria-pressed="false">🌐 共通タグ (c:)</button>
+        <button class="chip tag-cat-chip" data-cat="vanilla" aria-pressed="false">🟩 バニラ (minecraft:)</button>
+        <button class="chip tag-cat-chip" data-cat="mod" aria-pressed="false">🧩 MOD固有</button>
+      </div>
+
+      <div id="tag-grid" class="mod-grid"></div>
+
+      <div id="tag-more-wrap" style="text-align:center; margin-top:1.25rem; display:none;">
+        <button id="tag-more-btn" class="btn btn-primary" type="button">さらに表示</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    Craftoria 1.21.1 身内向けMOD完全攻略Wiki — MODタグ・アイテムタグ一覧
+  </footer>
+
+  <div id="copy-toast" class="copy-toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/app.js"></script>
+  <script src="assets/tags-data.js"></script>
+  <script>
+    (function () {
+      const debounce = (window.CraftoriaUtils && window.CraftoriaUtils.debounce) || ((fn) => fn);
+      const DATA = window.CRAFTORIA_TAGS_DATA || { itemTags: [], modTags: [] };
+      const grid = document.getElementById('tag-grid');
+      const panel = document.getElementById('tag-panel');
+      const search = document.getElementById('tag-search');
+      const clearBtn = document.getElementById('tag-clear');
+      const countEl = document.getElementById('tag-count');
+      const moreWrap = document.getElementById('tag-more-wrap');
+      const moreBtn = document.getElementById('tag-more-btn');
+      const catBar = document.getElementById('item-tag-cats');
+      const quickBar = document.getElementById('tag-quick-bar');
+      const catChips = document.querySelectorAll('.tag-cat-chip');
+      const tabs = Array.from(document.querySelectorAll('.tag-tab'));
+      const toast = document.getElementById('copy-toast');
+
+      const CAT_LABELS = {
+        material: '⛏️ 素材・鉱石',
+        gear: '⚔️ 装備・ツール',
+        building: '🧱 建築・ブロック',
+        food: '🍳 食材・植物',
+        common: '🌐 共通タグ (c:)',
+        vanilla: '🟩 バニラ',
+        mod: '🧩 MOD固有',
+      };
+
+      let mode = 'item';
+      let activeCat = 'ALL';
+      let filtered = [];
+      let shown = 0;
+      const PAGE_SIZE = 80;
+      let toastTimer = null;
+
+      function esc(s) {
+        return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+      }
+
+      function showToast(text) {
+        toast.textContent = text;
+        toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toast.classList.remove('show');
+        }, 1800);
+      }
+
+      function markCopied(btn) {
+        if (!btn) return;
+        const orig = btn.dataset.origLabel || btn.textContent;
+        btn.dataset.origLabel = orig;
+        btn.textContent = '✓ コピー済';
+        btn.classList.add('is-copied');
+        setTimeout(() => {
+          btn.textContent = orig;
+          btn.classList.remove('is-copied');
+        }, 1300);
+      }
+
+      function copyText(text, btn) {
+        const done = () => { showToast(`コピーしました: ${text}`); markCopied(btn); };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done).catch(() => fallbackCopy(text, btn));
+        } else {
+          fallbackCopy(text, btn);
+        }
+      }
+      function fallbackCopy(text, btn) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); showToast(`コピーしました: ${text}`); markCopied(btn); } catch (e) {}
+        document.body.removeChild(ta);
+      }
+
+      function renderCard(row) {
+        if (mode === 'item') {
+          const [tid, ns, cat, cnt, samples, subs] = row;
+          const fullTag = '#' + tid;
+          const sampleHtml = samples.length
+            ? `<div class="tag-samples">${samples.map((s) => `<button type="button" class="tag-sample-pill" data-q="${esc(s)}" title="クリックで「${esc(s)}」を含むタグを検索">${esc(s)}</button>`).join('')}${cnt > samples.length ? `<span class="tag-sample-pill more">他 ${cnt - samples.length}種</span>` : ''}</div>`
+            : '';
+          const subHtml = subs.length
+            ? `<div class="tag-subs"><span>内包タグ:</span>${subs.map((s) => `<button type="button" class="tag-sub-btn" data-q="#${esc(s)}" title="クリックでこのタグを検索">#${esc(s)}</button>`).join('')}</div>`
+            : '';
+          return `<article class="mod-card tag-card">
+            <div class="tag-card-head">
+              <code class="tag-code" data-copy="${esc(fullTag)}" title="クリックで ${esc(fullTag)} をコピー">${esc(fullTag)}</code>
+              <button class="btn tag-copy-btn" type="button" data-copy="${esc(fullTag)}" aria-label="${esc(fullTag)}をコピー">📋 コピー</button>
+            </div>
+            <div class="gem-meta-row">
+              <span class="badge badge-blue">${esc(CAT_LABELS[cat] || cat)}</span>
+              <span class="meta-inline-text">対象 ${cnt} 種 · ${esc(ns)}</span>
+            </div>
+            ${sampleHtml}
+            ${subHtml}
+          </article>`;
+        } else {
+          const [mid, name, cat, url, desc] = row;
+          const modTag = '@' + mid;
+          const linkHtml = url ? `<a href="${esc(url)}">MODページへ →</a>` : '';
+          return `<article class="mod-card tag-card">
+            <div class="tag-card-head">
+              <code class="tag-code mod-tag-code" data-copy="${esc(modTag)}" title="クリックで ${esc(modTag)} をコピー">${esc(modTag)}</code>
+              <button class="btn tag-copy-btn" type="button" data-copy="${esc(modTag)}" aria-label="${esc(modTag)}をコピー">📋 コピー</button>
+            </div>
+            <div class="mod-card-title">${esc(name)}</div>
+            <p class="mod-card-desc">${esc(desc)}</p>
+            <div class="mod-card-foot">
+              <span class="badge badge-purple">${esc(cat)}</span>
+              ${linkHtml}
+            </div>
+          </article>`;
+        }
+      }
+
+      function renderNext(focusFirstNew) {
+        const slice = filtered.slice(shown, shown + PAGE_SIZE);
+        const frag = document.createElement('div');
+        frag.innerHTML = slice.map(renderCard).join('');
+        const firstNew = frag.firstElementChild;
+        while (frag.firstChild) grid.appendChild(frag.firstChild);
+        shown += slice.length;
+        const total = filtered.length;
+        const remain = total - shown;
+        countEl.textContent = `表示: ${shown.toLocaleString()} / ${total.toLocaleString()} 件`;
+        if (remain > 0) {
+          moreWrap.style.display = 'block';
+          moreBtn.textContent = `さらに表示（残り ${remain.toLocaleString()} 件）`;
+        } else {
+          moreWrap.style.display = 'none';
+          if (focusFirstNew && firstNew) {
+            const focusTarget = firstNew.querySelector('button, a');
+            if (focusTarget) focusTarget.focus();
+          }
+        }
+      }
+
+      function apply() {
+        const q = (search.value || '').trim().toLowerCase();
+        const terms = q ? q.split(/\s+/) : [];
+        catBar.style.display = mode === 'item' ? 'flex' : 'none';
+        quickBar.style.display = mode === 'item' ? 'flex' : 'none';
+        if (mode === 'item') {
+          filtered = DATA.itemTags.filter((r) => {
+            if (activeCat !== 'ALL' && r[2] !== activeCat) return false;
+            if (!terms.length) return true;
+            const hay = ('#' + r[0] + ' ' + r[1] + ' ' + r[4].join(' ') + ' ' + r[5].join(' ')).toLowerCase();
+            return terms.every((t) => hay.includes(t));
+          });
+        } else {
+          filtered = DATA.modTags.filter((r) => {
+            if (!terms.length) return true;
+            const hay = ('@' + r[0] + ' ' + r[1] + ' ' + r[2] + ' ' + r[4]).toLowerCase();
+            return terms.every((t) => hay.includes(t));
+          });
+        }
+        grid.innerHTML = '';
+        shown = 0;
+        if (!filtered.length) {
+          countEl.textContent = '該当: 0 件';
+          moreWrap.style.display = 'none';
+          grid.innerHTML = '<div class="empty-state"><p style="margin:0 0 0.7rem;">条件に一致するタグが見つかりませんでした。</p><button id="tag-empty-reset" class="btn btn-primary" type="button">検索をリセット</button></div>';
+          const rb = document.getElementById('tag-empty-reset');
+          if (rb) rb.addEventListener('click', () => { search.value = ''; activeCat = 'ALL'; catChips.forEach((x) => { const on = x.dataset.cat === 'ALL'; x.classList.toggle('active', on); x.setAttribute('aria-pressed', on ? 'true' : 'false'); }); apply(); });
+          return;
+        }
+        renderNext(false);
+      }
+
+      function switchTab(tb, moveFocus) {
+        tabs.forEach((x) => {
+          const on = x === tb;
+          x.classList.toggle('active', on);
+          x.setAttribute('aria-selected', on ? 'true' : 'false');
+          x.setAttribute('tabindex', on ? '0' : '-1');
+        });
+        panel.setAttribute('aria-labelledby', tb.id);
+        mode = tb.dataset.mode;
+        if (moveFocus) tb.focus();
+        apply();
+      }
+
+      tabs.forEach((tb, idx) => {
+        tb.addEventListener('click', () => switchTab(tb, false));
+        tb.addEventListener('keydown', (e) => {
+          if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+            e.preventDefault();
+            const next = tabs[(idx + (e.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length];
+            switchTab(next, true);
+          } else if (e.key === 'Home') {
+            e.preventDefault(); switchTab(tabs[0], true);
+          } else if (e.key === 'End') {
+            e.preventDefault(); switchTab(tabs[tabs.length - 1], true);
+          }
+        });
+      });
+
+      grid.addEventListener('click', (e) => {
+        const copyEl = e.target.closest('[data-copy]');
+        if (copyEl) {
+          const card = copyEl.closest('.tag-card');
+          const btn = card ? card.querySelector('.tag-copy-btn') : null;
+          copyText(copyEl.dataset.copy, btn);
+          return;
+        }
+        const qEl = e.target.closest('[data-q]');
+        if (qEl) {
+          search.value = qEl.dataset.q;
+          apply();
+          search.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      });
+
+      document.querySelectorAll('.quick-tag-chip').forEach((ch) => {
+        ch.addEventListener('click', () => {
+          search.value = ch.dataset.q;
+          activeCat = 'ALL';
+          catChips.forEach((x) => {
+            const on = x.dataset.cat === 'ALL';
+            x.classList.toggle('active', on);
+            x.setAttribute('aria-pressed', on ? 'true' : 'false');
+          });
+          apply();
+        });
+      });
+
+      catChips.forEach((ch) => {
+        ch.addEventListener('click', () => {
+          catChips.forEach((x) => { x.classList.remove('active'); x.setAttribute('aria-pressed', 'false'); });
+          ch.classList.add('active');
+          ch.setAttribute('aria-pressed', 'true');
+          activeCat = ch.dataset.cat;
+          apply();
+        });
+      });
+
+      moreBtn.addEventListener('click', () => renderNext(true));
+      search.addEventListener('input', debounce(apply, 120));
+      clearBtn.addEventListener('click', () => { search.value = ''; apply(); search.focus(); });
+
+      // URLクエリ (?q=...) & ハッシュ (#mod / #item) 対応
+      const params = new URLSearchParams(location.search);
+      const initQ = params.get('q');
+      if (initQ) search.value = initQ;
+      if (location.hash === '#mod' || (initQ && initQ.startsWith('@'))) {
+        switchTab(document.getElementById('tab-mod'), false);
+      } else {
+        apply();
+      }
+    })();
+  </script>
+</body>
+</html>

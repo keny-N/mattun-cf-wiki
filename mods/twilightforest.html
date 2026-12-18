@@ -15,7 +15,7 @@
         <span>MOD完全攻略Wiki</span>
       </a>
       <nav class="topbar-nav" aria-label="メインナビゲーション">
-        <a href="../index.html" aria-current="page" class="nav-link active">🏠 MOD一覧</a><a href="../treasures.html" class="nav-link">💎 宝石・レリック図鑑</a><a href="../useful.html" class="nav-link">✨ 便利機能・逆引き</a><a href="../party.html" class="nav-link">👥 マルチ＆職業診断</a><a href="../inventory.html" class="nav-link">📦 拠点在庫</a>
+        <a href="../index.html" aria-current="page" class="nav-link active">🏠 MOD一覧</a><a href="../treasures.html" class="nav-link">💎 宝石・レリック</a><a href="../tags.html" class="nav-link">🏷️ タグ一覧</a><a href="../useful.html" class="nav-link">✨ 便利逆引き</a><a href="../party.html" class="nav-link">👥 マルチ＆職業</a><a href="../inventory.html" class="nav-link">📦 拠点在庫</a>
         <button id="theme-toggle" class="btn" type="button" aria-label="表示テーマ切り替え">☀️ ライト</button>
       </nav>
     </div>
@@ -1148,7 +1148,7 @@
     
         <h2 id="sec-extra-items" class="section-title">探索限定・その他の収録アイテム <span class="badge badge-purple">60 件</span></h2>
         <p class="recipe-note">クラフトレシピを持たない探索限定アイテム・ドロップ品・アクセサリ・レリック等（MOD言語ファイルより詳細抽出）</p>
-        <div class="mod-grid">
+        <div class="mod-grid extra-items-grid">
             <article id="item-ender_bow" class="mod-card extra-item-card" data-item-id="twilightforest:ender_bow">
               <div class="icon-title-row">
                 <img class="mc-icon" src="../assets/icons/twilightforest/ender_bow.png" alt="" loading="lazy">
@@ -1157,7 +1157,7 @@
                   <div class="inv-card-id">twilightforest:ender_bow</div>
                 </div>
               </div>
-              <p class="mod-card-desc">光を飲み込みそうな暗色の素材で組み上げられた弓。その表面には、かすかな紫色の亀裂が煌めいている。弦は音を立てず、構造全体が空間そのものからわずかにずれているかのように、あたかも同時に二つの場所に存在しているかのようだ。使い手がこれを引くと、周囲の世界に裂け目が生じ、障壁越しに隠されていたシルエットが浮かび上がる。</p><details class="relic-details" open><summary>アビリティ・強化効果を見る（1種）</summary><div class="relic-ab-wrap"><div class="relic-ab-box"><div class="relic-ab-name">✨ エンダーアロー</div><p class="relic-ab-desc">フルドロー状態で右クリックすると、装備者が向いている方向にエンダーアローを放ち、一定値のダメージを与えます。弦を引いている間は、視線方向から最大一定値ブロックの長さ、半径一定値ブロックまでの範囲において、壁越しにターゲットがハイライト表示されます。</p><div class="relic-sub-title">⭐ ランク強化効果</div><ul class="relic-sub-list"><li>〇〇%の確率で、装備者の前方に弧を描くように最大一定値本のエンダーアローを追加で発射する。</li><li>エンダーアローに当たると、対象は一定値秒間スタンする。</li></ul><div class="relic-sub-title">📈 経験値の貯め方</div><ul class="relic-sub-list"><li>エンダーアローの命中ごとに経験値+1。</li><li>エンダーアローを発射するごとに経験値+1。</li></ul></div></div></details>
+              <p class="mod-card-desc">光を飲み込みそうな暗色の素材で組み上げられた弓。その表面には、かすかな紫色の亀裂が煌めいている。弦は音を立てず、構造全体が空間そのものからわずかにずれているかのように、あたかも同時に二つの場所に存在しているかのようだ。使い手がこれを引くと、周囲の世界に裂け目が生じ、障壁越しに隠されていたシルエットが浮かび上がる。</p><div class="relic-ab-summary"><span class="relic-ab-pill">✨ エンダーアロー</span></div><details class="relic-details"><summary>アビリティ・強化効果を見る（1種）</summary><div class="relic-ab-wrap"><div class="relic-ab-box"><div class="relic-ab-name">✨ エンダーアロー</div><p class="relic-ab-desc">フルドロー状態で右クリックすると、装備者が向いている方向にエンダーアローを放ち、一定値のダメージを与えます。弦を引いている間は、視線方向から最大一定値ブロックの長さ、半径一定値ブロックまでの範囲において、壁越しにターゲットがハイライト表示されます。</p><div class="relic-sub-title">⭐ ランク強化効果</div><ul class="relic-sub-list"><li>〇〇%の確率で、装備者の前方に弧を描くように最大一定値本のエンダーアローを追加で発射する。</li><li>エンダーアローに当たると、対象は一定値秒間スタンする。</li></ul><div class="relic-sub-title relic-sub-title--xp">📈 経験値の貯め方</div><ul class="relic-sub-list"><li>エンダーアローの命中ごとに経験値+1。</li><li>エンダーアローを発射するごとに経験値+1。</li></ul></div></div></details>
             </article>
             <article id="item-fiery_sword" class="mod-card extra-item-card" data-item-id="twilightforest:fiery_sword">
               <div class="icon-title-row">
@@ -1321,7 +1321,7 @@
             </article>
             <article id="item-boarkchop" class="mod-card extra-item-card" data-item-id="twilightforest:boarkchop">
               <div class="icon-title-row">
-                
+                <span class="mc-icon--placeholder" aria-hidden="true">📦</span>
                 <div style="min-width:0;">
                   <div class="mod-card-title" title="twilightforest:boarkchop">生の猪肉</div>
                   <div class="inv-card-id">twilightforest:boarkchop</div>
@@ -1741,7 +1741,7 @@
             </article>
             <article id="item-mystic_crown" class="mod-card extra-item-card" data-item-id="twilightforest:mystic_crown">
               <div class="icon-title-row">
-                
+                <span class="mc-icon--placeholder" aria-hidden="true">📦</span>
                 <div style="min-width:0;">
                   <div class="mod-card-title" title="twilightforest:mystic_crown">神秘の王冠</div>
                   <div class="inv-card-id">twilightforest:mystic_crown</div>
